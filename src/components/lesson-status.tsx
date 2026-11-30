@@ -1,11 +1,12 @@
 "use client";
 
 import { CheckCircle2, Lock, PlayCircle } from "lucide-react";
-import { isLessonDone, useCourseProgress } from "@/lib/progress/local";
+import { isLessonDone } from "@/lib/store/actions";
+import { useCourseData } from "@/lib/store/store";
 
 /** Trạng thái một bài trong lộ trình: Hoàn thành / Đang học (điểm) / Bắt đầu / Đang khóa. */
 export function LessonStatus({ courseId, lessonId, previousIds }: { courseId: string; lessonId: string; previousIds: string[] }) {
-  const course = useCourseProgress(courseId);
+  const course = useCourseData(courseId);
   if (!course) return <span className="inline-block h-6 w-20 animate-pulse rounded-full bg-accent-soft" />;
   const p = course.lessons[lessonId];
   const locked = previousIds.some((id) => !isLessonDone(course.lessons[id]));

@@ -13,10 +13,12 @@ export function loadExercises(courseDir: string, lessonId: string): Question[] {
 export async function markLessonsDone(page: Page, courseId: string, lessonIds: string[]) {
   await page.evaluate(
     ({ courseId, lessonIds }) => {
+      const now = new Date().toISOString();
       const lessons: Record<string, unknown> = {};
       for (const id of lessonIds)
-        lessons[id] = { steps: { theory: true, exercises: true, apply: true, summary: true }, bestScore: 100, mistakes: {} };
-      localStorage.setItem(`wsl:v1:${courseId}`, JSON.stringify({ lessons }));
+        lessons[id] = { steps: { theory: true, exercises: true, apply: true, summary: true }, bestScore: 100, updatedAt: now };
+      const empty = { cards: {}, mistakes: {}, theoryStats: {}, skillStats: {}, studyLog: {}, settings: {} };
+      localStorage.setItem(`wsl:v2:${courseId}`, JSON.stringify({ version: 2, ...empty, lessons }));
     },
     { courseId, lessonIds },
   );

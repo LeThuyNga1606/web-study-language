@@ -1,4 +1,4 @@
-import { loadAvailableLessons, loadCourse, loadExam, loadLesson, loadTheoryIndex } from "./load";
+import { loadAvailableLessons, loadCourse, loadCourseBank, loadExam, loadLesson, loadTheoryIndex } from "./load";
 import type { CourseSlug } from "../courses";
 
 /**
@@ -35,4 +35,9 @@ export async function getTheoryIndex(slug: CourseSlug) {
 export async function getAvailableLessons(slug: CourseSlug) {
   "use cache";
   return loadAvailableLessons(slug);
+}
+
+export async function getCourseBank(slug: CourseSlug) {
+  "use cache";
+  return loadCourseBank(slug);
 }

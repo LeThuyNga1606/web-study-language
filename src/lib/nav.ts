@@ -25,7 +25,7 @@ export type NavItem = {
 };
 
 export const NAV_ITEMS: NavItem[] = [
-  { key: "dashboard", segment: "", label: "Tổng quan", features: "F02", phase: "GĐ 2", description: "Đếm ngược ngày thi, việc hôm nay, biểu đồ 4 kỹ năng, điểm yếu.", primary: true },
+  { key: "dashboard", segment: "", label: "Tổng quan", features: "F02", phase: "GĐ 2", description: "Đếm ngược ngày thi, việc hôm nay, kỹ năng, điểm yếu, chuỗi ngày học.", primary: true },
   { key: "learn", segment: "learn", label: "Học", features: "F04–F10", phase: "GĐ 1", description: "Lý thuyết, kiểm tra nhanh, bài tập có giải thích, áp dụng thực tế, tổng kết.", primary: true },
   { key: "review", segment: "review", label: "Ôn tập", features: "F11", phase: "GĐ 2", description: "Flashcard lặp lại ngắt quãng (FSRS): từ vựng, mẫu câu, chữ Hán, lỗi sai.", primary: true },
   { key: "practice", segment: "practice", label: "Luyện thi", features: "F13, F15", phase: "GĐ 3", description: "Luyện từng phần của đề (chế độ Học / Thi) và đề tổng hợp.", primary: true },
@@ -34,13 +34,11 @@ export const NAV_ITEMS: NavItem[] = [
   { key: "grammar", segment: "grammar", label: "Sổ tay ngữ pháp", features: "F21", phase: "GĐ 2", description: "Tra cứu mọi điểm ngữ pháp theo nhóm, mức thành thạo, luyện riêng từng điểm." },
   { key: "vocab", segment: "vocab", label: "Từ vựng", features: "F18", phase: "GĐ 2", description: "Danh sách từ của khóa, trạng thái đã học, thêm vào flashcard 1 chạm." },
   { key: "mistakes", segment: "mistakes", label: "Sổ lỗi sai", features: "F12", phase: "GĐ 2", description: "Mọi câu đã sai, lọc theo kỹ năng / điểm lý thuyết, luyện lại điểm yếu." },
-  { key: "settings", segment: "settings", label: "Cài đặt", features: "F17, F19", phase: "GĐ 6", description: "Ngày thi, mục tiêu điểm, số phút/ngày, kế hoạch học, sao lưu dữ liệu." },
+  { key: "settings", segment: "settings", label: "Cài đặt", features: "F17, F19", phase: "GĐ 2 (cơ bản) · GĐ 6", description: "Ngày thi, số thẻ mới/ngày, đăng nhập & đồng bộ, sao lưu dữ liệu." },
 ];
 
 /** Các mục chưa có trang riêng → dùng trang "Sắp có" chung ([course]/[section]). */
-export const PLACEHOLDER_SEGMENTS = NAV_ITEMS.filter(
-  (i) => i.segment !== "" && !["learn", "mock"].includes(i.segment),
-).map((i) => i.segment);
+export const PLACEHOLDER_SEGMENTS = ["practice", "speaking"];
 
 export function navHref(course: string, segment: string) {
   return segment ? `/${course}/${segment}` : `/${course}`;

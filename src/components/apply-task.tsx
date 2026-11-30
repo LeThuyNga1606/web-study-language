@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { CheckCircle2, Circle, Eye, EyeOff, Mic, PenLine } from "lucide-react";
 import type { ApplyTask } from "@/schemas/course";
-import { updateLesson, useLessonProgress } from "@/lib/progress/local";
+import { updateLesson, useLessonProgress } from "@/lib/store/actions";
 import { useLesson } from "./lesson-context";
 import { RichText } from "./rich-text";
 import { SpeakButton } from "./speak-button";

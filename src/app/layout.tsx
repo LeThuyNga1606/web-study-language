@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Be_Vietnam_Pro, Noto_Sans_SC } from "next/font/google";
 import "./globals.css";
+import { AppRuntime } from "@/components/app-runtime";
 
 const vi = Be_Vietnam_Pro({
   variable: "--font-vi",
@@ -30,7 +31,10 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="vi" className={`${vi.variable} ${zh.variable} h-full antialiased`}>
-      <body className="min-h-full font-sans">{children}</body>
+      <body className="min-h-full font-sans">
+        <AppRuntime />
+        {children}
+      </body>
     </html>
   );
 }

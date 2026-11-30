@@ -10,17 +10,16 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "validate": "tsx scripts/validate-content.ts",
-    "db:validate": "prisma validate",
-    "db:generate": "prisma generate",
     "test": "node scripts/test.mjs",
     "e2e": "playwright test"
   },
   "dependencies": {
-    "@prisma/client": "^7.10.1",
+    "@supabase/supabase-js": "^2.119.2",
     "lucide-react": "^1.84.0",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
+    "ts-fsrs": "^5.4.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -29,10 +28,8 @@
     "@types/node": "^22.20.7",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "dotenv": "^18.0.10",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
-    "prisma": "^7.10.1",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.15",
     "typescript": "^5",

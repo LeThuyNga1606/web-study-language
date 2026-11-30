@@ -13,7 +13,7 @@ import { SpeakButton } from "./speak-button";
 type LessonCtx = {
   course: string;
   courseId: string;
-  lessonId: string;
+  lessonId: string; // "" khi dùng ngoài một bài học (sổ lỗi sai, sổ tay ngữ pháp…)
   lang: "en" | "zh";
   vocab: VocabItem[];
   theory: Record<string, TheoryIndexEntry>;

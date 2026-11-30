@@ -74,6 +74,7 @@ export default async function TheoryPage({ params }: PageProps<"/[course]/learn/
           lessonId={lessonId}
           step="theory"
           href={`/${course}/learn/${lessonId}/exercises`}
+          addVocab={lesson.vocab.map((v) => v.id)}
         >
           Đã học xong lý thuyết → Làm bài tập
         </CompleteStepButton>

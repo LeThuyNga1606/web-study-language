@@ -4,21 +4,12 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, BookOpen, ListChecks, RotateCcw, Zap } from "lucide-react";
 import type { Question } from "@/schemas/question";
-import { grade, isAnswered, isGradable, maxScore, PASS_PERCENT, percent, type GradableQuestion, type Response } from "@/lib/grading/objective";
-import { recordExerciseResult } from "@/lib/progress/local";
+import { grade, isAnswered, isGradable, maxScore, partResults, PASS_PERCENT, percent, type GradableQuestion, type Response } from "@/lib/grading/objective";
+import { recordAnswers, recordExerciseResult } from "@/lib/store/actions";
 import { useLesson } from "../lesson-context";
 import { QuestionCard } from "./question-card";
 
 type Mode = "instant" | "exam";
-
-/** Lấy (id, tags) các phần sai của một câu — câu nhóm thì tính theo từng câu con. */
-function wrongParts(q: GradableQuestion, r: Response | undefined): { questionId: string; tags: string[] }[] {
-  const res = grade(q, r);
-  if (res.correct) return [];
-  if (q.type === "reading_passage")
-    return q.questions.filter((s) => !res.parts?.[s.id]).map((s) => ({ questionId: s.id, tags: s.theoryTags }));
-  return [{ questionId: q.id, tags: q.theoryTags }];
-}
 
 function tagsOf(q: GradableQuestion): string[] {
   return q.type === "reading_passage" ? q.questions.flatMap((s) => s.theoryTags) : q.theoryTags;
@@ -45,31 +36,35 @@ export function ExerciseRunner({ exercises, practicePool }: { exercises: Questio
   const total = questions.reduce((n, q) => n + maxScore(q), 0);
   const answeredCount = questions.filter((q) => isAnswered(q, responses[q.id])).length;
 
-  function finalize(allResponses: Record<string, Response>) {
+  /** `alreadyRecorded`: chế độ chấm từng câu đã ghi sổ lỗi từng câu lúc bấm "Kiểm tra" → chỉ ghi điểm bài. */
+  function finalize(allResponses: Record<string, Response>, alreadyRecorded: boolean) {
     let score = 0;
-    const wrong: { questionId: string; tags: string[] }[] = [];
-    for (const q of questions) {
+    const parts = questions.flatMap((q) => {
       score += grade(q, allResponses[q.id]).score;
-      wrong.push(...wrongParts(q, allResponses[q.id]));
-    }
+      return partResults(q, allResponses[q.id]);
+    });
+    const wrong = parts.filter((p) => !p.correct);
     const pct = percent(score, total);
-    recordExerciseResult(courseId, lessonId, pct, wrong, pct >= PASS_PERCENT);
+    recordExerciseResult(courseId, lessonId, pct, alreadyRecorded ? [] : parts, pct >= PASS_PERCENT);
     const counts = new Map<string, number>();
     for (const w of wrong) for (const t of new Set(w.tags)) counts.set(t, (counts.get(t) ?? 0) + 1);
     setFinished({ pct, score, max: total, weakTags: [...counts.entries()].sort((a, b) => b[1] - a[1]) });
   }
 
   function checkOne(id: string) {
+    const q = questions.find((x) => x.id === id)!;
+    // Ghi ngay vào sổ lỗi sai & thống kê — không mất nếu rời trang giữa chừng
+    recordAnswers(courseId, partResults(q, responses[id]), lessonId);
     const next = { ...revealed, [id]: true };
     setRevealed(next);
-    if (questions.every((q) => next[q.id])) finalize(responses);
+    if (questions.every((x) => next[x.id])) finalize(responses, true);
   }
 
   function submitAll() {
     const unanswered = questions.length - answeredCount;
     if (unanswered > 0 && !window.confirm(`Còn ${unanswered} câu chưa làm. Vẫn nộp bài?`)) return;
     setRevealed(Object.fromEntries(questions.map((q) => [q.id, true])));
-    finalize(responses);
+    finalize(responses, false);
   }
 
   function reset() {

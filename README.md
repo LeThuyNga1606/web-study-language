@@ -9,19 +9,44 @@ npm install        # lần đầu
 npm run dev        # mở http://localhost:3000
 ```
 
+Không cần cấu hình gì thêm: dữ liệu học lưu trong trình duyệt. Muốn học cả trên điện thoại → làm phần **Bật đồng bộ** và **Đưa lên mạng** bên dưới.
+
 ## Lệnh hay dùng
 
 | Lệnh | Tác dụng |
 |---|---|
-| `npm run validate` | Kiểm tra toàn bộ nội dung trong `content/` (cấu trúc, đáp án, tag lý thuyết) |
+| `npm run validate` | Kiểm tra toàn bộ nội dung trong `content/` (cấu trúc, đáp án, tag lý thuyết, pinyin) |
 | `npm run build` | Build bản chạy thật (tự chạy `validate` trước) |
+| `npm test` | Kiểm thử logic: chấm điểm, sổ lỗi sai, flashcard, đồng bộ |
+| `npm run e2e` | Kiểm thử thao tác trên trình duyệt (cần `npm run build` trước) |
 | `npm run lint` / `npm run typecheck` | Kiểm tra code |
-| `npm run db:validate` | Kiểm tra schema database (`prisma/schema.prisma`) |
+
+## Bật đồng bộ (Supabase, miễn phí)
+
+1. Tạo tài khoản tại https://supabase.com → **New project** (chọn region Singapore cho nhanh).
+2. **SQL Editor → New query** → dán toàn bộ file [`supabase/schema.sql`](supabase/schema.sql) → **Run**.
+3. **Project Settings → API**: copy *Project URL* và khóa *anon / publishable*.
+4. Copy `.env.example` thành `.env.local`, điền 2 giá trị trên. Chạy lại `npm run dev`.
+5. **Authentication → URL Configuration**: *Site URL* = địa chỉ web (vd. `https://<tên>.vercel.app`), thêm `http://localhost:3000` vào *Redirect URLs*.
+6. Mở web → **Cài đặt** → nhập email → bấm link trong email để đăng nhập.
+7. Sau khi đăng nhập lần đầu: **Authentication → Sign In / Providers** → tắt *Allow new users to sign up* (chỉ mình bạn dùng).
+
+> Tùy chọn: **Authentication → Emails → Magic Link** thêm `{{ .Token }}` vào mẫu email để nhận mã 6 số
+> (tiện khi đăng nhập trong app đã cài trên iPhone).
+
+## Đưa lên mạng (Vercel, miễn phí)
+
+1. Đăng nhập https://vercel.com bằng GitHub → **Add New → Project** → chọn repo `web-study-language`.
+2. **Environment Variables**: thêm `NEXT_PUBLIC_SUPABASE_URL` và `NEXT_PUBLIC_SUPABASE_ANON_KEY` (giống `.env.local`).
+3. **Deploy**. Mỗi lần push lên GitHub, Vercel tự build lại.
+4. Trên điện thoại: mở địa chỉ web → menu trình duyệt → **Thêm vào màn hình chính**.
 
 ## Cấu trúc chính
 
 - `content/vstep-b2/`, `content/hsk4/` — nội dung 2 khóa (tách biệt): `course.json`, `exams/*.json`, `lessons/<id>/`
-- `src/schemas/` — schema kiểm tra dữ liệu (khóa học, đề thi, 16 loại câu hỏi)
+- `src/schemas/` — schema kiểm tra dữ liệu (khóa học, đề thi, bài học, 16 loại câu hỏi)
 - `src/lib/content/` — đọc & kiểm tra nội dung
+- `src/lib/store/` — dữ liệu người học (lưu trên máy trước), `src/lib/sync/` — đồng bộ Supabase
+- `src/lib/srs/` — lịch ôn tập FSRS, `src/lib/grading/` — chấm điểm
 - `src/app/[course]/` — các trang của mỗi khóa (`/vstep`, `/hsk4`)
-- `prisma/schema.prisma` — dữ liệu người học (kết nối Supabase ở GĐ 2)
+- `supabase/schema.sql` — bảng đồng bộ + bảo mật theo tài khoản

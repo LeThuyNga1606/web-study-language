@@ -4,7 +4,9 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { Check, Lock } from "lucide-react";
 import type { ReactNode } from "react";
-import { isLessonDone, markStep, useCourseProgress, useLessonProgress, type StepKey } from "@/lib/progress/local";
+import { addVocabCards, isLessonDone, markStep, useLessonProgress } from "@/lib/store/actions";
+import { useCourseData } from "@/lib/store/store";
+import type { StepKey } from "@/lib/store/types";
 import { PASS_PERCENT } from "@/lib/grading/objective";
 
 export const LESSON_STEPS: { key: StepKey; segment: string; label: string; hint: string }[] = [
@@ -54,7 +56,7 @@ export function LessonStepper({ course, courseId, lessonId }: { course: string; 
  * (xong 4 bước, bài tập ≥70%).
  */
 export function useLessonLock(courseId: string, previousLessonIds: string[]) {
-  const course = useCourseProgress(courseId);
+  const course = useCourseData(courseId);
   if (!course) return { ready: false, blockedBy: null as string | null };
   const blockedBy = previousLessonIds.find((id) => !isLessonDone(course.lessons[id])) ?? null;
   return { ready: true, blockedBy };
@@ -104,12 +106,15 @@ export function CompleteStepButton({
   step,
   href,
   children,
+  addVocab,
 }: {
   courseId: string;
   lessonId: string;
   step: StepKey;
   href: string;
   children: ReactNode;
+  /** Học xong lý thuyết → tự thêm từ vựng của bài vào flashcard (F11). */
+  addVocab?: string[];
 }) {
   const router = useRouter();
   return (
@@ -117,6 +122,7 @@ export function CompleteStepButton({
       type="button"
       onClick={() => {
         markStep(courseId, lessonId, step);
+        if (addVocab?.length) addVocabCards(courseId, addVocab.map((vocabId) => ({ vocabId, lessonId })));
         router.push(href);
       }}
       className="rounded-xl bg-linear-to-r from-accent to-accent-2 px-6 py-3 font-semibold text-white shadow transition hover:brightness-110 print:hidden"

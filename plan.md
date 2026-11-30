@@ -1,6 +1,6 @@
 # KẾ HOẠCH THỰC HIỆN — WEB TỰ HỌC & LUYỆN THI VSTEP B2 / HSK 4 (HSK 3.0)
 
-> Phiên bản: 0.3 (cập nhật sau review lần 1 + bổ sung ngữ pháp, giao diện, bảo mật, nghiệm thu) — 30/11/2026
+> Phiên bản: 0.4 (GĐ 2: chuyển sang lưu trên máy + đồng bộ Supabase, bỏ Prisma — xem mục 9) — 30/11/2026
 > Người dùng: 1 người (tự học), dùng trên máy tính **và** điện thoại.
 > Giao diện: **tiếng Việt**. Thi dự kiến: **tháng 6/2027**. Làm **khóa VSTEP B2 trước**, HSK 4 sau.
 
@@ -169,7 +169,7 @@ Mỗi khóa có **bộ menu riêng, đầy đủ**:
 > Tất cả chức năng dưới đây có ở **cả hai khóa**, trừ khi ghi rõ.
 
 ### F01. Trang chọn khóa học & đăng nhập
-- **Mô tả:** Trang chủ hiển thị 2 thẻ khóa học (tiến độ %, số ngày còn lại đến ngày thi, số thẻ cần ôn hôm nay). Đăng nhập 1 tài khoản duy nhất (email + magic link).
+- **Mô tả:** Trang chủ hiển thị 2 thẻ khóa học (tiến độ %, số ngày còn lại đến ngày thi, số thẻ cần ôn hôm nay). Đăng nhập (email, không mật khẩu) chỉ để đồng bộ giữa các thiết bị — không đăng nhập vẫn học được, dữ liệu lưu trên máy.
 - **Tác dụng:** Vào đúng khóa nhanh; bảo vệ dữ liệu khi deploy lên mạng.
 - **Cách thực hiện:** Supabase Auth; middleware Next.js chặn mọi route khi chưa đăng nhập; chỉ cho phép email của bạn (whitelist trong biến môi trường).
 - **Hoàn thành khi:** Đăng nhập trên máy tính và điện thoại, thấy cùng dữ liệu.
@@ -619,13 +619,13 @@ Kết bài  (30–40 từ)   Nhắc lại quan điểm bằng cách diễn đạ
 |---|---|---|
 | Framework | **Next.js (bản ổn định mới nhất, App Router) + TypeScript** | Frontend + API trong 1 dự án, deploy Vercel miễn phí |
 | Giao diện | Tailwind CSS + shadcn/ui, Recharts | Nhanh, đẹp, responsive |
-| Database | **Supabase Postgres** + Prisma ORM | Đồng bộ máy tính ↔ điện thoại, gói miễn phí |
+| Dữ liệu người học | **Lưu trên máy (localStorage) + đồng bộ Supabase** (supabase-js, không Prisma) | Học được khi mất mạng; đồng bộ máy tính ↔ điện thoại; gói miễn phí |
 | Lưu file | Supabase Storage | File ghi âm, ảnh đề, audio |
-| Đăng nhập | Supabase Auth (magic link, whitelist 1 email) | Đơn giản, an toàn |
+| Đăng nhập | Supabase Auth (link / mã qua email; tắt đăng ký mới sau lần đầu) — chỉ cần khi muốn đồng bộ | Đơn giản, an toàn |
 | Kiểm tra dữ liệu | Zod | Bắt lỗi file nội dung ngay khi build |
 | SRS | `ts-fsrs` | Thuật toán ôn tập hiện đại |
 | Chữ Hán | `hanzi-writer` (nét viết), `pinyin-pro` (pinyin tự động) | |
-| PWA | Serwist (service worker) + IndexedDB (Dexie) | Offline + cài lên điện thoại |
+| PWA | `app/manifest.ts` + service worker tự viết (`public/sw.js`) | Offline + cài lên điện thoại, không thêm thư viện |
 | AI | **Claude API** (qua lớp provider trung gian) | Chấm viết/nói, giải thích, sinh bài tập |
 | Giọng nói | Azure Speech (STT + Pronunciation Assessment en-US/zh-CN); dự phòng: Web Speech API | Chấm phát âm, thanh điệu |
 | TTS (tạo audio đề) | Azure TTS hoặc Edge TTS (miễn phí) — chạy bằng script lúc soạn nội dung | Audio đa giọng cho bài nghe |
@@ -668,7 +668,7 @@ WebStudyLanguage/
 │     ├─ exams/hsk4-v3.json
 │     ├─ exams/speaking-hskk-intermediate.json
 │     └─ ...
-├─ prisma/schema.prisma
+├─ supabase/schema.sql             # bảng đồng bộ + RLS
 ├─ scripts/                         # sinh nội dung, TTS, validate
 │  ├─ validate-content.ts
 │  ├─ generate-audio.ts
@@ -718,10 +718,10 @@ WebStudyLanguage/
 
 | Công cụ | Trạng thái | Ghi chú |
 |---|---|---|
-| Node.js 22 + npm 10 | ✅ Đã có | Chạy Next.js; mọi thư viện (Next, Tailwind, Prisma, Zod, ts-fsrs, hanzi-writer…) tự cài bằng `npm install` |
+| Node.js 22 + npm 10 | ✅ Đã có | Chạy Next.js; mọi thư viện (Next, Tailwind, Zod, ts-fsrs, supabase-js…) tự cài bằng `npm install` |
 | Git 2.48 | ✅ Đã có | Quản lý mã nguồn |
 | Python 3.11 | ✅ Đã có | Chỉ dùng nếu chạy script TTS `edge-tts` (tùy chọn) |
-| VS Code | ✅ Đang dùng | Nên thêm extension: Tailwind CSS IntelliSense, Prisma, ESLint, Prettier, MDX |
+| VS Code | ✅ Đang dùng | Nên thêm extension: Tailwind CSS IntelliSense, ESLint, Prettier |
 | Trình duyệt cho Playwright | ⏳ GĐ 6 | `npx playwright install chromium` (tự tải, ~150MB) |
 | Bộ gõ tiếng Trung (Microsoft Pinyin) | ⏳ Trước khi thi thử HSK | Windows: Cài đặt → Ngôn ngữ → thêm Tiếng Trung (giản thể); để tập gõ như thi trên máy |
 | Database cài trên máy | ❌ Không cần | Dùng Supabase trên cloud, không cần cài Postgres/Docker |
@@ -742,117 +742,32 @@ WebStudyLanguage/
 
 ## 9. Mô hình dữ liệu
 
-> Nội dung (bài học, câu hỏi, đề) nằm trong **file**; database chỉ lưu **dữ liệu người học**. Mọi bảng đều có `courseId` (`"vstep-b2"` | `"hsk4"`) để tách 2 khóa.
+> **Thay đổi ở GĐ 2:** bỏ Prisma + bảng quan hệ, chuyển sang **"lưu trên máy trước, đồng bộ sau"** (local-first).
+> Lý do: chỉ 1 người dùng, cần học được khi mất mạng (F11, F20), và trình duyệt đồng bộ thẳng với Supabase
+> (không cần máy chủ riêng) → ít code, ít lỗi, không tốn phí.
 
-```prisma
-model CourseSettings {
-  id            String   @id @default(cuid())
-  courseId      String   @unique
-  examDate      DateTime?
-  targetScore   Float?
-  minutesPerDay Int      @default(45)
-  newCardsPerDay Int     @default(20)
-  placementDone Boolean  @default(false)
-}
+- **Nội dung** (bài học, câu hỏi, đề) nằm trong **file** `content/`; dữ liệu **người học** nằm trong trình duyệt (localStorage),
+  mỗi khóa một kho riêng (`wsl:v2:vstep-b2`, `wsl:v2:hsk4`) → 2 khóa tách biệt.
+- Mỗi kho gồm các nhóm bản ghi, mỗi bản ghi có `updatedAt` (định nghĩa trong `src/lib/store/types.ts`):
 
-model LessonProgress {
-  id         String   @id @default(cuid())
-  courseId   String
-  lessonId   String           // "u01-relationships"
-  step       String           // theory | quiz | exercise | apply | summary | done
-  bestScore  Float?
-  updatedAt  DateTime @updatedAt
-  @@unique([courseId, lessonId])
-}
+| Nhóm (collection) | Khóa bản ghi | Nội dung | Dùng cho |
+|---|---|---|---|
+| `lessons` | id bài | bước đã xong, điểm cao nhất/gần nhất, số lần làm, bài viết nháp, checklist | Lộ trình, khóa bài, tổng kết |
+| `mistakes` | id câu (hoặc câu con) | số lần sai, số lần đúng liên tiếp, đã khắc phục, tag lý thuyết, kỹ năng | Sổ lỗi sai (F12) |
+| `cards` | `v:<từ>` / `m:<câu>` | trạng thái FSRS (hạn ôn, độ ổn định, độ khó…) | Flashcard (F11), Từ vựng (F18) |
+| `theoryStats` | id lý thuyết | số câu đúng / sai / lỗi AI phát hiện | Mức thành thạo, Sổ tay ngữ pháp (F21) |
+| `skillStats` | kỹ năng | số câu đúng / sai | Dashboard (F02) |
+| `studyLog` | ngày `YYYY-MM-DD` | số giây học, số câu, số thẻ ôn, số thẻ mới | Streak, phút/ngày, giới hạn thẻ mới |
+| `settings` | `main` | ngày thi, thẻ mới/ngày, phút/ngày | Cài đặt, đếm ngược |
 
-model Attempt {                    // 1 lần làm: bài tập, luyện dạng, đề tổng hợp, thi thử
-  id          String   @id @default(cuid())
-  courseId    String
-  kind        String           // exercise | practice | full_test | mock | placement
-  refId       String           // id bài/đề
-  status      String           // in_progress | submitted | graded
-  state       Json?            // trạng thái exam runner (phần hiện tại, thời gian còn lại…)
-  startedAt   DateTime @default(now())
-  submittedAt DateTime?
-  scores      Json?            // điểm từng phần + quy đổi
-  answers     Answer[]
-}
+**Đồng bộ (Supabase, khi đã đăng nhập):** 1 bảng `sync_records(user_id, course_id, collection, record_id, data jsonb, server_updated_at)`
+có bảo mật theo dòng (RLS: mỗi tài khoản chỉ thấy dữ liệu của mình) — xem `supabase/schema.sql`.
+Thuật toán (`src/lib/sync/engine.ts`): tải về bản ghi mới từ máy chủ → áp dụng nếu mới hơn bản trên máy →
+đẩy lên các bản ghi đã sửa trên máy. Hai thiết bị cùng sửa 1 bản ghi → **bản sửa sau cùng thắng**.
+Tự đồng bộ khi đăng nhập, sau mỗi thay đổi (gom 5 giây), mỗi 2 phút, khi có mạng lại và khi rời trang.
 
-model Answer {
-  id          String  @id @default(cuid())
-  attemptId   String
-  attempt     Attempt @relation(fields: [attemptId], references: [id])
-  questionId  String
-  response    Json
-  isCorrect   Boolean?
-  score       Float?
-  durationMs  Int?
-  feedback    Json?            // kết quả AI: rubric, lỗi, bản sửa
-  recordingId String?
-}
-
-model Recording {
-  id            String   @id @default(cuid())
-  courseId      String
-  storagePath   String
-  transcript    String?
-  pronunciation Json?          // điểm phát âm/thanh điệu từng từ
-  createdAt     DateTime @default(now())
-}
-
-model Mistake {
-  id          String   @id @default(cuid())
-  courseId    String
-  questionId  String
-  theoryTags  String[]
-  wrongCount  Int      @default(1)
-  correctStreak Int    @default(0)
-  resolved    Boolean  @default(false)
-  lastWrongAt DateTime @default(now())
-  @@unique([courseId, questionId])
-}
-
-model ReviewCard {
-  id         String   @id @default(cuid())
-  courseId   String
-  kind       String          // vocab | sentence | hanzi | mistake
-  refId      String          // id từ / câu / lỗi
-  fsrs       Json            // due, stability, difficulty, reps, lapses, state
-  due        DateTime
-  @@index([courseId, due])
-}
-
-model TheoryMastery {             // mức thành thạo từng điểm lý thuyết/ngữ pháp (F21, mục 7.3e)
-  id          String   @id @default(cuid())
-  courseId    String
-  theoryId    String           // "EN-GR-COND-MIXED"
-  correct     Int      @default(0)
-  wrong       Int      @default(0)
-  aiErrors    Int      @default(0)  // lỗi AI phát hiện trong bài Viết/Nói
-  mastery     Float    @default(0)  // 0–100
-  updatedAt   DateTime @updatedAt
-  @@unique([courseId, theoryId])
-}
-
-model ContentReport {             // nút "Báo lỗi câu này"
-  id         String   @id @default(cuid())
-  courseId   String
-  questionId String
-  note       String?
-  status     String   @default("open")   // open | fixed | rejected
-  createdAt  DateTime @default(now())
-}
-
-model StudyLog {                  // để tính streak, số phút học
-  id        String   @id @default(cuid())
-  courseId  String
-  date      DateTime @db.Date
-  minutes   Int
-  @@unique([courseId, date])
-}
-```
-
----
+**Sau này (GĐ 3–5):** ghi âm lưu ở Supabase Storage (bucket riêng tư); lịch sử bài thi thử / bài viết AI chấm thêm nhóm
+`attempts` vào cùng cơ chế đồng bộ.
 
 ## 10. Định dạng file nội dung
 

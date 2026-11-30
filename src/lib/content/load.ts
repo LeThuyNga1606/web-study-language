@@ -10,6 +10,7 @@ import {
   type Lesson,
   type LessonRef,
   type TheoryPoint,
+  type VocabItem,
 } from "../../schemas/course";
 import { ExamFormatSchema, type ExamFormat } from "../../schemas/exam";
 import { QuestionSchema, type Question } from "../../schemas/question";
@@ -111,6 +112,53 @@ export async function loadAvailableLessons(slug: CourseSlug): Promise<string[]> 
   const course = await loadCourse(slug);
   const flags = await Promise.all(course.lessons.map((l) => hasLessonContent(slug, l.id)));
   return course.lessons.filter((_, i) => flags[i]).map((l) => l.id);
+}
+
+export type BankQuestion = Question & { lessonId: string; source: "exercise" | "quiz" };
+export type BankVocab = VocabItem & { lessonId: string; lessonTitle: string };
+export type BankTheory = Pick<TheoryPoint, "id" | "lessonId" | "kind" | "group" | "title" | "anchor" | "summary" | "source"> & {
+  lessonTitle: string;
+  questionCount: number;
+};
+
+export type CourseBank = {
+  questions: BankQuestion[];
+  vocab: BankVocab[];
+  theory: BankTheory[];
+  /** id câu con (trong bài đọc) → id câu cha */
+  parentOf: Record<string, string>;
+};
+
+/** Gom nội dung toàn khóa (các bài đã có nội dung) — dùng cho ôn tập, sổ lỗi sai, sổ tay ngữ pháp, từ vựng. */
+export async function loadCourseBank(slug: CourseSlug): Promise<CourseBank> {
+  const course = await loadCourse(slug);
+  const bank: CourseBank = { questions: [], vocab: [], theory: [], parentOf: {} };
+  const ordered = course.lessons.toSorted((a, b) => a.order - b.order);
+  for (const ref of ordered) {
+    const b = await loadLesson(slug, ref.id);
+    if (!b) continue;
+    const qs: BankQuestion[] = [
+      ...b.exercises.map((q) => ({ ...q, lessonId: ref.id, source: "exercise" as const })),
+      ...b.theory.flatMap((t) => t.quiz.map((q) => ({ ...q, lessonId: ref.id, source: "quiz" as const }))),
+    ];
+    bank.questions.push(...qs);
+    for (const q of qs) if ("questions" in q) for (const s of q.questions) bank.parentOf[s.id] = q.id;
+    bank.vocab.push(...b.lesson.vocab.map((v) => ({ ...v, lessonId: ref.id, lessonTitle: ref.title })));
+    for (const t of b.theory)
+      bank.theory.push({
+        id: t.id,
+        lessonId: t.lessonId,
+        kind: t.kind,
+        group: t.group,
+        title: t.title,
+        anchor: t.anchor,
+        summary: t.summary,
+        source: t.source,
+        lessonTitle: ref.title,
+        questionCount: qs.filter((q) => questionTags(q).includes(t.id)).length,
+      });
+  }
+  return bank;
 }
 
 /** Lấy mọi tag lý thuyết và id của một câu (kể cả câu con trong bài đọc/bài nghe). */

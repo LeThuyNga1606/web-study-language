@@ -133,6 +133,17 @@ export function isAnswered(q: GradableQuestion, response: Response | undefined):
   }
 }
 
+/** Tách kết quả theo phần nhỏ nhất (câu đơn / câu con) để ghi sổ lỗi sai & thống kê. */
+export function partResults(
+  q: GradableQuestion,
+  response: Response | undefined,
+): { questionId: string; tags: string[]; skill: string; correct: boolean }[] {
+  const r = grade(q, response);
+  if (q.type === "reading_passage")
+    return q.questions.map((s) => ({ questionId: s.id, tags: s.theoryTags, skill: q.skill, correct: !!r.parts?.[s.id] }));
+  return [{ questionId: q.id, tags: q.theoryTags, skill: q.skill, correct: r.correct }];
+}
+
 /** Điểm phần trăm, làm tròn. */
 export function percent(score: number, max: number): number {
   return max === 0 ? 0 : Math.round((score / max) * 100);

@@ -3,7 +3,8 @@
 import { useState, type ReactNode } from "react";
 import Link from "next/link";
 import { BookOpen, Check, RotateCcw, Shuffle, X } from "lucide-react";
-import { grade, isAnswered, type GradableQuestion, type GradeResult, type Response } from "@/lib/grading/objective";
+import { grade, isAnswered, partResults, type GradableQuestion, type GradeResult, type Response } from "@/lib/grading/objective";
+import { recordAnswers } from "@/lib/store/actions";
 import { useLesson, VocabText } from "../lesson-context";
 import { RichText } from "../rich-text";
 
@@ -622,6 +623,7 @@ export function QuestionCard({
 /* ------------------------------------------------------------------ */
 
 export function QuickCheck({ q, index, onResult }: { q: GradableQuestion; index?: number; onResult?: (r: GradeResult) => void }) {
+  const { courseId, lessonId } = useLesson();
   const [value, setValue] = useState<Response | undefined>(undefined);
   const [revealed, setRevealed] = useState(false);
   return (
@@ -635,6 +637,8 @@ export function QuickCheck({ q, index, onResult }: { q: GradableQuestion; index?
         compact
         onCheck={() => {
           setRevealed(true);
+          // Ghi vào sổ lỗi sai + mức thành thạo lý thuyết (F12, F21)
+          recordAnswers(courseId, partResults(q, value), lessonId || undefined);
           onResult?.(grade(q, value));
         }}
       />

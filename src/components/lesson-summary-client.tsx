@@ -3,16 +3,20 @@
 import Link from "next/link";
 import { BookOpen, Printer } from "lucide-react";
 import { PASS_PERCENT } from "@/lib/grading/objective";
-import { isLessonDone, useLessonProgress } from "@/lib/progress/local";
+import { isLessonDone, useLessonProgress } from "@/lib/store/actions";
+import { useCourseData } from "@/lib/store/store";
 import { useLesson } from "./lesson-context";
 
 /** Phần cá nhân của trang tổng kết: điểm + lỗi bạn mắc trong bài (F10). */
 export function PersonalSummary({ questionText }: { questionText: Record<string, string> }) {
   const { course, courseId, lessonId, theory, lang } = useLesson();
   const p = useLessonProgress(courseId, lessonId);
-  if (!p) return <div className="h-24 animate-pulse rounded-2xl bg-card" />;
+  const data = useCourseData(courseId);
+  if (!p || !data) return <div className="h-24 animate-pulse rounded-2xl bg-card" />;
 
-  const mistakes = Object.values(p.mistakes).sort((a, b) => b.count - a.count);
+  const mistakes = Object.values(data.mistakes)
+    .filter((m) => m.lessonId === lessonId)
+    .sort((a, b) => b.count - a.count);
   const byTag = new Map<string, number>();
   for (const m of mistakes) for (const t of m.tags) byTag.set(t, (byTag.get(t) ?? 0) + m.count);
   const weak = [...byTag.entries()].sort((a, b) => b[1] - a[1]);
@@ -66,11 +70,13 @@ export function PersonalSummary({ questionText }: { questionText: Record<string,
                 <span lang={lang} className={lang === "zh" ? "zh" : ""}>
                   {questionText[m.questionId] ?? m.questionId}
                 </span>
-                <span className="ml-2 text-muted">· sai {m.count} lần</span>
+                <span className="ml-2 text-muted">
+                  · sai {m.count} lần{m.resolved ? " · đã khắc phục ✓" : ""}
+                </span>
               </li>
             ))}
           </ul>
-          <p className="mt-2 text-xs text-muted">Sổ lỗi sai đầy đủ của cả khóa & luyện lại điểm yếu: GĐ 2 (F12).</p>
+          <p className="mt-2 text-xs text-muted">Xem toàn bộ & luyện lại điểm yếu trong mục Sổ lỗi sai.</p>
         </div>
       )}
     </section>

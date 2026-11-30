@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { COURSE_SLUGS, isCourseSlug } from "@/lib/courses";
+import { COURSE_SLUGS, COURSES, isCourseSlug } from "@/lib/courses";
 import { getCourse } from "@/lib/content";
 import { CourseBottomNav, CourseSidebar } from "@/components/course-nav";
+import { StudyTimer } from "@/components/app-runtime";
 
 export function generateStaticParams() {
   return COURSE_SLUGS.map((course) => ({ course }));
@@ -27,6 +28,7 @@ export default async function CourseLayout({ children, params }: LayoutProps<"/[
         <main className="mx-auto w-full max-w-4xl flex-1 px-4 pt-6 pb-24 md:px-8 md:pb-10">{children}</main>
       </div>
       <CourseBottomNav course={course} />
+      <StudyTimer courseId={COURSES[course].id} />
     </div>
   );
 }
