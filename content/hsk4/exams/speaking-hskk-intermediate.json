@@ -1,0 +1,38 @@
+{
+  "id": "speaking-hskk-intermediate",
+  "courseId": "hsk4",
+  "name": "Thi nói — HSKK Trung cấp (tạm dùng)",
+  "kind": "speaking",
+  "source": "Cấu trúc HSKK Trung cấp hiện hành — tạm dùng đến khi 汉考国际 công bố đề mẫu thi nói HSK 3.0 cấp 4",
+  "verified": false,
+  "totalMinutes": 31,
+  "expectedQuestionCount": 14,
+  "notes": [
+    "10 phút chuẩn bị (xem đề phần 2, 3) trước khi ghi âm.",
+    "Khi có đề mẫu thi nói HSK 3.0 cấp 4: thêm file speaking-v3.json và đổi trong course.json."
+  ],
+  "prepMinutes": 10,
+  "sections": [
+    {
+      "id": "speaking",
+      "name": "口语",
+      "nameVi": "Nói (ghi âm)",
+      "minutes": 21,
+      "lockOnFinish": true,
+      "allowBack": false,
+      "parts": [
+        { "id": "S1", "name": "听后重复", "type": "repeat_after", "questions": 10, "desc": "Nghe câu và nhắc lại" },
+        { "id": "S2", "name": "看图说话", "type": "picture_talk", "questions": 2, "speakSeconds": 120, "desc": "Nhìn tranh nói, mỗi tranh 2 phút" },
+        { "id": "S3", "name": "回答问题", "type": "open_speaking", "questions": 2, "speakSeconds": 120, "desc": "Trả lời câu hỏi (đọc trên đề), mỗi câu 2 phút" }
+      ]
+    }
+  ],
+  "scoring": {
+    "method": "speaking_total",
+    "scale": 100,
+    "total": 100,
+    "pass": 60,
+    "passVerified": false,
+    "bands": []
+  }
+}

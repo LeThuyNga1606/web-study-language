@@ -1,0 +1,63 @@
+{
+  "id": "hsk4-v3",
+  "courseId": "hsk4",
+  "name": "HSK 3.0 cấp 4 (新版HSK四级)",
+  "kind": "written",
+  "source": "汉考国际 — 新版HSK（1-6级）考试结构与样题示例, phát hành 12/2025, áp dụng 07/2026",
+  "verified": true,
+  "totalMinutes": 85,
+  "expectedQuestionCount": 70,
+  "notes": [
+    "Tổng thời gian ~85 phút đã gồm thời gian điền thông tin cá nhân và phiếu trả lời.",
+    "Số lần phát audio chưa có trong tài liệu cấu trúc — tạm để 1 lần, xác nhận lại khi có đề mẫu kèm audio chính thức.",
+    "Điểm đỗ chưa được công bố chính thức (một số nguồn nói 180/300)."
+  ],
+  "sections": [
+    {
+      "id": "listening",
+      "name": "听力",
+      "nameVi": "Nghe",
+      "minutes": 20,
+      "lockOnFinish": true,
+      "allowBack": false,
+      "parts": [
+        { "id": "L1", "name": "第一部分", "type": "listening_group", "questions": 14, "audioPlays": 1, "desc": "Hội thoại ngắn + câu hỏi, chọn A–D" },
+        { "id": "L2", "name": "第二部分", "type": "listening_group", "questions": 18, "audioPlays": 1, "desc": "Đoạn độc thoại / đoạn văn, mỗi đoạn 1–2 câu hỏi" }
+      ]
+    },
+    {
+      "id": "reading",
+      "name": "阅读",
+      "nameVi": "Đọc",
+      "minutes": 30,
+      "lockOnFinish": true,
+      "allowBack": true,
+      "parts": [
+        { "id": "R1", "name": "第一部分", "type": "word_bank_fill", "questions": 10, "desc": "Chọn từ trong ngân hàng từ điền vào chỗ trống (câu đơn / hội thoại)" },
+        { "id": "R2", "name": "第二部分", "type": "reading_passage", "questions": 15, "desc": "Đọc đoạn ngắn, trả lời câu hỏi" },
+        { "id": "R3", "name": "第三部分", "type": "passage_sentence_fill", "questions": 7, "desc": "Chọn câu điền vào chỗ trống trong bài văn" }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "写作",
+      "nameVi": "Viết",
+      "minutes": 25,
+      "lockOnFinish": true,
+      "allowBack": true,
+      "parts": [
+        { "id": "W1", "name": "第一部分", "type": "sentence_with_word", "questions": 5, "desc": "Cho 1 từ (có thể kèm tranh) → viết 1 câu hoàn chỉnh" },
+        { "id": "W2", "name": "第二部分", "type": "short_writing", "questions": 1, "minChars": 80, "desc": "Viết đoạn văn ≥80 chữ theo đề" }
+      ]
+    }
+  ],
+  "scoring": {
+    "method": "sum",
+    "scale": 300,
+    "total": 300,
+    "pass": 180,
+    "passVerified": false,
+    "bands": [],
+    "note": "Cách tính điểm từng phần chưa công bố — báo cáo hiển thị 'ước tính'."
+  }
+}

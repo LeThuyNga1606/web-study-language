@@ -1,0 +1,82 @@
+{
+  "id": "vstep",
+  "courseId": "vstep-b2",
+  "name": "VSTEP bậc 3–5 (mục tiêu B2)",
+  "kind": "full",
+  "source": "Định dạng đề thi đánh giá năng lực sử dụng tiếng Anh bậc 3–5 (QĐ 729/QĐ-BGDĐT, 2015) — cần đối chiếu lại bản gốc khi soạn nội dung",
+  "verified": false,
+  "totalMinutes": 172,
+  "expectedQuestionCount": 80,
+  "notes": [
+    "Nghe → Đọc → Viết làm liền nhau; Nói thường thi riêng.",
+    "Audio phần Nghe chỉ phát 1 lần, có thời gian đọc câu hỏi trước.",
+    "Số câu tính cả 2 bài Viết và 3 phần Nói (mỗi phần = 1 nhiệm vụ)."
+  ],
+  "sections": [
+    {
+      "id": "listening",
+      "name": "Listening",
+      "nameVi": "Nghe",
+      "minutes": 40,
+      "lockOnFinish": true,
+      "allowBack": false,
+      "parts": [
+        { "id": "L1", "name": "Part 1", "type": "listening_group", "questions": 8, "audioPlays": 1, "desc": "8 thông báo / hướng dẫn ngắn, mỗi đoạn 1 câu hỏi" },
+        { "id": "L2", "name": "Part 2", "type": "listening_group", "questions": 12, "audioPlays": 1, "desc": "3 đoạn hội thoại, mỗi đoạn 4 câu hỏi" },
+        { "id": "L3", "name": "Part 3", "type": "listening_group", "questions": 15, "audioPlays": 1, "desc": "3 bài giảng / bài nói chuyện, mỗi bài 5 câu hỏi" }
+      ]
+    },
+    {
+      "id": "reading",
+      "name": "Reading",
+      "nameVi": "Đọc",
+      "minutes": 60,
+      "lockOnFinish": true,
+      "allowBack": true,
+      "parts": [
+        { "id": "R1", "name": "Passage 1", "type": "reading_passage", "questions": 10, "desc": "Bài đọc 1 (dễ nhất)" },
+        { "id": "R2", "name": "Passage 2", "type": "reading_passage", "questions": 10, "desc": "Bài đọc 2" },
+        { "id": "R3", "name": "Passage 3", "type": "reading_passage", "questions": 10, "desc": "Bài đọc 3" },
+        { "id": "R4", "name": "Passage 4", "type": "reading_passage", "questions": 10, "desc": "Bài đọc 4 (khó nhất)" }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Writing",
+      "nameVi": "Viết",
+      "minutes": 60,
+      "lockOnFinish": true,
+      "allowBack": true,
+      "parts": [
+        { "id": "W1", "name": "Task 1", "type": "letter", "questions": 1, "minWords": 120, "minutes": 20, "weight": 1, "desc": "Viết thư / email ≥120 từ" },
+        { "id": "W2", "name": "Task 2", "type": "essay", "questions": 1, "minWords": 250, "minutes": 40, "weight": 2, "desc": "Viết bài luận ≥250 từ (trọng số gấp đôi)" }
+      ]
+    },
+    {
+      "id": "speaking",
+      "name": "Speaking",
+      "nameVi": "Nói",
+      "minutes": 12,
+      "lockOnFinish": true,
+      "allowBack": false,
+      "parts": [
+        { "id": "S1", "name": "Part 1 – Social interaction", "type": "open_speaking", "questions": 1, "speakSeconds": 180, "desc": "Tương tác xã hội: 2 chủ đề, mỗi chủ đề 3 câu hỏi" },
+        { "id": "S2", "name": "Part 2 – Solution discussion", "type": "open_speaking", "questions": 1, "prepSeconds": 60, "speakSeconds": 240, "desc": "Thảo luận giải pháp: chọn 1 trong 3 phương án và giải thích" },
+        { "id": "S3", "name": "Part 3 – Topic development", "type": "open_speaking", "questions": 1, "prepSeconds": 60, "speakSeconds": 300, "desc": "Phát triển chủ đề theo sơ đồ ý + trả lời câu hỏi mở rộng" }
+      ]
+    }
+  ],
+  "scoring": {
+    "method": "vstep_average",
+    "scale": 10,
+    "passVerified": false,
+    "rounding": 0.5,
+    "bands": [
+      { "label": "Chưa đạt bậc 3", "min": 0, "max": 3.5 },
+      { "label": "B1 (bậc 3)", "min": 4.0, "max": 5.5 },
+      { "label": "B2 (bậc 4)", "min": 6.0, "max": 8.0 },
+      { "label": "C1 (bậc 5)", "min": 8.5, "max": 10 }
+    ],
+    "note": "Nghe/Đọc quy đổi tuyến tính (số câu đúng / tổng × 10, làm tròn 0.5) — ước tính vì bảng quy đổi chính thức không công bố."
+  }
+}

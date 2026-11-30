@@ -1,0 +1,47 @@
+/**
+ * Menu của MỖI khóa (plan.md mục 3.1). Dùng chung cấu trúc, nội dung tách theo khóa.
+ * `phase` = giai đoạn sẽ làm chức năng này (plan.md mục 13) — hiển thị ở trang "Sắp có".
+ */
+export type NavKey =
+  | "dashboard"
+  | "learn"
+  | "review"
+  | "practice"
+  | "speaking"
+  | "mock"
+  | "grammar"
+  | "vocab"
+  | "mistakes"
+  | "settings";
+
+export type NavItem = {
+  key: NavKey;
+  segment: string; // "" = trang tổng quan
+  label: string;
+  features: string;
+  phase: string;
+  description: string;
+  primary?: boolean; // hiện ở thanh điều hướng dưới (điện thoại)
+};
+
+export const NAV_ITEMS: NavItem[] = [
+  { key: "dashboard", segment: "", label: "Tổng quan", features: "F02", phase: "GĐ 2", description: "Đếm ngược ngày thi, việc hôm nay, biểu đồ 4 kỹ năng, điểm yếu.", primary: true },
+  { key: "learn", segment: "learn", label: "Học", features: "F04–F10", phase: "GĐ 1", description: "Lý thuyết, kiểm tra nhanh, bài tập có giải thích, áp dụng thực tế, tổng kết.", primary: true },
+  { key: "review", segment: "review", label: "Ôn tập", features: "F11", phase: "GĐ 2", description: "Flashcard lặp lại ngắt quãng (FSRS): từ vựng, mẫu câu, chữ Hán, lỗi sai.", primary: true },
+  { key: "practice", segment: "practice", label: "Luyện thi", features: "F13, F15", phase: "GĐ 3", description: "Luyện từng phần của đề (chế độ Học / Thi) và đề tổng hợp.", primary: true },
+  { key: "speaking", segment: "speaking", label: "Luyện nói", features: "F14", phase: "GĐ 4", description: "Shadowing, chấm phát âm/thanh điệu, luyện theo format thi, hội thoại với AI giám khảo." },
+  { key: "mock", segment: "mock", label: "Thi thử", features: "F16", phase: "GĐ 5", description: "Mô phỏng phòng thi trên máy: đồng hồ, khóa phần, audio phát 1 lần, báo cáo quy đổi điểm." },
+  { key: "grammar", segment: "grammar", label: "Sổ tay ngữ pháp", features: "F21", phase: "GĐ 2", description: "Tra cứu mọi điểm ngữ pháp theo nhóm, mức thành thạo, luyện riêng từng điểm." },
+  { key: "vocab", segment: "vocab", label: "Từ vựng", features: "F18", phase: "GĐ 2", description: "Danh sách từ của khóa, trạng thái đã học, thêm vào flashcard 1 chạm." },
+  { key: "mistakes", segment: "mistakes", label: "Sổ lỗi sai", features: "F12", phase: "GĐ 2", description: "Mọi câu đã sai, lọc theo kỹ năng / điểm lý thuyết, luyện lại điểm yếu." },
+  { key: "settings", segment: "settings", label: "Cài đặt", features: "F17, F19", phase: "GĐ 6", description: "Ngày thi, mục tiêu điểm, số phút/ngày, kế hoạch học, sao lưu dữ liệu." },
+];
+
+/** Các mục chưa có trang riêng → dùng trang "Sắp có" chung ([course]/[section]). */
+export const PLACEHOLDER_SEGMENTS = NAV_ITEMS.filter(
+  (i) => i.segment !== "" && !["learn", "mock"].includes(i.segment),
+).map((i) => i.segment);
+
+export function navHref(course: string, segment: string) {
+  return segment ? `/${course}/${segment}` : `/${course}`;
+}

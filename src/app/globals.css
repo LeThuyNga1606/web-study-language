@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/*
+ * Màu giao diện (plan.md mục 8.4):
+ * - Màu nền/chữ chung + chế độ tối theo hệ thống.
+ * - Màu nhấn theo khóa: [data-course="vstep"] xanh dương, [data-course="hsk4"] đỏ.
+ */
+:root {
+  --background: #f7f7f8;
+  --foreground: #18181b;
+  --card: #ffffff;
+  --muted: #71717a;
+  --border: #e4e4e7;
+  --accent: #4f46e5;
+  --accent-soft: #eef2ff;
+  --accent-foreground: #ffffff;
+  --warn: #b45309;
+  --warn-soft: #fef3c7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0b0b0d;
+    --foreground: #ececee;
+    --card: #17171a;
+    --muted: #a1a1aa;
+    --border: #2a2a2e;
+    --accent: #818cf8;
+    --accent-soft: #1e1b4b;
+    --accent-foreground: #0b0b0d;
+    --warn: #fbbf24;
+    --warn-soft: #3a2a06;
+  }
+}
+
+[data-course="vstep"] {
+  --accent: #2563eb;
+  --accent-soft: #eff6ff;
+}
+[data-course="hsk4"] {
+  --accent: #dc2626;
+  --accent-soft: #fef2f2;
+}
+@media (prefers-color-scheme: dark) {
+  [data-course="vstep"] {
+    --accent: #60a5fa;
+    --accent-soft: #172554;
+  }
+  [data-course="hsk4"] {
+    --accent: #f87171;
+    --accent-soft: #450a0a;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --font-sans: var(--font-vi), system-ui, sans-serif;
+  --font-zh: var(--font-noto-sc), "Microsoft YaHei", "PingFang SC", sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Chữ Hán: phông riêng, lớn hơn ~1.25 lần (plan.md 8.4) */
+.zh {
+  font-family: var(--font-zh);
+  font-size: 1.25em;
+  line-height: 1.5;
+}
