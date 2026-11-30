@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
-import { isCourseSlug } from "@/lib/courses";
-import { getCourse } from "@/lib/content";
+import { COURSES, isCourseSlug } from "@/lib/courses";
+import { getAvailableLessons, getCourse } from "@/lib/content";
 import { Badge, PageHeader } from "@/components/ui";
+import { LessonStatus } from "@/components/lesson-status";
 import type { LessonRef } from "@/schemas/course";
 
 export const metadata: Metadata = { title: "Học" };
@@ -16,26 +18,37 @@ const KIND_LABEL: Record<LessonRef["kind"], string> = {
 export default async function LearnPage({ params }: PageProps<"/[course]/learn">) {
   const { course } = await params;
   if (!isCourseSlug(course)) notFound();
-  const info = await getCourse(course);
+  const [info, available] = await Promise.all([getCourse(course), getAvailableLessons(course)]);
   const sorted = info.lessons.toSorted((a, b) => a.order - b.order);
   const units = sorted.filter((l) => l.kind === "unit");
-  const lessons = sorted.map((l) => ({ ...l, unitNo: units.indexOf(l) + 1 }));
+  const availableOrdered = sorted.filter((l) => available.includes(l.id)).map((l) => l.id);
+  const lessons = sorted.map((l) => ({
+    ...l,
+    unitNo: units.indexOf(l) + 1,
+    hasContent: available.includes(l.id),
+    previousIds: availableOrdered.slice(0, availableOrdered.indexOf(l.id)),
+  }));
 
   return (
     <>
       <PageHeader
         title="Lộ trình học"
-        subtitle="Mỗi bài: lý thuyết → kiểm tra nhanh → bài tập có giải thích → áp dụng thực tế → tổng kết. Đạt ≥70% để mở bài tiếp theo."
+        subtitle="Mỗi bài 4 bước: Lý thuyết (+ kiểm tra nhanh) → Bài tập có giải thích → Áp dụng thực tế → Tổng kết. Đạt ≥70% bài tập để mở bài tiếp theo."
       />
       <ol className="flex flex-col gap-3">
         {lessons.map((l) => {
-          return (
-            <li key={l.id} className="rounded-2xl border border-border bg-card p-4">
+          const inner = (
+            <>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="text-xs font-semibold uppercase tracking-wide text-accent">
                   {l.kind === "unit" ? `Bài ${l.unitNo}` : KIND_LABEL[l.kind]}
                 </span>
-                <Badge tone="muted">{l.status === "ready" ? "Sẵn sàng" : l.status === "draft" ? "Bản nháp" : "Sắp có"}</Badge>
+                {l.hasContent ? (
+                  <LessonStatus courseId={COURSES[course].id} lessonId={l.id} previousIds={l.previousIds} />
+                ) : (
+                  <Badge tone="muted">Sắp có</Badge>
+                )}
+                {l.status === "draft" && <Badge tone="warn">Bản nháp · chờ bạn duyệt</Badge>}
               </div>
               <h2 className="mt-1 font-semibold">
                 {l.title}
@@ -56,6 +69,20 @@ export default async function LearnPage({ params }: PageProps<"/[course]/learn">
                   <span className="text-muted">Viết: </span>
                   {l.writing}
                 </p>
+              )}
+            </>
+          );
+          return (
+            <li key={l.id}>
+              {l.hasContent ? (
+                <Link
+                  href={`/${course}/learn/${l.id}`}
+                  className="block rounded-2xl border-2 border-accent/30 bg-card p-4 shadow-sm transition hover:border-accent hover:shadow"
+                >
+                  {inner}
+                </Link>
+              ) : (
+                <div className="rounded-2xl border border-border bg-card/70 p-4 opacity-80">{inner}</div>
               )}
             </li>
           );

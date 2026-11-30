@@ -44,7 +44,7 @@ function useIsActive(course: string) {
 export function CourseSidebar({ course, courseName }: { course: string; courseName: string }) {
   const isActive = useIsActive(course);
   return (
-    <aside className="sticky top-0 hidden h-dvh w-60 shrink-0 flex-col border-r border-border bg-card px-3 py-4 md:flex">
+    <aside className="sticky top-0 hidden h-dvh w-60 shrink-0 flex-col border-r border-border bg-card px-3 py-4 md:flex print:hidden">
       <Link href="/" className="mb-1 flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-muted hover:bg-accent-soft">
         <House size={16} /> Đổi khóa học
       </Link>
@@ -77,7 +77,7 @@ export function CourseBottomNav({ course }: { course: string }) {
   const primary = NAV_ITEMS.filter((i) => i.primary);
   const moreActive = !primary.some((i) => isActive(i.segment));
   return (
-    <nav className="fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-t border-border bg-card pb-[env(safe-area-inset-bottom)] md:hidden">
+    <nav className="fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-t border-border bg-card pb-[env(safe-area-inset-bottom)] md:hidden print:hidden">
       {primary.map((item) => {
         const Icon = ICONS[item.key];
         const active = isActive(item.segment);

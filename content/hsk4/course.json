@@ -9,7 +9,7 @@
   "exams": ["hsk4-v3", "speaking-hskk-intermediate"],
   "lessons": [
     { "id": "l00-review-hsk1-3", "order": 0, "kind": "foundation", "title": "Ôn nhanh & lấp lỗ hổng HSK 1–3", "titleNative": "复习一至三级", "grammarFocus": ["了 / 过 / 着", "Bổ ngữ cơ bản", "比", "的 / 地 / 得", "Trật tự trạng ngữ"] },
-    { "id": "l01-family", "order": 1, "kind": "unit", "title": "Gia đình & bạn bè", "titleNative": "家庭与朋友", "grammarFocus": ["不但…而且…", "既…又…"] },
+    { "id": "l01-family", "status": "draft", "order": 1, "kind": "unit", "title": "Gia đình & bạn bè", "titleNative": "家庭与朋友", "grammarFocus": ["不但…而且…", "既…又…"] },
     { "id": "l02-school", "order": 2, "kind": "unit", "title": "Trường học & thi cử", "titleNative": "学校与考试", "grammarFocus": ["把字句 (nâng cao)"] },
     { "id": "l03-work", "order": 3, "kind": "unit", "title": "Công việc & phỏng vấn", "titleNative": "工作与面试", "grammarFocus": ["被字句", "让 / 叫 bị động"] },
     { "id": "l04-shopping", "order": 4, "kind": "unit", "title": "Mua sắm & giá cả", "titleNative": "购物与价格", "grammarFocus": ["Bổ ngữ kết quả", "Bổ ngữ khả năng"] },

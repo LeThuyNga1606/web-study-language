@@ -88,6 +88,9 @@ const MultiChoiceSchema = Base.extend({
   options: Options,
   answers: z.array(z.int().min(0)).min(1),
   ...Graded,
+}).refine((q) => q.answers.every((a) => a < q.options.length), {
+  message: "answers có chỉ số vượt quá số phương án",
+  path: ["answers"],
 });
 
 const TrueFalseSchema = Base.extend({
@@ -107,18 +110,26 @@ const FillBlankSchema = Base.extend({
 const WordBankFillSchema = Base.extend({
   type: z.literal("word_bank_fill"),
   bank: z.array(z.string().min(1)).min(2),
-  prompt: z.string().min(1),
+  prompt: z.string().includes("___", { message: "prompt phải có chỗ trống ___" }),
   answer: z.int().min(0),
   ...Graded,
-});
+}).refine((q) => q.answer < q.bank.length, { message: "answer vượt quá ngân hàng từ", path: ["answer"] });
 
 const PassageSentenceFillSchema = Base.extend({
   type: z.literal("passage_sentence_fill"),
-  passage: z.string().min(1), // chỗ trống đánh dấu (1), (2)…
+  passage: z.string().min(1), // chỗ trống đánh dấu [1], [2]… theo thứ tự
   options: z.array(z.string().min(1)).min(2),
-  answers: z.array(z.int().min(0)).min(1),
+  answers: z.array(z.int().min(0)).min(1), // answers[i] = phương án đúng cho chỗ trống [i+1]
   ...Graded,
-});
+})
+  .refine((q) => q.answers.every((a) => a < q.options.length), {
+    message: "answers có chỉ số vượt quá số phương án",
+    path: ["answers"],
+  })
+  .refine((q) => q.answers.every((_, i) => q.passage.includes(`[${i + 1}]`)), {
+    message: "passage phải có đủ các chỗ trống [1], [2]… tương ứng answers",
+    path: ["passage"],
+  });
 
 const ReadingPassageSchema = Base.extend({
   type: z.literal("reading_passage"),
@@ -148,7 +159,10 @@ const ReorderSchema = Base.extend({
   tokens: z.array(z.string().min(1)).min(2),
   accepted: z.array(z.array(z.string().min(1))).min(1), // các thứ tự đúng
   ...Graded,
-});
+}).refine(
+  (q) => q.accepted.every((a) => a.length === q.tokens.length && [...a].sort().join("\u0000") === [...q.tokens].sort().join("\u0000")),
+  { message: "mỗi thứ tự trong accepted phải dùng đúng & đủ các tokens", path: ["accepted"] },
+);
 
 const ModelAnswer = z.object({
   band: z.number().min(0).max(10), // mức điểm ước tính của bài mẫu

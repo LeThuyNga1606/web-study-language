@@ -1,0 +1,384 @@
+{
+  "id": "u02-education",
+  "objectives": [
+    "Phân biệt và dùng đúng hiện tại hoàn thành, hiện tại hoàn thành tiếp diễn, quá khứ hoàn thành khi nói về quá trình học tập của bản thân.",
+    "Chọn đúng cách diễn đạt tương lai (will, be going to, hiện tại tiếp diễn, hiện tại đơn, tương lai tiếp diễn, tương lai hoàn thành) theo ngữ cảnh.",
+    "Dùng chính xác khoảng 30 từ và collocation B1–B2 chủ đề giáo dục (tuition fees, enrol on a course, meet a deadline…).",
+    "Đọc tìm thông tin chi tiết: scan từ khóa, nhận ra paraphrase và tránh bẫy lặp từ trong bài Đọc VSTEP.",
+    "Viết thư trang trọng hỏi thông tin khóa học (VSTEP Writing Task 1) đủ ý, đúng giọng văn, dùng câu hỏi gián tiếp lịch sự."
+  ],
+  "warmUp": "Bạn đã học tiếng Anh được bao lâu rồi, và trong thời gian đó bạn đã thử những cách học nào (học ở trường, học thêm, học online, tự học)? Hãy thử trả lời bằng tiếng Anh bắt đầu với “I have been learning English for…”.",
+  "vocab": [
+    {
+      "id": "u02-v01",
+      "word": "curriculum",
+      "pos": "n",
+      "ipa": "/kəˈrɪkjələm/",
+      "meaning": "chương trình học, chương trình giảng dạy (của một trường/khóa học)",
+      "example": "The school has added coding to its curriculum this year.",
+      "exampleTranslation": "Năm nay trường đã đưa lập trình vào chương trình học.",
+      "collocations": ["the national curriculum", "design / reform a curriculum", "on the curriculum"]
+    },
+    {
+      "id": "u02-v02",
+      "word": "tuition fees",
+      "pos": "n",
+      "ipa": "/tjuˈɪʃn fiːz/",
+      "meaning": "học phí",
+      "example": "Many students work part-time to help pay their tuition fees.",
+      "exampleTranslation": "Nhiều sinh viên làm thêm để trang trải học phí.",
+      "collocations": ["pay tuition fees", "raise / cut tuition fees", "cover tuition fees"]
+    },
+    {
+      "id": "u02-v03",
+      "word": "scholarship",
+      "pos": "n",
+      "ipa": "/ˈskɒləʃɪp/",
+      "meaning": "học bổng",
+      "example": "She was awarded a full scholarship to study in Japan.",
+      "exampleTranslation": "Cô ấy được trao học bổng toàn phần để du học Nhật Bản.",
+      "collocations": ["apply for a scholarship", "win / be awarded a scholarship", "a full / partial scholarship"]
+    },
+    {
+      "id": "u02-v04",
+      "word": "enrol",
+      "pos": "v",
+      "ipa": "/ɪnˈrəʊl/",
+      "meaning": "đăng ký học, ghi danh (vào khóa học/trường)",
+      "example": "I have just enrolled on an evening course in business English.",
+      "exampleTranslation": "Tôi vừa đăng ký một khóa tiếng Anh thương mại buổi tối.",
+      "collocations": ["enrol on / in a course", "enrol at a university", "enrolment (n)"]
+    },
+    {
+      "id": "u02-v05",
+      "word": "assignment",
+      "pos": "n",
+      "ipa": "/əˈsaɪnmənt/",
+      "meaning": "bài tập (được giao, thường là bài lớn/bài tiểu luận)",
+      "example": "We have to hand in a 2,000-word assignment by Friday.",
+      "exampleTranslation": "Chúng tôi phải nộp một bài tập dài 2.000 từ trước thứ Sáu.",
+      "collocations": ["do / complete an assignment", "hand in / submit an assignment", "a written assignment"]
+    },
+    {
+      "id": "u02-v06",
+      "word": "deadline",
+      "pos": "n",
+      "ipa": "/ˈdedlaɪn/",
+      "meaning": "hạn chót",
+      "example": "If you miss the deadline, your work will not be marked.",
+      "exampleTranslation": "Nếu bạn trễ hạn, bài của bạn sẽ không được chấm.",
+      "collocations": ["meet a deadline", "miss a deadline", "extend a deadline", "a tight deadline"]
+    },
+    {
+      "id": "u02-v07",
+      "word": "academic performance",
+      "pos": "n",
+      "ipa": "/ˌækəˈdemɪk pəˈfɔːməns/",
+      "meaning": "kết quả học tập, thành tích học tập",
+      "example": "Lack of sleep can have a negative effect on students' academic performance.",
+      "exampleTranslation": "Thiếu ngủ có thể ảnh hưởng xấu đến kết quả học tập của học sinh.",
+      "collocations": ["improve academic performance", "poor / outstanding academic performance"]
+    },
+    {
+      "id": "u02-v08",
+      "word": "vocational training",
+      "pos": "n",
+      "ipa": "/vəʊˈkeɪʃənl ˈtreɪnɪŋ/",
+      "meaning": "đào tạo nghề",
+      "example": "Vocational training can lead to well-paid jobs without a university degree.",
+      "exampleTranslation": "Đào tạo nghề có thể dẫn tới công việc lương tốt mà không cần bằng đại học.",
+      "collocations": ["vocational school / college", "provide vocational training", "vocational qualifications"]
+    },
+    {
+      "id": "u02-v09",
+      "word": "lifelong learning",
+      "pos": "n",
+      "ipa": "/ˌlaɪflɒŋ ˈlɜːnɪŋ/",
+      "meaning": "học tập suốt đời",
+      "example": "In a fast-changing job market, lifelong learning is no longer optional.",
+      "exampleTranslation": "Trong thị trường lao động thay đổi nhanh, học tập suốt đời không còn là lựa chọn tùy ý nữa.",
+      "collocations": ["promote lifelong learning", "a culture of lifelong learning"]
+    },
+    {
+      "id": "u02-v10",
+      "word": "distance learning",
+      "pos": "n",
+      "ipa": "/ˈdɪstəns ˌlɜːnɪŋ/",
+      "meaning": "đào tạo từ xa",
+      "example": "Distance learning allows people in rural areas to earn a degree without moving to the city.",
+      "exampleTranslation": "Đào tạo từ xa giúp người ở nông thôn lấy bằng mà không phải chuyển lên thành phố.",
+      "collocations": ["a distance learning course / programme", "study by distance learning"]
+    },
+    {
+      "id": "u02-v11",
+      "word": "drop out (of)",
+      "pos": "phr v",
+      "ipa": "/drɒp ˈaʊt/",
+      "meaning": "bỏ học giữa chừng",
+      "example": "He dropped out of university in his second year to start a business.",
+      "exampleTranslation": "Anh ấy bỏ đại học năm thứ hai để khởi nghiệp.",
+      "collocations": ["drop out of school / university", "dropout rate", "a dropout (n)"]
+    },
+    {
+      "id": "u02-v12",
+      "word": "catch up (with)",
+      "pos": "phr v",
+      "ipa": "/kætʃ ˈʌp/",
+      "meaning": "theo kịp, bắt kịp (sau khi bị chậm)",
+      "example": "After two weeks off sick, Mai worked hard to catch up with her classmates.",
+      "exampleTranslation": "Sau hai tuần nghỉ ốm, Mai học chăm để theo kịp các bạn.",
+      "collocations": ["catch up with sb", "catch up on work / reading", "fall behind (trái nghĩa)"]
+    },
+    {
+      "id": "u02-v13",
+      "word": "mark",
+      "pos": "n, v",
+      "ipa": "/mɑːk/",
+      "meaning": "điểm số (BrE; AmE thường dùng grade); chấm điểm",
+      "example": "She got full marks in the listening test.",
+      "exampleTranslation": "Cô ấy đạt điểm tuyệt đối bài thi nghe.",
+      "collocations": ["get a good / high mark", "full marks", "mark an essay", "pass mark"]
+    },
+    {
+      "id": "u02-v14",
+      "word": "compulsory",
+      "pos": "adj",
+      "ipa": "/kəmˈpʌlsəri/",
+      "meaning": "bắt buộc",
+      "example": "English is a compulsory subject in Vietnamese secondary schools.",
+      "exampleTranslation": "Tiếng Anh là môn bắt buộc ở trường trung học Việt Nam.",
+      "collocations": ["compulsory subject / education", "make sth compulsory", "optional / elective (trái nghĩa)"]
+    },
+    {
+      "id": "u02-v15",
+      "word": "extracurricular",
+      "pos": "adj",
+      "ipa": "/ˌekstrəkəˈrɪkjələ(r)/",
+      "meaning": "ngoại khóa",
+      "example": "Extracurricular activities such as debate clubs help students build confidence.",
+      "exampleTranslation": "Các hoạt động ngoại khóa như câu lạc bộ tranh biện giúp học sinh tự tin hơn.",
+      "collocations": ["extracurricular activities", "take part in extracurricular activities"]
+    },
+    {
+      "id": "u02-v16",
+      "word": "revise",
+      "pos": "v",
+      "ipa": "/rɪˈvaɪz/",
+      "meaning": "ôn bài, ôn thi (BrE)",
+      "example": "I have been revising for my finals every evening this month.",
+      "exampleTranslation": "Tháng này tối nào tôi cũng ôn thi cuối kỳ.",
+      "collocations": ["revise for an exam", "revision (n)", "do some revision"]
+    },
+    {
+      "id": "u02-v17",
+      "word": "graduate",
+      "pos": "v",
+      "ipa": "/ˈɡrædʒueɪt/",
+      "meaning": "tốt nghiệp (danh từ “người tốt nghiệp” đọc là /ˈɡrædʒuət/)",
+      "example": "My brother graduated from medical school in 2022.",
+      "exampleTranslation": "Anh trai tôi tốt nghiệp trường y năm 2022.",
+      "collocations": ["graduate from a university", "graduate in economics", "a university graduate (n)"]
+    },
+    {
+      "id": "u02-v18",
+      "word": "degree",
+      "pos": "n",
+      "ipa": "/dɪˈɡriː/",
+      "meaning": "bằng (đại học, thạc sĩ…)",
+      "example": "She is doing a master's degree in education.",
+      "exampleTranslation": "Cô ấy đang học thạc sĩ ngành giáo dục.",
+      "collocations": ["do / take / earn a degree", "a bachelor's / master's degree", "a degree in law"]
+    },
+    {
+      "id": "u02-v19",
+      "word": "qualification",
+      "pos": "n",
+      "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+      "meaning": "bằng cấp, chứng chỉ (chứng nhận năng lực)",
+      "example": "A B2 English qualification is required for this job.",
+      "exampleTranslation": "Công việc này yêu cầu chứng chỉ tiếng Anh B2.",
+      "collocations": ["gain / obtain a qualification", "academic / professional qualifications"]
+    },
+    {
+      "id": "u02-v20",
+      "word": "undergraduate",
+      "pos": "n, adj",
+      "ipa": "/ˌʌndəˈɡrædʒuət/",
+      "meaning": "sinh viên đại học (chưa tốt nghiệp); thuộc bậc đại học",
+      "example": "Most undergraduates live in shared flats near the campus.",
+      "exampleTranslation": "Phần lớn sinh viên đại học sống trong căn hộ ở ghép gần khuôn viên trường.",
+      "collocations": ["an undergraduate course / degree", "postgraduate (sau đại học)"]
+    },
+    {
+      "id": "u02-v21",
+      "word": "tutor",
+      "pos": "n",
+      "ipa": "/ˈtjuːtə(r)/",
+      "meaning": "gia sư; giảng viên hướng dẫn (nhóm nhỏ ở đại học)",
+      "example": "My tutor gives me detailed feedback on every essay.",
+      "exampleTranslation": "Thầy hướng dẫn nhận xét chi tiết từng bài luận của tôi.",
+      "collocations": ["a private tutor", "personal tutor", "tutorial (n: buổi học nhóm nhỏ)"]
+    },
+    {
+      "id": "u02-v22",
+      "word": "private tuition",
+      "pos": "n",
+      "ipa": "/ˌpraɪvət tjuˈɪʃn/",
+      "meaning": "học thêm, dạy kèm (có trả phí)",
+      "example": "Many Vietnamese parents spend a lot of money on private tuition for their children.",
+      "exampleTranslation": "Nhiều phụ huynh Việt Nam chi nhiều tiền cho con đi học thêm.",
+      "collocations": ["have / take private tuition", "give private tuition", "extra classes"]
+    },
+    {
+      "id": "u02-v23",
+      "word": "rote learning",
+      "pos": "n",
+      "ipa": "/ˌrəʊt ˈlɜːnɪŋ/",
+      "meaning": "học vẹt, học thuộc lòng máy móc",
+      "example": "Rote learning may help students pass exams, but it rarely develops understanding.",
+      "exampleTranslation": "Học vẹt có thể giúp học sinh qua kỳ thi nhưng hiếm khi giúp hiểu sâu.",
+      "collocations": ["rely on rote learning", "learn sth by rote"]
+    },
+    {
+      "id": "u02-v24",
+      "word": "critical thinking",
+      "pos": "n",
+      "ipa": "/ˌkrɪtɪkl ˈθɪŋkɪŋ/",
+      "meaning": "tư duy phản biện",
+      "example": "Group projects encourage critical thinking and teamwork.",
+      "exampleTranslation": "Dự án nhóm khuyến khích tư duy phản biện và làm việc nhóm.",
+      "collocations": ["develop / encourage critical thinking", "critical thinking skills"]
+    },
+    {
+      "id": "u02-v25",
+      "word": "hands-on",
+      "pos": "adj",
+      "ipa": "/ˌhændz ˈɒn/",
+      "meaning": "thực hành, trực tiếp làm",
+      "example": "The course offers plenty of hands-on experience in real workplaces.",
+      "exampleTranslation": "Khóa học mang lại nhiều kinh nghiệm thực hành tại nơi làm việc thật.",
+      "collocations": ["hands-on experience", "a hands-on approach", "hands-on training"]
+    },
+    {
+      "id": "u02-v26",
+      "word": "plagiarism",
+      "pos": "n",
+      "ipa": "/ˈpleɪdʒərɪzəm/",
+      "meaning": "đạo văn",
+      "example": "The university uses software to detect plagiarism in students' assignments.",
+      "exampleTranslation": "Trường dùng phần mềm để phát hiện đạo văn trong bài tập của sinh viên.",
+      "collocations": ["be accused of plagiarism", "detect plagiarism", "plagiarise (v)"]
+    },
+    {
+      "id": "u02-v27",
+      "word": "attendance",
+      "pos": "n",
+      "ipa": "/əˈtendəns/",
+      "meaning": "sự đi học đầy đủ, sự có mặt; tỷ lệ chuyên cần",
+      "example": "Attendance is checked at the start of every lesson.",
+      "exampleTranslation": "Việc điểm danh được thực hiện vào đầu mỗi buổi học.",
+      "collocations": ["good / poor attendance", "attendance rate", "take attendance"]
+    },
+    {
+      "id": "u02-v28",
+      "word": "entrance exam",
+      "pos": "n",
+      "ipa": "/ˈentrəns ɪɡˌzæm/",
+      "meaning": "kỳ thi tuyển sinh, thi đầu vào",
+      "example": "He spent a whole year preparing for the university entrance exam.",
+      "exampleTranslation": "Cậu ấy dành cả năm để ôn thi đại học.",
+      "collocations": ["take / sit an entrance exam", "pass / fail an entrance exam"]
+    },
+    {
+      "id": "u02-v29",
+      "word": "well-rounded",
+      "pos": "adj",
+      "ipa": "/ˌwel ˈraʊndɪd/",
+      "meaning": "phát triển toàn diện",
+      "example": "Schools should aim to produce well-rounded individuals, not just good test-takers.",
+      "exampleTranslation": "Nhà trường nên hướng tới đào tạo những con người phát triển toàn diện, không chỉ giỏi làm bài thi.",
+      "collocations": ["a well-rounded education", "well-rounded students"]
+    },
+    {
+      "id": "u02-v30",
+      "word": "enquire",
+      "pos": "v",
+      "ipa": "/ɪnˈkwaɪə(r)/",
+      "meaning": "hỏi thông tin (trang trọng)",
+      "example": "I am writing to enquire about the summer courses at your centre.",
+      "exampleTranslation": "Tôi viết thư để hỏi thông tin về các khóa hè tại trung tâm của quý vị.",
+      "collocations": ["enquire about sth", "make an enquiry (n)", "inquire (AmE)"]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u02-apply-1",
+      "title": "Email hỏi thông tin khóa học tiếng Anh buổi tối",
+      "mode": "writing",
+      "situation": "Bạn đi làm và cần chứng chỉ B2 để được thăng chức. Bạn thấy quảng cáo một khóa tiếng Anh buổi tối và muốn viết thư cho trung tâm để hỏi thông tin trước khi đăng ký.",
+      "prompt": "You have seen an advertisement for an evening English course at Westbridge Language Centre. Write an email to the centre to ask for information.\n\nIn your email, you should:\n• briefly introduce yourself and explain why you are interested in the course\n• ask about the class schedule and the size of the classes\n• ask whether the course includes practice tests and how much it costs\n\nWrite at least 120 words. You do not need to include any addresses.",
+      "register": "formal",
+      "minWords": 120,
+      "mustUse": [
+        "Ít nhất 1 câu thì hiện tại hoàn thành hoặc hoàn thành tiếp diễn (I have been learning…, I have never…)",
+        "Ít nhất 2 câu hỏi gián tiếp lịch sự (Could you let me know whether…?, I would be grateful if you could…)"
+      ],
+      "checklist": [
+        "Mở bằng Dear Sir or Madam, và kết bằng Yours faithfully, + họ tên đầy đủ",
+        "Câu mở đầu nêu rõ lý do viết thư (I am writing to enquire about…)",
+        "Có giới thiệu ngắn về bản thân VÀ lý do quan tâm tới khóa học",
+        "Hỏi đủ cả lịch học VÀ sĩ số lớp",
+        "Hỏi đủ cả bài thi thử VÀ học phí",
+        "Không có dạng viết tắt (I'm, don't, can't…); câu hỏi gián tiếp đúng trật tự từ",
+        "Có câu kết mong hồi âm và đủ ít nhất 120 từ"
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI am writing to enquire about the evening English course advertised on your website.\n\nI am a 26-year-old accountant, and I have been learning English on my own for several years. However, I have never taken an official exam, and I now need a B2 certificate to be considered for promotion at work. Your course therefore seems ideal for me.\n\nFirstly, could you let me know which evenings the classes take place and what time they start? As I usually work until 6 p.m., this is very important to me. I would also like to know how many students there are in each class, since I learn best in small groups.\n\nFinally, I would be grateful if you could tell me whether the course includes practice tests under exam conditions, and how much the full course costs.\n\nThank you for your time. I look forward to hearing from you.\n\nYours faithfully,\nNguyen Van An",
+      "modelNotes": "Bài mẫu khoảng 160 từ, đi đúng dàn 5 phần. **Hoàn thành nhiệm vụ**: đủ 3 gạch đầu dòng — đoạn 2 giới thiệu + lý do (cần B2 để thăng chức), đoạn 3 hỏi lịch học + sĩ số, đoạn 4 hỏi thi thử + học phí. Mỗi câu hỏi đều có **lý do** đi kèm (_As I usually work until 6 p.m._, _since I learn best in small groups_) nên thư tự nhiên, thuyết phục. **Giọng văn**: không viết tắt, _Dear Sir or Madam → Yours faithfully_, câu hỏi gián tiếp đúng trật tự (_which evenings the classes take place_, _how many students there are_). **Ngữ pháp**: hiện tại hoàn thành tiếp diễn (_have been learning_), hiện tại hoàn thành với never, câu bị động (_to be considered_), mệnh đề lý do. **Tổ chức**: từ nối _However, Firstly, Finally, therefore_ giúp giám khảo thấy rõ từng ý.",
+      "theoryTags": ["EN-WR-T1-FORMAL-REQUEST", "EN-GR-PRES-PERF"]
+    },
+    {
+      "id": "u02-apply-2",
+      "title": "Nói về việc học (VSTEP Speaking Part 1)",
+      "mode": "speaking",
+      "situation": "Giám khảo hỏi bạn một số câu về việc học tập. Trả lời mỗi câu trong khoảng 20–30 giây, 2–3 câu, có lý do hoặc ví dụ.",
+      "prompt": "Let's talk about studying.\n1. Are you a student, or do you work?\n2. How long have you been learning English, and why are you learning it?\n3. Have you ever taken an online course? What was it like?\n4. What are you going to study next?",
+      "mustUse": [
+        "Hiện tại hoàn thành tiếp diễn cho câu 2 (I have been learning…)",
+        "Hiện tại hoàn thành + quá khứ đơn cho câu 3 (I have taken… It was…)",
+        "be going to / hiện tại tiếp diễn cho câu 4"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp câu hỏi ngay câu đầu, sau đó thêm lý do/ví dụ",
+        "Câu 2 dùng đúng have been learning + for/since",
+        "Câu 3 chuyển từ hiện tại hoàn thành (kinh nghiệm) sang quá khứ đơn (chi tiết)",
+        "Câu 4 dùng be going to hoặc hiện tại tiếp diễn cho kế hoạch, không chỉ dùng will",
+        "Dùng ít nhất 3 từ vựng của bài (enrol, deadline, tuition fees, qualification…)"
+      ],
+      "modelAnswer": "1. I work as an accountant for a small company in Hanoi, but I'm also taking an evening English course, so I suppose I'm both.\n2. I've been learning English since I was in Year 6, so for about fifteen years now. At the moment I'm learning it mainly for my career, because I need a B2 qualification to get promoted.\n3. Yes, I have. Last year I enrolled on an online course in data analysis. It was quite flexible, so I could study after work, but it was hard to stay motivated without a teacher, and I almost missed a couple of deadlines.\n4. After I pass the VSTEP exam, I'm going to take a short course in business communication. I've already found one that starts in March.",
+      "modelNotes": "Đây là câu trả lời nói nên **được phép viết tắt** (I've, I'm) — khác với thư trang trọng. Mỗi câu trả lời: trả lời thẳng → thêm lý do/chi tiết. Câu 3 minh họa đúng quy tắc: _Yes, I have_ (kinh nghiệm) → _Last year I enrolled… It was…_ (quá khứ đơn vì có mốc _last year_). Câu 4 dùng _I'm going to_ (dự định) và _starts in March_ (lịch trình), _After I pass_ (hiện tại đơn sau after).",
+      "theoryTags": ["EN-GR-PRES-PERF", "EN-GR-PRES-PERF-CONT", "EN-GR-FUTURE-FORMS"]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "Mốc thời gian **đã kết thúc** (in 2020, last year, ago, When…?) → quá khứ đơn; kinh nghiệm, kết quả, khoảng thời gian **chưa kết thúc** (for/since, so far, this year) → hiện tại hoàn thành.",
+      "**Have been + V-ing** nhấn mạnh độ dài/quá trình (how long); **have + V3** nhấn mạnh kết quả/số lượng (how many). Động từ trạng thái (know, understand, own) không chia tiếp diễn.",
+      "**Had + V3** chỉ dùng khi có **hai mốc quá khứ** — việc xảy ra trước. By the time + quá khứ đơn → had V3.",
+      "Tương lai: **will** (quyết định tức thời, dự đoán theo ý kiến), **be going to** (dự định), **hiện tại tiếp diễn** (lịch hẹn đã sắp xếp), **hiện tại đơn** (thời khóa biểu), **will be V-ing** (đang diễn ra lúc đó), **will have V3** (xong trước mốc). Sau when/as soon as → hiện tại đơn.",
+      "Học từ theo **collocation**: do a degree, pay tuition fees, enrol on a course, meet/miss a deadline, gain a qualification, drop out of school.",
+      "Đọc chi tiết: scan từ khóa → đọc kỹ quanh đó → chọn đáp án **paraphrase**; cảnh giác đáp án lặp từ nhưng sai ý hoặc bài không nhắc tới.",
+      "Thư hỏi thông tin: 5 phần, mỗi gạch đầu dòng của đề = 1 đoạn; không viết tắt; câu hỏi gián tiếp giữ trật tự khẳng định; Dear Sir or Madam → Yours faithfully, Dear Mr + họ → Yours sincerely."
+    ],
+    "phrases": [
+      { "text": "I have been learning English for six years.", "translation": "Tôi đã học tiếng Anh được sáu năm." },
+      { "text": "This is the first time I have taken an online course.", "translation": "Đây là lần đầu tiên tôi tham gia một khóa học trực tuyến." },
+      { "text": "By the time I arrived, the exam had already started.", "translation": "Khi tôi đến thì bài thi đã bắt đầu rồi." },
+      { "text": "By the end of this year, I will have completed my degree.", "translation": "Đến cuối năm nay, tôi sẽ hoàn thành chương trình học lấy bằng." },
+      { "text": "I am writing to enquire about the course advertised on your website.", "translation": "Tôi viết thư này để hỏi thông tin về khóa học được quảng cáo trên trang web của quý vị." },
+      { "text": "Could you let me know whether the fee includes textbooks?", "translation": "Quý vị có thể cho tôi biết học phí đã bao gồm giáo trình chưa?" },
+      { "text": "I would be grateful if you could send me further details.", "translation": "Tôi rất biết ơn nếu quý vị có thể gửi thêm thông tin chi tiết." },
+      { "text": "Vocational training equips young people with practical skills.", "translation": "Đào tạo nghề trang bị cho người trẻ những kỹ năng thực tế." },
+      { "text": "I look forward to hearing from you.", "translation": "Tôi mong sớm nhận được hồi âm của quý vị." }
+    ]
+  }
+}

@@ -18,7 +18,7 @@ export default async function CourseLayout({ children, params }: LayoutProps<"/[
       <CourseSidebar course={course} courseName={info.shortName} />
       <div className="flex min-w-0 flex-1 flex-col">
         {/* Thanh tiêu đề trên điện thoại */}
-        <header className="sticky top-0 z-10 flex items-center justify-between border-b border-border bg-card/90 px-4 py-3 backdrop-blur md:hidden">
+        <header className="sticky top-0 z-10 flex items-center justify-between border-b border-border bg-card/90 px-4 py-3 backdrop-blur md:hidden print:hidden">
           <span className="font-semibold text-accent">{info.shortName}</span>
           <Link href="/" className="text-sm text-muted">
             Đổi khóa

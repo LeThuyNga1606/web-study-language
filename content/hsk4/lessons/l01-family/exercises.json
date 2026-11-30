@@ -1,0 +1,315 @@
+[
+  {
+    "id": "l01-q01",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 1,
+    "statement": "Câu 「不但我妹妹喜欢看书，而且喜欢写作。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "Hai vế **cùng chủ ngữ** (我妹妹) nên chủ ngữ phải đứng **trước** 不但: 我妹妹不但喜欢看书，而且喜欢写作。 Đặt 不但 trước chủ ngữ chỉ dùng khi hai vế có hai chủ ngữ khác nhau.",
+    "theoryTags": ["ZH-GR-BUDAN-ERQIE"]
+  },
+  {
+    "id": "l01-q02",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 1,
+    "statement": "Câu 「我的好朋友既热情又大方。」 đúng ngữ pháp.",
+    "answer": true,
+    "explanation": "Một chủ ngữ (我的好朋友), 既 đứng sau chủ ngữ, hai tính từ cùng loại (热情, 大方), không có 是 → đúng. Nghĩa: Bạn thân của tôi vừa nhiệt tình vừa hào phóng.",
+    "theoryTags": ["ZH-GR-JI-YOU"]
+  },
+  {
+    "id": "l01-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "小王___会弹钢琴，而且弹得非常好。",
+    "options": ["虽然", "不但", "因为", "既"],
+    "answer": 1,
+    "optionNotes": {
+      "0": "虽然 đi với 但是 (ngược chiều), trong khi hai vế ở đây cùng chiều.",
+      "2": "因为 chỉ nguyên nhân, đi với 所以.",
+      "3": "既 đi với 又/也, không đi với 而且."
+    },
+    "explanation": "Vế sau có **而且**, ý sau tăng tiến (biết chơi → chơi rất hay) → chọn **不但**. Chủ ngữ 小王 dùng chung nên đứng trước 不但.",
+    "theoryTags": ["ZH-GR-BUDAN-ERQIE"]
+  },
+  {
+    "id": "l01-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "我的新同屋既爱干净___很安静，跟他住在一起很舒服。",
+    "options": ["又", "而且", "但是", "就"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "而且 đi cặp với 不但, không đi với 既.",
+      "2": "但是 chỉ quan hệ ngược chiều, trong khi 爱干净 và 安静 đều là ưu điểm.",
+      "3": "就 đi với 既然 (既然…就…), không phải 既."
+    },
+    "explanation": "既 đi đôi với **又** (hoặc 也): 既爱干净又很安静 = vừa ưa sạch sẽ vừa rất yên tĩnh — hai ưu điểm song song.",
+    "theoryTags": ["ZH-GR-JI-YOU"]
+  },
+  {
+    "id": "l01-q05",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "他不但是我的同事，___是我最好的朋友。",
+    "accepted": ["而且", "而且还", "还", "也"],
+    "explanation": "Vế sau của 不但 dùng **而且** (có thể thêm 还: 而且还), hoặc dùng **还 / 也**. Nghĩa: Anh ấy không những là đồng nghiệp của tôi mà còn là bạn thân nhất của tôi.",
+    "theoryTags": ["ZH-GR-BUDAN-ERQIE"]
+  },
+  {
+    "id": "l01-q06",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "我奶奶既热情，___幽默，邻居们都很喜欢她。",
+    "accepted": ["又", "也", "又很", "也很"],
+    "explanation": "既 đi với **又** hoặc **也**. Không dùng 而且 sau 既. Nghĩa: Bà tôi vừa nhiệt tình vừa hài hước, hàng xóm ai cũng quý bà.",
+    "theoryTags": ["ZH-GR-JI-YOU"]
+  },
+  {
+    "id": "l01-q07",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": ["照顾", "尊重", "脾气", "陪", "羡慕", "联系"],
+    "prompt": "周末我常常___奶奶去公园散步，听她讲以前的故事。",
+    "answer": 3,
+    "explanation": "Mẫu **陪 + người + đi làm gì** (đi cùng ai làm việc gì): 陪奶奶去公园散步. 照顾 là chăm sóc, không đi với mẫu \"cùng ai đi đâu\".",
+    "theoryTags": ["ZH-VO-L01", "ZH-SK-READ-P1"]
+  },
+  {
+    "id": "l01-q08",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": ["照顾", "尊重", "脾气", "陪", "羡慕", "联系"],
+    "prompt": "他的___不太好，常常因为一点儿小事就生气。",
+    "answer": 2,
+    "explanation": "Sau **的** cần một **danh từ**; manh mối 生气 (nổi giận) → **脾气** (tính khí). 脾气不好 = hay cáu.",
+    "theoryTags": ["ZH-VO-L01", "ZH-SK-READ-P1"]
+  },
+  {
+    "id": "l01-q09",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": ["照顾", "尊重", "脾气", "陪", "羡慕", "联系"],
+    "prompt": "父母应该___孩子的选择，不要什么事都替他们决定。",
+    "answer": 1,
+    "explanation": "Tân ngữ là 孩子的选择 (lựa chọn của con) + vế sau \"đừng quyết định thay\" → **尊重** (tôn trọng). Cụm hay gặp: 尊重别人的选择 / 意见.",
+    "theoryTags": ["ZH-VO-L01", "ZH-SK-READ-P1"]
+  },
+  {
+    "id": "l01-q10",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": ["照顾", "尊重", "脾气", "陪", "羡慕", "联系"],
+    "prompt": "毕业以后，我们虽然在不同的城市工作，但是一直保持___。",
+    "answer": 5,
+    "explanation": "Cụm cố định **保持联系** (giữ liên lạc). Hai người ở hai thành phố khác nhau nhưng vẫn giữ liên lạc.",
+    "theoryTags": ["ZH-VO-L01", "ZH-SK-READ-P1"]
+  },
+  {
+    "id": "l01-q11",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": ["照顾", "尊重", "脾气", "陪", "羡慕", "联系"],
+    "prompt": "奶奶住院的那个月，姐姐每天都在医院，把奶奶___得很好，医生都夸她。",
+    "answer": 0,
+    "explanation": "Người ốm nằm viện + kết quả 得很好 (được lo chu đáo) → **照顾** (chăm sóc). 把奶奶照顾得很好 = chăm sóc bà rất chu đáo. 陪 chỉ là \"ở bên\", không đi với 把…得很好 theo nghĩa này.",
+    "theoryTags": ["ZH-VO-L01", "ZH-SK-READ-P1"]
+  },
+  {
+    "id": "l01-q12",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": ["照顾", "尊重", "脾气", "陪", "羡慕", "联系"],
+    "prompt": "A：小李一家人每年都一起出国旅行，真让人___啊！\nB：是啊，我也希望以后能跟家人一起去旅行。",
+    "answer": 4,
+    "explanation": "Mẫu **让人羡慕** (khiến người ta ngưỡng mộ / thèm muốn). Lời đáp của B \"tôi cũng mong được như vậy\" xác nhận nghĩa \"muốn có được như người khác\" → **羡慕**.",
+    "theoryTags": ["ZH-VO-L01", "ZH-SK-READ-P1"]
+  },
+  {
+    "id": "l01-q13",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "我爸爸既是医生，又是作家。",
+      "既我妈妈喜欢做饭，又我爸爸喜欢做饭。",
+      "不但他认识我，而且他的家人也认识我。",
+      "我同学不但很聪明，而且学习很努力。",
+      "她不但很漂亮，但是很善良。"
+    ],
+    "answers": [0, 2, 3],
+    "explanation": "A đúng: 既是…又是… (một chủ ngữ, hai thân phận). B sai: 既…又… không dùng cho hai chủ ngữ khác nhau. C đúng: hai chủ ngữ khác nhau → 不但 đứng trước chủ ngữ 1, vế sau có 也. D đúng: cùng chủ ngữ → chủ ngữ đứng trước 不但. E sai: 不但 không đi với 但是.",
+    "theoryTags": ["ZH-GR-BUDAN-ERQIE", "ZH-GR-JI-YOU"]
+  },
+  {
+    "id": "l01-q14",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子**没有**语病？",
+    "options": [
+      "不但我哥哥会游泳，而且会打篮球。",
+      "我的邻居既热情，而且很幽默。",
+      "我妹妹不但喜欢画画，而且画得很不错。",
+      "我奶奶是既热情又耐心。"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Cùng chủ ngữ 我哥哥 → phải đứng trước 不但: 我哥哥不但会游泳，而且会打篮球。",
+      "1": "既 phải đi với 又/也: 我的邻居既热情又幽默。",
+      "3": "Vị ngữ tính từ không cần 是 (lỗi người Việt hay mắc): 我奶奶既热情又耐心。"
+    },
+    "explanation": "Câu C đúng: cùng chủ ngữ 我妹妹 đứng trước 不但, vế sau tăng tiến (thích vẽ → vẽ khá đẹp).",
+    "theoryTags": ["ZH-GR-BUDAN-ERQIE", "ZH-GR-JI-YOU"]
+  },
+  {
+    "id": "l01-q15",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子最合适？",
+    "options": [
+      "我的好朋友小李不但是全国第一名，而且是我们班第一名。",
+      "我的好朋友小李不但是我们班第一名，而且是全国第一名。",
+      "我的好朋友小李不但是我们班第一名，但是全国第一名。",
+      "我的好朋友小李既是我们班第一名，而且是全国第一名。"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Vế sau (trong lớp) hẹp hơn vế trước (toàn quốc) → ngược logic tăng tiến.",
+      "2": "不但 không đi với 但是.",
+      "3": "既 không đi với 而且."
+    },
+    "explanation": "不但…而且… yêu cầu vế sau **cao hơn / rộng hơn** vế trước: nhất lớp → nhất toàn quốc.",
+    "theoryTags": ["ZH-GR-BUDAN-ERQIE"]
+  },
+  {
+    "id": "l01-q16",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": ["做得很好吃", "而且", "我哥哥", "不但", "会做饭"],
+    "accepted": [["我哥哥", "不但", "会做饭", "而且", "做得很好吃"]],
+    "explanation": "Cùng chủ ngữ 我哥哥 → **我哥哥 + 不但 + 会做饭 + 而且 + 做得很好吃**. Vế sau (nấu ngon) tăng tiến so với vế trước (biết nấu) nên không đảo hai vế.",
+    "theoryTags": ["ZH-GR-BUDAN-ERQIE"]
+  },
+  {
+    "id": "l01-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": ["又", "我的同桌", "聪明", "既", "努力"],
+    "accepted": [
+      ["我的同桌", "既", "聪明", "又", "努力"],
+      ["我的同桌", "既", "努力", "又", "聪明"]
+    ],
+    "explanation": "Mẫu **Chủ ngữ + 既 + adj + 又 + adj**. Hai đặc điểm ngang hàng nên đổi chỗ 聪明 / 努力 đều đúng.",
+    "theoryTags": ["ZH-GR-JI-YOU"]
+  },
+  {
+    "id": "l01-q18",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 4,
+    "tokens": ["也很喜欢她", "而且", "我", "不但", "我的父母", "喜欢这个邻居"],
+    "accepted": [["不但", "我", "喜欢这个邻居", "而且", "我的父母", "也很喜欢她"]],
+    "explanation": "Hai chủ ngữ khác nhau (我 / 我的父母) → **不但 + 我 + …，而且 + 我的父母 + 也…**. 她 thay cho 这个邻居 nên vế có 这个邻居 phải đứng trước.",
+    "theoryTags": ["ZH-GR-BUDAN-ERQIE"]
+  },
+  {
+    "id": "l01-q19",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "他们结婚三十年了，___还是那么好，从来没吵过架。",
+    "options": ["感情", "关心", "理解", "热情"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "关心 là động từ (quan tâm ai), không làm chủ ngữ \"…还是那么好\" ở đây.",
+      "2": "理解 = hiểu, là động từ; không nói \"理解还是那么好\".",
+      "3": "热情 nói thái độ niềm nở với người khác, không dùng để nói tình cảm vợ chồng."
+    },
+    "explanation": "Vợ chồng lâu năm, không cãi nhau → **感情** (tình cảm) vẫn tốt. Lưu ý: 感情 = _tình cảm_, không phải \"cảm tình\" theo nghĩa tiếng Việt.",
+    "theoryTags": ["ZH-VO-L01"]
+  },
+  {
+    "id": "l01-q20",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "我的\"第二个奶奶\"",
+    "passage": "我家对面住着一位王奶奶，今年七十多岁了。她的儿子和女儿都在外地工作，平时很少回来，所以她一个人住。王奶奶不但身体很好，而且性格特别开朗，每天早上都去公园跟朋友们跳舞。她既热情又幽默，小区里的孩子们都喜欢听她讲故事。去年冬天，我妈妈生病住院，爸爸又在外地出差，王奶奶每天给我做饭，还陪我写作业。从那以后，我们两家的关系越来越近，我常常说她是我的\"第二个奶奶\"。",
+    "questions": [
+      {
+        "id": "l01-q20-1",
+        "prompt": "王奶奶为什么一个人住？",
+        "options": ["她不喜欢跟孩子一起住", "她的孩子都在外地工作", "她想照顾邻居", "她刚搬到这个小区"],
+        "answer": 1,
+        "explanation": "Câu 2–3: 她的儿子和女儿都在外地工作，平时很少回来，所以她一个人住 → con cái đều làm việc ở nơi khác.",
+        "theoryTags": ["ZH-VO-L01"]
+      },
+      {
+        "id": "l01-q20-2",
+        "prompt": "关于王奶奶，下面哪个是对的？",
+        "options": ["身体不太好", "性格很开朗", "每天晚上去跳舞", "不太喜欢孩子"],
+        "answer": 1,
+        "explanation": "Câu 不但身体很好，而且性格特别开朗 → tính cách rất cởi mở. Bà nhảy vào **buổi sáng** (每天早上), và trẻ con thích nghe bà kể chuyện.",
+        "theoryTags": ["ZH-GR-BUDAN-ERQIE"]
+      },
+      {
+        "id": "l01-q20-3",
+        "prompt": "去年冬天，王奶奶为\"我\"做了什么？",
+        "options": ["陪\"我\"妈妈去医院", "帮\"我\"爸爸出差", "给\"我\"做饭，陪\"我\"写作业", "教\"我\"跳舞"],
+        "answer": 2,
+        "explanation": "王奶奶每天给我做饭，还陪我写作业 → nấu cơm và ngồi cùng \"tôi\" làm bài tập. Đây là bẫy: 生病住院 là mẹ \"tôi\", không phải bà Vương đưa mẹ đi viện.",
+        "theoryTags": ["ZH-VO-L01"]
+      },
+      {
+        "id": "l01-q20-4",
+        "prompt": "\"我\"为什么说王奶奶是\"第二个奶奶\"？",
+        "options": ["她是\"我\"家的亲戚", "两家的关系越来越近", "她是\"我\"爸爸的母亲", "她比\"我\"的奶奶年纪大"],
+        "answer": 1,
+        "explanation": "从那以后，我们两家的关系越来越近 → vì hai nhà ngày càng thân thiết. Bà Vương chỉ là **hàng xóm** (住在对面), không phải họ hàng (亲戚).",
+        "theoryTags": ["ZH-VO-L01"]
+      }
+    ]
+  },
+  {
+    "id": "l01-q21",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "小林和小张是大学同学，[1]。毕业以后，两个人去了不同的城市工作，但是他们一直保持联系。小林说，小张这个人既聪明又热心，[2]。有一次，小林找工作很不顺利，心情特别差。小张不但每天给他打电话，安慰他，[3]。现在小林常说：\"真正的朋友不一定天天在一起，但是在你最需要的时候，他一定会在你身边。\"",
+    "options": [
+      "而且还帮他修改简历，给他介绍工作机会",
+      "四年里一直住在同一个宿舍",
+      "所以朋友们遇到困难都喜欢找他帮忙",
+      "所以他们毕业以后就很少联系了",
+      "而且小林也不太喜欢他"
+    ],
+    "answers": [1, 2, 0],
+    "explanation": "[1] → B: tiếp nối \"là bạn đại học\" bằng thông tin bốn năm ở cùng ký túc xá. D sai vì mâu thuẫn với 一直保持联系 ở câu sau. [2] → C: 既聪明又热心 là nguyên nhân, 所以 mọi người gặp khó khăn đều thích tìm cậu ấy giúp. [3] → A: vế trước có **不但** nên vế cần điền phải bắt đầu bằng **而且**, và nội dung tăng tiến (không chỉ gọi điện an ủi mà còn sửa CV, giới thiệu việc). E có 而且 nhưng nghĩa \"Tiểu Lâm cũng không thích cậu ấy\" mâu thuẫn với cả đoạn.",
+    "theoryTags": ["ZH-GR-BUDAN-ERQIE", "ZH-GR-JI-YOU", "ZH-VO-L01"]
+  }
+]

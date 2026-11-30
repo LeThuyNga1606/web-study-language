@@ -1,0 +1,514 @@
+[
+  {
+    "id": "EN-GR-PRES-SIMPLE-CONT",
+    "lessonId": "u01-relationships",
+    "kind": "grammar",
+    "group": "Thì",
+    "title": "Hiện tại đơn vs hiện tại tiếp diễn",
+    "anchor": "hien-tai-don-vs-hien-tai-tiep-dien",
+    "summary": "Hiện tại đơn cho sự thật, thói quen, tình huống **lâu dài**; hiện tại tiếp diễn cho việc **đang diễn ra / tạm thời / đang thay đổi**. Động từ trạng thái (know, believe, belong…) thường không dùng dạng -ing.",
+    "source": "English Grammar Profile: present simple & present continuous (A2–B1), stative verbs, always + present continuous (B1–B2)",
+    "intro": "Tiếng Việt không chia thì theo động từ — ta chỉ thêm _đang_, _thường_… hoặc không thêm gì. Vì vậy người Việt hay dùng lẫn hai thì này. Ở bậc B2, giám khảo không chỉ xem bạn chia đúng mà còn xem bạn **chọn thì để thể hiện ý nghĩa** (lâu dài hay tạm thời, trung tính hay phàn nàn).",
+    "forms": [
+      { "label": "Hiện tại đơn", "pattern": "S + V(s/es) · S + do/does not + V · Do/Does + S + V?" },
+      { "label": "Hiện tại tiếp diễn", "pattern": "S + am/is/are + V-ing · S + am/is/are not + V-ing · Am/Is/Are + S + V-ing?" },
+      { "label": "Phàn nàn", "pattern": "S + am/is/are + always / constantly / forever + V-ing" }
+    ],
+    "usage": [
+      "**Hiện tại đơn**: sự thật, tính cách, thói quen, tình huống lâu dài — _My parents live in Hai Phong._ (đó là nhà của họ).",
+      "**Hiện tại tiếp diễn**: hành động đang diễn ra lúc nói hoặc trong giai đoạn này — _I'm staying with my aunt this month._ (tạm thời).",
+      "Hiện tại tiếp diễn diễn tả **xu hướng đang thay đổi**: _More young people are choosing to live alone._",
+      "**Động từ trạng thái** (know, believe, understand, belong, own, seem, prefer, mean, need, want, love, hate…) chỉ trạng thái chứ không phải hành động → thường dùng hiện tại đơn dù đang ở 'lúc này'.",
+      "**always / constantly + V-ing** diễn tả một thói quen khiến người nói **khó chịu, bực mình** (đôi khi là ngạc nhiên): _My brother is always borrowing my things!_"
+    ],
+    "examples": [
+      { "text": "My sister works as a nurse, but she's working night shifts this week.", "translation": "Chị tôi làm y tá, nhưng tuần này chị ấy đang làm ca đêm." },
+      { "text": "I know Lan very well — we've been neighbours for years.", "translation": "Tôi biết Lan rất rõ — chúng tôi là hàng xóm nhiều năm rồi." },
+      { "text": "My cousin is living with us until he finds a flat.", "translation": "Em họ tôi đang ở với nhà tôi cho đến khi cậu ấy tìm được căn hộ.", "note": "Tạm thời → tiếp diễn." },
+      { "text": "Nowadays, more and more couples are getting married later in life.", "translation": "Ngày nay, ngày càng nhiều cặp đôi kết hôn muộn hơn.", "note": "Xu hướng đang thay đổi." },
+      { "text": "My roommate is always leaving dirty dishes in the sink. It drives me mad!", "translation": "Bạn cùng phòng tôi lúc nào cũng để bát bẩn trong bồn rửa. Bực mình kinh khủng!" },
+      { "text": "This house belongs to my grandparents.", "translation": "Ngôi nhà này là của ông bà tôi.", "note": "belong là động từ trạng thái → không dùng is belonging." }
+    ],
+    "contrasts": [
+      { "title": "live vs be living", "text": "_I live in Hanoi_ = Hà Nội là nơi ở lâu dài. _I'm living in Hanoi at the moment_ = chỉ ở tạm một thời gian, sau này có thể chuyển đi." },
+      { "title": "think: ý kiến vs đang suy nghĩ", "text": "_I think he's trustworthy_ (= tôi cho rằng — trạng thái, KHÔNG dùng -ing). _I'm thinking about calling him_ (= tôi đang cân nhắc — hành động, được dùng -ing). Tương tự: _She has two brothers_ (sở hữu) vs _She's having lunch with her brothers_ (hành động)." },
+      { "title": "always + hiện tại đơn vs always + tiếp diễn", "text": "_He always calls his mother on Sundays_ = thói quen, trung tính. _He's always calling me late at night_ = thói quen gây khó chịu, người nói đang phàn nàn." }
+    ],
+    "commonErrors": [
+      { "wrong": "I am knowing him since primary school.", "right": "I have known him since primary school.", "explain": "know là động từ trạng thái nên không thêm -ing. Ngoài ra, với _since_ (kéo dài đến hiện tại) cần thì hiện tại hoàn thành. Người Việt hay dịch 'tôi đang biết' theo kiểu từng chữ." },
+      { "wrong": "My father work in a bank.", "right": "My father works in a bank.", "explain": "Chủ ngữ ngôi thứ ba số ít (he/she/it, my father…) ở hiện tại đơn phải thêm -s/-es. Tiếng Việt không có biến đổi này nên rất dễ quên — lỗi nhỏ nhưng giám khảo Viết/Nói trừ điểm độ chính xác." },
+      { "wrong": "She is usually visiting her grandparents at the weekend.", "right": "She usually visits her grandparents at the weekend.", "explain": "usually, often, every weekend… chỉ thói quen lặp lại → hiện tại đơn. Chỉ dùng tiếp diễn với always/constantly khi muốn phàn nàn." },
+      { "wrong": "I am agree with you.", "right": "I agree with you.", "explain": "agree là động từ thường, không đi với am/is/are. Lỗi do dịch 'tôi (thì) đồng ý'." }
+    ],
+    "examTip": "VSTEP không có phần thi ngữ pháp riêng; hai thì này được chấm gián tiếp ở **Viết** và **Nói** (tiêu chí Ngữ pháp = đa dạng + chính xác). Ở Speaking Part 1 (giới thiệu bản thân, gia đình), kết hợp cả hai thì cho thấy bạn kiểm soát ngữ pháp tốt: _I live with my parents, but I'm staying in a dormitory this semester._ Ở phần Đọc/Nghe, nhận ra 'is always + V-ing' giúp bạn đoán đúng **thái độ phàn nàn** của người nói.",
+    "scoringPhrases": [
+      "I usually …, but at the moment I'm …",
+      "More and more young people are …ing these days.",
+      "What annoys me is that he's always …ing."
+    ],
+    "quiz": [
+      {
+        "id": "u01-tq01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "My grandmother ___ to the market every morning.",
+        "options": ["goes", "is going", "go", "are going"],
+        "answer": 0,
+        "optionNotes": { "1": "every morning là thói quen lặp lại, không phải việc đang diễn ra.", "2": "Chủ ngữ ngôi thứ ba số ít cần thêm -es.", "3": "Sai cả thì lẫn sự hòa hợp chủ ngữ – động từ." },
+        "explanation": "_every morning_ báo hiệu thói quen → hiện tại đơn; chủ ngữ _my grandmother_ là ngôi thứ ba số ít nên dùng **goes**.",
+        "theoryTags": ["EN-GR-PRES-SIMPLE-CONT"]
+      },
+      {
+        "id": "u01-tq02",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "I ___ she's the most trustworthy person in our group.",
+        "options": ["believe", "am believing", "believes", "am believe"],
+        "answer": 0,
+        "optionNotes": { "1": "believe là động từ trạng thái (chỉ ý kiến), không dùng dạng -ing.", "2": "Chủ ngữ I không thêm -s.", "3": "Không ghép am với động từ nguyên mẫu." },
+        "explanation": "**believe** chỉ quan điểm, là động từ trạng thái → dùng hiện tại đơn dù đang nói về 'bây giờ'.",
+        "theoryTags": ["EN-GR-PRES-SIMPLE-CONT"]
+      },
+      {
+        "id": "u01-tq03",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 'I'm living with my uncle until I find a job in the city.' diễn tả một tình huống tạm thời.",
+        "answer": true,
+        "explanation": "Đúng. _until I find a job_ cho thấy việc ở nhà chú chỉ kéo dài một thời gian → hiện tại tiếp diễn diễn tả tình huống **tạm thời**. Nếu nói _I live with my uncle_ thì nghe như nơi ở lâu dài.",
+        "theoryTags": ["EN-GR-PRES-SIMPLE-CONT"]
+      },
+      {
+        "id": "u01-tq04",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Câu nào thể hiện rõ nhất sự **bực mình** của người nói?",
+        "options": [
+          "My flatmate is always playing loud music late at night.",
+          "My flatmate plays loud music.",
+          "My flatmate played loud music last night.",
+          "My flatmate is playing music now."
+        ],
+        "answer": 0,
+        "optionNotes": { "1": "Chỉ nêu sự việc, trung tính.", "2": "Chỉ một lần trong quá khứ, không phải thói quen gây khó chịu.", "3": "Chỉ mô tả việc đang diễn ra lúc nói." },
+        "explanation": "Cấu trúc **always + V-ing** (hiện tại tiếp diễn) dùng để phàn nàn về một thói quen lặp lại gây khó chịu; thêm _late at night_ càng nhấn mạnh sự phiền toái.",
+        "theoryTags": ["EN-GR-PRES-SIMPLE-CONT"]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-PAST-SIMPLE-CONT",
+    "lessonId": "u01-relationships",
+    "kind": "grammar",
+    "group": "Thì",
+    "title": "Quá khứ đơn vs quá khứ tiếp diễn",
+    "anchor": "qua-khu-don-vs-qua-khu-tiep-dien",
+    "summary": "Quá khứ đơn cho hành động **đã hoàn tất** (thường là chuỗi sự kiện chính); quá khứ tiếp diễn cho hành động **đang diễn ra** tại một thời điểm trong quá khứ, làm **bối cảnh** hoặc bị một hành động khác **cắt ngang** (when/while).",
+    "source": "English Grammar Profile: past continuous for background & interrupted actions (A2–B1), while + past continuous (B1)",
+    "intro": "Khi kể chuyện (Speaking Part 1–3, hay thư kể chuyện ở Writing Task 1), bạn cần hai lớp thông tin: **bối cảnh** (chuyện gì đang diễn ra) và **sự kiện chính** (chuyện gì xảy ra). Tiếng Việt dùng _đang_ / _thì_ để phân biệt, tiếng Anh dùng hai thì khác nhau.",
+    "forms": [
+      { "label": "Quá khứ đơn", "pattern": "S + V-ed / V2 · S + did not + V · Did + S + V?" },
+      { "label": "Quá khứ tiếp diễn", "pattern": "S + was/were + V-ing · S + was/were not + V-ing · Was/Were + S + V-ing?" },
+      { "label": "Bị cắt ngang", "pattern": "S + was/were + V-ing + when + S + V2  ·  While + S + was/were + V-ing, S + V2" },
+      { "label": "Hai việc song song", "pattern": "While + S + was/were + V-ing, S + was/were + V-ing" }
+    ],
+    "usage": [
+      "**Quá khứ đơn**: hành động hoàn tất tại thời điểm xác định, hoặc chuỗi hành động nối tiếp nhau: _I met Hoa, we talked for an hour, and then we exchanged numbers._",
+      "**Quá khứ tiếp diễn**: hành động đang diễn ra tại một thời điểm cụ thể: _At 8 p.m. yesterday, we were having dinner with my in-laws._",
+      "**Hành động dài bị hành động ngắn cắt ngang**: việc dài → quá khứ tiếp diễn; việc ngắn chen vào → quá khứ đơn.",
+      "**when** thường đi với hành động ngắn (quá khứ đơn); **while** thường đi với hành động kéo dài (quá khứ tiếp diễn).",
+      "Quá khứ tiếp diễn dùng để **dựng bối cảnh** ở đầu câu chuyện: _It was raining and everyone was rushing home…_"
+    ],
+    "examples": [
+      { "text": "I was waiting for the bus when I bumped into my old classmate.", "translation": "Tôi đang đợi xe buýt thì tình cờ gặp lại bạn học cũ." },
+      { "text": "While my parents were cooking, my brother and I were setting the table.", "translation": "Trong lúc bố mẹ nấu ăn thì tôi và em trai dọn bàn.", "note": "Hai việc kéo dài song song." },
+      { "text": "We fell out while we were planning the trip, but we made up a week later.", "translation": "Chúng tôi giận nhau trong lúc lên kế hoạch cho chuyến đi, nhưng một tuần sau đã làm lành." },
+      { "text": "When my sister got married, I was studying abroad, so I couldn't attend the wedding.", "translation": "Khi chị tôi cưới, tôi đang đi du học nên không dự đám cưới được." },
+      { "text": "I first met my best friend in 2015; we were both working at a summer camp.", "translation": "Tôi gặp người bạn thân nhất lần đầu năm 2015; lúc đó cả hai đều đang làm ở một trại hè." }
+    ],
+    "contrasts": [
+      { "title": "When I arrived, they had dinner vs were having dinner", "text": "_When I arrived, they **were having** dinner_ = họ đã đang ăn từ trước khi tôi đến. _When I arrived, they **had** dinner_ = tôi đến rồi họ mới ăn (hai việc nối tiếp). Chọn thì làm thay đổi trình tự sự việc." },
+      { "title": "when vs while", "text": "_while_ + hành động kéo dài (thường quá khứ tiếp diễn): _While I was walking home, …_ · _when_ + hành động ngắn hoặc mốc thời gian: _…when my phone rang._ / _When I was a child, …_" }
+    ],
+    "commonErrors": [
+      { "wrong": "When I was walking home, I was meeting my old teacher.", "right": "While I was walking home, I met my old teacher.", "explain": "'Gặp' là hành động ngắn, xảy ra một lần → quá khứ đơn _met_. Chỉ hành động kéo dài làm nền mới dùng was/were + V-ing." },
+      { "wrong": "Yesterday I go to my grandparents' house.", "right": "Yesterday I went to my grandparents' house.", "explain": "Có _yesterday_ thì động từ phải ở quá khứ. Người Việt hay giữ nguyên động từ vì tiếng Việt chỉ dùng trạng từ thời gian (hôm qua) để biểu thị quá khứ." },
+      { "wrong": "While I watched TV, my mum was calling me.", "right": "While I was watching TV, my mum called me.", "explain": "Đảo ngược vai trò: xem TV là việc kéo dài (tiếp diễn), mẹ gọi là việc ngắn chen vào (quá khứ đơn)." }
+    ],
+    "examTip": "Ở **Speaking Part 1** câu hỏi kiểu _Tell me about a time when…_ và ở **Writing Task 1** dạng thư kể chuyện, kết hợp quá khứ tiếp diễn (bối cảnh) + quá khứ đơn (sự kiện) giúp bài kể sinh động và tăng điểm đa dạng ngữ pháp. Ở phần **Nghe**, câu có _while… was …ing_ thường chứa thông tin về thời điểm/hoàn cảnh — đề hay hỏi 'người nói đang làm gì khi…'.",
+    "scoringPhrases": [
+      "I was … when I suddenly …",
+      "While we were …ing, we realised that …",
+      "At that time, I was …ing, so …"
+    ],
+    "quiz": [
+      {
+        "id": "u01-tq05",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "I ___ a shower when my best friend called to tell me the news.",
+        "options": ["was having", "had", "have", "am having"],
+        "answer": 0,
+        "optionNotes": { "1": "had nghĩa là cuộc gọi đến rồi mới tắm — không hợp logic 'đang tắm thì bạn gọi'.", "2": "Câu kể chuyện quá khứ (called), không dùng hiện tại.", "3": "Sai thì: cả câu ở quá khứ." },
+        "explanation": "Tắm là việc **kéo dài, đang diễn ra** thì bị cuộc gọi (việc ngắn, quá khứ đơn _called_) cắt ngang → **was having**.",
+        "theoryTags": ["EN-GR-PAST-SIMPLE-CONT"]
+      },
+      {
+        "id": "u01-tq06",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "While we were chatting in the café, my phone suddenly ___ (ring).",
+        "accepted": ["rang"],
+        "explanation": "Chuông điện thoại reo là hành động **ngắn, đột ngột** (có _suddenly_) chen vào việc đang diễn ra (_were chatting_) → quá khứ đơn. _ring_ là động từ bất quy tắc: ring – **rang** – rung.",
+        "theoryTags": ["EN-GR-PAST-SIMPLE-CONT"]
+      },
+      {
+        "id": "u01-tq07",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 3,
+        "statement": "Trong câu 'When I arrived at my aunt's house, they had dinner.', gia đình cô tôi đã đang ăn tối từ trước khi tôi đến.",
+        "answer": false,
+        "explanation": "Sai. Hai động từ đều ở quá khứ đơn (_arrived_, _had_) nên diễn tả **hai việc nối tiếp**: tôi đến rồi mọi người mới ăn. Muốn nói họ đã đang ăn khi tôi đến, phải dùng quá khứ tiếp diễn: _When I arrived, they **were having** dinner._",
+        "theoryTags": ["EN-GR-PAST-SIMPLE-CONT"]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-USED-TO",
+    "lessonId": "u01-relationships",
+    "kind": "grammar",
+    "group": "Thì",
+    "title": "used to / would vs be used to / get used to",
+    "anchor": "used-to-would-be-used-to",
+    "summary": "**used to + V** và **would + V** nói về thói quen trong quá khứ nay không còn (would không dùng với động từ trạng thái). **be used to + V-ing/N** = đã quen với; **get used to + V-ing/N** = dần quen với.",
+    "source": "English Grammar Profile: used to (A2–B1), would for past habits (B1–B2), be/get used to + -ing (B2)",
+    "intro": "Ba cấu trúc nhìn giống nhau nhưng khác hẳn nghĩa và dạng động từ phía sau. Đây là cặp 'phân biệt' kinh điển và là cấu trúc rất tiện khi nói về bản thân, gia đình, tuổi thơ — chủ đề quen thuộc của VSTEP Speaking Part 1 và thư thân mật Task 1.",
+    "forms": [
+      { "label": "Thói quen/trạng thái trong quá khứ", "pattern": "S + used to + V · S + didn't use to + V · Did + S + use to + V?" },
+      { "label": "Hành động lặp lại trong quá khứ", "pattern": "S + would + V (chỉ với động từ hành động)" },
+      { "label": "Đã quen với", "pattern": "S + am/is/are/was/were (not) used to + V-ing / N" },
+      { "label": "Dần quen với", "pattern": "S + get/got/is getting/will get used to + V-ing / N" }
+    ],
+    "usage": [
+      "**used to + V**: điều từng đúng/thường xảy ra trong quá khứ và **nay không còn** — dùng được cho cả hành động (_I used to walk to school_) lẫn trạng thái (_We used to live in Hue_).",
+      "**would + V**: hành động lặp lại trong quá khứ, hay dùng khi kể kỷ niệm, thường sau khi đã mở đầu bằng used to. **Không** dùng would với động từ trạng thái (live, have, be, know, like…).",
+      "**be used to + V-ing / N**: đã quen, không còn thấy lạ hay khó: _I'm used to living alone._",
+      "**get used to + V-ing / N**: quá trình làm quen dần: _It took me months to get used to my new colleagues._",
+      "Sau **be/get used to**, _to_ là **giới từ** → theo sau là V-ing hoặc danh từ, KHÔNG phải động từ nguyên mẫu."
+    ],
+    "examples": [
+      { "text": "My brother and I used to fight all the time when we were kids.", "translation": "Hồi nhỏ, tôi và em trai suốt ngày cãi nhau." },
+      { "text": "Every summer, my grandfather would take us fishing in the river behind his house.", "translation": "Mỗi mùa hè, ông tôi lại dắt chúng tôi đi câu cá ở con sông sau nhà." },
+      { "text": "We didn't use to get on, but now we're really close.", "translation": "Trước đây chúng tôi không hợp nhau, nhưng giờ thì rất thân." },
+      { "text": "As the eldest child, I'm used to looking after my younger siblings.", "translation": "Là con cả, tôi đã quen chăm sóc các em." },
+      { "text": "After moving in with her in-laws, she slowly got used to their way of life.", "translation": "Sau khi về sống chung với nhà chồng, cô ấy dần quen với lối sống của họ." }
+    ],
+    "contrasts": [
+      { "title": "used to vs would", "text": "_I used to have long hair_ ✔ · _I would have long hair_ ✘ (have = trạng thái/sở hữu). _We used to / would play badminton every evening_ ✔ cả hai (hành động lặp lại)." },
+      { "title": "used to + V vs be used to + V-ing", "text": "_I used to live alone_ = trước đây tôi sống một mình (giờ không còn). _I'm used to living alone_ = tôi đã quen sống một mình (hiện vẫn sống một mình và thấy bình thường)." },
+      { "title": "be used to vs get used to", "text": "_be used to_ = trạng thái đã quen. _get used to_ = quá trình đang/sẽ làm quen: _I'm not used to it yet, but I'm getting used to it._" }
+    ],
+    "commonErrors": [
+      { "wrong": "I'm used to get up early.", "right": "I'm used to getting up early.", "explain": "Trong be/get used to, _to_ là giới từ nên phải theo sau bằng V-ing. Người Việt thường nghĩ 'to + nguyên mẫu' như want to, need to." },
+      { "wrong": "I use to visit my grandparents every weekend when I was young.", "right": "I used to visit my grandparents every weekend when I was young.", "explain": "Câu khẳng định phải là _used to_ (có -d). Chỉ sau did/didn't mới là _use to_: _Did you use to…? / I didn't use to…_" },
+      { "wrong": "When I was small, I would live in a village.", "right": "When I was small, I used to live in a village.", "explain": "live là trạng thái, không phải hành động lặp lại → không dùng would." },
+      { "wrong": "I used to living in a big city now.", "right": "I'm used to living in a big city now.", "explain": "Thiếu động từ be. 'Đã quen' = _am/is/are used to_; thiếu be thì câu thành vô nghĩa." }
+    ],
+    "examTip": "VSTEP chấm cấu trúc này qua **Writing** và **Speaking**: dùng đúng _used to / would_ khi so sánh quá khứ – hiện tại (_I used to be shy, but…_) là cách nhanh để thể hiện độ đa dạng ngữ pháp ở Speaking Part 1 và thư thân mật Task 1. Ở **Đọc/Nghe**, phân biệt _used to do_ (trước đây, giờ không) với _be used to doing_ (đã quen) giúp tránh bẫy ở câu hỏi chi tiết và suy luận.",
+    "scoringPhrases": [
+      "I used to …, but these days I …",
+      "Every weekend, we would …",
+      "It took me a while to get used to …ing.",
+      "As the eldest child, I'm used to …ing."
+    ],
+    "quiz": [
+      {
+        "id": "u01-tq08",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "I ___ shy, but university has made me much more confident.",
+        "options": ["used to be", "would be", "am used to be", "was used to being"],
+        "answer": 0,
+        "optionNotes": { "1": "be là động từ trạng thái → không dùng would cho thói quen quá khứ.", "2": "Sai dạng: be used to phải đi với V-ing/danh từ, và nghĩa 'đã quen' không hợp.", "3": "Nghĩa 'đã quen với việc là…' không hợp ngữ cảnh 'trước đây tôi nhút nhát'." },
+        "explanation": "Câu so sánh trạng thái trước đây (nhút nhát) với hiện tại (tự tin) → **used to + V**; vì _be_ là trạng thái nên chỉ dùng used to, không dùng would.",
+        "theoryTags": ["EN-GR-USED-TO"]
+      },
+      {
+        "id": "u01-tq09",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "My new flatmate isn't used to ___ (cook) for herself, so she often eats out.",
+        "accepted": ["cooking"],
+        "explanation": "Sau **be used to**, _to_ là giới từ nên động từ theo sau phải ở dạng **V-ing** → _cooking_. Nghĩa: cô ấy chưa quen tự nấu ăn.",
+        "theoryTags": ["EN-GR-USED-TO"]
+      },
+      {
+        "id": "u01-tq10",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 3,
+        "statement": "'I used to live with my grandparents' và 'I'm used to living with my grandparents' có nghĩa giống nhau.",
+        "answer": false,
+        "explanation": "Sai. Câu 1 = trước đây tôi sống với ông bà (giờ không còn). Câu 2 = tôi đã quen sống với ông bà (hiện vẫn đang sống cùng và thấy bình thường). Khác nhau cả về thời gian lẫn nghĩa.",
+        "theoryTags": ["EN-GR-USED-TO"]
+      },
+      {
+        "id": "u01-tq11",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Câu nào **sai**?",
+        "options": [
+          "When we were children, we would play in the street until dark.",
+          "When we were children, we used to play in the street until dark.",
+          "When we were children, we would have a dog called Lucky.",
+          "When we were children, we used to have a dog called Lucky."
+        ],
+        "answer": 2,
+        "optionNotes": { "0": "Đúng: play là hành động lặp lại → would dùng được.", "1": "Đúng: used to dùng được cho cả hành động.", "3": "Đúng: used to dùng được cho trạng thái/sở hữu." },
+        "explanation": "_have a dog_ là **sở hữu (trạng thái)**, không phải hành động lặp lại → không dùng would. Chỉ được nói _we used to have a dog_.",
+        "theoryTags": ["EN-GR-USED-TO"]
+      }
+    ]
+  },
+  {
+    "id": "EN-VO-U01",
+    "lessonId": "u01-relationships",
+    "kind": "vocabulary",
+    "group": "Từ vựng chủ đề",
+    "title": "Từ vựng & collocation: các mối quan hệ",
+    "anchor": "tu-vung-moi-quan-he",
+    "summary": "Cụm động từ (get on with, fall out with, look up to, rely on…), tính từ chỉ tính cách (trustworthy, supportive, considerate…) và collocation (strong bond, close-knit family, generation gap…) để nói và viết về gia đình, bạn bè, đồng nghiệp. Danh sách đầy đủ ở mục Từ vựng của bài.",
+    "intro": "Ở bậc B2, giám khảo đánh giá từ vựng qua **độ chính xác của collocation** (từ nào đi với từ nào) chứ không chỉ số lượng từ khó. Thay vì 'We are very good friends', hãy nói _We have a really **strong bond**_ hoặc _We **get on** really **well**_. Học từ theo cụm, kèm giới từ đi sau.",
+    "forms": [
+      { "label": "Hòa hợp / bất hòa", "pattern": "get on (well) with sb · fall out with sb (over sth) · have an argument with sb · make up (with sb)" },
+      { "label": "Ngưỡng mộ / tin cậy", "pattern": "look up to sb · rely on sb · confide in sb · trust sb with sth" },
+      { "label": "Giữ liên lạc", "pattern": "keep in touch with sb · lose touch with sb · drift apart" },
+      { "label": "Collocation danh từ", "pattern": "a strong/close bond · a close-knit family · the generation gap · sibling rivalry · mutual respect · a mutual friend · peer pressure" }
+    ],
+    "usage": [
+      "Cụm động từ có giới từ đi kèm cố định: get on **with**, fall out **with**, look up **to**, rely **on**, confide **in** — sai giới từ là lỗi collocation.",
+      "Tính từ tích cực: trustworthy, reliable, supportive, considerate, outgoing; tiêu cực: self-centred, bad-tempered.",
+      "Phân biệt người quen (_acquaintance_), đồng nghiệp (_colleague_), họ hàng (_relative_), anh chị em ruột (_sibling_)."
+    ],
+    "examples": [
+      { "text": "I've always got on well with my in-laws.", "translation": "Tôi luôn hòa hợp với gia đình nhà chồng/vợ." },
+      { "text": "There is a strong bond between my mother and her sisters.", "translation": "Mẹ tôi và các dì có một sợi dây gắn bó rất bền chặt." },
+      { "text": "We lost touch after high school, but social media helped us reconnect.", "translation": "Chúng tôi mất liên lạc sau cấp ba, nhưng mạng xã hội đã giúp kết nối lại." },
+      { "text": "Teenagers often face a lot of peer pressure.", "translation": "Thanh thiếu niên thường chịu nhiều áp lực từ bạn bè đồng trang lứa." }
+    ],
+    "commonErrors": [
+      { "wrong": "I rely in my best friend.", "right": "I rely on my best friend.", "explain": "rely luôn đi với **on** (hoặc upon). Học cả cụm, đừng học từ đơn lẻ." },
+      { "wrong": "He is my friend's colleague in my class.", "right": "He is my classmate.", "explain": "colleague chỉ dùng cho đồng nghiệp nơi làm việc; bạn cùng lớp là _classmate_. Tiếng Việt 'bạn' bao trùm nhiều nghĩa nên dễ dùng sai." },
+      { "wrong": "My family is very close-knit with each other.", "right": "My family is very close-knit. / We are very close to each other.", "explain": "close-knit đã mang nghĩa 'gắn bó với nhau', không cần thêm _with each other_." }
+    ],
+    "examTip": "Ở **Speaking Part 1** (gia đình, bạn bè) và **Writing Task 1** (thư cho bạn), dùng 3–4 collocation chính xác như _get on well with, a close-knit family, keep in touch_ giúp nâng điểm tiêu chí Từ vựng. Ở phần **Đọc**, câu hỏi 'từ gần nghĩa nhất' thường hỏi chính các cụm động từ này — hãy đoán nghĩa theo ngữ cảnh câu trước và câu sau.",
+    "scoringPhrases": [
+      "I get on really well with …, because …",
+      "I've always looked up to …",
+      "We come from a close-knit family.",
+      "We try to keep in touch, even though …"
+    ],
+    "quiz": [
+      {
+        "id": "u01-tq12",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 1,
+        "prompt": "You can always ___ Minh. He never breaks a promise.",
+        "options": ["rely on", "fall out with", "look after", "take after"],
+        "answer": 0,
+        "optionNotes": { "1": "fall out with = cãi nhau, giận nhau — trái ý câu sau.", "2": "look after = chăm sóc, không liên quan đến giữ lời hứa.", "3": "take after = giống (bố mẹ, người thân) về ngoại hình/tính cách." },
+        "explanation": "Câu sau (_never breaks a promise_) cho thấy Minh đáng tin → **rely on** = tin cậy, dựa vào.",
+        "theoryTags": ["EN-VO-U01"]
+      },
+      {
+        "id": "u01-tq13",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "Someone you have met a few times but do not know well is ___.",
+        "options": ["an acquaintance", "a sibling", "a relative", "a close friend"],
+        "answer": 0,
+        "optionNotes": { "1": "sibling = anh/chị/em ruột.", "2": "relative = họ hàng.", "3": "close friend = bạn thân — trái với 'không biết rõ'." },
+        "explanation": "**acquaintance** là người quen sơ — đã gặp vài lần nhưng không thân.",
+        "theoryTags": ["EN-VO-U01"]
+      },
+      {
+        "id": "u01-tq14",
+        "type": "fill_blank",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "Even though we live in different countries now, we still keep in ___ through video calls.",
+        "accepted": ["touch", "contact"],
+        "explanation": "Collocation cố định **keep in touch (with sb)** = giữ liên lạc (_keep in contact_ cũng được chấp nhận nhưng _keep in touch_ phổ biến hơn trong văn nói và thư thân mật). Trái nghĩa: _lose touch with sb_ = mất liên lạc.",
+        "theoryTags": ["EN-VO-U01"]
+      }
+    ]
+  },
+  {
+    "id": "EN-SK-READ-MAIN-IDEA",
+    "lessonId": "u01-relationships",
+    "kind": "skill",
+    "group": "Đọc",
+    "title": "Đọc tìm ý chính (main idea)",
+    "anchor": "doc-tim-y-chinh",
+    "summary": "Ý chính là điều **cả đoạn/cả bài** muốn nói — thường nằm ở **câu chủ đề** (câu đầu hoặc câu cuối đoạn). Đáp án đúng phải bao quát toàn bộ nội dung, không quá hẹp (chỉ một chi tiết) cũng không quá rộng.",
+    "intro": "Bài Đọc VSTEP có 4 bài, mỗi bài 10 câu, và hầu như bài nào cũng có câu hỏi kiểu _What is the main idea of the passage?_, _What is the passage mainly about?_ hoặc _What is the best title?_. Đây là dạng câu có thể làm nhanh nếu biết cách — và cũng là nơi bẫy 'đúng nhưng chưa đủ' xuất hiện nhiều nhất.",
+    "forms": [
+      { "label": "Dạng câu hỏi", "pattern": "What is the main idea of the passage? · The passage is mainly about … · Which is the best title for the passage? · What is the main idea of paragraph 2?" },
+      { "label": "Vị trí câu chủ đề", "pattern": "Câu đầu đoạn (thường gặp nhất) · Câu cuối đoạn (kết luận) · Sau từ chuyển ý However/But ở câu 2" }
+    ],
+    "usage": [
+      "**Bước 1:** Đọc câu hỏi trước, xác định hỏi ý chính của **cả bài** hay của **một đoạn**.",
+      "**Bước 2:** Đọc lướt (skim) câu đầu và câu cuối của mỗi đoạn + tiêu đề (nếu có). Chú ý từ chuyển ý _However, In fact, Yet_ — ý chính thường nằm ngay sau chúng.",
+      "**Bước 3:** Tự tóm tắt bài trong 1 câu bằng tiếng Việt trước khi xem đáp án.",
+      "**Bước 4:** Loại đáp án: (a) **quá hẹp** — chỉ là một ví dụ/chi tiết trong một đoạn; (b) **quá rộng** — nói chung chung hơn nội dung bài; (c) **sai lệch** — dùng từ trong bài nhưng trái ý; (d) **không được nhắc đến**.",
+      "Đáp án đúng thường **diễn đạt lại (paraphrase)** chứ không chép nguyên câu trong bài. Đáp án lặp nguyên văn nhiều từ trong bài chưa chắc đúng."
+    ],
+    "examples": [
+      { "text": "Topic sentence: 'Living with grandparents can bring real benefits to young children.'", "translation": "Câu chủ đề: 'Sống cùng ông bà có thể mang lại lợi ích thực sự cho trẻ nhỏ.'", "note": "Các câu sau trong đoạn chỉ là chi tiết minh họa: được kể chuyện, học kỹ năng, được chăm sóc." },
+      { "text": "Too narrow: 'Grandparents tell children stories.'", "translation": "Quá hẹp: 'Ông bà kể chuyện cho trẻ.'", "note": "Chỉ là một chi tiết." },
+      { "text": "Too broad: 'Families are important in society.'", "translation": "Quá rộng: 'Gia đình quan trọng trong xã hội.'", "note": "Đúng chung chung nhưng không phải điều đoạn văn bàn." }
+    ],
+    "commonErrors": [
+      { "wrong": "Chọn đáp án có nhiều từ giống trong bài nhất.", "right": "Chọn đáp án bao quát nội dung của mọi đoạn, kể cả khi dùng từ khác.", "explain": "Người ra đề cố tình đưa từ trong bài vào phương án sai (bẫy 'khớp từ'). Đáp án đúng thường là bản diễn đạt lại." },
+      { "wrong": "Chỉ đọc đoạn đầu rồi chọn ngay.", "right": "Đọc câu chủ đề của tất cả các đoạn rồi mới chọn.", "explain": "Đoạn đầu đôi khi chỉ nêu vấn đề hoặc quan điểm phổ biến mà tác giả sẽ phản bác sau từ _However_." },
+      { "wrong": "Chọn một chi tiết thú vị hoặc gây ấn tượng.", "right": "Hỏi lại: 'Các đoạn khác có nói về điều này không?' — nếu không thì đó là chi tiết.", "explain": "Chi tiết nổi bật dễ nhớ nhưng thường chỉ thuộc một đoạn → quá hẹp." }
+    ],
+    "examTip": "Trong phần Đọc VSTEP, nên làm câu hỏi ý chính **sau cùng** cho mỗi bài: khi đã làm các câu chi tiết, bạn hiểu bài rõ hơn và chọn nhanh, chính xác hơn. Kỹ năng tìm câu chủ đề cũng giúp ở **Writing**: mỗi đoạn thân bài của bạn nên bắt đầu bằng một câu chủ đề rõ ràng.",
+    "quiz": [
+      {
+        "id": "u01-tq15",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Đoạn văn: 'Many people believe that online friendships are less real than face-to-face ones. However, research shows that people who meet online often share their feelings more openly, and many of these friendships last for years.' — Ý chính của đoạn là gì?",
+        "options": [
+          "Online friendships can be as meaningful as face-to-face ones.",
+          "Many people think online friendships are less real.",
+          "People should stop meeting friends face to face.",
+          "Research about friendship is often wrong."
+        ],
+        "answer": 0,
+        "optionNotes": { "1": "Đây là quan điểm phổ biến mà tác giả phản bác sau _However_ — không phải ý chính.", "2": "Đoạn văn không khuyên điều này — quá xa nội dung.", "3": "Quá rộng và sai lệch: đoạn văn dùng nghiên cứu làm bằng chứng chứ không chê nghiên cứu." },
+        "explanation": "Ý chính nằm sau từ chuyển ý **However**: nghiên cứu cho thấy tình bạn trên mạng cũng cởi mở và bền lâu → tình bạn trên mạng có thể ý nghĩa như tình bạn ngoài đời.",
+        "theoryTags": ["EN-SK-READ-MAIN-IDEA"]
+      },
+      {
+        "id": "u01-tq16",
+        "type": "true_false",
+        "skill": "reading",
+        "difficulty": 1,
+        "statement": "Phương án chỉ đề cập đến một ví dụ trong một đoạn thường là phương án 'quá hẹp', không phải ý chính của cả bài.",
+        "answer": true,
+        "explanation": "Đúng. Ý chính phải bao quát nội dung của toàn bài; một ví dụ hay chi tiết chỉ thuộc một đoạn thì quá hẹp.",
+        "theoryTags": ["EN-SK-READ-MAIN-IDEA"]
+      },
+      {
+        "id": "u01-tq17",
+        "type": "multi_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Chọn TẤT CẢ các vị trí thường chứa ý chính của một đoạn văn.",
+        "options": ["Câu đầu đoạn", "Câu ngay sau _However_ / _In fact_ khi tác giả đổi hướng", "Câu cuối đoạn (kết luận)", "Câu chứa con số hoặc tên riêng"],
+        "answers": [0, 1, 2],
+        "explanation": "Câu chủ đề thường ở đầu đoạn, ở cuối đoạn (dạng kết luận) hoặc ngay sau từ chuyển ý khi tác giả phản bác một quan điểm. Câu chứa số liệu, tên riêng thường là **chi tiết minh họa**.",
+        "theoryTags": ["EN-SK-READ-MAIN-IDEA"]
+      }
+    ]
+  },
+  {
+    "id": "EN-WR-T1-INFORMAL",
+    "lessonId": "u01-relationships",
+    "kind": "skill",
+    "group": "Viết",
+    "title": "Writing Task 1: email/thư thân mật",
+    "anchor": "viet-thu-than-mat",
+    "summary": "Thư thân mật VSTEP Task 1: **≥120 từ** (nên 130–160), dàn bài 5 phần, **mỗi gạch đầu dòng của đề = 1 đoạn thân bài**, giọng văn thân mật (viết tắt, cụm động từ, câu hỏi tu từ) và chào/kết đúng cặp (Hi + tên → Best wishes).",
+    "source": "plan.md mục 7.4c",
+    "intro": "Task 1 chiếm 1/3 điểm Viết. Lỗi nặng nhất không phải ngữ pháp mà là **thiếu ý đề yêu cầu** — tiêu chí Hoàn thành nhiệm vụ bị trừ ngay. Thư thân mật (gửi bạn bè, người thân) thường gặp ở các chủ đề: kể về bản thân/gia đình, khuyên nhủ, mời, cảm ơn, xin lỗi, kể chuyện.",
+    "forms": [
+      { "label": "1. Lời chào", "pattern": "Hi Anna, / Dear Tom, / Hello Mai," },
+      { "label": "2. Mở đầu (1–2 câu)", "pattern": "Thanks for your email. It was great to hear from you! / Sorry I haven't written for ages — I've been really busy with …" },
+      { "label": "3. Thân bài (2–3 đoạn)", "pattern": "MỖI đoạn = 1 gạch đầu dòng của đề, đúng thứ tự: Anyway, you asked about … / As for … / Oh, and about …" },
+      { "label": "4. Kết thư (1–2 câu)", "pattern": "Write back soon and tell me all your news! / Can't wait to see you. / Let me know what you think." },
+      { "label": "5. Chào cuối + tên", "pattern": "Best wishes, / Take care, / Love, / Lots of love, + tên" }
+    ],
+    "usage": [
+      "**Quy tắc vàng — trả lời MỌI gạch đầu dòng:** đề có 3 yêu cầu thì viết 3 đoạn thân bài, mỗi đoạn mở bằng một câu cho thấy rõ bạn đang trả lời yêu cầu nào. Gạch chân từ để hỏi trong đề (what, why, how, who) để không bỏ sót ý phụ (ví dụ: 'who… **and why**').",
+      "**Giọng thân mật:** dùng dạng viết tắt (I'm, don't, it's), cụm động từ (get on with, catch up), từ nối thân mật (Anyway, By the way, So, Actually), câu hỏi trực tiếp với người nhận (How about you?), câu cảm thán (It was amazing!).",
+      "**Không** dùng văn phong trang trọng trong thư thân mật: tránh _I am writing to inform you…_, _Yours faithfully_, _I would be grateful if…_.",
+      "**Không chép nguyên câu đề** — diễn đạt lại bằng từ của mình; giám khảo không tính các cụm chép lại là năng lực ngôn ngữ của bạn.",
+      "Viết 130–160 từ: đủ để phát triển từng ý mà vẫn còn thời gian (khoảng 20 phút) cho Task 2. Dành 2 phút cuối kiểm tra -s/-es, thì quá khứ, mạo từ."
+    ],
+    "examples": [
+      { "text": "Thanks for your email — it was so nice to hear from you!", "translation": "Cảm ơn email của cậu — nhận được tin cậu vui lắm!", "note": "Mở đầu thân mật." },
+      { "text": "Anyway, you asked me about my family, so here goes.", "translation": "À, cậu hỏi về gia đình mình, thế thì kể nhé.", "note": "Chuyển sang gạch đầu dòng 1." },
+      { "text": "As for my best friend, we've known each other since we were six.", "translation": "Còn về bạn thân của mình thì bọn mình quen nhau từ năm sáu tuổi.", "note": "Chuyển sang yêu cầu tiếp theo." },
+      { "text": "Anyway, I'd better go now. Write back soon!", "translation": "Thôi, giờ mình phải đi đây. Nhớ viết thư lại sớm nhé!", "note": "Kết thư." }
+    ],
+    "contrasts": [
+      { "title": "Thân mật vs trang trọng", "text": "Thân mật: _Hi Jack, … Thanks for your email … Best wishes, Nam_. Trang trọng: _Dear Mr Brown, … I am writing to … Yours sincerely, Nguyen Van Nam_. Hai giọng văn không được trộn lẫn trong một bức thư." }
+    ],
+    "commonErrors": [
+      { "wrong": "Bỏ qua một gạch đầu dòng vì 'không biết viết gì', bù lại bằng cách viết dài các ý khác.", "right": "Viết đủ mọi yêu cầu, mỗi yêu cầu ít nhất 2–3 câu (nêu ý + giải thích/ví dụ).", "explain": "Thiếu một ý đề yêu cầu là lỗi mất điểm nặng nhất ở tiêu chí Hoàn thành nhiệm vụ, dù bài đủ 120 từ." },
+      { "wrong": "Hi Jack, … I am writing to inform you about my family. … Yours faithfully,", "right": "Hi Jack, … Thanks for your email! You asked about my family … Best wishes,", "explain": "Sai giọng văn: cụm mở đầu và câu chào cuối trang trọng không phù hợp khi viết cho bạn." },
+      { "wrong": "Dear my friend Jack,", "right": "Dear Jack, / Hi Jack,", "explain": "Dịch từng chữ 'gửi bạn của tôi'. Tiếng Anh không đặt _my friend_ trong lời chào." },
+      { "wrong": "Viết đúng 100 từ rất cẩn thận.", "right": "Viết ít nhất 120 từ, lý tưởng 130–160 từ.", "explain": "Thiếu số từ tối thiểu bị trừ điểm Hoàn thành nhiệm vụ." }
+    ],
+    "examTip": "Trước khi viết, dành 2–3 phút: (1) xác định người nhận → giọng văn; (2) đánh số các yêu cầu trong đề, kể cả ý phụ như 'and why'; (3) phác dàn ý 5 phần. Sau khi viết, đối chiếu lại từng gạch đầu dòng: mỗi yêu cầu đã có đoạn riêng chưa? Gắn thêm 1–2 cấu trúc ghi điểm (used to, câu điều kiện, mệnh đề quan hệ) vào thân bài để tăng điểm Ngữ pháp.",
+    "scoringPhrases": [
+      "It was great to hear from you!",
+      "Sorry it's taken me so long to reply.",
+      "Anyway, you asked me about …",
+      "As for …, …",
+      "Why don't you …? / If I were you, I'd …",
+      "Write back soon and let me know how you're getting on!"
+    ],
+    "quiz": [
+      {
+        "id": "u01-tq18",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 1,
+        "prompt": "Bạn viết email cho bạn thân. Câu kết thư nào phù hợp nhất?",
+        "options": ["Best wishes,", "Yours faithfully,", "Yours sincerely,", "Respectfully yours,"],
+        "answer": 0,
+        "optionNotes": { "1": "Dùng trong thư trang trọng mở đầu bằng Dear Sir or Madam.", "2": "Dùng trong thư trang trọng mở đầu bằng Dear Mr/Ms + họ.", "3": "Rất trang trọng, hầu như không dùng trong thư cho bạn." },
+        "explanation": "Thư thân mật kết bằng **Best wishes, / Take care, / Love,** — tương ứng với lời chào _Hi/Dear + tên_.",
+        "theoryTags": ["EN-WR-T1-INFORMAL"]
+      },
+      {
+        "id": "u01-tq19",
+        "type": "true_false",
+        "skill": "writing",
+        "difficulty": 2,
+        "statement": "Nếu đề có 3 gạch đầu dòng, bạn có thể bỏ 1 ý miễn là tổng số từ vẫn trên 120.",
+        "answer": false,
+        "explanation": "Sai. Đủ số từ **không bù** được cho ý bị thiếu. Mỗi gạch đầu dòng là một yêu cầu bắt buộc của tiêu chí Hoàn thành nhiệm vụ; thiếu một ý là mất điểm nặng nhất.",
+        "theoryTags": ["EN-WR-T1-INFORMAL"]
+      },
+      {
+        "id": "u01-tq20",
+        "type": "multi_choice",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Chọn TẤT CẢ các đặc điểm phù hợp với thư thân mật.",
+        "options": ["Dùng dạng viết tắt: I'm, don't, can't", "Mở đầu bằng 'I am writing to inform you that…'", "Dùng từ nối như Anyway, By the way", "Hỏi lại người nhận: How about you?", "Kết bằng 'Yours faithfully'"],
+        "answers": [0, 2, 3],
+        "explanation": "Viết tắt, từ nối thân mật và câu hỏi trực tiếp với người nhận là dấu hiệu giọng văn thân mật. _I am writing to inform you_ và _Yours faithfully_ thuộc thư trang trọng.",
+        "theoryTags": ["EN-WR-T1-INFORMAL"]
+      }
+    ]
+  }
+]

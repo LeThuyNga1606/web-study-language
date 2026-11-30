@@ -1,0 +1,353 @@
+{
+  "id": "l01-family",
+  "objectives": [
+    "Dùng đúng **不但…而且…** (và 不仅…还/也…), đặc biệt là **vị trí chủ ngữ** khi hai vế cùng hoặc khác chủ ngữ.",
+    "Dùng **既…又… / 既…也…** để miêu tả hai đặc điểm song song, phân biệt với 又…又… và 不但…而且….",
+    "Nắm 24 từ về gia đình, bạn bè và các mối quan hệ cùng các **cụm từ cố định** (保持联系, 互相帮助, 照顾老人…), tránh bẫy từ Hán Việt (感情, 理解, 照顾).",
+    "Áp dụng chiến thuật **Đọc P1** (chọn từ điền chỗ trống): xác định từ loại, kết hợp từ, loại trừ.",
+    "Viết đoạn văn **≥ 80 chữ** giới thiệu một người thân hoặc bạn bè theo dạng **Viết P2**."
+  ],
+  "warmUp": "Hãy nghĩ về một người thân hoặc một người bạn mà bạn quý nhất. Nếu chỉ được dùng **hai tính từ** để miêu tả người đó, bạn sẽ chọn hai từ nào? Bạn có biết cách nói \"anh ấy **không những** … **mà còn** …\" và \"cô ấy **vừa** … **vừa** …\" bằng tiếng Trung không?",
+  "vocab": [
+    {
+      "id": "l01-v01",
+      "word": "家庭",
+      "pos": "n",
+      "pinyin": "jiātíng",
+      "hanViet": "gia đình",
+      "meaning": "gia đình (đơn vị gia đình, hộ gia đình)",
+      "example": "我出生在一个普通的家庭。",
+      "exampleTranslation": "Tôi sinh ra trong một gia đình bình thường.",
+      "collocations": ["家庭成员", "幸福的家庭", "家庭生活"]
+    },
+    {
+      "id": "l01-v02",
+      "word": "亲戚",
+      "pos": "n",
+      "pinyin": "qīnqi",
+      "hanViet": "thân thích",
+      "meaning": "họ hàng, bà con",
+      "example": "春节的时候，我们常常去亲戚家拜年。",
+      "exampleTranslation": "Dịp Tết, chúng tôi thường đến nhà họ hàng chúc Tết.",
+      "collocations": ["走亲戚", "亲戚朋友"]
+    },
+    {
+      "id": "l01-v03",
+      "word": "父亲",
+      "pos": "n",
+      "pinyin": "fùqīn",
+      "hanViet": "phụ thân",
+      "meaning": "cha, bố (trang trọng hơn 爸爸)",
+      "example": "我父亲是一名医生，工作非常忙。",
+      "exampleTranslation": "Bố tôi là bác sĩ, công việc rất bận.",
+      "collocations": ["父亲节"]
+    },
+    {
+      "id": "l01-v04",
+      "word": "母亲",
+      "pos": "n",
+      "pinyin": "mǔqīn",
+      "hanViet": "mẫu thân",
+      "meaning": "mẹ (trang trọng hơn 妈妈)",
+      "example": "母亲节那天，我给母亲买了一束花。",
+      "exampleTranslation": "Hôm Ngày của Mẹ, tôi mua tặng mẹ một bó hoa.",
+      "collocations": ["母亲节"]
+    },
+    {
+      "id": "l01-v05",
+      "word": "孙子",
+      "pos": "n",
+      "pinyin": "sūnzi",
+      "hanViet": "tôn tử",
+      "meaning": "cháu trai (con của con trai); cháu gái là 孙女",
+      "example": "爷爷最喜欢跟孙子一起下棋。",
+      "exampleTranslation": "Ông nội thích nhất là chơi cờ với cháu trai.",
+      "collocations": ["孙女", "孙子孙女"]
+    },
+    {
+      "id": "l01-v06",
+      "word": "邻居",
+      "pos": "n",
+      "pinyin": "línjū",
+      "hanViet": "lân cư",
+      "meaning": "hàng xóm",
+      "example": "我们和邻居的关系很好，常常互相帮忙。",
+      "exampleTranslation": "Chúng tôi và hàng xóm có quan hệ rất tốt, thường giúp đỡ lẫn nhau.",
+      "collocations": ["老邻居", "邻居家"]
+    },
+    {
+      "id": "l01-v07",
+      "word": "关系",
+      "pos": "n",
+      "pinyin": "guānxì",
+      "hanViet": "quan hệ",
+      "meaning": "quan hệ, mối quan hệ",
+      "example": "他跟同事的关系不太好。",
+      "exampleTranslation": "Quan hệ giữa anh ấy và đồng nghiệp không tốt lắm.",
+      "collocations": ["跟……的关系", "关系很好", "没关系"]
+    },
+    {
+      "id": "l01-v08",
+      "word": "感情",
+      "pos": "n",
+      "pinyin": "gǎnqíng",
+      "hanViet": "cảm tình",
+      "meaning": "tình cảm (KHÔNG phải \"có cảm tình\" = 有好感)",
+      "example": "他们俩结婚多年，感情一直很好。",
+      "exampleTranslation": "Hai người họ kết hôn nhiều năm, tình cảm vẫn luôn rất tốt.",
+      "collocations": ["感情很深", "感情很好", "有感情"]
+    },
+    {
+      "id": "l01-v09",
+      "word": "友谊",
+      "pos": "n",
+      "pinyin": "yǒuyì",
+      "hanViet": "hữu nghị",
+      "meaning": "tình bạn, tình hữu nghị",
+      "example": "我们的友谊已经有二十年了。",
+      "exampleTranslation": "Tình bạn của chúng tôi đã được hai mươi năm rồi.",
+      "collocations": ["我们的友谊", "友谊第一"]
+    },
+    {
+      "id": "l01-v10",
+      "word": "互相",
+      "pos": "adv",
+      "pinyin": "hùxiāng",
+      "hanViet": "hỗ tương",
+      "meaning": "lẫn nhau, với nhau (đứng trước động từ)",
+      "example": "好朋友应该互相帮助。",
+      "exampleTranslation": "Bạn tốt nên giúp đỡ lẫn nhau.",
+      "collocations": ["互相帮助", "互相理解", "互相尊重", "互相信任"]
+    },
+    {
+      "id": "l01-v11",
+      "word": "照顾",
+      "pos": "v",
+      "pinyin": "zhàogù",
+      "hanViet": "chiếu cố",
+      "meaning": "chăm sóc, trông nom (KHÔNG phải \"chiếu cố, nhân nhượng\")",
+      "example": "姐姐在医院照顾生病的妈妈。",
+      "exampleTranslation": "Chị gái ở bệnh viện chăm sóc mẹ bị ốm.",
+      "collocations": ["照顾孩子", "照顾老人", "照顾好自己"]
+    },
+    {
+      "id": "l01-v12",
+      "word": "陪",
+      "pos": "v",
+      "pinyin": "péi",
+      "hanViet": "bồi",
+      "meaning": "đi cùng, ở bên, bầu bạn (với ai)",
+      "example": "周末我常常陪父母去公园散步。",
+      "exampleTranslation": "Cuối tuần tôi thường đi cùng bố mẹ ra công viên đi dạo.",
+      "collocations": ["陪……聊天", "陪……去……", "陪着"]
+    },
+    {
+      "id": "l01-v13",
+      "word": "关心",
+      "pos": "v",
+      "pinyin": "guānxīn",
+      "hanViet": "quan tâm",
+      "meaning": "quan tâm, lo lắng cho",
+      "example": "老师很关心我们的学习和生活。",
+      "exampleTranslation": "Thầy giáo rất quan tâm đến việc học và cuộc sống của chúng tôi.",
+      "collocations": ["关心别人", "关心父母的身体"]
+    },
+    {
+      "id": "l01-v14",
+      "word": "尊重",
+      "pos": "v",
+      "pinyin": "zūnzhòng",
+      "hanViet": "tôn trọng",
+      "meaning": "tôn trọng",
+      "example": "父母应该尊重孩子的选择。",
+      "exampleTranslation": "Cha mẹ nên tôn trọng lựa chọn của con cái.",
+      "collocations": ["互相尊重", "尊重老人", "尊重别人的意见"]
+    },
+    {
+      "id": "l01-v15",
+      "word": "理解",
+      "pos": "v",
+      "pinyin": "lǐjiě",
+      "hanViet": "lý giải",
+      "meaning": "hiểu, thông cảm (KHÔNG phải \"giải thích\" = 解释)",
+      "example": "我理解你的心情，别太难过了。",
+      "exampleTranslation": "Tôi hiểu tâm trạng của bạn, đừng buồn quá.",
+      "collocations": ["互相理解", "理解父母", "不能理解"]
+    },
+    {
+      "id": "l01-v16",
+      "word": "支持",
+      "pos": "v",
+      "pinyin": "zhīchí",
+      "hanViet": "chi trì",
+      "meaning": "ủng hộ",
+      "example": "我的家人一直很支持我的决定。",
+      "exampleTranslation": "Gia đình tôi luôn rất ủng hộ quyết định của tôi.",
+      "collocations": ["支持我的决定", "得到……的支持"]
+    },
+    {
+      "id": "l01-v17",
+      "word": "信任",
+      "pos": "v/n",
+      "pinyin": "xìnrèn",
+      "hanViet": "tín nhiệm",
+      "meaning": "tin tưởng, tín nhiệm; lòng tin",
+      "example": "朋友之间最重要的是互相信任。",
+      "exampleTranslation": "Giữa bạn bè với nhau, điều quan trọng nhất là tin tưởng lẫn nhau.",
+      "collocations": ["互相信任", "得到信任"]
+    },
+    {
+      "id": "l01-v18",
+      "word": "联系",
+      "pos": "v/n",
+      "pinyin": "liánxì",
+      "hanViet": "liên hệ",
+      "meaning": "liên lạc, liên hệ; sự liên lạc",
+      "example": "毕业以后，我们还常常联系。",
+      "exampleTranslation": "Sau khi tốt nghiệp, chúng tôi vẫn thường liên lạc.",
+      "collocations": ["保持联系", "跟……联系", "联系方式"]
+    },
+    {
+      "id": "l01-v19",
+      "word": "性格",
+      "pos": "n",
+      "pinyin": "xìnggé",
+      "hanViet": "tính cách",
+      "meaning": "tính cách",
+      "example": "她的性格很开朗，朋友很多。",
+      "exampleTranslation": "Tính cách cô ấy rất cởi mở, có rất nhiều bạn.",
+      "collocations": ["性格开朗", "性格内向", "性格不同"]
+    },
+    {
+      "id": "l01-v20",
+      "word": "脾气",
+      "pos": "n",
+      "pinyin": "píqi",
+      "hanViet": "tì khí",
+      "meaning": "tính khí, tính nết (hay cáu hay không)",
+      "example": "我爸爸脾气很好，很少生气。",
+      "exampleTranslation": "Bố tôi tính rất hiền, hiếm khi nổi giận.",
+      "collocations": ["脾气好", "脾气不好", "发脾气"]
+    },
+    {
+      "id": "l01-v21",
+      "word": "热情",
+      "pos": "adj/n",
+      "pinyin": "rèqíng",
+      "hanViet": "nhiệt tình",
+      "meaning": "nhiệt tình, niềm nở; lòng nhiệt tình",
+      "example": "我的邻居对人非常热情。",
+      "exampleTranslation": "Hàng xóm của tôi đối với mọi người rất niềm nở.",
+      "collocations": ["对人热情", "热情地欢迎"]
+    },
+    {
+      "id": "l01-v22",
+      "word": "耐心",
+      "pos": "adj/n",
+      "pinyin": "nàixīn",
+      "hanViet": "nại tâm",
+      "meaning": "kiên nhẫn; sự kiên nhẫn",
+      "example": "奶奶教我做菜的时候特别耐心。",
+      "exampleTranslation": "Lúc bà dạy tôi nấu ăn, bà đặc biệt kiên nhẫn.",
+      "collocations": ["有耐心", "耐心地解释", "没有耐心"]
+    },
+    {
+      "id": "l01-v23",
+      "word": "幽默",
+      "pos": "adj",
+      "pinyin": "yōumò",
+      "hanViet": "u mặc",
+      "meaning": "hài hước, dí dỏm",
+      "example": "我的同桌很幽默，常常让大家哈哈大笑。",
+      "exampleTranslation": "Bạn cùng bàn của tôi rất hài hước, thường làm mọi người cười phá lên.",
+      "collocations": ["很幽默", "幽默的人"]
+    },
+    {
+      "id": "l01-v24",
+      "word": "羡慕",
+      "pos": "v",
+      "pinyin": "xiànmù",
+      "hanViet": "tiện mộ",
+      "meaning": "ngưỡng mộ, thèm muốn (mong có được như người khác)",
+      "example": "我很羡慕他有一个幸福的家庭。",
+      "exampleTranslation": "Tôi rất ngưỡng mộ anh ấy có một gia đình hạnh phúc.",
+      "collocations": ["羡慕别人", "让人羡慕"]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l01-apply-1",
+      "title": "Viết đoạn văn giới thiệu một người thân hoặc bạn bè (Viết P2)",
+      "mode": "writing",
+      "situation": "Trang web học tiếng Trung của trường bạn đang mở chuyên mục \"Người quan trọng nhất với tôi\". Bạn muốn gửi một đoạn văn ngắn giới thiệu một người thân hoặc một người bạn.",
+      "prompt": "请以\"我最好的朋友\"或\"我的家人\"为题，写一段话，介绍一位家人或朋友：他/她是谁，性格怎么样，你们之间发生过什么事。要求：不少于80字，用上\"不但……而且……\"和\"既……又……\"。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": ["不但…而且…", "既…又…"],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên** (không tính dấu câu càng tốt).",
+        "Có câu mở đầu giới thiệu người đó là ai, quan hệ với bạn thế nào.",
+        "Dùng đúng **不但…而且…**: cùng chủ ngữ → chủ ngữ đứng trước 不但; vế sau tăng tiến.",
+        "Dùng đúng **既…又…**: một chủ ngữ, hai đặc điểm cùng loại, **không thêm 是** trước tính từ.",
+        "Có **một ví dụ / sự việc cụ thể** chứng minh tính cách của người đó.",
+        "Có câu kết nói cảm nghĩ của bạn; dùng ít nhất 3 từ mới của bài (照顾, 陪, 关心, 联系, 性格…)."
+      ],
+      "modelAnswer": "我最好的朋友叫李明，我们是在大学认识的。他既聪明又幽默，大家都喜欢跟他聊天。李明不但学习很好，而且对人特别热情，同学们遇到问题都喜欢找他帮忙。有一次我生病了，他每天来宿舍照顾我，还陪我去医院看病。毕业以后，虽然我们在不同的城市工作，但是一直保持联系。我觉得有这样的朋友真幸福。",
+      "modelNotes": "**Bố cục 3 phần**: (1) giới thiệu người bạn và hoàn cảnh quen nhau; (2) tính cách — dùng **既聪明又幽默** và **不但学习很好，而且对人特别热情** (cùng chủ ngữ 李明 nên đứng trước 不但), kèm một **sự việc cụ thể** (lúc ốm được bạn chăm sóc, đưa đi viện) để chứng minh; (3) hiện tại vẫn **保持联系** + cảm nghĩ. Bài dùng nhiều từ của bài (幽默, 热情, 照顾, 陪, 保持联系) và thêm một cặp liên từ đã học (虽然…但是…) → câu văn đa dạng. Độ dài khoảng 125 chữ Hán, vượt yêu cầu 80 chữ nhưng không quá dài để kịp thời gian.",
+      "theoryTags": ["ZH-GR-BUDAN-ERQIE", "ZH-GR-JI-YOU"]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**不但…而且…** (không những… mà còn…): vế sau phải **tăng tiến** so với vế trước; không ghép 不但 với 但是.",
+      "Cùng chủ ngữ → **chủ ngữ + 不但…，而且…**; khác chủ ngữ → **不但 + CN1…，而且 + CN2 + 也…**.",
+      "**不仅…还/也…** nghĩa như 不但…而且… nhưng trang trọng hơn, hay gặp trong bài đọc.",
+      "**既…又… / 既…也…**: một chủ ngữ, hai đặc điểm song song cùng loại; 既 đứng **sau** chủ ngữ; không thêm 是 trước tính từ.",
+      "Học từ theo **cụm**: 保持联系, 互相帮助 / 理解 / 信任, 照顾老人, 陪父母, 性格开朗, 发脾气; 互相 luôn đứng trước động từ.",
+      "Cẩn thận từ Hán Việt: **感情** = tình cảm, **理解** = hiểu, **照顾** = chăm sóc.",
+      "Đọc P1: **từ loại → kết hợp từ → loại trừ**, mỗi từ trong ngân hàng chỉ dùng một lần."
+    ],
+    "phrases": [
+      {
+        "text": "他不但聪明，而且很努力。",
+        "pinyin": "Tā búdàn cōngming, érqiě hěn nǔlì.",
+        "translation": "Anh ấy không những thông minh mà còn rất chăm chỉ."
+      },
+      {
+        "text": "不但我喜欢她，而且我的家人也喜欢她。",
+        "pinyin": "Búdàn wǒ xǐhuan tā, érqiě wǒ de jiārén yě xǐhuan tā.",
+        "translation": "Không chỉ tôi thích cô ấy mà gia đình tôi cũng thích cô ấy."
+      },
+      {
+        "text": "她既温柔又耐心。",
+        "pinyin": "Tā jì wēnróu yòu nàixīn.",
+        "translation": "Cô ấy vừa dịu dàng vừa kiên nhẫn."
+      },
+      {
+        "text": "他既是我的哥哥，也是我最好的朋友。",
+        "pinyin": "Tā jì shì wǒ de gēge, yě shì wǒ zuì hǎo de péngyou.",
+        "translation": "Anh ấy vừa là anh trai tôi, cũng là người bạn thân nhất của tôi."
+      },
+      {
+        "text": "好朋友应该互相帮助、互相信任。",
+        "pinyin": "Hǎo péngyou yīnggāi hùxiāng bāngzhù, hùxiāng xìnrèn.",
+        "translation": "Bạn tốt nên giúp đỡ nhau và tin tưởng nhau."
+      },
+      {
+        "text": "毕业以后，我们一直保持联系。",
+        "pinyin": "Bìyè yǐhòu, wǒmen yìzhí bǎochí liánxì.",
+        "translation": "Sau khi tốt nghiệp, chúng tôi vẫn luôn giữ liên lạc."
+      },
+      {
+        "text": "周末我常常陪父母去公园散步。",
+        "pinyin": "Zhōumò wǒ chángcháng péi fùmǔ qù gōngyuán sànbù.",
+        "translation": "Cuối tuần tôi thường đi cùng bố mẹ ra công viên đi dạo."
+      },
+      {
+        "text": "我爸爸脾气很好，很少发脾气。",
+        "pinyin": "Wǒ bàba píqi hěn hǎo, hěn shǎo fā píqi.",
+        "translation": "Bố tôi tính rất hiền, hiếm khi nổi cáu."
+      }
+    ]
+  }
+}

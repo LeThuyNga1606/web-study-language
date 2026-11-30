@@ -1,0 +1,412 @@
+[
+  {
+    "id": "u02-q01",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "prompt": "If you miss the ___, your assignment will not be accepted.",
+    "options": ["deadline", "headline", "timeline", "guideline"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_headline_ = tiêu đề bài báo.",
+      "2": "_timeline_ = dòng thời gian, tiến độ tổng thể — không đi với _miss_ theo nghĩa “trễ hạn”.",
+      "3": "_guideline_ = hướng dẫn, nguyên tắc."
+    },
+    "explanation": "Collocation **miss a deadline** = trễ hạn chót; vế sau “bài sẽ không được nhận” khớp với nghĩa này.",
+    "theoryTags": ["EN-VO-U02"]
+  },
+  {
+    "id": "u02-q02",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "prompt": "Physical education is ___ for all students until Year 9, so nobody can choose not to take it.",
+    "options": ["compulsory", "optional", "extracurricular", "voluntary"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_optional_ = tự chọn — trái với “không ai được chọn không học”.",
+      "2": "_extracurricular_ = ngoại khóa, nằm ngoài chương trình chính và thường tự nguyện.",
+      "3": "_voluntary_ = tự nguyện — trái nghĩa với ý của câu."
+    },
+    "explanation": "Vế sau _nobody can choose not to take it_ cho thấy môn này **bắt buộc** → **compulsory**.",
+    "theoryTags": ["EN-VO-U02"]
+  },
+  {
+    "id": "u02-q03",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "bank": ["enrol on", "drop out of", "catch up with", "graduate from", "revise for"],
+    "prompt": "After two weeks off sick, Huy had to study extra hard to ___ the rest of the class.",
+    "answer": 2,
+    "explanation": "Nghỉ ốm nên bị chậm hơn lớp → cần **catch up with** (theo kịp) các bạn. Các cụm khác không đi với tân ngữ _the rest of the class_: không thể _enrol on / graduate from / revise for_ “các bạn trong lớp”, còn _drop out of the class_ (bỏ học) trái với _study extra hard_.",
+    "theoryTags": ["EN-VO-U02"]
+  },
+  {
+    "id": "u02-q04",
+    "type": "multi_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "Which verbs collocate naturally with “a degree”? Choose ALL correct answers.",
+    "options": ["do a degree", "make a degree", "earn a degree", "learn a degree", "take a degree"],
+    "answers": [0, 2, 4],
+    "explanation": "Tiếng Anh nói **do / take / earn (get) a degree**. _make a degree_ và _learn a degree_ là lỗi dịch từ tiếng Việt (“làm bằng”, “học bằng”): _learn_ đi với kỹ năng/môn học (learn English), không đi với bằng cấp.",
+    "theoryTags": ["EN-VO-U02"]
+  },
+  {
+    "id": "u02-q05",
+    "type": "true_false",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "statement": "Câu sau dùng từ đúng: “She failed in the university entrance exam, so she is retaking it next year.”",
+    "answer": false,
+    "explanation": "**fail** là ngoại động từ: _fail an exam_, không có _in_. Câu đúng: _She **failed the** university entrance exam…_ (Lỗi do dịch “trượt _trong_ kỳ thi”.) Phần _she is retaking it next year_ thì đúng — hiện tại tiếp diễn cho kế hoạch đã sắp xếp.",
+    "theoryTags": ["EN-VO-U02"]
+  },
+  {
+    "id": "u02-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "I ___ in Da Nang for three years when I was a child, but now I live in Hanoi.",
+    "options": ["lived", "have lived", "have been living", "had been lived"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Hiện tại hoàn thành không đi với mốc đã kết thúc _when I was a child_; hơn nữa bây giờ tôi không còn sống ở Đà Nẵng.",
+      "2": "Hoàn thành tiếp diễn hàm ý vẫn đang sống ở đó — mâu thuẫn với _now I live in Hanoi_.",
+      "3": "Sai cấu trúc (bị động không áp dụng với _live_)."
+    },
+    "explanation": "_for three years_ không tự động đòi hiện tại hoàn thành: khoảng ba năm này **đã kết thúc** (_when I was a child_) → **quá khứ đơn**.",
+    "theoryTags": ["EN-GR-PRES-PERF"]
+  },
+  {
+    "id": "u02-q07",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 1,
+    "prompt": "“Have you ___ studied online?” — “No, never. This would be my first time.”",
+    "accepted": ["ever"],
+    "explanation": "Câu hỏi về **kinh nghiệm** trong đời (tính đến nay) dùng hiện tại hoàn thành + **ever** đặt giữa chủ ngữ và V3: _Have you ever…?_",
+    "theoryTags": ["EN-GR-PRES-PERF"]
+  },
+  {
+    "id": "u02-q08",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "Our English teacher ___ at this school since 2015, so she knows almost every student.",
+    "options": ["has taught", "taught", "teaches", "is teaching"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Quá khứ đơn hàm ý cô không còn dạy ở đây, mâu thuẫn với _knows_ ở hiện tại, và không đi với _since_.",
+      "2": "Hiện tại đơn không dùng với _since_ để nói khoảng thời gian kéo đến nay.",
+      "3": "Hiện tại tiếp diễn không dùng với _since_ (lỗi do dịch “cô ấy đang dạy từ 2015”)."
+    },
+    "explanation": "**since 2015** + hành động bắt đầu trong quá khứ và **vẫn tiếp tục** đến nay → hiện tại hoàn thành _has taught_ (dạng _has been teaching_ cũng đúng nhưng không có trong các phương án).",
+    "theoryTags": ["EN-GR-PRES-PERF"]
+  },
+  {
+    "id": "u02-q09",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu sau đúng ngữ pháp: “I have finished my bachelor's degree last year.”",
+    "answer": false,
+    "explanation": "**last year** là mốc thời gian đã kết thúc → phải dùng quá khứ đơn: _I **finished** my bachelor's degree last year._ Chữ “đã” trong tiếng Việt không có nghĩa là phải dùng _have + V3_.",
+    "theoryTags": ["EN-GR-PRES-PERF"]
+  },
+  {
+    "id": "u02-q10",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Nga looks exhausted. She ___ (study) without a break since 6 a.m., and she still hasn't finished the chapter.",
+    "accepted": ["has been studying", "'s been studying"],
+    "explanation": "Hành động **kéo dài liên tục** từ 6 giờ sáng đến bây giờ (_without a break, since 6 a.m._), **chưa xong** (_still hasn't finished_) và để lại **dấu hiệu** (_looks exhausted_) → hiện tại hoàn thành tiếp diễn _has been studying_.",
+    "theoryTags": ["EN-GR-PRES-PERF-CONT"]
+  },
+  {
+    "id": "u02-q11",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Before she moved to Australia to study, Mai ___ abroad.",
+    "options": ["had never lived", "has never lived", "never lives", "was never living"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Hiện tại hoàn thành tính đến **bây giờ**; nhưng bây giờ Mai đã sống ở Úc, nên câu vô lý.",
+      "2": "Hiện tại đơn không hợp với mạch quá khứ (_moved_).",
+      "3": "Quá khứ tiếp diễn không diễn tả kinh nghiệm tính đến một mốc."
+    },
+    "explanation": "Kinh nghiệm **tính đến một mốc quá khứ** (lúc chuyển sang Úc) → quá khứ hoàn thành _had never lived_.",
+    "theoryTags": ["EN-GR-PAST-PERF"]
+  },
+  {
+    "id": "u02-q12",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "A: “Oh no, the printer has run out of paper, and I need to print my assignment!”\nB: “Don't worry. I ___ some from the office next door.”",
+    "options": ["will get", "am going to get", "get", "will have got"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_be going to_ dùng cho dự định có từ trước; B chỉ vừa biết chuyện hết giấy.",
+      "2": "Hiện tại đơn không dùng cho lời đề nghị giúp đỡ.",
+      "3": "Tương lai hoàn thành cần mốc “by …”."
+    },
+    "explanation": "B **quyết định ngay lúc nói** và đưa ra lời đề nghị giúp → **will** (_I'll get_).",
+    "theoryTags": ["EN-GR-FUTURE-FORMS"]
+  },
+  {
+    "id": "u02-q13",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "I'll send you the registration form as soon as I ___ (get) home tonight.",
+    "accepted": ["get"],
+    "explanation": "Sau **as soon as** (và when, before, until…) nói về tương lai, dùng **hiện tại đơn** chứ không dùng _will get_. Chủ ngữ _I_ → _get_.",
+    "theoryTags": ["EN-GR-FUTURE-FORMS"]
+  },
+  {
+    "id": "u02-q14",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": ["time", "This", "I", "is", "taken", "the", "an", "first", "have", "online", "course."],
+    "accepted": [["This", "is", "the", "first", "time", "I", "have", "taken", "an", "online", "course."]],
+    "explanation": "Cấu trúc **This is the first time + S + have/has + V3**: sau _the first time_ phải dùng hiện tại hoàn thành (_I have taken_).",
+    "theoryTags": ["EN-GR-PRES-PERF"]
+  },
+  {
+    "id": "u02-q15",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Find the INCORRECT part: “By the time I **(A) got** to class, the teacher **(B) already explained** the homework, so I **(C) had to** ask a friend what we **(D) needed** to do.”",
+    "options": ["(A) got", "(B) already explained", "(C) had to", "(D) needed"],
+    "answer": 1,
+    "optionNotes": {
+      "0": "_By the time + quá khứ đơn_ là đúng: _By the time I got…_",
+      "2": "_had to_ là quá khứ của _have to_, đúng trong mạch kể.",
+      "3": "_needed_ là quá khứ đơn, hợp với mạch kể quá khứ."
+    },
+    "explanation": "Việc giáo viên giải thích xảy ra **trước** khi tôi đến (_By the time I got to class_) → phải dùng quá khứ hoàn thành: _the teacher **had already explained**_.",
+    "theoryTags": ["EN-GR-PAST-PERF"]
+  },
+  {
+    "id": "u02-q16",
+    "type": "word_bank_fill",
+    "skill": "grammar",
+    "difficulty": 3,
+    "bank": ["will be sitting", "will have sat", "sit", "sat"],
+    "prompt": "Please don't call me at 9 a.m. on Saturday. At that time I ___ in the exam room, and my phone will be switched off.",
+    "answer": 0,
+    "explanation": "Hành động **đang diễn ra tại một thời điểm cụ thể trong tương lai** (_at 9 a.m. on Saturday, at that time_) → tương lai tiếp diễn _will be sitting_. _will have sat_ nghĩa là đã ngồi xong (không hợp); _sit_ / _sat_ không diễn tả được hành động đang diễn ra trong tương lai.",
+    "theoryTags": ["EN-GR-FUTURE-FORMS"]
+  },
+  {
+    "id": "u02-q17",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "The building work began last year. By the time you graduate in 2028, the university ___ its new campus.",
+    "options": ["will have opened", "opens", "will be opening", "has opened"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Hiện tại đơn dùng sau _by the time_, không dùng ở mệnh đề chính để nói việc hoàn tất trước mốc.",
+      "2": "Tương lai tiếp diễn = đang diễn ra lúc đó, không nhấn mạnh “đã xong trước”.",
+      "3": "Hiện tại hoàn thành tính đến bây giờ, không tính đến mốc tương lai 2028."
+    },
+    "explanation": "**By the time + hiện tại đơn** (mốc tương lai) → việc **đã hoàn tất trước** mốc đó dùng tương lai hoàn thành _will have opened_.",
+    "theoryTags": ["EN-GR-FUTURE-FORMS"]
+  },
+  {
+    "id": "u02-q18",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Your English is excellent! How long ___ it?",
+    "options": ["have you been learning", "are you learning", "do you learn", "had you been learning"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Lỗi kinh điển của người Việt: “bạn đang học bao lâu rồi” — tiếng Anh không dùng hiện tại tiếp diễn với How long kéo đến nay.",
+      "2": "Hiện tại đơn không dùng để hỏi khoảng thời gian tính đến hiện tại.",
+      "3": "Quá khứ hoàn thành tiếp diễn cần một mốc quá khứ; câu này hỏi về hiện tại."
+    },
+    "explanation": "Hỏi **độ dài** của việc học bắt đầu trong quá khứ và vẫn đang tiếp tục → **How long have you been + V-ing?**",
+    "theoryTags": ["EN-GR-PRES-PERF-CONT"]
+  },
+  {
+    "id": "u02-q19",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "Câu sau đúng ngữ pháp: “After the students handed in their papers, the examiner collected the question sheets.”",
+    "answer": true,
+    "explanation": "Đúng. Với **after / before**, thứ tự trước–sau đã rõ nên quá khứ hoàn thành **không bắt buộc**; dùng quá khứ đơn (_handed in_) hay quá khứ hoàn thành (_had handed in_) đều được.",
+    "theoryTags": ["EN-GR-PAST-PERF"]
+  },
+  {
+    "id": "u02-q20",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "Which sentences are grammatically correct? Choose ALL correct answers.",
+    "options": [
+      "I have known my best friend since primary school.",
+      "She has been owning this laptop since she started university.",
+      "By next June, I will have completed my master's degree.",
+      "When I will finish this course, I will look for a job.",
+      "They had already left the library when we arrived.",
+      "I have written three essays since Monday."
+    ],
+    "answers": [0, 2, 4, 5],
+    "explanation": "(1) _know_ là động từ trạng thái → _have known_ ✓. (2) _own_ cũng là động từ trạng thái → phải là _has owned_ ✗. (3) _By next June_ + hoàn tất trước mốc → _will have completed_ ✓. (4) Sau _When_ nói về tương lai dùng hiện tại đơn → _When I finish…_ ✗. (5) Rời đi trước khi chúng tôi đến → _had already left_ ✓. (6) Số lượng hoàn tất (three essays) + since → hiện tại hoàn thành đơn ✓.",
+    "theoryTags": ["EN-GR-PRES-PERF", "EN-GR-PRES-PERF-CONT", "EN-GR-PAST-PERF", "EN-GR-FUTURE-FORMS"]
+  },
+  {
+    "id": "u02-q21",
+    "type": "reorder",
+    "skill": "writing",
+    "difficulty": 3,
+    "tokens": ["could", "I", "if", "be", "you", "grateful", "send", "would", "a", "me", "brochure."],
+    "accepted": [["I", "would", "be", "grateful", "if", "you", "could", "send", "me", "a", "brochure."]],
+    "explanation": "Mẫu câu yêu cầu lịch sự trong thư trang trọng: **I would be grateful if you could + V**. Sau _if_ là trật tự khẳng định (_you could send_), _send me a brochure_ = gửi cho tôi một cuốn giới thiệu.",
+    "theoryTags": ["EN-WR-T1-FORMAL-REQUEST"]
+  },
+  {
+    "id": "u02-q22",
+    "type": "passage_sentence_fill",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "vstep.writing.T1",
+    "passage": "Dear Sir or Madam,\n\n[1] the VSTEP preparation course advertised on your website.\n\n[2] six years, and I am planning to take the VSTEP exam in March. As I work full-time, I can only attend classes in the evenings.\n\nFirstly, [3] the course includes a mock test under real exam conditions? Secondly, [4] send me details of the fees and any discounts available for students.\n\nThank you for your time. [5]\n\n[6]\nTran Minh Anh",
+    "options": [
+      "I am writing to enquire about",
+      "I have been learning English for",
+      "could you let me know whether",
+      "I would be grateful if you could",
+      "I look forward to hearing from you.",
+      "can you tell me when does it start",
+      "Yours faithfully,",
+      "Yours sincerely,"
+    ],
+    "answers": [0, 1, 2, 3, 4, 6],
+    "explanation": "[1] Câu mở đầu nêu lý do viết thư: _I am writing to enquire about…_. [2] _for six years_ + việc học vẫn tiếp tục → hiện tại hoàn thành tiếp diễn. [3] Câu kết thúc bằng dấu hỏi và nói về việc có/không → _could you let me know **whether**_ + trật tự khẳng định. [4] Phía sau là động từ nguyên mẫu _send_ → _I would be grateful if you could_. [5] Câu kết mong hồi âm. [6] Thư mở bằng _Dear Sir or Madam_ → **Yours faithfully** (không phải _Yours sincerely_). Phương án _can you tell me when does it start_ sai cả giọng văn lẫn trật tự câu hỏi gián tiếp.",
+    "theoryTags": ["EN-WR-T1-FORMAL-REQUEST", "EN-GR-PRES-PERF-CONT"]
+  },
+  {
+    "id": "u02-q23",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "vstep.reading",
+    "title": "Back to the classroom at forty-three",
+    "passage": "When Tran Thi Hoa lost her job at a garment factory in 2021, she was forty-three and had not opened a textbook for more than two decades. Today she works as a junior web developer for a small software company in Da Nang. The bridge between these two lives was a twelve-month evening programme at a local vocational college.\n\nHoa's story is becoming increasingly common. Over the past ten years, the number of adults returning to education in Vietnam has risen steadily, driven partly by automation, which is replacing many factory and office jobs, and partly by the growth of flexible, low-cost courses. Many colleges now offer evening and weekend classes, and some have moved a large part of their teaching online so that learners can study around their work and family commitments.\n\nHowever, going back to school is rarely easy. Adult learners often say that the hardest part is not the content itself but finding the time and the confidence to keep going. “In the first month I almost dropped out,” Hoa admits. “The younger students seemed to understand everything immediately, and I was too embarrassed to ask questions.” What kept her on the course, she says, was a tutor who met her every Saturday morning to help her catch up and who kept reminding her that her life experience was an advantage, not a weakness.\n\nResearchers agree that this kind of support matters. A recent survey of more than 2,000 adult students found that those who had regular contact with a tutor were far more likely to complete their courses than those who studied entirely alone. Surprisingly, cost was mentioned far less often than lack of time as a reason for leaving a course early.\n\nExperts believe that the idea of education as something that ends at the age of twenty-two is quickly becoming outdated. As one college director put it, “In the future, employers won't ask what you studied at university. They'll ask what you have learnt recently.” For Hoa, that future has already arrived: she is now taking an online course in data analysis.",
+    "questions": [
+      {
+        "id": "u02-q23-1",
+        "prompt": "What is the passage mainly about?",
+        "options": [
+          "Why more adults are returning to education and what helps them succeed",
+          "How to become a web developer without a university degree",
+          "The problems that vocational colleges in Vietnam are facing",
+          "The differences in ability between younger and older students"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chuyện Hoa trở thành lập trình viên chỉ là ví dụ mở bài, không phải ý chính.",
+          "2": "Bài không nói về khó khăn của các trường nghề.",
+          "3": "Chỉ là cảm nhận của Hoa ở đoạn 3; bài không so sánh năng lực hai nhóm."
+        },
+        "explanation": "Đoạn 2 nói **vì sao** người lớn quay lại học, đoạn 3–4 nói **khó khăn và điều giúp họ hoàn thành** (sự hỗ trợ của tutor), đoạn 5 nói xu hướng học suốt đời. Phương án 1 bao quát cả bài; câu chuyện của Hoa chỉ là ví dụ minh họa.",
+        "theoryTags": ["EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "u02-q23-2",
+        "prompt": "According to paragraph 2, why has the number of adult learners increased?",
+        "options": [
+          "Machines are taking over many jobs, and courses have become more flexible and affordable.",
+          "The government has made education compulsory for adults who lose their jobs.",
+          "Companies now pay for their employees to attend evening classes.",
+          "Most colleges have closed their daytime classes."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài không nhắc tới chính sách bắt buộc nào của chính phủ (thông tin không có trong bài).",
+          "2": "Bài không nói công ty trả tiền học.",
+          "3": "Bài chỉ nói nhiều trường _offer_ lớp tối và cuối tuần, không nói đóng cửa lớp ban ngày."
+        },
+        "explanation": "Bài viết _driven partly by automation, which is replacing many factory and office jobs, and partly by the growth of flexible, low-cost courses_. Phương án 1 **paraphrase**: _automation → machines are taking over jobs_, _low-cost → affordable_.",
+        "theoryTags": ["EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "u02-q23-3",
+        "prompt": "The word “commitments” in paragraph 2 is closest in meaning to",
+        "options": ["responsibilities", "promises", "hobbies", "payments"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_commitment_ có thể nghĩa là lời hứa/cam kết, nhưng _work and family promises_ không hợp ngữ cảnh “học xen kẽ công việc và gia đình”.",
+          "2": "Sở thích không phải là thứ người học phải “xếp lịch học xung quanh”.",
+          "3": "Không liên quan tới tiền bạc trong câu này."
+        },
+        "explanation": "_study around their work and family commitments_ = học xen giữa những **trách nhiệm/bổn phận** công việc và gia đình → **responsibilities**. Thay từ vào câu gốc để kiểm tra: _work and family responsibilities_ hợp nghĩa nhất.",
+        "theoryTags": ["EN-SK-READ-DETAIL", "EN-VO-U02"]
+      },
+      {
+        "id": "u02-q23-4",
+        "prompt": "What nearly made Hoa give up her course in the first month?",
+        "options": [
+          "She felt uncomfortable about her slower progress compared with younger classmates.",
+          "She could not afford the course fees.",
+          "Her tutor was only available on Saturday mornings.",
+          "The content of the course was too difficult for every student."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài không nói Hoa gặp khó về tiền; chi phí chỉ được nhắc ở đoạn 4 về khảo sát chung.",
+          "2": "Buổi gặp tutor sáng thứ Bảy là điều **giúp** Hoa tiếp tục học, không phải lý do muốn bỏ.",
+          "3": "Sai: bài nói _the younger students seemed to understand everything immediately_ — nội dung không khó với mọi người."
+        },
+        "explanation": "Hoa kể _The younger students seemed to understand everything immediately, and I was too embarrassed to ask questions_ → cô thấy **ngại, mặc cảm** vì tiếp thu chậm hơn các bạn trẻ. _almost dropped out_ được paraphrase thành _nearly give up_.",
+        "theoryTags": ["EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "u02-q23-5",
+        "prompt": "Which statement is supported by the survey mentioned in paragraph 4?",
+        "options": [
+          "Adult students more often left their courses because of time than because of money.",
+          "Most adult students prefer to study entirely alone.",
+          "Students who see a tutor regularly find better jobs after the course.",
+          "More than 2,000 adult students dropped out of their courses."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài không nói đa số thích tự học một mình — chỉ so sánh tỷ lệ hoàn thành.",
+          "2": "Khảo sát nói về việc **hoàn thành khóa học**, không nói về việc làm sau đó.",
+          "3": "Bẫy con số: 2,000 là **số người được khảo sát**, không phải số người bỏ học."
+        },
+        "explanation": "_cost was mentioned far less often than lack of time as a reason for leaving a course early_ = lý do bỏ học vì **thời gian** phổ biến hơn vì **tiền** → phương án 1 là paraphrase chính xác (_cost → money_, _leaving early → left their courses_).",
+        "theoryTags": ["EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "u02-q23-6",
+        "prompt": "What can be inferred about Hoa from the last paragraph?",
+        "options": [
+          "She sees learning as something that continues throughout her working life.",
+          "She regrets leaving her job at the garment factory.",
+          "She is planning to become a college director.",
+          "She has already completed her course in data analysis."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài không hề nói Hoa tiếc nuối công việc cũ (cô bị mất việc, và hiện có công việc mới).",
+          "2": "Lời trích dẫn là của _one college director_, không phải dự định của Hoa.",
+          "3": "_is now taking_ (hiện tại tiếp diễn) → khóa học **đang diễn ra**, chưa hoàn thành."
+        },
+        "explanation": "Dù đã có việc mới, Hoa **vẫn tiếp tục học** (_is now taking an online course_), và tác giả nói _that future has already arrived_ — tức Hoa đang sống đúng tinh thần học tập suốt đời. Đây là suy luận có căn cứ, không phải chi tiết nêu thẳng.",
+        "theoryTags": ["EN-SK-READ-DETAIL"]
+      }
+    ]
+  }
+]

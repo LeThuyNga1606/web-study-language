@@ -2,9 +2,17 @@ import { readFile, readdir, access } from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
 import { COURSES, COURSE_SLUGS, type CourseSlug } from "../courses";
-import { CourseSchema, TheoryPointSchema, type Course } from "../../schemas/course";
+import {
+  CourseSchema,
+  LessonSchema,
+  TheoryPointSchema,
+  type Course,
+  type Lesson,
+  type LessonRef,
+  type TheoryPoint,
+} from "../../schemas/course";
 import { ExamFormatSchema, type ExamFormat } from "../../schemas/exam";
-import { QuestionSchema } from "../../schemas/question";
+import { QuestionSchema, type Question } from "../../schemas/question";
 
 /**
  * Đọc & kiểm tra nội dung trong /content.
@@ -15,6 +23,8 @@ import { QuestionSchema } from "../../schemas/question";
 export const CONTENT_ROOT = path.join(process.cwd(), "content");
 
 const courseDir = (slug: CourseSlug) => path.join(CONTENT_ROOT, COURSES[slug].dir);
+const lessonDir = (slug: CourseSlug, lessonId: string) => path.join(courseDir(slug), "lessons", lessonId);
+const rel = (p: string) => path.relative(process.cwd(), p);
 
 async function exists(p: string) {
   try {
@@ -30,117 +40,192 @@ async function readJson(file: string): Promise<unknown> {
   try {
     return JSON.parse(raw);
   } catch (e) {
-    throw new Error(`JSON lỗi cú pháp: ${path.relative(process.cwd(), file)} — ${(e as Error).message}`);
+    throw new Error(`JSON lỗi cú pháp: ${rel(file)} — ${(e as Error).message}`);
   }
 }
 
 function formatZodError(file: string, error: z.ZodError) {
-  const rel = path.relative(process.cwd(), file);
-  return error.issues.map((i) => `${rel} → ${i.path.join(".") || "(gốc)"}: ${i.message}`);
+  return error.issues.map((i) => `${rel(file)} → ${i.path.join(".") || "(gốc)"}: ${i.message}`);
+}
+
+async function parseFile<T>(file: string, schema: z.ZodType<T>): Promise<T> {
+  const result = schema.safeParse(await readJson(file));
+  if (!result.success) throw new Error(formatZodError(file, result.error).join("\n"));
+  return result.data;
 }
 
 export async function loadCourse(slug: CourseSlug): Promise<Course> {
-  const file = path.join(courseDir(slug), "course.json");
-  const result = CourseSchema.safeParse(await readJson(file));
-  if (!result.success) throw new Error(formatZodError(file, result.error).join("\n"));
-  return result.data;
+  return parseFile(path.join(courseDir(slug), "course.json"), CourseSchema);
 }
 
 export async function loadExam(slug: CourseSlug, examId: string): Promise<ExamFormat> {
-  const file = path.join(courseDir(slug), "exams", `${examId}.json`);
-  const result = ExamFormatSchema.safeParse(await readJson(file));
-  if (!result.success) throw new Error(formatZodError(file, result.error).join("\n"));
-  return result.data;
+  return parseFile(path.join(courseDir(slug), "exams", `${examId}.json`), ExamFormatSchema);
 }
+
+/** Bài đã có nội dung = có đủ 3 file. */
+export async function hasLessonContent(slug: CourseSlug, lessonId: string) {
+  const dir = lessonDir(slug, lessonId);
+  const files = await Promise.all(
+    ["lesson.json", "theory.json", "exercises.json"].map((f) => exists(path.join(dir, f))),
+  );
+  return files.every(Boolean);
+}
+
+export type LessonBundle = {
+  ref: LessonRef;
+  lesson: Lesson;
+  theory: TheoryPoint[];
+  exercises: Question[];
+};
+
+export async function loadLesson(slug: CourseSlug, lessonId: string): Promise<LessonBundle | null> {
+  const course = await loadCourse(slug);
+  const ref = course.lessons.find((l) => l.id === lessonId);
+  if (!ref || !(await hasLessonContent(slug, lessonId))) return null;
+  const dir = lessonDir(slug, lessonId);
+  const [lesson, theory, exercises] = await Promise.all([
+    parseFile(path.join(dir, "lesson.json"), LessonSchema),
+    parseFile(path.join(dir, "theory.json"), z.array(TheoryPointSchema)),
+    parseFile(path.join(dir, "exercises.json"), z.array(QuestionSchema)),
+  ]);
+  return { ref, lesson, theory, exercises };
+}
+
+export type TheoryIndexEntry = Pick<TheoryPoint, "id" | "lessonId" | "anchor" | "title" | "summary" | "kind">;
+
+/** Bảng tra ID lý thuyết → vị trí (để link "Xem lại lý thuyết" trỏ đúng chỗ). */
+export async function loadTheoryIndex(slug: CourseSlug): Promise<Record<string, TheoryIndexEntry>> {
+  const course = await loadCourse(slug);
+  const index: Record<string, TheoryIndexEntry> = {};
+  for (const l of course.lessons) {
+    const file = path.join(lessonDir(slug, l.id), "theory.json");
+    if (!(await exists(file))) continue;
+    for (const t of await parseFile(file, z.array(TheoryPointSchema)))
+      index[t.id] = { id: t.id, lessonId: t.lessonId, anchor: t.anchor, title: t.title, summary: t.summary, kind: t.kind };
+  }
+  return index;
+}
+
+/** Danh sách id bài đã có nội dung. */
+export async function loadAvailableLessons(slug: CourseSlug): Promise<string[]> {
+  const course = await loadCourse(slug);
+  const flags = await Promise.all(course.lessons.map((l) => hasLessonContent(slug, l.id)));
+  return course.lessons.filter((_, i) => flags[i]).map((l) => l.id);
+}
+
+/** Lấy mọi tag lý thuyết và id của một câu (kể cả câu con trong bài đọc/bài nghe). */
+export function questionTags(q: Question): string[] {
+  return [
+    ...("theoryTags" in q ? q.theoryTags : []),
+    ...("questions" in q ? q.questions.flatMap((s) => s.theoryTags) : []),
+  ];
+}
+function questionIds(q: Question): string[] {
+  return [q.id, ...("questions" in q ? q.questions.map((s) => s.id) : [])];
+}
+
+const hasHan = (s: string) => /\p{Script=Han}/u.test(s);
 
 /** Kiểm tra toàn bộ nội dung — trả về danh sách lỗi (rỗng = hợp lệ). */
 export async function validateAllContent(): Promise<{ errors: string[]; checked: string[] }> {
   const errors: string[] = [];
   const checked: string[] = [];
 
+  async function tryParse<T>(file: string, schema: z.ZodType<T>): Promise<T | null> {
+    checked.push(rel(file));
+    try {
+      const result = schema.safeParse(await readJson(file));
+      if (result.success) return result.data;
+      errors.push(...formatZodError(file, result.error));
+    } catch (e) {
+      errors.push((e as Error).message);
+    }
+    return null;
+  }
+
   for (const slug of COURSE_SLUGS) {
     const dir = courseDir(slug);
-    const courseFile = path.join(dir, "course.json");
 
     // 1. course.json
-    checked.push(path.relative(process.cwd(), courseFile));
-    let rawCourse: unknown;
-    try {
-      rawCourse = await readJson(courseFile);
-    } catch (e) {
-      errors.push(`${slug}: ${(e as Error).message}`);
-      continue;
-    }
-    const parsed = CourseSchema.safeParse(rawCourse);
-    if (!parsed.success) {
-      errors.push(...formatZodError(courseFile, parsed.error));
-      continue;
-    }
-    const course = parsed.data;
-
-    if (course.id !== COURSES[slug].id || course.slug !== slug) {
+    const course = await tryParse(path.join(dir, "course.json"), CourseSchema);
+    if (!course) continue;
+    if (course.id !== COURSES[slug].id || course.slug !== slug)
       errors.push(`${slug}: course.json có id/slug không khớp với src/lib/courses.ts`);
-    }
     const ids = course.lessons.map((l) => l.id);
     const dupIds = ids.filter((id, i) => ids.indexOf(id) !== i);
     if (dupIds.length) errors.push(`${slug}: trùng id bài: ${[...new Set(dupIds)].join(", ")}`);
-    const orders = course.lessons.map((l) => l.order);
-    if (new Set(orders).size !== orders.length) errors.push(`${slug}: trùng số thứ tự (order) bài học`);
+    if (new Set(course.lessons.map((l) => l.order)).size !== ids.length)
+      errors.push(`${slug}: trùng số thứ tự (order) bài học`);
 
     // 2. Cấu hình đề thi
     for (const examId of course.exams) {
       const file = path.join(dir, "exams", `${examId}.json`);
-      checked.push(path.relative(process.cwd(), file));
       if (!(await exists(file))) {
-        errors.push(`${slug}: thiếu file đề ${path.relative(process.cwd(), file)}`);
+        errors.push(`${slug}: thiếu file đề ${rel(file)}`);
         continue;
       }
-      const exam = ExamFormatSchema.safeParse(await readJson(file));
-      if (!exam.success) errors.push(...formatZodError(file, exam.error));
-      else if (exam.data.courseId !== course.id)
-        errors.push(`${examId}: courseId "${exam.data.courseId}" không khớp khóa "${course.id}"`);
+      const exam = await tryParse(file, ExamFormatSchema);
+      if (exam && exam.courseId !== course.id)
+        errors.push(`${examId}: courseId "${exam.courseId}" không khớp khóa "${course.id}"`);
     }
 
-    // 3. Bài học: theory.json + exercises.json (nếu đã soạn)
+    // 3. Bài học
     const theoryIds = new Set<string>();
-    const exerciseFiles: string[] = [];
-    const unitsDir = path.join(dir, "lessons");
-    if (await exists(unitsDir)) {
-      for (const lessonId of await readdir(unitsDir)) {
-        if (!ids.includes(lessonId)) errors.push(`${slug}: thư mục lessons/${lessonId} không có trong course.json`);
-        const theoryFile = path.join(unitsDir, lessonId, "theory.json");
-        if (await exists(theoryFile)) {
-          checked.push(path.relative(process.cwd(), theoryFile));
-          const theory = z.array(TheoryPointSchema).safeParse(await readJson(theoryFile));
-          if (!theory.success) errors.push(...formatZodError(theoryFile, theory.error));
-          else
-            for (const t of theory.data) {
-              if (theoryIds.has(t.id)) errors.push(`${slug}: trùng ID lý thuyết ${t.id}`);
-              theoryIds.add(t.id);
-            }
+    const tagUses: { owner: string; tag: string }[] = [];
+    const allQuestionIds = new Map<string, string>();
+    const registerQuestion = (q: Question, where: string) => {
+      for (const id of questionIds(q)) {
+        if (allQuestionIds.has(id)) errors.push(`${slug}: trùng id câu hỏi "${id}" (${where} và ${allQuestionIds.get(id)})`);
+        allQuestionIds.set(id, where);
+      }
+      for (const tag of questionTags(q)) tagUses.push({ owner: q.id, tag });
+    };
+
+    const lessonsRoot = path.join(dir, "lessons");
+    const dirs = (await exists(lessonsRoot)) ? await readdir(lessonsRoot) : [];
+    for (const d of dirs) if (!ids.includes(d)) errors.push(`${slug}: thư mục lessons/${d} không có trong course.json`);
+
+    for (const ref of course.lessons) {
+      const ld = lessonDir(slug, ref.id);
+      const complete = await hasLessonContent(slug, ref.id);
+      if (ref.status !== "planned" && !complete)
+        errors.push(`${slug}/${ref.id}: status "${ref.status}" nhưng thiếu lesson.json / theory.json / exercises.json`);
+      if (!dirs.includes(ref.id)) continue;
+
+      const theory = (await exists(path.join(ld, "theory.json")))
+        ? await tryParse(path.join(ld, "theory.json"), z.array(TheoryPointSchema))
+        : null;
+      for (const t of theory ?? []) {
+        if (theoryIds.has(t.id)) errors.push(`${slug}: trùng ID lý thuyết ${t.id}`);
+        theoryIds.add(t.id);
+        if (t.lessonId !== ref.id) errors.push(`${t.id}: lessonId "${t.lessonId}" phải là "${ref.id}"`);
+        if (course.language === "zh")
+          for (const ex of t.examples)
+            if (hasHan(ex.text) && !ex.pinyin) errors.push(`${t.id}: ví dụ "${ex.text}" thiếu pinyin`);
+        for (const q of t.quiz) registerQuestion(q, `${ref.id}/theory.json`);
+      }
+      const anchors = (theory ?? []).map((t) => t.anchor);
+      if (new Set(anchors).size !== anchors.length) errors.push(`${slug}/${ref.id}: trùng anchor trong theory.json`);
+
+      if (await exists(path.join(ld, "lesson.json"))) {
+        const lesson = await tryParse(path.join(ld, "lesson.json"), LessonSchema);
+        if (lesson) {
+          if (lesson.id !== ref.id) errors.push(`${ref.id}/lesson.json: id "${lesson.id}" không khớp`);
+          for (const a of lesson.apply) for (const tag of a.theoryTags) tagUses.push({ owner: a.id, tag });
+          if (course.language === "zh")
+            for (const v of lesson.vocab) if (!v.pinyin) errors.push(`${ref.id}: từ "${v.word}" thiếu pinyin`);
         }
-        const exFile = path.join(unitsDir, lessonId, "exercises.json");
-        if (await exists(exFile)) exerciseFiles.push(exFile);
+      }
+
+      if (await exists(path.join(ld, "exercises.json"))) {
+        const qs = await tryParse(path.join(ld, "exercises.json"), z.array(QuestionSchema));
+        for (const q of qs ?? []) registerQuestion(q, `${ref.id}/exercises.json`);
       }
     }
 
-    // 4. Câu hỏi: đúng schema + tag lý thuyết phải tồn tại
-    for (const exFile of exerciseFiles) {
-      checked.push(path.relative(process.cwd(), exFile));
-      const qs = z.array(QuestionSchema).safeParse(await readJson(exFile));
-      if (!qs.success) {
-        errors.push(...formatZodError(exFile, qs.error));
-        continue;
-      }
-      for (const q of qs.data) {
-        const tags = [
-          ...("theoryTags" in q ? q.theoryTags : []),
-          ...("questions" in q ? q.questions.flatMap((s) => s.theoryTags) : []),
-        ];
-        for (const tag of tags)
-          if (!theoryIds.has(tag)) errors.push(`${q.id}: tag lý thuyết "${tag}" không tồn tại trong theory.json`);
-      }
-    }
+    // 4. Tag lý thuyết phải tồn tại
+    for (const { owner, tag } of tagUses)
+      if (!theoryIds.has(tag)) errors.push(`${owner}: tag lý thuyết "${tag}" không tồn tại trong theory.json`);
   }
 
   return { errors, checked };

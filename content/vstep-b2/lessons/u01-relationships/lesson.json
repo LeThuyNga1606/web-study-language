@@ -1,0 +1,109 @@
+{
+  "id": "u01-relationships",
+  "objectives": [
+    "Dùng chính xác hiện tại đơn / hiện tại tiếp diễn và quá khứ đơn / quá khứ tiếp diễn khi nói và viết về bản thân, gia đình, bạn bè.",
+    "Phân biệt và sử dụng used to, would, be used to, get used to để so sánh quá khứ với hiện tại.",
+    "Nắm 29 từ và cụm từ chủ đề các mối quan hệ (get on with, fall out with, close-knit, generation gap…) cùng collocation đi kèm.",
+    "Tìm ý chính của đoạn văn và bài đọc VSTEP, loại được phương án quá hẹp, quá rộng.",
+    "Viết email thân mật VSTEP Task 1 (≥120 từ) trả lời đủ mọi yêu cầu của đề, đúng giọng văn."
+  ],
+  "warmUp": "Hãy nghĩ về một người bạn hoặc người thân mà bạn rất thân. Hai người quen nhau như thế nào, và mối quan hệ đó đã thay đổi ra sao so với 5 năm trước? Thử nói 3–4 câu bằng tiếng Anh trước khi học bài.",
+  "vocab": [
+    { "id": "u01-v01", "word": "get on (well) with", "pos": "phr v", "ipa": "/ɡet ˈɒn wɪð/", "meaning": "hòa hợp, hợp tính với ai", "example": "I get on really well with my younger brother, even though we're very different.", "exampleTranslation": "Tôi rất hợp với em trai, dù hai anh em rất khác nhau.", "collocations": ["get on well with", "get on brilliantly with", "not get on with"] },
+    { "id": "u01-v02", "word": "fall out (with)", "pos": "phr v", "ipa": "/fɔːl ˈaʊt/", "meaning": "cãi nhau, giận nhau (và thôi chơi với nhau)", "example": "Hoa fell out with her roommate over the electricity bill.", "exampleTranslation": "Hoa giận nhau với bạn cùng phòng vì chuyện hóa đơn tiền điện.", "collocations": ["fall out with sb over sth", "fall out badly"] },
+    { "id": "u01-v03", "word": "make up (with)", "pos": "phr v", "ipa": "/meɪk ˈʌp/", "meaning": "làm lành, làm hòa", "example": "They had a big argument, but they made up the next day.", "exampleTranslation": "Họ cãi nhau to nhưng hôm sau đã làm lành.", "collocations": ["make up with sb", "kiss and make up", "make it up to sb (đền bù cho ai)"] },
+    { "id": "u01-v04", "word": "look up to", "pos": "phr v", "ipa": "/lʊk ˈʌp tuː/", "meaning": "ngưỡng mộ, kính trọng ai", "example": "I've always looked up to my father because he never gives up.", "exampleTranslation": "Tôi luôn ngưỡng mộ bố vì ông không bao giờ bỏ cuộc.", "collocations": ["look up to sb as a role model"] },
+    { "id": "u01-v05", "word": "rely on", "pos": "phr v", "ipa": "/rɪˈlaɪ ɒn/", "meaning": "tin cậy, dựa vào", "example": "You can always rely on Tuan to help when you're in trouble.", "exampleTranslation": "Bạn luôn có thể trông cậy vào Tuấn khi gặp khó khăn.", "collocations": ["rely on sb for sth", "rely heavily on"] },
+    { "id": "u01-v06", "word": "confide in", "pos": "phr v", "ipa": "/kənˈfaɪd ɪn/", "meaning": "tâm sự, giãi bày với ai (vì tin tưởng)", "example": "Teenagers often confide in their friends rather than their parents.", "exampleTranslation": "Thanh thiếu niên thường tâm sự với bạn bè hơn là với bố mẹ.", "collocations": ["confide in sb about sth"] },
+    { "id": "u01-v07", "word": "keep in touch (with)", "pos": "phr", "ipa": "/kiːp ɪn ˈtʌtʃ/", "meaning": "giữ liên lạc", "example": "We still keep in touch, even though she moved to Australia.", "exampleTranslation": "Chúng tôi vẫn giữ liên lạc dù cô ấy đã chuyển sang Úc.", "collocations": ["keep in touch with sb", "stay in touch", "get in touch with sb"] },
+    { "id": "u01-v08", "word": "lose touch (with)", "pos": "phr", "ipa": "/luːz ˈtʌtʃ/", "meaning": "mất liên lạc", "example": "I lost touch with most of my classmates after graduation.", "exampleTranslation": "Tôi mất liên lạc với hầu hết bạn học sau khi tốt nghiệp.", "collocations": ["lose touch with sb", "gradually lose touch"] },
+    { "id": "u01-v09", "word": "bring up", "pos": "phr v", "ipa": "/brɪŋ ˈʌp/", "meaning": "nuôi nấng, nuôi dạy", "example": "She was brought up by her grandparents in a small village.", "exampleTranslation": "Cô ấy được ông bà nuôi lớn ở một ngôi làng nhỏ.", "collocations": ["be brought up by sb", "bring up children"] },
+    { "id": "u01-v10", "word": "take after", "pos": "phr v", "ipa": "/teɪk ˈɑːftə(r)/", "meaning": "giống (cha mẹ, người lớn trong gia đình) về ngoại hình hoặc tính cách", "example": "Everyone says I take after my mother — we're both very stubborn.", "exampleTranslation": "Ai cũng nói tôi giống mẹ — cả hai mẹ con đều rất bướng.", "collocations": ["take after your father/mother"] },
+    { "id": "u01-v11", "word": "have an argument (with)", "pos": "phr", "ipa": "/hæv ən ˈɑːɡjumənt/", "meaning": "cãi nhau với ai", "example": "I had an argument with my sister about whose turn it was to wash up.", "exampleTranslation": "Tôi cãi nhau với chị gái xem đến lượt ai rửa bát.", "collocations": ["have a heated argument", "an argument about/over sth"] },
+    { "id": "u01-v12", "word": "trustworthy", "pos": "adj", "ipa": "/ˈtrʌstwɜːði/", "meaning": "đáng tin cậy (không lừa dối, giữ bí mật)", "example": "A good friend should be trustworthy and keep your secrets.", "exampleTranslation": "Một người bạn tốt phải đáng tin và giữ bí mật cho bạn.", "collocations": ["completely trustworthy"] },
+    { "id": "u01-v13", "word": "reliable", "pos": "adj", "ipa": "/rɪˈlaɪəbl/", "meaning": "đáng tin cậy (luôn làm điều đã hứa, đúng giờ)", "example": "My colleague is very reliable — she always meets her deadlines.", "exampleTranslation": "Đồng nghiệp của tôi rất đáng tin cậy — chị ấy luôn hoàn thành đúng hạn.", "collocations": ["totally reliable", "a reliable friend"] },
+    { "id": "u01-v14", "word": "supportive", "pos": "adj", "ipa": "/səˈpɔːtɪv/", "meaning": "luôn ủng hộ, động viên, giúp đỡ", "example": "My parents were very supportive when I decided to study abroad.", "exampleTranslation": "Bố mẹ rất ủng hộ khi tôi quyết định đi du học.", "collocations": ["supportive of sb", "a supportive family"] },
+    { "id": "u01-v15", "word": "considerate", "pos": "adj", "ipa": "/kənˈsɪdərət/", "meaning": "chu đáo, biết nghĩ cho người khác", "example": "It was very considerate of you to call my mother while I was away.", "exampleTranslation": "Bạn thật chu đáo khi gọi điện hỏi thăm mẹ tôi lúc tôi đi vắng.", "collocations": ["considerate of sb (to do sth)", "considerate towards others"] },
+    { "id": "u01-v16", "word": "outgoing", "pos": "adj", "ipa": "/ˌaʊtˈɡəʊɪŋ/", "meaning": "hướng ngoại, cởi mở, dễ kết bạn", "example": "My sister is much more outgoing than I am; she can talk to anyone.", "exampleTranslation": "Chị tôi hướng ngoại hơn tôi nhiều; chị nói chuyện được với bất kỳ ai.", "collocations": ["an outgoing personality"] },
+    { "id": "u01-v17", "word": "self-centred", "pos": "adj", "ipa": "/ˌself ˈsentəd/", "meaning": "ích kỷ, chỉ nghĩ đến bản thân", "example": "He's so self-centred that he never asks how other people are.", "exampleTranslation": "Anh ta ích kỷ đến mức không bao giờ hỏi thăm người khác.", "collocations": ["selfish and self-centred"] },
+    { "id": "u01-v18", "word": "acquaintance", "pos": "n", "ipa": "/əˈkweɪntəns/", "meaning": "người quen (sơ, không thân)", "example": "He isn't really a friend — just an acquaintance from my gym.", "exampleTranslation": "Anh ấy không hẳn là bạn — chỉ là người quen ở phòng tập.", "collocations": ["a casual acquaintance", "make sb's acquaintance"] },
+    { "id": "u01-v19", "word": "colleague", "pos": "n", "ipa": "/ˈkɒliːɡ/", "meaning": "đồng nghiệp", "example": "I often have lunch with my colleagues on Fridays.", "exampleTranslation": "Tôi thường ăn trưa với đồng nghiệp vào thứ Sáu.", "collocations": ["a former colleague", "a close colleague"] },
+    { "id": "u01-v20", "word": "relative", "pos": "n", "ipa": "/ˈrelətɪv/", "meaning": "họ hàng, người thân", "example": "During Tet, we visit all our relatives in the countryside.", "exampleTranslation": "Dịp Tết, chúng tôi đi thăm tất cả họ hàng ở quê.", "collocations": ["a close/distant relative"] },
+    { "id": "u01-v21", "word": "sibling rivalry", "pos": "n", "ipa": "/ˌsɪblɪŋ ˈraɪvlri/", "meaning": "sự ganh đua giữa anh chị em ruột", "example": "There was a lot of sibling rivalry between my brother and me when we were young.", "exampleTranslation": "Hồi nhỏ, tôi và anh trai ganh đua với nhau rất nhiều.", "collocations": ["intense sibling rivalry"] },
+    { "id": "u01-v22", "word": "bond", "pos": "n", "ipa": "/bɒnd/", "meaning": "mối gắn bó, sợi dây tình cảm", "example": "Travelling together helped to strengthen the bond between us.", "exampleTranslation": "Đi du lịch cùng nhau đã giúp thắt chặt tình cảm giữa chúng tôi.", "collocations": ["a strong/close bond", "form/strengthen a bond", "the bond between A and B"] },
+    { "id": "u01-v23", "word": "close-knit", "pos": "adj", "ipa": "/ˌkləʊs ˈnɪt/", "meaning": "gắn bó khăng khít (gia đình, cộng đồng)", "example": "I grew up in a close-knit family where everyone helped each other.", "exampleTranslation": "Tôi lớn lên trong một gia đình gắn bó, mọi người đều giúp đỡ nhau.", "collocations": ["a close-knit family/community"] },
+    { "id": "u01-v24", "word": "extended family", "pos": "n", "ipa": "/ɪkˌstendɪd ˈfæməli/", "meaning": "đại gia đình (gồm ông bà, cô chú, anh chị em họ…)", "example": "In Vietnam, many people still live with their extended family.", "exampleTranslation": "Ở Việt Nam, nhiều người vẫn sống cùng đại gia đình.", "collocations": ["live with your extended family", "nuclear family (gia đình hạt nhân)"] },
+    { "id": "u01-v25", "word": "generation gap", "pos": "n", "ipa": "/ˌdʒenəˈreɪʃn ɡæp/", "meaning": "khoảng cách thế hệ", "example": "The generation gap makes it hard for my grandparents to understand my lifestyle.", "exampleTranslation": "Khoảng cách thế hệ khiến ông bà khó hiểu lối sống của tôi.", "collocations": ["bridge the generation gap", "a wide generation gap"] },
+    { "id": "u01-v26", "word": "upbringing", "pos": "n", "ipa": "/ˈʌpbrɪŋɪŋ/", "meaning": "sự giáo dục, nuôi dạy (từ nhỏ)", "example": "She had a strict upbringing, so she rarely went out with friends.", "exampleTranslation": "Cô ấy được nuôi dạy nghiêm khắc nên hiếm khi đi chơi với bạn bè.", "collocations": ["a strict/happy upbringing"] },
+    { "id": "u01-v27", "word": "peer pressure", "pos": "n", "ipa": "/ˈpɪə ˌpreʃə(r)/", "meaning": "áp lực từ bạn bè đồng trang lứa", "example": "Some teenagers start smoking because of peer pressure.", "exampleTranslation": "Một số thiếu niên bắt đầu hút thuốc vì áp lực từ bạn bè.", "collocations": ["give in to peer pressure", "resist peer pressure"] },
+    { "id": "u01-v28", "word": "mutual", "pos": "adj", "ipa": "/ˈmjuːtʃuəl/", "meaning": "lẫn nhau; chung (của cả hai bên)", "example": "A good marriage is based on mutual respect. We met through a mutual friend.", "exampleTranslation": "Một cuộc hôn nhân tốt dựa trên sự tôn trọng lẫn nhau. Chúng tôi quen nhau qua một người bạn chung.", "collocations": ["mutual respect/trust", "a mutual friend"] },
+    { "id": "u01-v29", "word": "socialise", "pos": "v", "ipa": "/ˈsəʊʃəlaɪz/", "meaning": "giao lưu, giao tiếp xã hội", "example": "I don't have much time to socialise since I started my new job.", "exampleTranslation": "Từ khi bắt đầu công việc mới, tôi không có nhiều thời gian giao lưu.", "collocations": ["socialise with colleagues", "socialise online"] }
+  ],
+  "apply": [
+    {
+      "id": "u01-apply-1",
+      "title": "Email trả lời bạn: kết bạn, tuổi teen và người thân nhất",
+      "mode": "writing",
+      "situation": "Một người bạn nước ngoài vừa vào đại học và thấy khó kết bạn. Bạn ấy gửi email hỏi kinh nghiệm của bạn, hỏi bạn hồi teen thế nào và hiện bạn thân với ai nhất trong gia đình.",
+      "prompt": "You received an email from your English friend, Jack:\n\n\"I've just started university and, to be honest, I'm finding it hard to make friends here. How did you make friends when you moved somewhere new? What were you like as a teenager — shy or outgoing? And who are you closest to in your family now, and why?\"\n\nWrite an email to Jack. In your email, you should:\n• tell him how you made friends when you moved to a new place\n• describe what you used to be like as a teenager\n• say who you are closest to in your family and explain why\n\nYou should write at least 120 words. Sign your email as Nam.",
+      "register": "informal",
+      "minWords": 120,
+      "mustUse": ["used to", "ít nhất 1 cụm động từ chủ đề (get on with, rely on, confide in…)"],
+      "checklist": [
+        "Có lời chào thân mật (Hi/Dear Jack,) và câu mở đầu phản hồi thư của Jack.",
+        "Đoạn 1 trả lời: đã kết bạn như thế nào khi chuyển đến nơi mới (có ví dụ cụ thể).",
+        "Đoạn 2 mô tả bản thân hồi teen, dùng đúng used to (và/hoặc would cho hành động lặp lại).",
+        "Đoạn 3 nói rõ thân nhất với ai trong gia đình **và lý do** (không bỏ sót ý 'why').",
+        "Giọng văn thân mật nhất quán: viết tắt, từ nối như Anyway / Actually; không dùng câu trang trọng.",
+        "Có câu kết (Write back soon…) và chào cuối thân mật (Best wishes, + Nam).",
+        "Ít nhất 120 từ; không chép nguyên câu đề."
+      ],
+      "modelAnswer": "Hi Jack,\n\nThanks for your email! It was great to hear from you, and congratulations on starting uni. Don't worry — feeling a bit lonely at first is completely normal.\n\nWhen I moved to Ho Chi Minh City to study, I didn't know a single person either. What helped most was joining the photography club. We would go out taking pictures every Sunday, and within a month I'd made some really close friends. So why not sign up for a club or two?\n\nActually, I used to be quite shy as a teenager. I used to sit at the back of the class and hardly say a word to anyone I didn't know, so it took me ages to get used to speaking in public!\n\nThese days, I'm closest to my older sister, Mai. She's incredibly supportive, and I can always confide in her when something's bothering me.\n\nWrite back soon and let me know how you're getting on!\n\nBest wishes,\nNam",
+      "modelNotes": "Bài mẫu khoảng 160 từ, đạt mức B2 vì: (1) **Hoàn thành nhiệm vụ**: ba đoạn thân bài trả lời đúng thứ tự ba gạch đầu dòng, kể cả ý phụ 'and why' (She's incredibly supportive… confide in her); thêm một lời khuyên ngắn (why not sign up…) phù hợp hoàn cảnh của Jack. (2) **Tổ chức**: dàn bài 5 phần rõ ràng, mỗi đoạn một ý, chuyển ý bằng từ nối thân mật (Actually, These days, So). (3) **Từ vựng**: collocation chủ đề chính xác — make close friends, sign up for, supportive, confide in, getting on. (4) **Ngữ pháp**: đa dạng — used to (trạng thái và thói quen quá khứ), would (hành động lặp lại), get used to + V-ing, quá khứ hoàn thành (I'd made), câu hỏi gợi ý why not…; giọng văn thân mật nhất quán (viết tắt, câu cảm thán).",
+      "theoryTags": ["EN-WR-T1-INFORMAL", "EN-GR-USED-TO"]
+    },
+    {
+      "id": "u01-apply-2",
+      "title": "Speaking Part 1: gia đình và bạn bè",
+      "mode": "speaking",
+      "situation": "VSTEP Speaking Part 1 (tương tác xã hội): giám khảo hỏi 3 câu ngắn về gia đình và bạn bè. Trả lời mỗi câu khoảng 20–30 giây, có ý mở rộng (lý do/ví dụ).",
+      "prompt": "Let's talk about your family and friends.\n1. Who do you get on best with in your family? Why?\n2. Do you spend more time with your family or your friends these days?\n3. How has your relationship with your parents changed since you were a child?",
+      "mustUse": ["used to", "hiện tại tiếp diễn cho tình huống tạm thời hoặc xu hướng"],
+      "checklist": [
+        "Trả lời trực tiếp câu hỏi ngay câu đầu, rồi mới mở rộng.",
+        "Mỗi câu trả lời có ít nhất 1 lý do hoặc ví dụ cụ thể.",
+        "Câu 3 so sánh quá khứ – hiện tại bằng used to / didn't use to.",
+        "Dùng ít nhất 2 từ/cụm từ của bài (get on with, look up to, confide in, generation gap…).",
+        "Chia động từ đúng ngôi thứ ba số ít (my mum works…, my brother lives…).",
+        "Nói trôi chảy, không học thuộc nguyên văn; mỗi câu khoảng 20–30 giây."
+      ],
+      "modelAnswer": "1. I'd say I get on best with my mum. She's a really good listener, so I can confide in her about almost anything, from problems at work to relationship worries.\n\n2. Honestly, I'm spending more time with my friends at the moment, because I'm preparing for an exam and we're studying together most evenings. But I always have Sunday lunch with my family — that's a tradition I don't want to break.\n\n3. It's changed quite a lot. When I was a kid, my parents used to be very strict and I didn't use to tell them much. Now that I'm an adult, they treat me more like a friend, and I actually ask them for advice. I think we've managed to bridge the generation gap.",
+      "modelNotes": "Mỗi câu trả lời đều vào thẳng ý chính rồi mở rộng bằng lý do (She's a really good listener… / because I'm preparing for an exam…). Câu 2 kết hợp hiện tại tiếp diễn (tình huống tạm thời: I'm spending… at the moment) với hiện tại đơn (thói quen lâu dài: I always have Sunday lunch) — đúng trọng tâm bài. Câu 3 dùng used to / didn't use to để đối chiếu quá khứ – hiện tại và collocation _bridge the generation gap_, giúp tăng điểm Từ vựng và Ngữ pháp.",
+      "theoryTags": ["EN-GR-PRES-SIMPLE-CONT", "EN-GR-USED-TO", "EN-VO-U01"]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "Hiện tại đơn = lâu dài, thói quen, sự thật; hiện tại tiếp diễn = đang diễn ra, tạm thời, xu hướng thay đổi. Động từ trạng thái (know, believe, belong, seem…) không dùng -ing.",
+      "**always + V-ing** dùng để phàn nàn về thói quen gây khó chịu.",
+      "Quá khứ tiếp diễn = bối cảnh / việc đang diễn ra; quá khứ đơn = sự kiện chính / việc ngắn chen vào. while + việc kéo dài, when + việc ngắn.",
+      "**used to + V**: thói quen hoặc trạng thái trước đây nay không còn; **would + V** chỉ cho hành động lặp lại, không dùng với trạng thái.",
+      "**be used to / get used to + V-ing / N**: đã quen / dần quen — _to_ là giới từ.",
+      "Học từ theo cụm và giới từ cố định: get on **with**, fall out **with**, rely **on**, confide **in**, look up **to**.",
+      "Ý chính = điều bao quát cả bài, thường ở câu chủ đề hoặc ngay sau _However_; loại phương án quá hẹp, quá rộng, khớp từ nhưng sai ý.",
+      "Email thân mật Task 1: ≥120 từ, dàn bài 5 phần, mỗi gạch đầu dòng = 1 đoạn, Hi + tên → Best wishes; thiếu ý = mất điểm nặng nhất."
+    ],
+    "phrases": [
+      { "text": "I get on really well with my sister because we share the same sense of humour.", "translation": "Tôi rất hợp với chị gái vì hai chị em có cùng khiếu hài hước." },
+      { "text": "I've always looked up to my grandfather.", "translation": "Tôi luôn ngưỡng mộ ông nội." },
+      { "text": "We fell out over something silly, but we made up a few days later.", "translation": "Chúng tôi giận nhau vì một chuyện vớ vẩn nhưng vài ngày sau đã làm lành." },
+      { "text": "I used to be quite shy, but now I'm much more outgoing.", "translation": "Tôi từng khá nhút nhát, nhưng giờ hướng ngoại hơn nhiều." },
+      { "text": "It took me a while to get used to living away from home.", "translation": "Tôi mất một thời gian mới quen với việc sống xa nhà." },
+      { "text": "I'm staying with my aunt until I find a flat.", "translation": "Tôi đang ở nhờ nhà dì cho đến khi tìm được căn hộ." },
+      { "text": "I was waiting for the bus when I bumped into an old friend.", "translation": "Tôi đang đợi xe buýt thì tình cờ gặp một người bạn cũ." },
+      { "text": "We come from a close-knit family, so we rely on each other a lot.", "translation": "Chúng tôi xuất thân từ một gia đình gắn bó nên rất dựa vào nhau." },
+      { "text": "Thanks for your email — it was great to hear from you!", "translation": "Cảm ơn email của cậu — nhận được tin cậu vui lắm!" },
+      { "text": "Write back soon and let me know how you're getting on!", "translation": "Nhớ viết lại sớm và kể mình nghe dạo này cậu thế nào nhé!" }
+    ]
+  }
+}

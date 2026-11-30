@@ -1,55 +1,39 @@
 @import "tailwindcss";
 
 /*
- * Màu giao diện (plan.md mục 8.4):
- * - Màu nền/chữ chung + chế độ tối theo hệ thống.
- * - Màu nhấn theo khóa: [data-course="vstep"] xanh dương, [data-course="hsk4"] đỏ.
+ * Giao diện SÁNG, màu tươi (yêu cầu người dùng — không dùng nền tối).
+ * Màu nhấn theo khóa: [data-course="vstep"] xanh dương, [data-course="hsk4"] đỏ hồng.
  */
 :root {
-  --background: #f7f7f8;
-  --foreground: #18181b;
+  color-scheme: light;
+  --background: #f6f8fc;
+  --foreground: #1e293b;
   --card: #ffffff;
-  --muted: #71717a;
-  --border: #e4e4e7;
+  --muted: #64748b;
+  --border: #e2e8f0;
   --accent: #4f46e5;
+  --accent-2: #06b6d4;
   --accent-soft: #eef2ff;
   --accent-foreground: #ffffff;
+  --success: #16a34a;
+  --success-soft: #dcfce7;
+  --danger: #dc2626;
+  --danger-soft: #fee2e2;
   --warn: #b45309;
   --warn-soft: #fef3c7;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0b0b0d;
-    --foreground: #ececee;
-    --card: #17171a;
-    --muted: #a1a1aa;
-    --border: #2a2a2e;
-    --accent: #818cf8;
-    --accent-soft: #1e1b4b;
-    --accent-foreground: #0b0b0d;
-    --warn: #fbbf24;
-    --warn-soft: #3a2a06;
-  }
-}
-
 [data-course="vstep"] {
+  --background: #f3f8ff;
   --accent: #2563eb;
-  --accent-soft: #eff6ff;
+  --accent-2: #06b6d4;
+  --accent-soft: #e0edff;
 }
 [data-course="hsk4"] {
-  --accent: #dc2626;
-  --accent-soft: #fef2f2;
-}
-@media (prefers-color-scheme: dark) {
-  [data-course="vstep"] {
-    --accent: #60a5fa;
-    --accent-soft: #172554;
-  }
-  [data-course="hsk4"] {
-    --accent: #f87171;
-    --accent-soft: #450a0a;
-  }
+  --background: #fff6f6;
+  --accent: #e11d48;
+  --accent-2: #f59e0b;
+  --accent-soft: #ffe4e8;
 }
 
 @theme inline {
@@ -59,8 +43,13 @@
   --color-muted: var(--muted);
   --color-border: var(--border);
   --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
   --color-accent-soft: var(--accent-soft);
   --color-accent-foreground: var(--accent-foreground);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
   --color-warn: var(--warn);
   --color-warn-soft: var(--warn-soft);
   --font-sans: var(--font-vi), system-ui, sans-serif;
@@ -76,5 +65,21 @@ body {
 .zh {
   font-family: var(--font-zh);
   font-size: 1.25em;
-  line-height: 1.5;
+  line-height: 1.6;
+}
+
+/* Bật/tắt pinyin toàn trang */
+[data-pinyin="off"] .pinyin {
+  display: none;
+}
+
+/* Cuộn tới mục lý thuyết: chừa chỗ cho thanh tiêu đề */
+[id] {
+  scroll-margin-top: 5rem;
+}
+
+@media print {
+  body {
+    background: #fff;
+  }
 }

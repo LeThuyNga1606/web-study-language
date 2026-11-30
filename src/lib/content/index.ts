@@ -1,4 +1,4 @@
-import { loadCourse, loadExam } from "./load";
+import { loadAvailableLessons, loadCourse, loadExam, loadLesson, loadTheoryIndex } from "./load";
 import type { CourseSlug } from "../courses";
 
 /**
@@ -20,4 +20,19 @@ export async function getCourseExams(slug: CourseSlug) {
   "use cache";
   const course = await loadCourse(slug);
   return Promise.all(course.exams.map((id) => loadExam(slug, id)));
+}
+
+export async function getLesson(slug: CourseSlug, lessonId: string) {
+  "use cache";
+  return loadLesson(slug, lessonId);
+}
+
+export async function getTheoryIndex(slug: CourseSlug) {
+  "use cache";
+  return loadTheoryIndex(slug);
+}
+
+export async function getAvailableLessons(slug: CourseSlug) {
+  "use cache";
+  return loadAvailableLessons(slug);
 }

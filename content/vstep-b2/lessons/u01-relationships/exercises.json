@@ -1,0 +1,408 @@
+[
+  {
+    "id": "u01-q01",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "prompt": "I really ___ my older sister. I admire her courage and hope to be like her one day.",
+    "options": ["look up to", "take after", "look down on", "look after"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "take after = đã giống (người thân) về ngoại hình/tính cách; nhưng câu sau nói 'hy vọng một ngày sẽ giống chị' → hiện tại chưa giống.",
+      "2": "look down on = coi thường — trái nghĩa với 'admire'.",
+      "3": "look after = chăm sóc, không diễn tả sự ngưỡng mộ."
+    },
+    "explanation": "Câu sau có _admire her courage_ (ngưỡng mộ lòng can đảm) → cần cụm **look up to** = ngưỡng mộ, kính trọng, coi ai là tấm gương.",
+    "theoryTags": ["EN-VO-U01"]
+  },
+  {
+    "id": "u01-q02",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "prompt": "Minh and his best friend ___ over money last year, and they haven't spoken to each other since.",
+    "options": ["fell out", "made up", "got on", "kept in touch"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "made up = làm lành — mâu thuẫn với 'không nói chuyện với nhau từ đó'.",
+      "2": "got on (with) = hòa hợp, và không đi với 'over money'.",
+      "3": "kept in touch = giữ liên lạc — trái với 'haven't spoken since'."
+    },
+    "explanation": "**fall out (with sb) over sth** = cãi nhau, giận nhau vì chuyện gì. Vế sau _haven't spoken to each other since_ xác nhận hai người đã bất hòa.",
+    "theoryTags": ["EN-VO-U01"]
+  },
+  {
+    "id": "u01-q03",
+    "type": "true_false",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "statement": "An _acquaintance_ is someone you know very well and share all your secrets with.",
+    "answer": false,
+    "explanation": "Sai. **acquaintance** là người quen sơ — đã gặp vài lần nhưng không thân. Người bạn tâm sự mọi bí mật là _a close friend_; động từ 'tâm sự với ai' là _confide in sb_.",
+    "theoryTags": ["EN-VO-U01"]
+  },
+  {
+    "id": "u01-q04",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "bank": ["trustworthy", "supportive", "outgoing", "self-centred"],
+    "prompt": "When I decided to change my major, my parents were really ___. They encouraged me and even helped me find a new course.",
+    "answer": 1,
+    "explanation": "Câu sau mô tả hành động _encouraged me… helped me_ (động viên, giúp đỡ) → **supportive** = luôn ủng hộ, động viên. _trustworthy_ nói về việc đáng tin/giữ bí mật, _outgoing_ là hướng ngoại, _self-centred_ là ích kỷ — đều không khớp với ngữ cảnh.",
+    "theoryTags": ["EN-VO-U01"]
+  },
+  {
+    "id": "u01-q05",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu sau đúng ngữ pháp: 'I'm knowing Lan very well because we live next door to each other.'",
+    "answer": false,
+    "explanation": "Sai. **know** là động từ trạng thái (chỉ sự hiểu biết, không phải hành động) nên không dùng ở dạng tiếp diễn. Câu đúng: _I **know** Lan very well because we live next door to each other._",
+    "theoryTags": ["EN-GR-PRES-SIMPLE-CONT"]
+  },
+  {
+    "id": "u01-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "Shh! Grandma ___ in the next room, so please keep your voice down.",
+    "options": ["is sleeping", "sleeps", "slept", "has slept"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Hiện tại đơn chỉ thói quen/sự thật, không phải việc đang xảy ra ngay lúc nói.",
+      "2": "Quá khứ đơn không hợp với lời nhắc 'hãy nói nhỏ' ở hiện tại.",
+      "3": "Hiện tại hoàn thành nói về việc đã xảy ra/kết quả, không phải việc đang diễn ra."
+    },
+    "explanation": "_Shh!_ và _please keep your voice down_ cho thấy bà **đang ngủ ngay lúc nói** → hiện tại tiếp diễn **is sleeping**.",
+    "theoryTags": ["EN-GR-PRES-SIMPLE-CONT"]
+  },
+  {
+    "id": "u01-q07",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "My cousin ___ with us at the moment while her flat is being repaired.",
+    "options": ["is staying", "stays", "stay", "was staying"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Hiện tại đơn diễn tả tình huống lâu dài; ở đây việc ở nhờ chỉ là tạm thời.",
+      "2": "Sai hòa hợp: chủ ngữ ngôi thứ ba số ít (my cousin) không đi với 'stay'.",
+      "3": "at the moment là hiện tại, không dùng quá khứ."
+    },
+    "explanation": "_at the moment_ + _while her flat is being repaired_ cho thấy đây là **tình huống tạm thời** → hiện tại tiếp diễn **is staying**.",
+    "theoryTags": ["EN-GR-PRES-SIMPLE-CONT"]
+  },
+  {
+    "id": "u01-q08",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Trong câu 'She's always complaining about her in-laws', người nói đang thể hiện sự khó chịu với thói quen của cô ấy.",
+    "answer": true,
+    "explanation": "Đúng. **always + V-ing** (hiện tại tiếp diễn) không chỉ nói về thói quen mà còn thể hiện thái độ **bực mình, phàn nàn** của người nói. So sánh: _She always visits her in-laws on Sundays_ — trung tính, chỉ nêu thói quen.",
+    "theoryTags": ["EN-GR-PRES-SIMPLE-CONT"]
+  },
+  {
+    "id": "u01-q09",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "I ___ (walk) home from school when I bumped into my old classmate.",
+    "accepted": ["was walking"],
+    "explanation": "Đi bộ về nhà là việc **kéo dài, đang diễn ra** thì bị hành động ngắn _bumped into_ (quá khứ đơn) cắt ngang → quá khứ tiếp diễn: chủ ngữ _I_ + **was walking**.",
+    "theoryTags": ["EN-GR-PAST-SIMPLE-CONT"]
+  },
+  {
+    "id": "u01-q10",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "I ___ (meet) my husband while we were both working for a travel company in Da Nang.",
+    "accepted": ["met"],
+    "explanation": "Lần gặp nhau là **sự kiện ngắn, xảy ra một lần**, còn việc cùng làm ở công ty (_were working_) là bối cảnh kéo dài → quá khứ đơn. _meet_ là động từ bất quy tắc: meet – **met** – met.",
+    "theoryTags": ["EN-GR-PAST-SIMPLE-CONT"]
+  },
+  {
+    "id": "u01-q11",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "When the phone rang, we ___ dinner with my grandparents, so I let it go to voicemail.",
+    "options": ["were having", "had", "have", "are having"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_had_ sẽ có nghĩa điện thoại reo rồi cả nhà mới bắt đầu ăn — không giải thích được vì sao không nghe máy.",
+      "2": "Câu kể chuyện quá khứ (rang, let), không dùng hiện tại đơn.",
+      "3": "Không dùng hiện tại tiếp diễn trong câu kể quá khứ."
+    },
+    "explanation": "Bữa tối **đang diễn ra** thì điện thoại reo (việc ngắn, _rang_) → quá khứ tiếp diễn **were having**. Chính vì đang ăn nên người nói không nghe máy.",
+    "theoryTags": ["EN-GR-PAST-SIMPLE-CONT"]
+  },
+  {
+    "id": "u01-q12",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "My grandparents ___ live in the countryside, but they moved to Hanoi in 2010.",
+    "options": ["used to", "would", "are used to", "get used to"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "live là động từ trạng thái → không dùng would cho thói quen/trạng thái quá khứ.",
+      "2": "are used to phải đi với V-ing (are used to living) và nghĩa 'đã quen' mâu thuẫn với việc họ đã chuyển đi.",
+      "3": "get used to = dần quen với, cần V-ing, và không hợp với vế 'but they moved…'."
+    },
+    "explanation": "Câu nói về **trạng thái trong quá khứ nay không còn** (trước sống ở quê, năm 2010 đã chuyển lên Hà Nội) → **used to + V**.",
+    "theoryTags": ["EN-GR-USED-TO"]
+  },
+  {
+    "id": "u01-q13",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "Câu sau đúng ngữ pháp: 'When I was at secondary school, I would have very long hair.'",
+    "answer": false,
+    "explanation": "Sai. _have long hair_ là **trạng thái**, không phải hành động lặp lại, nên không dùng **would**. Câu đúng: _When I was at secondary school, I **used to have** very long hair._ would chỉ dùng cho hành động lặp lại: _I would cycle to school every day._",
+    "theoryTags": ["EN-GR-USED-TO"]
+  },
+  {
+    "id": "u01-q14",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Having grown up in a big family, I'm used to ___ (share) a room with my brothers.",
+    "accepted": ["sharing"],
+    "explanation": "**be used to** = đã quen với; _to_ ở đây là **giới từ** nên theo sau là V-ing → _sharing_. Không viết _share_ như sau want to/need to.",
+    "theoryTags": ["EN-GR-USED-TO"]
+  },
+  {
+    "id": "u01-q15",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "When I first moved in with my in-laws, it was hard to ___ their daily routine, but now it feels completely normal.",
+    "options": ["get used to", "used to", "use to", "be used"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "used to + V nói về thói quen quá khứ, không đứng sau 'to' (it was hard to …).",
+      "2": "use to không có nghĩa 'làm quen'; chỉ xuất hiện sau did/didn't.",
+      "3": "be used (bị động của use = được sử dụng) — sai nghĩa và thiếu 'to'."
+    },
+    "explanation": "Câu mô tả **quá trình dần làm quen** (lúc đầu khó, giờ thấy bình thường) → **get used to + N** (_their daily routine_).",
+    "theoryTags": ["EN-GR-USED-TO"]
+  },
+  {
+    "id": "u01-q16",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": ["We", "used to", "spend", "every summer", "at", "our grandparents' house"],
+    "accepted": [["We", "used to", "spend", "every summer", "at", "our grandparents' house"]],
+    "explanation": "Trật tự: chủ ngữ (_We_) + **used to + V nguyên mẫu** (_spend_) + tân ngữ thời gian (_every summer_) + nơi chốn (_at our grandparents' house_). Câu nói về thói quen trước đây, nay không còn.",
+    "theoryTags": ["EN-GR-USED-TO"]
+  },
+  {
+    "id": "u01-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": ["My", "brother", "is", "temporarily", "living", "with", "us"],
+    "accepted": [
+      ["My", "brother", "is", "temporarily", "living", "with", "us"],
+      ["My", "brother", "is", "living", "with", "us", "temporarily"]
+    ],
+    "explanation": "Hiện tại tiếp diễn **is + V-ing** (_is living_) cho tình huống tạm thời; trạng từ _temporarily_ đứng giữa _is_ và _living_ hoặc ở cuối câu đều được.",
+    "theoryTags": ["EN-GR-PRES-SIMPLE-CONT"]
+  },
+  {
+    "id": "u01-q18",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "Chọn TẤT CẢ các câu đúng ngữ pháp.",
+    "options": [
+      "We used to argue a lot when we were teenagers.",
+      "We would argue a lot when we were teenagers.",
+      "I would have a best friend called Nam at primary school.",
+      "I'm not used to get up so early.",
+      "She is slowly getting used to living on her own.",
+      "This old house is belonging to my uncle."
+    ],
+    "answers": [0, 1, 4],
+    "explanation": "(1) và (2) đúng: _argue_ là hành động lặp lại nên dùng được cả used to lẫn would. (5) đúng: _get used to + V-ing_. (3) sai vì _have a best friend_ là trạng thái → phải dùng _used to have_. (4) sai vì sau _be used to_ phải là V-ing → _getting up_. (6) sai vì _belong_ là động từ trạng thái → _belongs to_.",
+    "theoryTags": ["EN-GR-USED-TO", "EN-GR-PRES-SIMPLE-CONT"]
+  },
+  {
+    "id": "u01-q19",
+    "type": "single_choice",
+    "skill": "reading",
+    "examPart": "vstep.reading",
+    "difficulty": 3,
+    "prompt": "Read the paragraph and choose its main idea.\n\n\"Sibling rivalry is often seen as a problem that parents need to stop. However, competing with brothers and sisters can actually benefit children. When siblings argue over toys or compete for their parents' attention, they practise negotiating, sharing and controlling their emotions. As long as parents make sure the conflicts do not become harmful, these early experiences can prepare children for relationships outside the family.\"",
+    "options": [
+      "Parents should always stop their children from arguing.",
+      "Competition between siblings can help children develop useful social skills.",
+      "Children usually argue because they want more toys.",
+      "Sibling rivalry is a serious problem in most families."
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Đây là quan điểm phổ biến mà tác giả phản bác sau _However_, không phải ý chính.",
+      "2": "Quá hẹp: tranh giành đồ chơi chỉ là một ví dụ.",
+      "3": "Trái ý tác giả và khớp từ với câu đầu (bẫy 'đoạn đầu')."
+    },
+    "explanation": "Câu chủ đề nằm ngay sau **However**: _competing with brothers and sisters can actually benefit children_. Các câu sau giải thích lợi ích (thương lượng, chia sẻ, kiểm soát cảm xúc) → phương án B diễn đạt lại đúng ý bao quát đó.",
+    "theoryTags": ["EN-SK-READ-MAIN-IDEA"]
+  },
+  {
+    "id": "u01-q20",
+    "type": "reading_passage",
+    "skill": "reading",
+    "examPart": "vstep.reading",
+    "difficulty": 4,
+    "title": "Why Adult Friendships Fade",
+    "passage": "When we are young, friendships seem to happen almost automatically. We sit next to someone in class, join the same football team or live on the same street, and before long we are inseparable. As adults, however, many people find that their circle of friends gradually shrinks, and the reason is rarely a dramatic argument. In most cases, friendships fade simply because nobody makes the effort to maintain them.\n\nResearchers who study relationships point out that three conditions help friendships to form: being physically close to each other, meeting repeatedly without planning to, and having relaxed settings in which people feel comfortable opening up. School and university provide all three. Working life, on the other hand, rarely does. Colleagues may see each other every day, but their conversations tend to stay polite and focused on tasks, and once someone changes jobs, the connection often disappears.\n\nFamily responsibilities add further pressure. A young parent who used to meet friends every weekend may suddenly have time for little more than a quick message. Neither side intends to drift apart, yet months pass, and getting back in touch begins to feel awkward.\n\nThe good news is that keeping old friends does not require huge amounts of time. Psychologists suggest that small, regular gestures matter more than occasional grand ones. Sending a voice message about a shared memory, remembering a birthday or suggesting a short walk together can keep a bond alive. Some groups of friends set up a fixed monthly dinner, so that nobody has to organise a meeting from scratch.\n\nPerhaps the most important step is a change in attitude. Many adults wait for the other person to call first, assuming that silence means a lack of interest. In reality, the other person is usually waiting too. Being the one who reaches out is not a sign of weakness; it is often the only thing that keeps a friendship from quietly ending.",
+    "questions": [
+      {
+        "id": "u01-q20-1",
+        "prompt": "What is the main idea of the passage?",
+        "options": [
+          "Most adult friendships end because of serious conflicts.",
+          "Adult friendships often fade through lack of effort, but small regular actions can keep them alive.",
+          "Colleagues can never become close friends.",
+          "Young parents should spend less time with their children and more with friends."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Trái với bài: đoạn 1 nói lý do _rarely a dramatic argument_.",
+          "2": "Quá hẹp và quá tuyệt đối: chỉ là một chi tiết ở đoạn 2, bài không nói 'never'.",
+          "3": "Không được nhắc đến; đoạn 3 chỉ mô tả áp lực của cha mẹ trẻ."
+        },
+        "explanation": "Đoạn 1 nêu vấn đề (tình bạn phai nhạt vì không ai nỗ lực duy trì), đoạn 2–3 giải thích nguyên nhân, đoạn 4–5 đưa giải pháp (cử chỉ nhỏ, đều đặn; chủ động liên lạc). Phương án B bao quát cả vấn đề lẫn giải pháp.",
+        "theoryTags": ["EN-SK-READ-MAIN-IDEA"]
+      },
+      {
+        "id": "u01-q20-2",
+        "prompt": "According to the passage, which of the following is NOT one of the conditions that help friendships to form?",
+        "options": [
+          "Being physically close to each other",
+          "Meeting repeatedly without planning to",
+          "Having relaxed settings where people can open up",
+          "Doing the same kind of job"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Có trong đoạn 2: _being physically close to each other_.",
+          "1": "Có trong đoạn 2: _meeting repeatedly without planning to_.",
+          "2": "Có trong đoạn 2: _relaxed settings in which people feel comfortable opening up_."
+        },
+        "explanation": "Đoạn 2 liệt kê đúng ba điều kiện: gần nhau về khoảng cách, gặp lặp lại không hẹn trước, bối cảnh thoải mái để cởi mở. 'Làm cùng loại công việc' không nằm trong danh sách — thậm chí bài còn nói môi trường công việc hiếm khi tạo đủ ba điều kiện này.",
+        "theoryTags": ["EN-SK-READ-MAIN-IDEA"]
+      },
+      {
+        "id": "u01-q20-3",
+        "prompt": "The phrase \"drift apart\" in paragraph 3 is closest in meaning to",
+        "options": [
+          "gradually become less close",
+          "have a serious argument",
+          "move to different cities",
+          "stop trusting each other"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đoạn 1 đã nói nguyên nhân hiếm khi là cãi nhau lớn; câu này cũng nói 'neither side intends' (không ai cố ý).",
+          "2": "Hiểu nghĩa đen 'trôi xa' — bài không nói về chuyển nhà.",
+          "3": "Bài không đề cập đến việc mất lòng tin."
+        },
+        "explanation": "Ngữ cảnh: không ai cố ý, nhưng _months pass_ và liên lạc lại thấy ngại → mối quan hệ **dần xa cách** một cách tự nhiên. **drift apart** = dần trở nên không còn thân thiết.",
+        "theoryTags": ["EN-VO-U01"]
+      },
+      {
+        "id": "u01-q20-4",
+        "prompt": "Why does the writer mention a fixed monthly dinner?",
+        "options": [
+          "To give an example of a regular arrangement that saves friends from having to plan each meeting",
+          "To argue that expensive gestures are better than small ones",
+          "To show that friends should eat together every week",
+          "To explain why young parents have little free time"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Ngược ý: tác giả nói cử chỉ nhỏ, đều đặn quan trọng hơn cử chỉ lớn thỉnh thoảng.",
+          "2": "Bài nói 'monthly' (hằng tháng), không phải hằng tuần.",
+          "3": "Thời gian của cha mẹ trẻ được bàn ở đoạn 3, không liên quan đến bữa tối cố định."
+        },
+        "explanation": "Câu gốc: _set up a fixed monthly dinner, so that nobody has to organise a meeting from scratch_ — bữa tối cố định là **ví dụ** cho kiểu cử chỉ đều đặn, giúp không ai phải tự lên kế hoạch từ đầu.",
+        "theoryTags": ["EN-SK-READ-MAIN-IDEA"]
+      },
+      {
+        "id": "u01-q20-5",
+        "prompt": "What can be inferred from the last paragraph?",
+        "options": [
+          "Both friends often wrongly believe that the other has lost interest.",
+          "People who contact old friends first are usually seen as weak.",
+          "Most friendships end because one person is no longer interested.",
+          "Old friends rarely want to hear from each other again."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Ngược ý: tác giả khẳng định chủ động liên lạc _is not a sign of weakness_.",
+          "2": "Trái với bài: sự im lặng thường không có nghĩa là hết quan tâm.",
+          "3": "Trái với bài: người kia _is usually waiting too_, tức là vẫn muốn liên lạc."
+        },
+        "explanation": "Đoạn cuối nói nhiều người chờ bên kia gọi trước vì nghĩ im lặng là hết quan tâm, nhưng thực tế bên kia **cũng đang chờ**. Suy ra: cả hai bên đều hiểu sai sự im lặng của nhau.",
+        "theoryTags": ["EN-SK-READ-MAIN-IDEA"]
+      }
+    ]
+  },
+  {
+    "id": "u01-q21",
+    "type": "true_false",
+    "skill": "writing",
+    "difficulty": 2,
+    "statement": "In VSTEP Writing Task 1, if the prompt has three bullet points, you can leave one out as long as your email is longer than 120 words.",
+    "answer": false,
+    "explanation": "Sai. Mỗi gạch đầu dòng là **một yêu cầu bắt buộc** của tiêu chí Hoàn thành nhiệm vụ. Viết dài hơn không bù được cho ý bị thiếu — thiếu ý là lỗi mất điểm nặng nhất ở Task 1.",
+    "theoryTags": ["EN-WR-T1-INFORMAL"]
+  },
+  {
+    "id": "u01-q22",
+    "type": "passage_sentence_fill",
+    "skill": "writing",
+    "difficulty": 3,
+    "passage": "Hi Tom,\n\n[1] It was great to hear that you've settled into your new flat.\n\nYou asked about my family. Well, my little sister has just started secondary school, and she's always borrowing my headphones without asking!\n\n[2] How are things with your new flatmates? I hope you're getting on well with them.\n\n[3]\n\nBest wishes,\nLinh",
+    "options": [
+      "Thanks for your email!",
+      "Anyway, enough about me.",
+      "Write back soon and tell me all your news!",
+      "I am writing to inform you about my family.",
+      "I look forward to receiving your prompt reply.",
+      "Yours faithfully,"
+    ],
+    "answers": [0, 1, 2],
+    "explanation": "[1] Thư thân mật mở đầu bằng lời cảm ơn/phản hồi thư bạn: **Thanks for your email!** [2] **Anyway, enough about me.** là câu chuyển ý thân mật từ chuyện của mình sang hỏi về bạn. [3] Câu kết thân mật trước _Best wishes_: **Write back soon and tell me all your news!** Các phương án còn lại (_I am writing to inform you…_, _I look forward to receiving your prompt reply_, _Yours faithfully_) thuộc văn phong trang trọng, sai giọng khi viết cho bạn.",
+    "theoryTags": ["EN-WR-T1-INFORMAL"]
+  },
+  {
+    "id": "u01-q23",
+    "type": "single_choice",
+    "skill": "writing",
+    "difficulty": 4,
+    "prompt": "Đề yêu cầu: \"…say who you are closest to in your family **and explain why**.\" Đoạn văn nào hoàn thành ĐẦY ĐỦ yêu cầu này với giọng văn phù hợp cho email gửi bạn?",
+    "options": [
+      "These days I'm closest to my grandma. She's a great listener, and she never judges me, so I can tell her anything.",
+      "I am closest to my grandmother. I would be grateful if you could tell me about your family as well.",
+      "My family has five people: my parents, my grandma, my brother and me. We live in Hanoi.",
+      "I'm closest to my grandma. She is 75 years old this year, and she was born in Nam Dinh."
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Có nêu người thân nhất nhưng thiếu lý do, và câu _I would be grateful if…_ quá trang trọng cho thư gửi bạn.",
+      "2": "Không trả lời câu hỏi: chỉ liệt kê thành viên gia đình — lạc đề.",
+      "3": "Có nêu người nhưng thông tin sau (tuổi, quê quán) chỉ là chi tiết mô tả, không giải thích VÌ SAO thân nhất."
+    },
+    "explanation": "Phương án A trả lời đủ hai phần của yêu cầu: **ai** (my grandma) và **vì sao** (a great listener, never judges me, so I can tell her anything), đồng thời giữ giọng thân mật (I'm, She's). Bỏ sót ý phụ 'and explain why' là lỗi Hoàn thành nhiệm vụ rất hay gặp.",
+    "theoryTags": ["EN-WR-T1-INFORMAL"]
+  }
+]

@@ -1,0 +1,223 @@
+import { AlertTriangle, Lightbulb, Sparkles, Target } from "lucide-react";
+import type { Example, TheoryPoint, VocabItem } from "@/schemas/course";
+import { isGradable } from "@/lib/grading/objective";
+import { RichText } from "./rich-text";
+import { SpeakButton } from "./speak-button";
+import { VocabText } from "./lesson-context";
+import { QuickCheck } from "./questions/question-card";
+
+type Lang = "en" | "zh";
+
+const KIND_LABEL: Record<TheoryPoint["kind"], string> = {
+  grammar: "Ngữ pháp",
+  vocabulary: "Từ vựng",
+  skill: "Kỹ năng",
+  strategy: "Chiến thuật",
+  pronunciation: "Phát âm",
+};
+
+export function ExampleLine({ ex, lang }: { ex: Example; lang: Lang }) {
+  return (
+    <li className="rounded-xl bg-card px-3 py-2 ring-1 ring-border">
+      {ex.pinyin && <p className="pinyin text-sm text-accent">{ex.pinyin}</p>}
+      <div className="flex items-start gap-1">
+        <p lang={lang} className={`flex-1 font-medium ${lang === "zh" ? "zh" : ""}`}>
+          <VocabText text={ex.text} />
+        </p>
+        <SpeakButton text={ex.text} lang={lang} />
+      </div>
+      <p className="text-sm text-muted">{ex.translation}</p>
+      {ex.note && (
+        <p className="mt-1 text-sm">
+          <RichText text={ex.note} />
+        </p>
+      )}
+    </li>
+  );
+}
+
+function Block({ icon, title, tone = "accent", children }: { icon?: React.ReactNode; title: string; tone?: "accent" | "warn" | "success"; children: React.ReactNode }) {
+  const tones = {
+    accent: "bg-accent-soft/60 text-accent",
+    warn: "bg-warn-soft text-warn",
+    success: "bg-success-soft text-success",
+  };
+  return (
+    <div className="mt-5">
+      <h3 className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-semibold ${tones[tone]}`}>
+        {icon}
+        {title}
+      </h3>
+      <div className="mt-2">{children}</div>
+    </div>
+  );
+}
+
+export function VocabList({ vocab, lang }: { vocab: VocabItem[]; lang: Lang }) {
+  return (
+    <ul className="grid gap-2 sm:grid-cols-2">
+      {vocab.map((v) => (
+        <li key={v.id} className="rounded-xl bg-card p-3 ring-1 ring-border">
+          <div className="flex items-start justify-between gap-1">
+            <div>
+              {v.pinyin && <p className="pinyin text-sm text-accent">{v.pinyin}</p>}
+              <p lang={lang} className={`font-semibold ${lang === "zh" ? "zh" : "text-lg"}`}>
+                {v.word}
+                {v.pos && <span className="ml-1.5 align-middle text-xs font-normal text-muted">({v.pos})</span>}
+              </p>
+              <p className="text-xs text-muted">{[v.ipa, v.hanViet && `Hán Việt: ${v.hanViet}`].filter(Boolean).join(" · ")}</p>
+            </div>
+            <SpeakButton text={v.word} lang={lang} />
+          </div>
+          <p className="mt-1 font-medium text-accent">{v.meaning}</p>
+          {v.example && (
+            <p className="mt-1 text-sm">
+              <span lang={lang} className={lang === "zh" ? "zh" : "italic"}>
+                {v.example}
+              </span>
+              {v.exampleTranslation && <span className="block text-muted">{v.exampleTranslation}</span>}
+            </p>
+          )}
+          {v.collocations.length > 0 && (
+            <p className="mt-1 text-xs">
+              <span className="text-muted">Kết hợp: </span>
+              <span lang={lang} className={lang === "zh" ? "zh" : ""}>
+                {v.collocations.join(" · ")}
+              </span>
+            </p>
+          )}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang: Lang; vocab?: VocabItem[]; index: number }) {
+  const quiz = t.quiz.filter(isGradable);
+  return (
+    <article id={t.anchor} className="rounded-2xl border border-border bg-card p-5 shadow-sm">
+      <p className="text-xs font-semibold uppercase tracking-wide text-accent">
+        {index}. {KIND_LABEL[t.kind]}
+        {t.group ? ` · ${t.group}` : ""}
+      </p>
+      <h2 className="mt-1 text-xl font-bold">{t.title}</h2>
+      {t.intro && (
+        <p className="mt-2">
+          <RichText text={t.intro} />
+        </p>
+      )}
+
+      {t.forms.length > 0 && (
+        <Block icon={<Sparkles size={14} />} title="Cấu trúc">
+          <ul className="flex flex-col gap-2">
+            {t.forms.map((f, i) => (
+              <li key={i} className="rounded-xl border-l-4 border-accent bg-accent-soft/50 px-3 py-2">
+                {f.label && <span className="block text-xs font-semibold text-muted">{f.label}</span>}
+                <span lang={lang} className={`font-semibold ${lang === "zh" ? "zh" : ""}`}>
+                  <RichText text={f.pattern} />
+                </span>
+              </li>
+            ))}
+          </ul>
+        </Block>
+      )}
+
+      {t.usage.length > 0 && (
+        <Block title="Khi nào dùng">
+          <ul className="list-disc space-y-1 pl-5">
+            {t.usage.map((u, i) => (
+              <li key={i}>
+                <RichText text={u} />
+              </li>
+            ))}
+          </ul>
+        </Block>
+      )}
+
+      {t.examples.length > 0 && (
+        <Block title="Ví dụ">
+          <ul className="flex flex-col gap-2">
+            {t.examples.map((ex, i) => (
+              <ExampleLine key={i} ex={ex} lang={lang} />
+            ))}
+          </ul>
+        </Block>
+      )}
+
+      {t.kind === "vocabulary" && vocab && vocab.length > 0 && (
+        <Block title={`Danh sách từ vựng (${vocab.length} từ) — bấm 🔊 để nghe`}>
+          <VocabList vocab={vocab} lang={lang} />
+        </Block>
+      )}
+
+      {t.contrasts.length > 0 && (
+        <Block title="Phân biệt">
+          <div className="grid gap-2 sm:grid-cols-2">
+            {t.contrasts.map((c, i) => (
+              <div key={i} className="rounded-xl bg-accent-soft/50 p-3">
+                <p className="font-semibold">
+                  <RichText text={c.title} />
+                </p>
+                <p className="mt-1 text-sm">
+                  <RichText text={c.text} />
+                </p>
+              </div>
+            ))}
+          </div>
+        </Block>
+      )}
+
+      {t.commonErrors.length > 0 && (
+        <Block icon={<AlertTriangle size={14} />} title="Lỗi người Việt hay mắc" tone="warn">
+          <ul className="flex flex-col gap-2">
+            {t.commonErrors.map((e, i) => (
+              <li key={i} className="rounded-xl bg-card p-3 ring-1 ring-border">
+                <p lang={lang} className={lang === "zh" ? "zh" : ""}>
+                  <span className="mr-1 font-bold text-danger">✗</span>
+                  <span className="text-danger line-through decoration-danger/50">{e.wrong}</span>
+                </p>
+                <p lang={lang} className={lang === "zh" ? "zh" : ""}>
+                  <span className="mr-1 font-bold text-success">✓</span>
+                  <span className="font-medium text-success">{e.right}</span>
+                </p>
+                <p className="mt-1 text-sm text-muted">
+                  <RichText text={e.explain} />
+                </p>
+              </li>
+            ))}
+          </ul>
+        </Block>
+      )}
+
+      {t.examTip && (
+        <Block icon={<Target size={14} />} title="Trong đề thi" tone="success">
+          <p>
+            <RichText text={t.examTip} />
+          </p>
+        </Block>
+      )}
+
+      {t.scoringPhrases.length > 0 && (
+        <Block icon={<Lightbulb size={14} />} title="Mẫu câu ghi điểm">
+          <ul className="flex flex-col gap-1">
+            {t.scoringPhrases.map((s, i) => (
+              <li key={i} lang={lang} className={`rounded-lg bg-accent-soft/50 px-3 py-1.5 ${lang === "zh" ? "zh" : "italic"}`}>
+                <RichText text={s} />
+              </li>
+            ))}
+          </ul>
+        </Block>
+      )}
+
+      {quiz.length > 0 && (
+        <Block title={`Kiểm tra nhanh (${quiz.length} câu)`}>
+          <div className="flex flex-col gap-3">
+            {quiz.map((q, i) => (
+              <QuickCheck key={q.id} q={q} index={i + 1} />
+            ))}
+          </div>
+        </Block>
+      )}
+    </article>
+  );
+}
