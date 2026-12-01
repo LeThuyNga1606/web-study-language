@@ -49,30 +49,40 @@ function Feedback({
   tags: string[];
 }) {
   return (
-    <div className={`mt-3 rounded-xl border-l-4 p-3 text-sm ${ok ? "border-success bg-success-soft" : "border-danger bg-danger-soft"}`}>
-      <p className={`flex items-center gap-1 font-semibold ${ok ? "text-success" : "text-danger"}`}>
-        {ok ? <Check size={16} /> : <X size={16} />} {ok ? "Chính xác!" : "Chưa đúng"}
+    <div
+      className={`mt-4 space-y-2.5 rounded-xl border-l-4 px-4 py-3.5 text-[15px] leading-relaxed ${
+        ok ? "border-success bg-success-soft" : "border-danger bg-danger-soft"
+      }`}
+    >
+      <p className={`flex items-center gap-1.5 font-semibold ${ok ? "text-success" : "text-danger"}`}>
+        {ok ? <Check size={18} /> : <X size={18} />} {ok ? "Chính xác!" : "Chưa đúng"}
       </p>
-      {!ok && yourAnswer !== undefined && (
-        <p className="mt-1">
-          <span className="text-muted">Bạn chọn: </span>
-          {yourAnswer}
-        </p>
-      )}
-      {!ok && correctAnswer !== undefined && (
-        <p>
-          <span className="text-muted">Đáp án đúng: </span>
-          <strong>{correctAnswer}</strong>
-        </p>
+      {!ok && (yourAnswer !== undefined || correctAnswer !== undefined) && (
+        <div className="space-y-1 rounded-lg bg-card/70 px-3 py-2">
+          {yourAnswer !== undefined && (
+            <p>
+              <span className="text-muted">Bạn chọn: </span>
+              {typeof yourAnswer === "string" ? <RichText text={yourAnswer} /> : yourAnswer}
+            </p>
+          )}
+          {correctAnswer !== undefined && (
+            <p>
+              <span className="text-muted">Đáp án đúng: </span>
+              <strong className="font-semibold text-success">
+                {typeof correctAnswer === "string" ? <RichText text={correctAnswer} /> : correctAnswer}
+              </strong>
+            </p>
+          )}
+        </div>
       )}
       {note && !ok && (
-        <p className="mt-1">
-          <span className="font-medium">Vì sao phương án bạn chọn sai: </span>
+        <p>
+          <span className="font-semibold">Vì sao phương án bạn chọn sai: </span>
           <RichText text={note} />
         </p>
       )}
-      <p className="mt-1">
-        <span className="font-medium">Giải thích: </span>
+      <p>
+        <span className="font-semibold">Giải thích: </span>
         <RichText text={explanation} />
       </p>
       <TheoryLinks tags={tags} />
@@ -119,7 +129,7 @@ function OptionButton({
       aria-checked={selected}
       disabled={disabled}
       onClick={onClick}
-      className={`flex w-full items-start gap-3 rounded-xl border-2 px-3 py-2 text-left transition disabled:cursor-default ${tone}`}
+      className={`flex w-full items-start gap-3 rounded-xl border-2 px-4 py-3 text-left leading-relaxed transition disabled:cursor-default ${tone}`}
     >
       <span
         className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center ${multi ? "rounded-md" : "rounded-full"} text-xs font-bold ${
@@ -129,7 +139,7 @@ function OptionButton({
         {label}
       </span>
       <span lang={lang} className={lang === "zh" ? "zh" : ""}>
-        {text}
+        <VocabText text={text} plain />
       </span>
     </button>
   );
@@ -149,7 +159,7 @@ function ChoiceList({
   onChange: (v: number) => void;
 }) {
   return (
-    <div role="radiogroup" className="mt-3 flex flex-col gap-2">
+    <div role="radiogroup" className="mt-4 flex flex-col gap-2.5">
       {options.map((o, i) => (
         <OptionButton
           key={i}
@@ -215,7 +225,7 @@ function MultiChoiceBody({ q, value, onChange, revealed }: BodyProps<Extract<Gra
     <>
       <TargetText text={q.prompt} block />
       <p className="mt-1 text-sm text-muted">Chọn tất cả đáp án đúng.</p>
-      <div className="mt-3 flex flex-col gap-2">
+      <div className="mt-4 flex flex-col gap-2.5">
         {q.options.map((o, i) => {
           const isAns = q.answers.includes(i);
           const sel = v.includes(i);
@@ -285,7 +295,7 @@ function FillBlankBody({ q, value, onChange, revealed }: BodyProps<Extract<Grada
   return (
     <>
       <p className={lang === "zh" ? "zh" : ""}>
-        {before}
+        <VocabText text={before} />
         <input
           value={v}
           disabled={revealed}
@@ -298,7 +308,7 @@ function FillBlankBody({ q, value, onChange, revealed }: BodyProps<Extract<Grada
             revealed ? (ok ? "border-success bg-success-soft" : "border-danger bg-danger-soft") : "border-accent/40 bg-card"
           }`}
         />
-        {rest.join("___")}
+        <VocabText text={rest.join("___")} />
       </p>
       {revealed && (
         <Feedback
@@ -338,16 +348,16 @@ function WordBankBody({ q, value, onChange, revealed }: BodyProps<Extract<Gradab
             }`}
           >
             <span className="mr-1 text-xs font-bold text-accent">{LETTERS[i]}</span>
-            {w}
+            <VocabText text={w} plain />
           </button>
         ))}
       </div>
       <p className={`mt-3 ${lang === "zh" ? "zh" : ""}`}>
-        {before}
+        <VocabText text={before} />
         <span className={`mx-1 inline-block min-w-16 border-b-2 px-2 text-center font-semibold ${v === undefined ? "border-muted text-muted" : "border-accent text-accent"}`}>
           {v === undefined ? "?" : q.bank[v]}
         </span>
-        {rest.join("___")}
+        <VocabText text={rest.join("___")} />
       </p>
       {revealed && (
         <Feedback
@@ -483,7 +493,7 @@ function PassageFillBody({ q, value, onChange, revealed }: BodyProps<Extract<Gra
         {q.options.map((o, i) => (
           <p key={i} className={lang === "zh" ? "zh" : ""}>
             <span className="mr-2 font-bold text-accent">{LETTERS[i]}</span>
-            {o}
+            <VocabText text={o} plain />
           </p>
         ))}
       </div>

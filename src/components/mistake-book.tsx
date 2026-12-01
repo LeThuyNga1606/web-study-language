@@ -9,6 +9,7 @@ import type { GradableQuestion } from "@/lib/grading/objective";
 import { useCourseData } from "@/lib/store/store";
 import { useLesson } from "./lesson-context";
 import { PracticeSession } from "./practice-session";
+import { stripMarkup } from "./rich-text";
 
 type Filter = "open" | "resolved" | "all";
 
@@ -177,9 +178,11 @@ export function MistakeBook({
               {shown.length === 0 && <li className="text-muted">Không có câu nào khớp bộ lọc.</li>}
               {shown.map((m) => {
                 const q = questionForId(m.questionId, questions, parentOf);
-                const text = q && "prompt" in q ? q.prompt : q?.type === "true_false" ? q.statement : q?.type === "reorder" ? q.tokens.join(" / ") : m.questionId;
+                const text = stripMarkup(
+                  q && "prompt" in q ? q.prompt : q?.type === "true_false" ? q.statement : q?.type === "reorder" ? q.tokens.join(" / ") : m.questionId,
+                );
                 return (
-                  <li key={m.questionId} className={`rounded-xl p-3 ${m.resolved ? "bg-success-soft/60" : "bg-danger-soft/50"}`}>
+                  <li key={m.questionId} className={`rounded-xl px-4 py-3 ${m.resolved ? "bg-success-soft/60" : "bg-danger-soft/50"}`}>
                     <p lang={lang} className={lang === "zh" ? "zh" : ""}>
                       {text.length > 160 ? `${text.slice(0, 157)}…` : text}
                     </p>

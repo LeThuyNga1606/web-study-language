@@ -29,6 +29,11 @@ create trigger sync_records_touch
   before insert or update on public.sync_records
   for each row execute function public.sync_records_touch();
 
+-- Quyền truy cập bảng: chỉ tài khoản ĐÃ ĐĂNG NHẬP (khách ẩn danh không có quyền gì)
+-- (các project Supabase mới không tự cấp quyền cho bảng tạo bằng SQL)
+revoke all on public.sync_records from anon;
+grant select, insert, update, delete on public.sync_records to authenticated;
+
 -- Bảo mật theo dòng: mỗi tài khoản chỉ thấy & sửa dữ liệu của chính mình
 alter table public.sync_records enable row level security;
 

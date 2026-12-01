@@ -18,7 +18,7 @@ const KIND_LABEL: Record<TheoryPoint["kind"], string> = {
 
 export function ExampleLine({ ex, lang }: { ex: Example; lang: Lang }) {
   return (
-    <li className="rounded-xl bg-card px-3 py-2 ring-1 ring-border">
+    <li className="rounded-xl bg-card px-4 py-3 ring-1 ring-border">
       {ex.pinyin && <p className="pinyin text-sm text-accent">{ex.pinyin}</p>}
       <div className="flex items-start gap-1">
         <p lang={lang} className={`flex-1 font-medium ${lang === "zh" ? "zh" : ""}`}>
@@ -26,7 +26,7 @@ export function ExampleLine({ ex, lang }: { ex: Example; lang: Lang }) {
         </p>
         <SpeakButton text={ex.text} lang={lang} />
       </div>
-      <p className="text-sm text-muted">{ex.translation}</p>
+      <p className="mt-0.5 text-sm text-muted">{ex.translation}</p>
       {ex.note && (
         <p className="mt-1 text-sm">
           <RichText text={ex.note} />
@@ -43,21 +43,21 @@ function Block({ icon, title, tone = "accent", children }: { icon?: React.ReactN
     success: "bg-success-soft text-success",
   };
   return (
-    <div className="mt-5">
+    <div className="mt-7">
       <h3 className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-semibold ${tones[tone]}`}>
         {icon}
         {title}
       </h3>
-      <div className="mt-2">{children}</div>
+      <div className="mt-3">{children}</div>
     </div>
   );
 }
 
 export function VocabList({ vocab, lang }: { vocab: VocabItem[]; lang: Lang }) {
   return (
-    <ul className="grid gap-2 sm:grid-cols-2">
+    <ul className="grid gap-3 sm:grid-cols-2">
       {vocab.map((v) => (
-        <li key={v.id} className="rounded-xl bg-card p-3 ring-1 ring-border">
+        <li key={v.id} className="rounded-xl bg-card p-4 ring-1 ring-border">
           <div className="flex items-start justify-between gap-1">
             <div>
               {v.pinyin && <p className="pinyin text-sm text-accent">{v.pinyin}</p>}
@@ -95,23 +95,23 @@ export function VocabList({ vocab, lang }: { vocab: VocabItem[]; lang: Lang }) {
 export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang: Lang; vocab?: VocabItem[]; index: number }) {
   const quiz = t.quiz.filter(isGradable);
   return (
-    <article id={t.anchor} className="rounded-2xl border border-border bg-card p-5 shadow-sm">
+    <article id={t.anchor} className="rounded-2xl border border-border bg-card p-5 shadow-sm md:p-7">
       <p className="text-xs font-semibold uppercase tracking-wide text-accent">
         {index}. {KIND_LABEL[t.kind]}
         {t.group ? ` · ${t.group}` : ""}
       </p>
-      <h2 className="mt-1 text-xl font-bold">{t.title}</h2>
+      <h2 className="mt-1 text-xl font-bold md:text-2xl">{t.title}</h2>
       {t.intro && (
-        <p className="mt-2">
+        <p className="mt-3">
           <RichText text={t.intro} />
         </p>
       )}
 
       {t.forms.length > 0 && (
         <Block icon={<Sparkles size={14} />} title="Cấu trúc">
-          <ul className="flex flex-col gap-2">
+          <ul className="flex flex-col gap-2.5">
             {t.forms.map((f, i) => (
-              <li key={i} className="rounded-xl border-l-4 border-accent bg-accent-soft/50 px-3 py-2">
+              <li key={i} className="rounded-xl border-l-4 border-accent bg-accent-soft/50 px-4 py-2.5">
                 {f.label && <span className="block text-xs font-semibold text-muted">{f.label}</span>}
                 <span lang={lang} className={`font-semibold ${lang === "zh" ? "zh" : ""}`}>
                   <RichText text={f.pattern} />
@@ -124,7 +124,7 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
 
       {t.usage.length > 0 && (
         <Block title="Khi nào dùng">
-          <ul className="list-disc space-y-1 pl-5">
+          <ul className="list-disc space-y-2 pl-5 marker:text-accent">
             {t.usage.map((u, i) => (
               <li key={i}>
                 <RichText text={u} />
@@ -136,7 +136,7 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
 
       {t.examples.length > 0 && (
         <Block title="Ví dụ">
-          <ul className="flex flex-col gap-2">
+          <ul className="flex flex-col gap-2.5">
             {t.examples.map((ex, i) => (
               <ExampleLine key={i} ex={ex} lang={lang} />
             ))}
@@ -152,13 +152,13 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
 
       {t.contrasts.length > 0 && (
         <Block title="Phân biệt">
-          <div className="grid gap-2 sm:grid-cols-2">
+          <div className="grid gap-3 sm:grid-cols-2">
             {t.contrasts.map((c, i) => (
-              <div key={i} className="rounded-xl bg-accent-soft/50 p-3">
+              <div key={i} className="rounded-xl bg-accent-soft/50 p-4">
                 <p className="font-semibold">
                   <RichText text={c.title} />
                 </p>
-                <p className="mt-1 text-sm">
+                <p className="mt-1.5 text-sm">
                   <RichText text={c.text} />
                 </p>
               </div>
@@ -169,18 +169,22 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
 
       {t.commonErrors.length > 0 && (
         <Block icon={<AlertTriangle size={14} />} title="Lỗi người Việt hay mắc" tone="warn">
-          <ul className="flex flex-col gap-2">
+          <ul className="flex flex-col gap-3">
             {t.commonErrors.map((e, i) => (
-              <li key={i} className="rounded-xl bg-card p-3 ring-1 ring-border">
-                <p lang={lang} className={lang === "zh" ? "zh" : ""}>
-                  <span className="mr-1 font-bold text-danger">✗</span>
-                  <span className="text-danger line-through decoration-danger/50">{e.wrong}</span>
+              <li key={i} className="space-y-1.5 rounded-xl bg-card p-4 ring-1 ring-border">
+                <p lang={lang} className={`flex gap-2 ${lang === "zh" ? "zh" : ""}`}>
+                  <span className="shrink-0 font-bold text-danger">✗</span>
+                  <span className="text-danger">
+                    <RichText text={e.wrong} />
+                  </span>
                 </p>
-                <p lang={lang} className={lang === "zh" ? "zh" : ""}>
-                  <span className="mr-1 font-bold text-success">✓</span>
-                  <span className="font-medium text-success">{e.right}</span>
+                <p lang={lang} className={`flex gap-2 ${lang === "zh" ? "zh" : ""}`}>
+                  <span className="shrink-0 font-bold text-success">✓</span>
+                  <span className="font-medium text-success">
+                    <RichText text={e.right} />
+                  </span>
                 </p>
-                <p className="mt-1 text-sm text-muted">
+                <p className="text-sm text-muted">
                   <RichText text={e.explain} />
                 </p>
               </li>
@@ -199,9 +203,9 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
 
       {t.scoringPhrases.length > 0 && (
         <Block icon={<Lightbulb size={14} />} title="Mẫu câu ghi điểm">
-          <ul className="flex flex-col gap-1">
+          <ul className="flex flex-col gap-2">
             {t.scoringPhrases.map((s, i) => (
-              <li key={i} lang={lang} className={`rounded-lg bg-accent-soft/50 px-3 py-1.5 ${lang === "zh" ? "zh" : "italic"}`}>
+              <li key={i} lang={lang} className={`rounded-lg bg-accent-soft/50 px-4 py-2 ${lang === "zh" ? "zh" : "italic"}`}>
                 <RichText text={s} />
               </li>
             ))}
@@ -211,7 +215,7 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
 
       {quiz.length > 0 && (
         <Block title={`Kiểm tra nhanh (${quiz.length} câu)`}>
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-4">
             {quiz.map((q, i) => (
               <QuickCheck key={q.id} q={q} index={i + 1} />
             ))}

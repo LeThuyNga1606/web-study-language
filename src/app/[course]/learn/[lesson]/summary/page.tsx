@@ -5,7 +5,7 @@ import { getCourse, getLesson } from "@/lib/content";
 import type { Question } from "@/schemas/question";
 import { CompleteStepButton } from "@/components/lesson-progress";
 import { PersonalSummary, PrintButton } from "@/components/lesson-summary-client";
-import { RichText } from "@/components/rich-text";
+import { RichText, stripMarkup } from "@/components/rich-text";
 import { SpeakButton } from "@/components/speak-button";
 
 export async function generateMetadata({ params }: PageProps<"/[course]/learn/[lesson]/summary">): Promise<Metadata> {
@@ -18,7 +18,10 @@ export async function generateMetadata({ params }: PageProps<"/[course]/learn/[l
 /** Đoạn văn ngắn đại diện cho câu hỏi (để liệt kê câu sai). */
 function questionSnippets(qs: Question[]): Record<string, string> {
   const out: Record<string, string> = {};
-  const cut = (s: string) => (s.length > 110 ? `${s.slice(0, 107)}…` : s);
+  const cut = (raw: string) => {
+    const s = stripMarkup(raw);
+    return s.length > 110 ? `${s.slice(0, 107)}…` : s;
+  };
   for (const q of qs) {
     if ("prompt" in q && typeof q.prompt === "string") out[q.id] = cut(q.prompt);
     else if (q.type === "true_false") out[q.id] = cut(q.statement);

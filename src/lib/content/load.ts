@@ -276,5 +276,29 @@ export async function validateAllContent(): Promise<{ errors: string[]; checked:
       if (!theoryIds.has(tag)) errors.push(`${owner}: tag lý thuyết "${tag}" không tồn tại trong theory.json`);
   }
 
+  // 5. Định dạng: không còn ký hiệu ** lẻ (sẽ hiện nguyên trên màn hình)
+  const lessonFiles: string[] = [];
+  for (const slug of COURSE_SLUGS) {
+    const root = path.join(courseDir(slug), "lessons");
+    if (!(await exists(root))) continue;
+    for (const d of await readdir(root))
+      for (const f of ["lesson.json", "theory.json", "exercises.json"])
+        if (await exists(path.join(root, d, f))) lessonFiles.push(path.join(root, d, f));
+  }
+  for (const file of lessonFiles) {
+    const walk = (v: unknown, where: string) => {
+      if (typeof v === "string") {
+        const rest = v.replace(/\*\*(.+?)\*\*/g, "");
+        if (rest.includes("**")) errors.push(`${rel(file)} → ${where}: ký hiệu ** chưa đóng: "${v.slice(0, 60)}…"`);
+      } else if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${where}[${i}]`));
+      else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) walk(x, where ? `${where}.${k}` : k);
+    };
+    try {
+      walk(await readJson(file), "");
+    } catch {
+      /* lỗi cú pháp đã báo ở trên */
+    }
+  }
+
   return { errors, checked };
 }

@@ -121,3 +121,18 @@ test("HSK: bật/tắt pinyin", async ({ page }) => {
   await page.getByRole("button", { name: /Pinyin: bật/ }).click();
   await expect(pinyin).toBeHidden();
 });
+
+for (const L of LESSONS) {
+  test(`${L.lesson}: không lộ ký hiệu định dạng (**, _x_) trên màn hình`, async ({ page }) => {
+    await page.goto(`/${L.course}`);
+    await markLessonsDone(page, L.courseId, L.previous);
+    for (const step of ["", "/exercises", "/summary"]) {
+      await page.goto(`/${L.course}/learn/${L.lesson}${step}`);
+      if (step === "/exercises") await page.getByRole("button", { name: /Chấm từng câu/ }).click();
+      await expect(page.getByRole("navigation", { name: "Các bước của bài" })).toBeVisible();
+      const text = await page.locator("main").innerText();
+      expect(text, `trang ${step || "lý thuyết"}`).not.toContain("**");
+      expect(text).not.toMatch(/(^|\s)_[^\s_][^_]*_(\s|[.,;:!?]|$)/m);
+    }
+  });
+}

@@ -1,10 +1,11 @@
 "use client";
 
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { createContext, Fragment, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { X } from "lucide-react";
 import type { VocabItem } from "@/schemas/course";
 import type { TheoryIndexEntry } from "@/lib/content/load";
 import { SpeakButton } from "./speak-button";
+import { RichText } from "./rich-text";
 
 /**
  * Ngữ cảnh của một bài học (dùng chung cho các trang con):
@@ -82,8 +83,12 @@ export function LessonProvider({
   );
 }
 
-/** Văn bản ngôn ngữ đích: từ có trong danh sách từ vựng của bài được gạch chân, bấm để xem nghĩa. */
-export function VocabText({ text, className = "" }: { text: string; className?: string }) {
+/**
+ * Văn bản ngôn ngữ đích: hiển thị định dạng (**đậm**, _nghiêng_, chỗ trống) và gạch chân các từ
+ * có trong danh sách từ vựng — bấm để xem nghĩa.
+ * `plain`: chỉ định dạng, không gạch chân từ (dùng bên trong nút bấm như phương án trả lời).
+ */
+export function VocabText({ text, className = "", plain = false }: { text: string; className?: string; plain?: boolean }) {
   const { vocab, lang, showWord } = useLesson();
 
   const pattern = useMemo(() => {
@@ -96,26 +101,29 @@ export function VocabText({ text, className = "" }: { text: string; className?: 
     return lang === "zh" ? new RegExp(`(${words.join("|")})`, "g") : new RegExp(`\\b(${words.join("|")})\\b`, "gi");
   }, [vocab, lang]);
 
-  if (!pattern) return <span className={className}>{text}</span>;
+  const wrap = (chunk: string, key: string) => {
+    if (plain || !pattern) return chunk;
+    const parts = chunk.split(pattern);
+    return (
+      <Fragment key={key}>
+        {parts.map((part, i) => {
+          if (i % 2 === 0) return part;
+          const item = vocab.find((v) => v.word.toLowerCase() === part.toLowerCase());
+          if (!item) return part;
+          return (
+            <button
+              key={i}
+              type="button"
+              onClick={() => showWord(item)}
+              className="cursor-help underline decoration-accent/60 decoration-dotted decoration-2 underline-offset-4 hover:bg-accent-soft"
+            >
+              {part}
+            </button>
+          );
+        })}
+      </Fragment>
+    );
+  };
 
-  const parts = text.split(pattern);
-  return (
-    <span lang={lang} className={className}>
-      {parts.map((part, i) => {
-        if (i % 2 === 0) return part;
-        const item = vocab.find((v) => v.word.toLowerCase() === part.toLowerCase());
-        if (!item) return part;
-        return (
-          <button
-            key={i}
-            type="button"
-            onClick={() => showWord(item)}
-            className="cursor-help underline decoration-accent/60 decoration-dotted decoration-2 underline-offset-4 hover:bg-accent-soft"
-          >
-            {part}
-          </button>
-        );
-      })}
-    </span>
-  );
+  return <RichText text={text} className={className} wrap={wrap} />;
 }

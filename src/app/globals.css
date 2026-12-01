@@ -56,9 +56,24 @@
   --font-zh: var(--font-noto-sc), "Microsoft YaHei", "PingFang SC", sans-serif;
 }
 
+/* Khoảng cách dòng thoáng hơn (tiếng Việt có dấu cần nhiều khoảng trống hơn) */
+@theme {
+  --text-xs--line-height: 1.6;
+  --text-sm--line-height: 1.7;
+  --text-base--line-height: 1.75;
+  --text-lg--line-height: 1.6;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
+  line-height: 1.75;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.35;
 }
 
 /* Chữ Hán: phông riêng, lớn hơn ~1.25 lần (plan.md 8.4) */
