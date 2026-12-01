@@ -1,0 +1,180 @@
+[
+  {
+    "id": "vstep-r3-01",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "vstep.reading.R3",
+    "title": "Teenagers, Sleep and the School Day",
+    "passage": "Parents of teenagers are familiar with the daily battle of getting their children out of bed in the morning. It is tempting to blame this on laziness or the late-night use of smartphones, and these certainly play a part. However, scientists who study sleep have found that the problem has a more fundamental cause: during adolescence, the body's internal clock actually shifts.\nEvery person has a natural cycle, known as a circadian rhythm, which tells the body when to feel sleepy and when to be alert. One of the key signals in this system is melatonin, a hormone that is released in the evening and helps us fall asleep. In teenagers, melatonin is produced roughly two hours later than in children or adults. As a result, a typical sixteen-year-old may simply not feel tired until around eleven o'clock at night or later, no matter how early he or she goes to bed.\nThis biological change would not matter much if teenagers could sleep later in the morning. Unfortunately, in many countries secondary schools start early, sometimes before eight o'clock. Since adolescents need between eight and ten hours of sleep a night, a large proportion of them arrive at school with a significant sleep debt. The consequences go well beyond yawning in class. Lack of sleep has been linked to poorer concentration, weaker memory, irritability and a higher risk of accidents among young drivers.\nIn response to such findings, some school districts have experimented with later start times. The outcomes have generally been encouraging. Students in schools that moved their timetable back by as little as forty-five minutes tended to get more sleep, were absent less often and, in some cases, achieved slightly better grades. Teachers also reported that classes in the first lesson of the day were noticeably livelier.\nYet the change is far from simple to implement. Later start times mean later finishing times, which can clash with after-school sports, part-time jobs and family schedules. School bus services, often shared between primary and secondary schools, may need to be completely reorganised, and this can be costly. Some parents also worry that if school begins later, their children will simply stay up even later, cancelling out any benefit.\nResearchers acknowledge these practical obstacles but insist that they should not be used as an excuse for doing nothing. In their view, a school day designed around the needs of adults rather than the biology of the students it serves is difficult to justify. Even small adjustments, they argue, together with education about healthy sleep habits, could make a real difference to young people's well-being and performance.",
+    "questions": [
+      {
+        "id": "vstep-r3-01-1",
+        "prompt": "What is the main purpose of the passage?",
+        "options": [
+          "To criticise teenagers for using smartphones late at night",
+          "To describe how melatonin is produced in adults",
+          "To argue that schools should finish earlier in the afternoon",
+          "To explain why teenagers find it hard to wake early and discuss later school start times"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đoạn 1 nói smartphone _certainly play a part_ nhưng ngay sau đó chuyển sang nguyên nhân sinh học — bài không nhằm phê phán.",
+          "2": "Bài bàn về giờ BẮT ĐẦU muộn hơn; giờ kết thúc muộn hơn chỉ là hệ quả (đoạn 5)."
+        },
+        "explanation": "Đoạn 1–2 giải thích nguyên nhân sinh học (đồng hồ sinh học dịch chuyển), đoạn 3 nêu hậu quả khi trường học bắt đầu sớm, đoạn 4–6 bàn về giải pháp lùi giờ học cùng lợi ích và khó khăn. Phương án 4 bao trùm cả hai phần.",
+        "theoryTags": ["EN-SK-VSTEP-R3", "EN-SK-READ-MAIN-IDEA"]
+      },
+      {
+        "id": "vstep-r3-01-2",
+        "prompt": "According to paragraph 1, what have sleep scientists found?",
+        "options": [
+          "Teenagers' difficulty getting up is mainly caused by a change in their body clock.",
+          "Smartphones play no role in teenagers' sleeping problems.",
+          "Laziness is the most important reason teenagers stay in bed.",
+          "Parents should wake their children earlier in the morning."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Sai: bài nói _these certainly play a part_ — smartphone CÓ đóng vai trò, chỉ không phải nguyên nhân gốc.",
+          "2": "Lười biếng là điều mọi người _tempting to blame_ (dễ đổ lỗi), không phải phát hiện của nhà khoa học."
+        },
+        "explanation": "_However, scientists who study sleep have found that the problem has **a more fundamental cause**: during adolescence, **the body's internal clock actually shifts**._ → nguyên nhân gốc là đồng hồ sinh học thay đổi.",
+        "theoryTags": ["EN-SK-VSTEP-R3", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r3-01-3",
+        "prompt": "The word “alert” in paragraph 2 is closest in meaning to",
+        "options": [
+          "worried",
+          "awake and attentive",
+          "warned of danger",
+          "calm and relaxed"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "2": "'alert' (danh từ/động từ) có thể là 'cảnh báo', nhưng ở đây là tính từ đối lập với _sleepy_.",
+          "3": "calm and relaxed gần với trạng thái buồn ngủ hơn — không phải đối lập của _sleepy_."
+        },
+        "explanation": "_tells the body when to feel **sleepy** and when to be **alert**_ — hai từ đối lập nhau trong cấu trúc song song. Đối lập với buồn ngủ là **tỉnh táo, tập trung** (awake and attentive).",
+        "theoryTags": ["EN-SK-VSTEP-R3"]
+      },
+      {
+        "id": "vstep-r3-01-4",
+        "prompt": "The phrase “this system” in paragraph 2 refers to",
+        "options": [
+          "melatonin",
+          "the evening",
+          "the circadian rhythm",
+          "the body's hormones in general"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Melatonin là _one of the key signals in this system_ — một bộ phận BÊN TRONG hệ thống, không phải chính hệ thống."
+        },
+        "explanation": "Câu trước: _Every person has a natural cycle, known as **a circadian rhythm**, which tells the body when to feel sleepy..._ → câu sau _One of the key signals in **this system**_ quay lại chu kỳ đó, tức nhịp sinh học (circadian rhythm).",
+        "theoryTags": ["EN-SK-VSTEP-R3"]
+      },
+      {
+        "id": "vstep-r3-01-5",
+        "prompt": "According to paragraph 2, a typical sixteen-year-old may not feel tired until late at night because",
+        "options": [
+          "melatonin is released later in teenagers than in adults",
+          "teenagers go to bed too early",
+          "teenagers produce no melatonin at all",
+          "the body's clock stops working during adolescence"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài nói _no matter how early he or she goes to bed_ — đi ngủ sớm cũng không giúp, không phải là nguyên nhân.",
+          "2": "Melatonin vẫn được tiết ra, chỉ là muộn hơn khoảng hai giờ.",
+          "3": "Đồng hồ sinh học _shifts_ (dịch chuyển), không phải ngừng hoạt động."
+        },
+        "explanation": "_In teenagers, melatonin is produced roughly two hours later than in children or adults. **As a result**, a typical sixteen-year-old may simply not feel tired until around eleven o'clock._ Từ nối _As a result_ cho thấy quan hệ nhân quả.",
+        "theoryTags": ["EN-SK-VSTEP-R3", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r3-01-6",
+        "prompt": "It can be inferred from paragraph 3 that",
+        "options": [
+          "teenagers need less sleep than adults",
+          "most road accidents are caused by young drivers",
+          "secondary schools in all countries start before eight o'clock",
+          "many teenagers do not get enough sleep on school nights"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài không so sánh nhu cầu ngủ với người lớn; 8–10 tiếng thậm chí là khá nhiều.",
+          "1": "Bài chỉ nói thiếu ngủ làm _higher risk of accidents among young drivers_ — không nói 'phần lớn tai nạn'.",
+          "2": "Bài nói _in many countries ... sometimes before eight_ — 'all' là khái quát hóa quá mức."
+        },
+        "explanation": "Kết hợp các dữ kiện: teen chỉ buồn ngủ lúc ~11 giờ đêm (đoạn 2) + trường học bắt đầu sớm + cần 8–10 tiếng ngủ → _a large proportion of them arrive at school with a significant **sleep debt**_. Suy ra: nhiều học sinh không ngủ đủ vào các đêm trước ngày đi học.",
+        "theoryTags": ["EN-SK-VSTEP-R3"]
+      },
+      {
+        "id": "vstep-r3-01-7",
+        "prompt": "Which of the following is NOT mentioned as a result of later school start times?",
+        "options": [
+          "Students slept more.",
+          "There were fewer discipline problems.",
+          "Students were absent less often.",
+          "First-lesson classes were livelier."
+        ],
+        "answer": 1,
+        "explanation": "Đoạn 4: _tended to get more sleep_ (phương án 1), _were absent less often_ (phương án 3), _classes in the first lesson ... were noticeably livelier_ (phương án 4), ngoài ra còn _slightly better grades_. Vấn đề kỷ luật (**discipline problems**) không được nhắc → đáp án.",
+        "theoryTags": ["EN-SK-VSTEP-R3", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r3-01-8",
+        "prompt": "The phrase “clash with” in paragraph 5 is closest in meaning to",
+        "options": [
+          "conflict with",
+          "combine with",
+          "depend on",
+          "compete in"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Trái nghĩa — giờ tan học muộn gây khó, không 'kết hợp' tốt.",
+          "3": "Bẫy nghĩa đen 'đụng độ' + _sports_; 'clash with' ở đây là trùng/xung đột về lịch."
+        },
+        "explanation": "_Later finishing times ... can **clash with** after-school sports, part-time jobs and family schedules_ — tan học muộn sẽ **trùng/xung đột** với lịch thể thao, việc làm thêm, lịch gia đình. Câu mở đoạn _far from simple to implement_ cho biết đây là khó khăn → **conflict with**.",
+        "theoryTags": ["EN-SK-VSTEP-R3"]
+      },
+      {
+        "id": "vstep-r3-01-9",
+        "prompt": "According to paragraph 5, some parents are worried that later start times will",
+        "options": [
+          "make it harder for children to find part-time jobs",
+          "increase the cost of bus tickets for families",
+          "encourage teenagers to go to bed even later",
+          "leave less time for homework"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Việc làm thêm được nhắc như một lịch bị trùng, không phải nỗi lo của phụ huynh.",
+          "1": "Bài nói tổ chức lại xe buýt _can be costly_ (tốn kém cho nhà trường/hệ thống), không nói vé tăng giá cho gia đình."
+        },
+        "explanation": "_Some parents also worry that if school begins later, their children will simply **stay up even later**, cancelling out any benefit._ → _stay up even later_ = đi ngủ còn muộn hơn.",
+        "theoryTags": ["EN-SK-VSTEP-R3", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r3-01-10",
+        "prompt": "Which of the following best describes the researchers' attitude towards the practical obstacles mentioned in paragraph 5?",
+        "options": [
+          "They believe the obstacles make any change impossible.",
+          "They accept that the obstacles exist but do not see them as a reason to avoid change.",
+          "They think the obstacles have been invented by parents.",
+          "They are not aware of the obstacles."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Ngược với _should not be used as an excuse for doing nothing_.",
+          "3": "_Researchers acknowledge these practical obstacles_ — họ biết rõ."
+        },
+        "explanation": "Đoạn 6: _Researchers **acknowledge** these practical obstacles **but insist that they should not be used as an excuse for doing nothing**._ → thừa nhận khó khăn nhưng vẫn cho rằng phải thay đổi; họ còn đề xuất _even small adjustments_.",
+        "theoryTags": ["EN-SK-VSTEP-R3"]
+      }
+    ]
+  }
+]

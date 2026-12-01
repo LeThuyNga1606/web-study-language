@@ -109,3 +109,22 @@ describe("tiện ích", () => {
     expect(percent(0, 0)).toBe(0);
   });
 });
+
+describe("listening_group", () => {
+  it("chấm từng câu con như bài đọc", () => {
+    const lg = q({
+      id: "lg",
+      type: "listening_group",
+      skill: "listening",
+      audio: "audio/vstep/lg.mp3",
+      transcript: "W: Hello.",
+      plays: 1,
+      questions: [
+        { id: "lg-1", prompt: "1?", options: ["a", "b"], answer: 1, explanation: "x", theoryTags: ["T"] },
+        { id: "lg-2", prompt: "2?", options: ["a", "b"], answer: 0, explanation: "x", theoryTags: ["T"] },
+      ],
+    });
+    expect(grade(lg, { "lg-1": 1, "lg-2": 1 })).toMatchObject({ score: 1, max: 2, correct: false });
+    expect(isAnswered(lg, { "lg-1": 1 })).toBe(false);
+  });
+});

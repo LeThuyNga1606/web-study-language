@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import { theoryHref } from "@/lib/theory-href";
 import { BookOpen, CheckCircle2, Dumbbell } from "lucide-react";
 import type { BankQuestion } from "@/lib/content/load";
 import { questionForId, questionsForTags } from "@/lib/bank";
@@ -115,7 +116,7 @@ export function MistakeBook({
                     <li key={t} className="text-sm">
                       <div className="flex items-center justify-between gap-2">
                         {e ? (
-                          <Link href={`/${course}/learn/${e.lessonId}#${e.anchor}`} className="inline-flex items-center gap-1 font-medium text-accent hover:underline">
+                          <Link href={theoryHref(course, e)} className="inline-flex items-center gap-1 font-medium text-accent hover:underline">
                             <BookOpen size={14} /> {e.title}
                           </Link>
                         ) : (

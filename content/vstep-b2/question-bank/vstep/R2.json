@@ -1,0 +1,171 @@
+[
+  {
+    "id": "vstep-r2-01",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "vstep.reading.R2",
+    "title": "Is the Four-Day Week the Future?",
+    "passage": "For more than a century, the five-day working week has been seen as normal in most industrialised countries. Recently, however, a growing number of companies have begun to experiment with a different model: a four-day week in which employees work around 32 hours but receive the same salary as before. The idea sounds almost too good to be true, so it is worth asking whether it can really work.\nSupporters of the four-day week argue that long hours do not necessarily lead to higher productivity. When people are tired, they make more mistakes and take longer to complete simple tasks. In one six-month trial involving several dozen businesses, most managers reported that the amount of work completed stayed the same, even though staff spent one day less in the office. Many employees said they felt less stressed and slept better, and the number of sick days fell noticeably.\nThere are benefits for employers, too. Companies that offer a shorter week often find it easier to attract talented workers, particularly younger ones who value free time as much as money. Staff are also less likely to leave, which saves the company the high cost of recruiting and training replacements.\nNevertheless, critics point out that the model does not suit every type of business. A factory can simply close for an extra day, but hospitals, schools and shops must remain open, which means that managers have to organise complicated timetables so that someone is always available. In addition, some workers in the trials admitted that they felt under more pressure, because they had to squeeze five days of tasks into four. For them, the extra day off was spent recovering rather than relaxing.\nAnother concern is that the results of the trials may be misleading. The companies that took part chose to do so, which suggests they were already enthusiastic about the idea and willing to make it succeed. Whether the same results would be achieved in organisations that are forced to change is far less certain.\nFor now, it seems unlikely that the four-day week will replace the traditional model everywhere. Yet the experiments have encouraged employers to question an old assumption: that the number of hours people spend at work is the best measure of what they achieve.",
+    "questions": [
+      {
+        "id": "vstep-r2-01-1",
+        "prompt": "Which of the following is the best title for the passage?",
+        "options": [
+          "Rethinking the Working Week: Promise and Problems",
+          "Why Factories Prefer a Shorter Week",
+          "How to Find a Job with Better Pay",
+          "The History of the Five-Day Week"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Nhà máy chỉ được nhắc một lần ở đoạn 4 làm ví dụ — quá hẹp.",
+          "3": "Tuần làm 5 ngày chỉ được nhắc ở câu đầu làm bối cảnh; bài không kể lịch sử."
+        },
+        "explanation": "Bài trình bày mô hình tuần làm 4 ngày: lợi ích (đoạn 2–3: _Supporters ... argue_, _benefits for employers_), hạn chế (đoạn 4–5: _critics point out_, _Another concern_) và kết luận (đoạn 6). Tiêu đề **Promise and Problems** (hứa hẹn và vấn đề) bao trùm đúng cả hai mặt.",
+        "theoryTags": ["EN-SK-VSTEP-R2", "EN-SK-READ-MAIN-IDEA"]
+      },
+      {
+        "id": "vstep-r2-01-2",
+        "prompt": "In the four-day week described in paragraph 1, employees",
+        "options": [
+          "work longer hours on each of the four days",
+          "earn less money than before",
+          "work fewer hours without losing any pay",
+          "can choose which day they take off"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài nói khoảng 32 giờ/tuần, tức khoảng 8 giờ/ngày — không phải làm dài hơn mỗi ngày.",
+          "1": "Trái với _receive the same salary as before_."
+        },
+        "explanation": "Đoạn 1: _a four-day week in which employees work around 32 hours **but receive the same salary as before**_ → làm ít giờ hơn mà lương giữ nguyên.",
+        "theoryTags": ["EN-SK-VSTEP-R2", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r2-01-3",
+        "prompt": "The word “noticeably” in paragraph 2 is closest in meaning to",
+        "options": [
+          "slightly",
+          "clearly",
+          "suddenly",
+          "secretly"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "slightly = một chút — gần trái nghĩa; 'noticeably' là giảm đến mức nhìn thấy rõ.",
+          "2": "suddenly nói về tốc độ thay đổi, không phải mức độ."
+        },
+        "explanation": "_noticeably_ = một cách đáng chú ý, rõ rệt (có thể nhận thấy được). _the number of sick days fell noticeably_ = số ngày nghỉ ốm giảm **rõ rệt** → gần nghĩa nhất là **clearly**.",
+        "theoryTags": ["EN-SK-VSTEP-R2"]
+      },
+      {
+        "id": "vstep-r2-01-4",
+        "prompt": "Which of the following is NOT mentioned as a result of the six-month trial?",
+        "options": [
+          "The amount of work completed did not fall.",
+          "Employees felt less stressed.",
+          "Fewer sick days were taken.",
+          "Employees received extra bonuses."
+        ],
+        "answer": 3,
+        "explanation": "Đoạn 2 nêu: _the amount of work completed stayed the same_ (phương án 1), _felt less stressed_ (phương án 2), _the number of sick days fell_ (phương án 3). Tiền thưởng (**bonuses**) không được nhắc → đáp án. Lưu ý: bài chỉ nói lương giữ nguyên, không nói có thưởng thêm.",
+        "theoryTags": ["EN-SK-VSTEP-R2", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r2-01-5",
+        "prompt": "According to paragraph 3, how can a shorter week save companies money?",
+        "options": [
+          "Companies can reduce workers' salaries.",
+          "Fewer employees leave, so less is spent on hiring and training new staff.",
+          "Offices use less electricity when they are closed.",
+          "Younger workers are willing to accept lower pay."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "2": "Nghe hợp lý ngoài đời nhưng bài KHÔNG nhắc tiền điện — không chọn kiến thức bên ngoài.",
+          "3": "Bài nói người trẻ coi trọng thời gian rảnh _as much as money_, không nói họ chấp nhận lương thấp."
+        },
+        "explanation": "Đoạn 3: _Staff are also less likely to leave, which **saves the company the high cost of recruiting and training replacements**._ → ít người nghỉ việc nên đỡ chi phí tuyển và đào tạo người thay thế.",
+        "theoryTags": ["EN-SK-VSTEP-R2", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r2-01-6",
+        "prompt": "Why, according to paragraph 4, is the four-day week difficult for hospitals and shops?",
+        "options": [
+          "They must stay open, so staff timetables become complicated.",
+          "Their workers do not want an extra day off.",
+          "They cannot afford to pay the same salaries.",
+          "They have to close for an extra day each week."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "3": "Đây là điều nhà máy (factory) làm được; bệnh viện, cửa hàng thì ngược lại — _must remain open_."
+        },
+        "explanation": "Đoạn 4: _hospitals, schools and shops **must remain open**, which means that managers have to organise **complicated timetables** so that someone is always available._",
+        "theoryTags": ["EN-SK-VSTEP-R2", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r2-01-7",
+        "prompt": "The word “squeeze” in paragraph 4 is closest in meaning to",
+        "options": [
+          "remove completely",
+          "share equally",
+          "postpone",
+          "fit with difficulty"
+        ],
+        "answer": 3,
+        "explanation": "_squeeze five days of tasks into four_ = nhồi/ép khối lượng việc của 5 ngày **vào** 4 ngày → **fit with difficulty** (nhét vừa một cách khó khăn). Ngữ cảnh _felt under more pressure_ (thấy áp lực hơn) xác nhận nghĩa này. Việc không bị bỏ (remove), không được chia (share) hay hoãn (postpone).",
+        "theoryTags": ["EN-SK-VSTEP-R2"]
+      },
+      {
+        "id": "vstep-r2-01-8",
+        "prompt": "The word “them” in paragraph 4 refers to",
+        "options": [
+          "managers",
+          "hospitals, schools and shops",
+          "workers who felt under more pressure",
+          "five days of tasks"
+        ],
+        "answer": 2,
+        "explanation": "_some workers in the trials admitted that they felt under more pressure ... **For them**, the extra day off was spent recovering rather than relaxing._ → 'them' là những người lao động cảm thấy áp lực hơn; chỉ con người mới 'hồi sức' (recovering) trong ngày nghỉ.",
+        "theoryTags": ["EN-SK-VSTEP-R2"]
+      },
+      {
+        "id": "vstep-r2-01-9",
+        "prompt": "It can be inferred from paragraph 5 that the results of the trials",
+        "options": [
+          "were invented by the companies involved",
+          "might be better than what a typical company would achieve",
+          "prove that the model works in every organisation",
+          "were collected over too short a period"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "'misleading' (dễ gây hiểu lầm) không có nghĩa là bịa đặt số liệu.",
+          "2": "Ngược với _far less certain_.",
+          "3": "Thời gian thử nghiệm (6 tháng) không bị phê phán ở đoạn 5."
+        },
+        "explanation": "Đoạn 5: các công ty tham gia _chose to do so_, tức là _already enthusiastic about the idea and willing to make it succeed_; còn ở tổ chức _forced to change_ thì kết quả _far less certain_. → Suy ra kết quả thử nghiệm có thể **tốt hơn** mức một công ty bình thường đạt được.",
+        "theoryTags": ["EN-SK-VSTEP-R2"]
+      },
+      {
+        "id": "vstep-r2-01-10",
+        "prompt": "Which of the following best describes the writer's conclusion in the last paragraph?",
+        "options": [
+          "The four-day week will soon replace the five-day week everywhere.",
+          "The trials were a waste of time and money.",
+          "The four-day week may not spread everywhere, but it has made employers rethink how work is measured.",
+          "Employers should measure workers' success by the hours they work."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Trái với _it seems unlikely that the four-day week will replace the traditional model everywhere_.",
+          "3": "Đây chính là _old assumption_ mà tác giả nói các thử nghiệm khiến người ta đặt câu hỏi."
+        },
+        "explanation": "Đoạn 6 có hai vế: _it seems unlikely that the four-day week will replace the traditional model everywhere_ + _Yet the experiments have encouraged employers to question an old assumption_ (rằng số giờ làm là thước đo tốt nhất). Phương án 3 diễn đạt đủ cả hai vế.",
+        "theoryTags": ["EN-SK-VSTEP-R2", "EN-SK-READ-MAIN-IDEA"]
+      }
+    ]
+  }
+]

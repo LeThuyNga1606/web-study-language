@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { theoryHref } from "@/lib/theory-href";
 import { BookOpen, Printer } from "lucide-react";
 import { PASS_PERCENT } from "@/lib/grading/objective";
 import { isLessonDone, useLessonProgress } from "@/lib/store/actions";
@@ -49,7 +50,7 @@ export function PersonalSummary({ questionText }: { questionText: Record<string,
               return (
                 <li key={tag}>
                   <Link
-                    href={e ? `/${course}/learn/${e.lessonId}#${e.anchor}` : "#"}
+                    href={e ? theoryHref(course, e) : "#"}
                     className="inline-flex items-center gap-1 rounded-full bg-danger-soft px-3 py-1 text-sm font-medium text-danger hover:underline"
                   >
                     <BookOpen size={14} /> {e?.title ?? tag} · sai {n} lần

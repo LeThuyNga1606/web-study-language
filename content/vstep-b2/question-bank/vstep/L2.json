@@ -1,0 +1,248 @@
+[
+  {
+    "id": "vstep-l2-01",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L2",
+    "audio": "audio/vstep/vstep-l2-01.mp3",
+    "plays": 1,
+    "transcript": "W: Hi Tom. Have you had a chance to look at the brief for our marketing project?\nM: Yes, I read it last night. We have to design a campaign for a local business, and the presentation is on the twenty-third, isn't it?\nW: Actually, it's been moved forward to the nineteenth. Professor Lane sent an email about it this morning.\nM: Oh no, that gives us less than two weeks. We'd better choose a business quickly. What about the bakery near the station?\nW: I thought about that, but they already have a really strong presence on social media. I don't think there's much we could add. How about the bicycle repair shop on Mill Street? The owner is friendly, and he told me he hardly advertises at all.\nM: That's a good point. There's more room for improvement there. But will he have time to talk to us? He always seems so busy whenever I walk past.\nW: I'll ask him tomorrow. If he agrees, we could interview him on Saturday morning.\nM: Fine. And how should we divide the work? I'm not very confident with design software, but I don't mind doing the research and writing the report.\nW: That suits me, because I'd much rather work on the visuals. And let's ask Minh to prepare the slides and give the presentation, since he's the best speaker in our group.\nM: Great idea. I'll send everyone a message tonight to confirm.",
+    "questions": [
+      {
+        "id": "vstep-l2-01-1",
+        "prompt": "When will the students give their presentation?",
+        "options": ["On the twenty-third", "On the nineteenth", "On Saturday morning", "In two weeks' time"],
+        "answer": 1,
+        "explanation": "Tom nói ngày 23 nhưng người nữ sửa ngay: “**Actually, it's been moved forward to the nineteenth.**” Từ _Actually_ thường báo hiệu một thông tin bị đính chính — đáp án là thông tin sau _Actually_.",
+        "optionNotes": {
+          "0": "Ngày 23 là thông tin **cũ** Tom nhớ, đã bị đổi.",
+          "2": "Sáng thứ Bảy là thời gian **dự định phỏng vấn** chủ tiệm, không phải ngày thuyết trình.",
+          "3": "Tom nói _less than two weeks_ (chưa đến hai tuần) để than thời gian gấp — không phải mốc thuyết trình."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L2"]
+      },
+      {
+        "id": "vstep-l2-01-2",
+        "prompt": "Why does the woman reject the idea of working with the bakery?",
+        "options": [
+          "It is too far from the university.",
+          "Its owner is always too busy to meet students.",
+          "It already promotes itself well online.",
+          "It refused to take part in a student project."
+        ],
+        "answer": 2,
+        "explanation": "Người nữ nói tiệm bánh “**already have a really strong presence on social media. I don't think there's much we could add.**” _strong presence on social media_ được diễn đạt lại thành _promotes itself well online_.",
+        "optionNotes": {
+          "0": "Tiệm bánh ở gần nhà ga (_near the station_); không ai nói nó xa.",
+          "1": "Nhận xét “lúc nào cũng bận” là Tom nói về **chủ tiệm sửa xe đạp**, không phải tiệm bánh — bẫy gán thông tin cho sai đối tượng.",
+          "3": "Họ chưa hề liên hệ tiệm bánh."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L2"]
+      },
+      {
+        "id": "vstep-l2-01-3",
+        "prompt": "What is the man worried about regarding the bicycle repair shop?",
+        "options": [
+          "The owner may not have enough time for them.",
+          "The shop does not do any advertising.",
+          "The owner is not very friendly.",
+          "There is little the group could improve."
+        ],
+        "answer": 0,
+        "explanation": "Tom đồng ý nhưng lo: “**But will he have time to talk to us? He always seems so busy.**” Từ _But_ sau lời đồng ý đánh dấu mối lo ngại của người nói.",
+        "optionNotes": {
+          "1": "Việc tiệm hầu như không quảng cáo được xem là **lý do tốt** để chọn tiệm (có nhiều chỗ để cải thiện), không phải mối lo.",
+          "2": "Ngược lại, người nữ nói chủ tiệm _friendly_.",
+          "3": "Tom nói ngược lại: _There's more room for improvement there._"
+        },
+        "theoryTags": ["EN-SK-VSTEP-L2"]
+      },
+      {
+        "id": "vstep-l2-01-4",
+        "prompt": "What will the man be responsible for in the project?",
+        "options": [
+          "Designing the visuals for the campaign",
+          "Doing the research and writing the report",
+          "Preparing the slides and presenting",
+          "Interviewing the shop owner alone"
+        ],
+        "answer": 1,
+        "explanation": "Tom nói: “I'm not very confident with design software, but **I don't mind doing the research and writing the report**”, và người nữ đáp _That suits me_ (đồng ý). Phần hình ảnh do người nữ làm, slide và thuyết trình do Minh làm.",
+        "optionNotes": {
+          "0": "Tom **không tự tin** với phần mềm thiết kế; phần hình ảnh là của người nữ (_I'd much rather work on the visuals_).",
+          "2": "Đây là phần việc đề xuất giao cho **Minh**.",
+          "3": "Người nữ sẽ hỏi chủ tiệm; bài không nói Tom phỏng vấn một mình."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L2"]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l2-02",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L2",
+    "audio": "audio/vstep/vstep-l2-02.mp3",
+    "plays": 1,
+    "transcript": "M: Hi Linda, have you got a minute? I wanted to talk to you about my working arrangements.\nW: Of course, David. Come in and sit down. What's on your mind?\nM: Well, since the company moved to the new office, my commute has gone from twenty minutes to over an hour each way. I was wondering if I could work from home two days a week.\nW: I see. That's a long journey. To be honest, I'm not against the idea in principle. Several people in the finance team already do it, and their productivity hasn't dropped at all.\nM: That's good to hear.\nW: My only concern is client meetings. Most of them happen on Mondays and Tuesdays, and our clients really appreciate seeing people face to face.\nM: That makes sense. What if I worked from home on Thursdays and Fridays instead? They're usually much quieter.\nW: Friday is fine, but we have the weekly team meeting on Thursday afternoons, and I'd like everyone to be there in person. Could you do Wednesday instead?\nM: Yes, Wednesday works for me.\nW: Great. Let's try it for three months and then review how it's going. I'll need you to put the request in writing, though, so that HR can update your contract.\nM: No problem. I'll email it to you this afternoon. Thanks, Linda, I really appreciate it.",
+    "questions": [
+      {
+        "id": "vstep-l2-02-1",
+        "prompt": "Why does the man want to change his working arrangements?",
+        "options": [
+          "His journey to work has become much longer.",
+          "His colleagues in finance already work from home.",
+          "He wants to avoid meeting clients.",
+          "His contract needs to be updated."
+        ],
+        "answer": 0,
+        "explanation": "David giải thích: “since the company moved to the new office, **my commute has gone from twenty minutes to over an hour each way**.” _commute_ = quãng đường đi làm hằng ngày → _journey to work_. Các phương án khác đều là chi tiết xuất hiện sau trong bài nhưng không phải lý do của anh.",
+        "optionNotes": {
+          "1": "Chi tiết về nhóm tài chính là **người quản lý** nhắc đến để ủng hộ ý tưởng, không phải lý do của David.",
+          "2": "David không hề nói muốn tránh khách hàng; anh đồng ý ngay khi Linda nêu chuyện họp khách.",
+          "3": "Cập nhật hợp đồng là **thủ tục** sau khi được đồng ý, không phải lý do ban đầu."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L2"]
+      },
+      {
+        "id": "vstep-l2-02-2",
+        "prompt": "What is the woman's general attitude towards working from home?",
+        "options": [
+          "She is strongly opposed to it.",
+          "She is generally in favour of it.",
+          "She believes it reduces productivity.",
+          "She cannot decide without asking HR."
+        ],
+        "answer": 1,
+        "explanation": "Câu hỏi thái độ: Linda nói “**I'm not against the idea in principle**” và dẫn chứng năng suất của nhóm tài chính “**hasn't dropped at all**”. Phủ định kép _not against_ = ủng hộ (dù vẫn có một băn khoăn nhỏ về họp khách hàng).",
+        "optionNotes": {
+          "0": "Nghe sót chữ _not_ trong _not against_ sẽ chọn nhầm phương án này.",
+          "2": "Ngược lại: năng suất _hasn't dropped at all_.",
+          "3": "HR chỉ cần để **cập nhật hợp đồng**; Linda tự quyết định đồng ý."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L2"]
+      },
+      {
+        "id": "vstep-l2-02-3",
+        "prompt": "On which days will the man work from home?",
+        "options": [
+          "Thursday and Friday",
+          "Monday and Tuesday",
+          "Wednesday and Friday",
+          "Wednesday and Thursday"
+        ],
+        "answer": 2,
+        "explanation": "David đề xuất thứ Năm và thứ Sáu, Linda đáp: “**Friday is fine**, but we have the weekly team meeting on Thursday afternoons … **Could you do Wednesday instead?**” — David: “Yes, Wednesday works for me.” Vậy là thứ Tư + thứ Sáu. Đây là dạng bẫy đề xuất bị sửa giữa chừng: phải nghe đến cuối đoạn trao đổi.",
+        "optionNotes": {
+          "0": "Đây là đề xuất **ban đầu** của David; thứ Năm bị loại vì họp nhóm.",
+          "1": "Thứ Hai, thứ Ba là ngày họp khách hàng — lý do Linda **không** muốn anh vắng mặt.",
+          "3": "Thứ Năm đã bị thay bằng thứ Tư."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L2"]
+      },
+      {
+        "id": "vstep-l2-02-4",
+        "prompt": "What will happen after three months?",
+        "options": [
+          "The man's contract will end.",
+          "The arrangement will be assessed.",
+          "The man will return to the office full-time.",
+          "The man will join the finance team."
+        ],
+        "answer": 1,
+        "explanation": "Linda nói: “Let's try it for three months and then **review how it's going**.” _review_ được diễn đạt lại thành _assessed_ (đánh giá lại). Không có thông tin nào nói chắc chắn anh sẽ quay lại văn phòng hay hợp đồng kết thúc.",
+        "optionNotes": {
+          "0": "Hợp đồng chỉ được **cập nhật**, không kết thúc.",
+          "2": "Kết quả sau ba tháng chưa được quyết định — chỉ nói sẽ xem xét lại.",
+          "3": "Nhóm tài chính chỉ được nhắc làm ví dụ."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L2"]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l2-03",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "vstep.listening.L2",
+    "audio": "audio/vstep/vstep-l2-03.mp3",
+    "plays": 1,
+    "transcript": "W: You look exhausted, Sam. Are you all right?\nM: Not really. I've been sleeping badly for weeks. I tried one of those sleep-tracking apps, but honestly, checking my score every morning just made me more anxious.\nW: I know exactly what you mean. I had the same problem last year. What finally helped me was a really simple rule: no screens for an hour before bed.\nM: A whole hour? That sounds impossible. I usually answer work emails in bed.\nW: That's probably part of the problem. Your brain never gets the message that the day is over. I started reading paper books instead, and within about two weeks I was falling asleep much faster.\nM: Did you give up coffee as well? Everyone keeps telling me to do that.\nW: Not completely. I still have a cup with breakfast, but I stopped drinking it after lunch. That made a difference too, although I think the screens were the bigger issue.\nM: Hmm. I suppose I could leave my phone charging in the kitchen overnight. Then I wouldn't be tempted to check it.\nW: Exactly. And if you use your phone as an alarm, just buy a cheap alarm clock. That's what I did.\nM: All right, I'll start with the phone this week and see what happens. But if I'm still sleeping badly in a month, I think I'll go and see a doctor.\nW: That sounds sensible.",
+    "questions": [
+      {
+        "id": "vstep-l2-03-1",
+        "prompt": "Why did the man stop using the sleep-tracking app?",
+        "options": [
+          "It was too expensive.",
+          "It made him feel more worried.",
+          "It gave him inaccurate results.",
+          "His doctor told him to stop."
+        ],
+        "answer": 1,
+        "explanation": "Sam nói: “checking my score every morning **just made me more anxious**.” _anxious_ = _worried_. Bài không nhắc giá tiền hay độ chính xác của ứng dụng; bác sĩ chỉ được nhắc ở cuối như một kế hoạch tương lai.",
+        "optionNotes": {
+          "2": "Nghe hợp lý nhưng không có trong bài — đừng chọn theo hiểu biết chung.",
+          "3": "Sam **chưa** gặp bác sĩ; anh chỉ định đi khám nếu một tháng sau vẫn mất ngủ."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L2"]
+      },
+      {
+        "id": "vstep-l2-03-2",
+        "prompt": "According to the woman, what helped her sleep the most?",
+        "options": [
+          "Giving up coffee completely",
+          "Using a sleep-tracking app",
+          "Avoiding screens before going to bed",
+          "Buying a new alarm clock"
+        ],
+        "answer": 2,
+        "explanation": "Cô nói “What finally helped me was … **no screens for an hour before bed**”, và sau đó so sánh: việc bớt cà phê cũng có ích “**although I think the screens were the bigger issue**”. Câu so sánh này xác nhận màn hình là yếu tố quan trọng nhất.",
+        "optionNotes": {
+          "0": "Cô **không** bỏ hẳn cà phê (_Not completely_), và cho rằng đó là yếu tố phụ.",
+          "1": "Ứng dụng là thứ **Sam** đã thử và thấy không hiệu quả.",
+          "3": "Đồng hồ báo thức chỉ là mẹo phụ để không cần điện thoại trong phòng ngủ."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L2"]
+      },
+      {
+        "id": "vstep-l2-03-3",
+        "prompt": "What can be inferred about the woman's coffee habit now?",
+        "options": [
+          "She no longer drinks coffee at all.",
+          "She only drinks coffee in the afternoon.",
+          "She drinks coffee only in the morning.",
+          "She drinks more coffee than she used to."
+        ],
+        "answer": 2,
+        "explanation": "Câu suy luận: “I still have **a cup with breakfast**, but **I stopped drinking it after lunch**.” Uống lúc ăn sáng và không uống sau bữa trưa → hiện chỉ uống vào buổi sáng. Không có câu nào nói trực tiếp _only in the morning_ — phải ghép hai ý.",
+        "optionNotes": {
+          "0": "_Not completely_ — cô vẫn uống một cốc vào bữa sáng.",
+          "1": "Ngược lại: cô **ngừng** uống sau bữa trưa.",
+          "3": "Cô đã giảm, không phải tăng."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L2"]
+      },
+      {
+        "id": "vstep-l2-03-4",
+        "prompt": "What does the man decide to do first?",
+        "options": [
+          "Keep his phone out of the bedroom at night",
+          "Make an appointment to see a doctor",
+          "Stop answering work emails at the office",
+          "Start reading paper books every evening"
+        ],
+        "answer": 0,
+        "explanation": "Sam nói “I could **leave my phone charging in the kitchen overnight**” rồi chốt: “**I'll start with the phone this week**.” _start with_ cho biết đây là việc làm đầu tiên. Đi khám bác sĩ chỉ là phương án dự phòng _if I'm still sleeping badly in a month_.",
+        "optionNotes": {
+          "1": "Chỉ đi khám **nếu** một tháng sau vẫn chưa đỡ — bẫy câu điều kiện.",
+          "2": "Anh trả lời email **trên giường**; bài không nói gì về việc ngừng trả lời email ở văn phòng.",
+          "3": "Đọc sách giấy là việc **người nữ** đã làm; Sam không nói sẽ làm theo."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L2"]
+      }
+    ]
+  }
+]

@@ -1,7 +1,7 @@
 "use client";
 
 import { mutate, readCourse, todayKey, useCourseData, type Touch } from "./store";
-import { DEFAULT_SETTINGS, type CardRecord, type CourseData, type CourseSettings, type LessonProgress, type StepKey } from "./types";
+import { DEFAULT_SETTINGS, type CardRecord, type CourseData, type CourseSettings, type LessonProgress, type StepKey, type WritingRecord } from "./types";
 import { newFsrs, review, type Grade } from "../srs";
 
 /** Một kết quả chấm nhỏ nhất (câu đơn hoặc câu con). */
@@ -141,6 +141,38 @@ export function reviewCard(courseId: string, cardId: string, grade: Grade) {
     c.fsrs = review(c.fsrs, grade);
     touch("cards", cardId);
   });
+}
+
+/* ------------------------------- Bài Viết (AI) ------------------------------- */
+
+/**
+ * Lưu một lần chấm bài Viết: lỗi AI tìm được cộng vào "aiErrors" của điểm lý thuyết tương ứng
+ * (mức thành thạo — plan.md 7.3e); điểm tổng quy về kỹ năng "writing" cho dashboard.
+ */
+export function recordWriting(courseId: string, rec: WritingRecord) {
+  mutate(courseId, (d, touch) => {
+    d.writings[rec.id] = { ...rec, updatedAt: "" };
+    touch("writings", rec.id);
+    for (const e of rec.feedback.errors) {
+      if (!e.theoryTag) continue;
+      const s = (d.theoryStats[e.theoryTag] ??= { correct: 0, wrong: 0, aiErrors: 0, updatedAt: "" });
+      s.aiErrors++;
+      touch("theoryStats", e.theoryTag);
+    }
+    const w = (d.skillStats.writing ??= { correct: 0, wrong: 0, updatedAt: "" });
+    w.correct += rec.feedback.overall;
+    w.wrong += 10 - rec.feedback.overall;
+    touch("skillStats", "writing");
+    ensureDay(d, touch).answers += 1;
+  });
+}
+
+/** Các lần chấm của một đề, mới nhất trước. */
+export function writingsFor(d: CourseData | null, taskId: string): WritingRecord[] {
+  if (!d) return [];
+  return Object.values(d.writings)
+    .filter((w) => w.taskId === taskId)
+    .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 }
 
 /* ------------------------------ Thời gian học ------------------------------ */

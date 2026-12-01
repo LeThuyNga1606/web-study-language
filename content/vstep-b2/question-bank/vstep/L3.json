@@ -1,0 +1,290 @@
+[
+  {
+    "id": "vstep-l3-01",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L3",
+    "audio": "audio/vstep/vstep-l3-01.mp3",
+    "plays": 1,
+    "transcript": "N: Today in our Science and Society series, Dr Helen Ward, an urban climate researcher, talks about why our cities are getting hotter.\nW: Thank you. If you've ever walked from a park into a busy street on a summer afternoon, you've probably felt the difference immediately. Cities are often several degrees warmer than the countryside around them, and scientists call this the urban heat island effect.\nW: Interestingly, the difference is usually greatest not during the day, as many people assume, but at night, when buildings and roads slowly release the heat they absorbed in the sunshine.\nW: There are three main causes. The first is materials. Dark surfaces such as asphalt and roofing tar absorb a huge amount of solar energy. The second is the lack of vegetation. Trees cool the air by providing shade and by releasing water through their leaves, a bit like natural air conditioners. The third cause is waste heat from human activity: from cars, from factories and, ironically, from air conditioning units, which keep offices cool by pumping hot air out onto the street.\nW: Why does this matter? Higher temperatures increase energy demand and make air pollution worse. But most seriously, they put vulnerable people at risk. During heatwaves, it is elderly residents living alone in top-floor flats who face the greatest danger.\nW: The good news is that solutions exist, and some of them are surprisingly cheap. Painting roofs white or light grey can lower the temperature inside a building by a couple of degrees. Several cities have also introduced green roofs, covered with plants, although these are more expensive to install and maintain. In my view, however, the most effective long-term strategy is simply planting more street trees. A single mature tree can have the cooling effect of several air conditioners, and trees also improve people's mental health.\nW: Of course, trees take decades to grow, which is why city councils often prefer quicker, more visible projects that they can show voters before the next election. I think that's a serious mistake. If we want our cities to be liveable in thirty years' time, we need to start planting today. And residents can help too, by looking after the young trees on their own streets, especially by watering them during dry summers.",
+    "questions": [
+      {
+        "id": "vstep-l3-01-1",
+        "prompt": "According to the speaker, when is the urban heat island effect usually strongest?",
+        "options": ["In the early afternoon", "At night", "In the early morning", "Only during heatwaves"],
+        "answer": 1,
+        "explanation": "Diễn giả nói: “the difference is usually greatest **not during the day, as many people assume, but at night**”. Cấu trúc _not X, as many people assume, but Y_ đưa ra quan niệm sai (ban ngày) rồi bác bỏ — đáp án là Y.",
+        "optionNotes": {
+          "0": "_a summer afternoon_ chỉ là ví dụ mở đầu; ban ngày là điều _many people assume_ nhưng sai.",
+          "3": "Đợt nắng nóng được nhắc khi nói về **người dễ bị tổn thương**, không phải về thời điểm hiệu ứng mạnh nhất."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      },
+      {
+        "id": "vstep-l3-01-2",
+        "prompt": "Why does the speaker describe air conditioning units as an 'ironic' cause of urban heat?",
+        "options": [
+          "They are mainly used in factories rather than homes.",
+          "They cool buildings but make the streets outside hotter.",
+          "They use less energy than people think.",
+          "They work in a similar way to trees."
+        ],
+        "answer": 1,
+        "explanation": "Câu quyết định: “ironically, from air conditioning units, which **keep offices cool by pumping hot air out onto the street**.” Sự trớ trêu (_ironic_) là thiết bị làm mát lại góp phần làm nóng thành phố. Câu hỏi về mục đích/hàm ý của một từ — phải nghe phần giải thích ngay sau từ đó.",
+        "optionNotes": {
+          "0": "Nhà máy (_factories_) là một nguồn nhiệt **khác** được liệt kê cùng.",
+          "3": "Diễn giả so sánh **cây xanh** với _natural air conditioners_ — đây là bẫy lặp từ."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      },
+      {
+        "id": "vstep-l3-01-3",
+        "prompt": "Who does the speaker say is in the greatest danger during heatwaves?",
+        "options": [
+          "Young children in crowded city centres",
+          "People who work outdoors all day",
+          "Older people living alone on the top floors of buildings",
+          "Drivers stuck in heavy traffic"
+        ],
+        "answer": 2,
+        "explanation": "Diễn giả nói rõ: “it is **elderly residents living alone in top-floor flats** who face the greatest danger.” _elderly_ = _older people_; _top-floor flats_ = _top floors of buildings_. Các nhóm khác không được nhắc đến.",
+        "optionNotes": {
+          "3": "Ô tô chỉ được nhắc như một nguồn nhiệt thải, không phải nhóm người gặp nguy hiểm."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      },
+      {
+        "id": "vstep-l3-01-4",
+        "prompt": "What is the speaker's opinion about solutions to urban heat?",
+        "options": [
+          "Green roofs are the most effective solution.",
+          "Painting roofs white is too expensive for most cities.",
+          "Planting street trees is the best long-term approach.",
+          "All the solutions are equally effective."
+        ],
+        "answer": 2,
+        "explanation": "Cụm báo hiệu ý kiến: “**In my view, however, the most effective long-term strategy is simply planting more street trees.**” Khi nghe _In my view / I think / however_, hãy chú ý — đó thường là chỗ đặt đáp án câu hỏi quan điểm.",
+        "optionNotes": {
+          "0": "Mái xanh được nhắc nhưng bị nhận xét là _more expensive to install and maintain_.",
+          "1": "Ngược lại, sơn mái trắng là giải pháp _surprisingly cheap_."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      },
+      {
+        "id": "vstep-l3-01-5",
+        "prompt": "What does the speaker criticise city councils for?",
+        "options": [
+          "Preferring fast, visible projects to planting trees",
+          "Failing to water young trees in summer",
+          "Spending too much money on green roofs",
+          "Ignoring the needs of elderly residents"
+        ],
+        "answer": 0,
+        "explanation": "Diễn giả nói chính quyền thành phố “**often prefer quicker, more visible projects** that they can show voters before the next election. **I think that's a serious mistake.**” Việc tưới cây non là lời khuyên dành cho **người dân**, không phải lời chỉ trích chính quyền.",
+        "optionNotes": {
+          "1": "Tưới cây là việc diễn giả **khuyên cư dân** làm (_residents can help too_).",
+          "2": "Không có chỗ nào nói chính quyền chi quá nhiều cho mái xanh.",
+          "3": "Người cao tuổi được nhắc ở phần tác hại, không gắn với lời phê bình chính quyền."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l3-02",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "vstep.listening.L3",
+    "audio": "audio/vstep/vstep-l3-02.mp3",
+    "plays": 1,
+    "transcript": "N: Welcome back to Working Life. With me today is Mark Ellis, who led a six-month trial of the four-day working week at sixty companies.\nM: Thanks for having me. Let me start by explaining what we actually tested, because there's a lot of confusion about it. The four-day week we studied was not about squeezing forty hours into four longer days. Employees worked around thirty-two hours, for the same salary, on condition that they kept their productivity at the same level.\nM: Naturally, many managers were sceptical at the beginning. So one of the first things companies had to do was cut out unnecessary work. Meetings were the obvious target. Most firms reduced meetings to thirty minutes or less, and several banned them completely on certain mornings so that people could concentrate on their tasks.\nM: So what were the results? Well, of the sixty companies, fifty-four decided to continue with the four-day week after the trial ended, and only two went back completely to their old system. The other four are still undecided. On average, revenue stayed roughly the same, which surprised a lot of people. But the biggest changes were in staff wellbeing. Employees reported less stress, better sleep and fewer sick days. Companies also found it much easier to recruit new staff, because a shorter week is so attractive to job seekers.\nM: That said, I don't want to suggest that it works everywhere. Businesses that need staff present all the time, such as hospitals or restaurants, found it much harder. Some solved the problem by giving people different days off, but that required very careful planning. And a few employees actually told us they felt more pressure than before, because they had to do the same amount of work in less time.\nM: So my advice to any organisation thinking about this is: don't simply copy what other companies have done. Start with a short trial in one department, measure the results honestly, and involve employees in designing the system from the very beginning. In my experience, when workers help to create the rules, they are far more likely to make it a success.",
+    "questions": [
+      {
+        "id": "vstep-l3-02-1",
+        "prompt": "What does the speaker say about the four-day week in his study?",
+        "options": [
+          "Employees worked forty hours over four days.",
+          "Employees worked fewer hours for the same pay.",
+          "Employees accepted lower salaries for more free time.",
+          "Employees could choose how many hours to work."
+        ],
+        "answer": 1,
+        "explanation": "Diễn giả đính chính hiểu lầm: “was **not** about squeezing forty hours into four longer days. Employees worked **around thirty-two hours, for the same salary**.” _same salary_ = _same pay_; 32 giờ ít hơn 40 giờ → _fewer hours_.",
+        "optionNotes": {
+          "0": "Đây chính là cách hiểu sai mà diễn giả **bác bỏ** (_was not about squeezing forty hours…_).",
+          "2": "Lương giữ nguyên (_the same salary_).",
+          "3": "Số giờ được cố định khoảng 32 giờ, không do nhân viên tự chọn."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      },
+      {
+        "id": "vstep-l3-02-2",
+        "prompt": "What did many companies do at the start of the trial?",
+        "options": [
+          "They hired additional staff.",
+          "They made working days longer.",
+          "They reduced the length of meetings.",
+          "They stopped employees from sending emails."
+        ],
+        "answer": 2,
+        "explanation": "“**Most firms reduced meetings to thirty minutes or less**, and several banned them completely on certain mornings.” Đáp án diễn đạt lại thành _reduced the length of meetings_. Việc tuyển dụng dễ hơn là **kết quả** sau thử nghiệm, không phải bước chuẩn bị.",
+        "optionNotes": {
+          "0": "Tuyển người được nhắc ở phần kết quả (_easier to recruit_), không phải việc làm khi bắt đầu.",
+          "1": "Mô hình **không** kéo dài ngày làm việc."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      },
+      {
+        "id": "vstep-l3-02-3",
+        "prompt": "How many companies returned completely to their previous working system?",
+        "options": ["Fifty-four", "Four", "Two", "Six"],
+        "answer": 2,
+        "explanation": "“fifty-four decided to continue … and **only two went back completely to their old system**. The other four are still undecided.” Bài có ba con số liên tiếp — phải gắn đúng số với đúng nhóm: 54 = tiếp tục, 2 = quay lại cách cũ, 4 = chưa quyết định.",
+        "optionNotes": {
+          "0": "54 là số công ty **tiếp tục** làm 4 ngày/tuần.",
+          "1": "4 là số công ty **chưa quyết định**.",
+          "3": "6 không xuất hiện trong bài (60 − 54 = 6 gồm cả nhóm chưa quyết định) — bẫy tự tính toán."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      },
+      {
+        "id": "vstep-l3-02-4",
+        "prompt": "What problem did a few employees report?",
+        "options": [
+          "They felt under more pressure than before.",
+          "They received a smaller salary.",
+          "They slept less than before.",
+          "They had to work in hospitals or restaurants."
+        ],
+        "answer": 0,
+        "explanation": "“a few employees actually told us **they felt more pressure than before**, because they had to do the same amount of work in less time.” Từ _actually_ báo hiệu một kết quả trái với kỳ vọng.",
+        "optionNotes": {
+          "1": "Lương không đổi trong thử nghiệm.",
+          "2": "Ngược lại, nhìn chung nhân viên báo cáo _better sleep_.",
+          "3": "Bệnh viện, nhà hàng là ví dụ về **loại hình doanh nghiệp** khó áp dụng, không phải vấn đề nhân viên nêu."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      },
+      {
+        "id": "vstep-l3-02-5",
+        "prompt": "What is the main purpose of the speaker's final advice?",
+        "options": [
+          "To encourage all companies to adopt the system immediately",
+          "To warn that the system fails in most businesses",
+          "To recommend a careful approach that involves employees",
+          "To suggest that companies copy the most successful firms"
+        ],
+        "answer": 2,
+        "explanation": "Lời khuyên cuối: “**Start with a short trial in one department**, measure the results honestly, and **involve employees** in designing the system.” Đây là cách tiếp cận thận trọng, từng bước, có sự tham gia của nhân viên. Câu hỏi mục đích → tóm ý cả đoạn, không bám từ đơn lẻ.",
+        "optionNotes": {
+          "0": "Ông khuyên thử ở **một bộ phận** trước, không áp dụng ngay toàn bộ.",
+          "1": "Phần lớn công ty (54/60) tiếp tục — ông chỉ lưu ý nó không phù hợp _everywhere_.",
+          "3": "Ngược lại: _don't simply copy what other companies have done_."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l3-03",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L3",
+    "audio": "audio/vstep/vstep-l3-03.mp3",
+    "plays": 1,
+    "transcript": "N: Good morning, everyone, and welcome to this study skills workshop. Today I want to talk about how memory works, and why some of the most popular study habits are surprisingly ineffective.\nN: Let's begin with a question. When you prepare for an exam, what do you usually do? If you're like most students, you probably reread your notes and highlight the important parts. It feels productive, because the material gradually becomes familiar. But familiarity is not the same as learning. Research shows that rereading creates an illusion of knowledge: you recognise the information when you see it, but you can't recall it once the page is closed.\nN: So what works better? The first technique is called retrieval practice. Instead of reading your notes again, close the book and try to write down everything you remember, or answer practice questions. This is harder, and you'll make mistakes, but that effort is exactly what strengthens memory. In one well-known experiment, students who tested themselves remembered about fifty per cent more a week later than students who simply reread the same text.\nN: The second technique is spacing. Most of us cram, studying for hours the night before an exam. Cramming may help you pass a test the next morning, but most of the information disappears within a few days. If you spread the same number of hours over several weeks, reviewing each topic just as you are starting to forget it, you will remember it for much longer.\nN: Now, I should mention a common misunderstanding. Some students think spacing means studying less. It doesn't. The total time is the same; it is simply distributed differently. Another point worth knowing is that mixing different types of problems in one session, rather than practising one type at a time, also seems to help, particularly in subjects like mathematics.\nN: So here is my practical suggestion for this term. Every Sunday, spend twenty minutes writing questions about the topics you studied that week. Then, the following weekend, answer them without looking at your notes. Anything you get wrong goes onto the next week's list. It's simple, it's free, and it combines both of the techniques I've described today.",
+    "questions": [
+      {
+        "id": "vstep-l3-03-1",
+        "prompt": "Why does the speaker think rereading notes is ineffective?",
+        "options": [
+          "It takes far too much time.",
+          "It gives students a false sense that they know the material.",
+          "It makes students tired before the exam.",
+          "It causes students to highlight the wrong information."
+        ],
+        "answer": 1,
+        "explanation": "“rereading **creates an illusion of knowledge**: you recognise the information when you see it, but you can't recall it once the page is closed.” _illusion of knowledge_ = cảm giác hiểu bài **giả tạo** → _a false sense that they know the material_.",
+        "optionNotes": {
+          "3": "Việc tô đậm (_highlight_) được nhắc như một thói quen phổ biến, nhưng không nói là tô sai chỗ."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      },
+      {
+        "id": "vstep-l3-03-2",
+        "prompt": "What did the experiment mentioned by the speaker show?",
+        "options": [
+          "Students who tested themselves studied for fifty per cent less time.",
+          "Students who reread the text made fewer mistakes.",
+          "Students who tested themselves remembered much more a week later.",
+          "Students who reread the text did better the next morning."
+        ],
+        "answer": 2,
+        "explanation": "“students who tested themselves **remembered about fifty per cent more a week later** than students who simply reread the same text.” Con số 50% gắn với **lượng nhớ được**, không phải thời gian học.",
+        "optionNotes": {
+          "0": "Bẫy gán con số sai: 50% là mức nhớ **nhiều hơn**, không phải thời gian học ít hơn.",
+          "1": "Việc mắc lỗi được nhắc khi nói về **tự kiểm tra** (_you'll make mistakes_) — và đó là điều có ích.",
+          "3": "_the next morning_ thuộc phần nói về **học nhồi** (cramming), không phải thí nghiệm này."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      },
+      {
+        "id": "vstep-l3-03-3",
+        "prompt": "What does the speaker say about cramming?",
+        "options": [
+          "It is useful in the short term, but the information is soon forgotten.",
+          "It never helps students pass any kind of test.",
+          "It works particularly well for mathematics.",
+          "It requires fewer hours than spacing."
+        ],
+        "answer": 0,
+        "explanation": "“Cramming **may help you pass a test the next morning**, but **most of the information disappears within a few days**.” Thừa nhận lợi ích ngắn hạn + nhược điểm dài hạn = phương án A.",
+        "optionNotes": {
+          "1": "Quá tuyệt đối (_never_) — diễn giả thừa nhận nó có thể giúp qua bài kiểm tra sáng hôm sau.",
+          "2": "Toán học được nhắc khi nói về việc **trộn nhiều dạng bài**, không phải học nhồi.",
+          "3": "Diễn giả nhấn mạnh tổng thời gian là **như nhau** (_The total time is the same_)."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      },
+      {
+        "id": "vstep-l3-03-4",
+        "prompt": "What misunderstanding about spacing does the speaker correct?",
+        "options": [
+          "That it only works for mathematics",
+          "That it means studying for fewer hours in total",
+          "That it should be done the night before an exam",
+          "That it involves mixing different types of problems"
+        ],
+        "answer": 1,
+        "explanation": "“Some students think **spacing means studying less**. It doesn't. The total time is the same; it is simply distributed differently.” Mẫu _Some people think X. It doesn't._ là dấu hiệu đính chính hiểu lầm.",
+        "optionNotes": {
+          "0": "Toán học được nhắc cho kỹ thuật **trộn dạng bài**, và diễn giả không nói ai hiểu lầm điều đó.",
+          "2": "Học vào đêm trước kỳ thi là **cramming** — ngược với spacing.",
+          "3": "Trộn dạng bài là một ý **bổ sung** (_Another point worth knowing_), không phải hiểu lầm được sửa."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      },
+      {
+        "id": "vstep-l3-03-5",
+        "prompt": "What does the speaker suggest students do every Sunday?",
+        "options": [
+          "Reread their notes for twenty minutes",
+          "Answer questions while looking at their notes",
+          "Write questions about what they studied that week",
+          "Practise one type of maths problem at a time"
+        ],
+        "answer": 2,
+        "explanation": "“Every Sunday, spend twenty minutes **writing questions about the topics you studied that week**.” Việc **trả lời** câu hỏi diễn ra vào cuối tuần **sau** và phải làm **không xem vở** (_without looking at your notes_).",
+        "optionNotes": {
+          "0": "Đọc lại vở chính là thói quen kém hiệu quả mà bài phê phán; 20 phút là thời gian **viết câu hỏi**.",
+          "1": "Trả lời là việc của tuần sau, và phải làm _without looking at your notes_.",
+          "3": "Ngược lại, diễn giả khuyên **trộn** nhiều dạng bài (_rather than practising one type at a time_)."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L3"]
+      }
+    ]
+  }
+]

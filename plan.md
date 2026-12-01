@@ -1,6 +1,6 @@
 # KẾ HOẠCH THỰC HIỆN — WEB TỰ HỌC & LUYỆN THI VSTEP B2 / HSK 4 (HSK 3.0)
 
-> Phiên bản: 0.4 (GĐ 2: chuyển sang lưu trên máy + đồng bộ Supabase, bỏ Prisma — xem mục 9) — 30/11/2026
+> Phiên bản: 0.5 (GĐ 3: luyện thi theo dạng, audio TTS, AI chấm Viết qua Gemini/Claude — xem mục 11.1) — 01/12/2026
 > Người dùng: 1 người (tự học), dùng trên máy tính **và** điện thoại.
 > Giao diện: **tiếng Việt**. Thi dự kiến: **tháng 6/2027**. Làm **khóa VSTEP B2 trước**, HSK 4 sau.
 
@@ -842,7 +842,8 @@ Tự đồng bộ khi đăng nhập, sau mỗi thay đổi (gom 5 giây), mỗi 
 
 ### 11.1 Lớp provider (chạy được khi chưa có key)
 ```
-lib/ai/      provider = "claude"  → chấm & giải thích bằng Claude API
+lib/ai/      provider = "gemini"  → gói free Google AI Studio (dùng thử; tự thử lại + model dự phòng khi quá tải)
+             provider = "claude"  → Claude API (SDK chính thức, structured output, model mặc định claude-opus-5-5)
              provider = "none"    → hiện rubric + checklist tự đánh giá + bài mẫu
 lib/speech/  provider = "azure"   → STT + chấm phát âm (en-US / zh-CN)
              provider = "browser" → Web Speech API (chỉ transcript, miễn phí)
@@ -864,6 +865,8 @@ Tự động chọn theo biến môi trường có key hay không.
 }
 ```
 - **Hiệu chỉnh:** chuẩn bị 5–10 bài mẫu đã biết điểm cho mỗi khóa, so điểm AI để chỉnh prompt; trên báo cáo ghi "điểm ước tính".
+  *(GĐ 3)* Đề luyện thi gửi kèm 3 bài mẫu đã chấm (mức 5 / 7 / 8.5) làm **mốc** trong prompt; AI phải soi lỗi trước rồi mới cho điểm.
+  Thử nghiệm đầu với Gemini free: bài mẫu mức 7 được chấm 9 (chưa có mốc) → 8.5 (có mốc) — vẫn chấm hơi dễ, cần tiếp tục đối chiếu.
 
 ### 11.3 Chấm bài nói
 ```

@@ -1,0 +1,159 @@
+[
+  {
+    "id": "EN-SK-VSTEP-R1",
+    "examPart": "vstep.reading.R1",
+    "title": "VSTEP Reading – Bài đọc 1",
+    "summary": "Bài đọc dễ nhất (khoảng B1, 300–350 từ), chủ yếu hỏi chi tiết có sẵn trong bài. Mục tiêu: làm nhanh, chắc điểm, tiết kiệm thời gian cho bài 3–4.",
+    "intro": "Phần Đọc VSTEP gồm 4 bài đọc × 10 câu, làm trong 60 phút, độ khó tăng dần. Bài 1 thường là chủ đề đời sống quen thuộc (môi trường, xã hội, giáo dục), câu văn ngắn, từ vựng B1. Phần lớn câu hỏi là **tìm chi tiết** (According to paragraph…), cộng thêm 1 câu ý chính, 1–2 câu từ vựng, 1 câu quy chiếu (it/them/this) và 1 câu NOT mentioned. Đáp án thường được diễn đạt lại (paraphrase) chứ ít khi chép nguyên văn.",
+    "steps": [
+      "Đọc lướt (skim) tiêu đề và câu đầu mỗi đoạn trong khoảng 1 phút để biết bài nói về gì và mỗi đoạn có nhiệm vụ gì (giới thiệu, lịch sử, lợi ích, khó khăn, kết luận).",
+      "Đọc câu hỏi, gạch chân từ khóa — ưu tiên tên riêng, con số, năm, từ đặc biệt (especially, most importantly) vì dễ dò nhất.",
+      "Quét (scan) tìm từ khóa hoặc từ đồng nghĩa của nó trong đoạn được chỉ định; câu hỏi gần như luôn theo thứ tự bài đọc.",
+      "Đọc kỹ 1–2 câu quanh vị trí tìm được, so với từng phương án; chọn phương án diễn đạt lại đúng ý câu đó.",
+      "Làm câu ý chính (main idea / best title) SAU CÙNG — lúc đó bạn đã hiểu cả bài.",
+      "Không chắc thì loại trừ, đánh dấu và đi tiếp; không để một câu ăn quá 1,5 phút."
+    ],
+    "traps": [
+      {
+        "trap": "Phương án lặp lại nguyên văn từ trong bài nhưng sai ý (ví dụ bài có 'public parks' trong đoạn nói về thời chiến, phương án lại ghép 'always located in public parks').",
+        "avoid": "Đáp án đúng thường là paraphrase. Thấy phương án 'giống hệt chữ trong bài' thì kiểm tra lại xem nó có trả lời đúng câu hỏi, đúng đoạn không."
+      },
+      {
+        "trap": "Dùng kiến thức bên ngoài: phương án nghe rất hợp lý ngoài đời nhưng bài không nhắc.",
+        "avoid": "Chỉ chọn điều có trong bài. Với mỗi phương án, tự hỏi: 'Câu nào trong bài chứng minh điều này?' — không tìm được thì loại."
+      },
+      {
+        "trap": "Câu hỏi NOT mentioned / NOT true: vội chọn phương án đầu tiên mình thấy trong bài.",
+        "avoid": "Đánh dấu ✓ từng phương án tìm thấy trong bài; phương án duy nhất không tìm thấy (hoặc trái với bài) mới là đáp án."
+      },
+      {
+        "trap": "Câu quy chiếu (them/it): chọn danh từ đứng gần nhất về vị trí.",
+        "avoid": "Thay từng phương án vào chỗ đại từ và đọc lại câu — chỉ một phương án hợp nghĩa (ví dụ: chỉ người mới 'có lý do để nói chuyện')."
+      }
+    ],
+    "timing": "Khoảng 10 phút cho cả bài (1 phút đọc lướt + ~45 giây/câu + 1 phút soát lại). Làm nhanh bài 1 để dành thời gian cho bài 3 và 4.",
+    "tips": [
+      "Câu chứa **However, but, though** thường là nơi bài chuyển ý — nhiều câu hỏi được ra từ đó.",
+      "Các cụm như _most importantly, especially, the main reason_ là tín hiệu cho câu hỏi 'quan trọng nhất / đặc biệt'.",
+      "Câu từ vựng: đọc cả câu chứa từ, đoán nghĩa theo ngữ cảnh (lợi ích hay khó khăn? tích cực hay tiêu cực?) rồi mới nhìn phương án.",
+      "Phần Đọc không trừ điểm câu sai — tuyệt đối không bỏ trống câu nào."
+    ]
+  },
+  {
+    "id": "EN-SK-VSTEP-R2",
+    "examPart": "vstep.reading.R2",
+    "title": "VSTEP Reading – Bài đọc 2",
+    "summary": "Bài đọc B1–B2 (350–400 từ) thường trình bày hai mặt của một vấn đề (ủng hộ – phản đối). Bắt đầu xuất hiện câu suy luận và câu kết luận của tác giả.",
+    "intro": "Bài 2 thường bàn một xu hướng trong công việc, công nghệ hoặc xã hội và đưa ra cả ý kiến ủng hộ lẫn phản đối. Ngoài câu chi tiết, bạn sẽ gặp câu chọn tiêu đề (best title), câu suy luận (It can be inferred…) và câu hỏi về kết luận/quan điểm tác giả. Hiểu được **cấu trúc lập luận** (ai nói gì, đoạn nào ủng hộ, đoạn nào phản đối) giúp làm nhanh hơn nhiều.",
+    "steps": [
+      "Đọc lướt câu đầu mỗi đoạn, ghi nhớ nhanh vai trò từng đoạn: giới thiệu – ủng hộ (Supporters argue…) – phản đối (Critics point out…, Nevertheless…) – kết luận (For now…, Overall…).",
+      "Đọc câu hỏi, xác định dạng: chi tiết, từ vựng, quy chiếu, NOT, suy luận hay kết luận.",
+      "Với câu chi tiết: dò từ khóa trong đoạn được chỉ định, đọc kỹ câu chứa thông tin và câu ngay sau.",
+      "Với câu suy luận: tìm câu làm căn cứ rồi chọn phương án được bài 'ngầm' ủng hộ — không quá mạnh, không vượt quá thông tin.",
+      "Với câu tiêu đề/kết luận: chọn phương án bao trùm cả hai mặt của vấn đề, không chỉ một đoạn."
+    ],
+    "traps": [
+      {
+        "trap": "Nhầm ý kiến của 'supporters' với ý kiến của 'critics' hoặc của tác giả.",
+        "avoid": "Khi đọc, để ý ai là người nói (Supporters, critics, some workers, the writer). Câu hỏi về quan điểm tác giả thường nằm ở đoạn cuối."
+      },
+      {
+        "trap": "Tiêu đề quá hẹp: chỉ nói về một ví dụ hay một đoạn (ví dụ 'Why Factories Prefer…').",
+        "avoid": "Kiểm tra tiêu đề với ít nhất 3 đoạn; nếu bài có cả lợi ích và hạn chế thì tiêu đề đúng phải phản ánh cả hai."
+      },
+      {
+        "trap": "Câu suy luận: chọn phương án quá mạnh ('invented', 'prove', 'every', 'always').",
+        "avoid": "Bài thường dùng từ thận trọng (may, suggests, less certain). Phương án có từ tuyệt đối thường sai."
+      },
+      {
+        "trap": "Câu từ vựng: chọn nghĩa phổ biến nhất của từ thay vì nghĩa trong ngữ cảnh (squeeze = vắt, nhưng trong bài là nhồi việc vào ít ngày hơn).",
+        "avoid": "Che phương án lại, tự đoán nghĩa từ câu chứa từ và câu xung quanh, rồi chọn phương án gần nhất."
+      }
+    ],
+    "timing": "Khoảng 13 phút (1–2 phút đọc lướt + ~1 phút/câu + 1 phút soát lại). Nếu sau 13 phút vẫn còn câu chưa chắc, chọn tạm, đánh dấu và chuyển sang bài 3.",
+    "tips": [
+      "Từ nối là bản đồ của bài: _however, nevertheless, yet_ (đối lập), _in addition, moreover_ (bổ sung), _as a result, which means_ (kết quả).",
+      "Câu hỏi 'how does X save money / why is X difficult' thường có đáp án nằm ngay sau _which means_ hoặc _because_.",
+      "Đừng chọn đáp án chỉ vì nó 'nghe hợp lý ngoài đời' (ví dụ tiết kiệm tiền điện) nếu bài không nói."
+    ]
+  },
+  {
+    "id": "EN-SK-VSTEP-R3",
+    "examPart": "vstep.reading.R3",
+    "title": "VSTEP Reading – Bài đọc 3",
+    "summary": "Bài đọc B2 (400–450 từ) về khoa học, sức khỏe hoặc giáo dục, có giải thích nguyên nhân – kết quả. Câu hỏi đòi hiểu quan hệ logic và phân biệt các phương án gần giống nhau.",
+    "intro": "Bài 3 thường giải thích một hiện tượng (vì sao…), nêu hậu quả rồi bàn giải pháp cùng khó khăn khi áp dụng. Câu văn dài hơn, nhiều từ học thuật (adolescence, implement, acknowledge). Câu hỏi tập trung vào quan hệ nhân – quả, suy luận, quy chiếu cụm từ (this system, such findings) và thái độ của một nhóm người được nhắc trong bài (researchers, parents).",
+    "steps": [
+      "Đọc lướt toàn bài 2 phút, ghi nhanh ý mỗi đoạn bằng 2–3 từ (VD: Đ1 vấn đề, Đ2 nguyên nhân, Đ3 hậu quả, Đ4 giải pháp, Đ5 khó khăn, Đ6 kết luận).",
+      "Đọc câu hỏi, dùng ghi chú để nhảy thẳng tới đoạn liên quan.",
+      "Với câu nhân – quả: tìm từ nối _because, since, as a result, which means, linked to_ và xác định đúng chiều: cái gì gây ra cái gì.",
+      "Với câu quy chiếu cụm (this system, these obstacles): quay lại câu TRƯỚC để tìm danh từ/cụm danh từ được nói đến, kiểm tra bằng cách thay vào.",
+      "Với câu thái độ: tìm động từ báo cáo (acknowledge, insist, worry, argue) — chúng cho biết rõ thái độ.",
+      "Dò lại các câu đánh dấu nếu còn thời gian."
+    ],
+    "traps": [
+      {
+        "trap": "Đảo chiều nhân – quả hoặc nhầm nguyên nhân với điều kiện (VD: 'teenagers go to bed too early' trong khi bài nói _no matter how early he or she goes to bed_).",
+        "avoid": "Viết nhanh sơ đồ A → B cho câu chứa từ nối, rồi so với phương án."
+      },
+      {
+        "trap": "Khái quát hóa quá mức: bài nói _in many countries, sometimes_ nhưng phương án viết _all countries, always_.",
+        "avoid": "Gạch chân các từ chỉ mức độ (many, some, slightly, a large proportion) trong bài và so với từ trong phương án."
+      },
+      {
+        "trap": "Quy chiếu nhầm vào một bộ phận thay vì cái tổng thể (melatonin thay vì circadian rhythm).",
+        "avoid": "Đọc kỹ: nếu câu nói 'one of the key signals IN this system' thì X không thể chính là 'this system'."
+      },
+      {
+        "trap": "Câu NOT mentioned có phương án nghe rất hợp lý (fewer discipline problems).",
+        "avoid": "Tích ✓ từng kết quả được liệt kê trong đoạn; phương án không có dấu ✓ là đáp án, dù nghe hợp lý."
+      }
+    ],
+    "timing": "Khoảng 16 phút (2 phút đọc lướt + ghi chú, ~1,2 phút/câu, 1–2 phút soát lại).",
+    "tips": [
+      "Câu đầu đoạn thường là câu chủ đề; câu bắt đầu bằng _Yet, However, Unfortunately_ báo hiệu chuyển hướng quan trọng.",
+      "Câu từ vựng có cấu trúc song song (_when to feel sleepy and when to be alert_) — dùng từ đối lập để đoán nghĩa.",
+      "Câu suy luận: đáp án đúng thường là kết luận 'kết hợp' hai thông tin trong bài, không phải câu chép lại."
+    ]
+  },
+  {
+    "id": "EN-SK-VSTEP-R4",
+    "examPart": "vstep.reading.R4",
+    "title": "VSTEP Reading – Bài đọc 4",
+    "summary": "Bài khó nhất (B2–C1, 450–520 từ), văn phong học thuật. Trọng tâm: suy luận, mục đích và thái độ của tác giả, từ vựng trong ngữ cảnh, áp dụng khái niệm vào ví dụ mới.",
+    "intro": "Bài 4 thường là văn bản học thuật về kinh tế, khoa học, môi trường hoặc xã hội học: giới thiệu một khái niệm, nguồn gốc, phân loại, tranh luận và quan điểm của tác giả. Câu dài, nhiều mệnh đề phụ, từ học thuật (phenomenon, saturation, substantial). Câu hỏi khó gồm: mục đích của tác giả, thái độ của tác giả với một quan điểm khác, nghĩa của từ ít gặp, diễn đạt lại câu phức, và **áp dụng định nghĩa vào tình huống mới** (Which would be an example of…). Đây là bài phân loại thí sinh B2 với C1 — làm được 6–7/10 đã là tốt cho mục tiêu B2.",
+    "steps": [
+      "Đọc kỹ đoạn 1 (giới thiệu khái niệm/vấn đề) và đoạn cuối (quan điểm tác giả), lướt câu đầu các đoạn giữa — khoảng 3 phút.",
+      "Xác định giọng của tác giả: trung lập giải thích, phản bác một quan điểm, hay đề xuất giải pháp? Tìm từ đánh giá (reasonable, pointless, does not follow, awkward).",
+      "Làm các câu chi tiết, quy chiếu, từ vựng trước (dễ ăn điểm), theo thứ tự đoạn.",
+      "Với câu áp dụng ví dụ: chép lại định nghĩa trong bài thành 1 dòng (VD: direct = dùng chính sản phẩm đó nhiều hơn), rồi đối chiếu từng tình huống.",
+      "Với câu diễn đạt lại: tách câu gốc thành các ý nhỏ, đáp án đúng phải giữ đủ ý và đúng quan hệ logic; đọc thêm câu sau để hiểu đủ ý.",
+      "Làm câu mục đích tác giả sau cùng; phương án đúng phải bao trùm cả phần giải thích lẫn phần đánh giá."
+    ],
+    "traps": [
+      {
+        "trap": "Nhầm quan điểm tác giả với quan điểm tác giả nhắc tới để phản bác (Some commentators argue… This conclusion, however, does not follow…).",
+        "avoid": "Sau mỗi 'Some people/commentators say', tìm ngay câu tiếp theo có _however, yet, but_ — đó mới là quan điểm tác giả."
+      },
+      {
+        "trap": "Câu từ vựng có bẫy hình thái từ (self-evident gần 'evidence' → chọn 'proved by experiments').",
+        "avoid": "Đoán nghĩa từ chức năng trong lập luận (điều 'tưởng hiển nhiên' rồi bị _Yet_ phản bác), không đoán từ hình dạng chữ."
+      },
+      {
+        "trap": "Câu áp dụng định nghĩa: chọn ví dụ thuộc loại khác (gián tiếp thay vì trực tiếp) vì nó cũng xuất hiện trong bài.",
+        "avoid": "Đối chiếu đúng tiêu chí của định nghĩa được hỏi; ví dụ trong bài cho loại A không thể là đáp án cho loại B."
+      },
+      {
+        "trap": "Câu mục đích tác giả: chọn phương án quá mạnh hoặc trùng với quan điểm bị bác bỏ ('to prove that … are pointless').",
+        "avoid": "Đọc lại đoạn cuối; động từ mục đích hợp lý cho bài học thuật thường là _explain, examine, consider, evaluate_, ít khi là _prove_."
+      }
+    ],
+    "timing": "Khoảng 20 phút (3 phút đọc đoạn đầu – cuối, ~1,5 phút/câu, 2 phút soát lại). Nếu bài 1–2 làm nhanh, dồn thời gian còn dư cho bài này. Hết giờ mà còn câu thì vẫn chọn một đáp án.",
+    "tips": [
+      "Từ cấu trúc đối lập: _less a reason for despair than a reminder_ = 'không phải lý do để tuyệt vọng mà là lời nhắc' — vế sau mới là ý chính.",
+      "Động từ thái độ cần thuộc: _seize on_ (chộp lấy – hàm ý chê), _acknowledge_ (thừa nhận), _insist_ (khăng khăng), _dismiss_ (gạt bỏ), _endorse_ (tán thành).",
+      "Câu NOT suggested ở đoạn cuối: các giải pháp thường được liệt kê sau _such as_ hoặc _or that…_ — đánh dấu từng cái.",
+      "Đừng sa lầy vào từ khó không được hỏi; hiểu ý chung của câu là đủ."
+    ]
+  }
+]

@@ -2,10 +2,12 @@
 
 import { useState, type ReactNode } from "react";
 import Link from "next/link";
+import { theoryHref } from "@/lib/theory-href";
 import { BookOpen, Check, RotateCcw, Shuffle, X } from "lucide-react";
 import { grade, isAnswered, partResults, type GradableQuestion, type GradeResult, type Response } from "@/lib/grading/objective";
 import { recordAnswers } from "@/lib/store/actions";
 import { useLesson, VocabText } from "../lesson-context";
+import { AudioPlayer } from "../audio-player";
 import { RichText } from "../rich-text";
 
 const LETTERS = "ABCDEFGH";
@@ -23,7 +25,7 @@ function TheoryLinks({ tags }: { tags: string[] }) {
       {entries.map((e) => (
         <Link
           key={e.id}
-          href={`/${course}/learn/${e.lessonId}#${e.anchor}`}
+          href={theoryHref(course, e)}
           className="inline-flex items-center gap-1 rounded-full bg-accent-soft px-3 py-1 text-sm font-medium text-accent hover:underline"
         >
           <BookOpen size={14} /> Xem lại: {e.title}
@@ -195,6 +197,8 @@ type BodyProps<T> = {
   onChange: (v: Response) => void;
   revealed: boolean;
   result?: GradeResult;
+  /** Chế độ thi: bài nghe chỉ phát đúng số lần quy định. */
+  examMode?: boolean;
 };
 
 function SingleChoiceBody({ q, value, onChange, revealed }: BodyProps<Extract<GradableQuestion, { type: "single_choice" }>>) {
@@ -447,12 +451,67 @@ function Passage({ text, title }: { text: string; title?: string }) {
 }
 
 function ReadingBody({ q, value, onChange, revealed }: BodyProps<Extract<GradableQuestion, { type: "reading_passage" }>>) {
-  const v = (value as Record<string, number> | undefined) ?? {};
   return (
     <>
       <Passage text={q.passage} title={q.title} />
+      <SubQuestions questions={q.questions} value={value} onChange={onChange} revealed={revealed} />
+    </>
+  );
+}
+
+const SPEAKER: Record<string, string> = { M: "Nam", W: "Nữ", N: "Người nói" };
+
+function ListeningBody({ q, value, onChange, revealed, examMode }: BodyProps<Extract<GradableQuestion, { type: "listening_group" }>>) {
+  const [showScript, setShowScript] = useState(false);
+  return (
+    <>
+      <AudioPlayer key={q.id} src={q.audio} maxPlays={examMode && !revealed ? q.plays : null} />
+      <SubQuestions questions={q.questions} value={value} onChange={onChange} revealed={revealed} />
+      {revealed && (
+        <div className="mt-4">
+          <button type="button" onClick={() => setShowScript((v) => !v)} className="text-sm font-semibold text-accent hover:underline">
+            {showScript ? "Ẩn lời thoại" : "Xem lời thoại (transcript)"}
+          </button>
+          {showScript && (
+            <div className="mt-2 space-y-1.5 rounded-xl bg-accent-soft/40 p-4 text-sm leading-relaxed">
+              {q.transcript
+                .split("\n")
+                .filter((l) => l.trim())
+                .map((line, i) => {
+                  const m = line.match(/^([A-Z]):\s*(.*)$/);
+                  return (
+                    <p key={i}>
+                      {m && <span className="mr-1 font-semibold text-accent">{SPEAKER[m[1]] ?? m[1]}:</span>}
+                      <VocabText text={m ? m[2] : line} />
+                    </p>
+                  );
+                })}
+            </div>
+          )}
+        </div>
+      )}
+    </>
+  );
+}
+
+type Sub = Extract<GradableQuestion, { type: "reading_passage" }>["questions"][number];
+
+function SubQuestions({
+  questions,
+  value,
+  onChange,
+  revealed,
+}: {
+  questions: Sub[];
+  value: Response | undefined;
+  onChange: (v: Response) => void;
+  revealed: boolean;
+}) {
+  const v = (value as Record<string, number> | undefined) ?? {};
+  return (
+    <>
       <ol className="mt-4 flex flex-col gap-5">
-        {q.questions.map((s, n) => (
+        {questions.map((s, n) => (
           <li key={s.id}>
             <p className="font-medium">
               {n + 1}. <TargetText text={s.prompt} />
@@ -553,6 +612,8 @@ function Body(props: BodyProps<GradableQuestion>) {
       return <ReorderBody {...props} q={q} />;
     case "reading_passage":
       return <ReadingBody {...props} q={q} />;
+    case "listening_group":
+      return <ListeningBody {...props} q={q} />;
     case "passage_sentence_fill":
       return <PassageFillBody {...props} q={q} />;
   }
@@ -566,6 +627,7 @@ const TYPE_HINT: Record<GradableQuestion["type"], string> = {
   word_bank_fill: "Chọn từ thích hợp điền vào chỗ trống",
   reorder: "Sắp xếp thành câu đúng",
   reading_passage: "Đọc hiểu",
+  listening_group: "Nghe hiểu",
   passage_sentence_fill: "Chọn câu điền vào chỗ trống",
 };
 
@@ -582,6 +644,7 @@ export function QuestionCard({
   onCheck,
   similar = [],
   compact = false,
+  examMode = false,
 }: {
   q: GradableQuestion;
   index?: number;
@@ -591,6 +654,7 @@ export function QuestionCard({
   onCheck?: () => void; // có = chế độ "chấm từng câu"
   similar?: GradableQuestion[];
   compact?: boolean;
+  examMode?: boolean;
 }) {
   const result = revealed ? grade(q, value) : undefined;
   const answered = isAnswered(q, value);
@@ -610,7 +674,7 @@ export function QuestionCard({
         )}
       </header>
 
-      <Body q={q} value={value} onChange={onChange} revealed={revealed} result={result} />
+      <Body q={q} value={value} onChange={onChange} revealed={revealed} result={result} examMode={examMode} />
 
       {onCheck && !revealed && (
         <button

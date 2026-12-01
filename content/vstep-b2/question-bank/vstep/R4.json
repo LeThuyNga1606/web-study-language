@@ -1,0 +1,173 @@
+[
+  {
+    "id": "vstep-r4-01",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 5,
+    "examPart": "vstep.reading.R4",
+    "title": "The Rebound Effect: When Efficiency Fails to Save Energy",
+    "passage": "It seems self-evident that making machines more efficient should reduce the amount of energy we consume. If a new car travels twice as far on a litre of fuel, its owner ought to burn half as much petrol. Yet economists have long observed that the relationship between efficiency and consumption is considerably less straightforward than this simple arithmetic suggests. The phenomenon they describe, known as the rebound effect, poses an awkward question for policymakers who rely on technological improvement as the main route to lower emissions.\nThe idea can be traced back to the nineteenth-century English economist William Stanley Jevons, who noticed that improvements in the efficiency of steam engines had not reduced Britain's demand for coal. On the contrary, because coal-powered machinery had become cheaper to run, it was adopted in a far wider range of industries, and total coal consumption rose sharply. Jevons concluded that greater efficiency, by lowering the effective cost of energy, could stimulate rather than suppress demand.\nModern researchers generally distinguish between two forms of rebound. The direct effect occurs when the user of a more efficient product simply uses it more: a household that installs energy-saving lighting may leave lamps on for longer, or the owner of a fuel-efficient car may choose to drive more often. The indirect effect is subtler. Money saved on energy bills is not destroyed; it is spent elsewhere, perhaps on a foreign holiday or new electronic devices, each of which carries its own energy cost. Taken together, these effects mean that the savings predicted by engineers are rarely achieved in full.\nHow large the rebound is remains a matter of considerable dispute. Estimates vary widely depending on the sector, the country and the method of measurement. For most household appliances in wealthy nations, studies tend to find that only a modest share of the expected savings is lost, since demand for services such as refrigeration is already close to saturation; few people will buy a second fridge merely because the first one is cheaper to run. In developing economies, by contrast, where many needs remain unmet, cheaper energy services may unlock substantial new demand.\nSome commentators have seized on the rebound effect to argue that efficiency programmes are pointless. This conclusion, however, does not follow from the evidence. Except in rare cases where the rebound exceeds one hundred per cent, the situation Jevons described and now often called backfire, efficiency improvements still produce a net reduction in energy use, even if it is smaller than anticipated. Moreover, efficiency delivers other benefits, such as lower costs for consumers and greater comfort, that are valuable in their own right.\nThe more reasonable lesson is that efficiency cannot carry the burden of climate policy alone. If governments wish to ensure that technical gains translate into real reductions in emissions, they may need to combine them with measures that prevent the price of energy from falling, such as carbon taxes, or that shift supply towards renewable sources. Seen in this light, the rebound effect is less a reason for despair than a reminder that human behaviour must be considered alongside engineering.",
+    "questions": [
+      {
+        "id": "vstep-r4-01-1",
+        "prompt": "What is the writer's main purpose in the passage?",
+        "options": [
+          "To prove that energy-efficiency programmes waste public money",
+          "To describe the history of the steam engine in Britain",
+          "To explain the rebound effect and consider what it means for energy policy",
+          "To compare energy consumption in rich and poor countries"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đây chính là quan điểm tác giả BÁC BỎ ở đoạn 5 (_This conclusion, however, does not follow from the evidence_).",
+          "1": "Động cơ hơi nước chỉ là ví dụ lịch sử ở đoạn 2.",
+          "3": "So sánh nước giàu – nghèo chỉ là một ý trong đoạn 4."
+        },
+        "explanation": "Bài định nghĩa hiệu ứng bật lại (đoạn 1), nguồn gốc (đoạn 2), phân loại (đoạn 3), mức độ (đoạn 4), rồi đánh giá hàm ý chính sách (đoạn 5–6: _efficiency cannot carry the burden of climate policy alone_). Phương án 3 bao trùm cả phần giải thích lẫn phần đánh giá.",
+        "theoryTags": ["EN-SK-VSTEP-R4", "EN-SK-READ-MAIN-IDEA"]
+      },
+      {
+        "id": "vstep-r4-01-2",
+        "prompt": "The word “self-evident” in paragraph 1 is closest in meaning to",
+        "options": [
+          "obvious without needing proof",
+          "proved by careful experiments",
+          "widely disputed",
+          "based on personal experience"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bẫy từ 'evident/evidence'; nhưng ý câu là điều tưởng hiển nhiên, chưa cần chứng minh — và sau đó bị _Yet_ phản bác.",
+          "2": "Trái nghĩa."
+        },
+        "explanation": "_It **seems** self-evident that ..._ rồi đưa ví dụ số học đơn giản, sau đó _Yet economists have long observed ... less straightforward_. Cấu trúc 'tưởng là ... nhưng thực ra' cho thấy _self-evident_ = **hiển nhiên, tự nó đã rõ** (không cần chứng minh).",
+        "theoryTags": ["EN-SK-VSTEP-R4"]
+      },
+      {
+        "id": "vstep-r4-01-3",
+        "prompt": "According to paragraph 2, what did Jevons observe?",
+        "options": [
+          "Britain was running out of coal.",
+          "Steam engines were becoming less efficient over time.",
+          "Industries were replacing coal with other fuels.",
+          "More efficient steam engines led to higher total coal consumption."
+        ],
+        "answer": 3,
+        "explanation": "_improvements in the efficiency of steam engines had not reduced Britain's demand for coal. On the contrary, ... **total coal consumption rose sharply**._ → động cơ hiệu quả hơn lại khiến tổng lượng than tiêu thụ tăng. Ba phương án còn lại không được nhắc, phương án 2 trái với _improvements in the efficiency_.",
+        "theoryTags": ["EN-SK-VSTEP-R4", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r4-01-4",
+        "prompt": "The word “it” in paragraph 2 refers to",
+        "options": [
+          "coal",
+          "coal-powered machinery",
+          "Britain's demand",
+          "efficiency"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "'coal' nằm trong cụm 'coal-powered machinery'; than không 'được áp dụng trong nhiều ngành' theo nghĩa của câu — máy móc chạy bằng than mới được áp dụng."
+        },
+        "explanation": "_because **coal-powered machinery** had become cheaper to run, **it** was adopted in a far wider range of industries_ — chủ ngữ của mệnh đề trước là 'coal-powered machinery'; thứ 'rẻ hơn để vận hành' và 'được nhiều ngành áp dụng' là máy móc.",
+        "theoryTags": ["EN-SK-VSTEP-R4"]
+      },
+      {
+        "id": "vstep-r4-01-5",
+        "prompt": "Which of the following best expresses the meaning of the sentence “Money saved on energy bills is not destroyed; it is spent elsewhere.” in paragraph 3?",
+        "options": [
+          "Money people save on energy is usually used to buy other goods and services, which also use energy.",
+          "People usually keep the money they save on energy in the bank.",
+          "Energy companies lose money when customers use less energy.",
+          "Consumers prefer to spend their savings on more efficient products."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Trái với _it is spent elsewhere_.",
+          "3": "Ví dụ trong bài là _a foreign holiday or new electronic devices_ — không nói chúng tiết kiệm năng lượng; ngược lại _each of which carries its own energy cost_."
+        },
+        "explanation": "Câu gốc + câu tiếp theo (_perhaps on a foreign holiday or new electronic devices, each of which carries its own energy cost_) cho thấy tiền tiết kiệm được đem đi chi cho thứ khác, và những thứ đó cũng tiêu tốn năng lượng → đây là hiệu ứng gián tiếp.",
+        "theoryTags": ["EN-SK-VSTEP-R4"]
+      },
+      {
+        "id": "vstep-r4-01-6",
+        "prompt": "Which of the following would be an example of the DIRECT rebound effect as described in paragraph 3?",
+        "options": [
+          "A family uses the money saved on heating to fly abroad on holiday.",
+          "A factory replaces its old machines because they are broken.",
+          "A man buys a more fuel-efficient car and starts driving to places he used to walk to.",
+          "A government introduces a tax on carbon emissions."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đây là hiệu ứng GIÁN TIẾP (indirect): tiền tiết kiệm được tiêu vào việc khác (_a foreign holiday_).",
+          "3": "Thuế carbon là giải pháp chính sách ở đoạn 6, không phải hiệu ứng bật lại."
+        },
+        "explanation": "Định nghĩa: _The direct effect occurs when the user of a more efficient product **simply uses it more**_ (ví dụ _choose to drive more often_). Người mua xe tiết kiệm xăng rồi lái xe nhiều hơn (cả những quãng trước đây đi bộ) chính là dùng chính sản phẩm đó nhiều hơn → hiệu ứng trực tiếp.",
+        "theoryTags": ["EN-SK-VSTEP-R4"]
+      },
+      {
+        "id": "vstep-r4-01-7",
+        "prompt": "According to paragraph 4, why is the rebound effect relatively small for household appliances in wealthy nations?",
+        "options": [
+          "Appliances in wealthy nations are less efficient.",
+          "Energy is more expensive in wealthy nations.",
+          "Governments limit the number of appliances each household may own.",
+          "People there already have about as much of these services as they want."
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "1": "Giá năng lượng ở nước giàu không được so sánh trong bài — kiến thức ngoài lề."
+        },
+        "explanation": "_since demand for services such as refrigeration is already **close to saturation**; few people will buy a second fridge merely because the first one is cheaper to run._ → _saturation_ (bão hòa) = nhu cầu đã gần như được đáp ứng đủ, nên năng lượng rẻ hơn cũng không làm người ta dùng nhiều hơn bao nhiêu.",
+        "theoryTags": ["EN-SK-VSTEP-R4", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r4-01-8",
+        "prompt": "The word “unlock” in paragraph 4 is closest in meaning to",
+        "options": [
+          "release",
+          "prevent",
+          "measure",
+          "replace"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Trái nghĩa; câu dùng _by contrast_ để đối lập với nước giàu (nơi nhu cầu ít tăng) → ở nước đang phát triển nhu cầu tăng mạnh."
+        },
+        "explanation": "_where many needs remain unmet, cheaper energy services may **unlock** substantial new demand_ — nghĩa bóng: 'mở khóa' = **giải phóng, làm bùng lên** nhu cầu mới vốn bị kìm hãm (do trước đây quá đắt) → **release**.",
+        "theoryTags": ["EN-SK-VSTEP-R4"]
+      },
+      {
+        "id": "vstep-r4-01-9",
+        "prompt": "What is the writer's attitude towards the commentators mentioned in paragraph 5?",
+        "options": [
+          "He or she fully agrees that efficiency programmes are pointless.",
+          "He or she believes their conclusion is not supported by the evidence.",
+          "He or she has no clear opinion about their argument.",
+          "He or she thinks they are right that backfire happens in most cases."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "2": "Tác giả nêu quan điểm rất rõ bằng _however_ và lý lẽ phản bác.",
+          "3": "Tác giả nói backfire chỉ xảy ra _in rare cases_."
+        },
+        "explanation": "_Some commentators have **seized on** the rebound effect to argue that efficiency programmes are pointless. This conclusion, however, **does not follow from the evidence**._ Động từ _seized on_ (chộp lấy) đã hàm ý phê phán; tác giả sau đó đưa lý lẽ: trừ trường hợp hiếm, hiệu quả năng lượng vẫn giúp giảm tiêu thụ ròng.",
+        "theoryTags": ["EN-SK-VSTEP-R4"]
+      },
+      {
+        "id": "vstep-r4-01-10",
+        "prompt": "Which of the following is NOT suggested in paragraph 6 as a way to make efficiency gains lead to real reductions in emissions?",
+        "options": [
+          "Introducing carbon taxes",
+          "Moving energy supply towards renewable sources",
+          "Keeping the price of energy from falling",
+          "Banning appliances that use a lot of energy"
+        ],
+        "answer": 3,
+        "explanation": "Đoạn 6: _measures that prevent the price of energy from falling, such as carbon taxes_ (phương án 1 và 3), _or that shift supply towards renewable sources_ (phương án 2). Việc **cấm thiết bị tốn năng lượng** không được đề cập → đáp án.",
+        "theoryTags": ["EN-SK-VSTEP-R4", "EN-SK-READ-DETAIL"]
+      }
+    ]
+  }
+]

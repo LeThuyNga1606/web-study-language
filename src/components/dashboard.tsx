@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { theoryHref } from "@/lib/theory-href";
 import { BookOpen, CalendarDays, CircleAlert, Flame, Layers, PlayCircle, Timer } from "lucide-react";
 import type { TheoryIndexEntry } from "@/lib/content/load";
 import { mastery } from "@/lib/bank";
@@ -162,7 +163,7 @@ export function Dashboard({
               {weak.map((w) => (
                 <li key={w.id}>
                   <Link
-                    href={`/${course}/learn/${theory[w.id].lessonId}#${theory[w.id].anchor}`}
+                    href={theoryHref(course, theory[w.id])}
                     className="inline-flex items-center gap-1 text-sm font-medium text-danger hover:underline"
                   >
                     <BookOpen size={14} /> {theory[w.id].title} · {w.m}%

@@ -47,6 +47,7 @@ export async function answerCorrectly(card: Locator, q: Question) {
         await card.getByTestId("reorder-remaining").getByRole("button", { name: token, exact: true }).first().click();
       break;
     case "reading_passage":
+    case "listening_group":
       for (const [k, s] of q.questions.entries())
         await card.getByRole("radiogroup").nth(k).getByRole("radio").nth(s.answer).click();
       break;

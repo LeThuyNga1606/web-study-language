@@ -12,6 +12,8 @@ export function questionForId(id: string, questions: BankQuestion[], parentOf: R
   if (!parent || !("questions" in parent)) return null;
   const sub = parent.questions.find((s) => s.id === id);
   if (!sub) return null;
+  // Câu nghe: giữ audio + lời thoại, chỉ hỏi lại đúng câu đã sai
+  if (parent.type === "listening_group") return { ...parent, id: sub.id, questions: [sub] };
   return {
     id: sub.id,
     type: "single_choice",

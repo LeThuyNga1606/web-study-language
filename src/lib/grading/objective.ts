@@ -13,6 +13,7 @@ export const GRADABLE_TYPES = [
   "word_bank_fill",
   "reorder",
   "reading_passage",
+  "listening_group",
   "passage_sentence_fill",
 ] as const;
 
@@ -30,7 +31,7 @@ export type Response =
   | boolean // true_false
   | string // fill_blank
   | string[] // reorder: các token theo thứ tự đã xếp
-  | Record<string, number>; // reading_passage: id câu con → chỉ số phương án
+  | Record<string, number>; // reading_passage / listening_group: id câu con → chỉ số phương án
 
 export type GradeResult = {
   score: number;
@@ -82,7 +83,7 @@ function single(ok: boolean): GradeResult {
 }
 
 export function maxScore(q: GradableQuestion): number {
-  if (q.type === "reading_passage") return q.questions.length;
+  if (q.type === "reading_passage" || q.type === "listening_group") return q.questions.length;
   if (q.type === "passage_sentence_fill") return q.answers.length;
   return 1;
 }
@@ -103,7 +104,8 @@ export function grade(q: GradableQuestion, response: Response | undefined): Grad
       const given = Array.isArray(response) ? (response as string[]) : [];
       return single(q.accepted.some((order) => order.length === given.length && order.every((t, i) => t === given[i])));
     }
-    case "reading_passage": {
+    case "reading_passage":
+    case "listening_group": {
       const r = (response && typeof response === "object" && !Array.isArray(response) ? response : {}) as Record<string, number>;
       return result(Object.fromEntries(q.questions.map((s) => [s.id, r[s.id] === s.answer])));
     }
@@ -125,6 +127,7 @@ export function isAnswered(q: GradableQuestion, response: Response | undefined):
     case "reorder":
       return Array.isArray(response) && response.length === q.tokens.length;
     case "reading_passage":
+    case "listening_group":
       return typeof response === "object" && Object.keys(response).length === q.questions.length;
     case "passage_sentence_fill":
       return Array.isArray(response) && q.answers.every((_, i) => typeof (response as number[])[i] === "number" && (response as number[])[i] >= 0);
@@ -139,7 +142,7 @@ export function partResults(
   response: Response | undefined,
 ): { questionId: string; tags: string[]; skill: string; correct: boolean }[] {
   const r = grade(q, response);
-  if (q.type === "reading_passage")
+  if (q.type === "reading_passage" || q.type === "listening_group")
     return q.questions.map((s) => ({ questionId: s.id, tags: s.theoryTags, skill: q.skill, correct: !!r.parts?.[s.id] }));
   return [{ questionId: q.id, tags: q.theoryTags, skill: q.skill, correct: r.correct }];
 }

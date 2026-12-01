@@ -1,0 +1,237 @@
+[
+  {
+    "id": "vstep-l1-01",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-01.mp3",
+    "plays": 1,
+    "transcript": "N: Attention, please. This is an announcement for passengers travelling to Brighton.\nN: The ten forty-five service, which was due to depart from platform four, will now leave from platform nine.\nN: Platform four is currently closed while engineers carry out urgent repairs.\nN: The train is expected to depart about fifteen minutes late.\nN: We apologise for any inconvenience this may cause.",
+    "questions": [
+      {
+        "id": "vstep-l1-01-1",
+        "prompt": "Which platform will the train to Brighton leave from?",
+        "options": ["Platform 4", "Platform 9", "Platform 15", "Platform 10"],
+        "answer": 1,
+        "explanation": "Thông báo nói rõ: “The ten forty-five service, which was **due to** depart from platform four, **will now leave from platform nine**.” Cấu trúc _was due to … will now …_ báo hiệu thông tin cũ bị thay bằng thông tin mới — đáp án là thông tin mới: sân ga 9. Sân ga 4 là kế hoạch cũ (đang đóng cửa sửa chữa); 15 là số phút tàu bị trễ; 10 lấy từ giờ tàu chạy _ten forty-five_.",
+        "optionNotes": {
+          "0": "Đây là sân ga **ban đầu** (_was due to depart from platform four_) — nay đang đóng cửa để sửa chữa.",
+          "2": "_fifteen_ là số phút tàu chạy muộn (_about fifteen minutes late_), không phải số sân ga.",
+          "3": "_ten_ nằm trong giờ tàu chạy _ten forty-five_ (10:45) — bẫy con số nghe thấy nhưng sai chức năng."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L1"]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-02",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-02.mp3",
+    "plays": 1,
+    "transcript": "W: Hello, this is Karen calling from Greenfield Dental Clinic with a message for Mr Daniel Hughes.\nW: Unfortunately, Dr Patel is unwell and won't be able to see you on Thursday morning as planned.\nW: We can offer you the same time on Friday, or an afternoon appointment next Monday.\nW: Please call us back before five o'clock today to let us know which you'd prefer.\nW: Thank you, and sorry for the short notice.",
+    "questions": [
+      {
+        "id": "vstep-l1-02-1",
+        "prompt": "What is the main purpose of the message?",
+        "options": [
+          "To remind Mr Hughes about his appointment on Thursday",
+          "To arrange a new time for Mr Hughes's appointment",
+          "To inform Mr Hughes that Dr Patel has left the clinic",
+          "To ask Mr Hughes to visit the clinic before five o'clock"
+        ],
+        "answer": 1,
+        "explanation": "Bác sĩ bị ốm nên “**won't be able to see you on Thursday morning as planned**”, rồi phòng khám đề xuất giờ khác: “**We can offer you the same time on Friday, or an afternoon appointment next Monday**” và đề nghị gọi lại để chọn. Mục đích chính = sắp xếp lại lịch hẹn. Câu hỏi mục đích cần nghe ý **toàn bài**, không bám một chi tiết.",
+        "optionNotes": {
+          "0": "Lịch thứ Năm **bị hủy**, không phải được nhắc lại.",
+          "2": "Bác sĩ Patel chỉ bị ốm (_is unwell_), không hề nói đã nghỉ việc.",
+          "3": "_before five o'clock_ là hạn để **gọi điện lại** (_call us back_), không phải đến phòng khám."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L1"]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-03",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-03.mp3",
+    "plays": 1,
+    "transcript": "N: Good morning, everyone. From next Monday, the library will change the way students borrow laptops.\nN: You will no longer be able to collect a laptop from the front desk without a reservation.\nN: Instead, you'll need to book one through the library website at least twenty-four hours in advance.\nN: Laptops may be used for up to four hours and must not be taken out of the building.\nN: Please remember to bring your student card when you collect your laptop.",
+    "questions": [
+      {
+        "id": "vstep-l1-03-1",
+        "prompt": "According to the announcement, what will students have to do from next Monday?",
+        "options": [
+          "Reserve a laptop online a day before they need it",
+          "Collect a laptop from the front desk without booking",
+          "Return their laptop within twenty-four hours",
+          "Take their laptop home for up to four hours"
+        ],
+        "answer": 0,
+        "explanation": "Câu quyết định: “you'll need to **book one through the library website at least twenty-four hours in advance**”. Đáp án diễn đạt lại (paraphrase): _book … website_ → _reserve … online_; _twenty-four hours in advance_ → _a day before_. Các phương án còn lại đều dùng lại từ trong bài nhưng sai nghĩa.",
+        "optionNotes": {
+          "1": "Đây chính là điều **không còn được phép**: _You will no longer be able to collect a laptop … without a reservation_.",
+          "2": "_twenty-four hours_ là thời gian **đặt trước**, không phải thời hạn trả máy (được dùng tối đa 4 tiếng).",
+          "3": "Máy _must not be taken out of the building_ — không được mang ra khỏi thư viện."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L1"]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-04",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-04.mp3",
+    "plays": 1,
+    "transcript": "M: Welcome to the City History Museum. Before we start the tour, just a few quick points.\nM: Photography is allowed in most of our galleries, but please don't use flash, as it can damage the older paintings.\nM: The only room where cameras aren't permitted at all is the Silver Collection on the second floor.\nM: The tour will last about ninety minutes, and halfway through we'll take a short break in the café on the ground floor.",
+    "questions": [
+      {
+        "id": "vstep-l1-04-1",
+        "prompt": "Where are visitors NOT allowed to take photographs?",
+        "options": [
+          "In the galleries with old paintings",
+          "In the Silver Collection",
+          "In the café on the ground floor",
+          "In any gallery on the first floor"
+        ],
+        "answer": 1,
+        "explanation": "Hướng dẫn viên nói: “The **only room where cameras aren't permitted at all** is the Silver Collection on the second floor.” Ở phòng tranh cổ vẫn được chụp, chỉ là **không dùng đèn flash** (_please don't use flash_) — đây là bẫy “cấm một phần” và “cấm hoàn toàn”.",
+        "optionNotes": {
+          "0": "Ở đây vẫn được chụp ảnh, chỉ cấm **flash** vì có thể làm hỏng tranh cổ.",
+          "2": "Quán cà phê chỉ là nơi nghỉ giữa giờ, không có quy định cấm chụp.",
+          "3": "Bài không nhắc tầng một; phòng bị cấm nằm ở **tầng hai** (_second floor_)."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L1"]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-05",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-05.mp3",
+    "plays": 1,
+    "transcript": "N: And now for the travel news.\nN: Drivers heading into the city centre this morning should avoid Riverside Road, where a broken-down lorry is blocking two lanes.\nN: Police expect the road to be cleared by around half past nine.\nN: Meanwhile, the Northern Bridge, which was closed yesterday for maintenance, has now reopened, so that's a good alternative route.\nN: And finally, buses on route twelve are running normally this morning.",
+    "questions": [
+      {
+        "id": "vstep-l1-05-1",
+        "prompt": "What does the speaker suggest drivers going to the city centre should do?",
+        "options": [
+          "Wait until the Northern Bridge reopens at half past nine",
+          "Use the Northern Bridge instead of Riverside Road",
+          "Leave their cars at home and take the number twelve bus",
+          "Drive along Riverside Road but avoid the blocked lanes"
+        ],
+        "answer": 1,
+        "explanation": "Người đọc tin khuyên “**should avoid Riverside Road**” và nói cầu Northern Bridge “**has now reopened, so that's a good alternative route**”. _alternative route_ = đi đường khác thay thế → dùng Northern Bridge thay cho Riverside Road.",
+        "optionNotes": {
+          "0": "Cầu **đã mở lại rồi** (_has now reopened_); _half past nine_ là giờ dự kiến dọn xong đường **Riverside Road**.",
+          "2": "Xe buýt tuyến 12 chỉ được thông báo là chạy bình thường — người nói không khuyên tài xế bỏ xe đi buýt.",
+          "3": "Lời khuyên là **tránh hẳn** Riverside Road (_avoid_), không phải đi vào đó."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L1"]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-06",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-06.mp3",
+    "plays": 1,
+    "transcript": "W: Hi everyone, this is Sarah from Facilities.\nW: Just a reminder that there'll be a fire drill tomorrow at eleven, not at ten as it said in last week's email.\nW: When the alarm sounds, please leave by the nearest staircase. Don't use the lifts, and don't stop to collect your belongings.\nW: We'll all meet in the car park opposite the main entrance, where team leaders will check everyone's names.",
+    "questions": [
+      {
+        "id": "vstep-l1-06-1",
+        "prompt": "When will the fire drill take place?",
+        "options": [
+          "At ten o'clock tomorrow",
+          "At eleven o'clock tomorrow",
+          "At ten o'clock today",
+          "At eleven o'clock next week"
+        ],
+        "answer": 1,
+        "explanation": "Người nói đính chính: “a fire drill **tomorrow at eleven, not at ten** as it said in last week's email.” Mẫu _X, not Y_ là dấu hiệu sửa thông tin — đáp án là X (11 giờ ngày mai). _ten_ là giờ sai trong email cũ; _last week_ là thời điểm gửi email, không phải thời gian diễn tập.",
+        "optionNotes": {
+          "0": "10 giờ là thông tin **sai** trong email tuần trước, đã được sửa lại.",
+          "2": "Buổi diễn tập là **ngày mai** (_tomorrow_), và giờ 10 đã bị đính chính.",
+          "3": "_last week_ nói về email cũ; buổi diễn tập diễn ra ngày mai."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L1"]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-07",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-07.mp3",
+    "plays": 1,
+    "transcript": "M: Good evening, members. Please note that the swimming pool will be closed all day this Saturday for a regional competition.\nM: The gym and fitness studios will stay open as usual.\nM: Members who have booked a swimming lesson on Saturday will automatically be moved to the following Wednesday at the same time.\nM: If that doesn't suit you, please speak to reception and we'll give you a full refund.",
+    "questions": [
+      {
+        "id": "vstep-l1-07-1",
+        "prompt": "What should a member do if they cannot attend a swimming lesson on Wednesday?",
+        "options": [
+          "Book a different lesson on the website",
+          "Ask at reception for their money back",
+          "Come to the pool on Saturday as planned",
+          "Use the gym instead of the pool on Saturday"
+        ],
+        "answer": 1,
+        "explanation": "Buổi học thứ Bảy được tự động chuyển sang thứ Tư; “**If that doesn't suit you, please speak to reception and we'll give you a full refund.**” _that doesn't suit you_ = không đi được thứ Tư → gặp lễ tân để được **hoàn tiền** (_full refund_ = _money back_).",
+        "optionNotes": {
+          "0": "Bài không nhắc đến việc đặt lại lịch trên website.",
+          "2": "Hồ bơi **đóng cửa cả ngày** thứ Bảy vì có giải thi đấu.",
+          "3": "Phòng gym vẫn mở thứ Bảy, nhưng đây không phải giải pháp được đưa ra cho người không học được thứ Tư."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L1"]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-08",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-08.mp3",
+    "plays": 1,
+    "transcript": "N: Here is an important message for residents of the Eastwood district.\nN: From the first of March, recycling bins will be collected on Fridays instead of Tuesdays. General waste will still be collected on Tuesdays.\nN: Please also note that glass bottles can no longer be put in the blue recycling bin.\nN: Instead, please take them to one of the bottle banks located outside local supermarkets.\nN: Thank you for helping to keep Eastwood clean.",
+    "questions": [
+      {
+        "id": "vstep-l1-08-1",
+        "prompt": "What should residents do with glass bottles from March?",
+        "options": [
+          "Put them in the blue recycling bin on Fridays",
+          "Put them out with the general waste on Tuesdays",
+          "Take them to bottle banks near supermarkets",
+          "Return them to the supermarket where they bought them"
+        ],
+        "answer": 2,
+        "explanation": "Thông báo nói chai thủy tinh “**can no longer be put in the blue recycling bin**”, và “**Instead, please take them to one of the bottle banks located outside local supermarkets**.” Từ _Instead_ dẫn đến đáp án. Các lựa chọn khác ghép thông tin về lịch thu gom (thứ Sáu/thứ Ba) — vốn nói về thùng tái chế và rác thường, không phải chai thủy tinh.",
+        "optionNotes": {
+          "0": "Thùng xanh đúng là thu vào thứ Sáu, nhưng chai thủy tinh **không còn được bỏ vào thùng xanh** nữa.",
+          "1": "Thứ Ba là ngày thu **rác thường** — bài không bảo bỏ chai vào đó.",
+          "3": "Điểm thu chai nằm **bên ngoài** siêu thị; không nói phải trả lại cho cửa hàng đã mua."
+        },
+        "theoryTags": ["EN-SK-VSTEP-L1"]
+      }
+    ]
+  }
+]

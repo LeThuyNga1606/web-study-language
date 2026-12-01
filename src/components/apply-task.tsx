@@ -3,7 +3,9 @@
 import { useState } from "react";
 import { CheckCircle2, Circle, Eye, EyeOff, Mic, PenLine } from "lucide-react";
 import type { ApplyTask } from "@/schemas/course";
-import { updateLesson, useLessonProgress } from "@/lib/store/actions";
+import { updateLesson, useLessonProgress, writingsFor } from "@/lib/store/actions";
+import { useCourseData } from "@/lib/store/store";
+import { AiGradePanel } from "./writing-feedback";
 import { useLesson } from "./lesson-context";
 import { RichText } from "./rich-text";
 import { SpeakButton } from "./speak-button";
@@ -31,6 +33,7 @@ export function minRequired(task: ApplyTask) {
 export function ApplyTaskCard({ task, index }: { task: ApplyTask; index: number }) {
   const { courseId, lessonId, lang } = useLesson();
   const progress = useLessonProgress(courseId, lessonId);
+  const latest = writingsFor(useCourseData(courseId), task.id)[0]?.feedback;
   const [showModel, setShowModel] = useState(false);
 
   const draft = progress?.drafts?.[task.id] ?? "";
@@ -103,8 +106,28 @@ export function ApplyTaskCard({ task, index }: { task: ApplyTask; index: number 
             <span className={count >= min ? "font-semibold text-success" : "text-muted"}>
               {count}/{min} {unit}
             </span>
-            <span className="text-muted">Bài nháp tự lưu trên máy này · AI chấm bài: GĐ 3</span>
+            <span className="text-muted">Bài nháp tự lưu</span>
           </div>
+          <AiGradePanel
+            taskId={task.id}
+            source="apply"
+            lessonId={lessonId}
+            text={draft}
+            latest={latest}
+            minRequired={min}
+            request={{
+              kind: lang === "zh" ? "short_writing" : task.register === "formal" || task.register === "informal" ? "letter" : "short_writing",
+              prompt: `${task.situation}
+
+${task.prompt}`,
+              requiredPoints: task.checklist,
+              register: task.register,
+              minWords: task.minWords,
+              minChars: task.minChars,
+              mustUse: task.mustUse,
+              anchors: [],
+            }}
+          />
         </div>
       ) : (
         <p className="mt-3 rounded-xl bg-warn-soft p-3 text-sm text-warn">

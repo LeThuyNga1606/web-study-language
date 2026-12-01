@@ -10,6 +10,8 @@ export default defineConfig({
   testDir: "e2e",
   timeout: 60_000,
   fullyParallel: true,
+  // Nhiều trình duyệt song song + server Next làm máy quá tải → test chập chờn. 4 luồng là vừa.
+  workers: 4,
   reporter: "list",
   use: { baseURL: `http://localhost:${PORT}`, trace: "retain-on-failure" },
   projects: [

@@ -62,7 +62,7 @@ test("làm sai → giải thích, link 'Xem lại' trỏ đúng mục lý thuy�
   }
 
   await link.click();
-  await expect(page).toHaveURL(new RegExp(href!.replace(/[#/]/g, (c) => `\\${c}`)));
+  await expect(page).toHaveURL(new RegExp(href!.replace(/[#/]/g, (c) => `\\${c}`)), { timeout: 15_000 });
   await expect(page.locator(`[id="${href!.split("#")[1]}"]`)).toBeVisible();
 });
 

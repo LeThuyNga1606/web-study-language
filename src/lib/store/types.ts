@@ -64,6 +64,18 @@ export type SkillStat = { correct: number; wrong: number };
 /** Nhật ký học theo ngày (streak, số phút). Khóa = "YYYY-MM-DD" giờ máy. */
 export type DayLog = { seconds: number; answers: number; reviews: number; newCards: number };
 
+/** Một lần nộp bài Viết được AI chấm (F08/F09/F13). Khóa = id lần nộp. */
+export type WritingRecord = {
+  id: string;
+  taskId: string; // id đề (bài tập áp dụng hoặc đề luyện thi)
+  source: "apply" | "practice";
+  lessonId?: string;
+  examPart?: string;
+  text: string;
+  feedback: import("../ai/schema").WritingFeedback;
+  createdAt: string;
+};
+
 export type CourseSettings = {
   examDate?: string; // YYYY-MM-DD
   newCardsPerDay: number;
@@ -80,6 +92,7 @@ export type Collections = {
   skillStats: SkillStat;
   studyLog: DayLog;
   settings: CourseSettings;
+  writings: WritingRecord;
 };
 
 export type CollectionName = keyof Collections;
@@ -92,6 +105,7 @@ export const COLLECTIONS: CollectionName[] = [
   "skillStats",
   "studyLog",
   "settings",
+  "writings",
 ];
 
 export type CourseData = {
@@ -108,5 +122,6 @@ export function emptyCourseData(): CourseData {
     skillStats: {},
     studyLog: {},
     settings: {},
+    writings: {},
   };
 }

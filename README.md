@@ -20,6 +20,7 @@ Không cần cấu hình gì thêm: dữ liệu học lưu trong trình duyệt.
 | `npm test` | Kiểm thử logic: chấm điểm, sổ lỗi sai, flashcard, đồng bộ |
 | `npm run e2e` | Kiểm thử thao tác trên trình duyệt (cần `npm run build` trước) |
 | `npm run lint` / `npm run typecheck` | Kiểm tra code |
+| `python scripts/generate_audio.py` | Tạo audio bài Nghe từ transcript (edge-tts, miễn phí) — chỉ tạo file mới/đổi; `--force` để tạo lại hết. Cài 1 lần: `python -m pip install --user edge-tts` |
 
 ## Bật đồng bộ (Supabase, miễn phí)
 
@@ -33,6 +34,20 @@ Không cần cấu hình gì thêm: dữ liệu học lưu trong trình duyệt.
 
 > Tùy chọn: **Authentication → Emails → Magic Link** thêm `{{ .Token }}` vào mẫu email để nhận mã 6 số
 > (tiện khi đăng nhập trong app đã cài trên iPhone).
+
+## Bật AI chấm bài Viết
+
+Thêm vào `.env.local` (và **Vercel → Settings → Environment Variables**), xem mẫu trong `.env.example`:
+
+| Biến | Giá trị |
+|---|---|
+| `AI_PROVIDER` | `gemini` (gói free, dùng thử) · `claude` (khi đã mua API) · bỏ trống = tắt AI |
+| `GEMINI_API_KEY` | khóa từ https://aistudio.google.com (không bật Billing để luôn miễn phí) |
+| `ANTHROPIC_API_KEY` | khóa từ https://console.anthropic.com (khi chuyển sang Claude; mặc định model `claude-opus-5-5`, đổi bằng `ANTHROPIC_MODEL`) |
+| `AI_DAILY_LIMIT` | (tùy chọn) số lần chấm tối đa mỗi ngày, mặc định 40 |
+| `GEMINI_MODELS` | (tùy chọn) danh sách model Gemini dự phòng, cách nhau dấu phẩy |
+
+Đổi nhà cung cấp chỉ cần đổi `AI_PROVIDER` — không sửa code. API chấm bài yêu cầu đăng nhập (khi đã bật Supabase) để người lạ không dùng hết hạn mức.
 
 ## Đưa lên mạng (Vercel, miễn phí)
 
@@ -50,3 +65,6 @@ Không cần cấu hình gì thêm: dữ liệu học lưu trong trình duyệt.
 - `src/lib/srs/` — lịch ôn tập FSRS, `src/lib/grading/` — chấm điểm
 - `src/app/[course]/` — các trang của mỗi khóa (`/vstep`, `/hsk4`)
 - `supabase/schema.sql` — bảng đồng bộ + bảo mật theo tài khoản
+- `content/<khóa>/question-bank/<đề>/<phần>.json` — câu luyện thi theo phần (F13); `content/<khóa>/practice/*.json` — chiến thuật từng phần
+- `public/audio/` — audio bài Nghe (tạo bằng `scripts/generate_audio.py`)
+- `src/lib/ai/` — chấm bài Viết bằng AI (Gemini / Claude), `src/app/api/ai/grade-writing` — API chấm

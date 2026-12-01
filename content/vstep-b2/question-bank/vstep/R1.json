@@ -1,0 +1,174 @@
+[
+  {
+    "id": "vstep-r1-01",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 2,
+    "examPart": "vstep.reading.R1",
+    "title": "Community Gardens in the City",
+    "passage": "In many large cities around the world, people are turning empty pieces of land into community gardens. A community garden is a shared space where local residents grow vegetables, fruit and flowers together. Some gardens are very small and fit between two buildings, while others cover several thousand square metres.\nThe idea is not new. During the Second World War, many families in Britain and the United States grew vegetables in public parks because fresh food was hard to find. After the war, most of these gardens disappeared. In recent years, however, they have become popular again, especially among young people who live in small flats without a garden of their own.\nSupporters say that community gardens bring many benefits. First, they provide fresh and cheap food. A family that grows its own tomatoes, beans and lettuce can save a considerable amount of money during the summer months. Second, gardening is good exercise. Digging, carrying water and pulling up weeds keep people active, and studies suggest that spending time outdoors can reduce stress. Third, and perhaps most importantly, the gardens help neighbours get to know each other. In a busy city, many people do not even know the names of the people living next door. Working side by side in a garden gives them a reason to talk.\nRunning a community garden is not always easy, though. Land in cities is expensive, and some gardens have been closed when the owner decided to sell the land to builders. Members also need to agree on rules, such as how to share water and tools, and who is responsible for the garden during the holidays. Without good organisation, a garden can quickly become untidy and unused.\nDespite these difficulties, many local governments now see community gardens as a valuable part of city life. Some offer free land or water to new groups, and others organise courses for beginners. As one gardener put it, “We came here to grow vegetables, but we ended up growing a community.”",
+    "questions": [
+      {
+        "id": "vstep-r1-01-1",
+        "prompt": "What is the passage mainly about?",
+        "options": [
+          "The history of food shortages during the Second World War",
+          "Shared gardens in cities, their benefits and their difficulties",
+          "How to grow vegetables in a small flat",
+          "Why land in cities is becoming more expensive"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Chiến tranh thế giới thứ hai chỉ được nhắc trong đoạn 2 như bối cảnh lịch sử — quá hẹp.",
+          "2": "Bài nói người trẻ sống trong căn hộ nhỏ _không có vườn_ nên mới ra vườn chung — không hướng dẫn trồng rau trong căn hộ.",
+          "3": "Giá đất chỉ là một khó khăn trong đoạn 4 — chi tiết, không phải ý chính."
+        },
+        "explanation": "Đoạn 1 giới thiệu vườn cộng đồng, đoạn 3 nêu lợi ích (_Supporters say that community gardens bring many benefits_), đoạn 4 nêu khó khăn (_Running a community garden is not always easy_), đoạn 5 kết luận. Chỉ phương án **Shared gardens in cities, their benefits and their difficulties** bao trùm cả bài.",
+        "theoryTags": ["EN-SK-VSTEP-R1", "EN-SK-READ-MAIN-IDEA"]
+      },
+      {
+        "id": "vstep-r1-01-2",
+        "prompt": "According to paragraph 1, community gardens",
+        "options": [
+          "are always located in public parks",
+          "are owned by the local government",
+          "can be very different in size",
+          "are used only for growing flowers"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Công viên chỉ được nhắc trong đoạn 2 (thời chiến), và bài không nói 'luôn luôn'.",
+          "3": "Đoạn 1 nói trồng _vegetables, fruit and flowers_ — không chỉ hoa."
+        },
+        "explanation": "Câu cuối đoạn 1: _Some gardens are very small and fit between two buildings, while others cover several thousand square metres._ → kích thước rất khác nhau (**can be very different in size**). Bài không hề nói ai sở hữu vườn.",
+        "theoryTags": ["EN-SK-VSTEP-R1", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r1-01-3",
+        "prompt": "Why did families grow vegetables in public parks during the Second World War?",
+        "options": [
+          "Fresh food was difficult to get.",
+          "The government paid them to do it.",
+          "They wanted to take more exercise.",
+          "Their own gardens had been destroyed."
+        ],
+        "answer": 0,
+        "explanation": "Đoạn 2: _many families ... grew vegetables in public parks **because fresh food was hard to find**_. _hard to find_ = _difficult to get_ (diễn đạt lại). Ba phương án còn lại không được nhắc đến; 'exercise' là lợi ích của làm vườn ngày nay (đoạn 3), không phải lý do thời chiến.",
+        "theoryTags": ["EN-SK-VSTEP-R1", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r1-01-4",
+        "prompt": "According to paragraph 2, community gardens have recently become especially popular with",
+        "options": [
+          "families who lived through the war",
+          "people who own large houses",
+          "builders and land owners",
+          "young people without their own garden"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "1": "Ngược lại: bài nói người sống trong _small flats_ (căn hộ nhỏ)."
+        },
+        "explanation": "Câu cuối đoạn 2: _they have become popular again, **especially among young people who live in small flats without a garden of their own**_. Từ khóa _especially_ trong câu hỏi khớp với _especially among_ trong bài.",
+        "theoryTags": ["EN-SK-VSTEP-R1", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r1-01-5",
+        "prompt": "The word “considerable” in paragraph 3 is closest in meaning to",
+        "options": [
+          "large",
+          "small",
+          "fixed",
+          "surprising"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Trái nghĩa — nếu chỉ tiết kiệm ít tiền thì không được nêu là một lợi ích lớn.",
+          "3": "Có thể đúng về cảm xúc nhưng 'considerable' nói về độ lớn, không phải sự ngạc nhiên."
+        },
+        "explanation": "_considerable_ = đáng kể, lớn. Ngữ cảnh: tự trồng cà chua, đậu, rau diếp thì _can save a considerable amount of money_ → tiết kiệm được **một khoản lớn** — đây là lợi ích nên phải mang nghĩa tích cực, nhiều.",
+        "theoryTags": ["EN-SK-VSTEP-R1"]
+      },
+      {
+        "id": "vstep-r1-01-6",
+        "prompt": "Which of the following is NOT mentioned as a benefit of community gardens?",
+        "options": [
+          "They provide fresh, cheap food.",
+          "They keep people physically active.",
+          "They help neighbours to meet each other.",
+          "They allow members to sell food for profit."
+        ],
+        "answer": 3,
+        "explanation": "Đoạn 3 nêu đúng ba lợi ích: _First, they provide fresh and cheap food_ (phương án 1), _Second, gardening is good exercise_ (phương án 2), _Third ... the gardens help neighbours get to know each other_ (phương án 3). Việc **bán rau kiếm lời** không hề được nhắc → đáp án.",
+        "theoryTags": ["EN-SK-VSTEP-R1", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r1-01-7",
+        "prompt": "According to the writer, which benefit may be the most important?",
+        "options": [
+          "Saving money on food",
+          "Reducing stress",
+          "Building relationships between neighbours",
+          "Getting regular exercise"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "1": "Giảm căng thẳng thuộc lợi ích thứ hai (_studies suggest ..._), không được gọi là quan trọng nhất."
+        },
+        "explanation": "Đoạn 3: _Third, and **perhaps most importantly**, the gardens help neighbours get to know each other._ Cụm _perhaps most importantly_ chính là tín hiệu tác giả đánh giá đây là lợi ích quan trọng nhất.",
+        "theoryTags": ["EN-SK-VSTEP-R1", "EN-SK-READ-DETAIL"]
+      },
+      {
+        "id": "vstep-r1-01-8",
+        "prompt": "The word “them” in paragraph 3 refers to",
+        "options": [
+          "the gardens",
+          "people living next to each other in the city",
+          "the names",
+          "tomatoes, beans and lettuce"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Khu vườn không thể 'có lý do để nói chuyện'.",
+          "2": "'the names' đứng gần nhưng không hợp nghĩa với 'a reason to talk'."
+        },
+        "explanation": "_In a busy city, **many people** do not even know the names of the people living next door. Working side by side in a garden gives **them** a reason to talk._ → 'them' là những người hàng xóm sống trong thành phố. Mẹo: thay đáp án vào chỗ 'them' — chỉ có con người mới 'nói chuyện' được.",
+        "theoryTags": ["EN-SK-VSTEP-R1"]
+      },
+      {
+        "id": "vstep-r1-01-9",
+        "prompt": "Which of the following best expresses the meaning of the sentence “Without good organisation, a garden can quickly become untidy and unused.” in paragraph 4?",
+        "options": [
+          "If a garden is not well managed, people may soon stop using it.",
+          "An untidy garden needs more members to organise it.",
+          "Gardens should be organised by the government, not by members.",
+          "Organising a garden takes so long that it is often unused."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đảo quan hệ nhân quả: câu gốc nói thiếu tổ chức → bừa bộn, không nói bừa bộn → cần thêm thành viên.",
+          "2": "Câu gốc không so sánh chính quyền với thành viên.",
+          "3": "Câu gốc không nói việc tổ chức tốn thời gian."
+        },
+        "explanation": "_Without good organisation_ = _If a garden is not well managed_; _quickly become ... unused_ = _people may soon stop using it_. Phương án 1 giữ đúng quan hệ điều kiện – kết quả của câu gốc.",
+        "theoryTags": ["EN-SK-VSTEP-R1"]
+      },
+      {
+        "id": "vstep-r1-01-10",
+        "prompt": "What does the gardener's comment at the end of the passage suggest?",
+        "options": [
+          "The garden failed to produce enough vegetables.",
+          "Growing vegetables was harder than people expected.",
+          "The social side of the garden became as valuable as the food.",
+          "Local governments should take control of community gardens."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Câu nói không chê sản lượng rau; 'ended up growing a community' là ý tích cực."
+        },
+        "explanation": "_“We came here to grow vegetables, but we ended up growing a community.”_ → đến để trồng rau nhưng kết quả lại 'trồng' được một cộng đồng: giá trị gắn kết con người hóa ra cũng quan trọng như (thậm chí hơn) rau. Ý này khớp với lợi ích 'most importantly' ở đoạn 3.",
+        "theoryTags": ["EN-SK-VSTEP-R1"]
+      }
+    ]
+  }
+]

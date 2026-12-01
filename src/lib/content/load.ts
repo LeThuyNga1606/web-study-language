@@ -14,6 +14,7 @@ import {
 } from "../../schemas/course";
 import { ExamFormatSchema, type ExamFormat } from "../../schemas/exam";
 import { QuestionSchema, type Question } from "../../schemas/question";
+import { PartGuideSchema, type PartGuide } from "../../schemas/practice";
 
 /**
  * Đọc & kiểm tra nội dung trong /content.
@@ -92,7 +93,10 @@ export async function loadLesson(slug: CourseSlug, lessonId: string): Promise<Le
   return { ref, lesson, theory, exercises };
 }
 
-export type TheoryIndexEntry = Pick<TheoryPoint, "id" | "lessonId" | "anchor" | "title" | "summary" | "kind">;
+export type TheoryIndexEntry = Pick<TheoryPoint, "id" | "lessonId" | "anchor" | "title" | "summary" | "kind"> & {
+  /** Link riêng (vd. trang chiến thuật luyện thi); không có → /<khóa>/learn/<lessonId>#<anchor> */
+  href?: string;
+};
 
 /** Bảng tra ID lý thuyết → vị trí (để link "Xem lại lý thuyết" trỏ đúng chỗ). */
 export async function loadTheoryIndex(slug: CourseSlug): Promise<Record<string, TheoryIndexEntry>> {
@@ -104,7 +108,69 @@ export async function loadTheoryIndex(slug: CourseSlug): Promise<Record<string, 
     for (const t of await parseFile(file, z.array(TheoryPointSchema)))
       index[t.id] = { id: t.id, lessonId: t.lessonId, anchor: t.anchor, title: t.title, summary: t.summary, kind: t.kind };
   }
+  // Hướng dẫn chiến thuật luyện thi cũng là "lý thuyết" — link tới trang luyện của phần thi
+  for (const g of await loadGuides(slug))
+    index[g.id] = { id: g.id, lessonId: "", anchor: "chien-thuat", title: g.title, summary: g.summary, kind: "strategy", href: `/practice/${g.examPart}#chien-thuat` };
   return index;
+}
+
+/* ------------------------------ Luyện thi (F13) ------------------------------ */
+
+const practiceDir = (slug: CourseSlug) => path.join(courseDir(slug), "practice");
+const bankDir = (slug: CourseSlug, examId: string) => path.join(courseDir(slug), "question-bank", examId);
+
+/** Hướng dẫn chiến thuật: mọi file practice/*.json (vd. guides-listening.json, guides-reading.json…). */
+export async function loadGuides(slug: CourseSlug): Promise<PartGuide[]> {
+  const dir = practiceDir(slug);
+  if (!(await exists(dir))) return [];
+  const files = (await readdir(dir)).filter((f) => f.endsWith(".json")).sort();
+  return (await Promise.all(files.map((f) => parseFile(path.join(dir, f), z.array(PartGuideSchema))))).flat();
+}
+
+/** Câu hỏi luyện của một phần thi ("vstep.listening.L1") — rỗng nếu chưa có. */
+export async function loadBank(slug: CourseSlug, examPart: string): Promise<Question[]> {
+  const [examId, , partId] = examPart.split(".");
+  const file = path.join(bankDir(slug, examId), `${partId}.json`);
+  return (await exists(file)) ? parseFile(file, z.array(QuestionSchema)) : [];
+}
+
+export type PracticePart = {
+  examPart: string;
+  examId: string;
+  examName: string;
+  sectionId: string;
+  sectionName: string;
+  part: import("../../schemas/exam").ExamPart;
+  sectionMinutes: number;
+  count: number; // số câu đã có trong ngân hàng (câu con tính riêng)
+  guide?: PartGuide;
+};
+
+/** Mọi phần thi của khóa + số câu luyện hiện có. */
+export async function loadPracticeParts(slug: CourseSlug): Promise<PracticePart[]> {
+  const course = await loadCourse(slug);
+  const guides = await loadGuides(slug);
+  const out: PracticePart[] = [];
+  for (const examId of course.exams) {
+    const exam = await loadExam(slug, examId);
+    for (const s of exam.sections)
+      for (const p of s.parts) {
+        const examPart = `${examId}.${s.id}.${p.id}`;
+        const qs = await loadBank(slug, examPart);
+        out.push({
+          examPart,
+          examId,
+          examName: exam.name,
+          sectionId: s.id,
+          sectionName: s.nameVi,
+          part: p,
+          sectionMinutes: s.minutes,
+          count: qs.reduce((n, q) => n + ("questions" in q ? q.questions.length : 1), 0),
+          guide: guides.find((g) => g.examPart === examPart),
+        });
+      }
+  }
+  return out;
 }
 
 /** Danh sách id bài đã có nội dung. */
@@ -268,6 +334,55 @@ export async function validateAllContent(): Promise<{ errors: string[]; checked:
       if (await exists(path.join(ld, "exercises.json"))) {
         const qs = await tryParse(path.join(ld, "exercises.json"), z.array(QuestionSchema));
         for (const q of qs ?? []) registerQuestion(q, `${ref.id}/exercises.json`);
+      }
+    }
+
+    // 3b. Hướng dẫn chiến thuật & ngân hàng câu luyện thi
+    const examParts = new Map<string, string>(); // examPart → type
+    for (const examId of course.exams) {
+      const file = path.join(dir, "exams", `${examId}.json`);
+      if (!(await exists(file))) continue;
+      const exam = ExamFormatSchema.safeParse(await readJson(file).catch(() => null));
+      if (exam.success) for (const s of exam.data.sections) for (const p of s.parts) examParts.set(`${examId}.${s.id}.${p.id}`, p.type);
+    }
+    const guideFiles = (await exists(practiceDir(slug)))
+      ? (await readdir(practiceDir(slug))).filter((f) => f.endsWith(".json")).map((f) => path.join(practiceDir(slug), f))
+      : [];
+    for (const guidesFile of guideFiles) {
+      const guides = await tryParse(guidesFile, z.array(PartGuideSchema));
+      for (const g of guides ?? []) {
+        if (!examParts.has(g.examPart)) errors.push(`${g.id}: examPart "${g.examPart}" không có trong cấu hình đề`);
+        if (theoryIds.has(g.id)) errors.push(`${slug}: trùng ID lý thuyết ${g.id}`);
+        theoryIds.add(g.id);
+      }
+    }
+    const bankRoot = path.join(dir, "question-bank");
+    if (await exists(bankRoot)) {
+      for (const examId of await readdir(bankRoot)) {
+        if (!course.exams.includes(examId)) errors.push(`${slug}: question-bank/${examId} không phải đề của khóa`);
+        for (const f of await readdir(path.join(bankRoot, examId))) {
+          const file = path.join(bankRoot, examId, f);
+          const partId = f.replace(/\.json$/, "");
+          const examPart = [...examParts.keys()].find((k) => k.startsWith(`${examId}.`) && k.endsWith(`.${partId}`));
+          if (!examPart) {
+            errors.push(`${rel(file)}: không có phần thi "${partId}" trong đề ${examId}`);
+            continue;
+          }
+          const qs = await tryParse(file, z.array(QuestionSchema));
+          for (const q of qs ?? []) {
+            registerQuestion(q, rel(file));
+            if (q.examPart !== examPart) errors.push(`${q.id}: examPart phải là "${examPart}"`);
+            const want = examParts.get(examPart);
+            if (want && q.type !== want) errors.push(`${q.id}: phần ${examPart} cần dạng "${want}", đang là "${q.type}"`);
+            if (q.type === "listening_group") {
+              if (!/^audio\/[a-z0-9/_-]+\.mp3$/.test(q.audio)) errors.push(`${q.id}: audio phải dạng "audio/<khóa>/<id>.mp3"`);
+              else if (!(await exists(path.join(process.cwd(), "public", q.audio))))
+                errors.push(`${q.id}: chưa có file public/${q.audio} — chạy: python scripts/generate_audio.py`);
+              if (!q.transcript.split("\n").every((l) => /^[A-Z]: \S/.test(l.trim()) || !l.trim()))
+                errors.push(`${q.id}: transcript mỗi dòng phải bắt đầu bằng "M: " / "W: " / "N: "…`);
+            }
+          }
+        }
       }
     }
 

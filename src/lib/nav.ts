@@ -38,7 +38,7 @@ export const NAV_ITEMS: NavItem[] = [
 ];
 
 /** Các mục chưa có trang riêng → dùng trang "Sắp có" chung ([course]/[section]). */
-export const PLACEHOLDER_SEGMENTS = ["practice", "speaking"];
+export const PLACEHOLDER_SEGMENTS = ["speaking"];
 
 export function navHref(course: string, segment: string) {
   return segment ? `/${course}/${segment}` : `/${course}`;
