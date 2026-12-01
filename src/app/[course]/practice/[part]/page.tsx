@@ -8,6 +8,7 @@ import { CourseStudyProvider } from "@/components/course-study-provider";
 import { ExerciseRunner } from "@/components/questions/exercise-runner";
 import { PartGuideView } from "@/components/part-guide";
 import { WritingPractice } from "@/components/writing-room";
+import { SpeakingPractice } from "@/components/speaking/speaking-session";
 import type { Question } from "@/schemas/question";
 
 export async function generateStaticParams({ params }: { params: { course: string } }) {
@@ -24,6 +25,8 @@ export async function generateMetadata({ params }: PageProps<"/[course]/practice
 
 type WritingTask = Extract<Question, { type: "letter" | "essay" | "short_writing" }>;
 const isWriting = (q: Question): q is WritingTask => q.type === "letter" || q.type === "essay" || q.type === "short_writing";
+type SpeakingTask = Extract<Question, { type: "open_speaking" }>;
+const isSpeaking = (q: Question): q is SpeakingTask => q.type === "open_speaking";
 
 /** F13 — Luyện một phần thi: chiến thuật + bài luyện (Học / Thi) hoặc phòng viết. */
 export default async function PracticePartPage({ params }: PageProps<"/[course]/practice/[part]">) {
@@ -41,6 +44,7 @@ export default async function PracticePartPage({ params }: PageProps<"/[course]/
     .reduce((n, p) => n + p.part.questions, 0);
   const minutes = info.part.minutes ?? Math.max(3, Math.round((info.sectionMinutes * info.part.questions) / sectionQuestions));
   const writingTasks = bank.filter(isWriting);
+  const speakingTasks = bank.filter(isSpeaking);
 
   return (
     <CourseStudyProvider course={course}>
@@ -53,7 +57,8 @@ export default async function PracticePartPage({ params }: PageProps<"/[course]/
         </p>
         <h1 className="text-2xl font-bold">{info.part.name}</h1>
         <p className="mt-1 text-white/90">
-          {info.part.desc} · {writingTasks.length ? `${writingTasks.length} đề` : `${info.count} câu · chế độ Thi ${minutes} phút`}
+          {info.part.desc} ·{" "}
+          {writingTasks.length || speakingTasks.length ? `${writingTasks.length + speakingTasks.length} đề` : `${info.count} câu · chế độ Thi ${minutes} phút`}
         </p>
       </div>
       <div className="flex flex-col gap-6">
@@ -62,8 +67,10 @@ export default async function PracticePartPage({ params }: PageProps<"/[course]/
           <h2 className="mb-3 text-xl font-bold">Luyện tập</h2>
           {bank.length === 0 ? (
             <p className="rounded-2xl border border-dashed border-accent/40 bg-card p-6 text-center text-muted">
-              Phần này đang được soạn câu luyện. Phần Nói sẽ có ở Giai đoạn 4.
+              Phần này đang được soạn câu luyện.
             </p>
+          ) : speakingTasks.length ? (
+            <SpeakingPractice tasks={speakingTasks} partLabel={`${info.examName} · ${info.part.name}`} />
           ) : writingTasks.length ? (
             <WritingPractice tasks={writingTasks} guide={info.guide} examPart={examPart} />
           ) : (

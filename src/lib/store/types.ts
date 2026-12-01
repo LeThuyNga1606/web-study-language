@@ -76,6 +76,19 @@ export type WritingRecord = {
   createdAt: string;
 };
 
+/** Một lần luyện Nói được AI chấm (F14). File ghi âm nằm trong IndexedDB của máy (audioKeys), không đồng bộ. */
+export type SpeakingRecord = {
+  id: string;
+  taskId: string; // id đề nói, hoặc "shadow:<mã câu>"
+  mode: "answer" | "shadow" | "examiner";
+  examPart?: string;
+  audioKeys: string[];
+  durationSec: number;
+  feedback?: import("../ai/speaking").SpeakingFeedback;
+  shadow?: import("../ai/speaking").ShadowFeedback;
+  createdAt: string;
+};
+
 export type CourseSettings = {
   examDate?: string; // YYYY-MM-DD
   newCardsPerDay: number;
@@ -93,6 +106,7 @@ export type Collections = {
   studyLog: DayLog;
   settings: CourseSettings;
   writings: WritingRecord;
+  speakings: SpeakingRecord;
 };
 
 export type CollectionName = keyof Collections;
@@ -106,6 +120,7 @@ export const COLLECTIONS: CollectionName[] = [
   "studyLog",
   "settings",
   "writings",
+  "speakings",
 ];
 
 export type CourseData = {
@@ -123,5 +138,6 @@ export function emptyCourseData(): CourseData {
     studyLog: {},
     settings: {},
     writings: {},
+    speakings: {},
   };
 }

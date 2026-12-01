@@ -1,0 +1,202 @@
+[
+  {
+    "id": "vstep-s1-01",
+    "type": "open_speaking",
+    "skill": "speaking",
+    "difficulty": 3,
+    "examPart": "vstep.speaking.S1",
+    "prompt": "Let's talk about your free time.",
+    "cues": [
+      "What do you usually do in your free time?",
+      "Do you prefer spending your free time alone or with other people? Why?",
+      "How has the way you spend your free time changed since you were a child?"
+    ],
+    "prepSeconds": 0,
+    "speakSeconds": 90,
+    "followUps": [],
+    "outline": [
+      "**Câu 1:** nêu 1–2 hoạt động cụ thể (đi dạo, xem phim tài liệu…) + vì sao thích (_It helps me…_).",
+      "**Câu 2:** tránh trả lời cụt _alone_ — dùng _It depends on…_ rồi so sánh ngày thường và cuối tuần, mỗi bên một lý do.",
+      "**Câu 3:** so sánh quá khứ – hiện tại: _When I was a kid, I used to…_ / _Nowadays…_, thêm một thay đổi bạn đang cố gắng làm.",
+      "Mỗi câu hỏi 3–4 câu nói: **trả lời thẳng → lý do → ví dụ/chi tiết**."
+    ],
+    "sampleAnswer": "Well, to be honest, I don't have a lot of free time these days because of work, but when I do, I usually go for a walk around the lake near my flat or watch a documentary. It really helps me clear my head after a long week.\n\nAs for whether I prefer being alone or with others, I'd say it depends on my mood. On weekdays I enjoy having some time to myself, because I spend all day talking to customers and I need a bit of peace and quiet. But at weekends I'd much rather meet up with my friends for coffee or a meal, since that's the only chance we have to catch up.\n\nAnd yes, it's changed quite a lot. When I was a kid, I spent almost all my free time playing outside with the neighbours' children – we played football or hide-and-seek until it got dark. Nowadays, I have to admit, I spend far more time on my phone than I'd like. So recently I've been trying to cut down on screen time and get back into more active hobbies, like cycling.",
+    "sampleNotes": "Mở đầu tự nhiên bằng _Well, to be honest_ thay vì trả lời cụt. Câu 2 dùng _It depends on…_ và đối chiếu _On weekdays… But at weekends…_ — vừa trả lời vừa có lý do cho cả hai phía. Câu 3 dùng thì quá khứ và hiện tại hoàn thành tiếp diễn (_I've been trying to…_) đúng chỗ, có cụm động từ ghi điểm (_clear my head, catch up, cut down on_). Các câu chuyển ý _As for…_ / _And yes…_ giúp giám khảo thấy rõ bạn đang trả lời câu nào.",
+    "theoryTags": ["EN-SK-VSTEP-S1"]
+  },
+  {
+    "id": "vstep-s1-02",
+    "type": "open_speaking",
+    "skill": "speaking",
+    "difficulty": 3,
+    "examPart": "vstep.speaking.S1",
+    "prompt": "Let's talk about your hometown.",
+    "cues": [
+      "Where is your hometown and what is it famous for?",
+      "What do you like most about living there?",
+      "How has your hometown changed in recent years?"
+    ],
+    "prepSeconds": 0,
+    "speakSeconds": 90,
+    "followUps": [],
+    "outline": [
+      "**Câu 1:** tên + vị trí quê (_in central Vietnam_) + 1–2 điều nổi tiếng, giải thích ngắn bằng tiếng Anh cho người nước ngoài hiểu (vd. món ăn là gì).",
+      "**Câu 2:** chọn MỘT điều thích nhất, so sánh với thành phố lớn (_Compared with…, it's much calmer…_) + hình ảnh cụ thể.",
+      "**Câu 3:** thay đổi tích cực (_has developed, has taken off_) + mặt trái (_On the downside…_) — dùng thì hiện tại hoàn thành.",
+      "Kết thúc bằng một cảm nghĩ cá nhân để câu trả lời tròn trịa."
+    ],
+    "sampleAnswer": "Sure. I'm from Hue, which is in central Vietnam. It used to be the capital under the Nguyen dynasty, so it's best known for the Imperial City and the royal tombs, and of course its food – especially bun bo Hue, a spicy beef noodle soup.\n\nWhat I like most is the pace of life. Compared with Hanoi or Ho Chi Minh City, it's much calmer and less crowded, so you don't waste hours stuck in traffic. In the evening, people just sit by the Perfume River and chat, and I find that really relaxing.\n\nIn terms of changes, I'd say it has developed quite rapidly over the last ten years. There are a lot more hotels and cafés now because tourism has really taken off, and the roads are much better than they used to be. On the downside, some old houses have been knocked down to make way for new buildings, which is a bit of a shame. Still, I think the city has managed to keep most of its traditional character, and I'm always happy to go back there for Tet.",
+    "sampleNotes": "Có mệnh đề quan hệ (_which is in central Vietnam_), _used to_, so sánh hơn (_much calmer and less crowded_) và hiện tại hoàn thành (_has developed, has taken off_) — đa dạng ngữ pháp mà vẫn tự nhiên. Giải thích tên món ăn bằng tiếng Anh (_a spicy beef noodle soup_) cho thấy kỹ năng diễn đạt. Câu 3 cân bằng hai mặt (_On the downside… Still…_) thay vì chỉ liệt kê.",
+    "theoryTags": ["EN-SK-VSTEP-S1"]
+  },
+  {
+    "id": "vstep-s1-03",
+    "type": "open_speaking",
+    "skill": "speaking",
+    "difficulty": 3,
+    "examPart": "vstep.speaking.S1",
+    "prompt": "Let's talk about your work or studies.",
+    "cues": [
+      "Do you work or are you a student? What do you do?",
+      "What do you find most challenging about your job or studies?",
+      "What would you like to do in the next five years?"
+    ],
+    "prepSeconds": 0,
+    "speakSeconds": 90,
+    "followUps": [],
+    "outline": [
+      "**Câu 1:** nghề/ngành + nơi làm/học + 1 câu mô tả công việc chính hằng ngày.",
+      "**Câu 2:** nêu khó khăn cụ thể + khi nào xảy ra + bạn đã đối phó thế nào (_To cope with that, I've started…_).",
+      "**Câu 3:** dự định bằng _I'm hoping to… / I'd love to…_ + lý do; có thể dùng câu điều kiện _If things go well, …_.",
+      "Không kể lể dài câu 1 — dành thời gian cho câu 2 và 3 vì đó là chỗ thể hiện lập luận."
+    ],
+    "sampleAnswer": "At the moment I'm working as an accountant for a logistics company in Hanoi, and I'm also doing a part-time master's degree, so life is pretty busy. My job is mainly about checking invoices and preparing monthly financial reports.\n\nThe most challenging part, I think, is balancing everything. During the closing period at the end of each month, I often have to stay late, and then I still have assignments to finish for my course. To cope with that, I've started planning my week every Sunday evening, and it's made a real difference, although I still feel exhausted sometimes.\n\nAs for the next five years, I'm hoping to finish my master's and move into a financial analyst role. That's actually one of the reasons I'm taking this English test – a lot of the companies I'm interested in work with foreign partners, so a B2 certificate would definitely give me an edge. If things go well, I'd also love to spend a few months working abroad to gain some international experience.",
+    "sampleNotes": "Hiện tại tiếp diễn cho tình huống tạm thời (_I'm working…, I'm doing…_), hiện tại hoàn thành cho kết quả (_it's made a real difference_), câu điều kiện và _would_ cho tương lai. Câu 2 không dừng ở _It's difficult_ mà nói rõ khó khăn + cách giải quyết. Thành ngữ _give me an edge_ và liên kết bài thi với mục tiêu nghề nghiệp làm câu trả lời có tính cá nhân, không giống bài học thuộc.",
+    "theoryTags": ["EN-SK-VSTEP-S1"]
+  },
+  {
+    "id": "vstep-s1-04",
+    "type": "open_speaking",
+    "skill": "speaking",
+    "difficulty": 3,
+    "examPart": "vstep.speaking.S1",
+    "prompt": "Now let's talk about food and eating habits.",
+    "cues": [
+      "What kind of food do you enjoy eating most?",
+      "Do you often cook at home or eat out? Why?",
+      "Do you think people in your country eat more healthily now than in the past?"
+    ],
+    "prepSeconds": 0,
+    "speakSeconds": 90,
+    "followUps": [],
+    "outline": [
+      "**Câu 1:** gọi tên món + mô tả ngắn bằng tiếng Anh + lý do thích (_fresh, full of flavour_).",
+      "**Câu 2:** chọn một phía + 2 lý do (giá, sức khỏe) + ngoại lệ (_That said, …_).",
+      "**Câu 3:** câu hỏi ý kiến xã hội → dùng _In some ways, yes… But on the other hand…_ và kết luận ngắn.",
+      "Được phép dùng câu câu giờ tự nhiên (_Hmm, that's an interesting question._) trước câu khó."
+    ],
+    "sampleAnswer": "Oh, I'm a big fan of Vietnamese street food, especially bun cha – grilled pork with rice noodles and fresh herbs. I love it because it's full of flavour but not too heavy. I also enjoy trying Korean and Japanese dishes whenever I get the chance.\n\nI'd say I cook at home most days, mainly because it's cheaper and I know exactly what goes into the food. Eating out every day can get quite expensive, and some restaurants use too much oil and MSG. That said, on Friday evenings my colleagues and I usually go out for hotpot – it's kind of our way of celebrating the end of the week.\n\nHmm, that's an interesting question. In some ways, yes. People are much more aware of nutrition now; you see salad bars and gyms everywhere, and my parents have started cutting down on salt and sugar. But on the other hand, fast food and bubble tea have become incredibly popular among young people, and many of them order delivery through apps instead of cooking. So overall, I think it's a mixed picture.",
+    "sampleNotes": "Câu trả lời có cảm xúc (_I'm a big fan of_), lý do rõ ràng (_mainly because…_) và ngoại lệ (_That said, …_) — đúng kiểu nói tự nhiên của B2. Câu 3 dùng câu câu giờ một cách tự nhiên rồi lập luận hai chiều, chốt bằng _So overall…_. Từ vựng chủ đề đa dạng: _nutrition, cut down on, order delivery, a mixed picture_.",
+    "theoryTags": ["EN-SK-VSTEP-S1"]
+  },
+  {
+    "id": "vstep-s1-05",
+    "type": "open_speaking",
+    "skill": "speaking",
+    "difficulty": 3,
+    "examPart": "vstep.speaking.S1",
+    "prompt": "Let's move on to technology in your daily life.",
+    "cues": [
+      "How much time do you spend on your smartphone each day?",
+      "Which app do you find most useful? Why?",
+      "Do you think older people in your country find it difficult to use new technology?"
+    ],
+    "prepSeconds": 0,
+    "speakSeconds": 90,
+    "followUps": [],
+    "outline": [
+      "**Câu 1:** con số ước lượng + gồm những việc gì + một nhận xét (_more than I should_).",
+      "**Câu 2:** tên ứng dụng + 2 lý do hữu ích + tình huống cụ thể bạn dùng nó.",
+      "**Câu 3:** trả lời _Yes/No_ có điều kiện + ví dụ người thật (ông bà, bố mẹ) + kết luận khái quát.",
+      "Ví dụ cá nhân là cách nhanh nhất để kéo dài câu trả lời mà không lan man."
+    ],
+    "sampleAnswer": "Honestly, probably more than I should – around four or five hours a day, if you include work emails and messages. My phone gives me a weekly report, and the numbers are sometimes quite shocking!\n\nThe app I find most useful is definitely Google Maps. I'm terrible with directions, so without it I'd get lost all the time, especially when I travel to a new city. It also shows the traffic in real time, which helps me avoid jams on my way to work. Apart from that, I use a flashcard app every day to learn vocabulary for this exam.\n\nAs for older people, I think many of them do struggle at first. My grandmother, for example, couldn't even send a text message a few years ago. But during the pandemic she had to learn how to make video calls so she could see her grandchildren, and now she uses Zalo every day. So I'd say it's not that they can't learn – they just need someone patient to show them and a good reason to use it.",
+    "sampleNotes": "Câu chẻ _The app I find most useful is…_, câu điều kiện loại 2 (_without it I'd get lost_), mệnh đề quan hệ nối tiếp (_which helps me…_) và trợ động từ nhấn mạnh (_many of them do struggle_). Câu 3 có ví dụ người thật rồi khái quát hóa (_So I'd say it's not that… – they just need…_) — cách mở rộng ý rất được giám khảo đánh giá cao.",
+    "theoryTags": ["EN-SK-VSTEP-S1"]
+  },
+  {
+    "id": "vstep-s1-06",
+    "type": "open_speaking",
+    "skill": "speaking",
+    "difficulty": 3,
+    "examPart": "vstep.speaking.S1",
+    "prompt": "Let's talk about travelling.",
+    "cues": [
+      "How often do you travel, and where do you usually go?",
+      "Do you prefer travelling independently or on a package tour? Why?",
+      "Where would you most like to visit in the future?"
+    ],
+    "prepSeconds": 0,
+    "speakSeconds": 90,
+    "followUps": [],
+    "outline": [
+      "**Câu 1:** tần suất (_at least twice a year_) + nơi hay đến + lý do chọn nơi đó.",
+      "**Câu 2:** chọn một kiểu + so sánh với kiểu kia (lịch trình, chi phí, trải nghiệm) + một câu nhượng bộ (_Having said that…_).",
+      "**Câu 3:** nơi muốn đến + điều thu hút (cảnh, văn hóa) + kế hoạch (_I'm saving up for it_).",
+      "Dùng _would love to / I'm curious about_ để thể hiện mong muốn thay vì lặp _I want_."
+    ],
+    "sampleAnswer": "I try to travel at least twice a year, usually during the summer holiday and Tet. Most of the time I go to the beach – Da Nang or Quy Nhon – because I live in Hanoi, and after months in a busy city I really need some sea air.\n\nI definitely prefer travelling independently. With a package tour, you have to follow a fixed schedule and you often spend too much time in souvenir shops. When I plan the trip myself, I can stay longer in places I like and find small local restaurants that tour groups never go to. Of course, it takes more effort to book everything, but I actually enjoy the planning part. Having said that, a tour might be more convenient for a country where I don't speak the language.\n\nIn the future, I'd really love to visit Japan, particularly Kyoto in autumn. I've seen so many photos of the temples and the red maple leaves, and I'm also curious about how people there manage to keep their cities so clean and organised. I'm saving up for it at the moment, so hopefully I can go next year.",
+    "sampleNotes": "Câu 2 là phần mạnh nhất: chọn rõ một phía, so sánh trực tiếp với phía kia, rồi nhượng bộ (_Of course… but…_, _Having said that…_) — thể hiện tư duy cân nhắc của B2. Câu hỏi gián tiếp _how people there manage to keep…_ đúng trật tự từ. Hiện tại tiếp diễn chỉ kế hoạch (_I'm saving up for it_) dùng tự nhiên.",
+    "theoryTags": ["EN-SK-VSTEP-S1"]
+  },
+  {
+    "id": "vstep-s1-07",
+    "type": "open_speaking",
+    "skill": "speaking",
+    "difficulty": 3,
+    "examPart": "vstep.speaking.S1",
+    "prompt": "Let's talk about friends and friendship.",
+    "cues": [
+      "How do you usually keep in touch with your friends?",
+      "What qualities do you think a good friend should have?",
+      "Is it easier to make friends now than when you were at school? Why or why not?"
+    ],
+    "prepSeconds": 0,
+    "speakSeconds": 90,
+    "followUps": [],
+    "outline": [
+      "**Câu 1:** cách liên lạc (online) + cách gặp mặt trực tiếp + tần suất.",
+      "**Câu 2:** chọn MỘT phẩm chất quan trọng nhất, minh họa bằng một kỷ niệm ngắn, rồi bổ sung 1–2 phẩm chất khác.",
+      "**Câu 3:** trả lời rõ _easier_ hay _harder_ + so sánh thời đi học và khi trưởng thành + nhắc đến mạng xã hội.",
+      "Một câu chuyện nhỏ (_I remember when…_) làm câu trả lời sinh động và tự nhiên hơn hẳn liệt kê."
+    ],
+    "sampleAnswer": "Mostly through messaging apps, to be honest. We have a group chat where we share news and funny videos almost every day. But I don't think online contact is enough, so we try to meet up in person at least once a month, usually for dinner or karaoke.\n\nFor me, the most important quality is honesty. A good friend should tell you the truth even when it's not what you want to hear. I remember when I was about to quit my job without any plan, my best friend sat me down and made me think it through properly, and I'm really grateful for that now. Apart from honesty, I'd say loyalty and a good sense of humour matter a lot as well.\n\nActually, I think it's harder now. At school you see the same people every day and you have lots in common, so friendships develop naturally. As an adult, everyone is busy with work and family, and people tend to be a bit more guarded. You can meet lots of people online, but turning those contacts into real, close friends takes much more time and effort.",
+    "sampleNotes": "Kỷ niệm cá nhân (_I remember when I was about to…_) là cách mở rộng ý xuất sắc ở Part 1. Cụm động từ tự nhiên: _keep in touch, meet up, sit somebody down, think it through_. Câu 3 trả lời thẳng (_I think it's harder now_) rồi đối chiếu hai giai đoạn, dùng danh động từ làm chủ ngữ (_turning those contacts into… takes…_).",
+    "theoryTags": ["EN-SK-VSTEP-S1"]
+  },
+  {
+    "id": "vstep-s1-08",
+    "type": "open_speaking",
+    "skill": "speaking",
+    "difficulty": 3,
+    "examPart": "vstep.speaking.S1",
+    "prompt": "Let's talk about health and exercise.",
+    "cues": [
+      "What do you do to stay healthy?",
+      "How often do you do sport or physical exercise?",
+      "What is the biggest health problem among people of your age in your country?"
+    ],
+    "prepSeconds": 0,
+    "speakSeconds": 90,
+    "followUps": [],
+    "outline": [
+      "**Câu 1:** 2–3 thói quen cụ thể (ngủ, ăn uống, nước) — không chỉ nói _I eat healthy food_.",
+      "**Câu 2:** tần suất + môn + thời điểm + lợi ích bạn cảm nhận được.",
+      "**Câu 3:** nêu một vấn đề + nguyên nhân + hậu quả (_As a result, …_) + một gợi ý giải pháp ngắn.",
+      "Câu hỏi về xã hội ở cuối nên trả lời dài nhất vì đó là chỗ thể hiện khả năng lập luận."
+    ],
+    "sampleAnswer": "Well, I try to keep things simple. I go to bed before eleven, drink plenty of water and avoid sugary drinks as much as possible. I also cook most of my meals, so I can include more vegetables.\n\nI go jogging three times a week, usually early in the morning in the park near my house, because the air is fresher and it's not too hot yet. On Sundays I sometimes play badminton with my colleagues. To be honest, I'm not very sporty, but I've noticed that when I exercise regularly, I sleep better and I'm much less stressed at work.\n\nI'd say the biggest problem is probably stress combined with a lack of exercise. A lot of people my age work long hours in an office, sit in front of a computer all day and then spend the evening on their phones. As a result, back pain, eye strain and poor sleep are really common. Some of my friends are only around thirty but already have problems with their blood pressure. I think companies should encourage staff to take short breaks and move around more during the day.",
+    "sampleNotes": "Câu 1 cụ thể hóa _healthy_ bằng các hành động rõ ràng. Câu 2 có lợi ích cảm nhận (_I've noticed that…_). Câu 3 đi đủ chuỗi nguyên nhân → hậu quả → ví dụ → giải pháp, với từ vựng chủ đề chính xác (_a lack of exercise, eye strain, blood pressure_). Các cụm _To be honest, I'd say, probably_ làm giọng nói tự nhiên, không giống đọc bài.",
+    "theoryTags": ["EN-SK-VSTEP-S1"]
+  }
+]

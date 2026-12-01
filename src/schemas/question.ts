@@ -243,9 +243,13 @@ const PictureTalkSchema = Base.extend({
 const OpenSpeakingSchema = Base.extend({
   type: z.literal("open_speaking"),
   prompt: z.string().min(1),
-  cues: z.array(z.string()).default([]), // gợi ý / sơ đồ ý (VSTEP Part 3)
+  cues: z.array(z.string()).default([]), // câu hỏi phụ / các phương án (Part 2) / sơ đồ ý (Part 3)
   prepSeconds: z.int().min(0).default(0),
   speakSeconds: z.int().positive(),
+  followUps: z.array(z.string()).default([]), // câu hỏi mở rộng giám khảo hỏi thêm (Part 3)
+  outline: z.array(z.string()).default([]), // dàn ý gợi ý (tiếng Việt)
+  sampleAnswer: z.string().optional(), // câu trả lời mẫu (ngôn ngữ đích)
+  sampleNotes: z.string().optional(), // vì sao câu mẫu tốt (tiếng Việt)
   theoryTags: z.array(z.string()).default([]),
 });
 

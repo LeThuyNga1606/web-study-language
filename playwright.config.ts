@@ -15,7 +15,16 @@ export default defineConfig({
   reporter: "list",
   use: { baseURL: `http://localhost:${PORT}`, trace: "retain-on-failure" },
   projects: [
-    { name: "desktop", use: { ...devices["Desktop Chrome"] }, testIgnore: /mobile.spec.ts/ },
+    {
+      name: "desktop",
+      testIgnore: /mobile.spec.ts/,
+      use: {
+        ...devices["Desktop Chrome"],
+        // Micro giả lập (phát tiếng bíp) để kiểm thử ghi âm
+        permissions: ["microphone"],
+        launchOptions: { args: ["--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream"] },
+      },
+    },
     { name: "mobile", use: { ...devices["Pixel 7"] }, testMatch: /mobile\.spec\.ts/ },
   ],
   webServer: {

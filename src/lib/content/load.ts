@@ -187,8 +187,12 @@ export type BankTheory = Pick<TheoryPoint, "id" | "lessonId" | "kind" | "group" 
   questionCount: number;
 };
 
+export type BankSentence = { id: string; text: string; translation: string; pinyin?: string; lessonId: string; lessonTitle: string };
+
 export type CourseBank = {
   questions: BankQuestion[];
+  /** Câu mẫu để luyện nói theo (shadowing): ví dụ lý thuyết, mẫu câu tổng kết, ví dụ từ vựng */
+  sentences: BankSentence[];
   vocab: BankVocab[];
   theory: BankTheory[];
   /** id câu con (trong bài đọc) → id câu cha */
@@ -198,7 +202,7 @@ export type CourseBank = {
 /** Gom nội dung toàn khóa (các bài đã có nội dung) — dùng cho ôn tập, sổ lỗi sai, sổ tay ngữ pháp, từ vựng. */
 export async function loadCourseBank(slug: CourseSlug): Promise<CourseBank> {
   const course = await loadCourse(slug);
-  const bank: CourseBank = { questions: [], vocab: [], theory: [], parentOf: {} };
+  const bank: CourseBank = { questions: [], sentences: [], vocab: [], theory: [], parentOf: {} };
   const ordered = course.lessons.toSorted((a, b) => a.order - b.order);
   for (const ref of ordered) {
     const b = await loadLesson(slug, ref.id);
@@ -210,6 +214,16 @@ export async function loadCourseBank(slug: CourseSlug): Promise<CourseBank> {
     bank.questions.push(...qs);
     for (const q of qs) if ("questions" in q) for (const s of q.questions) bank.parentOf[s.id] = q.id;
     bank.vocab.push(...b.lesson.vocab.map((v) => ({ ...v, lessonId: ref.id, lessonTitle: ref.title })));
+    const seen = new Set<string>();
+    const addSentence = (id: string, text: string, translation: string, pinyin?: string) => {
+      const plain = text.replace(/\*\*|(?<![\p{L}])_|_(?![\p{L}])/gu, "").trim();
+      if (!plain || seen.has(plain) || plain.includes("___") || plain.length > 220) return;
+      seen.add(plain);
+      bank.sentences.push({ id, text: plain, translation, pinyin, lessonId: ref.id, lessonTitle: ref.title });
+    };
+    b.lesson.summary.phrases.forEach((p, i) => addSentence(`${ref.id}:ph:${i}`, p.text, p.translation, p.pinyin));
+    b.theory.forEach((t) => t.examples.forEach((e, i) => addSentence(`${ref.id}:ex:${t.id}:${i}`, e.text, e.translation, e.pinyin)));
+    b.lesson.vocab.forEach((v) => v.example && addSentence(`${ref.id}:vo:${v.id}`, v.example, v.exampleTranslation ?? v.meaning));
     for (const t of b.theory)
       bank.theory.push({
         id: t.id,
@@ -399,6 +413,13 @@ export async function validateAllContent(): Promise<{ errors: string[]; checked:
     for (const d of await readdir(root))
       for (const f of ["lesson.json", "theory.json", "exercises.json"])
         if (await exists(path.join(root, d, f))) lessonFiles.push(path.join(root, d, f));
+  }
+  for (const slug of COURSE_SLUGS) {
+    const pr = practiceDir(slug);
+    if (await exists(pr)) for (const f of await readdir(pr)) if (f.endsWith(".json")) lessonFiles.push(path.join(pr, f));
+    const br = path.join(courseDir(slug), "question-bank");
+    if (await exists(br))
+      for (const e of await readdir(br)) for (const f of await readdir(path.join(br, e))) lessonFiles.push(path.join(br, e, f));
   }
   for (const file of lessonFiles) {
     const walk = (v: unknown, where: string) => {

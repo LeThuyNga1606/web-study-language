@@ -44,13 +44,12 @@ export default async function PracticePage({ params }: PageProps<"/[course]/prac
             </h2>
             <ul className="grid gap-3 sm:grid-cols-2">
               {items.map((p) => {
-                const speaking = p.sectionId === "speaking" || p.examId.startsWith("speaking");
-                const ready = p.count > 0 && !speaking;
+                const ready = p.count > 0;
                 const inner = (
                   <>
                     <div className="flex items-center justify-between gap-2">
                       <span className="font-semibold">{p.part.name}</span>
-                      {ready ? <Badge>{p.count} câu</Badge> : <Badge tone="muted">{speaking ? "GĐ 4" : "Sắp có"}</Badge>}
+                      {ready ? <Badge>{p.count} {p.sectionId === "speaking" || p.sectionId === "writing" ? "đề" : "câu"}</Badge> : <Badge tone="muted">Sắp có</Badge>}
                     </div>
                     <p className="mt-1 text-sm text-muted">{p.part.desc}</p>
                     {p.guide && <p className="mt-2 text-sm">{p.guide.summary}</p>}

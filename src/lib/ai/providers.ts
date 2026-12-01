@@ -1,5 +1,6 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
+import type { z } from "zod";
 import { WritingFeedbackOutputSchema, type WritingFeedbackOutput } from "./schema";
 
 /**
@@ -35,19 +36,29 @@ const RETRYABLE = new Set([408, 429, 500, 502, 503, 504]);
 
 type FetchLike = typeof fetch;
 
-export async function gradeWithGemini(
-  system: string,
-  user: string,
-  opts: { fetchImpl?: FetchLike; models?: string[]; timeoutMs?: number; deadline?: number } = {},
-): Promise<ProviderResult> {
+/** Một phần nội dung gửi Gemini: chữ hoặc audio (base64). */
+export type GeminiPart = { text: string } | { inlineData: { mimeType: string; data: string } };
+
+/**
+ * Gọi Gemini, ép trả JSON đúng `schema`. Model quá tải / quá thời gian / JSON sai → thử model kế tiếp.
+ * Lỗi không thể thử lại (vd. 400/401/403) → dừng ngay.
+ */
+export async function geminiJson<T>(opts: {
+  system: string;
+  parts: GeminiPart[];
+  schema: z.ZodType<T>;
+  models: string[];
+  fetchImpl?: FetchLike;
+  timeoutMs?: number;
+  deadline?: number;
+}): Promise<{ output: T; model: string }> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new AiUnavailableError("Chưa cấu hình GEMINI_API_KEY");
   const fetchImpl = opts.fetchImpl ?? fetch;
-  const models = opts.models ?? (process.env.GEMINI_MODELS?.split(",").map((s) => s.trim()).filter(Boolean) || DEFAULT_GEMINI_MODELS);
   const deadline = opts.deadline ?? Date.now() + 55_000; // < maxDuration của route
   const failures: string[] = [];
 
-  for (const model of models) {
+  for (const model of opts.models) {
     const remaining = deadline - Date.now();
     if (remaining < 5_000) break;
     let res: Response;
@@ -56,8 +67,8 @@ export async function gradeWithGemini(
         method: "POST",
         headers: { "Content-Type": "application/json", "x-goog-api-key": key },
         body: JSON.stringify({
-          systemInstruction: { parts: [{ text: system }] },
-          contents: [{ role: "user", parts: [{ text: user }] }],
+          systemInstruction: { parts: [{ text: opts.system }] },
+          contents: [{ role: "user", parts: opts.parts }],
           generationConfig: { responseMimeType: "application/json", temperature: 0.2 },
         }),
         signal: AbortSignal.timeout(Math.min(opts.timeoutMs ?? 45_000, remaining)),
@@ -73,12 +84,42 @@ export async function gradeWithGemini(
     }
     const data = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
     const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join("") ?? "";
-    const parsed = WritingFeedbackOutputSchema.safeParse(safeJson(text));
-    if (parsed.success) return { output: parsed.data, provider: "gemini", model };
+    const parsed = opts.schema.safeParse(safeJson(text));
+    if (parsed.success) return { output: parsed.data, model };
     failures.push(`${model}: JSON không đúng cấu trúc`);
   }
   throw new AiUnavailableError(`AI đang bận, chưa chấm được (${failures.join("; ") || "hết thời gian"}). Thử lại sau ít phút.`);
 }
+
+function envModels(name: string, fallback: string[]) {
+  const v = process.env[name]?.split(",").map((s) => s.trim()).filter(Boolean);
+  return v?.length ? v : fallback;
+}
+
+export async function gradeWithGemini(
+  system: string,
+  user: string,
+  opts: { fetchImpl?: FetchLike; models?: string[]; timeoutMs?: number; deadline?: number } = {},
+): Promise<ProviderResult> {
+  const r = await geminiJson({
+    system,
+    parts: [{ text: user }],
+    schema: WritingFeedbackOutputSchema,
+    models: opts.models ?? envModels("GEMINI_MODELS", DEFAULT_GEMINI_MODELS),
+    fetchImpl: opts.fetchImpl,
+    timeoutMs: opts.timeoutMs,
+    deadline: opts.deadline,
+  });
+  return { output: r.output, provider: "gemini", model: r.model };
+}
+
+/**
+ * Model cho bài Nói (có audio). Model chính chờ ngắn; quá tải thì chuyển ngay model nhẹ (nhanh hơn nhiều)
+ * — đã thử: gemini-flash-lite-latest chép lời bản ghi WebM của trình duyệt chính xác trong ~2–3 giây.
+ * Đổi bằng GEMINI_AUDIO_MODELS.
+ */
+export const DEFAULT_GEMINI_AUDIO_MODELS = ["gemini-3.5-flash", "gemini-flash-lite-latest", "gemini-3.8-flash"];
+export const audioModels = () => envModels("GEMINI_AUDIO_MODELS", DEFAULT_GEMINI_AUDIO_MODELS);
 
 function safeJson(text: string): unknown {
   try {

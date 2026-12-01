@@ -1,6 +1,6 @@
 # KẾ HOẠCH THỰC HIỆN — WEB TỰ HỌC & LUYỆN THI VSTEP B2 / HSK 4 (HSK 3.0)
 
-> Phiên bản: 0.5 (GĐ 3: luyện thi theo dạng, audio TTS, AI chấm Viết qua Gemini/Claude — xem mục 11.1) — 01/12/2026
+> Phiên bản: 0.6 (GĐ 4: luyện Nói — ghi âm, shadowing, phòng thi nói có giám khảo giọng máy, Gemini chấm audio — xem mục 11.3) — 01/12/2026
 > Người dùng: 1 người (tự học), dùng trên máy tính **và** điện thoại.
 > Giao diện: **tiếng Việt**. Thi dự kiến: **tháng 6/2027**. Làm **khóa VSTEP B2 trước**, HSK 4 sau.
 
@@ -869,6 +869,15 @@ Tự động chọn theo biến môi trường có key hay không.
   Thử nghiệm đầu với Gemini free: bài mẫu mức 7 được chấm 9 (chưa có mốc) → 8.5 (có mốc) — vẫn chấm hơi dễ, cần tiếp tục đối chiếu.
 
 ### 11.3 Chấm bài nói
+
+> **Đã làm (GĐ 4):** Gemini nghe trực tiếp file ghi âm của trình duyệt (WebM/MP4 — đã thử: model nhẹ chép lời chính xác trong vài giây),
+> chép lời + chấm 5 tiêu chí (nhiệm vụ, trôi chảy, phát âm, từ vựng, ngữ pháp) trong MỘT lần gọi; shadowing so từng từ (tiếng Trung: thanh điệu).
+> Nhận dạng giọng nói của trình duyệt dùng để so từng từ ngay lập tức (miễn phí) khi luyện shadowing.
+> Azure Speech (chấm từng âm vị) **chưa làm** — có thể thêm sau như một nhà cung cấp khác.
+> "Hội thoại với giám khảo" làm theo kịch bản đề (giám khảo đọc câu hỏi bằng giọng máy, tự ghi âm & tự dừng theo giờ), chấm cả phiên một lần
+> — ít lượt gọi AI (hợp gói free), sát thi thật hơn hội thoại tự do. File ghi âm lưu trong IndexedDB của máy, không đồng bộ.
+
+Thiết kế ban đầu:
 ```
 Ghi âm → (Azure) transcript + điểm phát âm/thanh điệu/độ trôi chảy
        → (Claude) chấm nội dung, từ vựng, ngữ pháp, mạch lạc theo rubric VSTEP/HSKK

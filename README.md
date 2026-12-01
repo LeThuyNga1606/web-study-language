@@ -45,7 +45,10 @@ Thêm vào `.env.local` (và **Vercel → Settings → Environment Variables**),
 | `GEMINI_API_KEY` | khóa từ https://aistudio.google.com (không bật Billing để luôn miễn phí) |
 | `ANTHROPIC_API_KEY` | khóa từ https://console.anthropic.com (khi chuyển sang Claude; mặc định model `claude-opus-5-5`, đổi bằng `ANTHROPIC_MODEL`) |
 | `AI_DAILY_LIMIT` | (tùy chọn) số lần chấm tối đa mỗi ngày, mặc định 40 |
-| `GEMINI_MODELS` | (tùy chọn) danh sách model Gemini dự phòng, cách nhau dấu phẩy |
+| `GEMINI_MODELS` | (tùy chọn) danh sách model Gemini dự phòng cho chấm Viết, cách nhau dấu phẩy |
+| `GEMINI_AUDIO_MODELS` | (tùy chọn) model Gemini cho chấm Nói (mặc định: gemini-3.5-flash → gemini-flash-lite-latest → gemini-3.8-flash) |
+
+Chấm **Nói** luôn dùng Gemini (cần `GEMINI_API_KEY`) vì Claude không nghe được audio. File ghi âm chỉ lưu trên máy (IndexedDB), không tải lên Supabase; kết quả chấm (chữ) được đồng bộ.
 
 Đổi nhà cung cấp chỉ cần đổi `AI_PROVIDER` — không sửa code. API chấm bài yêu cầu đăng nhập (khi đã bật Supabase) để người lạ không dùng hết hạn mức.
 
@@ -67,4 +70,5 @@ Thêm vào `.env.local` (và **Vercel → Settings → Environment Variables**),
 - `supabase/schema.sql` — bảng đồng bộ + bảo mật theo tài khoản
 - `content/<khóa>/question-bank/<đề>/<phần>.json` — câu luyện thi theo phần (F13); `content/<khóa>/practice/*.json` — chiến thuật từng phần
 - `public/audio/` — audio bài Nghe (tạo bằng `scripts/generate_audio.py`)
-- `src/lib/ai/` — chấm bài Viết bằng AI (Gemini / Claude), `src/app/api/ai/grade-writing` — API chấm
+- `src/lib/ai/` — chấm bài Viết (Gemini / Claude) & bài Nói (Gemini nghe audio), `src/app/api/ai/*` — API chấm
+- `src/lib/speech/` — ghi âm (MediaRecorder), nhận dạng giọng nói của trình duyệt, lưu file ghi âm (IndexedDB)

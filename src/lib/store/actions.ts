@@ -1,7 +1,7 @@
 "use client";
 
 import { mutate, readCourse, todayKey, useCourseData, type Touch } from "./store";
-import { DEFAULT_SETTINGS, type CardRecord, type CourseData, type CourseSettings, type LessonProgress, type StepKey, type WritingRecord } from "./types";
+import { DEFAULT_SETTINGS, type CardRecord, type CourseData, type CourseSettings, type LessonProgress, type SpeakingRecord, type StepKey, type WritingRecord } from "./types";
 import { newFsrs, review, type Grade } from "../srs";
 
 /** Một kết quả chấm nhỏ nhất (câu đơn hoặc câu con). */
@@ -171,6 +171,37 @@ export function recordWriting(courseId: string, rec: WritingRecord) {
 export function writingsFor(d: CourseData | null, taskId: string): WritingRecord[] {
   if (!d) return [];
   return Object.values(d.writings)
+    .filter((w) => w.taskId === taskId)
+    .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+}
+
+/* -------------------------------- Bài Nói (AI) -------------------------------- */
+
+/** Lưu một lần luyện Nói: lỗi AI → mức thành thạo lý thuyết; điểm → kỹ năng "speaking" trên dashboard. */
+export function recordSpeaking(courseId: string, rec: SpeakingRecord) {
+  mutate(courseId, (d, touch) => {
+    d.speakings[rec.id] = { ...rec, updatedAt: "" };
+    touch("speakings", rec.id);
+    for (const e of rec.feedback?.errors ?? []) {
+      if (!e.theoryTag) continue;
+      const s = (d.theoryStats[e.theoryTag] ??= { correct: 0, wrong: 0, aiErrors: 0, updatedAt: "" });
+      s.aiErrors++;
+      touch("theoryStats", e.theoryTag);
+    }
+    const score = rec.feedback ? rec.feedback.overall : rec.shadow ? rec.shadow.accuracy / 10 : null;
+    if (score !== null) {
+      const sp = (d.skillStats.speaking ??= { correct: 0, wrong: 0, updatedAt: "" });
+      sp.correct += score;
+      sp.wrong += 10 - score;
+      touch("skillStats", "speaking");
+    }
+    ensureDay(d, touch).answers += 1;
+  });
+}
+
+export function speakingsFor(d: CourseData | null, taskId: string) {
+  if (!d) return [];
+  return Object.values(d.speakings)
     .filter((w) => w.taskId === taskId)
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 }
