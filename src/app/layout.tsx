@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Be_Vietnam_Pro } from "next/font/google";
 import "./globals.css";
+import "./study-ui.css";
 import { AppRuntime } from "@/components/app-runtime";
 
 const vi = Be_Vietnam_Pro({

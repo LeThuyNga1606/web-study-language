@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import { notFound } from "next/navigation";
 import { COURSES, isCourseSlug } from "@/lib/courses";
 import { getAvailableLessons, getCourse, getMockDefs, getTheoryIndex } from "@/lib/content";
@@ -5,7 +7,15 @@ import { Dashboard } from "@/components/dashboard";
 import { PageHeader } from "@/components/ui";
 
 /** F02 — Tổng quan khóa học. */
-export default async function CourseDashboard({ params }: PageProps<"/[course]">) {
+export default function CourseDashboard(props: PageProps<"/[course]">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <CourseDashboardContent {...props} />
+    </Suspense>
+  );
+}
+
+async function CourseDashboardContent({ params }: PageProps<"/[course]">) {
   const { course } = await params;
   if (!isCourseSlug(course)) notFound();
   const [info, available, theory, mocks] = await Promise.all([getCourse(course), getAvailableLessons(course), getTheoryIndex(course), getMockDefs(course)]);

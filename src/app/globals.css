@@ -6,14 +6,15 @@
  */
 :root {
   color-scheme: light;
-  --background: #f6f8fc;
-  --foreground: #1e293b;
+  --font-cjk: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;
+  --background: #f5f7f8;
+  --foreground: #20343c;
   --card: #ffffff;
-  --muted: #64748b;
-  --border: #e2e8f0;
-  --accent: #4f46e5;
-  --accent-2: #06b6d4;
-  --accent-soft: #eef2ff;
+  --muted: #5f7078;
+  --border: #dce4e7;
+  --accent: #236575;
+  --accent-2: #418290;
+  --accent-soft: #eaf2f4;
   --accent-foreground: #ffffff;
   --success: #16a34a;
   --success-soft: #dcfce7;
@@ -24,16 +25,16 @@
 }
 
 [data-course="vstep"] {
-  --background: #f3f8ff;
-  --accent: #2563eb;
-  --accent-2: #06b6d4;
-  --accent-soft: #e0edff;
+  --background: #f5f7f8;
+  --accent: #245e80;
+  --accent-2: #418290;
+  --accent-soft: #eaf1f6;
 }
 [data-course="hsk4"] {
-  --background: #fff6f6;
-  --accent: #e11d48;
-  --accent-2: #f59e0b;
-  --accent-soft: #ffe4e8;
+  --background: #f8f6f5;
+  --accent: #a4443d;
+  --accent-2: #b87550;
+  --accent-soft: #f7ece9;
 }
 
 @theme inline {
@@ -78,7 +79,7 @@ h3 {
 
 /* Chữ Hán: phông riêng, lớn hơn ~1.25 lần (plan.md 8.4) */
 .zh {
-  font-family: var(--font-zh);
+  font-family: var(--font-vi), var(--font-cjk);
   font-size: 1.25em;
   line-height: 1.6;
 }

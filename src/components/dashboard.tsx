@@ -79,7 +79,7 @@ export function Dashboard({
   const maxMin = Math.max(settings.minutesPerDay, ...last7.map((x) => x.min));
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="dashboard-content flex flex-col gap-5">
       {/* Dải thông tin chính */}
       <div className="grid grid-cols-3 gap-2">
         <Tile
@@ -94,7 +94,7 @@ export function Dashboard({
 
       {/* Kế hoạch hôm nay (F17) */}
       {planToday && (
-        <section className="rounded-2xl border-2 border-accent/40 bg-card p-5 shadow-sm" data-testid="plan-today">
+        <section className="rounded-2xl border border-accent/30 bg-card p-5 shadow-sm" data-testid="plan-today">
           <div className="flex items-center justify-between gap-2">
             <h2 className="text-lg font-bold">Kế hoạch hôm nay</h2>
             <Link href={`/${course}/plan`} className="text-sm font-medium text-accent hover:underline">
@@ -122,7 +122,7 @@ export function Dashboard({
       )}
 
       {/* Việc hôm nay */}
-      <section className="rounded-2xl border border-border bg-card p-5 shadow-sm">
+      <section className="rounded-xl border border-border bg-card p-5 sm:p-6">
         <h2 className="text-lg font-bold">Việc hôm nay</h2>
         <ul className="mt-3 flex flex-col gap-2">
           <Todo
@@ -148,13 +148,13 @@ export function Dashboard({
 
       <div className="grid gap-4 md:grid-cols-2">
         {/* Tiến độ & kỹ năng */}
-        <section className="rounded-2xl border border-border bg-card p-5 shadow-sm">
+        <section className="rounded-xl border border-border bg-card p-5 sm:p-6">
           <h2 className="text-lg font-bold">Tiến độ</h2>
           <p className="mt-1 text-sm text-muted">
             Hoàn thành {done.length}/{lessons.length} bài đã có nội dung
           </p>
           <div className="mt-2 h-3 overflow-hidden rounded-full bg-accent-soft">
-            <div className="h-full rounded-full bg-linear-to-r from-accent to-accent-2" style={{ width: `${lessons.length ? (done.length / lessons.length) * 100 : 0}%` }} />
+            <div className="h-full rounded-full bg-accent" style={{ width: `${lessons.length ? (done.length / lessons.length) * 100 : 0}%` }} />
           </div>
           <h3 className="mt-4 font-semibold">Độ chính xác theo kỹ năng</h3>
           <ul className="mt-2 flex flex-col gap-2 text-sm">
@@ -176,17 +176,17 @@ export function Dashboard({
           </ul>
         </section>
 
-        <section className="rounded-2xl border border-border bg-card p-5 shadow-sm">
+        <section className="rounded-xl border border-border bg-card p-5 sm:p-6">
           <h2 className="text-lg font-bold">7 ngày gần nhất</h2>
           <div className="mt-3 flex h-32 items-end gap-2">
             {last7.map((d) => (
               <div key={d.k} className="flex flex-1 flex-col items-center gap-1">
-                <span className="text-[10px] text-muted">{d.min || ""}</span>
+                <span className="text-xs text-muted">{d.min || ""}</span>
                 <div
                   className={`w-full rounded-t-md ${d.min >= settings.minutesPerDay ? "bg-success" : "bg-accent"}`}
                   style={{ height: `${Math.max(d.min ? 6 : 2, (d.min / maxMin) * 96)}px`, opacity: d.min ? 1 : 0.25 }}
                 />
-                <span className="text-[11px] text-muted">{d.label}</span>
+                <span className="text-xs text-muted">{d.label}</span>
               </div>
             ))}
           </div>
@@ -226,7 +226,7 @@ function Tile({ icon, value, label, href }: { icon: React.ReactNode; value: stri
       <span className="text-xs text-muted">{label}</span>
     </>
   );
-  const cls = "flex flex-col items-center gap-0.5 rounded-2xl border border-border bg-card px-2 py-3 text-center shadow-sm";
+  const cls = "dashboard-tile flex flex-col items-center gap-1 rounded-xl border border-border bg-card px-2 py-5 text-center";
   return href ? (
     <Link href={href} className={`${cls} hover:border-accent`}>
       {body}
@@ -260,7 +260,7 @@ export function HomeCourseStats({ courseId, lessonIds }: { courseId: string; les
   const done = lessonIds.filter((id) => isLessonDone(data.lessons[id])).length;
   const q = buildQueue(Object.values(data.cards), newCardsLeftToday(data));
   return (
-    <dl className="mt-4 grid grid-cols-3 gap-2 text-sm">
+    <dl className="home-course-stats mt-5 grid grid-cols-3 gap-2 text-sm">
       <div className="rounded-lg bg-accent-soft p-2">
         <dt className="text-xs text-muted">Bài xong</dt>
         <dd className="font-semibold">

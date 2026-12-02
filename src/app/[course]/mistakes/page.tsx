@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isCourseSlug } from "@/lib/courses";
@@ -9,7 +11,15 @@ import { PageHeader } from "@/components/ui";
 export const metadata: Metadata = { title: "Sổ lỗi sai" };
 
 /** F12 — Sổ lỗi sai của cả khóa. */
-export default async function MistakesPage({ params }: PageProps<"/[course]/mistakes">) {
+export default function MistakesPage(props: PageProps<"/[course]/mistakes">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <MistakesPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function MistakesPageContent({ params }: PageProps<"/[course]/mistakes">) {
   const { course } = await params;
   if (!isCourseSlug(course)) notFound();
   const [info, bank, available] = await Promise.all([getCourse(course), getCourseBank(course), getAvailableLessons(course)]);

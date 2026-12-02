@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { COURSES, isCourseSlug } from "@/lib/courses";
@@ -8,12 +10,7 @@ import { PersonalSummary, PrintButton } from "@/components/lesson-summary-client
 import { RichText, stripMarkup } from "@/components/rich-text";
 import { SpeakButton } from "@/components/speak-button";
 
-export async function generateMetadata({ params }: PageProps<"/[course]/learn/[lesson]/summary">): Promise<Metadata> {
-  const { course, lesson } = await params;
-  if (!isCourseSlug(course)) return {};
-  const b = await getLesson(course, lesson);
-  return { title: b ? `${b.ref.title} — Tổng kết` : "Tổng kết" };
-}
+export const metadata: Metadata = { title: "Tổng kết" };
 
 /** Đoạn văn ngắn đại diện cho câu hỏi (để liệt kê câu sai). */
 function questionSnippets(qs: Question[]): Record<string, string> {
@@ -33,7 +30,15 @@ function questionSnippets(qs: Question[]): Record<string, string> {
 }
 
 /** Bước 4: Tổng kết cuối bài (F10). In ra ~1–2 trang A4. */
-export default async function SummaryPage({ params }: PageProps<"/[course]/learn/[lesson]/summary">) {
+export default function SummaryPage(props: PageProps<"/[course]/learn/[lesson]/summary">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <SummaryPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function SummaryPageContent({ params }: PageProps<"/[course]/learn/[lesson]/summary">) {
   const { course, lesson: lessonId } = await params;
   if (!isCourseSlug(course)) notFound();
   const [info, bundle] = await Promise.all([getCourse(course), getLesson(course, lessonId)]);

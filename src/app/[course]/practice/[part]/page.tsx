@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -16,12 +18,7 @@ export async function generateStaticParams({ params }: { params: { course: strin
   return (await getPracticeParts(params.course)).map((p) => ({ part: p.examPart }));
 }
 
-export async function generateMetadata({ params }: PageProps<"/[course]/practice/[part]">): Promise<Metadata> {
-  const { course, part } = await params;
-  if (!isCourseSlug(course)) return {};
-  const p = (await getPracticeParts(course)).find((x) => x.examPart === decodeURIComponent(part));
-  return { title: p ? `Luyện ${p.sectionName} — ${p.part.name}` : "Luyện thi" };
-}
+export const metadata: Metadata = { title: "Luyện thi theo kỹ năng" };
 
 type WritingTask = Extract<Question, { type: "letter" | "essay" | "short_writing" }>;
 const isWriting = (q: Question): q is WritingTask => q.type === "letter" || q.type === "essay" || q.type === "short_writing";
@@ -29,7 +26,15 @@ type SpeakingTask = Extract<Question, { type: "open_speaking" }>;
 const isSpeaking = (q: Question): q is SpeakingTask => q.type === "open_speaking";
 
 /** F13 — Luyện một phần thi: chiến thuật + bài luyện (Học / Thi) hoặc phòng viết. */
-export default async function PracticePartPage({ params }: PageProps<"/[course]/practice/[part]">) {
+export default function PracticePartPage(props: PageProps<"/[course]/practice/[part]">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <PracticePartPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function PracticePartPageContent({ params }: PageProps<"/[course]/practice/[part]">) {
   const { course, part } = await params;
   if (!isCourseSlug(course)) notFound();
   const examPart = decodeURIComponent(part);

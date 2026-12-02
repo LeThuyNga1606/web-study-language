@@ -1,0 +1,91 @@
+/* Study interface: course cards, navigation and mixed-language typography. */
+:root { --font-cjk: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
+.zh { font-family: var(--font-vi), var(--font-cjk); }
+/* Shared interaction foundations. */
+::selection { background: #cce4e9; color: #173c49; }
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+:where(button, select, summary) { cursor: pointer; }
+button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+input, select, textarea { accent-color: var(--accent); }
+.home-shell { max-width: 1040px; margin: auto; padding: 0 28px; }
+.home-masthead { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; border-bottom: 1px solid var(--border); }
+.brand-lockup { display: flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 600; letter-spacing: -.5px; }
+.brand-symbol { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: #234b58; color: white; }
+.masthead-note { font-size: 14px; color: var(--muted); }
+.home-intro { padding: 20px 0 20px; }
+.home-intro h1 { font-size: clamp(25px, 2.5vw, 30px); font-weight: 600; letter-spacing: -.7px; line-height: 1.4; }
+.intro-copy { color: var(--muted); margin-top: 8px; font-size: 15px; line-height: 1.7; }
+.section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.section-heading h2 { font-size: 20px; font-weight: 600; letter-spacing: -.5px; }
+.section-heading > span { font-size: 14px; color: var(--muted); }
+.course-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
+.home-course { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: 12px; padding: 22px; background: white; transition: border-color .18s, box-shadow .18s; }
+.home-course:hover { border-color: var(--accent); box-shadow: 0 8px 28px #20343c0a; }
+.course-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.course-language { font-size: 12px; letter-spacing: .1em; font-weight: 600; color: var(--accent); }
+.course-level { font-size: 12px; color: var(--muted); border: 1px solid var(--border); border-radius: 5px; padding: 2px 8px; }
+.course-card-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; }
+.course-card-title h3 { font-size: 21px; font-weight: 600; letter-spacing: -.5px; }
+.language-mark { flex-shrink: 0; font-size: 42px; line-height: 1.2; font-family: Georgia, "Microsoft YaHei", serif; color: var(--accent); opacity: .5; }
+.course-target { margin-top: 9px; font-size: 14px; color: var(--muted); flex: 1; }
+.home-course-stats { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); }
+.home-course-stats > div { background: transparent; padding: 0 8px; border-radius: 0; border-right: 1px solid var(--border); }
+.home-course-stats > div:first-child { padding-left: 0; }
+.home-course-stats > div:last-child { border-right: 0; }
+.home-course-stats dd { font-size: 18px; margin-top: 3px; font-variant-numeric: tabular-nums; }
+.course-card-bottom { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 20px; }
+.course-card-bottom > span:first-child { font-size: 12px; color: var(--muted); }
+.course-enter { background: var(--accent); color: white; border-radius: 7px; padding: 9px 22px; font-size: 14px; font-weight: 500; }
+.home-footer { display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid var(--border); margin-top: 24px; padding: 18px 0 22px; font-size: 12px; color: var(--muted); }
+.home-footer > span:last-child { display: flex; align-items: center; gap: 8px; }
+.course-workspace { background: var(--background); }
+.course-sidebar { overflow-y: auto; }
+.page-heading { padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+.page-heading h1 { letter-spacing: -.7px; }
+.page-heading p { margin-top: 8px; font-size: 14px; }
+.dashboard-tile > span:nth-child(2) { font-variant-numeric: tabular-nums; font-weight: 600; }
+.dashboard-content h2 { font-size: 17px; font-weight: 600; }
+@media (max-width: 767px) {
+  .home-shell { padding: 0 16px; }
+  .home-masthead { min-height: 60px; }
+  .brand-lockup { font-size: 16px; }
+  .masthead-note { display: none; }
+  .home-intro { padding: 16px 0; }
+  .home-intro h1 { font-size: 23px; letter-spacing: -.6px; }
+  .intro-copy { font-size: 14px; margin-top: 4px; }
+  .section-heading { margin-bottom: 10px; }
+  .section-heading h2 { font-size: 17px; }
+  .section-heading > span { display: none; }
+  .course-grid { grid-template-columns: 1fr; gap: 12px; }
+  .home-course { padding: 12px 14px; }
+  .course-card-title { margin-top: 6px; }
+  .course-card-title h3 { font-size: 17px; letter-spacing: -.4px; }
+  .language-mark, .course-target { display: none; }
+  .home-course-stats { margin-top: 10px; padding-top: 8px; }
+  .home-course-stats dd { font-size: 16px; margin-top: 0; }
+  .course-card-bottom { margin-top: 10px; }
+  .course-enter { padding: 6px 18px; }
+  .home-footer { margin-top: 10px; padding: 8px 0; }
+  .home-footer > span:first-child { display: none; }
+}
+@media (min-width: 768px) and (max-height: 700px) {
+  .home-masthead { min-height: 60px; }
+  .home-intro { padding: 14px 0; }
+  .home-course { padding: 16px 20px; }
+  .home-course-stats { margin-top: 14px; padding-top: 12px; }
+  .course-card-bottom { margin-top: 14px; }
+  .home-footer { margin-top: 16px; padding: 12px 0; }
+}
+@media (max-width: 767px) and (max-height: 700px) {
+  .home-intro { padding: 12px 0; }
+  .intro-copy { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Mixed Vietnamese / Chinese formulas use the same Latin face as the UI. */
+.grammar-pattern { font-family: var(--font-vi), var(--font-cjk); font-size: 1.0625rem; line-height: 1.8; overflow-wrap: anywhere; }

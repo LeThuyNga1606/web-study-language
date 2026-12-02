@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { COURSES, isCourseSlug } from "@/lib/courses";
@@ -8,7 +10,15 @@ import { PageHeader } from "@/components/ui";
 export const metadata: Metadata = { title: "Kế hoạch học" };
 
 /** F17 — Kế hoạch học theo ngày thi. */
-export default async function PlanPage({ params }: PageProps<"/[course]/plan">) {
+export default function PlanPage(props: PageProps<"/[course]/plan">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <PlanPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function PlanPageContent({ params }: PageProps<"/[course]/plan">) {
   const { course } = await params;
   if (!isCourseSlug(course)) notFound();
   const [info, available, mocks] = await Promise.all([getCourse(course), getAvailableLessons(course), getMockDefs(course)]);

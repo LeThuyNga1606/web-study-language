@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -9,7 +11,15 @@ import { Badge, PageHeader } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Thi thử" };
 
-export default async function MockPage({ params }: PageProps<"/[course]/mock">) {
+export default function MockPage(props: PageProps<"/[course]/mock">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <MockPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function MockPageContent({ params }: PageProps<"/[course]/mock">) {
   const { course } = await params;
   if (!isCourseSlug(course)) notFound();
   const [exams, defs] = await Promise.all([getCourseExams(course), getMockDefs(course)]);

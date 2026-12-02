@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isCourseSlug } from "@/lib/courses";
@@ -9,7 +11,15 @@ import { PageHeader } from "@/components/ui";
 export const metadata: Metadata = { title: "Sổ tay ngữ pháp" };
 
 /** F21 — Sổ tay ngữ pháp: tra cứu theo nhóm + mức thành thạo + luyện riêng từng điểm. */
-export default async function GrammarPage({ params }: PageProps<"/[course]/grammar">) {
+export default function GrammarPage(props: PageProps<"/[course]/grammar">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <GrammarPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function GrammarPageContent({ params }: PageProps<"/[course]/grammar">) {
   const { course } = await params;
   if (!isCourseSlug(course)) notFound();
   const bank = await getCourseBank(course);

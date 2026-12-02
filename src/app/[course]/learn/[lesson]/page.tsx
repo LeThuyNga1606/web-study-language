@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Flag, MessageCircleQuestion } from "lucide-react";
@@ -7,15 +9,18 @@ import { TheoryArticle, VocabList } from "@/components/theory-view";
 import { CompleteStepButton } from "@/components/lesson-progress";
 import { RichText } from "@/components/rich-text";
 
-export async function generateMetadata({ params }: PageProps<"/[course]/learn/[lesson]">): Promise<Metadata> {
-  const { course, lesson } = await params;
-  if (!isCourseSlug(course)) return {};
-  const b = await getLesson(course, lesson);
-  return { title: b ? `${b.ref.title} — Lý thuyết` : "Bài học" };
-}
+export const metadata: Metadata = { title: "Lý thuyết" };
 
 /** Bước 1: Lý thuyết + kiểm tra nhanh (F04, F05). */
-export default async function TheoryPage({ params }: PageProps<"/[course]/learn/[lesson]">) {
+export default function TheoryPage(props: PageProps<"/[course]/learn/[lesson]">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <TheoryPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function TheoryPageContent({ params }: PageProps<"/[course]/learn/[lesson]">) {
   const { course, lesson: lessonId } = await params;
   if (!isCourseSlug(course)) notFound();
   const [info, bundle] = await Promise.all([getCourse(course), getLesson(course, lessonId)]);

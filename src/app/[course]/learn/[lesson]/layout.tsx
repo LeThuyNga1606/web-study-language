@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronLeft } from "lucide-react";
@@ -12,7 +14,15 @@ export async function generateStaticParams({ params }: { params: { course: strin
   return (await getAvailableLessons(params.course)).map((lesson) => ({ lesson }));
 }
 
-export default async function LessonLayout({ children, params }: LayoutProps<"/[course]/learn/[lesson]">) {
+export default function LessonLayout(props: LayoutProps<"/[course]/learn/[lesson]">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <LessonLayoutContent {...props} />
+    </Suspense>
+  );
+}
+
+async function LessonLayoutContent({ children, params }: LayoutProps<"/[course]/learn/[lesson]">) {
   const { course, lesson: lessonId } = await params;
   if (!isCourseSlug(course)) notFound();
   const [info, bundle, theory, available] = await Promise.all([

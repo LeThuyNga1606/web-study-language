@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -8,7 +10,15 @@ import { PageHeader } from "@/components/ui";
 export const metadata: Metadata = { title: "Tất cả mục" };
 
 /** Danh sách đầy đủ các mục — mở từ nút "Thêm" trên điện thoại. */
-export default async function MenuPage({ params }: PageProps<"/[course]/menu">) {
+export default function MenuPage(props: PageProps<"/[course]/menu">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <MenuPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function MenuPageContent({ params }: PageProps<"/[course]/menu">) {
   const { course } = await params;
   if (!isCourseSlug(course)) notFound();
 

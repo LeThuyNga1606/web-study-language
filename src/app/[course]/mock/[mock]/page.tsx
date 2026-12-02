@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -13,13 +15,18 @@ export async function generateStaticParams({ params }: { params: { course: strin
   return [...defs.map((d) => ({ mock: d.id })), { mock: "placement" }];
 }
 
-export async function generateMetadata({ params }: PageProps<"/[course]/mock/[mock]">): Promise<Metadata> {
-  const { mock } = await params;
-  return { title: mock === "placement" ? "Kiểm tra đầu vào" : "Thi thử" };
-}
+export const metadata: Metadata = { title: "Thi thử & Kiểm tra đầu vào" };
 
 /** F16 Thi thử mô phỏng · F15 Đề tổng hợp · F03 Kiểm tra đầu vào (mã đề "placement"). */
-export default async function MockPage({ params }: PageProps<"/[course]/mock/[mock]">) {
+export default function MockPage(props: PageProps<"/[course]/mock/[mock]">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <MockPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function MockPageContent({ params }: PageProps<"/[course]/mock/[mock]">) {
   const { course, mock } = await params;
   if (!isCourseSlug(course)) notFound();
   const isPlacement = mock === "placement";

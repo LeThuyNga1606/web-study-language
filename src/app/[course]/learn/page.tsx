@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -15,7 +17,15 @@ const KIND_LABEL: Record<LessonRef["kind"], string> = {
   strategy: "Chiến thuật",
 };
 
-export default async function LearnPage({ params }: PageProps<"/[course]/learn">) {
+export default function LearnPage(props: PageProps<"/[course]/learn">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <LearnPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function LearnPageContent({ params }: PageProps<"/[course]/learn">) {
   const { course } = await params;
   if (!isCourseSlug(course)) notFound();
   const [info, available] = await Promise.all([getCourse(course), getAvailableLessons(course)]);

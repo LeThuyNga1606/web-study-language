@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isCourseSlug } from "@/lib/courses";
@@ -9,7 +11,15 @@ import { PageHeader } from "@/components/ui";
 export const metadata: Metadata = { title: "Từ vựng" };
 
 /** F18 — Sổ từ vựng của khóa. */
-export default async function VocabPage({ params }: PageProps<"/[course]/vocab">) {
+export default function VocabPage(props: PageProps<"/[course]/vocab">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <VocabPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function VocabPageContent({ params }: PageProps<"/[course]/vocab">) {
   const { course } = await params;
   if (!isCourseSlug(course)) notFound();
   const [info, bank, available] = await Promise.all([getCourse(course), getCourseBank(course), getAvailableLessons(course)]);

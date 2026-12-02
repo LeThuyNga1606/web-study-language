@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
@@ -17,7 +19,15 @@ const ICON: Record<string, ReactNode> = {
 };
 
 /** F13 — Luyện thi theo từng phần của đề. */
-export default async function PracticePage({ params }: PageProps<"/[course]/practice">) {
+export default function PracticePage(props: PageProps<"/[course]/practice">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <PracticePageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function PracticePageContent({ params }: PageProps<"/[course]/practice">) {
   const { course } = await params;
   if (!isCourseSlug(course)) notFound();
   const parts = await getPracticeParts(course);

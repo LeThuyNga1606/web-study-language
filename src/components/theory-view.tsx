@@ -113,7 +113,7 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
             {t.forms.map((f, i) => (
               <li key={i} className="rounded-xl border-l-4 border-accent bg-accent-soft/50 px-4 py-2.5">
                 {f.label && <span className="block text-xs font-semibold text-muted">{f.label}</span>}
-                <span lang={lang} className={`font-semibold ${lang === "zh" ? "zh" : ""}`}>
+                <span lang={lang} className="grammar-pattern mt-1 block font-medium">
                   <RichText text={f.pattern} />
                 </span>
               </li>

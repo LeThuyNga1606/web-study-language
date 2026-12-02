@@ -46,12 +46,12 @@ function useIsActive(course: string) {
 export function CourseSidebar({ course, courseName }: { course: string; courseName: string }) {
   const isActive = useIsActive(course);
   return (
-    <aside className="sticky top-0 hidden h-dvh w-60 shrink-0 flex-col border-r border-border bg-card px-3 py-4 md:flex print:hidden">
-      <Link href="/" className="mb-1 flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-muted hover:bg-accent-soft">
+    <aside className="course-sidebar sticky top-0 hidden h-dvh w-64 shrink-0 flex-col border-r border-border bg-card px-4 py-6 md:flex print:hidden">
+      <Link href="/" className="mb-1 flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm text-muted hover:bg-accent-soft">
         <House size={16} /> Đổi khóa học
       </Link>
       <div className="mb-4 px-3 text-lg font-semibold text-accent">{courseName}</div>
-      <nav className="flex flex-col gap-1">
+      <nav aria-label="Điều hướng khóa học" className="flex flex-col gap-1">
         {NAV_ITEMS.map((item) => {
           const Icon = ICONS[item.key];
           const active = isActive(item.segment);
@@ -60,8 +60,8 @@ export function CourseSidebar({ course, courseName }: { course: string; courseNa
               key={item.key}
               href={navHref(course, item.segment)}
               aria-current={active ? "page" : undefined}
-              className={`flex items-center gap-3 rounded-lg px-3 py-2 text-sm ${
-                active ? "bg-accent text-accent-foreground font-medium" : "hover:bg-accent-soft"
+              className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm ${
+                active ? "bg-accent-soft text-accent font-semibold shadow-[inset_3px_0_0_var(--accent)]" : "hover:bg-accent-soft"
               }`}
             >
               <Icon size={18} /> {item.label}
@@ -69,6 +69,7 @@ export function CourseSidebar({ course, courseName }: { course: string; courseNa
           );
         })}
       </nav>
+      <div className="mt-auto border-t border-border px-3 pt-5 text-xs text-muted">Học &amp; Luyện thi<br /><span className="mt-1 block">Mỗi ngày, một chút tiến bộ.</span></div>
     </aside>
   );
 }
@@ -88,7 +89,7 @@ export function CourseBottomNav({ course }: { course: string }) {
             key={item.key}
             href={navHref(course, item.segment)}
             aria-current={active ? "page" : undefined}
-            className={`flex flex-col items-center gap-0.5 py-2 text-[11px] ${active ? "text-accent font-medium" : "text-muted"}`}
+            className={`flex flex-col items-center gap-0.5 py-2 text-xs ${active ? "text-accent font-medium" : "text-muted"}`}
           >
             <Icon size={20} /> {item.label}
           </Link>
@@ -96,7 +97,7 @@ export function CourseBottomNav({ course }: { course: string }) {
       })}
       <Link
         href={`/${course}/menu`}
-        className={`flex flex-col items-center gap-0.5 py-2 text-[11px] ${moreActive ? "text-accent font-medium" : "text-muted"}`}
+        className={`flex flex-col items-center gap-0.5 py-2 text-xs ${moreActive ? "text-accent font-medium" : "text-muted"}`}
       >
         <Menu size={20} /> Thêm
       </Link>

@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isCourseSlug } from "@/lib/courses";
@@ -9,7 +11,15 @@ import { PageHeader } from "@/components/ui";
 export const metadata: Metadata = { title: "Ôn tập" };
 
 /** F11 — Ôn tập ngắt quãng (FSRS). */
-export default async function ReviewPage({ params }: PageProps<"/[course]/review">) {
+export default function ReviewPage(props: PageProps<"/[course]/review">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <ReviewPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function ReviewPageContent({ params }: PageProps<"/[course]/review">) {
   const { course } = await params;
   if (!isCourseSlug(course)) notFound();
   const bank = await getCourseBank(course);

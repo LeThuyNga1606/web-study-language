@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { COURSES, isCourseSlug } from "@/lib/courses";
@@ -7,7 +9,15 @@ import { PageHeader } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Cài đặt" };
 
-export default async function SettingsPage({ params }: PageProps<"/[course]/settings">) {
+export default function SettingsPage(props: PageProps<"/[course]/settings">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <SettingsPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function SettingsPageContent({ params }: PageProps<"/[course]/settings">) {
   const { course } = await params;
   if (!isCourseSlug(course)) notFound();
   const [info, pack] = await Promise.all([getCourse(course), getOfflinePack(course)]);

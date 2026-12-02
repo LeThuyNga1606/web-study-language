@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { COURSES, isCourseSlug } from "@/lib/courses";
@@ -5,15 +7,18 @@ import { getLesson } from "@/lib/content";
 import { ApplyTaskCard } from "@/components/apply-task";
 import { CompleteStepButton } from "@/components/lesson-progress";
 
-export async function generateMetadata({ params }: PageProps<"/[course]/learn/[lesson]/apply">): Promise<Metadata> {
-  const { course, lesson } = await params;
-  if (!isCourseSlug(course)) return {};
-  const b = await getLesson(course, lesson);
-  return { title: b ? `${b.ref.title} — Áp dụng` : "Áp dụng" };
-}
+export const metadata: Metadata = { title: "Áp dụng" };
 
 /** Bước 3: Áp dụng thực tế (F09). */
-export default async function ApplyPage({ params }: PageProps<"/[course]/learn/[lesson]/apply">) {
+export default function ApplyPage(props: PageProps<"/[course]/learn/[lesson]/apply">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <ApplyPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function ApplyPageContent({ params }: PageProps<"/[course]/learn/[lesson]/apply">) {
   const { course, lesson: lessonId } = await params;
   if (!isCourseSlug(course)) notFound();
   const bundle = await getLesson(course, lessonId);

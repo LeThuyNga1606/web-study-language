@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import CourseLoading from "@/components/course-loading";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -12,7 +14,15 @@ import { Badge, PageHeader } from "@/components/ui";
 export const metadata: Metadata = { title: "Luyện nói" };
 
 /** F14 — Luyện nói: luyện theo đề thi (giám khảo AI) + shadowing. */
-export default async function SpeakingPage({ params }: PageProps<"/[course]/speaking">) {
+export default function SpeakingPage(props: PageProps<"/[course]/speaking">) {
+  return (
+    <Suspense fallback={<CourseLoading />}>
+      <SpeakingPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function SpeakingPageContent({ params }: PageProps<"/[course]/speaking">) {
   const { course } = await params;
   if (!isCourseSlug(course)) notFound();
   const [info, bank, parts, available] = await Promise.all([getCourse(course), getCourseBank(course), getPracticeParts(course), getAvailableLessons(course)]);
