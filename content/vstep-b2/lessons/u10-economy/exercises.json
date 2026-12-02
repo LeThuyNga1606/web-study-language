@@ -1,0 +1,445 @@
+[
+  {
+    "id": "u10-q01",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "prompt": "When ___ rises, the same amount of money buys fewer goods than before.",
+    "options": ["inflation", "refund", "warranty", "supplier"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_refund_ = khoản tiền hoàn lại khi trả hàng.",
+      "2": "_warranty_ = bảo hành.",
+      "3": "_supplier_ = nhà cung cấp."
+    },
+    "explanation": "Giá cả tăng nên cùng một số tiền mua được ít hàng hơn = **inflation** (lạm phát).",
+    "theoryTags": ["EN-VO-U10"]
+  },
+  {
+    "id": "u10-q02",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "The laptop stopped working after two days, so the shop agreed to give me a full ___.",
+    "options": ["refund", "invoice", "import", "budget"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_invoice_ = hóa đơn (giấy đòi thanh toán), không phải khoản tiền được trả lại.",
+      "2": "_import_ = hàng nhập khẩu.",
+      "3": "_budget_ = ngân sách."
+    },
+    "explanation": "Cụm **give / get a full refund** = hoàn lại toàn bộ tiền khi hàng bị lỗi.",
+    "theoryTags": ["EN-VO-U10"]
+  },
+  {
+    "id": "u10-q03",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "bank": ["shortage", "profit", "warranty", "tax", "debt"],
+    "prompt": "The phone comes with a two-year ___, so the company will repair it free of charge if it breaks.",
+    "answer": 2,
+    "explanation": "Sản phẩm được sửa miễn phí trong thời hạn = **warranty** (bảo hành). _shortage_ (thiếu hụt), _profit_ (lợi nhuận), _tax_ (thuế), _debt_ (nợ) không hợp nghĩa.",
+    "theoryTags": ["EN-VO-U10"]
+  },
+  {
+    "id": "u10-q04",
+    "type": "multi_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "Which expressions are natural English? Choose ALL correct answers.",
+    "options": ["stick to a budget", "make a profit", "do a profit", "win a refund", "claim compensation"],
+    "answers": [0, 1, 4],
+    "explanation": "Collocation đúng: **stick to a budget** (bám sát ngân sách), **make a profit** (có lãi), **claim compensation** (yêu cầu bồi thường). _do a profit_ và _win a refund_ là lỗi dịch từ tiếng Việt; phải nói _make a profit_ và _get / claim a refund_.",
+    "theoryTags": ["EN-VO-U10"]
+  },
+  {
+    "id": "u10-q05",
+    "type": "true_false",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "statement": "A recession is a period when the economy grows rapidly and unemployment falls.",
+    "answer": false,
+    "explanation": "Sai: **recession** là giai đoạn kinh tế **suy giảm** (thường kéo dài vài quý), thất nghiệp thường tăng. Giai đoạn kinh tế tăng trưởng mạnh gọi là _boom_.",
+    "theoryTags": ["EN-VO-U10"]
+  },
+  {
+    "id": "u10-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "Rarely ___ a shop owner admit that his prices are too high.",
+    "options": ["does", "do", "is", "has"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Chủ ngữ _a shop owner_ số ít nên không dùng _do_.",
+      "2": "_is_ không đi với động từ nguyên mẫu _admit_.",
+      "3": "_has_ phải đi với V3 (_admitted_), nhưng câu dùng _admit_ nguyên mẫu."
+    },
+    "explanation": "Trạng từ hạn chế **Rarely** đứng đầu câu → đảo trợ động từ: hiện tại đơn, chủ ngữ số ít → **does + S + V nguyên mẫu**: _Rarely does a shop owner admit…_",
+    "theoryTags": ["EN-GR-INVERSION-NEG-U10"]
+  },
+  {
+    "id": "u10-q07",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Hardly ___ the shop opened when customers rushed in to buy the discounted goods.",
+    "options": ["had", "did", "has", "would"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_did_ không đi với V3 (_opened_) trong cấu trúc hardly … when.",
+      "2": "_has_ là hiện tại hoàn thành; câu kể chuyện quá khứ (_rushed in_) cần quá khứ hoàn thành.",
+      "3": "_would_ phải đi với động từ nguyên mẫu, không đi với _opened_."
+    },
+    "explanation": "**Hardly + had + S + V3 + when + S + V (quá khứ đơn)**: _Hardly had the shop opened when customers rushed in._",
+    "theoryTags": ["EN-GR-INVERSION-NEG-U10"]
+  },
+  {
+    "id": "u10-q08",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "No sooner had the company announced the discount ___ its website crashed.",
+    "options": ["than", "when", "that", "then"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_when_ đi với _hardly/scarcely_, không đi với _no sooner_.",
+      "2": "_that_ không dùng trong cấu trúc này.",
+      "3": "_then_ là trạng từ “sau đó”, không phải liên từ so sánh."
+    },
+    "explanation": "**No sooner … than** (vừa mới … thì). Đây là cặp cố định, khác với hardly … when.",
+    "theoryTags": ["EN-GR-INVERSION-NEG-U10"]
+  },
+  {
+    "id": "u10-q09",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Not only ___ the price of petrol rise, but it also pushed up the cost of transport.",
+    "options": ["did", "has", "was", "had"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_has_ cần V3 (_risen_), nhưng câu dùng nguyên mẫu _rise_.",
+      "2": "_was_ không đi với nguyên mẫu _rise_.",
+      "3": "_had_ cần V3 (_risen_), nhưng câu dùng nguyên mẫu _rise_."
+    },
+    "explanation": "Vế sau (_pushed up_) ở quá khứ đơn nên vế đầu mượn **did** + động từ nguyên mẫu: _Not only did the price of petrol rise, but…_",
+    "theoryTags": ["EN-GR-INVERSION-FOCUS-U10"]
+  },
+  {
+    "id": "u10-q10",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Only when the government cut the tax ___ to recover.",
+    "options": ["did the market begin", "the market began", "began the market", "the market did begin"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Chưa đảo ngữ ở mệnh đề chính.",
+      "2": "Đảo sai: không đặt động từ chính _began_ lên trước chủ ngữ.",
+      "3": "_did_ đứng sau chủ ngữ là nhấn mạnh thường, không phải đảo ngữ."
+    },
+    "explanation": "Mệnh đề **Only when …** giữ nguyên; **mệnh đề chính đảo**: _did the market begin_ (did + S + V nguyên mẫu).",
+    "theoryTags": ["EN-GR-INVERSION-FOCUS-U10"]
+  },
+  {
+    "id": "u10-q11",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Not until the manager apologised ___ (the customer / accept) the offer.",
+    "accepted": ["did the customer accept"],
+    "explanation": "**Not until + mệnh đề, + did + S + V nguyên mẫu**: _Not until the manager apologised did the customer accept the offer._ Mệnh đề _until_ giữ trật tự thường.",
+    "theoryTags": ["EN-GR-INVERSION-FOCUS-U10"]
+  },
+  {
+    "id": "u10-q12",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Under no circumstances ___ (customers / pay) the full price before checking the invoice.",
+    "accepted": ["should customers pay", "must customers pay", "can customers pay", "will customers pay"],
+    "explanation": "**Under no circumstances + modal + S + V**: _Under no circumstances should customers pay…_ Modal (should/must/can) đảo lên trước chủ ngữ, động từ chính ở nguyên mẫu.",
+    "theoryTags": ["EN-GR-INVERSION-NEG-U10"]
+  },
+  {
+    "id": "u10-q13",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "___ you have any complaints about the product, please contact our customer service team.",
+    "options": ["Should", "Were", "Had", "Did"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_Were_ đi với giả định loại 2 (_Were you to…_), mà sau đó là _have_ nguyên mẫu nên không hợp.",
+      "2": "_Had_ cần V3 (loại 3), không hợp với lời đề nghị ở hiện tại.",
+      "3": "_Did you have_ là câu hỏi quá khứ, không phải mệnh đề điều kiện."
+    },
+    "explanation": "Lời đề nghị lịch sự, khả năng xảy ra thấp → **Should + S + V** (= If you should have any complaints…).",
+    "theoryTags": ["EN-GR-INVERSION-COND-U10"]
+  },
+  {
+    "id": "u10-q14",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "___ the central bank to cut interest rates, more people would be able to afford a home.",
+    "options": ["Were", "Had", "Is", "Does"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_Had_ cần V3 (_Had the bank cut_), nhưng sau chủ ngữ là _to cut_.",
+      "2": "_Is_ không dùng để đảo ngữ điều kiện loại 2.",
+      "3": "_Does the bank to cut_ không đúng ngữ pháp."
+    },
+    "explanation": "Vế chính là _would be able_ (loại 2) → **Were + S + to V** thay cho _If the central bank were to cut…_",
+    "theoryTags": ["EN-GR-INVERSION-COND-U10"]
+  },
+  {
+    "id": "u10-q15",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "Which sentence is grammatically correct?",
+    "options": [
+      "Had the supplier not delivered on time, we would have lost the contract.",
+      "Hadn't the supplier delivered on time, we would have lost the contract.",
+      "Not had the supplier delivered on time, we would have lost the contract.",
+      "If had the supplier not delivered on time, we would have lost the contract."
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Đảo ngữ điều kiện không dùng dạng rút gọn _hadn't_ đứng đầu câu; phải là _Had + S + not_.",
+      "2": "_Not had_ đặt sai vị trí not; not phải đứng sau chủ ngữ.",
+      "3": "Đã đảo ngữ (bỏ if) thì không dùng thêm _if_."
+    },
+    "explanation": "Công thức loại 3 đảo ngữ phủ định: **Had + S + not + V3, S + would have + V3**.",
+    "theoryTags": ["EN-GR-INVERSION-COND-U10"]
+  },
+  {
+    "id": "u10-q16",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "So ___ was the demand for the new phone that shops ran out of stock within hours.",
+    "options": ["great", "greatly", "a great", "the great"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_greatly_ là trạng từ; sau _so_ ở đây cần tính từ đi với động từ be.",
+      "2": "_a great_ không đi sau so trong cấu trúc đảo ngữ này.",
+      "3": "_the great_ không phù hợp với cấu trúc so + adj + be."
+    },
+    "explanation": "**So + tính từ + be + S + that**: _So great was the demand that…_ (hoặc _Such was the demand that…_).",
+    "theoryTags": ["EN-GR-INVERSION-SO-U10"]
+  },
+  {
+    "id": "u10-q17",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Our rent hasn't gone down, and neither ___ our bills.",
+    "options": ["have", "has", "did", "do"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Chủ ngữ _our bills_ số nhiều nên không dùng _has_.",
+      "2": "_hasn't gone_ là hiện tại hoàn thành, nên trợ động từ phải là have/has, không phải did.",
+      "3": "_do_ là hiện tại đơn, không khớp thì hiện tại hoàn thành."
+    },
+    "explanation": "Câu trước ở thì hiện tại hoàn thành phủ định → **neither + have + S** (bills số nhiều): _neither have our bills_.",
+    "theoryTags": ["EN-GR-INVERSION-SO-U10"]
+  },
+  {
+    "id": "u10-q18",
+    "type": "word_bank_fill",
+    "skill": "grammar",
+    "difficulty": 3,
+    "bank": ["Had", "Should", "Were", "Did", "Having"],
+    "prompt": "___ I known that the delivery would take a month, I would have ordered from another shop.",
+    "answer": 0,
+    "explanation": "Vế chính _would have ordered_ là loại 3 → đảo ngữ **Had + S + V3**: _Had I known…_ (= If I had known…). _Should/Were_ không đi với _known_ ở dạng V3.",
+    "theoryTags": ["EN-GR-INVERSION-COND-U10"]
+  },
+  {
+    "id": "u10-q19",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": ["Not", "only", "did", "the", "supplier", "raise", "prices,", "but", "it", "also", "reduced", "quality."],
+    "accepted": [["Not", "only", "did", "the", "supplier", "raise", "prices,", "but", "it", "also", "reduced", "quality."]],
+    "explanation": "**Not only + did + S + V nguyên mẫu, but + S + also + V**. Vế đầu đảo (did the supplier raise), vế sau giữ trật tự thường (it also reduced).",
+    "theoryTags": ["EN-GR-INVERSION-FOCUS-U10"]
+  },
+  {
+    "id": "u10-q20",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 4,
+    "tokens": ["Only", "after", "the", "refund", "had", "been", "paid", "did", "the", "customer", "calm", "down."],
+    "accepted": [["Only", "after", "the", "refund", "had", "been", "paid", "did", "the", "customer", "calm", "down."]],
+    "explanation": "**Only after + mệnh đề (trật tự thường), + did + S + V nguyên mẫu**: mệnh đề chính đảo, mệnh đề _after_ không đảo.",
+    "theoryTags": ["EN-GR-INVERSION-FOCUS-U10"]
+  },
+  {
+    "id": "u10-q21",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "Which sentences are grammatically correct? Choose ALL correct answers.",
+    "options": [
+      "Seldom do consumers read the full terms and conditions.",
+      "Never I have been so disappointed with a service.",
+      "Only when the price dropped did she buy it.",
+      "Hardly had he paid when the card was declined.",
+      "No sooner the shop opened than the queue formed."
+    ],
+    "answers": [0, 2, 3],
+    "explanation": "Đúng: câu 1 (Seldom + do + S), câu 3 (Only when … did she buy), câu 4 (Hardly had he paid when …). Sai: câu 2 thiếu đảo (_Never have I been_), câu 5 thiếu đảo và thiếu had (_No sooner had the shop opened than…_).",
+    "theoryTags": ["EN-GR-INVERSION-NEG-U10", "EN-GR-INVERSION-FOCUS-U10"]
+  },
+  {
+    "id": "u10-q22",
+    "type": "passage_sentence_fill",
+    "skill": "grammar",
+    "difficulty": 4,
+    "examPart": "vstep.writing.T2",
+    "passage": "Online shopping has changed how people spend money. [1] did consumers have so many choices at their fingertips. [2] are prices usually lower, but delivery is also faster. [3] the customer be dissatisfied, most websites will offer a full refund. [4] had the first parcel arrived than I ordered a second one.",
+    "options": ["Never before", "Not only", "Should", "No sooner", "Only when", "Little", "Hardly", "Unless"],
+    "answers": [0, 1, 2, 3],
+    "explanation": "[1] _Never before did consumers have_ = chưa bao giờ trước đây (đảo với did). [2] _Not only are prices … lower, but_ (đảo be). [3] _Should the customer be dissatisfied_ = nếu khách hàng không hài lòng (đảo điều kiện; sau Should là _be_ nguyên mẫu). [4] _No sooner had … than_ (không phải hardly vì sau chỗ trống là than).",
+    "theoryTags": ["EN-GR-INVERSION-NEG-U10", "EN-GR-INVERSION-FOCUS-U10", "EN-GR-INVERSION-COND-U10"]
+  },
+  {
+    "id": "u10-q23",
+    "type": "single_choice",
+    "skill": "writing",
+    "difficulty": 2,
+    "examPart": "vstep.writing.T1",
+    "prompt": "Which opening sentence is most suitable for a formal letter requesting a refund?",
+    "options": [
+      "I am writing to request a refund for a faulty blender I purchased from your store on 3 March.",
+      "Hi, I want my money back now because your blender is rubbish.",
+      "Give me a refund for the blender.",
+      "I'm gonna tell you about my blender; it broke."
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Quá thân mật và thô lỗ (Hi, rubbish) so với thư trang trọng.",
+      "2": "Câu mệnh lệnh, thiếu lịch sự và thiếu chi tiết.",
+      "3": "Dùng khẩu ngữ (gonna) và không nêu rõ mục đích thư."
+    },
+    "explanation": "Thư trang trọng mở đầu bằng **I am writing to + V**, nêu mục đích, sản phẩm và ngày mua; không dùng khẩu ngữ hay lời lẽ gay gắt.",
+    "theoryTags": ["EN-WR-T1-REQUEST-U10"]
+  },
+  {
+    "id": "u10-q24",
+    "type": "true_false",
+    "skill": "writing",
+    "difficulty": 2,
+    "examPart": "vstep.writing.T1",
+    "statement": "If a formal letter begins “Dear Sir or Madam”, it should end with “Yours sincerely”.",
+    "answer": false,
+    "explanation": "Sai: mở đầu **Dear Sir or Madam** (không biết tên) → kết **Yours faithfully**. **Yours sincerely** dùng khi biết tên người nhận (Dear Mr Hall).",
+    "theoryTags": ["EN-WR-T1-REQUEST-U10"]
+  },
+  {
+    "id": "u10-q25",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "vstep.reading",
+    "title": "Buy now, pay later: convenience or trap?",
+    "passage": "Over the past five years, “buy now, pay later” (BNPL) services have spread rapidly through online shops. The idea is simple: a customer chooses a product, pays a small part of the price immediately and settles the rest in several instalments, usually without interest. For many young shoppers, this feels like a cheap and flexible way to spread costs.\n\nRetailers love it too. A survey of 200 fashion websites in the imaginary country of Valdora found that sales rose by an average of 20 per cent after they introduced BNPL, and shoppers spent more per order than before. Seldom do customers stop to ask whether they can really afford what they are buying.\n\nThat is exactly what worries consumer groups. Because each payment is small, people often lose track of how many instalments they have. Hardly had one purchase been paid off when they signed up for another, and missed payments can bring heavy late fees. One charity reported that a quarter of its young clients had fallen into debt in this way.\n\nRegulators are now responding. From next year, companies must check a customer's income before approving a plan, and they must show the total cost clearly. Supporters say the rules will protect shoppers; critics fear they will make credit harder to obtain for people who use it responsibly.",
+    "questions": [
+      {
+        "id": "u10-q25-1",
+        "prompt": "What is the main idea of the passage?",
+        "options": [
+          "BNPL is popular and profitable for retailers, but concerns about debt are leading to new rules.",
+          "BNPL is always cheaper than using a credit card.",
+          "Regulators have banned BNPL services in Valdora.",
+          "Young shoppers have stopped using online shops."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài không so sánh với thẻ tín dụng và không nói BNPL luôn rẻ hơn.",
+          "2": "Bài chỉ nói cơ quan quản lý đặt ra quy định mới, không cấm.",
+          "3": "Bài nói BNPL lan rộng ở các cửa hàng trực tuyến, không nói người trẻ bỏ mua sắm online."
+        },
+        "explanation": "Bài mô tả BNPL (đoạn 1), lợi ích cho nhà bán lẻ (đoạn 2), nỗi lo nợ nần (đoạn 3) và quy định mới (đoạn 4) → phương án 0 bao quát cả bài.",
+        "theoryTags": ["EN-SK-READ-WRITER-U10"]
+      },
+      {
+        "id": "u10-q25-2",
+        "prompt": "According to the survey, what happened to fashion websites after they introduced BNPL?",
+        "options": [
+          "Their sales went up by about 20 per cent on average.",
+          "Their sales went down by 20 per cent.",
+          "They lost a fifth of their customers.",
+          "They started charging interest to every customer."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài nói doanh số **tăng** (rose), không giảm.",
+          "2": "Bài không nói họ mất khách; doanh số tăng.",
+          "3": "Bài nói BNPL thường không tính lãi (usually without interest)."
+        },
+        "explanation": "Đoạn 2: _sales rose by an average of 20 per cent_ → **tăng** trung bình 20%.",
+        "theoryTags": ["EN-SK-READ-WRITER-U10"]
+      },
+      {
+        "id": "u10-q25-3",
+        "prompt": "What does “That” in “That is exactly what worries consumer groups” refer to?",
+        "options": [
+          "customers seldom asking whether they can really afford their purchases",
+          "the 20 per cent rise in the retailers' sales",
+          "the fact that BNPL usually has no interest",
+          "the introduction of new regulations"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Mức tăng doanh số là lợi cho nhà bán lẻ, không phải điều khiến các nhóm bảo vệ người tiêu dùng lo.",
+          "2": "Không tính lãi được nêu ở đoạn 1 như ưu điểm, không phải nỗi lo.",
+          "3": "Quy định mới nằm ở đoạn sau, và là phản ứng chứ không phải điều gây lo."
+        },
+        "explanation": "Từ tham chiếu quay về ý **ngay trước đó**: _Seldom do customers stop to ask whether they can really afford what they are buying_.",
+        "theoryTags": ["EN-SK-READ-WRITER-U10"]
+      },
+      {
+        "id": "u10-q25-4",
+        "prompt": "Which of the following can be inferred from the passage?",
+        "options": [
+          "Some shoppers may spend more than they can comfortably afford because each payment seems small.",
+          "All BNPL customers end up in debt.",
+          "Retailers will stop offering BNPL next year.",
+          "Consumer groups think credit should be abolished."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Quá tuyệt đối (all); bài chỉ nói một số khách hàng của một tổ chức từ thiện.",
+          "2": "Bài không nói nhà bán lẻ sẽ ngừng; chỉ nói quy định mới sẽ áp dụng.",
+          "3": "Bài không nói họ muốn bãi bỏ tín dụng."
+        },
+        "explanation": "Đoạn 3: vì mỗi khoản nhỏ nên người ta không theo dõi được số đợt trả → ngụ ý một số người chi nhiều hơn khả năng. Các phương án khác tuyệt đối hoặc không được nhắc.",
+        "theoryTags": ["EN-SK-READ-WRITER-U10"]
+      },
+      {
+        "id": "u10-q25-5",
+        "prompt": "What do critics of the new rules fear?",
+        "options": [
+          "Responsible borrowers may find it harder to obtain credit.",
+          "Shoppers will be charged higher late fees.",
+          "Retailers will lose 20 per cent of their sales.",
+          "Customers will not understand the total cost."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Phí trả chậm là vấn đề hiện tại do BNPL, không phải nỗi lo của người phản đối quy định.",
+          "2": "Con số 20% là mức tăng doanh số trước đó, không liên quan tới nỗi lo này.",
+          "3": "Quy định buộc công ty **hiển thị rõ** tổng chi phí, nên không phải nỗi lo."
+        },
+        "explanation": "Câu cuối: _critics fear they will make credit harder to obtain for people who use it responsibly_.",
+        "theoryTags": ["EN-SK-READ-WRITER-U10"]
+      }
+    ]
+  }
+]

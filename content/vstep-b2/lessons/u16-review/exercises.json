@@ -1,0 +1,826 @@
+[
+  {
+    "id": "u16-q01",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 1,
+    "prompt": "I can't talk now — I ___ dinner. Please call me back in an hour.",
+    "options": [
+      "cook",
+      "am cooking",
+      "have cooked",
+      "will cook"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Hiện tại đơn chỉ thói quen/sự thật, không diễn tả việc đang xảy ra ngay lúc nói.",
+      "2": "Hiện tại hoàn thành nói về kết quả/kinh nghiệm; ở đây việc nấu ăn đang diễn ra.",
+      "3": "will cook là quyết định hoặc dự đoán tương lai, không phải việc đang làm."
+    },
+    "explanation": "_I can't talk now_ cho thấy việc nấu ăn **đang diễn ra** tại thời điểm nói → hiện tại tiếp diễn **am cooking**.",
+    "theoryTags": [
+      "EN-GR-PRES-SIMPLE-CONT",
+      "EN-GR-REVIEW-TENSES-U16"
+    ]
+  },
+  {
+    "id": "u16-q02",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "prompt": "The company decided to ___ a new branch in Da Nang next year.",
+    "options": [
+      "set up",
+      "set off",
+      "set down",
+      "set in"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_set off_ = khởi hành / làm nổ; không đi với _a new branch_.",
+      "2": "_set down_ = đặt xuống, ghi lại; không hợp nghĩa.",
+      "3": "_set in_ = (điều xấu) bắt đầu và kéo dài (winter has set in); không có tân ngữ."
+    },
+    "explanation": "**set up** = thành lập, mở (công ty, chi nhánh): _set up a new branch_.",
+    "theoryTags": [
+      "EN-GR-REVIEW-PATTERNS-U16",
+      "EN-VO-U16"
+    ]
+  },
+  {
+    "id": "u16-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "The new bridge ___ by the end of next year.",
+    "options": [
+      "will complete",
+      "will be completed",
+      "will have completed",
+      "is completing"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Cầu không tự hoàn thành — cần bị động.",
+      "2": "Dạng chủ động của tương lai hoàn thành; chủ ngữ (the bridge) là vật bị tác động.",
+      "3": "Chủ động tiếp diễn không hợp nghĩa."
+    },
+    "explanation": "Chủ ngữ là vật **được** hoàn thành, không phải vật tự làm → bị động tương lai **will be + V3**.",
+    "theoryTags": [
+      "EN-GR-PASSIVE-TENSES",
+      "EN-GR-REVIEW-PASSIVE-REPORT-U16"
+    ]
+  },
+  {
+    "id": "u16-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "She said, “I have finished the report.” → She said that she ___ the report.",
+    "options": [
+      "has finished",
+      "had finished",
+      "would finish",
+      "was finishing"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Câu tường thuật ở quá khứ (_said_) phải lùi thì.",
+      "2": "would finish = sẽ hoàn thành — đổi nghĩa.",
+      "3": "was finishing = đang hoàn thành — đổi nghĩa."
+    },
+    "explanation": "Tường thuật lùi thì: hiện tại hoàn thành (**have finished**) → quá khứ hoàn thành (**had finished**).",
+    "theoryTags": [
+      "EN-GR-REVIEW-PASSIVE-REPORT-U16"
+    ]
+  },
+  {
+    "id": "u16-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "I'm looking forward to ___ you at the conference next week.",
+    "options": [
+      "see",
+      "seeing",
+      "saw",
+      "be seeing"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "to trong _look forward to_ là giới từ nên theo sau không dùng V nguyên mẫu.",
+      "2": "Quá khứ đơn không đứng sau giới từ.",
+      "3": "Dạng bị động/tiếp diễn sai cấu trúc."
+    },
+    "explanation": "**look forward to + V-ing** vì _to_ là giới từ.",
+    "theoryTags": [
+      "EN-GR-REVIEW-PATTERNS-U16"
+    ]
+  },
+  {
+    "id": "u16-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "The woman ___ daughter won the national prize is my neighbour.",
+    "options": [
+      "who",
+      "whose",
+      "whom",
+      "which"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "who thay chủ ngữ/tân ngữ chỉ người, nhưng ở đây có danh từ _daughter_ đi sau (sở hữu).",
+      "2": "whom thay tân ngữ chỉ người.",
+      "3": "which dùng cho vật."
+    },
+    "explanation": "Quan hệ sở hữu → **whose + danh từ**: _whose daughter_ (con gái của người phụ nữ).",
+    "theoryTags": [
+      "EN-GR-REL-DEFINING",
+      "EN-GR-REVIEW-REL-NOUN-U16"
+    ]
+  },
+  {
+    "id": "u16-q07",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "“Unless you hurry, you will miss the bus” has the same meaning as “If you don't hurry, you will miss the bus”.",
+    "answer": true,
+    "explanation": "Đúng: **unless = if … not**. Mệnh đề sau unless ở dạng khẳng định (_Unless you hurry_).",
+    "theoryTags": [
+      "EN-GR-COND-UNLESS",
+      "EN-GR-REVIEW-COND-WISH-U16"
+    ]
+  },
+  {
+    "id": "u16-q08",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "In “I look forward to meeting you”, the word “to” is part of an infinitive, so the verb after it must be the base form.",
+    "answer": false,
+    "explanation": "Sai: _to_ trong **look forward to** là **giới từ**, nên theo sau là V-ing (_meeting_), không phải V nguyên mẫu.",
+    "theoryTags": [
+      "EN-GR-REVIEW-PATTERNS-U16"
+    ]
+  },
+  {
+    "id": "u16-q09",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "bank": [
+      "shortage",
+      "impact",
+      "drawback",
+      "trend",
+      "access"
+    ],
+    "prompt": "Rising sea levels will have a serious ___ on coastal communities.",
+    "answer": 1,
+    "explanation": "**have an impact on** = có tác động tới. _shortage_ (thiếu hụt), _drawback_ (mặt hạn chế), _trend_ (xu hướng), _access_ (đi với to) không hợp.",
+    "theoryTags": [
+      "EN-VO-U16"
+    ]
+  },
+  {
+    "id": "u16-q10",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "If I ___ more time last night, I would have finished the essay.",
+    "options": [
+      "had",
+      "had had",
+      "would have",
+      "have had"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "had (quá khứ đơn) dùng cho loại 2 (hiện tại), còn đây là loại 3.",
+      "2": "would không dùng trong mệnh đề if.",
+      "3": "Hiện tại hoàn thành sai cấu trúc điều kiện."
+    },
+    "explanation": "Điều kiện loại 3 (đã không xảy ra ở quá khứ): **If + had V3** → _If I **had had** more time_ (had + had = quá khứ hoàn thành của _have_).",
+    "theoryTags": [
+      "EN-GR-COND-2-3",
+      "EN-GR-REVIEW-COND-WISH-U16"
+    ]
+  },
+  {
+    "id": "u16-q11",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "I wish I ___ speak French fluently; it would help in my job.",
+    "options": [
+      "can",
+      "could",
+      "would",
+      "will"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "wish phải lùi thì: can → could.",
+      "2": "would dùng khi mong người/vật khác thay đổi, không dùng với năng lực bản thân.",
+      "3": "will không dùng sau wish."
+    },
+    "explanation": "**wish + quá khứ đơn** (could) diễn tả điều không có thật ở hiện tại.",
+    "theoryTags": [
+      "EN-GR-REVIEW-COND-WISH-U16"
+    ]
+  },
+  {
+    "id": "u16-q12",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Not only ___ the exam, but she also won a scholarship.",
+    "options": [
+      "she passed",
+      "did she pass",
+      "she did pass",
+      "passed she"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Not only đứng đầu câu phải đảo ngữ.",
+      "2": "Sai trật tự: trợ động từ phải đứng trước chủ ngữ.",
+      "3": "Sau Not only phải có trợ động từ (did), không đảo động từ thường."
+    },
+    "explanation": "**Not only + trợ động từ + S + V**: _Not only did she pass the exam_.",
+    "theoryTags": [
+      "EN-GR-REVIEW-REL-NOUN-U16"
+    ]
+  },
+  {
+    "id": "u16-q13",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "The lights are off and nobody answers the door. They ___ gone out.",
+    "options": [
+      "must have",
+      "should have",
+      "can't have",
+      "needn't have"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "should have = đáng lẽ nên (chê trách), không phải suy đoán.",
+      "2": "can't have = chắc chắn không (ngược nghĩa với bằng chứng).",
+      "3": "needn't have = đã làm điều không cần thiết."
+    },
+    "explanation": "Suy đoán chắc chắn về quá khứ dựa trên bằng chứng → **must have + V3**.",
+    "theoryTags": [
+      "EN-GR-MODAL-DEDUCT-PAST",
+      "EN-GR-REVIEW-TENSES-U16"
+    ]
+  },
+  {
+    "id": "u16-q14",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "We ___ our website redesigned by a professional agency last month.",
+    "options": [
+      "had",
+      "made",
+      "got to",
+      "let"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "make + O + V (không có V3 ở dạng này).",
+      "2": "got to = có cơ hội làm; không phải cấu trúc nhờ làm.",
+      "3": "let + O + V nguyên mẫu, không có V3."
+    },
+    "explanation": "**have + O + V3** = thuê/nhờ người khác làm: _had our website redesigned_.",
+    "theoryTags": [
+      "EN-GR-CAUSATIVE",
+      "EN-GR-REVIEW-PASSIVE-REPORT-U16"
+    ]
+  },
+  {
+    "id": "u16-q15",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Which sentences are grammatically correct? Choose ALL correct answers.",
+    "options": [
+      "If I were you, I would accept the offer.",
+      "If it will rain tomorrow, we will cancel the trip.",
+      "I wish I had studied harder at school.",
+      "Not until the results came out did he realise his mistake.",
+      "The government has made a lot of progresses recently."
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Đúng: câu 1 (điều kiện loại 2 với were), câu 3 (wish + had V3, tiếc nuối quá khứ), câu 4 (đảo ngữ Not until + did). Sai: câu 2 (không dùng will trong mệnh đề if: _If it rains_), câu 5 (progress không đếm được, không thêm s).",
+    "theoryTags": [
+      "EN-GR-REVIEW-COND-WISH-U16",
+      "EN-GR-REVIEW-ERRORS-U16"
+    ]
+  },
+  {
+    "id": "u16-q16",
+    "type": "multi_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "Which expressions are natural English? Choose ALL correct answers.",
+    "options": [
+      "make progress",
+      "do a mistake",
+      "raise awareness",
+      "have an impact on",
+      "do a decision"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Collocation đúng: **make progress**, **raise awareness**, **have an impact on**. Sai: _do a mistake_ (phải là make a mistake) và _do a decision_ (phải là make a decision).",
+    "theoryTags": [
+      "EN-GR-REVIEW-PATTERNS-U16",
+      "EN-VO-U16"
+    ]
+  },
+  {
+    "id": "u16-q17",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "The word “that” can introduce a non-defining relative clause: “My brother, that lives in Hue, is a doctor.”",
+    "answer": false,
+    "explanation": "Sai: mệnh đề không xác định (có dấu phẩy) dùng **who/which**, không dùng **that** → _My brother, who lives in Hue, is a doctor._",
+    "theoryTags": [
+      "EN-GR-REL-NONDEFINING",
+      "EN-GR-REVIEW-REL-NOUN-U16"
+    ]
+  },
+  {
+    "id": "u16-q18",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "By next June, I ___ (work) for this company for ten years.",
+    "accepted": [
+      "will have been working",
+      "will have worked"
+    ],
+    "explanation": "Mốc tương lai **By next June** + khoảng thời gian _for ten years_ → tương lai hoàn thành (tiếp diễn): _will have been working_ hoặc _will have worked_.",
+    "theoryTags": [
+      "EN-GR-REVIEW-TENSES-U16",
+      "EN-GR-FUTURE-FORMS"
+    ]
+  },
+  {
+    "id": "u16-q19",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "bank": [
+      "reliable",
+      "widespread",
+      "crucial",
+      "affordable",
+      "sustainable"
+    ],
+    "prompt": "The use of smartphones among teenagers is now so ___ that few schools can ignore it.",
+    "answer": 1,
+    "explanation": "**widespread** = phổ biến, lan rộng — hợp với _so … that few schools can ignore it_. _reliable_ (đáng tin), _affordable_ (giá phải chăng), _sustainable_ (bền vững) không hợp nghĩa; _crucial_ không đi với cấu trúc này.",
+    "theoryTags": [
+      "EN-VO-U16"
+    ]
+  },
+  {
+    "id": "u16-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "bank": [
+      "rely on",
+      "look into",
+      "come up with",
+      "cut down on",
+      "deal with"
+    ],
+    "prompt": "Scientists are trying to ___ a cheaper way to store solar energy.",
+    "answer": 2,
+    "explanation": "**come up with** = nghĩ ra (ý tưởng, giải pháp). _rely on_ (dựa vào), _look into_ (xem xét), _cut down on_ (cắt giảm), _deal with_ (xử lý) không đi với _a cheaper way_ ở nghĩa này.",
+    "theoryTags": [
+      "EN-VO-U16",
+      "EN-GR-REVIEW-PATTERNS-U16"
+    ]
+  },
+  {
+    "id": "u16-q21",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "The",
+      "new",
+      "policy",
+      "is",
+      "expected",
+      "to",
+      "reduce",
+      "traffic",
+      "congestion."
+    ],
+    "accepted": [
+      [
+        "The",
+        "new",
+        "policy",
+        "is",
+        "expected",
+        "to",
+        "reduce",
+        "traffic",
+        "congestion."
+      ]
+    ],
+    "explanation": "Cấu trúc bị động tường thuật **S + is expected to V** + tân ngữ.",
+    "theoryTags": [
+      "EN-GR-REVIEW-PASSIVE-REPORT-U16",
+      "EN-GR-PASSIVE-REPORTING"
+    ]
+  },
+  {
+    "id": "u16-q22",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "“It is believed that the festival is over 500 years old.” → The festival ___ to be over 500 years old.",
+    "options": [
+      "believes",
+      "is believed",
+      "was believed",
+      "has believed"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "festival không thể tự tin tưởng — cần bị động.",
+      "2": "was believed lệch thì so với câu gốc (is believed).",
+      "3": "Không đúng cấu trúc bị động tường thuật."
+    },
+    "explanation": "**S + is believed to V** là dạng bị động tường thuật tương đương _It is believed that S V_.",
+    "theoryTags": [
+      "EN-GR-PASSIVE-REPORTING",
+      "EN-GR-REVIEW-PASSIVE-REPORT-U16"
+    ]
+  },
+  {
+    "id": "u16-q23",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "If I had taken that job offer, I ___ in Singapore now.",
+    "options": [
+      "would live",
+      "would have lived",
+      "will live",
+      "had lived"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "would have lived chỉ kết quả ở quá khứ, nhưng _now_ yêu cầu hiện tại.",
+      "2": "will không đi với mệnh đề if quá khứ hoàn thành.",
+      "3": "had lived là quá khứ hoàn thành — không thể làm vế chính."
+    },
+    "explanation": "Hỗn hợp (quá khứ → hiện tại): **If + had V3, would + V** (_now_).",
+    "theoryTags": [
+      "EN-GR-COND-MIXED",
+      "EN-GR-REVIEW-COND-WISH-U16"
+    ]
+  },
+  {
+    "id": "u16-q24",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "___ the heavy rain, the match went ahead as planned.",
+    "options": [
+      "Although",
+      "Despite",
+      "However",
+      "Because"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Although + mệnh đề (S + V), còn _the heavy rain_ là cụm danh từ.",
+      "2": "However là trạng từ nối, không đứng trước một cụm danh từ đơn như vậy.",
+      "3": "Because sai nghĩa và sai cấu trúc (phải là because of)."
+    },
+    "explanation": "**Despite + cụm danh từ** diễn tả sự đối lập; _Although_ phải theo sau bởi mệnh đề đầy đủ.",
+    "theoryTags": [
+      "EN-GR-REVIEW-LINKERS-ARTICLES-U16"
+    ]
+  },
+  {
+    "id": "u16-q25",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "The number of international students ___ risen sharply since 2015.",
+    "options": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "The number of + N số nhiều vẫn dùng động từ số ít vì chủ ngữ chính là _the number_.",
+      "2": "are/were không phù hợp với risen (hiện tại hoàn thành).",
+      "3": "were không phù hợp với risen."
+    },
+    "explanation": "**The number of … + động từ số ít** (khác với _A number of … + động từ số nhiều_): _has risen_.",
+    "theoryTags": [
+      "EN-GR-REVIEW-ERRORS-U16",
+      "EN-GR-PRES-PERF"
+    ]
+  },
+  {
+    "id": "u16-q26",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "The film, ___ (direct) by a young Vietnamese filmmaker, won several international awards.",
+    "accepted": [
+      "directed"
+    ],
+    "explanation": "Mệnh đề quan hệ không xác định rút gọn dạng bị động: _The film, which was directed by…_ → _directed by…_ (V3).",
+    "theoryTags": [
+      "EN-GR-REL-REDUCED",
+      "EN-GR-REVIEW-REL-NOUN-U16"
+    ]
+  },
+  {
+    "id": "u16-q27",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "If only I ___ (know) about the traffic jam, I would have left earlier.",
+    "accepted": [
+      "had known"
+    ],
+    "explanation": "Tiếc nuối quá khứ → **If only + had V3**: _If only I had known…_ (khớp với vế chính _would have left_).",
+    "theoryTags": [
+      "EN-GR-REVIEW-COND-WISH-U16",
+      "EN-GR-COND-2-3"
+    ]
+  },
+  {
+    "id": "u16-q28",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "The teacher insisted that every student ___ (hand) in the assignment on time.",
+    "accepted": [
+      "hand",
+      "should hand"
+    ],
+    "explanation": "Sau **insist / suggest / demand + that** dùng dạng giả định: động từ nguyên mẫu (_hand_) hoặc _should hand_, không chia theo ngôi.",
+    "theoryTags": [
+      "EN-GR-REVIEW-COND-WISH-U16"
+    ]
+  },
+  {
+    "id": "u16-q29",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 4,
+    "tokens": [
+      "Had",
+      "I",
+      "known",
+      "the",
+      "price,",
+      "I",
+      "would",
+      "have",
+      "bought",
+      "a",
+      "cheaper",
+      "one."
+    ],
+    "accepted": [
+      [
+        "Had",
+        "I",
+        "known",
+        "the",
+        "price,",
+        "I",
+        "would",
+        "have",
+        "bought",
+        "a",
+        "cheaper",
+        "one."
+      ]
+    ],
+    "explanation": "Đảo ngữ điều kiện loại 3: **Had + S + V3, S + would have V3** (= If I had known the price, …).",
+    "theoryTags": [
+      "EN-GR-REVIEW-COND-WISH-U16",
+      "EN-GR-COND-2-3"
+    ]
+  },
+  {
+    "id": "u16-q30",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "vstep.reading",
+    "title": "The four-day week",
+    "passage": "Last year, a mid-sized software company in Leeds introduced a four-day working week without reducing salaries. The idea was suggested by the managing director, Anna Brooks, who had read that long hours do not necessarily lead to higher productivity. Staff were asked to keep their output at the same level, finishing their tasks in 32 hours instead of 40.\n\nThe results surprised even the optimists. Sick leave fell by a quarter, and the number of employees who resigned dropped to almost zero. Perhaps more importantly, the company's profits stayed roughly the same. Employees said they wasted less time in unnecessary meetings and checked social media less often, because they knew their long weekend was at stake.\n\nHowever, the scheme is not suitable for every business. Hospitals, restaurants and shops need people to be present during opening hours, so shorter weeks would mean hiring extra staff, which many owners cannot afford. Some employees at the software company also admitted that they felt more stressed on working days, as they were under pressure to complete the same workload in less time.\n\nExperts caution against drawing hasty conclusions. “One successful case does not prove that the model works everywhere,” says economist Dr Paul Weston. Still, he believes that more firms will experiment with it if the trend continues, since companies that offer flexible conditions find it easier to attract talented workers.",
+    "questions": [
+      {
+        "id": "u16-q30-1",
+        "prompt": "What is the main idea of the passage?",
+        "options": [
+          "A four-day week worked well in one company, but may not suit every business.",
+          "Employees prefer long weekends to high salaries.",
+          "Software companies are more productive than hospitals.",
+          "Working long hours always leads to higher profits."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài không so sánh sở thích giữa ngày nghỉ và lương; lương không bị giảm.",
+          "2": "Bài không so sánh năng suất giữa các ngành.",
+          "3": "Ngược lại: bài nói giờ làm dài không nhất thiết làm tăng năng suất."
+        },
+        "explanation": "Đoạn 1–2 nêu kết quả tốt ở công ty phần mềm, đoạn 3–4 nêu hạn chế và lời thận trọng của chuyên gia → ý chính là mô hình hiệu quả ở một nơi nhưng chưa chắc phù hợp mọi doanh nghiệp.",
+        "theoryTags": [
+          "EN-SK-READ-MAIN-IDEA"
+        ]
+      },
+      {
+        "id": "u16-q30-2",
+        "prompt": "What happened to the company's profits after the change?",
+        "options": [
+          "They rose sharply.",
+          "They stayed roughly the same.",
+          "They fell slightly.",
+          "The passage does not mention them."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bài chỉ nói profits stayed roughly the same, không nói tăng mạnh.",
+          "2": "Không có thông tin lợi nhuận giảm.",
+          "3": "Có nhắc đến ở đoạn 2."
+        },
+        "explanation": "Đoạn 2: _the company's profits stayed roughly the same_ → giữ nguyên gần như không đổi.",
+        "theoryTags": [
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "u16-q30-3",
+        "prompt": "What can be inferred about the employees' behaviour under the new scheme?",
+        "options": [
+          "They worked more efficiently because they valued the extra day off.",
+          "They took more sick leave than before.",
+          "They disliked the idea from the start.",
+          "They ignored deadlines to protect their weekends."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài nói sick leave giảm một phần tư.",
+          "2": "Bài không nói họ ghét ý tưởng; kết quả tích cực.",
+          "3": "Ngược lại: họ hoàn thành khối lượng công việc trong ít giờ hơn."
+        },
+        "explanation": "Họ lãng phí ít thời gian hơn vì _their long weekend was at stake_ → làm việc hiệu quả hơn để giữ ngày nghỉ.",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U05"
+        ]
+      },
+      {
+        "id": "u16-q30-4",
+        "prompt": "In paragraph 3, the word “which” refers to …",
+        "options": [
+          "shorter weeks",
+          "hiring extra staff",
+          "opening hours",
+          "shops"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Cái mà nhiều chủ doanh nghiệp không đủ khả năng chi trả là việc thuê thêm nhân viên, không phải bản thân tuần làm ngắn hơn.",
+          "2": "opening hours không phải thứ phải tốn kém.",
+          "3": "shops chỉ là một loại hình doanh nghiệp."
+        },
+        "explanation": "_…would mean hiring extra staff, which many owners cannot afford_ → which thay cho việc **hiring extra staff**.",
+        "theoryTags": [
+          "EN-GR-REL-NONDEFINING"
+        ]
+      },
+      {
+        "id": "u16-q30-5",
+        "prompt": "Dr Weston's attitude towards the four-day week is best described as …",
+        "options": [
+          "cautiously optimistic",
+          "strongly opposed",
+          "completely certain",
+          "indifferent"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Ông không phản đối mà còn tin nhiều công ty sẽ thử.",
+          "2": "Ông nói một trường hợp thành công chưa chứng minh gì → không chắc chắn hoàn toàn.",
+          "3": "Ông có quan điểm rõ ràng, không thờ ơ."
+        },
+        "explanation": "Ông cảnh báo không kết luận vội nhưng vẫn tin nhiều công ty sẽ thử nếu xu hướng tiếp tục → **thận trọng nhưng lạc quan**.",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U05"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "u16-q31",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 5,
+    "prompt": "Which sentence is grammatically correct?",
+    "options": [
+      "Despite of the cost, many people buy electric cars.",
+      "The informations on this website are very useful.",
+      "She suggested going to the museum after lunch.",
+      "I look forward to meet you next week."
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Despite không đi với of (chỉ In spite of).",
+      "1": "information không đếm được và không có dạng số nhiều.",
+      "3": "look forward to + V-ing, không phải V nguyên mẫu."
+    },
+    "explanation": "**suggest + V-ing** đúng; ba câu còn lại mắc các lỗi quen thuộc: _despite of_, _informations_, _look forward to meet_.",
+    "theoryTags": [
+      "EN-GR-REVIEW-ERRORS-U16",
+      "EN-GR-REVIEW-PATTERNS-U16"
+    ]
+  },
+  {
+    "id": "u16-q32",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 5,
+    "prompt": "Hardly ___ the building when the alarm went off.",
+    "options": [
+      "had we entered",
+      "we had entered",
+      "did we enter",
+      "we entered"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Hardly đứng đầu câu phải đảo ngữ.",
+      "2": "Hardly … when đi với quá khứ hoàn thành (had), không dùng did.",
+      "3": "Thiếu đảo ngữ sau Hardly."
+    },
+    "explanation": "**Hardly + had + S + V3 … when …** = vừa mới … thì: _Hardly had we entered … when …_",
+    "theoryTags": [
+      "EN-GR-REVIEW-REL-NOUN-U16"
+    ]
+  },
+  {
+    "id": "u16-q33",
+    "type": "passage_sentence_fill",
+    "skill": "writing",
+    "difficulty": 5,
+    "passage": "Dear Mr Hayes,\n\nI am writing to complain about the service I [1] during my stay at your hotel last weekend. The room, [2] was supposed to have a sea view, overlooked the car park. [3] I told the receptionist about it, nothing was done. I would be grateful if you [4] me a partial refund.\n\nYours sincerely,\nLinh Tran",
+    "options": [
+      "received",
+      "have received",
+      "which",
+      "that",
+      "Although",
+      "Despite",
+      "could offer",
+      "will offer"
+    ],
+    "answers": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "explanation": "[1] _received_: quá khứ đơn vì có mốc _last weekend_ (không dùng have received). [2] _which_: mệnh đề không xác định có dấu phẩy, không dùng that. [3] _Although_ + mệnh đề (_I told the receptionist_); _Despite_ không đi với mệnh đề. [4] _could offer_: câu đề nghị lịch sự I would be grateful if you could…; _will_ sai vì không dùng will trong mệnh đề if.",
+    "theoryTags": [
+      "EN-WR-T1-FORMAL-REQUEST",
+      "EN-GR-REVIEW-LINKERS-ARTICLES-U16",
+      "EN-GR-REVIEW-REL-NOUN-U16",
+      "EN-GR-REVIEW-COND-WISH-U16"
+    ]
+  }
+]

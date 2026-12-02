@@ -1,0 +1,484 @@
+{
+  "id": "s1-listening",
+  "objectives": [
+    "Dùng thời gian đọc trước để dự đoán loại thông tin cần nghe (giờ, nơi chốn, lý do, thái độ).",
+    "Ghi chú nhanh bằng từ khóa, ký hiệu và nhãn cho con số.",
+    "Nhận ra các bẫy thường gặp: từ lặp, đính chính, phủ định một phần, đổi mức độ.",
+    "Áp dụng kỹ năng riêng cho Part 1, 2, 3 và xử lý bình tĩnh khi lỡ câu.",
+    "Nghe đúng số, giờ, ngày và các hiện tượng nối âm / dạng yếu (can vs can’t)."
+  ],
+  "warmUp": "Hãy nhớ lại lần gần nhất bạn nghe một thông báo (ở sân bay, nhà ga hoặc trường học) bằng tiếng Việt: bạn chỉ chú ý đến thông tin nào? Giờ hãy tưởng tượng thông báo đó bằng tiếng Anh chỉ phát một lần: bạn sẽ chuẩn bị gì trước khi nghe? Hãy nói bằng tiếng Anh 2 câu bắt đầu bằng “Before listening, I would …”.",
+  "vocab": [
+    {
+      "id": "s1-v01",
+      "word": "announcement",
+      "pos": "n",
+      "ipa": "/əˈnaʊnsmənt/",
+      "meaning": "thông báo",
+      "example": "There was an announcement about a platform change.",
+      "exampleTranslation": "Có một thông báo về việc đổi sân ga.",
+      "collocations": [
+        "make an announcement",
+        "a public announcement"
+      ]
+    },
+    {
+      "id": "s1-v02",
+      "word": "postpone",
+      "pos": "v",
+      "ipa": "/pəʊsˈpəʊn/",
+      "meaning": "hoãn lại",
+      "example": "The match was postponed because of the rain.",
+      "exampleTranslation": "Trận đấu bị hoãn vì trời mưa.",
+      "collocations": [
+        "postpone a meeting",
+        "postponed until next week"
+      ]
+    },
+    {
+      "id": "s1-v03",
+      "word": "reschedule",
+      "pos": "v",
+      "ipa": "/ˌriːˈʃedjuːl/",
+      "meaning": "sắp xếp lại lịch",
+      "example": "We had to reschedule the interview for Friday.",
+      "exampleTranslation": "Chúng tôi phải dời lịch phỏng vấn sang thứ Sáu.",
+      "collocations": [
+        "reschedule an appointment",
+        "reschedule for later"
+      ]
+    },
+    {
+      "id": "s1-v04",
+      "word": "cancel",
+      "pos": "v",
+      "ipa": "/ˈkænsl/",
+      "meaning": "hủy",
+      "example": "The airline cancelled all morning flights.",
+      "exampleTranslation": "Hãng bay hủy toàn bộ chuyến buổi sáng.",
+      "collocations": [
+        "cancel a flight",
+        "cancel a reservation"
+      ]
+    },
+    {
+      "id": "s1-v05",
+      "word": "refund",
+      "pos": "n",
+      "ipa": "/ˈriːfʌnd/",
+      "meaning": "tiền hoàn lại",
+      "example": "You can get a full refund if you cancel in time.",
+      "exampleTranslation": "Bạn có thể được hoàn tiền đầy đủ nếu hủy kịp thời.",
+      "collocations": [
+        "a full refund",
+        "claim a refund"
+      ]
+    },
+    {
+      "id": "s1-v06",
+      "word": "deadline",
+      "pos": "n",
+      "ipa": "/ˈdedlaɪn/",
+      "meaning": "hạn chót",
+      "example": "The deadline for applications is Friday.",
+      "exampleTranslation": "Hạn chót nộp đơn là thứ Sáu.",
+      "collocations": [
+        "meet a deadline",
+        "miss the deadline"
+      ]
+    },
+    {
+      "id": "s1-v07",
+      "word": "venue",
+      "pos": "n",
+      "ipa": "/ˈvenjuː/",
+      "meaning": "địa điểm tổ chức",
+      "example": "The venue for the concert has been changed.",
+      "exampleTranslation": "Địa điểm tổ chức buổi hòa nhạc đã được đổi.",
+      "collocations": [
+        "an ideal venue",
+        "book a venue"
+      ]
+    },
+    {
+      "id": "s1-v08",
+      "word": "in advance",
+      "pos": "phr",
+      "ipa": "/ɪn ədˈvɑːns/",
+      "meaning": "trước, sớm",
+      "example": "Please book your tickets in advance.",
+      "exampleTranslation": "Vui lòng đặt vé trước.",
+      "collocations": [
+        "book in advance",
+        "pay in advance"
+      ]
+    },
+    {
+      "id": "s1-v09",
+      "word": "register",
+      "pos": "v",
+      "ipa": "/ˈredʒɪstə/",
+      "meaning": "đăng ký",
+      "example": "Students must register before the first class.",
+      "exampleTranslation": "Sinh viên phải đăng ký trước buổi học đầu tiên.",
+      "collocations": [
+        "register for a course",
+        "register online"
+      ]
+    },
+    {
+      "id": "s1-v10",
+      "word": "attend",
+      "pos": "v",
+      "ipa": "/əˈtend/",
+      "meaning": "tham dự",
+      "example": "About two hundred people attended the lecture.",
+      "exampleTranslation": "Khoảng hai trăm người đã tham dự buổi giảng.",
+      "collocations": [
+        "attend a meeting",
+        "attend classes"
+      ]
+    },
+    {
+      "id": "s1-v11",
+      "word": "inconvenience",
+      "pos": "n",
+      "ipa": "/ˌɪnkənˈviːniəns/",
+      "meaning": "sự bất tiện",
+      "example": "We apologise for any inconvenience.",
+      "exampleTranslation": "Chúng tôi xin lỗi vì mọi sự bất tiện.",
+      "collocations": [
+        "cause inconvenience",
+        "minor inconvenience"
+      ]
+    },
+    {
+      "id": "s1-v12",
+      "word": "in other words",
+      "pos": "phr",
+      "ipa": "/ɪn ˈʌðə wɜːdz/",
+      "meaning": "nói cách khác",
+      "example": "It is free; in other words, you pay nothing.",
+      "exampleTranslation": "Nó miễn phí; nói cách khác, bạn không phải trả gì.",
+      "collocations": [
+        "to put it another way"
+      ]
+    },
+    {
+      "id": "s1-v13",
+      "word": "on the other hand",
+      "pos": "phr",
+      "ipa": "/ɒn ði ˈʌðə hænd/",
+      "meaning": "mặt khác",
+      "example": "Cars are fast; on the other hand, they pollute.",
+      "exampleTranslation": "Ô tô nhanh; mặt khác, chúng gây ô nhiễm.",
+      "collocations": [
+        "on the one hand … on the other hand"
+      ]
+    },
+    {
+      "id": "s1-v14",
+      "word": "whereas",
+      "pos": "conj",
+      "ipa": "/weəˈræz/",
+      "meaning": "trong khi (đối lập)",
+      "example": "He likes cities, whereas she prefers the countryside.",
+      "exampleTranslation": "Anh ấy thích thành phố, trong khi cô ấy thích nông thôn.",
+      "collocations": [
+        "whereas others …"
+      ]
+    },
+    {
+      "id": "s1-v15",
+      "word": "apart from",
+      "pos": "phr",
+      "ipa": "/əˈpɑːt frɒm/",
+      "meaning": "ngoại trừ; ngoài … ra",
+      "example": "Apart from Monday, the office is open every day.",
+      "exampleTranslation": "Ngoại trừ thứ Hai, văn phòng mở cửa mỗi ngày.",
+      "collocations": [
+        "apart from that"
+      ]
+    },
+    {
+      "id": "s1-v16",
+      "word": "supposed to",
+      "pos": "phr",
+      "ipa": "/səˈpəʊzd tə/",
+      "meaning": "được cho là phải; dự kiến",
+      "example": "The bus is supposed to arrive at nine.",
+      "exampleTranslation": "Xe buýt dự kiến đến lúc chín giờ.",
+      "collocations": [
+        "be supposed to do sth"
+      ]
+    },
+    {
+      "id": "s1-v17",
+      "word": "in charge of",
+      "pos": "phr",
+      "ipa": "/ɪn tʃɑːdʒ əv/",
+      "meaning": "phụ trách",
+      "example": "She is in charge of the new project.",
+      "exampleTranslation": "Cô ấy phụ trách dự án mới.",
+      "collocations": [
+        "be in charge of the team"
+      ]
+    },
+    {
+      "id": "s1-v18",
+      "word": "take notes",
+      "pos": "phr",
+      "ipa": "/teɪk nəʊts/",
+      "meaning": "ghi chú",
+      "example": "Try to take notes while the lecturer speaks.",
+      "exampleTranslation": "Hãy cố ghi chú khi giảng viên nói.",
+      "collocations": [
+        "take notes on",
+        "make notes"
+      ]
+    },
+    {
+      "id": "s1-v19",
+      "word": "keep track of",
+      "pos": "phr",
+      "ipa": "/kiːp træk əv/",
+      "meaning": "theo dõi, nắm được",
+      "example": "It is hard to keep track of so many numbers.",
+      "exampleTranslation": "Khó mà theo dõi được nhiều con số như vậy.",
+      "collocations": [
+        "lose track of"
+      ]
+    },
+    {
+      "id": "s1-v20",
+      "word": "main point",
+      "pos": "n",
+      "ipa": "/meɪn pɔɪnt/",
+      "meaning": "ý chính",
+      "example": "What was the main point of the talk?",
+      "exampleTranslation": "Ý chính của bài nói là gì?",
+      "collocations": [
+        "miss the point",
+        "the main point is"
+      ]
+    },
+    {
+      "id": "s1-v21",
+      "word": "according to",
+      "pos": "phr",
+      "ipa": "/əˈkɔːdɪŋ tə/",
+      "meaning": "theo như",
+      "example": "According to the speaker, prices will rise.",
+      "exampleTranslation": "Theo người nói, giá sẽ tăng.",
+      "collocations": [
+        "according to the report"
+      ]
+    },
+    {
+      "id": "s1-v22",
+      "word": "convince",
+      "pos": "v",
+      "ipa": "/kənˈvɪns/",
+      "meaning": "thuyết phục",
+      "example": "She convinced me to change my plan.",
+      "exampleTranslation": "Cô ấy thuyết phục tôi đổi kế hoạch.",
+      "collocations": [
+        "convince someone to do",
+        "be convinced that"
+      ]
+    },
+    {
+      "id": "s1-v23",
+      "word": "suggest",
+      "pos": "v",
+      "ipa": "/səˈdʒest/",
+      "meaning": "đề nghị; gợi ý",
+      "example": "He suggested taking an earlier train.",
+      "exampleTranslation": "Anh ấy đề nghị đi chuyến tàu sớm hơn.",
+      "collocations": [
+        "suggest doing sth",
+        "suggest that"
+      ]
+    },
+    {
+      "id": "s1-v24",
+      "word": "prefer",
+      "pos": "v",
+      "ipa": "/prɪˈfɜː/",
+      "meaning": "thích hơn",
+      "example": "I prefer studying in the morning.",
+      "exampleTranslation": "Tôi thích học vào buổi sáng hơn.",
+      "collocations": [
+        "prefer A to B",
+        "would prefer to"
+      ]
+    },
+    {
+      "id": "s1-v25",
+      "word": "expect",
+      "pos": "v",
+      "ipa": "/ɪkˈspekt/",
+      "meaning": "kỳ vọng, dự kiến",
+      "example": "We expect delays during the storm.",
+      "exampleTranslation": "Chúng tôi dự đoán sẽ có chậm trễ trong cơn bão.",
+      "collocations": [
+        "expect to do",
+        "as expected"
+      ]
+    },
+    {
+      "id": "s1-v26",
+      "word": "available",
+      "pos": "adj",
+      "ipa": "/əˈveɪləbl/",
+      "meaning": "có sẵn; rảnh",
+      "example": "Tickets are available online.",
+      "exampleTranslation": "Vé có sẵn trên mạng.",
+      "collocations": [
+        "readily available",
+        "be available for"
+      ]
+    },
+    {
+      "id": "s1-v27",
+      "word": "compulsory",
+      "pos": "adj",
+      "ipa": "/kəmˈpʌlsəri/",
+      "meaning": "bắt buộc",
+      "example": "Attendance at the safety talk is compulsory.",
+      "exampleTranslation": "Việc tham dự buổi nói chuyện về an toàn là bắt buộc.",
+      "collocations": [
+        "compulsory subject",
+        "not compulsory"
+      ]
+    },
+    {
+      "id": "s1-v28",
+      "word": "to be honest",
+      "pos": "phr",
+      "ipa": "/tə bi ˈɒnɪst/",
+      "meaning": "thành thật mà nói",
+      "example": "To be honest, I’m not convinced.",
+      "exampleTranslation": "Thành thật mà nói, tôi chưa bị thuyết phục.",
+      "collocations": [
+        "to be frank"
+      ]
+    },
+    {
+      "id": "s1-v29",
+      "word": "as a result",
+      "pos": "phr",
+      "ipa": "/əz ə rɪˈzʌlt/",
+      "meaning": "do đó, kết quả là",
+      "example": "It rained; as a result, the match was cancelled.",
+      "exampleTranslation": "Trời mưa; do đó trận đấu bị hủy.",
+      "collocations": [
+        "as a result of"
+      ]
+    },
+    {
+      "id": "s1-v30",
+      "word": "in conclusion",
+      "pos": "phr",
+      "ipa": "/ɪn kənˈkluːʒn/",
+      "meaning": "tóm lại",
+      "example": "In conclusion, the plan has three main benefits.",
+      "exampleTranslation": "Tóm lại, kế hoạch có ba lợi ích chính.",
+      "collocations": [
+        "to sum up",
+        "in summary"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "s1-apply-1",
+      "title": "Ghi chú và tóm tắt từ transcript",
+      "mode": "writing",
+      "situation": "Bạn đang luyện nghe Part 3. Hãy dùng transcript dưới đây như một bài nói; trước hết ghi chú ngắn (không quá 25 từ), sau đó viết đoạn tóm tắt 60–80 từ.",
+      "prompt": "Transcript (đọc như bài nghe một lần):\n\n“Good morning, everyone. Today I’d like to talk about why many people forget new words. There are three main reasons. First, learners study too many words at once, so they cannot remember them. Second, they rarely review. Research shows that words reviewed after one day, one week and one month stay in memory much longer. Finally, many students learn words in isolation, without sentences. In my experience, if you write a short example for each word, you remember it twice as well. To sum up, study fewer words, review regularly and learn them in context.”\n\nTask: (1) Write your notes (at most 25 words). (2) Write a summary of 60–80 words using your own words (do not copy the transcript).",
+      "register": "formal",
+      "minWords": 60,
+      "mustUse": [
+        "Ít nhất 2 từ nối (first, in addition, as a result, to sum up…)",
+        "Ít nhất 1 cụm paraphrase (study too many words at once → try to learn too much at the same time)"
+      ],
+      "checklist": [
+        "Ghi chú ngắn, có nhãn cho từng lý do (1, 2, 3) và dùng ký hiệu",
+        "Nêu đủ 3 lý do: học quá nhiều từ, ít ôn tập, học từ riêng lẻ",
+        "Có lời khuyên cuối bài (fewer words, review, context)",
+        "Dùng paraphrase thay vì chép nguyên câu",
+        "Dùng từ nối rõ ràng",
+        "Số từ trong khoảng 60–80"
+      ],
+      "modelAnswer": "Notes: why forget words? 1) too many at once 2) rare review (1 day/1 wk/1 mth) 3) no context → ex. sentences = 2x\n\nSummary: The speaker explains three reasons why people forget new vocabulary. Firstly, learners try to learn too many words at the same time. Secondly, they do not review often enough; words checked after a day, a week and a month are remembered much longer. Finally, studying words without sentences makes them harder to recall, so writing a short example helps a great deal. In conclusion, learners should study fewer words, review regularly and learn them in context.",
+      "modelNotes": "Bài mẫu có ghi chú dạng ký hiệu (1, 2, 3, ex. = example) và đoạn tóm tắt khoảng 70 từ. Các ý chính được paraphrase (_study too many words at once_ → _learn too many words at the same time_) và nối bằng _Firstly, Secondly, Finally, In conclusion_.",
+      "theoryTags": [
+        "EN-ST-LISTEN-NOTES-S1",
+        "EN-ST-LISTEN-PARTS-S1"
+      ]
+    },
+    {
+      "id": "s1-apply-2",
+      "title": "Luyện nói: thuật lại nội dung đã nghe",
+      "mode": "speaking",
+      "situation": "Một người bạn không kịp nghe thông báo của trường và nhờ bạn kể lại. Hãy thuật lại bằng tiếng Anh trong 30–45 giây.",
+      "prompt": "Transcript (nghe một lần rồi thuật lại):\n\n“Attention, students. The English speaking club meeting that was planned for Wednesday at four o’clock has been moved to Thursday at the same time. Because the main hall is being repaired, the meeting will take place in room 204. Please bring your student card and a notebook. If you can’t attend, email Ms. Lan before Tuesday evening.”\n\nTask: Retell the announcement to your friend. Mention what changed, where it will be and what to bring.",
+      "register": "informal",
+      "mustUse": [
+        "Ít nhất 1 cụm báo thay đổi (has been moved to, instead of, not … but)",
+        "Cụm paraphrase: _supposed to be_, _was originally planned_"
+      ],
+      "checklist": [
+        "Nêu thông tin thay đổi: Wednesday → Thursday (cùng giờ 4 giờ)",
+        "Nêu địa điểm mới (room 204) và lý do (hall being repaired)",
+        "Nêu vật cần mang (student card, notebook)",
+        "Nêu việc cần làm nếu không đến được (email Ms. Lan trước tối thứ Ba)",
+        "Dùng paraphrase, nói liền mạch 30–45 giây"
+      ],
+      "modelAnswer": "Hey, there was an announcement about the English speaking club. The meeting was originally planned for Wednesday at four, but it has been moved to Thursday at the same time. Because the main hall is being repaired, it will be held in room 204. You need to bring your student card and a notebook. And if you can’t come, you should email Ms. Lan before Tuesday evening.",
+      "modelNotes": "Bài mẫu có đủ 4 thông tin theo thứ tự thay đổi → địa điểm → vật cần mang → việc cần làm; dùng _originally planned_, _has been moved to_ (paraphrase), nối bằng _because_, _and if_.",
+      "theoryTags": [
+        "EN-ST-LISTEN-TRAPS-S1",
+        "EN-ST-LISTEN-RECOVER-S1"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Đọc trước = bản đồ**: gạch từ hỏi, 1–2 từ khóa, đoán dạng đáp án từ 4 phương án.",
+      "**Ghi chú điện tín**: nhãn + giá trị, ký hiệu (→, ↑, X), con số luôn kèm nhãn; không chép câu.",
+      "**Bẫy**: từ lặp đúng trong bài thường sai; nghe **actually / instead / not … but / sorry, I mean**; chú ý phủ định, giới hạn (_only, except_) và mức độ (_must/should/can_).",
+      "**Theo Part**: L1 bắt một chi tiết; L2 ghi M/W và thái độ; L3 theo signpost và chọn ý tổng quát.",
+      "**Số & giờ**: phân biệt -TEEN (nhấn cuối) / -ty (nhấn đầu), quarter to / past, ngày thứ tự.",
+      "**Nối âm & âm yếu**: nghe cụm 3–5 từ; can (yếu) ≠ can’t (nhấn, dài); phụ âm cuối nối nguyên âm sau.",
+      "**Lỡ câu**: đoán – đánh dấu – chuyển câu sau; không bỏ trống."
+    ],
+    "phrases": [
+      {
+        "text": "Attention, please.",
+        "translation": "Xin chú ý. (mở đầu thông báo)"
+      },
+      {
+        "text": "Sorry, I mean ten thirty.",
+        "translation": "Xin lỗi, ý tôi là 10 giờ 30. (đính chính)"
+      },
+      {
+        "text": "There are three main reasons.",
+        "translation": "Có ba lý do chính. (dàn ý bài nói)"
+      },
+      {
+        "text": "To sum up, …",
+        "translation": "Tóm lại, … (kết bài)"
+      },
+      {
+        "text": "Apart from Monday, the office is open every day.",
+        "translation": "Ngoại trừ thứ Hai, văn phòng mở cửa mỗi ngày."
+      },
+      {
+        "text": "I’m not convinced that it will work.",
+        "translation": "Tôi chưa tin rằng nó sẽ hiệu quả. (thái độ)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,932 @@
+[
+  {
+    "id": "EN-ST-WRITE-CRITERIA-S3",
+    "lessonId": "s3-writing",
+    "kind": "strategy",
+    "group": "Chiến thuật Viết",
+    "title": "4 tiêu chí chấm bài Viết và cách ghi điểm từng tiêu chí",
+    "anchor": "bon-tieu-chi-cham-viet",
+    "summary": "Bài Viết VSTEP (60 phút) gồm **Task 1 thư** (~20 phút, ≥120 từ) và **Task 2 luận** (~40 phút, ≥250 từ, trọng số gấp đôi). Mỗi bài được chấm theo 4 tiêu chí **độc lập**: Task Fulfilment, Organisation, Vocabulary, Grammar.",
+    "source": "Cấu hình đề vstep.json; rubric chấm Viết của ứng dụng",
+    "intro": "Nhiều người học dồn hết sức vào ngữ pháp, nhưng giám khảo chấm **bốn thứ riêng biệt**. Một bài đúng ngữ pháp mà bỏ sót một ý của đề vẫn bị trừ nặng ở tiêu chí đầu tiên. Hiểu rõ từng tiêu chí giúp bạn biết **dồn thời gian vào đâu** để lên điểm nhanh nhất.",
+    "forms": [
+      {
+        "label": "Task Fulfilment",
+        "pattern": "Trả lời ĐỦ mọi ý của đề + đúng mục đích + đúng giọng văn + đủ số từ (+ luận: quan điểm rõ, có lý do và ví dụ)"
+      },
+      {
+        "label": "Organisation",
+        "pattern": "Bố cục & chia đoạn + câu chủ đề + từ nối đa dạng, đúng + tham chiếu (this, such, these…)"
+      },
+      {
+        "label": "Vocabulary",
+        "pattern": "Vốn từ rộng + dùng chính xác + collocation + diễn đạt lại đề + chính tả"
+      },
+      {
+        "label": "Grammar",
+        "pattern": "Câu đơn & câu phức đa dạng + tỷ lệ câu không lỗi cao + dấu câu"
+      }
+    ],
+    "usage": [
+      "**Task Fulfilment (làm đúng đề):** gạch chân từng gạch đầu dòng / từng phần của câu hỏi và đánh dấu khi đã viết xong. Trong hệ chấm AI của ứng dụng, **thiếu số từ tối thiểu** hoặc **thiếu một ý bắt buộc** đều khiến tiêu chí này bị giới hạn mức trần — đây là lỗi dễ tránh nhất.",
+      "**Organisation (tổ chức):** mỗi đoạn một chức năng, mở đoạn bằng câu chủ đề; dùng 6–10 từ nối **khác nhau** thay vì lặp _and, but, so_. Dùng từ nối máy móc ở mọi câu cũng không giúp tăng điểm.",
+      "**Vocabulary (từ vựng):** thay từ chung chung (_good, bad, very, thing_) bằng từ cụ thể (_beneficial, detrimental, considerably_). Chỉ dùng từ bạn **chắc chắn** cách dùng — từ \"cao cấp\" dùng sai bị trừ nặng hơn từ đơn giản dùng đúng.",
+      "**Grammar (ngữ pháp):** mục tiêu B2 là **câu phức chính xác** (mệnh đề quan hệ, điều kiện, _although_, bị động) chứ không phải câu thật dài. Một câu đơn đúng luôn tốt hơn một câu phức sai.",
+      "**Các tiêu chí chấm độc lập:** thư đúng định dạng, đủ ý không có nghĩa từ vựng/ngữ pháp cao. Mốc tham chiếu: khoảng 4.0–5.5 ≈ B1, 6.0–8.0 ≈ B2, 8.5–10 ≈ C1; điểm chung = trung bình 4 tiêu chí.",
+      "**Phân bổ công sức:** Task 2 có trọng số gấp đôi Task 1, nên dành khoảng 20 phút cho Task 1 và khoảng 40 phút cho Task 2. Không bỏ dở Task 2 để \"sửa đẹp\" Task 1."
+    ],
+    "examples": [
+      {
+        "text": "Task Fulfilment: the letter answers all three bullet points in the same order as the question.",
+        "translation": "Hoàn thành nhiệm vụ: thư trả lời cả ba gạch đầu dòng theo đúng thứ tự của đề.",
+        "note": "Đánh dấu từng gạch khi viết xong."
+      },
+      {
+        "text": "Organisation: Firstly, … In addition, … As a result, … In conclusion, …",
+        "translation": "Tổ chức: Trước hết… Thêm vào đó… Kết quả là… Tóm lại…",
+        "note": "Mỗi từ nối đứng đúng chức năng."
+      },
+      {
+        "text": "Vocabulary: Smoking is detrimental to public health, whereas regular exercise is beneficial.",
+        "translation": "Từ vựng: Hút thuốc gây hại cho sức khỏe cộng đồng, trong khi tập thể dục đều đặn thì có lợi.",
+        "note": "Cặp từ tương phản cụ thể thay cho good/bad."
+      },
+      {
+        "text": "Grammar: Although the course was expensive, it did not meet my expectations.",
+        "translation": "Ngữ pháp: Mặc dù khóa học đắt, nó không đáp ứng kỳ vọng của tôi.",
+        "note": "Một câu phức chính xác, dấu phẩy đúng chỗ."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Đúng định dạng ≠ điểm cao",
+        "text": "Có _Dear…_ và _Yours sincerely_ chỉ chứng tỏ bạn biết khuôn thư. Điểm từ vựng và ngữ pháp vẫn do chất lượng câu chữ quyết định."
+      },
+      {
+        "title": "Dài ≠ tốt",
+        "text": "Đủ số từ là điều kiện **cần**; viết thừa 100 từ mà lan man ý, nhiều lỗi vẫn bị trừ ở cả Organisation lẫn Grammar. Nhắm 130–160 từ cho Task 1 và 270–300 từ cho Task 2."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Viết rất đẹp nhưng bỏ sót 1 trong 3 gạch đầu dòng của đề.",
+        "right": "Trả lời đủ 3 gạch, mỗi gạch ít nhất 2 câu.",
+        "explain": "Thiếu ý là lỗi bị trừ nặng nhất ở Task Fulfilment, nặng hơn vài lỗi ngữ pháp nhỏ."
+      },
+      {
+        "wrong": "Dùng _very, good, bad, thing_ xuyên suốt bài.",
+        "right": "Dùng _highly effective, detrimental, issue, consequence_…",
+        "explain": "Từ vựng nghèo và lặp làm tiêu chí Vocabulary dừng ở mức B1."
+      }
+    ],
+    "examTip": "Trước khi viết, ghi 4 chữ cái **T–O–V–G** ở lề giấy nháp. Lúc soát bài, tự hỏi từng chữ một: đủ ý chưa? bố cục rõ chưa? từ có đủ cụ thể chưa? câu có đúng không?",
+    "scoringPhrases": [
+      "I am writing to … (nêu rõ mục đích)",
+      "The main reason is that …",
+      "Not only … but also …",
+      "This results in …"
+    ],
+    "quiz": [
+      {
+        "id": "s3-tq1-1",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "single_choice",
+        "examPart": "vstep.writing.W1",
+        "prompt": "Bài thư của bạn không có lỗi ngữ pháp nào nhưng chỉ trả lời 2 trong 3 gạch đầu dòng của đề. Tiêu chí nào bị ảnh hưởng nặng nhất?",
+        "options": [
+          "Task Fulfilment",
+          "Grammar",
+          "Vocabulary",
+          "Organisation"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Ngữ pháp của bạn không có lỗi nên tiêu chí này không bị trừ vì thiếu ý.",
+          "2": "Việc thiếu ý không liên quan trực tiếp đến độ phong phú của từ vựng.",
+          "3": "Bố cục có thể vẫn rõ ràng; vấn đề là nội dung chưa đủ."
+        },
+        "explanation": "Thiếu một ý bắt buộc làm giảm **Task Fulfilment** — tiêu chí đo mức độ trả lời đủ và đúng đề.",
+        "theoryTags": [
+          "EN-ST-WRITE-CRITERIA-S3"
+        ]
+      },
+      {
+        "id": "s3-tq1-2",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "true_false",
+        "examPart": "vstep.writing.W2",
+        "statement": "Task 2 (bài luận) có trọng số gấp đôi Task 1 (thư), nên nên dành khoảng 40 trong 60 phút cho Task 2.",
+        "answer": true,
+        "explanation": "Đúng: cấu hình đề ghi Task 1 ≈ 20 phút (trọng số 1) và Task 2 ≈ 40 phút (trọng số 2).",
+        "theoryTags": [
+          "EN-ST-WRITE-CRITERIA-S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-ST-WRITE-T1-OUTLINE-S3",
+    "lessonId": "s3-writing",
+    "kind": "strategy",
+    "group": "Chiến thuật Viết",
+    "title": "Task 1: dàn bài thư 4 phần và các ý bắt buộc",
+    "anchor": "task-1-dan-bai-thu",
+    "summary": "Thư Task 1 (~20 phút, ≥120 từ; nên 130–160) theo dàn **chào → mục đích → 1–2 đoạn thân (mỗi gạch đầu dòng một ý) → kết + chào cuối**. Điểm cao nhất nằm ở việc **trả lời đủ mọi gạch** và đúng giọng văn.",
+    "source": "Đề vstep.writing.W1; guides-writing.json",
+    "intro": "Đề Task 1 luôn nêu một tình huống và 2–4 gạch đầu dòng. Hãy xem gạch đầu dòng như **đề mục bắt buộc**: giám khảo sẽ tìm từng gạch trong bài của bạn. Bài thư ngắn (≈ 140 từ) nên gọn 3–4 đoạn, không lan man tả cảnh.",
+    "forms": [
+      {
+        "label": "Dàn bài 4 phần",
+        "pattern": "Greeting → Đoạn 1: mục đích (I am writing to…) → Đoạn 2–3: các ý theo gạch đầu dòng → Đoạn kết: mong hồi âm / đề nghị hành động → Sign-off + tên"
+      },
+      {
+        "label": "Thời gian 20 phút",
+        "pattern": "2 phút phân tích đề → 2 phút dàn ý → 13 phút viết → 3 phút soát"
+      },
+      {
+        "label": "Ý ngầm theo dạng thư",
+        "pattern": "Phàn nàn: vấn đề + ảnh hưởng + yêu cầu giải quyết | Xin thông tin: lý do hỏi + câu hỏi cụ thể | Từ chối: lý do + đề xuất thay thế | Xin lỗi: lý do + bù đắp"
+      }
+    ],
+    "usage": [
+      "**Phân tích đề (2 phút):** xác định _người nhận_ (quản lý, giảng viên, bạn thân) → quyết định register; đánh số từng gạch đầu dòng.",
+      "**Đoạn mở:** nêu mục đích ngay câu đầu tiên (_I am writing to complain about / enquire about / apply for…_). Không mở bằng lời chào hỏi dài dòng.",
+      "**Đoạn thân:** thứ tự theo gạch đầu dòng của đề. Mỗi ý 2–3 câu, **có chi tiết cụ thể** (ngày, số tiền, tên) thay vì chung chung.",
+      "**Đoạn kết:** một đến hai câu: nêu mong muốn hành động (_I would be grateful if…_) và hẹn phản hồi (_I look forward to hearing from you_).",
+      "**Độ dài:** dưới 120 từ bị giới hạn điểm Task Fulfilment; trên 180 từ thường làm bạn mất thời gian của Task 2.",
+      "Không chép nguyên câu của đề; **diễn đạt lại** (_complain_ → _express my dissatisfaction_)."
+    ],
+    "examples": [
+      {
+        "text": "I am writing to complain about the quality of the English course that I attended last month.",
+        "translation": "Tôi viết thư này để phàn nàn về chất lượng khóa tiếng Anh tôi đã học tháng trước.",
+        "note": "Câu mở: mục đích rõ ràng, trang trọng."
+      },
+      {
+        "text": "Firstly, the lessons were frequently cancelled without any notice, which caused me considerable inconvenience.",
+        "translation": "Thứ nhất, các buổi học thường bị hủy mà không báo trước, gây cho tôi nhiều bất tiện.",
+        "note": "Gạch 1 (vấn đề) + chi tiết + ảnh hưởng."
+      },
+      {
+        "text": "I would therefore be grateful if you could refund half of the course fee.",
+        "translation": "Vì vậy tôi rất mong bạn hoàn lại một nửa học phí.",
+        "note": "Gạch 3: yêu cầu giải quyết cụ thể."
+      },
+      {
+        "text": "I look forward to hearing from you as soon as possible.",
+        "translation": "Tôi mong sớm nhận được phản hồi của bạn.",
+        "note": "Câu kết chuẩn."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Mục đích vs lời chào",
+        "text": "_Hope you are well_ là lời chào thân mật, không thay được câu mục đích. Thư trang trọng đi thẳng vào _I am writing to…_."
+      },
+      {
+        "title": "Chi tiết cụ thể vs chung chung",
+        "text": "_The service was bad_ (chung chung) < _The waiter ignored us for 30 minutes_ (cụ thể). Chi tiết cụ thể vừa giúp đủ số từ vừa tăng điểm Task Fulfilment."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Dear Sir, I am very happy to write you. How are you today?",
+        "right": "Dear Sir or Madam, I am writing to enquire about…",
+        "explain": "Không dùng lời hỏi thăm trong thư trang trọng; nêu mục đích ngay."
+      },
+      {
+        "wrong": "Viết một khối văn không xuống dòng.",
+        "right": "Chia 3–4 đoạn, mỗi đoạn một chức năng.",
+        "explain": "Bố cục không chia đoạn bị trừ ở Organisation."
+      }
+    ],
+    "examTip": "Gạch đầu dòng của đề thường nằm theo thứ tự hợp lý — **viết theo đúng thứ tự đó**, giám khảo sẽ dễ tìm và chấm đủ ý.",
+    "scoringPhrases": [
+      "I am writing to complain about / enquire about / apply for…",
+      "I would be grateful if you could…",
+      "Could you please let me know…?",
+      "I look forward to hearing from you."
+    ],
+    "quiz": [
+      {
+        "id": "s3-tq2-1",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "single_choice",
+        "examPart": "vstep.writing.W1",
+        "prompt": "Câu nào là câu mở tốt nhất cho một email trang trọng xin thông tin về khóa học?",
+        "options": [
+          "I am writing to enquire about the evening courses advertised on your website.",
+          "Hi! I hope you are doing fine today.",
+          "I have a lot of questions about everything.",
+          "Please give me information now."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Lời chào thân mật, không nêu mục đích.",
+          "2": "Mơ hồ, không rõ hỏi về điều gì.",
+          "3": "Giọng ra lệnh, thiếu lịch sự, không trang trọng."
+        },
+        "explanation": "Câu 0 nêu mục đích cụ thể (**enquire about**) với giọng trang trọng.",
+        "theoryTags": [
+          "EN-ST-WRITE-T1-OUTLINE-S3"
+        ]
+      },
+      {
+        "id": "s3-tq2-2",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "true_false",
+        "examPart": "vstep.writing.W1",
+        "statement": "Nên viết các đoạn thân theo đúng thứ tự các gạch đầu dòng trong đề.",
+        "answer": true,
+        "explanation": "Đúng: thứ tự theo đề giúp giám khảo dễ thấy bạn đã trả lời đủ từng ý.",
+        "theoryTags": [
+          "EN-ST-WRITE-T1-OUTLINE-S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-ST-WRITE-T1-REGISTER-S3",
+    "lessonId": "s3-writing",
+    "kind": "skill",
+    "group": "Chiến thuật Viết",
+    "title": "Task 1: giọng văn trang trọng và thân mật, mở thư & kết thư",
+    "anchor": "task-1-register-mo-ket-thu",
+    "summary": "**Trang trọng** (gửi quản lý, công ty…): _Dear Sir or Madam / Mr Brown_, không viết tắt, từ vựng trang trọng, kết _Yours faithfully/sincerely_. **Thân mật** (gửi bạn): _Hi/Dear + tên_, được viết tắt, từ thân mật, kết _Best wishes / Take care_.",
+    "source": "Quy ước thư tín tiếng Anh; guides-writing.json",
+    "intro": "Sai giọng văn bị trừ ở cả **Task Fulfilment** và **Vocabulary**. Cách an toàn là chọn giọng ngay khi đọc đề, rồi giữ nhất quán từ chào đầu tới chào cuối.",
+    "forms": [
+      {
+        "label": "Mở thư trang trọng",
+        "pattern": "Dear Sir or Madam, (không biết tên) → kết Yours faithfully, | Dear Mr/Ms + họ, (biết tên) → kết Yours sincerely,"
+      },
+      {
+        "label": "Mở thư thân mật",
+        "pattern": "Hi / Dear + tên riêng, → kết Best wishes, / Take care, / Love, + tên"
+      },
+      {
+        "label": "Câu mở trang trọng",
+        "pattern": "I am writing to + V (mục đích) | I am writing with regard to + N"
+      },
+      {
+        "label": "Câu mở thân mật",
+        "pattern": "Thanks for your email. / It was great to hear from you. / I'm writing to tell you about…"
+      }
+    ],
+    "usage": [
+      "**Trang trọng:** không viết tắt (_I am, do not, cannot_), dùng cụm trang trọng (_I would appreciate it if…, I regret to inform you…_), tránh từ lóng, tránh dấu chấm than.",
+      "**Thân mật:** được viết tắt (_I'm, don't_), dùng cụm thân mật (_Guess what!, By the way, I can't wait to…_), có thể dùng phrasal verb (_look forward to, find out_).",
+      "**Đổi từ theo giọng:** _ask for_ → _request_; _get_ → _receive/obtain_; _tell_ → _inform_; _help_ → _assist_; _buy_ → _purchase_.",
+      "**Kết thư:** trang trọng _I look forward to hearing from you_; thân mật _Write back soon / Can't wait to see you_.",
+      "**Tên:** thư trang trọng ký **họ tên đầy đủ**; thư thân mật ký tên riêng.",
+      "Giữ **nhất quán** giọng văn. Đừng mở bằng _Dear Sir_ rồi kết bằng _Love_."
+    ],
+    "examples": [
+      {
+        "text": "I would appreciate it if you could send me further details of the course.",
+        "translation": "Tôi sẽ rất cảm kích nếu bạn gửi cho tôi thêm thông tin về khóa học.",
+        "note": "Trang trọng."
+      },
+      {
+        "text": "Could you send me some more info about the course?",
+        "translation": "Bạn gửi cho mình thêm thông tin về khóa học được không?",
+        "note": "Thân mật."
+      },
+      {
+        "text": "I regret to inform you that I am unable to attend the interview.",
+        "translation": "Tôi rất tiếc phải thông báo rằng tôi không thể tham dự buổi phỏng vấn.",
+        "note": "Trang trọng."
+      },
+      {
+        "text": "I'm sorry, but I can't come to your party on Saturday.",
+        "translation": "Xin lỗi nhưng mình không đến dự tiệc của bạn vào thứ Bảy được.",
+        "note": "Thân mật."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Yours faithfully vs Yours sincerely",
+        "text": "**Dear Sir or Madam** (không biết tên) → **Yours faithfully**. **Dear Mr Brown** (biết tên) → **Yours sincerely**."
+      },
+      {
+        "title": "Trang trọng vs thân mật",
+        "text": "Cùng một nội dung: _I wish to complain about…_ (trang trọng) / _I just wanted to tell you how disappointed I was_ (thân mật)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Dear Mr Brown, … Yours faithfully",
+        "right": "Dear Mr Brown, … Yours sincerely",
+        "explain": "Có tên người nhận thì kết bằng _Yours sincerely_."
+      },
+      {
+        "wrong": "Dear manager, I'm writing 'cause I wanna complain.",
+        "right": "Dear Sir or Madam, I am writing to complain about…",
+        "explain": "Không viết tắt hoặc dùng từ lóng trong thư trang trọng."
+      },
+      {
+        "wrong": "Hi John, I would be most grateful if you could attend my birthday party.",
+        "right": "Hi John, can you come to my birthday party?",
+        "explain": "Gửi bạn thân mà dùng câu quá trọng thể nghe cứng nhắc và sai giọng."
+      }
+    ],
+    "examTip": "Hỏi mình một câu trước khi viết: \"Người nhận có quen mình không?\" Không quen → trang trọng; quen → thân mật. Sau đó **không đổi** giữa chừng.",
+    "scoringPhrases": [
+      "I would be most grateful if you could…",
+      "I regret to inform you that…",
+      "Thank you for your prompt attention to this matter.",
+      "I'm really looking forward to seeing you!"
+    ],
+    "quiz": [
+      {
+        "id": "s3-tq3-1",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "single_choice",
+        "examPart": "vstep.writing.W1",
+        "prompt": "Bạn mở thư bằng _Dear Sir or Madam,_. Câu chào cuối đúng là gì?",
+        "options": [
+          "Yours faithfully,",
+          "Yours sincerely,",
+          "Best wishes,",
+          "See you soon,"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Dùng khi biết tên người nhận (Dear Mr Brown).",
+          "2": "Thân mật, không hợp với thư trang trọng.",
+          "3": "Thân mật, dùng cho bạn bè."
+        },
+        "explanation": "_Dear Sir or Madam_ (không biết tên) đi với **Yours faithfully**.",
+        "theoryTags": [
+          "EN-ST-WRITE-T1-REGISTER-S3"
+        ]
+      },
+      {
+        "id": "s3-tq3-2",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "true_false",
+        "examPart": "vstep.writing.W1",
+        "statement": "Trong thư gửi bạn thân, viết tắt như _I'm, can't_ là hoàn toàn chấp nhận được.",
+        "answer": true,
+        "explanation": "Đúng: viết tắt là đặc điểm của giọng thân mật; chỉ cần tránh trong thư trang trọng.",
+        "theoryTags": [
+          "EN-ST-WRITE-T1-REGISTER-S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-ST-WRITE-T2-OUTLINE-S3",
+    "lessonId": "s3-writing",
+    "kind": "strategy",
+    "group": "Chiến thuật Viết",
+    "title": "Task 2: dàn bài 4 đoạn, thesis, topic sentence và các dạng đề",
+    "anchor": "task-2-dan-bai-luan",
+    "summary": "Luận Task 2 (~40 phút, ≥250 từ): **mở bài (diễn đạt lại đề + thesis) → 2 đoạn thân (câu chủ đề + giải thích + ví dụ) → kết bài (nhắc lại quan điểm, không thêm ý mới)**. Đọc kỹ đề để nhận ra dạng bài và trả lời đủ mọi phần.",
+    "source": "Đề vstep.writing.W2; guides-writing.json",
+    "intro": "Luận có trọng số gấp đôi thư nên đáng đầu tư dàn bài. Bí quyết là **lập thesis trước**, sau đó mỗi đoạn thân chỉ có **một ý chính** được phát triển bằng PEEL (Point – Explain – Example – Link).",
+    "forms": [
+      {
+        "label": "Dàn 4 đoạn",
+        "pattern": "Mở bài (40–50 từ) → Thân 1 (~90 từ) → Thân 2 (~90 từ) → Kết bài (30–40 từ)"
+      },
+      {
+        "label": "PEEL",
+        "pattern": "Point (câu chủ đề) → Explain (giải thích) → Example (ví dụ) → Link (nối về luận điểm)"
+      },
+      {
+        "label": "Thesis",
+        "pattern": "Paraphrase đề + quan điểm/hướng bàn rõ ràng: I strongly believe that… / This essay will discuss…"
+      }
+    ],
+    "usage": [
+      "**Ý kiến (opinion / agree-disagree):** nêu rõ đồng ý hay không (hoặc đồng ý một phần) ngay mở bài; mỗi đoạn thân một lý do. Đồng ý một phần: _While I accept that…, I do not believe that…_.",
+      "**Ưu – nhược (advantages & disadvantages):** thân 1 = ưu, thân 2 = nhược; nếu đề hỏi \"outweigh\" thì phải nói **bên nào hơn** ở kết bài.",
+      "**Nguyên nhân – giải pháp (problem – solution):** thân 1 = 2 nguyên nhân; thân 2 = 2 giải pháp, mỗi giải pháp đối ứng một nguyên nhân.",
+      "**Thảo luận 2 quan điểm (discuss both views):** thân 1 = quan điểm A, thân 2 = quan điểm B, **kèm ý kiến riêng** của bạn ở mở bài/kết bài.",
+      "**Câu hỏi kép (two-part):** trả lời lần lượt từng câu hỏi, mỗi câu một đoạn.",
+      "**Câu chủ đề (topic sentence):** câu đầu đoạn, nêu **một** ý chính (_Firstly, urban traffic is the main source of air pollution_). Các câu sau chỉ giải thích hoặc minh họa cho ý đó.",
+      "**Kết bài:** nhắc lại quan điểm bằng **từ khác**, tóm hai ý chính; **không** thêm ý mới."
+    ],
+    "examples": [
+      {
+        "text": "Some people believe that university education should be free for everyone. I strongly disagree with this view because it would place a heavy burden on the state budget.",
+        "translation": "Một số người cho rằng giáo dục đại học nên miễn phí cho tất cả. Tôi hoàn toàn không đồng ý vì điều này sẽ đè nặng lên ngân sách nhà nước.",
+        "note": "Mở bài: câu 1 diễn đạt lại đề, câu 2 là thesis có quan điểm rõ."
+      },
+      {
+        "text": "Firstly, working from home saves employees a great deal of time and money.",
+        "translation": "Thứ nhất, làm việc tại nhà giúp nhân viên tiết kiệm rất nhiều thời gian và tiền bạc.",
+        "note": "Topic sentence — một ý duy nhất."
+      },
+      {
+        "text": "For instance, a worker in a large city can save two hours of commuting every day.",
+        "translation": "Chẳng hạn, một người làm việc ở thành phố lớn có thể tiết kiệm hai giờ đi lại mỗi ngày.",
+        "note": "Example — cụ thể, đo được."
+      },
+      {
+        "text": "In conclusion, although online learning has some drawbacks, I am convinced that its benefits are greater.",
+        "translation": "Tóm lại, dù học trực tuyến có vài nhược điểm, tôi tin rằng lợi ích của nó lớn hơn.",
+        "note": "Kết bài: lặp quan điểm, không ý mới."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Thesis vs tuyên bố chung chung",
+        "text": "_Social media is a popular topic_ (không có quan điểm) ≠ _I believe social media does more harm than good to teenagers_ (có quan điểm)."
+      },
+      {
+        "title": "Nhiều ý nông vs ít ý sâu",
+        "text": "4 ý mỗi ý 1 câu kém hơn 2 ý mỗi ý có giải thích và ví dụ. Giám khảo thưởng cho **phát triển ý**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Mở bài chỉ chép lại đề nguyên văn.",
+        "right": "Diễn đạt lại: _Many people think…_ → _It is widely believed that…_",
+        "explain": "Chép đề không được tính vào từ vựng và không có giá trị ghi điểm."
+      },
+      {
+        "wrong": "Đoạn thân nhắc 3 ý khác nhau mỗi ý một câu.",
+        "right": "Một đoạn một ý chính + giải thích + ví dụ.",
+        "explain": "Ý không được phát triển thì Task Fulfilment và Organisation đều thấp."
+      },
+      {
+        "wrong": "Kết bài: In conclusion, another problem is that…",
+        "right": "Kết bài chỉ tóm tắt, không nêu ý mới.",
+        "explain": "Ý mới ở kết bài làm bố cục rối và chưa được lập luận."
+      }
+    ],
+    "examTip": "Đừng bắt đầu viết khi chưa biết **thesis** của mình. Viết thesis trước, rồi chọn 2 ý chính mạnh nhất; thân bài sẽ gần như tự chạy.",
+    "scoringPhrases": [
+      "It is widely believed that… However, I (strongly) believe that…",
+      "While I accept that…, I do not believe that…",
+      "One effective measure would be to…",
+      "On balance, the benefits clearly outweigh the drawbacks."
+    ],
+    "quiz": [
+      {
+        "id": "s3-tq4-1",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "single_choice",
+        "examPart": "vstep.writing.W2",
+        "prompt": "Đề: _Some people think that cars should be banned from city centres. To what extent do you agree?_ Câu thesis nào tốt nhất?",
+        "options": [
+          "I largely agree with this view because banning cars would reduce pollution and make cities safer.",
+          "Cars are used by many people in cities.",
+          "This is a very important topic that we need to discuss.",
+          "I do not know whether I agree or not."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chỉ nêu một sự thật, không có quan điểm.",
+          "2": "Chung chung, không trả lời câu hỏi của đề.",
+          "3": "Không có quan điểm rõ ràng."
+        },
+        "explanation": "Thesis tốt phải **nêu quan điểm rõ ràng** và hé lộ lý do chính.",
+        "theoryTags": [
+          "EN-ST-WRITE-T2-OUTLINE-S3"
+        ]
+      },
+      {
+        "id": "s3-tq4-2",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "single_choice",
+        "examPart": "vstep.writing.W2",
+        "prompt": "Đề: _Discuss both views and give your own opinion._ Dàn bài hợp lý là gì?",
+        "options": [
+          "Thân 1: quan điểm A; thân 2: quan điểm B; ý kiến riêng ở mở/kết bài",
+          "Chỉ bàn quan điểm của riêng mình",
+          "Thân 1: ưu điểm; thân 2: nhược điểm",
+          "Thân 1: nguyên nhân; thân 2: giải pháp"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Thiếu việc thảo luận cả hai quan điểm mà đề yêu cầu.",
+          "2": "Dàn của dạng ưu – nhược, không phải thảo luận hai quan điểm.",
+          "3": "Dàn của dạng nguyên nhân – giải pháp."
+        },
+        "explanation": "Dạng thảo luận phải bàn **cả hai** quan điểm rồi nêu ý kiến riêng.",
+        "theoryTags": [
+          "EN-ST-WRITE-T2-OUTLINE-S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-ST-WRITE-LINKERS-S3",
+    "lessonId": "s3-writing",
+    "kind": "skill",
+    "group": "Chiến thuật Viết",
+    "title": "Từ nối và mẫu câu ghi điểm theo chức năng",
+    "anchor": "tu-noi-mau-cau-ghi-diem",
+    "summary": "Chọn từ nối theo **chức năng** (bổ sung, tương phản, nguyên nhân – kết quả, ví dụ, nhượng bộ, kết luận) và đặt đúng **dấu câu**. Mẫu câu ghi điểm làm bài mạch lạc và tăng điểm Organisation, Vocabulary.",
+    "source": "Cohesive devices (B2); guides-writing.json",
+    "intro": "Từ nối chỉ có giá trị khi **đúng nghĩa** và **đúng dấu câu**. Học theo bảng chức năng dưới đây, mỗi chức năng thuộc 2–3 từ và dùng đa dạng.",
+    "forms": [
+      {
+        "label": "Bổ sung",
+        "pattern": "In addition, / Furthermore, / Moreover, / Another key point is that…"
+      },
+      {
+        "label": "Tương phản",
+        "pattern": "However, / Nevertheless, / On the other hand, / S + V, whereas S + V / Although S + V, S + V"
+      },
+      {
+        "label": "Nguyên nhân – kết quả",
+        "pattern": "As a result, / Consequently, / Therefore, / S + V, so S + V / because / due to + N"
+      },
+      {
+        "label": "Ví dụ",
+        "pattern": "For instance, / For example, / such as + N / A clear example of this is…"
+      },
+      {
+        "label": "Nhượng bộ",
+        "pattern": "Admittedly, … Nevertheless, … / It is true that…, but…"
+      },
+      {
+        "label": "Kết luận",
+        "pattern": "In conclusion, / To sum up, / Overall,"
+      }
+    ],
+    "usage": [
+      "Từ nối đầu câu (_However, Moreover, Therefore_) luôn có **dấu phẩy sau**. Nối hai mệnh đề bằng _however_ thì dùng **dấu chấm hoặc chấm phẩy trước**, không phải dấu phẩy.",
+      "**Although / Despite:** _Although_ + mệnh đề; _Despite / In spite of_ + danh từ hoặc V-ing. Không dùng _although … but_ cùng lúc.",
+      "**Because / Because of:** _because_ + mệnh đề; _because of / due to_ + danh từ.",
+      "**Đa dạng:** trong 250 từ, dùng 8–10 từ nối **khác nhau**; tránh lặp _firstly, secondly, thirdly_ ở mọi đoạn.",
+      "**Tham chiếu (reference):** dùng _this, such, these, the latter_ thay vì lặp từ: _This problem…, Such measures…_",
+      "**Mẫu câu thay _I think_:** _In my view / It seems to me that / I firmly believe that_.",
+      "Đừng dùng từ nối thừa: _Firstly, … Secondly, …_ chỉ khi thật sự liệt kê."
+    ],
+    "examples": [
+      {
+        "text": "Online lessons are flexible. However, they cannot fully replace face-to-face interaction.",
+        "translation": "Bài học trực tuyến linh hoạt. Tuy nhiên chúng không thể thay thế hoàn toàn tương tác trực tiếp.",
+        "note": "However đứng đầu câu, có dấu phẩy sau."
+      },
+      {
+        "text": "Many students work part-time; as a result, they often feel tired in class.",
+        "translation": "Nhiều sinh viên làm thêm; kết quả là họ thường mệt trong lớp.",
+        "note": "Chấm phẩy trước _as a result_."
+      },
+      {
+        "text": "Despite the high cost, the course was worth the money.",
+        "translation": "Mặc dù chi phí cao, khóa học vẫn đáng đồng tiền.",
+        "note": "Despite + danh từ."
+      },
+      {
+        "text": "Admittedly, some tourists damage local culture. Nevertheless, tourism creates thousands of jobs.",
+        "translation": "Đúng là một số du khách làm tổn hại văn hóa địa phương. Tuy vậy, du lịch tạo ra hàng nghìn việc làm.",
+        "note": "Nhượng bộ – phản bác."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Although vs However",
+        "text": "_Although_ nối hai mệnh đề trong **một** câu; _However_ mở đầu câu **thứ hai**. _Although it was cheap. However…_ là câu cụt."
+      },
+      {
+        "title": "Because vs Because of",
+        "text": "_because_ + S + V (_because it rained_); _because of_ + danh từ (_because of the rain_)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Although the course was expensive, but it was useful.",
+        "right": "Although the course was expensive, it was useful.",
+        "explain": "Không dùng _but_ cùng với _although_."
+      },
+      {
+        "wrong": "The city is crowded, however, it is exciting.",
+        "right": "The city is crowded; however, it is exciting.",
+        "explain": "_however_ giữa hai mệnh đề cần chấm phẩy hoặc dấu chấm trước nó."
+      },
+      {
+        "wrong": "Because of the road was blocked, we were late.",
+        "right": "Because the road was blocked, we were late.",
+        "explain": "_Because of_ chỉ đi với danh từ; trước mệnh đề dùng _because_."
+      }
+    ],
+    "examTip": "Soát lại: mỗi từ nối có **đúng chức năng** không? Một _However_ đặt sai chỗ (không có tương phản) sẽ làm mạch ý đổ vỡ.",
+    "scoringPhrases": [
+      "Furthermore, … / In addition, …",
+      "This is largely because…",
+      "As a result, … / This leads to…",
+      "Nevertheless, … / Admittedly, …",
+      "To sum up, …"
+    ],
+    "quiz": [
+      {
+        "id": "s3-tq5-1",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "single_choice",
+        "examPart": "vstep.writing.W2",
+        "prompt": "Chọn câu đúng.",
+        "options": [
+          "Although it was raining, we went out.",
+          "Although it was raining, but we went out.",
+          "Despite it was raining, we went out.",
+          "Because of it was raining, we stayed in."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không dùng _although_ và _but_ cùng lúc.",
+          "2": "_Despite_ + danh từ/V-ing, không + mệnh đề.",
+          "3": "_Because of_ không đi với mệnh đề."
+        },
+        "explanation": "_Although_ + mệnh đề, mệnh đề chính — không có _but_.",
+        "theoryTags": [
+          "EN-ST-WRITE-LINKERS-S3"
+        ]
+      },
+      {
+        "id": "s3-tq5-2",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "single_choice",
+        "examPart": "vstep.writing.W2",
+        "prompt": "Từ nối nào có chức năng **nhượng bộ**?",
+        "options": [
+          "Admittedly",
+          "Therefore",
+          "For instance",
+          "In addition"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chỉ kết quả.",
+          "2": "Dùng để đưa ví dụ.",
+          "3": "Dùng để bổ sung ý."
+        },
+        "explanation": "**Admittedly** = \"đúng là…\", thừa nhận một ý rồi phản bác bằng _Nevertheless_.",
+        "theoryTags": [
+          "EN-ST-WRITE-LINKERS-S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-ST-WRITE-VN-ERRORS-S3",
+    "lessonId": "s3-writing",
+    "kind": "skill",
+    "group": "Chiến thuật Viết",
+    "title": "Lỗi người Việt hay mắc: mạo từ, chia động từ, câu cụt – câu dính",
+    "anchor": "loi-nguoi-viet-hay-mac",
+    "summary": "Các nhóm lỗi dễ mất điểm Grammar: **mạo từ (a/an/the/Ø)**, **chia động từ & hòa hợp chủ vị**, **số nhiều**, **câu cụt (fragment)** và **câu dính (run-on / comma splice)**.",
+    "source": "Lỗi thường gặp của người học Việt; rubric Grammar của ứng dụng",
+    "intro": "Tiếng Việt không có mạo từ, không chia động từ theo ngôi/thì và không bắt buộc đủ chủ ngữ – vị ngữ như tiếng Anh. Vì vậy các lỗi này lặp lại rất đều. Hãy soát **đúng 4–5 lỗi này** ở phút cuối thay vì soát mọi thứ.",
+    "forms": [
+      {
+        "label": "Mạo từ",
+        "pattern": "a/an + danh từ đếm được số ít chưa xác định | the + đã xác định/duy nhất | Ø + số nhiều/không đếm được nói chung"
+      },
+      {
+        "label": "Hòa hợp chủ vị",
+        "pattern": "He / She / It + V-s | The number of + N số nhiều + V số ít | A number of + N số nhiều + V số nhiều"
+      },
+      {
+        "label": "Câu hoàn chỉnh",
+        "pattern": "Mệnh đề độc lập = S + V (+ O). Câu cụt thiếu S hoặc V; câu dính nối 2 mệnh đề chỉ bằng dấu phẩy."
+      }
+    ],
+    "usage": [
+      "**Mạo từ:** danh từ đếm được số ít **bắt buộc** có a/an/the/his/this… (_She is a teacher_, không phải _She is teacher_).",
+      "**Chia động từ:** ngôi thứ ba số ít ở hiện tại đơn thêm **-s/-es**; kiểm tra **chủ ngữ thật** (_The problems of the city **are**…_).",
+      "**Số nhiều:** sau _many, several, a number of, two…_ danh từ phải ở số nhiều (_many student_ sai → _many students_).",
+      "**Câu cụt:** mệnh đề phụ (_Because…, Although…, Which…_) đứng một mình không thành câu. Phải gắn với mệnh đề chính.",
+      "**Câu dính:** hai mệnh đề độc lập nối chỉ bằng dấu phẩy. Sửa bằng: dấu chấm, chấm phẩy, liên từ (_and, but, so_) hoặc mệnh đề phụ (_which, although_).",
+      "**Thì:** thống nhất thì trong một đoạn; kể sự việc đã xảy ra dùng quá khứ, sự thật chung dùng hiện tại đơn.",
+      "**Dấu câu:** không đặt dấu phẩy giữa chủ ngữ và động từ; đặt phẩy sau mệnh đề phụ đứng đầu câu."
+    ],
+    "examples": [
+      {
+        "text": "My brother is an engineer, and he works for a large company.",
+        "translation": "Anh trai tôi là kỹ sư và làm việc cho một công ty lớn.",
+        "note": "an + engineer; he works (có -s)."
+      },
+      {
+        "text": "The number of cars in cities is increasing rapidly.",
+        "translation": "Số lượng xe hơi ở các thành phố đang tăng nhanh.",
+        "note": "_The number of_ → động từ số ít."
+      },
+      {
+        "text": "Many people use social media, which can distract them from work.",
+        "translation": "Nhiều người dùng mạng xã hội, điều này có thể làm họ xao nhãng công việc.",
+        "note": "Sửa câu dính bằng mệnh đề quan hệ."
+      },
+      {
+        "text": "Because the traffic is heavy, many people cycle to work.",
+        "translation": "Vì giao thông đông đúc, nhiều người đi xe đạp đi làm.",
+        "note": "Mệnh đề phụ gắn với mệnh đề chính — hết câu cụt."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "The number of vs A number of",
+        "text": "_The number of students **is** rising_ (số lượng, số ít). _A number of students **are** absent_ (một số, số nhiều)."
+      },
+      {
+        "title": "Câu cụt vs câu hoàn chỉnh",
+        "text": "_Because it was raining._ (cụt) ≠ _Because it was raining, we stayed at home._ (hoàn chỉnh)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "She is teacher at a high school.",
+        "right": "She is a teacher at a high school.",
+        "explain": "Nghề nghiệp (danh từ đếm được số ít) cần mạo từ a/an."
+      },
+      {
+        "wrong": "Pollution cause many health problems.",
+        "right": "Pollution causes many health problems.",
+        "explain": "Chủ ngữ số ít (không đếm được) → động từ thêm -s."
+      },
+      {
+        "wrong": "Many student use phone in class.",
+        "right": "Many students use phones in class.",
+        "explain": "Sau _many_ dùng danh từ số nhiều."
+      },
+      {
+        "wrong": "Many people use phones in class, it is distracting.",
+        "right": "Many people use phones in class, which is distracting.",
+        "explain": "Hai mệnh đề độc lập không nối bằng dấu phẩy (comma splice)."
+      }
+    ],
+    "examTip": "Trong 3 phút soát cuối: (1) mỗi danh từ đếm được số ít có mạo từ chưa? (2) mỗi động từ hiện tại đơn có -s chưa? (3) mỗi câu có đủ chủ ngữ và động từ chính chưa? (4) có dấu phẩy nào nối hai câu độc lập không?",
+    "scoringPhrases": [
+      "…, which + V (thay câu dính)",
+      "The number of + N số nhiều + is…",
+      "a/an + danh từ số ít đếm được"
+    ],
+    "quiz": [
+      {
+        "id": "s3-tq6-1",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "single_choice",
+        "examPart": "vstep.writing.W2",
+        "prompt": "Câu nào đúng?",
+        "options": [
+          "Air pollution causes serious health problems.",
+          "Air pollution cause serious health problems.",
+          "An air pollution cause serious health problem.",
+          "Air pollution causing serious health problems."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chủ ngữ số ít → cần -s.",
+          "2": "Dùng an sai và thiếu số nhiều.",
+          "3": "Thiếu động từ chia → câu cụt."
+        },
+        "explanation": "Chủ ngữ số ít cần động từ **causes**, và câu phải có động từ chia.",
+        "theoryTags": [
+          "EN-ST-WRITE-VN-ERRORS-S3"
+        ]
+      },
+      {
+        "id": "s3-tq6-2",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "true_false",
+        "examPart": "vstep.writing.W2",
+        "statement": "Câu _Students are tired, they study too much._ đã đúng vì có dấu phẩy ngăn cách hai mệnh đề.",
+        "answer": false,
+        "explanation": "Sai: đây là câu dính (comma splice) — hai mệnh đề độc lập không được nối chỉ bằng dấu phẩy. Cần dấu chấm/chấm phẩy hoặc liên từ: _Students are tired because they study too much._",
+        "theoryTags": [
+          "EN-ST-WRITE-VN-ERRORS-S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-ST-WRITE-TIME-CHECK-S3",
+    "lessonId": "s3-writing",
+    "kind": "strategy",
+    "group": "Chiến thuật Viết",
+    "title": "Quản lý thời gian 60 phút và quy trình tự soát lỗi",
+    "anchor": "thoi-gian-tu-soat-loi",
+    "summary": "Chia **60 phút = Task 1 (~20) + Task 2 (~40)**, mỗi bài dành **2–3 phút phân tích, 2–5 phút dàn ý, phần lớn thời gian viết, 3–5 phút soát**. Soát theo thứ tự ưu tiên: **đủ ý → số từ → bố cục → lỗi lặp**.",
+    "source": "Cấu hình đề vstep.json; guides-writing.json",
+    "intro": "Điểm thấp thường không phải vì kém ngữ pháp mà vì **hết giờ** (kết bài bị bỏ) hoặc **bỏ sót ý**. Một lịch trình cố định giúp bạn tránh hoảng loạn.",
+    "forms": [
+      {
+        "label": "Lịch Task 1 (~20 phút)",
+        "pattern": "2 phút đọc & phân tích → 2 phút dàn ý → 13 phút viết → 3 phút soát"
+      },
+      {
+        "label": "Lịch Task 2 (~40 phút)",
+        "pattern": "3 phút phân tích → 5 phút dàn ý → 27 phút viết → 5 phút soát"
+      },
+      {
+        "label": "Thứ tự soát",
+        "pattern": "Đủ ý → đủ số từ → bố cục & từ nối → mạo từ, chia động từ, số nhiều, dấu câu → chính tả"
+      }
+    ],
+    "usage": [
+      "**Không bỏ qua dàn ý:** 5 phút lập dàn ý giúp tiết kiệm nhiều phút sửa lỗi lạc ý.",
+      "**Ước lượng số từ:** đếm số từ trung bình một dòng (≈ 10–12 từ) rồi nhân; Task 1 nhắm 130–160, Task 2 nhắm 270–300.",
+      "**Nếu hết thời gian:** thà viết kết bài **ngắn** (2 câu) còn hơn bỏ trống; thiếu kết bài làm tụt điểm Organisation.",
+      "**Soát từng loại lỗi một lượt riêng** thay vì đọc một lần để tìm mọi thứ.",
+      "**Gạch bỏ gọn:** gạch một nét và viết lại, đừng tẩy xóa tốn thời gian.",
+      "**Chữ viết rõ:** chữ viết tay khó đọc có thể khiến giám khảo hiểu sai hoặc chấm thấp.",
+      "**Luyện giới hạn thời gian** ở nhà để quen nhịp 20 phút cho thư và 40 phút cho luận."
+    ],
+    "examples": [
+      {
+        "text": "I have checked the three bullet points, so I can move on to Task 2.",
+        "translation": "Tôi đã kiểm tra đủ ba gạch đầu dòng nên có thể chuyển sang Task 2.",
+        "note": "Thói quen tự nhủ khi hoàn thành Task 1."
+      },
+      {
+        "text": "If I run out of time, I will write a two-sentence conclusion.",
+        "translation": "Nếu hết giờ, tôi sẽ viết kết bài hai câu.",
+        "note": "Kế hoạch dự phòng."
+      },
+      {
+        "text": "My lines have about ten words each, so fourteen lines make around 140 words.",
+        "translation": "Mỗi dòng của tôi khoảng mười từ, nên mười bốn dòng là khoảng 140 từ.",
+        "note": "Ước lượng nhanh số từ."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Soát nội dung vs soát chính tả",
+        "text": "Thiếu một ý làm mất nhiều điểm hơn một lỗi chính tả. Hãy soát ý trước."
+      },
+      {
+        "title": "Viết có dàn ý vs viết ngay",
+        "text": "Viết đều tay theo dàn ý thường nhanh hơn viết rồi xóa. Dàn ý là nền tảng của tốc độ."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Dành 35 phút cho Task 1 và chỉ còn 25 phút cho Task 2.",
+        "right": "Giữ ~20 phút Task 1, ~40 phút Task 2.",
+        "explain": "Task 2 có trọng số gấp đôi."
+      },
+      {
+        "wrong": "Bắt tay viết ngay không có dàn ý rồi lạc đề giữa bài.",
+        "right": "Lập thesis + 2 ý chính trước khi viết.",
+        "explain": "Lạc đề làm mất điểm Task Fulfilment."
+      },
+      {
+        "wrong": "Không soát lại vì \"sợ hết giờ\".",
+        "right": "Luôn chừa 3–4 phút để soát.",
+        "explain": "Vài phút soát thường sửa được lỗi mạo từ và chia động từ lặp lại."
+      }
+    ],
+    "examTip": "Đặt mốc: khi đồng hồ còn **5 phút**, dừng viết ý mới và sang kết bài/soát lỗi.",
+    "scoringPhrases": [
+      "Checklist T–O–V–G",
+      "Đủ ý? → Đủ từ? → Bố cục? → Lỗi lặp?"
+    ],
+    "quiz": [
+      {
+        "id": "s3-tq7-1",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "single_choice",
+        "examPart": "vstep.writing.W2",
+        "prompt": "Khi còn 5 phút ở Task 2 mà kết bài chưa viết, bạn nên làm gì?",
+        "options": [
+          "Viết kết bài ngắn 1–2 câu rồi soát lỗi nhanh",
+          "Viết thêm một ý mới cho đoạn thân",
+          "Xóa toàn bộ bài và viết lại",
+          "Bỏ kết bài để soát chính tả"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Thêm ý mới làm bài lan man và vẫn thiếu kết bài.",
+          "2": "Không đủ thời gian viết lại.",
+          "3": "Thiếu kết bài làm tụt điểm Organisation nhiều hơn lỗi chính tả."
+        },
+        "explanation": "Một kết bài ngắn nhưng đủ nhắc lại quan điểm vẫn tốt hơn bỏ trống.",
+        "theoryTags": [
+          "EN-ST-WRITE-TIME-CHECK-S3"
+        ]
+      },
+      {
+        "id": "s3-tq7-2",
+        "skill": "writing",
+        "difficulty": 2,
+        "type": "true_false",
+        "examPart": "vstep.writing.W1",
+        "statement": "Khi soát bài, việc đầu tiên nên kiểm tra là bạn đã trả lời đủ mọi ý của đề chưa.",
+        "answer": true,
+        "explanation": "Đúng: thiếu ý là lỗi nặng nhất ở Task Fulfilment nên phải soát đầu tiên.",
+        "theoryTags": [
+          "EN-ST-WRITE-TIME-CHECK-S3"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,533 @@
+{
+  "id": "s3-writing",
+  "objectives": [
+    "Phân tích đề Task 1 và Task 2 trong 2–3 phút, xác định đúng dạng bài, giọng văn và các ý bắt buộc.",
+    "Lập dàn bài thư 4 phần (~20 phút, ≥120 từ) và bài luận 4 đoạn (~40 phút, ≥250 từ) với thesis và topic sentence rõ ràng.",
+    "Hiểu cách chấm 4 tiêu chí (Task Fulfilment, Organisation, Vocabulary, Grammar) và biết nên dồn công sức vào đâu để lên điểm.",
+    "Dùng từ nối và mẫu câu ghi điểm đúng chức năng, đúng dấu câu; tránh lỗi mạo từ, chia động từ, câu cụt – câu dính.",
+    "Tự soát bài trong 3–5 phút theo thứ tự ưu tiên: đủ ý → đủ từ → bố cục → lỗi lặp."
+  ],
+  "warmUp": "Nhớ lại bài viết tiếng Anh gần nhất của bạn (một email, một đoạn văn). Bạn có chắc nó trả lời đủ mọi ý của đề không? Hãy thử nói to bằng tiếng Anh một câu mở thư trang trọng bắt đầu bằng “I am writing to…” và một câu thesis bắt đầu bằng “I strongly believe that…”.",
+  "vocab": [
+    {
+      "id": "s3-v01",
+      "word": "complain about",
+      "pos": "phr v",
+      "ipa": "/kəmˈpleɪn əˈbaʊt/",
+      "meaning": "phàn nàn về",
+      "example": "I am writing to complain about the poor service at your restaurant.",
+      "exampleTranslation": "Tôi viết thư này để phàn nàn về dịch vụ kém ở nhà hàng của bạn.",
+      "collocations": [
+        "complain about the service",
+        "formally complain",
+        "complain to the manager"
+      ]
+    },
+    {
+      "id": "s3-v02",
+      "word": "inconvenience",
+      "pos": "n",
+      "ipa": "/ˌɪnkənˈviːniəns/",
+      "meaning": "sự bất tiện",
+      "example": "The delay caused me considerable inconvenience.",
+      "exampleTranslation": "Sự chậm trễ đã gây cho tôi nhiều bất tiện.",
+      "collocations": [
+        "cause inconvenience",
+        "great inconvenience",
+        "apologise for the inconvenience"
+      ]
+    },
+    {
+      "id": "s3-v03",
+      "word": "compensation",
+      "pos": "n",
+      "ipa": "/ˌkɒmpenˈseɪʃn/",
+      "meaning": "sự đền bù, bồi thường",
+      "example": "I would like to request compensation for the lost luggage.",
+      "exampleTranslation": "Tôi muốn yêu cầu bồi thường cho hành lý bị thất lạc.",
+      "collocations": [
+        "claim compensation",
+        "financial compensation",
+        "in compensation for"
+      ]
+    },
+    {
+      "id": "s3-v04",
+      "word": "refund",
+      "pos": "n",
+      "ipa": "/ˈriːfʌnd/",
+      "meaning": "khoản hoàn tiền",
+      "example": "I would be grateful if you could give me a full refund.",
+      "exampleTranslation": "Tôi sẽ rất biết ơn nếu bạn hoàn lại toàn bộ số tiền.",
+      "collocations": [
+        "demand a refund",
+        "a full refund",
+        "entitled to a refund"
+      ]
+    },
+    {
+      "id": "s3-v05",
+      "word": "enquire about",
+      "pos": "phr v",
+      "ipa": "/ɪnˈkwaɪər əˈbaʊt/",
+      "meaning": "hỏi thông tin về",
+      "example": "I am writing to enquire about the evening courses.",
+      "exampleTranslation": "Tôi viết thư để hỏi thông tin về các khóa học buổi tối.",
+      "collocations": [
+        "enquire about prices",
+        "enquire about availability",
+        "make an enquiry"
+      ]
+    },
+    {
+      "id": "s3-v06",
+      "word": "vacancy",
+      "pos": "n",
+      "ipa": "/ˈveɪkənsi/",
+      "meaning": "vị trí còn trống (tuyển dụng)",
+      "example": "I saw your advertisement for a vacancy in the marketing department.",
+      "exampleTranslation": "Tôi đã thấy quảng cáo của bạn về vị trí tuyển dụng ở phòng marketing.",
+      "collocations": [
+        "apply for a vacancy",
+        "fill a vacancy",
+        "job vacancy"
+      ]
+    },
+    {
+      "id": "s3-v07",
+      "word": "enclose",
+      "pos": "v",
+      "ipa": "/ɪnˈkləʊz/",
+      "meaning": "gửi kèm",
+      "example": "I enclose my CV and two references.",
+      "exampleTranslation": "Tôi gửi kèm sơ yếu lý lịch và hai thư giới thiệu.",
+      "collocations": [
+        "enclose a copy",
+        "enclose a receipt",
+        "please find enclosed"
+      ]
+    },
+    {
+      "id": "s3-v08",
+      "word": "look forward to",
+      "pos": "phr v",
+      "ipa": "/lʊk ˈfɔːwəd tə/",
+      "meaning": "mong đợi",
+      "example": "I look forward to hearing from you.",
+      "exampleTranslation": "Tôi mong sớm nhận được phản hồi của bạn.",
+      "collocations": [
+        "look forward to hearing from you",
+        "look forward to meeting you",
+        "eagerly look forward to"
+      ]
+    },
+    {
+      "id": "s3-v09",
+      "word": "grateful",
+      "pos": "adj",
+      "ipa": "/ˈɡreɪtfl/",
+      "meaning": "biết ơn",
+      "example": "I would be grateful if you could reply by Friday.",
+      "exampleTranslation": "Tôi sẽ rất biết ơn nếu bạn trả lời trước thứ Sáu.",
+      "collocations": [
+        "be grateful for",
+        "be deeply grateful",
+        "would be grateful if"
+      ]
+    },
+    {
+      "id": "s3-v10",
+      "word": "regret to inform",
+      "pos": "phr",
+      "ipa": "/rɪˈɡret tu ɪnˈfɔːm/",
+      "meaning": "rất tiếc phải thông báo",
+      "example": "I regret to inform you that I cannot attend the meeting.",
+      "exampleTranslation": "Tôi rất tiếc phải thông báo rằng tôi không thể dự cuộc họp.",
+      "collocations": [
+        "regret to inform you that",
+        "deeply regret",
+        "inform sb of sth"
+      ]
+    },
+    {
+      "id": "s3-v11",
+      "word": "urgent",
+      "pos": "adj",
+      "ipa": "/ˈɜːdʒənt/",
+      "meaning": "khẩn cấp",
+      "example": "This is an urgent matter, so please reply immediately.",
+      "exampleTranslation": "Đây là vấn đề khẩn cấp nên xin hãy trả lời ngay.",
+      "collocations": [
+        "an urgent matter",
+        "urgent attention",
+        "urgent need for"
+      ]
+    },
+    {
+      "id": "s3-v12",
+      "word": "suggest",
+      "pos": "v",
+      "ipa": "/səˈdʒest/",
+      "meaning": "đề xuất",
+      "example": "I would like to suggest that the centre offers evening classes.",
+      "exampleTranslation": "Tôi muốn đề xuất rằng trung tâm mở lớp buổi tối.",
+      "collocations": [
+        "suggest that sb (should) do",
+        "strongly suggest",
+        "suggest an alternative"
+      ]
+    },
+    {
+      "id": "s3-v13",
+      "word": "outweigh",
+      "pos": "v",
+      "ipa": "/ˌaʊtˈweɪ/",
+      "meaning": "lớn hơn, nặng hơn (về tầm quan trọng)",
+      "example": "The benefits of online learning outweigh the drawbacks.",
+      "exampleTranslation": "Lợi ích của học trực tuyến lớn hơn nhược điểm.",
+      "collocations": [
+        "the benefits outweigh the risks",
+        "far outweigh",
+        "outweigh the disadvantages"
+      ]
+    },
+    {
+      "id": "s3-v14",
+      "word": "beneficial",
+      "pos": "adj",
+      "ipa": "/ˌbenɪˈfɪʃl/",
+      "meaning": "có lợi",
+      "example": "Regular exercise is beneficial to our health.",
+      "exampleTranslation": "Tập thể dục đều đặn có lợi cho sức khỏe của chúng ta.",
+      "collocations": [
+        "be beneficial to",
+        "highly beneficial",
+        "mutually beneficial"
+      ]
+    },
+    {
+      "id": "s3-v15",
+      "word": "detrimental",
+      "pos": "adj",
+      "ipa": "/ˌdetrɪˈmentl/",
+      "meaning": "có hại",
+      "example": "Too much screen time is detrimental to children's eyesight.",
+      "exampleTranslation": "Dùng màn hình quá nhiều có hại cho thị lực của trẻ.",
+      "collocations": [
+        "be detrimental to",
+        "detrimental effect",
+        "highly detrimental"
+      ]
+    },
+    {
+      "id": "s3-v16",
+      "word": "tackle",
+      "pos": "v",
+      "ipa": "/ˈtækl/",
+      "meaning": "giải quyết, xử lý (vấn đề)",
+      "example": "The government must take action to tackle air pollution.",
+      "exampleTranslation": "Chính phủ phải hành động để giải quyết ô nhiễm không khí.",
+      "collocations": [
+        "tackle a problem",
+        "tackle the issue of",
+        "tackle unemployment"
+      ]
+    },
+    {
+      "id": "s3-v17",
+      "word": "consequence",
+      "pos": "n",
+      "ipa": "/ˈkɒnsɪkwəns/",
+      "meaning": "hậu quả",
+      "example": "Obesity is a serious consequence of an unhealthy diet.",
+      "exampleTranslation": "Béo phì là hậu quả nghiêm trọng của chế độ ăn thiếu lành mạnh.",
+      "collocations": [
+        "serious consequences",
+        "as a consequence of",
+        "face the consequences"
+      ]
+    },
+    {
+      "id": "s3-v18",
+      "word": "advocate",
+      "pos": "v",
+      "ipa": "/ˈædvəkeɪt/",
+      "meaning": "ủng hộ, chủ trương",
+      "example": "Many experts advocate shorter working hours.",
+      "exampleTranslation": "Nhiều chuyên gia ủng hộ việc rút ngắn giờ làm.",
+      "collocations": [
+        "advocate a policy",
+        "strongly advocate",
+        "advocate for change"
+      ]
+    },
+    {
+      "id": "s3-v19",
+      "word": "a growing number of",
+      "pos": "phr",
+      "ipa": "/ə ˈɡrəʊɪŋ ˈnʌmbər əv/",
+      "meaning": "ngày càng nhiều",
+      "example": "A growing number of people are working from home.",
+      "exampleTranslation": "Ngày càng nhiều người làm việc tại nhà.",
+      "collocations": [
+        "a growing number of people",
+        "a growing number of studies",
+        "an increasing number of"
+      ]
+    },
+    {
+      "id": "s3-v20",
+      "word": "play a crucial role in",
+      "pos": "phr",
+      "ipa": "/pleɪ ə ˈkruːʃl rəʊl ɪn/",
+      "meaning": "đóng vai trò then chốt trong",
+      "example": "Education plays a crucial role in reducing poverty.",
+      "exampleTranslation": "Giáo dục đóng vai trò then chốt trong việc giảm nghèo.",
+      "collocations": [
+        "play a crucial role in",
+        "play a key role",
+        "a crucial factor"
+      ]
+    },
+    {
+      "id": "s3-v21",
+      "word": "to a large extent",
+      "pos": "phr",
+      "ipa": "/tu ə lɑːdʒ ɪkˈstent/",
+      "meaning": "ở mức độ lớn",
+      "example": "To a large extent, the success of a school depends on its teachers.",
+      "exampleTranslation": "Ở mức độ lớn, thành công của một trường phụ thuộc vào giáo viên.",
+      "collocations": [
+        "to a large extent",
+        "to some extent",
+        "to what extent"
+      ]
+    },
+    {
+      "id": "s3-v22",
+      "word": "the majority of",
+      "pos": "phr",
+      "ipa": "/ðə məˈdʒɒrəti əv/",
+      "meaning": "đa số",
+      "example": "The majority of students prefer studying in small groups.",
+      "exampleTranslation": "Đa số sinh viên thích học theo nhóm nhỏ.",
+      "collocations": [
+        "the vast majority of",
+        "a majority of",
+        "the overwhelming majority"
+      ]
+    },
+    {
+      "id": "s3-v23",
+      "word": "whereas",
+      "pos": "conj",
+      "ipa": "/weərˈæz/",
+      "meaning": "trong khi (đối lập)",
+      "example": "Some people enjoy city life, whereas others prefer the countryside.",
+      "exampleTranslation": "Một số người thích cuộc sống thành phố, trong khi những người khác thích nông thôn.",
+      "collocations": [
+        "whereas + clause",
+        "whereas others",
+        "whereas in contrast"
+      ]
+    },
+    {
+      "id": "s3-v24",
+      "word": "nevertheless",
+      "pos": "adv",
+      "ipa": "/ˌnevəðəˈles/",
+      "meaning": "tuy nhiên, dù vậy",
+      "example": "The course was expensive. Nevertheless, it was worth the money.",
+      "exampleTranslation": "Khóa học đắt. Tuy vậy, nó đáng đồng tiền.",
+      "collocations": [
+        "nevertheless, + clause",
+        "but nevertheless",
+        "nonetheless"
+      ]
+    },
+    {
+      "id": "s3-v25",
+      "word": "furthermore",
+      "pos": "adv",
+      "ipa": "/ˌfɜːðəˈmɔː/",
+      "meaning": "hơn nữa",
+      "example": "Furthermore, public transport is cheaper than driving.",
+      "exampleTranslation": "Hơn nữa, giao thông công cộng rẻ hơn lái xe.",
+      "collocations": [
+        "furthermore, + clause",
+        "moreover",
+        "in addition"
+      ]
+    },
+    {
+      "id": "s3-v26",
+      "word": "on the other hand",
+      "pos": "phr",
+      "ipa": "/ɒn ði ˈʌðə hænd/",
+      "meaning": "mặt khác",
+      "example": "On the other hand, studying abroad can be very expensive.",
+      "exampleTranslation": "Mặt khác, du học có thể rất tốn kém.",
+      "collocations": [
+        "on the one hand … on the other hand",
+        "on the other hand, + clause",
+        "but on the other hand"
+      ]
+    },
+    {
+      "id": "s3-v27",
+      "word": "admittedly",
+      "pos": "adv",
+      "ipa": "/ədˈmɪtɪdli/",
+      "meaning": "phải thừa nhận rằng",
+      "example": "Admittedly, cars are convenient, but they pollute the air.",
+      "exampleTranslation": "Phải thừa nhận xe hơi tiện lợi, nhưng chúng gây ô nhiễm không khí.",
+      "collocations": [
+        "admittedly, + clause",
+        "it must be admitted that",
+        "admit that"
+      ]
+    },
+    {
+      "id": "s3-v28",
+      "word": "for instance",
+      "pos": "phr",
+      "ipa": "/fər ˈɪnstəns/",
+      "meaning": "chẳng hạn",
+      "example": "For instance, many cities have introduced bike-sharing schemes.",
+      "exampleTranslation": "Chẳng hạn, nhiều thành phố đã áp dụng chương trình chia sẻ xe đạp.",
+      "collocations": [
+        "for instance, + clause",
+        "for example",
+        "such as"
+      ]
+    },
+    {
+      "id": "s3-v29",
+      "word": "conclude",
+      "pos": "v",
+      "ipa": "/kənˈkluːd/",
+      "meaning": "kết luận",
+      "example": "In conclusion, I believe the advantages outweigh the disadvantages.",
+      "exampleTranslation": "Tóm lại, tôi tin lợi ích lớn hơn bất lợi.",
+      "collocations": [
+        "in conclusion",
+        "conclude that",
+        "to conclude"
+      ]
+    },
+    {
+      "id": "s3-v30",
+      "word": "raise awareness of",
+      "pos": "phr",
+      "ipa": "/reɪz əˈweənəs əv/",
+      "meaning": "nâng cao nhận thức về",
+      "example": "Schools should raise awareness of the dangers of smoking.",
+      "exampleTranslation": "Các trường nên nâng cao nhận thức về tác hại của thuốc lá.",
+      "collocations": [
+        "raise public awareness",
+        "raise awareness of the issue",
+        "awareness campaign"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "s3-apply-1",
+      "title": "Task 1: thư đề xuất gửi hiệu trưởng (trang trọng)",
+      "mode": "writing",
+      "situation": "Bạn là sinh viên một trường cao đẳng. Thư viện đóng cửa lúc 6 giờ chiều nên bạn không có chỗ học sau giờ lên lớp. Bạn viết thư cho cô Carter, hiệu trưởng, để đề xuất thay đổi. Đây là dạng thư đề xuất (suggestion) giọng trang trọng.",
+      "prompt": "You are a student at a college. The library closes at 6 p.m., which makes it difficult for you to study after class.\n\nWrite a letter to the college director, Ms Carter. In your letter:\n- explain why the current opening hours are a problem\n- suggest a change to the opening hours\n- say how the change could be organised at low cost\n\nYou should write at least 120 words. You do not need to write any addresses.",
+      "register": "formal",
+      "minWords": 120,
+      "mustUse": [
+        "Ít nhất 1 câu điều kiện (If + quá khứ đơn, would…) để nêu lợi ích",
+        "Cụm I would be grateful if you could… ở đoạn kết",
+        "Ít nhất 2 từ nối khác nhau (As a result, Furthermore, However…)"
+      ],
+      "checklist": [
+        "Có lời chào đúng (Dear Ms Carter,) và chào cuối khớp (Yours sincerely, + họ tên)",
+        "Câu đầu nêu rõ mục đích (I am writing to suggest…), không hỏi thăm dài dòng",
+        "Trả lời đủ 3 gạch đầu dòng theo đúng thứ tự: vấn đề → đề xuất → cách tổ chức chi phí thấp",
+        "Mỗi ý có chi tiết cụ thể (giờ đóng cửa, giờ đề xuất mở…)",
+        "Giọng văn trang trọng nhất quán: không viết tắt, không từ lóng, không dấu chấm than",
+        "Có đoạn kết mong phản hồi (I would be grateful if…, I look forward to hearing from you)",
+        "Đủ ít nhất 120 từ (nên 130–160), chia 3–4 đoạn"
+      ],
+      "modelAnswer": "Dear Ms Carter,\n\nI am writing to suggest that the college should keep the library open until 10 p.m. on weekdays.\n\nAt present, the library closes at 6 p.m., which is too early for students who have classes in the afternoon. As a result, many of us have no quiet place to study in the evening, and we are forced to work in noisy cafes or crowded dormitories. This problem becomes especially serious before the final exams, when students need more time to revise.\n\nIf the opening hours were extended, students would be able to use the books and computers after class without any distractions. To keep the cost low, the college could ask a few student volunteers to help the librarian in the evening, and the library could stay closed on weekends.\n\nI would be grateful if you could consider my proposal and let me know your decision. I look forward to hearing from you.\n\nYours sincerely,\nLinh Tran",
+      "modelNotes": "Bài mẫu khoảng 160 từ, 5 đoạn ngắn. **Task Fulfilment:** đủ 3 gạch theo đúng thứ tự — vấn đề (đoạn 2), đề xuất và lợi ích (câu đầu đoạn 3), cách tổ chức chi phí thấp (câu sau đoạn 3, dùng tình nguyện viên). Giọng trang trọng nhất quán (_I am writing to…, I would be grateful if…_). **Organisation:** mỗi đoạn một chức năng; từ nối _As a result_, _especially_; câu chủ đề rõ. **Vocabulary:** _keep the library open, extended, distractions, proposal_ chính xác, không lặp. **Grammar:** câu điều kiện loại 2 (_If the opening hours were extended, students would be able to…_), mệnh đề quan hệ (_which is too early for students who…_), cấu trúc bị động (_are forced to_). Kết thư đúng cặp _Dear Ms Carter_ – _Yours sincerely_.",
+      "theoryTags": [
+        "EN-ST-WRITE-T1-OUTLINE-S3",
+        "EN-ST-WRITE-T1-REGISTER-S3",
+        "EN-ST-WRITE-CRITERIA-S3"
+      ]
+    },
+    {
+      "id": "s3-apply-2",
+      "title": "Task 2: bài luận ý kiến về hoạt động tình nguyện",
+      "mode": "writing",
+      "situation": "Bạn luyện VSTEP Writing Task 2, dạng ý kiến (agree/disagree). Hãy dùng dàn 4 đoạn, thesis rõ ràng và PEEL cho mỗi đoạn thân.",
+      "prompt": "Some people believe that every student should be required to do volunteer work as part of their education.\n\nTo what extent do you agree or disagree with this view?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nYou should write at least 250 words.",
+      "register": "formal",
+      "minWords": 250,
+      "mustUse": [
+        "Một câu thesis nêu rõ quan điểm ở mở bài",
+        "Mỗi đoạn thân có câu chủ đề + ví dụ cụ thể (PEEL)",
+        "Ít nhất 1 câu nhượng bộ (Admittedly / While I accept that…)",
+        "Kết bài không thêm ý mới"
+      ],
+      "checklist": [
+        "Mở bài 2 câu: diễn đạt lại đề + thesis rõ (đồng ý, không đồng ý hay đồng ý một phần)",
+        "Thân bài 1 và 2 mỗi đoạn một ý chính, có giải thích và ví dụ cụ thể",
+        "Có câu nhượng bộ và phản bác (Admittedly… Nevertheless…)",
+        "Dùng ít nhất 6 từ nối khác nhau, đúng chức năng và dấu câu",
+        "Kết bài nhắc lại quan điểm bằng từ khác, không thêm ý mới",
+        "Soát mạo từ, chia động từ, số nhiều, câu cụt – câu dính",
+        "Đủ ít nhất 250 từ (nên 270–300), văn phong trang trọng, không viết tắt"
+      ],
+      "modelAnswer": "In recent years, a growing number of schools have started asking students to take part in volunteer activities. I largely agree that volunteer work should be a required part of education, because it develops practical skills and a sense of responsibility.\n\nFirstly, volunteering helps young people develop skills that are rarely taught in the classroom. For instance, a student who organises a charity concert must manage a budget, lead a team and solve unexpected problems quickly. As a result, volunteers often become more confident and better prepared for the world of work. Employers frequently mention this kind of experience when they select new staff, so volunteers also gain an advantage in their future careers.\n\nSecondly, volunteer work makes students more aware of the needs of their community. A teenager who visits a nursing home every weekend, for example, learns to listen to older people and to respect them. Such experiences can reduce selfishness and encourage young people to contribute to society throughout their lives. Moreover, working with people from different backgrounds helps teenagers understand problems that they would not normally see in their own families. Admittedly, some students are already busy with their studies, and extra duties may cause stress. Nevertheless, this problem can be solved if schools limit the activities to a few hours each month.\n\nIn conclusion, I firmly believe that schools should require students to do volunteer work. Provided that the activities are well organised and not too demanding, they bring clear benefits to both individuals and society, and I believe the whole community would be stronger as a result.",
+      "modelNotes": "Bài mẫu khoảng 265 từ, đúng dàn 4 đoạn. **Task Fulfilment:** trả lời thẳng câu hỏi _to what extent_ bằng quan điểm _largely agree_; mỗi ý chính có lý do và ví dụ cụ thể. **Organisation:** thesis ở cuối mở bài; câu chủ đề _Firstly… / Secondly…_; PEEL rõ (Point → _For instance_ → _As a result_ → liên kết); có nhượng bộ _Admittedly… Nevertheless…_; kết bài tóm tắt, không ý mới. **Vocabulary:** _practical skills, a sense of responsibility, contribute to society_ (collocation); diễn đạt lại đề (_required_ ↔ _compulsory_ không lặp từ khóa). **Grammar:** mệnh đề quan hệ (_that are rarely taught_), câu điều kiện (_if schools limit…_), _Provided that…_, hiện tại hoàn thành (_have started_). Mỗi tiêu chí được chấm độc lập: bài này mạnh nhất ở Organisation và Task Fulfilment.",
+      "theoryTags": [
+        "EN-ST-WRITE-T2-OUTLINE-S3",
+        "EN-ST-WRITE-LINKERS-S3",
+        "EN-ST-WRITE-CRITERIA-S3"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "Bài Viết 60 phút: Task 1 thư (~20 phút, ≥120 từ) + Task 2 luận (~40 phút, ≥250 từ, trọng số gấp đôi).",
+      "4 tiêu chí chấm độc lập: **Task Fulfilment** (đủ ý, đúng giọng, đủ từ), **Organisation** (đoạn, câu chủ đề, từ nối), **Vocabulary** (cụ thể, collocation), **Grammar** (câu phức chính xác).",
+      "Thư: chào → mục đích → đoạn thân theo gạch đầu dòng → kết → chào cuối; giữ nhất quán register (Yours faithfully với Dear Sir or Madam, Yours sincerely với Dear Mr/Ms + họ).",
+      "Luận: viết **thesis trước**, 2 đoạn thân theo PEEL, kết bài không thêm ý mới; nhận dạng dạng đề (ý kiến, ưu – nhược, nguyên nhân – giải pháp, thảo luận hai quan điểm).",
+      "Soát 4 lỗi người Việt hay mắc: mạo từ, chia động từ, số nhiều, câu cụt – câu dính; từ nối đúng chức năng và đúng dấu câu.",
+      "Dành 3–5 phút cuối để soát theo thứ tự: đủ ý → đủ từ → bố cục → lỗi lặp."
+    ],
+    "phrases": [
+      {
+        "text": "I am writing to enquire about the evening courses advertised on your website.",
+        "translation": "Tôi viết thư để hỏi thông tin về các khóa học buổi tối được quảng cáo trên trang web của bạn.",
+        "note": "Mở thư trang trọng."
+      },
+      {
+        "text": "I would be grateful if you could consider my proposal.",
+        "translation": "Tôi rất biết ơn nếu bạn xem xét đề xuất của tôi.",
+        "note": "Kết thư trang trọng."
+      },
+      {
+        "text": "I largely agree with this view because it brings clear benefits.",
+        "translation": "Tôi phần lớn đồng ý với quan điểm này vì nó mang lại lợi ích rõ ràng.",
+        "note": "Thesis của bài luận ý kiến."
+      },
+      {
+        "text": "Admittedly, some students are busy; nevertheless, a few hours a month is manageable.",
+        "translation": "Đúng là một số sinh viên bận; tuy vậy, vài giờ mỗi tháng vẫn có thể sắp xếp được.",
+        "note": "Nhượng bộ – phản bác."
+      },
+      {
+        "text": "In conclusion, the benefits clearly outweigh the drawbacks.",
+        "translation": "Tóm lại, lợi ích rõ ràng lớn hơn nhược điểm.",
+        "note": "Câu kết luận."
+      }
+    ]
+  }
+}

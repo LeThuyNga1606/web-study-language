@@ -1,0 +1,810 @@
+[
+  {
+    "id": "s2-q01",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 2,
+    "title": "The Return of the Night Market",
+    "passage": "Ten years ago, the Lantern Street night market was almost empty. Rents in the old town had risen sharply, and many stallholders had moved to shopping malls, where air conditioning attracted customers during the hot months. By 2019 only a dozen stalls remained.\n\nThen the city council introduced a simple scheme. Stallholders who agreed to sell locally made products paid no rent for the first year. The idea caught on quickly. Young designers, bakers and repair workers set up tables beside the old fortune-tellers, and visitors soon followed. Last year the market attracted an estimated 4,000 people every weekend.\n\nThis success has not pleased everyone. Some shopkeepers on nearby streets complain that the crowds block their entrances, and a few residents say the music is too loud at night. The council has promised to review the opening hours, but it insists that the scheme should continue.",
+    "questions": [
+      {
+        "id": "s2-q01-1",
+        "prompt": "What is the best title for the passage?",
+        "options": [
+          "Young Designers in the City",
+          "Why Shopping Malls Are Better Than Markets",
+          "The Noise Problem in the Old Town",
+          "How a Rent-Free Scheme Revived a Night Market"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Quá hẹp: nhà thiết kế trẻ chỉ là một chi tiết ở đoạn 2.",
+          "1": "Trái ý bài: bài nói về việc chợ đêm hồi sinh, không so sánh chợ với trung tâm thương mại.",
+          "2": "Quá hẹp: tiếng ồn chỉ là một khó khăn ở đoạn 3."
+        },
+        "explanation": "Ba đoạn: chợ đêm suy tàn → chương trình miễn tiền thuê giúp hồi sinh → vài phàn nàn. Tiêu đề đúng gói được ý chính (chương trình miễn thuê khiến chợ hồi sinh).",
+        "theoryTags": [
+          "EN-ST-READ-MAIN-S2"
+        ]
+      },
+      {
+        "id": "s2-q01-2",
+        "prompt": "In paragraph 2, the phrase “caught on” is closest in meaning to",
+        "options": [
+          "was copied abroad",
+          "was criticised",
+          "became popular",
+          "was cancelled"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài không nhắc việc nước ngoài sao chép.",
+          "1": "Phê bình xuất hiện ở đoạn 3 và nói về hậu quả, không phải ở đây.",
+          "3": "Sau đó khách “soon followed”, nên không thể bị hủy."
+        },
+        "explanation": "Manh mối: “and visitors soon followed” — ý tưởng được nhiều người hưởng ứng → caught on = trở nên phổ biến.",
+        "theoryTags": [
+          "EN-ST-READ-CONTEXT-S2"
+        ]
+      },
+      {
+        "id": "s2-q01-3",
+        "prompt": "In paragraph 3, “This success” refers to",
+        "options": [
+          "the revival of the market and its large crowds",
+          "the move of stallholders to shopping malls",
+          "the rent-free first year for stallholders",
+          "the council's promise to review opening hours"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Việc chuyển vào trung tâm thương mại là nguyên nhân chợ suy tàn.",
+          "2": "Miễn tiền thuê là biện pháp, còn “success” là kết quả của biện pháp đó (chợ đông khách).",
+          "3": "Đây là phản ứng của hội đồng đối với phàn nàn, không phải “success”."
+        },
+        "explanation": "“This success” gói ý của đoạn 2: chợ hồi sinh, mỗi cuối tuần khoảng 4.000 khách. Thay thử vào câu: “The revival of the market has not pleased everyone” — hợp nghĩa.",
+        "theoryTags": [
+          "EN-ST-READ-REFER-S2"
+        ]
+      },
+      {
+        "id": "s2-q01-4",
+        "prompt": "What can be inferred about the council's attitude?",
+        "options": [
+          "It is determined to keep the scheme despite the complaints.",
+          "It believes the market is too noisy.",
+          "It plans to build a new shopping mall.",
+          "It will cancel the scheme if complaints continue."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Council chỉ hứa xem lại giờ mở cửa, không nói chợ quá ồn.",
+          "2": "Không có thông tin về xây trung tâm thương mại mới.",
+          "3": "Bài nói council “insists that the scheme should continue”, không hề có điều kiện hủy."
+        },
+        "explanation": "“It insists that the scheme should continue” + chỉ hứa xem lại giờ mở cửa → hội đồng quyết tâm giữ chương trình.",
+        "theoryTags": [
+          "EN-ST-READ-ATTITUDE-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s2-q02",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "title": "Working From Home: The Evidence",
+    "passage": "When companies first allowed staff to work from home, many managers feared that productivity would fall. A recent study by the Dunmore Research Group, however, suggests otherwise. Of the 1,200 employees surveyed, 58 per cent said they completed tasks faster at home, mainly because they were interrupted less often. Savings on travel were also welcomed: the average worker saved 70 minutes a day.\n\nYet the picture is not entirely positive. Almost one in three respondents reported feeling isolated, and younger employees in particular said they missed learning from colleagues by watching them work. Some managers also admitted that it is harder to notice when a team member is struggling.\n\nRather than returning to the office full time, the researchers recommend a hybrid model, in which staff spend two or three days a week at the workplace. This, they argue, keeps the benefits of flexibility while protecting team spirit.",
+    "questions": [
+      {
+        "id": "s2-q02-1",
+        "prompt": "Which of the following is NOT mentioned as a finding of the study?",
+        "options": [
+          "Many employees finished tasks faster at home.",
+          "Managers generally prefer to supervise staff in the office.",
+          "Workers saved time that they would have spent travelling.",
+          "Some respondents felt isolated."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Có trong đoạn 1 (58 per cent completed tasks faster).",
+          "2": "Có trong đoạn 1 (saved 70 minutes a day).",
+          "3": "Có trong đoạn 2 (one in three felt isolated)."
+        },
+        "explanation": "Chấm ✓ cho ba phương án có trong bài. Không có chỗ nào nói quản lý thích giám sát ở văn phòng (bài chỉ nói họ ban đầu lo năng suất giảm và khó nhận ra nhân viên gặp khó), nên đây là phương án NOT mentioned.",
+        "theoryTags": [
+          "EN-ST-READ-TRAP-S2"
+        ]
+      },
+      {
+        "id": "s2-q02-2",
+        "prompt": "What percentage of employees said they completed tasks faster at home?",
+        "options": [
+          "Almost 33 per cent",
+          "100 per cent",
+          "70 per cent",
+          "58 per cent"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "“one in three” nói về người cảm thấy cô lập.",
+          "1": "Không có trong bài; cũng là con số cực đoan.",
+          "2": "70 là số phút tiết kiệm mỗi ngày, không phải phần trăm."
+        },
+        "explanation": "Scan con số + “faster”: “58 per cent said they completed tasks faster at home”. Chú ý phân biệt các con số khác trong bài (70 phút, một phần ba).",
+        "theoryTags": [
+          "EN-ST-READ-SKIM-S2"
+        ]
+      },
+      {
+        "id": "s2-q02-3",
+        "prompt": "Which best describes the writer's tone?",
+        "options": [
+          "Balanced and informative",
+          "Strongly critical",
+          "Dismissive",
+          "Enthusiastic"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không có từ đánh giá tiêu cực mạnh; tác giả chỉ báo cáo cả ưu và nhược điểm.",
+          "2": "Tác giả không gạt bỏ ý kiến nào.",
+          "3": "Tác giả không dùng từ hào hứng, vẫn nêu mặt hạn chế."
+        },
+        "explanation": "Đoạn 1 nêu lợi ích, đoạn 2 mở đầu bằng “Yet” nêu hạn chế, đoạn 3 kể khuyến nghị của nhà nghiên cứu → giọng cân bằng, cung cấp thông tin.",
+        "theoryTags": [
+          "EN-ST-READ-ATTITUDE-S2"
+        ]
+      },
+      {
+        "id": "s2-q02-4",
+        "prompt": "What is the main purpose of paragraph 2?",
+        "options": [
+          "To compare the six cities in the survey",
+          "To prove that working from home should end",
+          "To explain how the survey was carried out",
+          "To present drawbacks that complicate the positive findings"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài không nhắc thành phố nào ở đoạn 2.",
+          "1": "Đoạn 2 chỉ nêu hạn chế, không kết luận nên chấm dứt làm việc tại nhà.",
+          "2": "Phương pháp khảo sát không được trình bày ở đoạn 2."
+        },
+        "explanation": "“Yet the picture is not entirely positive” báo hiệu đổi hướng: đoạn 2 nêu mặt trái (cô lập, thiếu học hỏi, khó nhận ra người gặp khó).",
+        "theoryTags": [
+          "EN-ST-READ-MAIN-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s2-q03",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "title": "A Library Reinvents Itself",
+    "passage": "Public libraries in the town of Marlow have been losing visitors for a decade, but a new programme has begun to reverse the trend. Since March, the main library has opened until 10 p.m. on Fridays and offered free coding classes for teenagers. Staff say the classes are always full.\n\nA second change was to replace several rows of shelves with a café and a quiet study zone. Although some older members regret the loss of shelf space, the library's director argues that books are still available, as any item can be ordered online and delivered within two days. The director has not yet released figures on how many new members have joined.",
+    "questions": [
+      {
+        "id": "s2-q03-1",
+        "prompt": "True, False or Not Given? “The main library now stays open late every day of the week.”",
+        "options": [
+          "True",
+          "False",
+          "Not Given"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bài chỉ nói “on Fridays”, không phải mọi ngày.",
+          "2": "Bài có nói cụ thể là thứ Sáu nên có thể kết luận sai, không phải thiếu thông tin."
+        },
+        "explanation": "“Opened until 10 p.m. on Fridays” → bài nói rõ chỉ thứ Sáu. “Every day” là cực đoan và trái bài → False.",
+        "theoryTags": [
+          "EN-ST-READ-TRAP-S2"
+        ]
+      },
+      {
+        "id": "s2-q03-2",
+        "prompt": "True, False or Not Given? “The coding classes for teenagers are popular.”",
+        "options": [
+          "True",
+          "False",
+          "Not Given"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không có câu nào cho thấy lớp học kém hấp dẫn.",
+          "2": "Bài có thông tin: “Staff say the classes are always full”."
+        },
+        "explanation": "“Always full” là bằng chứng lớp học được ưa chuộng; đáp án là paraphrase của “popular”.",
+        "theoryTags": [
+          "EN-ST-READ-TRAP-S2"
+        ]
+      },
+      {
+        "id": "s2-q03-3",
+        "prompt": "True, False or Not Given? “The number of new members has doubled since March.”",
+        "options": [
+          "True",
+          "False",
+          "Not Given"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài không có số liệu nào xác nhận.",
+          "1": "Bài cũng không bác bỏ; nó chỉ nói giám đốc chưa công bố số liệu."
+        },
+        "explanation": "“The director has not yet released figures on how many new members have joined” → bài không cho thông tin để kết luận cũng không bác bỏ → Not Given.",
+        "theoryTags": [
+          "EN-ST-READ-TRAP-S2"
+        ]
+      },
+      {
+        "id": "s2-q03-4",
+        "prompt": "All of the following changes were made EXCEPT",
+        "options": [
+          "Friday evening opening hours",
+          "free coding lessons for teenagers",
+          "a café and a study zone in place of some shelves",
+          "a reduction in membership fees"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Có trong đoạn 1 (opened until 10 p.m. on Fridays).",
+          "1": "Có trong đoạn 1 (free coding classes).",
+          "2": "Có trong đoạn 2 (replace several rows of shelves with a café and a quiet study zone)."
+        },
+        "explanation": "Ba thay đổi còn lại đều có trong bài (✓); bài không nhắc việc giảm phí thành viên (?) nên là đáp án EXCEPT.",
+        "theoryTags": [
+          "EN-ST-READ-TRAP-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s2-q04",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 2,
+    "title": "Cities on Two Wheels",
+    "passage": "Cycling is making a comeback in big cities. In Copenhagen more than half of all commuters now ride to work, and cities from Bogotá to Seoul are building bike lanes at record speed.\n\nExperts point to several reasons. Bikes are cheap, they need no fuel, and they avoid the traffic jams that slow cars down. Moreover, governments have begun to see cycling as a cheap way to cut pollution and improve public health.\n\nHowever, the boom brings new problems. In many cities the number of cyclists has grown faster than the number of safe lanes, and accidents have risen. Unless planners build properly protected routes, many people will stay away from cycling, no matter how attractive it seems.",
+    "questions": [
+      {
+        "id": "s2-q04-1",
+        "prompt": "If you read only the first sentence of each paragraph, which structure do you expect?",
+        "options": [
+          "History of cycling → rules → future plans",
+          "Problems → solutions → results",
+          "Comparison of cars and bicycles → conclusion",
+          "Cycling returns → reasons → new problems"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Câu đầu đoạn 1 không nói về lịch sử mà về sự quay lại của xe đạp.",
+          "1": "Đoạn 1 không phải “problems”; vấn đề chỉ xuất hiện ở đoạn 3.",
+          "2": "Bài không so sánh trực tiếp xe hơi và xe đạp thành một đoạn riêng."
+        },
+        "explanation": "Câu đầu mỗi đoạn: “Cycling is making a comeback” / “Experts point to several reasons” / “However, the boom brings new problems”. Chỉ đọc ba câu này đã nắm khung bài.",
+        "theoryTags": [
+          "EN-ST-READ-SKIM-S2"
+        ]
+      },
+      {
+        "id": "s2-q04-2",
+        "prompt": "In paragraph 3, the word “boom” is closest in meaning to",
+        "options": [
+          "long tradition",
+          "official ban",
+          "sudden fall",
+          "rapid increase"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài mô tả sự tăng nhanh gần đây, không phải truyền thống lâu đời.",
+          "1": "Không có việc cấm đoán nào được nhắc.",
+          "2": "Bài nói số người đi xe đạp “grown faster”, tức là tăng, không giảm."
+        },
+        "explanation": "Ngữ cảnh: cyclists has grown faster than the number of safe lanes → boom = sự tăng trưởng nhanh, bùng nổ.",
+        "theoryTags": [
+          "EN-ST-READ-CONTEXT-S2"
+        ]
+      },
+      {
+        "id": "s2-q04-3",
+        "prompt": "What is the author most likely to discuss next?",
+        "options": [
+          "How to repair a bicycle",
+          "The history of the bicycle",
+          "Ways to make cycling safer",
+          "The cost of electric cars"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn cuối nói về tuyến đường an toàn, không về sửa chữa.",
+          "1": "Bài không đề cập tới lịch sử; đoạn cuối mở ra vấn đề an toàn.",
+          "3": "Bài không nói gì về xe điện."
+        },
+        "explanation": "Đoạn cuối nêu vấn đề (ít làn an toàn, tai nạn tăng) và điều kiện (Unless planners build protected routes) → phần tiếp theo hợp lý là các cách làm cho việc đạp xe an toàn hơn.",
+        "theoryTags": [
+          "EN-ST-READ-ATTITUDE-S2"
+        ]
+      },
+      {
+        "id": "s2-q04-4",
+        "prompt": "According to the passage, in which city do more than half of commuters ride to work?",
+        "options": [
+          "Copenhagen",
+          "Seoul",
+          "None of the cities mentioned",
+          "Bogotá"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Seoul cũng chỉ được nhắc về việc xây làn xe đạp.",
+          "2": "Copenhagen được nêu cụ thể trong câu thứ hai của đoạn 1.",
+          "3": "Bogotá chỉ được nhắc cùng Seoul về việc xây làn xe đạp."
+        },
+        "explanation": "Scan tên riêng: “In Copenhagen more than half of all commuters now ride to work”. Hai thành phố kia xuất hiện ở vế khác của câu (xây làn xe đạp).",
+        "theoryTags": [
+          "EN-ST-READ-SKIM-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s2-q05",
+    "type": "single_choice",
+    "skill": "reading",
+    "difficulty": 2,
+    "prompt": "Read the paragraph.\n\nIn the village of Eastfield, the primary school installed solar panels last year. They now produce more electricity than the building needs, so the surplus is sold to the grid. The income pays for new books and computers, and pupils learn about energy by checking daily output charts. Neighbouring schools have asked to visit.\n\nWhat is the main idea?",
+    "options": [
+      "Neighbouring schools are jealous of Eastfield.",
+      "Eastfield school sells electricity to the national grid.",
+      "Solar panels bring both financial and educational benefits to a school.",
+      "Renewable energy is the best answer to climate change."
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Lạc đề: bài chỉ nói các trường lân cận muốn tham quan, không nói ghen tị.",
+      "1": "Quá hẹp: bán điện chỉ là một chi tiết.",
+      "3": "Quá rộng: đoạn không bàn về giải pháp cho biến đổi khí hậu."
+    },
+    "explanation": "Ý chính gộp các ý phụ: thu nhập từ bán điện (lợi ích tài chính) + học sinh học về năng lượng (lợi ích giáo dục).",
+    "theoryTags": [
+      "EN-ST-READ-MAIN-S2"
+    ]
+  },
+  {
+    "id": "s2-q06",
+    "type": "single_choice",
+    "skill": "reading",
+    "difficulty": 2,
+    "prompt": "The council asked residents about the new bus routes. Most of them were pleased, although a few said the buses were too infrequent.\n\nWhat does “them” refer to?",
+    "options": [
+      "the council members",
+      "bus routes",
+      "residents",
+      "a few people"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Hội đồng là bên đi hỏi, không phải bên được hỏi và hài lòng.",
+      "1": "Danh từ gần nhất nhưng các tuyến đường không thể “pleased” (hài lòng).",
+      "3": "“a few” là nhóm phàn nàn, đối lập với “most of them”; không thể là đối tượng của “them”."
+    },
+    "explanation": "Thay thử vào câu: “Most residents were pleased” hợp nghĩa; chỉ người mới có thể hài lòng. Đây là bẫy “danh từ gần nhất”.",
+    "theoryTags": [
+      "EN-ST-READ-REFER-S2"
+    ]
+  },
+  {
+    "id": "s2-q07",
+    "type": "single_choice",
+    "skill": "reading",
+    "difficulty": 2,
+    "prompt": "Unlike his outgoing sister, Tom is rather reserved and rarely speaks at parties.\n\nThe word “reserved” is closest in meaning to",
+    "options": [
+      "quiet and not open about feelings",
+      "bad-tempered",
+      "friendly and talkative",
+      "booked in advance"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Không có manh mối về tính nóng nảy.",
+      "2": "Trái với manh mối “rarely speaks”.",
+      "3": "Đây là nghĩa quen thuộc (đặt chỗ trước) nhưng không hợp ngữ cảnh về tính cách."
+    },
+    "explanation": "Manh mối đối lập: Unlike + outgoing → reserved trái với hướng ngoại; thêm “rarely speaks” → kín đáo, ít bộc lộ.",
+    "theoryTags": [
+      "EN-ST-READ-CONTEXT-S2"
+    ]
+  },
+  {
+    "id": "s2-q08",
+    "type": "single_choice",
+    "skill": "reading",
+    "difficulty": 2,
+    "prompt": "Experts hope the heavy fine will act as a deterrent, that is, something that discourages people from dropping litter.\n\nThe word “deterrent” is closest in meaning to",
+    "options": [
+      "a public warning sign",
+      "a type of punishment given after a crime",
+      "something that makes people not want to do something",
+      "a reward for good behaviour"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Bài không nhắc biển cảnh báo.",
+      "1": "Phạt là hình thức trừng phạt, nhưng deterrent là thứ ngăn người ta làm điều đó từ trước, không phải bản thân việc trừng phạt.",
+      "3": "Trái nghĩa: khoản phạt không phải phần thưởng."
+    },
+    "explanation": "Manh mối định nghĩa “that is, something that discourages…” cho trực tiếp nghĩa: thứ làm người ta nản lòng, không dám làm.",
+    "theoryTags": [
+      "EN-ST-READ-CONTEXT-S2"
+    ]
+  },
+  {
+    "id": "s2-q09",
+    "type": "single_choice",
+    "skill": "reading",
+    "difficulty": 3,
+    "prompt": "Some commentators have rushed to declare that online learning will replace universities. Yet the evidence is thin: completion rates for free courses remain below 10 per cent, and employers still prefer candidates with degrees.\n\nThe author's attitude towards the claim is",
+    "options": [
+      "enthusiastic",
+      "grateful",
+      "neutral",
+      "sceptical"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Tác giả đưa số liệu phản bác nên không ủng hộ nhiệt tình.",
+      "1": "Không có sắc thái biết ơn.",
+      "2": "Có từ đánh giá (rushed, thin) nên không trung lập."
+    },
+    "explanation": "“Rushed to declare” (vội tuyên bố) + “the evidence is thin” (bằng chứng mỏng) + số liệu phản bác → tác giả hoài nghi.",
+    "theoryTags": [
+      "EN-ST-READ-ATTITUDE-S2"
+    ]
+  },
+  {
+    "id": "s2-q10",
+    "type": "single_choice",
+    "skill": "reading",
+    "difficulty": 3,
+    "prompt": "The café's owner, who used to open at 6 a.m., now starts serving at 9 a.m. and has hired two extra baristas for the afternoon rush.\n\nWhich can be inferred?",
+    "options": [
+      "The owner plans to retire soon.",
+      "The café is losing money.",
+      "The café now closes in the afternoon.",
+      "Most of her customers now arrive later in the day."
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Không có căn cứ về chuyện nghỉ hưu.",
+      "1": "Không có căn cứ về lợi nhuận.",
+      "2": "Trái bài: afternoon rush và thuê thêm nhân viên buổi chiều."
+    },
+    "explanation": "Mở cửa muộn hơn và cần thêm nhân viên cho giờ cao điểm buổi chiều → khách đến muộn hơn. Các phương án khác thêm thông tin bài không có.",
+    "theoryTags": [
+      "EN-ST-READ-ATTITUDE-S2"
+    ]
+  },
+  {
+    "id": "s2-q11",
+    "type": "single_choice",
+    "skill": "reading",
+    "difficulty": 1,
+    "prompt": "Câu hỏi: “According to paragraph 3, why did the project fail?” Bài đọc có 5 đoạn. Cách làm hiệu quả nhất là gì?",
+    "options": [
+      "Tìm đoạn 3, tìm từ chỉ nguyên nhân như because / due to / as a result rồi đọc kỹ 1–2 câu quanh đó",
+      "Chọn phương án dài nhất vì thường đầy đủ nhất",
+      "Chọn phương án chứa nhiều từ giống bài nhất",
+      "Đọc lại toàn bộ bài từ đoạn 1"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Độ dài phương án không liên quan đến độ đúng.",
+      "2": "Phương án trùng chữ có thể là bẫy “đúng chữ, sai ý”.",
+      "3": "Mất thời gian; câu hỏi đã chỉ định đoạn 3."
+    },
+    "explanation": "Câu hỏi chỉ định rõ đoạn → scan trong đoạn đó, ưu tiên các tín hiệu nguyên nhân (because, due to, as a result, which means), rồi so với paraphrase trong phương án.",
+    "theoryTags": [
+      "EN-ST-READ-SKIM-S2"
+    ]
+  },
+  {
+    "id": "s2-q12",
+    "type": "multi_choice",
+    "skill": "reading",
+    "difficulty": 2,
+    "prompt": "Which words signal CONTRAST between two ideas? Choose ALL correct answers.",
+    "options": [
+      "however",
+      "whereas",
+      "moreover",
+      "nevertheless",
+      "as a result"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "**however, whereas, nevertheless** báo đối lập. **moreover** là bổ sung ý cùng hướng; **as a result** là kết quả.",
+    "theoryTags": [
+      "EN-ST-READ-REFER-S2"
+    ]
+  },
+  {
+    "id": "s2-q13",
+    "type": "multi_choice",
+    "skill": "reading",
+    "difficulty": 3,
+    "prompt": "The new tram line opened in May. It cuts the journey from the airport to the city centre from 55 to 25 minutes, and a day ticket costs 30 per cent less than the old bus pass. However, the line runs only until 9 p.m., and no trams stop near the university.\n\nWhich statements are supported by the passage? Choose ALL correct answers.",
+    "options": [
+      "The trip from the airport to the centre is now shorter.",
+      "A day ticket is cheaper than the old bus pass.",
+      "Trams run all night.",
+      "Students can take a tram directly to the university."
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "explanation": "✓ Đúng: hành trình từ 55 xuống 25 phút; vé ngày rẻ hơn 30% so với vé bus cũ. ✗ Sai: tuyến chỉ chạy đến 21 giờ (không phải cả đêm) và không có tram dừng gần trường đại học (nên không đi thẳng tới trường được).",
+    "theoryTags": [
+      "EN-ST-READ-TRAP-S2"
+    ]
+  },
+  {
+    "id": "s2-q14",
+    "type": "true_false",
+    "skill": "reading",
+    "difficulty": 1,
+    "statement": "Khi gặp một từ lạ trong câu hỏi từ vựng, bạn nên cố nhớ nghĩa chính xác trong từ điển trước khi nhìn các phương án.",
+    "answer": false,
+    "explanation": "Sai. Hãy dùng ngữ cảnh (đối lập, định nghĩa, ví dụ, nhắc lại) để đoán nghĩa và thay thử từng phương án vào câu; không cần nghĩa từ điển chính xác.",
+    "theoryTags": [
+      "EN-ST-READ-CONTEXT-S2"
+    ]
+  },
+  {
+    "id": "s2-q15",
+    "type": "true_false",
+    "skill": "reading",
+    "difficulty": 2,
+    "statement": "Passage: “Although ticket prices rose by 20 per cent, this year's festival attracted a record number of visitors.” Statement: The festival attracted more visitors although tickets became more expensive.",
+    "answer": true,
+    "explanation": "Đúng. Although báo đối lập: giá vé tăng 20% nhưng lượng khách vẫn kỷ lục; phát biểu là paraphrase của câu gốc.",
+    "theoryTags": [
+      "EN-ST-READ-TRAP-S2"
+    ]
+  },
+  {
+    "id": "s2-q16",
+    "type": "true_false",
+    "skill": "reading",
+    "difficulty": 1,
+    "statement": "Câu hỏi “What is the main idea?” nên được làm sau cùng trong mỗi bài vì khi đó bạn đã hiểu cả bài.",
+    "answer": true,
+    "explanation": "Đúng. Làm sau khi đã đọc chi tiết giúp loại nhanh phương án quá hẹp, quá rộng hoặc lạc đề.",
+    "theoryTags": [
+      "EN-ST-READ-MAIN-S2"
+    ]
+  },
+  {
+    "id": "s2-q17",
+    "type": "true_false",
+    "skill": "reading",
+    "difficulty": 2,
+    "statement": "Passage: “Few scientists dispute that sea levels are rising, but they disagree about how fast.” Statement: Scientists agree about the speed of sea-level rise.",
+    "answer": false,
+    "explanation": "Sai. Bài nói họ đồng ý là mực nước biển đang dâng nhưng **bất đồng về tốc độ**; phát biểu đảo ngược ý (bẫy đúng một nửa).",
+    "theoryTags": [
+      "EN-ST-READ-TRAP-S2"
+    ]
+  },
+  {
+    "id": "s2-q18",
+    "type": "fill_blank",
+    "skill": "reading",
+    "difficulty": 2,
+    "prompt": "The first experiment failed. ___, the team decided to try again.",
+    "accepted": [
+      "Nevertheless",
+      "nevertheless",
+      "Nonetheless",
+      "nonetheless",
+      "However",
+      "however",
+      "Even so",
+      "even so"
+    ],
+    "explanation": "Thất bại nhưng vẫn quyết định thử lại → quan hệ **đối lập** → dùng nevertheless / nonetheless / however / even so. Therefore hay moreover sẽ sai logic.",
+    "theoryTags": [
+      "EN-ST-READ-REFER-S2"
+    ]
+  },
+  {
+    "id": "s2-q19",
+    "type": "fill_blank",
+    "skill": "reading",
+    "difficulty": 2,
+    "prompt": "Most residents were ___ to sell their homes; they turned down three generous offers.",
+    "accepted": [
+      "reluctant",
+      "unwilling",
+      "hesitant"
+    ],
+    "explanation": "Manh mối nhắc lại: “turned down three generous offers” → họ không muốn bán → **reluctant** (miễn cưỡng) / unwilling / hesitant. Cấu trúc be reluctant to + V.",
+    "theoryTags": [
+      "EN-ST-READ-CONTEXT-S2"
+    ]
+  },
+  {
+    "id": "s2-q20",
+    "type": "word_bank_fill",
+    "skill": "reading",
+    "difficulty": 2,
+    "bank": [
+      "Therefore",
+      "Whereas",
+      "For instance",
+      "Meanwhile",
+      "Despite"
+    ],
+    "prompt": "Urban residents tend to rely on public transport, ___ rural residents mostly drive.",
+    "answer": 1,
+    "explanation": "Hai vế đối lập (thành thị dùng phương tiện công cộng, nông thôn lái xe) và nối hai mệnh đề trong một câu → **whereas**. Therefore (kết quả), For instance (ví dụ), Meanwhile (đồng thời) và Despite (+ danh từ) đều không hợp.",
+    "theoryTags": [
+      "EN-ST-READ-REFER-S2"
+    ]
+  },
+  {
+    "id": "s2-q21",
+    "type": "word_bank_fill",
+    "skill": "reading",
+    "difficulty": 3,
+    "bank": [
+      "undermine",
+      "reinforce",
+      "postpone",
+      "estimate",
+      "adopt"
+    ],
+    "prompt": "Constant changes to the rules can ___ people's trust in the system.",
+    "answer": 0,
+    "explanation": "Thay đổi liên tục thì làm **suy yếu** (undermine) niềm tin. reinforce = củng cố (ngược nghĩa), postpone = hoãn, estimate = ước tính, adopt = áp dụng — không hợp collocation “… trust”.",
+    "theoryTags": [
+      "EN-ST-READ-CONTEXT-S2"
+    ]
+  },
+  {
+    "id": "s2-q22",
+    "type": "reorder",
+    "skill": "reading",
+    "difficulty": 2,
+    "tokens": [
+      "The",
+      "passage",
+      "mainly",
+      "discusses",
+      "how",
+      "cities",
+      "reduce",
+      "traffic"
+    ],
+    "accepted": [
+      [
+        "The",
+        "passage",
+        "mainly",
+        "discusses",
+        "how",
+        "cities",
+        "reduce",
+        "traffic"
+      ],
+      [
+        "The",
+        "passage",
+        "discusses",
+        "mainly",
+        "how",
+        "cities",
+        "reduce",
+        "traffic"
+      ]
+    ],
+    "explanation": "Mẫu câu nêu ý chính: **The passage mainly discusses how/why/what …** (chủ ngữ → trạng từ → động từ → mệnh đề wh-). Dùng khi bạn tóm tắt ý chính của bài.",
+    "theoryTags": [
+      "EN-ST-READ-MAIN-S2"
+    ]
+  },
+  {
+    "id": "s2-q23",
+    "type": "reorder",
+    "skill": "reading",
+    "difficulty": 3,
+    "tokens": [
+      "Although",
+      "the",
+      "plan",
+      "sounds",
+      "expensive,",
+      "it",
+      "will",
+      "save",
+      "money",
+      "in",
+      "the",
+      "long",
+      "run"
+    ],
+    "accepted": [
+      [
+        "Although",
+        "the",
+        "plan",
+        "sounds",
+        "expensive,",
+        "it",
+        "will",
+        "save",
+        "money",
+        "in",
+        "the",
+        "long",
+        "run"
+      ]
+    ],
+    "explanation": "**Although + mệnh đề, + mệnh đề chính** (nhượng bộ): nhận diện Although giúp bạn hiểu ý chính nằm ở vế sau — kế hoạch tiết kiệm tiền về lâu dài.",
+    "theoryTags": [
+      "EN-ST-READ-REFER-S2"
+    ]
+  },
+  {
+    "id": "s2-q24",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 3,
+    "passage": "Many people believe that talent alone decides success. [1] A recent study of young musicians, for example, found that practice time predicted results better than natural ability. [2] This suggests that effort deserves more credit than we usually give it.",
+    "options": [
+      "However, research does not always support this view.",
+      "The students who practised most improved fastest, whatever their starting point.",
+      "Talent is therefore completely useless.",
+      "Meanwhile, musicians in other countries prefer different instruments."
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "explanation": "[1]: câu trước nêu niềm tin phổ biến, câu sau “for example… practice time predicted results better” phản bác → cần câu đối lập **However, research does not always support this view**. [2]: sau ví dụ nghiên cứu, “This suggests…” gói kết quả → cần câu nêu kết quả cụ thể (**students who practised most improved fastest**). Phương án thứ ba cực đoan, phương án thứ tư lạc đề.",
+    "theoryTags": [
+      "EN-ST-READ-REFER-S2"
+    ]
+  },
+  {
+    "id": "s2-q25",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 3,
+    "passage": "Plastic bags are cheap and convenient. [1] In many countries, they take hundreds of years to break down and often end up in rivers. [2] For this reason, several cities have introduced a small charge for each bag.",
+    "options": [
+      "Nevertheless, they cause serious environmental damage.",
+      "Marine animals often mistake them for food and die as a result.",
+      "Cloth bags are more expensive than plastic ones.",
+      "The first plastic bag was invented in the 1950s."
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "explanation": "[1]: câu trước khen (cheap, convenient) và câu sau nêu tác hại → cần **Nevertheless** (đối lập). [2]: “For this reason” cần một nguyên nhân là hậu quả tiêu cực đã nêu → **marine animals … die**. Hai phương án còn lại không đóng vai trò nguyên nhân của việc đánh phí túi.",
+    "theoryTags": [
+      "EN-ST-READ-REFER-S2"
+    ]
+  }
+]

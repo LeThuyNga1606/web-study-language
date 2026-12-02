@@ -1,0 +1,535 @@
+[
+  {
+    "id": "s4-q01",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 1,
+    "prompt": "Giám khảo hỏi (Part 1): “Do you enjoy cooking?” Câu trả lời nào MẠNH nhất?",
+    "options": [
+      "Yes.",
+      "Yes, I do. I like it.",
+      "Yes, quite a lot. It helps me relax after work, and last Sunday I cooked pho for my whole family.",
+      "Cooking is cooking. Many people cook."
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Quá cụt, không có lý do hay ví dụ.",
+      "1": "Chỉ lặp lại ý, chưa có lý do và ví dụ.",
+      "3": "Lệch câu hỏi, không có quan điểm cá nhân."
+    },
+    "explanation": "Câu C theo công thức ARE: trả lời thẳng, có lý do (relax) và ví dụ cụ thể (last Sunday…).",
+    "theoryTags": [
+      "EN-ST-SPEAK-PEEL-S4"
+    ]
+  },
+  {
+    "id": "s4-q02",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Part 2: đề cho ba món quà cho giáo viên (sách, cây cảnh, cốc). Câu MỞ ĐẦU nào tốt nhất?",
+    "options": [
+      "There are three gifts: a book, a plant and a mug.",
+      "Hmm, all three are nice, so I can't really choose one.",
+      "I'd go for the plant, mainly for two reasons.",
+      "The plant is a plant and it is green."
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Chỉ đọc lại đề, không có lựa chọn.",
+      "1": "Không chọn được một phương án nên mất điểm nhiệm vụ.",
+      "3": "Câu rỗng nghĩa, không có lập luận."
+    },
+    "explanation": "Câu C chọn ngay một phương án và báo trước số lý do, rất rõ cấu trúc.",
+    "theoryTags": [
+      "EN-ST-SPEAK-STRUCTURE-S4"
+    ]
+  },
+  {
+    "id": "s4-q03",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 1,
+    "prompt": "Bạn chưa nghĩ ra câu trả lời ngay. Cách nào TỐT NHẤT?",
+    "options": [
+      "Im lặng 10 giây",
+      "“Ừm… à… thì là…”",
+      "“Hmm, let me think… I'd say I prefer the second one.”",
+      "“I don't know.”"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Im lặng lâu làm giảm fluency.",
+      "1": "Từ đệm tiếng Việt không phù hợp bài thi.",
+      "3": "Từ bỏ làm task bị giới hạn điểm."
+    },
+    "explanation": "Câu đệm tiếng Anh ngắn cho bạn 1–2 giây suy nghĩ mà dòng nói vẫn liền mạch.",
+    "theoryTags": [
+      "EN-ST-SPEAK-FILLERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q04",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Transcript: “Um… I like… um… travel. Um… because… um… it is… um… fun. Um…” Vấn đề CHÍNH là gì?",
+    "options": [
+      "Phát âm sai nguyên âm",
+      "Dùng quá nhiều từ đệm và ngắt quãng, làm giảm fluency",
+      "Dùng sai thì",
+      "Dùng quá nhiều từ nối"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Transcript không cho thấy lỗi nguyên âm.",
+      "2": "Thì động từ hoàn toàn đúng ở đây.",
+      "3": "Không có từ nối nào trong câu."
+    },
+    "explanation": "Câu gần như bị chia vụn bởi _um_ và các quãng ngắt, nên điểm fluency giảm mạnh.",
+    "theoryTags": [
+      "EN-ST-SPEAK-FILLERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q05",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Cách xử lý lỡ lời nào tốt nhất?",
+    "options": [
+      "Last year I go— I went to Da Nang with my family.",
+      "Last year I go to Da Nang. Sorry, sorry, my English is not good, sorry.",
+      "Last year I go to Da Nang. (không sửa, im lặng 8 giây)",
+      "Last year I go to Da Nang. (không sửa, nói tiếp)"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Xin lỗi dài làm đứt mạch.",
+      "2": "Im lặng lâu làm giảm fluency.",
+      "3": "Bỏ qua lỗi thì rõ, mất cơ hội tự sửa."
+    },
+    "explanation": "Sửa nhanh một lần (go → went) rồi nói tiếp: cho thấy kiểm soát ngữ pháp và không mất nhịp.",
+    "theoryTags": [
+      "EN-ST-SPEAK-REPAIR-S4"
+    ]
+  },
+  {
+    "id": "s4-q06",
+    "type": "true_false",
+    "skill": "speaking",
+    "difficulty": 2,
+    "statement": "Học thuộc lòng một đoạn mẫu rồi đọc lại trong bài thi là cách chắc chắn nhất để đạt điểm cao.",
+    "answer": false,
+    "explanation": "Học thuộc làm giọng đều đều, dễ lệch câu hỏi, và hạ điểm fluency và vocabulary. Chỉ chuẩn bị ý và từ vựng, không thuộc cả đoạn.",
+    "theoryTags": [
+      "EN-ST-SPEAK-STRUCTURE-S4"
+    ]
+  },
+  {
+    "id": "s4-q07",
+    "type": "true_false",
+    "skill": "speaking",
+    "difficulty": 1,
+    "statement": "Khi lỡ lời một lỗi rõ, nên sửa gọn một lần rồi nói tiếp.",
+    "answer": true,
+    "explanation": "Tự sửa nhanh gọn thể hiện bạn nhận ra lỗi và không làm mất mạch nói.",
+    "theoryTags": [
+      "EN-ST-SPEAK-REPAIR-S4"
+    ]
+  },
+  {
+    "id": "s4-q08",
+    "type": "multi_choice",
+    "skill": "speaking",
+    "difficulty": 3,
+    "prompt": "Chọn 3 thành phần CẦN CÓ trong bài nói Part 2 (chọn 1 trong 3 phương án).",
+    "options": [
+      "Nêu rõ phương án bạn chọn",
+      "Đưa ra ít nhất hai lý do cho lựa chọn",
+      "Giải thích vì sao không chọn hai phương án còn lại",
+      "Đọc to lại toàn bộ đề bài",
+      "Nói rằng cả ba phương án đều tốt như nhau"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "S2 chấm khả năng chọn và bảo vệ lựa chọn: chọn một phương án, nêu lý do, so sánh với phương án còn lại. Đọc lại đề là thừa; nói “đều tốt như nhau” là không chọn.",
+    "theoryTags": [
+      "EN-ST-SPEAK-STRUCTURE-S4"
+    ]
+  },
+  {
+    "id": "s4-q09",
+    "type": "multi_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Chọn 2 câu đệm TỰ NHIÊN, dùng được khi cần câu giờ.",
+    "options": [
+      "Well, let me think…",
+      "Ờ… à… thì là…",
+      "That's an interesting question.",
+      "Um um um um um um…"
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "explanation": "_Well, let me think…_ và _That's an interesting question._ là cụm có nghĩa bằng tiếng Anh. Đệm tiếng Việt hoặc lặp _um_ liên tục làm giảm fluency.",
+    "theoryTags": [
+      "EN-ST-SPEAK-FILLERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q10",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Từ nào có trọng âm chính ở âm tiết THỨ HAI?",
+    "options": [
+      "teacher /ˈtiːtʃə/",
+      "happy /ˈhæpi/",
+      "advantage /ədˈvɑːntɪdʒ/",
+      "money /ˈmʌni/"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "teacher nhấn âm tiết 1.",
+      "1": "happy nhấn âm tiết 1.",
+      "3": "money nhấn âm tiết 1."
+    },
+    "explanation": "advantage /ədˈvɑːntɪdʒ/ nhấn âm tiết 2 (-VAN-). Ba từ còn lại nhấn âm tiết 1.",
+    "theoryTags": [
+      "EN-ST-SPEAK-PRONUN-S4"
+    ]
+  },
+  {
+    "id": "s4-q11",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 3,
+    "prompt": "Trong câu “I want to record my voice”, trọng âm của từ “record” (động từ) rơi vào đâu?",
+    "options": [
+      "Âm tiết thứ nhất: ˈrecord",
+      "Âm tiết thứ hai: reˈcord",
+      "Cả hai âm tiết nhấn bằng nhau",
+      "Không có trọng âm"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Đó là trọng âm của danh từ record.",
+      "2": "Từ hai âm tiết luôn có một âm nhấn chính.",
+      "3": "Mọi từ nhiều âm tiết đều có trọng âm."
+    },
+    "explanation": "Động từ _record_ nhấn âm tiết thứ hai /rɪˈkɔːd/; danh từ _record_ nhấn âm tiết thứ nhất /ˈrekɔːd/.",
+    "theoryTags": [
+      "EN-ST-SPEAK-PRONUN-S4"
+    ]
+  },
+  {
+    "id": "s4-q12",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Cách phát âm nào ĐÚNG cho từ “worked” (quá khứ của work)?",
+    "options": [
+      "/wɜːkt/",
+      "/wɜːkɪd/",
+      "/wɜːk/",
+      "/wɜːked/"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Chỉ đọc /ɪd/ sau t, d (wanted).",
+      "2": "Mất âm cuối /t/, đổi cả thì.",
+      "3": "Không đọc nguyên âm /e/ ở -ed."
+    },
+    "explanation": "Sau âm vô thanh /k/, -ed đọc là /t/: /wɜːkt/. Bỏ âm /t/ (/wɜːk/) làm câu nghe như thì hiện tại.",
+    "theoryTags": [
+      "EN-ST-SPEAK-PRONUN-S4"
+    ]
+  },
+  {
+    "id": "s4-q13",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Từ nào KHÔNG bắt đầu bằng âm /ð/ (rung dây thanh) mà bắt đầu bằng /θ/?",
+    "options": [
+      "they",
+      "this",
+      "think",
+      "those"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "they /ðeɪ/ bắt đầu bằng /ð/.",
+      "1": "this /ðɪs/ bắt đầu bằng /ð/.",
+      "3": "those /ðəʊz/ bắt đầu bằng /ð/."
+    },
+    "explanation": "think /θɪŋk/ bắt đầu bằng /θ/ vô thanh; they, this, those đều bắt đầu bằng /ð/.",
+    "theoryTags": [
+      "EN-ST-SPEAK-PRONUN-S4"
+    ]
+  },
+  {
+    "id": "s4-q14",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 3,
+    "prompt": "Ngữ điệu đúng của câu: “I enjoy swimming, cycling and hiking.”",
+    "options": [
+      "Lên giọng ở cả ba mục",
+      "Xuống giọng ở cả ba mục",
+      "Lên giọng ở swimming và cycling, xuống giọng ở hiking",
+      "Giọng phẳng, không lên xuống"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Lên giọng ở mục cuối nghe như chưa nói xong.",
+      "1": "Xuống giọng ở mục đầu nghe như danh sách đã kết thúc.",
+      "3": "Giọng phẳng nghe máy móc, thiếu ngữ điệu."
+    },
+    "explanation": "Trong danh sách, các mục đầu lên giọng (còn tiếp), mục cuối xuống giọng (kết thúc).",
+    "theoryTags": [
+      "EN-ST-SPEAK-PRONUN-S4"
+    ]
+  },
+  {
+    "id": "s4-q15",
+    "type": "word_bank_fill",
+    "skill": "speaking",
+    "difficulty": 2,
+    "bank": [
+      "Having said that,",
+      "As a result,",
+      "For instance,",
+      "In addition,"
+    ],
+    "prompt": "I'd love to join the club. ___ I don't have much free time on weekdays.",
+    "answer": 0,
+    "explanation": "Câu sau nêu một hạn chế sau khi đồng ý, nên dùng **Having said that** (đối lập mềm). As a result chỉ kết quả, For instance dẫn ví dụ, In addition thêm ý cùng chiều.",
+    "theoryTags": [
+      "EN-ST-SPEAK-LINKERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q16",
+    "type": "word_bank_fill",
+    "skill": "speaking",
+    "difficulty": 2,
+    "bank": [
+      "However,",
+      "In addition,",
+      "Instead,",
+      "Otherwise,"
+    ],
+    "prompt": "The national park is cheap. ___ it's easy to reach by bus.",
+    "answer": 1,
+    "explanation": "Ý sau là ưu điểm thứ hai, cùng chiều với ý trước, nên dùng **In addition**. However và Instead đối lập; Otherwise nghĩa là “nếu không thì”.",
+    "theoryTags": [
+      "EN-ST-SPEAK-LINKERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q17",
+    "type": "word_bank_fill",
+    "skill": "speaking",
+    "difficulty": 3,
+    "bank": [
+      "As a result,",
+      "On the other hand,",
+      "By contrast,",
+      "Whereas"
+    ],
+    "prompt": "I practised speaking every evening. ___ my pronunciation improved a lot.",
+    "answer": 0,
+    "explanation": "Câu sau là kết quả của việc luyện tập hằng ngày, nên dùng **As a result**. Các phương án còn lại chỉ sự đối lập.",
+    "theoryTags": [
+      "EN-ST-SPEAK-LINKERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q18",
+    "type": "fill_blank",
+    "skill": "speaking",
+    "difficulty": 1,
+    "prompt": "Hmm, that's a tough question. ___ me think for a moment.",
+    "accepted": [
+      "Let",
+      "let"
+    ],
+    "explanation": "Câu giờ quen thuộc: **Let me think for a moment.**",
+    "theoryTags": [
+      "EN-ST-SPEAK-FILLERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q19",
+    "type": "fill_blank",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "To put ___ another way, you should practise speaking every day.",
+    "accepted": [
+      "it"
+    ],
+    "explanation": "Cụm cố định: **To put it another way, …** (nói cách khác) dùng để diễn đạt lại ý.",
+    "theoryTags": [
+      "EN-ST-SPEAK-FILLERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q20",
+    "type": "reorder",
+    "skill": "speaking",
+    "difficulty": 2,
+    "tokens": [
+      "For example, I finished all my grammar exercises before breakfast yesterday.",
+      "Honestly, I prefer studying in the morning.",
+      "So that's why I try to wake up early.",
+      "That's because my mind feels fresh and I can concentrate better."
+    ],
+    "accepted": [
+      [
+        "Honestly, I prefer studying in the morning.",
+        "That's because my mind feels fresh and I can concentrate better.",
+        "For example, I finished all my grammar exercises before breakfast yesterday.",
+        "So that's why I try to wake up early."
+      ]
+    ],
+    "explanation": "Trình tự ARE + kết: **trả lời** (Honestly…) → **lý do** (That's because…) → **ví dụ** (For example…) → **kết** (So that's why…).",
+    "theoryTags": [
+      "EN-ST-SPEAK-PEEL-S4"
+    ]
+  },
+  {
+    "id": "s4-q21",
+    "type": "reorder",
+    "skill": "speaking",
+    "difficulty": 3,
+    "tokens": [
+      "All in all, I think a mix of home and office work is ideal.",
+      "First of all, it saves a lot of commuting time.",
+      "Well, I'd say working from home has both advantages and disadvantages.",
+      "However, it can make people feel isolated."
+    ],
+    "accepted": [
+      [
+        "Well, I'd say working from home has both advantages and disadvantages.",
+        "First of all, it saves a lot of commuting time.",
+        "However, it can make people feel isolated.",
+        "All in all, I think a mix of home and office work is ideal."
+      ]
+    ],
+    "explanation": "Mở (Well, I'd say…) → ý 1 (First of all) → ý đối lập (However) → kết luận (All in all). Từ nối đánh dấu đúng vị trí từng phần.",
+    "theoryTags": [
+      "EN-ST-SPEAK-LINKERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q22",
+    "type": "reorder",
+    "skill": "speaking",
+    "difficulty": 2,
+    "tokens": [
+      "public",
+      "transport",
+      "should",
+      "be",
+      "cheaper.",
+      "As",
+      "far",
+      "as",
+      "I'm",
+      "concerned,"
+    ],
+    "accepted": [
+      [
+        "As",
+        "far",
+        "as",
+        "I'm",
+        "concerned,",
+        "public",
+        "transport",
+        "should",
+        "be",
+        "cheaper."
+      ]
+    ],
+    "explanation": "Cụm mở ý kiến cố định: **As far as I'm concerned, …** rồi đến mệnh đề **public transport should be cheaper**.",
+    "theoryTags": [
+      "EN-ST-SPEAK-LINKERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q23",
+    "type": "passage_sentence_fill",
+    "skill": "speaking",
+    "difficulty": 3,
+    "passage": "Examiner: Do you like cooking?\nCandidate: [1] I find it relaxing after a long day. [2] last Sunday I cooked a big dinner for my whole family.",
+    "options": [
+      "Honestly, yes, I do.",
+      "For instance,",
+      "Cooking, cooking.",
+      "However,"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "explanation": "[1] trả lời thẳng câu hỏi (Honestly, yes, I do.). [2] dẫn một ví dụ cụ thể (For instance,). However sẽ đảo nghĩa không hợp; “Cooking, cooking.” không phải câu trả lời.",
+    "theoryTags": [
+      "EN-ST-SPEAK-PEEL-S4",
+      "EN-ST-SPEAK-LINKERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q24",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Giám khảo chấm tiêu chí fluency chủ yếu dựa vào đâu?",
+    "options": [
+      "Giọng giống người bản ngữ",
+      "Tốc độ, ngắt quãng, từ nối và tự sửa lỗi",
+      "Số từ khó dùng trong bài",
+      "Việc đọc lại đúng nguyên văn đề bài"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Giọng bản ngữ không phải tiêu chí; phát âm chấm độ dễ hiểu.",
+      "2": "Số từ khó thuộc tiêu chí vocabulary.",
+      "3": "Đọc lại đề không ghi điểm fluency."
+    },
+    "explanation": "Fluency xem bạn nói liền mạch thế nào: tốc độ, ngắt quãng dài, từ nối, từ đệm và tự sửa lỗi.",
+    "theoryTags": [
+      "EN-ST-SPEAK-REPAIR-S4"
+    ]
+  },
+  {
+    "id": "s4-q25",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Ở S2 bạn có 60 giây chuẩn bị. Cách phân bổ nào HỢP LÝ nhất?",
+    "options": [
+      "60 giây viết toàn bộ bài nói thành câu hoàn chỉnh",
+      "10 giây đọc, 10 giây chọn, 40 giây ghi từ khóa (2 lý do + loại 2 phương án)",
+      "Đọc đề 50 giây rồi nói ngay",
+      "Không chuẩn bị, vì nói ngay sẽ tự nhiên hơn"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Viết câu hoàn chỉnh không kịp và dễ thành đọc bài.",
+      "2": "Đọc đề quá lâu, không còn thời gian ghi ý.",
+      "3": "Bỏ phí thời gian chuẩn bị làm bài rời rạc."
+    },
+    "explanation": "Chia nhỏ 10–10–40 giây giúp chọn nhanh và có khung từ khóa đủ để nói 2–3 phút.",
+    "theoryTags": [
+      "EN-ST-SPEAK-PREP-S4"
+    ]
+  }
+]

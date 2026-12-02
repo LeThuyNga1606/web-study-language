@@ -1,0 +1,520 @@
+{
+  "id": "u07-travel",
+  "objectives": [
+    "Chuyển câu trần thuật sang câu tường thuật đúng: lùi thì, đổi đại từ và trạng từ chỉ thời gian/nơi chốn (now → then, tomorrow → the next day…).",
+    "Tường thuật câu hỏi (wh-, if/whether), mệnh lệnh và lời yêu cầu với ask/tell + O + (not) to V; đúng trật tự từ như câu khẳng định.",
+    "Dùng đúng động từ tường thuật và cấu trúc đi kèm: admit, deny, suggest, insist, accuse sb of, apologise for, promise/refuse/offer + to V, advise/warn/remind + O + to V.",
+    "Dùng chính xác khoảng 30 từ và collocation B1–B2 chủ đề du lịch & văn hóa (itinerary, accommodation, heritage, refund, compensation…).",
+    "Đọc hiểu ý chính, chi tiết, suy luận và từ tham chiếu trong bài đọc VSTEP về du lịch và khác biệt văn hóa.",
+    "Viết thư phàn nàn trang trọng (VSTEP Writing Task 1) ít nhất 120 từ: nêu vấn đề, tường thuật điều nhân viên đã nói/hứa, và đưa ra yêu cầu giải quyết."
+  ],
+  "warmUp": "Hãy nhớ một chuyến đi mà có chuyện không như mong đợi (khách sạn ồn, chuyến bay trễ, hướng dẫn viên nói một đằng làm một nẻo…). Thử kể lại bằng tiếng Anh một câu bắt đầu với “The receptionist told me that …” và một câu bắt đầu với “The tour guide promised to …”.",
+  "vocab": [
+    {
+      "id": "u07-v01",
+      "word": "destination",
+      "pos": "n",
+      "ipa": "/ˌdestɪˈneɪʃn/",
+      "meaning": "điểm đến",
+      "example": "Da Lat has become a popular destination for domestic tourists.",
+      "exampleTranslation": "Đà Lạt đã trở thành điểm đến được du khách trong nước ưa chuộng.",
+      "collocations": [
+        "a popular / top tourist destination",
+        "reach your destination"
+      ]
+    },
+    {
+      "id": "u07-v02",
+      "word": "itinerary",
+      "pos": "n",
+      "ipa": "/aɪˈtɪnərəri/",
+      "meaning": "lịch trình chuyến đi",
+      "example": "Our itinerary includes two days in Hue and a boat trip in Hoi An.",
+      "exampleTranslation": "Lịch trình của chúng tôi gồm hai ngày ở Huế và một chuyến đi thuyền ở Hội An.",
+      "collocations": [
+        "plan / draw up an itinerary",
+        "a detailed / flexible itinerary"
+      ]
+    },
+    {
+      "id": "u07-v03",
+      "word": "accommodation",
+      "pos": "n",
+      "ipa": "/əˌkɒməˈdeɪʃn/",
+      "meaning": "chỗ ở (khách sạn, nhà nghỉ…) — không đếm được",
+      "example": "The price includes accommodation and breakfast.",
+      "exampleTranslation": "Giá đã bao gồm chỗ ở và bữa sáng.",
+      "collocations": [
+        "book / find accommodation",
+        "budget accommodation"
+      ]
+    },
+    {
+      "id": "u07-v04",
+      "word": "sightseeing",
+      "pos": "n",
+      "ipa": "/ˈsaɪtsiːɪŋ/",
+      "meaning": "việc tham quan, ngắm cảnh",
+      "example": "We spent the first day sightseeing in the old quarter.",
+      "exampleTranslation": "Chúng tôi dành ngày đầu tiên đi tham quan khu phố cổ.",
+      "collocations": [
+        "go sightseeing",
+        "a sightseeing tour"
+      ]
+    },
+    {
+      "id": "u07-v05",
+      "word": "package holiday",
+      "pos": "n",
+      "ipa": "/ˈpækɪdʒ ˈhɒlədeɪ/",
+      "meaning": "kỳ nghỉ trọn gói (vé, khách sạn, ăn uống do công ty lo)",
+      "example": "A package holiday is convenient, but it leaves little room for surprises.",
+      "exampleTranslation": "Kỳ nghỉ trọn gói thì tiện, nhưng ít chỗ cho những điều bất ngờ.",
+      "collocations": [
+        "book a package holiday",
+        "a package tour"
+      ]
+    },
+    {
+      "id": "u07-v06",
+      "word": "landmark",
+      "pos": "n",
+      "ipa": "/ˈlændmɑːk/",
+      "meaning": "địa danh nổi tiếng, công trình dễ nhận biết",
+      "example": "The Temple of Literature is one of Hanoi's best-known landmarks.",
+      "exampleTranslation": "Văn Miếu là một trong những địa danh nổi tiếng nhất của Hà Nội.",
+      "collocations": [
+        "a historic / famous landmark",
+        "a local landmark"
+      ]
+    },
+    {
+      "id": "u07-v07",
+      "word": "heritage",
+      "pos": "n",
+      "ipa": "/ˈherɪtɪdʒ/",
+      "meaning": "di sản",
+      "example": "The ancient town is a World Heritage Site.",
+      "exampleTranslation": "Phố cổ này là Di sản Thế giới.",
+      "collocations": [
+        "cultural / national heritage",
+        "preserve our heritage"
+      ]
+    },
+    {
+      "id": "u07-v08",
+      "word": "custom",
+      "pos": "n",
+      "ipa": "/ˈkʌstəm/",
+      "meaning": "phong tục, tập quán",
+      "example": "It is a local custom to take off your shoes before entering a house.",
+      "exampleTranslation": "Cởi giày trước khi vào nhà là một phong tục địa phương.",
+      "collocations": [
+        "a local / traditional custom",
+        "respect local customs"
+      ]
+    },
+    {
+      "id": "u07-v09",
+      "word": "tradition",
+      "pos": "n",
+      "ipa": "/trəˈdɪʃn/",
+      "meaning": "truyền thống",
+      "example": "Lantern-making is a tradition that goes back hundreds of years.",
+      "exampleTranslation": "Làm đèn lồng là một truyền thống có từ hàng trăm năm.",
+      "collocations": [
+        "keep / follow a tradition",
+        "break with tradition",
+        "traditional (adj)"
+      ]
+    },
+    {
+      "id": "u07-v10",
+      "word": "multicultural",
+      "pos": "adj",
+      "ipa": "/ˌmʌltiˈkʌltʃərəl/",
+      "meaning": "đa văn hóa",
+      "example": "Singapore is a multicultural society where several languages are spoken.",
+      "exampleTranslation": "Singapore là một xã hội đa văn hóa, nơi nhiều ngôn ngữ được sử dụng.",
+      "collocations": [
+        "a multicultural society / city",
+        "multiculturalism (n)"
+      ]
+    },
+    {
+      "id": "u07-v11",
+      "word": "local cuisine",
+      "pos": "n",
+      "ipa": "/ˈləʊkl kwɪˈziːn/",
+      "meaning": "ẩm thực địa phương",
+      "example": "Trying the local cuisine is the best part of travelling for me.",
+      "exampleTranslation": "Thử ẩm thực địa phương là phần tuyệt nhất của việc đi du lịch với tôi.",
+      "collocations": [
+        "sample / try the local cuisine",
+        "traditional cuisine"
+      ]
+    },
+    {
+      "id": "u07-v12",
+      "word": "souvenir",
+      "pos": "n",
+      "ipa": "/ˌsuːvəˈnɪə(r)/",
+      "meaning": "quà lưu niệm",
+      "example": "I bought a handmade silk scarf as a souvenir.",
+      "exampleTranslation": "Tôi mua một chiếc khăn lụa thủ công làm quà lưu niệm.",
+      "collocations": [
+        "a souvenir shop",
+        "buy a souvenir of …"
+      ]
+    },
+    {
+      "id": "u07-v13",
+      "word": "culture shock",
+      "pos": "n",
+      "ipa": "/ˈkʌltʃə ʃɒk/",
+      "meaning": "cú sốc văn hóa",
+      "example": "Many students experience culture shock during their first month abroad.",
+      "exampleTranslation": "Nhiều sinh viên bị sốc văn hóa trong tháng đầu ở nước ngoài.",
+      "collocations": [
+        "suffer from / experience culture shock",
+        "overcome culture shock"
+      ]
+    },
+    {
+      "id": "u07-v14",
+      "word": "check-in",
+      "pos": "n",
+      "ipa": "/ˈtʃek ɪn/",
+      "meaning": "thủ tục nhận phòng / làm thủ tục lên máy bay",
+      "example": "Check-in at the hotel starts at 2 p.m.",
+      "exampleTranslation": "Việc nhận phòng ở khách sạn bắt đầu lúc 2 giờ chiều.",
+      "collocations": [
+        "online check-in",
+        "the check-in desk",
+        "check in (v)"
+      ]
+    },
+    {
+      "id": "u07-v15",
+      "word": "delay",
+      "pos": "n, v",
+      "ipa": "/dɪˈleɪ/",
+      "meaning": "sự chậm trễ; làm chậm",
+      "example": "Because of a two-hour delay, we missed our connecting flight.",
+      "exampleTranslation": "Vì chuyến bay bị hoãn hai tiếng, chúng tôi lỡ chuyến bay nối.",
+      "collocations": [
+        "a long / unexpected delay",
+        "be delayed by fog",
+        "without delay"
+      ]
+    },
+    {
+      "id": "u07-v16",
+      "word": "refund",
+      "pos": "n, v",
+      "ipa": "/ˈriːfʌnd/ (n), /rɪˈfʌnd/ (v)",
+      "meaning": "tiền hoàn lại; hoàn tiền",
+      "example": "The company refused to give us a refund for the cancelled tour.",
+      "exampleTranslation": "Công ty từ chối hoàn tiền cho chuyến tham quan bị hủy.",
+      "collocations": [
+        "demand / claim / get a full refund",
+        "refund the money"
+      ]
+    },
+    {
+      "id": "u07-v17",
+      "word": "compensation",
+      "pos": "n",
+      "ipa": "/ˌkɒmpenˈseɪʃn/",
+      "meaning": "tiền/khoản bồi thường",
+      "example": "Passengers were offered compensation for the long delay.",
+      "exampleTranslation": "Hành khách được đề nghị bồi thường cho việc chậm trễ kéo dài.",
+      "collocations": [
+        "claim / receive compensation",
+        "compensation for sth",
+        "compensate sb for sth"
+      ]
+    },
+    {
+      "id": "u07-v18",
+      "word": "overbook",
+      "pos": "v",
+      "ipa": "/ˌəʊvəˈbʊk/",
+      "meaning": "nhận đặt chỗ quá số lượng",
+      "example": "The hotel had overbooked, so there was no room for us.",
+      "exampleTranslation": "Khách sạn nhận đặt quá số phòng, nên không còn phòng cho chúng tôi.",
+      "collocations": [
+        "be overbooked",
+        "an overbooked flight"
+      ]
+    },
+    {
+      "id": "u07-v19",
+      "word": "fare",
+      "pos": "n",
+      "ipa": "/feə(r)/",
+      "meaning": "tiền vé (xe buýt, tàu, máy bay…)",
+      "example": "The air fare to Phu Quoc is cheaper in the off-season.",
+      "exampleTranslation": "Giá vé máy bay đến Phú Quốc rẻ hơn vào mùa thấp điểm.",
+      "collocations": [
+        "a bus / train / air fare",
+        "pay the fare",
+        "a single / return fare"
+      ]
+    },
+    {
+      "id": "u07-v20",
+      "word": "luggage",
+      "pos": "n",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "meaning": "hành lý (không đếm được; Mỹ: baggage)",
+      "example": "The airline lost my luggage on the way to Seoul.",
+      "exampleTranslation": "Hãng hàng không làm thất lạc hành lý của tôi trên đường đến Seoul.",
+      "collocations": [
+        "hand luggage",
+        "check in your luggage",
+        "a piece of luggage"
+      ]
+    },
+    {
+      "id": "u07-v21",
+      "word": "off the beaten track",
+      "pos": "phr",
+      "ipa": "/ˌɒf ðə ˌbiːtn ˈtræk/",
+      "meaning": "xa lối mòn du lịch, ít người biết đến",
+      "example": "We stayed in a village that was well off the beaten track.",
+      "exampleTranslation": "Chúng tôi ở trong một ngôi làng hẻo lánh, ít du khách đặt chân tới.",
+      "collocations": [
+        "travel / go off the beaten track",
+        "an off-the-beaten-track destination"
+      ]
+    },
+    {
+      "id": "u07-v22",
+      "word": "breathtaking",
+      "pos": "adj",
+      "ipa": "/ˈbreθteɪkɪŋ/",
+      "meaning": "đẹp đến nghẹt thở, ngoạn mục",
+      "example": "The view from the mountain pass was breathtaking.",
+      "exampleTranslation": "Khung cảnh từ đèo núi thật ngoạn mục.",
+      "collocations": [
+        "breathtaking scenery / views",
+        "a breathtaking sunset"
+      ]
+    },
+    {
+      "id": "u07-v23",
+      "word": "tourist trap",
+      "pos": "n",
+      "ipa": "/ˈtʊərɪst træp/",
+      "meaning": "nơi bẫy khách du lịch (đắt đỏ, kém chất lượng)",
+      "example": "The restaurant next to the pagoda turned out to be a tourist trap.",
+      "exampleTranslation": "Nhà hàng cạnh ngôi chùa hóa ra là nơi chặt chém du khách.",
+      "collocations": [
+        "avoid a tourist trap",
+        "a typical tourist trap"
+      ]
+    },
+    {
+      "id": "u07-v24",
+      "word": "eco-tourism",
+      "pos": "n",
+      "ipa": "/ˈiːkəʊ ˌtʊərɪzəm/",
+      "meaning": "du lịch sinh thái",
+      "example": "Eco-tourism can bring income to villages without harming nature.",
+      "exampleTranslation": "Du lịch sinh thái có thể mang lại thu nhập cho làng bản mà không hại thiên nhiên.",
+      "collocations": [
+        "promote eco-tourism",
+        "an eco-tourism project"
+      ]
+    },
+    {
+      "id": "u07-v25",
+      "word": "guided tour",
+      "pos": "n",
+      "ipa": "/ˌɡaɪdɪd ˈtʊə(r)/",
+      "meaning": "chuyến tham quan có hướng dẫn viên",
+      "example": "We took a guided tour of the imperial citadel.",
+      "exampleTranslation": "Chúng tôi tham gia một chuyến tham quan có hướng dẫn tại hoàng thành.",
+      "collocations": [
+        "join / go on a guided tour",
+        "a tour guide"
+      ]
+    },
+    {
+      "id": "u07-v26",
+      "word": "reservation",
+      "pos": "n",
+      "ipa": "/ˌrezəˈveɪʃn/",
+      "meaning": "việc đặt chỗ trước (phòng, bàn, vé)",
+      "example": "I made a reservation for a double room three weeks ago.",
+      "exampleTranslation": "Tôi đã đặt trước một phòng đôi từ ba tuần trước.",
+      "collocations": [
+        "make / cancel a reservation",
+        "confirm a reservation",
+        "reserve (v)"
+      ]
+    },
+    {
+      "id": "u07-v27",
+      "word": "disappointing",
+      "pos": "adj",
+      "ipa": "/ˌdɪsəˈpɔɪntɪŋ/",
+      "meaning": "gây thất vọng",
+      "example": "The breakfast was cold and the service was extremely disappointing.",
+      "exampleTranslation": "Bữa sáng nguội lạnh và dịch vụ cực kỳ đáng thất vọng.",
+      "collocations": [
+        "a disappointing experience / result",
+        "be disappointed with / by sth"
+      ]
+    },
+    {
+      "id": "u07-v28",
+      "word": "inconvenience",
+      "pos": "n",
+      "ipa": "/ˌɪnkənˈviːniəns/",
+      "meaning": "sự bất tiện, phiền toái",
+      "example": "We apologise for any inconvenience caused by the change of schedule.",
+      "exampleTranslation": "Chúng tôi xin lỗi vì bất kỳ sự bất tiện nào do thay đổi lịch trình gây ra.",
+      "collocations": [
+        "cause / suffer inconvenience",
+        "great / serious inconvenience",
+        "inconvenient (adj)"
+      ]
+    },
+    {
+      "id": "u07-v29",
+      "word": "reimburse",
+      "pos": "v",
+      "ipa": "/ˌriːɪmˈbɜːs/",
+      "meaning": "hoàn trả (chi phí đã bỏ ra)",
+      "example": "The agency promised to reimburse us for the cost of the taxi.",
+      "exampleTranslation": "Công ty du lịch hứa hoàn trả chúng tôi chi phí taxi.",
+      "collocations": [
+        "reimburse sb for sth",
+        "be reimbursed in full"
+      ]
+    },
+    {
+      "id": "u07-v30",
+      "word": "hospitality",
+      "pos": "n",
+      "ipa": "/ˌhɒspɪˈtæləti/",
+      "meaning": "lòng hiếu khách; ngành dịch vụ khách sạn",
+      "example": "Visitors are often struck by the warm hospitality of local people.",
+      "exampleTranslation": "Du khách thường ấn tượng với lòng hiếu khách nồng hậu của người dân địa phương.",
+      "collocations": [
+        "warm / generous hospitality",
+        "the hospitality industry"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u07-apply-1",
+      "title": "Thư phàn nàn về chuyến tham quan bị hủy (VSTEP Writing Task 1)",
+      "mode": "writing",
+      "situation": "Bạn đã đặt tour 3 ngày tham quan vịnh Hạ Long qua một công ty du lịch, nhưng gặp nhiều vấn đề. Bạn viết thư cho giám đốc công ty để phàn nàn và yêu cầu giải quyết. Đây là dạng Writing Task 1 (thư) của VSTEP.",
+      "prompt": "You recently booked a three-day guided tour of Ha Long Bay with Blue Wave Travel. However, the trip was a disappointment: the second day's cruise was cancelled at the last minute, the hotel was not the one advertised, and a staff member promised you a refund that you have not received.\n\nWrite a letter to the manager of the company. In your letter:\n- explain what went wrong\n- say what the staff told or promised you\n- tell the manager what you would like the company to do\n\nYou do not need to write any addresses. Begin your letter as follows: Dear Sir or Madam,\n\nWrite at least 120 words.",
+      "register": "formal",
+      "minWords": 120,
+      "mustUse": [
+        "Ít nhất 2 câu tường thuật (He/She told me that…; promised to…; said that…)",
+        "Ít nhất 2 động từ tường thuật khác nhau với đúng cấu trúc (promise to V, apologise for V-ing, refuse to V, assure sb that…)",
+        "Cụm yêu cầu lịch sự: I would be grateful if you could… / I would like to request…"
+      ],
+      "checklist": [
+        "Mở đầu bằng Dear Sir or Madam và câu nêu mục đích: I am writing to complain about…",
+        "Nêu đủ 3 vấn đề (chuyến du thuyền bị hủy, khách sạn sai, chưa được hoàn tiền) theo thứ tự rõ ràng",
+        "Có ít nhất 2 câu tường thuật đúng thì (told me that the cruise had been cancelled; promised to refund…)",
+        "Có đề nghị cụ thể (hoàn tiền / bồi thường) và hạn chót hợp lý (within 14 days)",
+        "Văn phong trang trọng: không viết tắt (didn't, I'm), không từ suồng sã, giọng bình tĩnh và lịch sự",
+        "Kết thư bằng I look forward to your prompt reply và ký Yours faithfully, + tên (vì mở đầu Dear Sir or Madam)",
+        "Đủ ít nhất 120 từ, chia 3–4 đoạn ngắn"
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI am writing to complain about the three-day Ha Long Bay tour that I booked with your company last month (reservation number HL2047). Unfortunately, the trip did not match the description in your brochure.\n\nFirstly, on the second day, a member of your staff told me that the cruise had been cancelled because of the weather, although other companies were operating normally that morning. Secondly, the hotel was not the one advertised. When I asked the receptionist why we had been moved, she explained that your agency had overbooked the original hotel, and she apologised for causing the inconvenience. The room was small, noisy and far from the harbour.\n\nMost seriously, the tour guide promised to arrange a full refund for the cancelled cruise as soon as I returned. Three weeks later, I have received nothing, and nobody has answered my emails.\n\nI would therefore be grateful if you could refund the cruise fare of 1,200,000 dong and offer some compensation for the poor accommodation within 14 days. Otherwise, I will have to contact the consumer protection office.\n\nI look forward to your prompt reply.\n\nYours faithfully,\nTran Minh Anh",
+      "modelNotes": "Bài mẫu khoảng 190 từ, 5 đoạn ngắn. **Mở thư**: _I am writing to complain about…_ nêu rõ mục đích và mã đặt chỗ. **Thân thư**: ba vấn đề theo thứ tự _Firstly / Secondly / Most seriously_. **Tường thuật**: _told me that the cruise had been cancelled_ (lùi thì: is cancelled → had been cancelled), _explained that your agency had overbooked_, _apologised for causing_ (apologise for + V-ing), _promised to arrange_ (promise + to V). **Yêu cầu**: _I would be grateful if you could refund…_ + thời hạn _within 14 days_ + hậu quả _Otherwise…_ (giọng cứng nhưng vẫn lịch sự). **Kết**: _I look forward to your prompt reply_; _Yours faithfully_ đi với Dear Sir or Madam. Không có viết tắt, không có từ cảm xúc quá mạnh.",
+      "theoryTags": [
+        "EN-WR-T1-COMPLAINT-U07",
+        "EN-GR-REPORTED-STATEMENTS-U07",
+        "EN-GR-REPORTING-VERBS-U07"
+      ]
+    },
+    {
+      "id": "u07-apply-2",
+      "title": "Nói về du lịch và văn hóa (VSTEP Speaking Part 1)",
+      "mode": "speaking",
+      "situation": "Giám khảo hỏi bạn vài câu về du lịch và trải nghiệm văn hóa. Trả lời mỗi câu trong khoảng 20–30 giây, 2–3 câu, có lý do hoặc ví dụ; ở câu 3 và 4 hãy tường thuật lại lời người khác.",
+      "prompt": "Let's talk about travelling.\n1. Do you prefer travelling alone, with friends, or with your family? Why?\n2. What kind of accommodation do you usually choose when you travel?\n3. Has anyone given you useful advice before a trip? What did they say?\n4. Tell me about a time when something went wrong on a trip. What did people tell you or promise to do?",
+      "mustUse": [
+        "Ít nhất 2 câu tường thuật ở câu 3 và 4 (She told me that…, He advised me to…, They promised to…)",
+        "Ít nhất 3 từ vựng của bài (itinerary, accommodation, refund, delay, sightseeing…)",
+        "Lùi thì đúng khi kể lại lời nói trong quá khứ"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp câu hỏi ngay câu đầu, sau đó thêm lý do hoặc ví dụ",
+        "Câu 3 dùng đúng advise/tell/warn/remind + O + to V (My cousin advised me to book early) hoặc suggest + V-ing",
+        "Câu 4 tường thuật đúng thì (He said that the flight had been delayed), không nhầm say me / tell that",
+        "Dùng ít nhất 3 từ vựng của bài một cách tự nhiên",
+        "Nói trôi chảy, có từ nối (Actually, Luckily, In the end…); được phép viết tắt khi nói"
+      ],
+      "modelAnswer": "1. I usually prefer travelling with friends. We can share the costs, and it's more fun to explore new places together.\n2. I normally choose budget accommodation, like a small homestay. It's cheap, and the hosts often give me tips about the local cuisine.\n3. Yes. Before my trip to Da Nang, my cousin advised me to book my hotel early because it was the holiday season. She also told me that I should avoid the beach at noon, and she suggested visiting the Marble Mountains in the morning. It was really helpful.\n4. Last summer our flight to Phu Quoc was delayed for five hours. The airline staff told us that the plane had had a technical problem, and they promised to give us free meals. In the end, they refused to pay compensation, but they did apologise for the inconvenience, and I enjoyed the trip anyway.",
+      "modelNotes": "Câu trả lời nói nên **được phép viết tắt**. Mỗi câu: trả lời thẳng → lý do/ví dụ. Câu 3: _advised me to book_ (advise + O + to V), _told me that I should avoid_ (tell + O + that), _suggested visiting_ (suggest + V-ing). Câu 4: _told us that the plane had had a technical problem_ (lùi thì: has had → had had), _promised to give_, _refused to pay_, _apologised for the inconvenience_ (apologise for + danh từ). Dùng từ vựng: _accommodation, local cuisine, delayed, compensation, inconvenience_.",
+      "theoryTags": [
+        "EN-SK-SPEAK-P1-U07",
+        "EN-GR-REPORTING-VERBS-U07",
+        "EN-GR-REPORTED-STATEMENTS-U07"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Câu tường thuật (statements)**: say/tell + (that) + mệnh đề; **lùi một thì** khi động từ tường thuật ở quá khứ: am/is → was, do/does → did, have done → had done, did → had done, will → would, can → could, may → might, must → had to.",
+      "**Không lùi thì** khi động từ tường thuật ở hiện tại (She says…), khi sự việc vẫn đúng ở hiện tại, hoặc khi đã là would/could/might/should/had done. Nhớ **đổi đại từ** theo người nói và **trạng từ**: now → then, today → that day, yesterday → the day before, tomorrow → the next day, ago → before, here → there, this → that.",
+      "**Tường thuật câu hỏi**: dùng trật tự **câu khẳng định**, bỏ do/does/did và bỏ dấu hỏi; wh-question giữ từ để hỏi (asked where I had stayed), câu hỏi yes/no dùng **if / whether** (asked if I had a reservation).",
+      "**Mệnh lệnh/yêu cầu**: tell/ask/order/warn + O + **(not) to V** (told us not to touch). **tell** cần tân ngữ trực tiếp (told me), **say** thì không (said to me).",
+      "**Động từ tường thuật theo cấu trúc**: + that (explain, complain, mention, admit, claim); + to V (promise, refuse, offer, agree, threaten); + O + to V (advise, warn, remind, invite, encourage, persuade); + V-ing (admit, deny, suggest, recommend); + giới từ + V-ing (apologise for, accuse sb of, insist on, blame sb for). **suggest** không đi với O + to V.",
+      "**Từ vựng du lịch & văn hóa**: học theo cụm (book accommodation, plan an itinerary, claim a refund, receive compensation, respect local customs, off the beaten track).",
+      "**Đọc hiểu**: câu ý chính, chi tiết, suy luận, từ tham chiếu; để ý động từ tường thuật trong bài (claim, admit, insist…) vì chúng cho biết thái độ của người nói/tác giả.",
+      "**Thư phàn nàn (Task 1)**: mở thư nêu mục đích → trình bày vấn đề theo thứ tự (kể cả điều nhân viên đã nói/hứa) → yêu cầu giải quyết + thời hạn → kết lịch sự; trang trọng, không viết tắt, ≥ 120 từ."
+    ],
+    "phrases": [
+      {
+        "text": "The receptionist told me that the room would be ready by noon.",
+        "translation": "Lễ tân nói với tôi rằng phòng sẽ sẵn sàng trước buổi trưa."
+      },
+      {
+        "text": "She said that she had lost her passport the day before.",
+        "translation": "Cô ấy nói rằng cô ấy đã làm mất hộ chiếu hôm trước."
+      },
+      {
+        "text": "The guide asked us whether we had signed the form.",
+        "translation": "Hướng dẫn viên hỏi chúng tôi đã ký vào mẫu đơn chưa."
+      },
+      {
+        "text": "The officer told us not to leave our bags unattended.",
+        "translation": "Nhân viên dặn chúng tôi không được để hành lý không người trông."
+      },
+      {
+        "text": "The agency promised to refund the full amount within a week.",
+        "translation": "Công ty du lịch hứa hoàn lại đủ số tiền trong vòng một tuần."
+      },
+      {
+        "text": "He apologised for losing our luggage.",
+        "translation": "Anh ấy xin lỗi vì làm thất lạc hành lý của chúng tôi."
+      },
+      {
+        "text": "I am writing to complain about the standard of service during my stay.",
+        "translation": "Tôi viết thư này để phàn nàn về chất lượng dịch vụ trong thời gian tôi lưu trú."
+      },
+      {
+        "text": "I would be grateful if you could refund the cost of the tour.",
+        "translation": "Tôi sẽ rất biết ơn nếu quý công ty có thể hoàn lại chi phí của chuyến tham quan."
+      },
+      {
+        "text": "I look forward to your prompt reply.",
+        "translation": "Tôi mong sớm nhận được phản hồi của quý công ty."
+      }
+    ]
+  }
+}

@@ -1,0 +1,543 @@
+{
+  "id": "u14-arts",
+  "objectives": [
+    "Dùng đúng các từ nối tương phản và nhượng bộ (although, despite / in spite of, however, nevertheless, whereas, while) và phân biệt loại từ đứng sau mỗi từ nối.",
+    "Dùng từ nối bổ sung, nguyên nhân – kết quả, ví dụ, trình tự (moreover, in addition, because of, due to, as a result, for instance…) để liên kết đoạn văn mạch lạc.",
+    "Dùng đúng mạo từ a / an / the / không mạo từ và các lượng từ (much, many, a few, few, a little, little, each, every, the number of / a number of).",
+    "Dùng chính xác khoảng 30 từ và collocation B1–B2 chủ đề nghệ thuật & di sản (preserve cultural heritage, pass down traditions, hold an exhibition…).",
+    "Đọc hiểu mạch lập luận, thái độ tác giả, từ tham chiếu và viết bài luận tổng hợp (Discuss both views + opinion) đủ 4 đoạn, ít nhất 250 từ."
+  ],
+  "warmUp": "Ở quê bạn có lễ hội, nghề thủ công hoặc công trình cổ nào đáng tự hào? Hãy thử nói bằng tiếng Anh hai câu: một câu bắt đầu với “Although …” và một câu có “whereas …” để so sánh truyền thống với cuộc sống hiện đại.",
+  "vocab": [
+    {
+      "id": "u14-v01",
+      "word": "heritage",
+      "pos": "n",
+      "ipa": "/ˈherɪtɪdʒ/",
+      "meaning": "di sản (truyền thống, công trình, giá trị được truyền lại)",
+      "example": "The old town is an important part of the nation's cultural heritage.",
+      "exampleTranslation": "Phố cổ là một phần quan trọng trong di sản văn hóa của dân tộc.",
+      "collocations": [
+        "cultural / national heritage",
+        "preserve / protect our heritage",
+        "a heritage site"
+      ]
+    },
+    {
+      "id": "u14-v02",
+      "word": "World Heritage Site",
+      "pos": "n",
+      "ipa": "/ˌwɜːld ˈherɪtɪdʒ saɪt/",
+      "meaning": "di sản thế giới (do UNESCO công nhận)",
+      "example": "Hoi An Ancient Town was recognised as a World Heritage Site in 1999.",
+      "exampleTranslation": "Phố cổ Hội An được công nhận là Di sản thế giới năm 1999.",
+      "collocations": [
+        "be designated / listed as a World Heritage Site",
+        "a UNESCO World Heritage Site"
+      ]
+    },
+    {
+      "id": "u14-v03",
+      "word": "cultural identity",
+      "pos": "n",
+      "ipa": "/ˈkʌltʃərəl aɪˈdentəti/",
+      "meaning": "bản sắc văn hóa",
+      "example": "Traditional festivals help communities maintain their cultural identity.",
+      "exampleTranslation": "Các lễ hội truyền thống giúp cộng đồng giữ gìn bản sắc văn hóa.",
+      "collocations": [
+        "maintain / lose cultural identity",
+        "a sense of identity",
+        "national identity"
+      ]
+    },
+    {
+      "id": "u14-v04",
+      "word": "masterpiece",
+      "pos": "n",
+      "ipa": "/ˈmɑːstəpiːs/",
+      "meaning": "kiệt tác",
+      "example": "This painting is widely regarded as the artist's masterpiece.",
+      "exampleTranslation": "Bức tranh này được xem là kiệt tác của họa sĩ.",
+      "collocations": [
+        "a literary / artistic masterpiece",
+        "create / produce a masterpiece",
+        "a true masterpiece"
+      ]
+    },
+    {
+      "id": "u14-v05",
+      "word": "exhibition",
+      "pos": "n",
+      "ipa": "/ˌeksɪˈbɪʃn/",
+      "meaning": "cuộc triển lãm",
+      "example": "The museum is holding an exhibition of ancient pottery.",
+      "exampleTranslation": "Bảo tàng đang tổ chức triển lãm gốm cổ.",
+      "collocations": [
+        "hold / host an exhibition",
+        "an exhibition of / on …",
+        "exhibit (v)"
+      ]
+    },
+    {
+      "id": "u14-v06",
+      "word": "gallery",
+      "pos": "n",
+      "ipa": "/ˈɡæləri/",
+      "meaning": "phòng tranh, phòng trưng bày",
+      "example": "The gallery displays works by young local artists.",
+      "exampleTranslation": "Phòng tranh trưng bày tác phẩm của các nghệ sĩ trẻ địa phương.",
+      "collocations": [
+        "an art gallery",
+        "a gallery owner",
+        "visit a gallery"
+      ]
+    },
+    {
+      "id": "u14-v07",
+      "word": "sculpture",
+      "pos": "n",
+      "ipa": "/ˈskʌlptʃə(r)/",
+      "meaning": "tác phẩm điêu khắc; nghệ thuật điêu khắc",
+      "example": "A huge stone sculpture stands at the entrance of the park.",
+      "exampleTranslation": "Một tác phẩm điêu khắc đá khổng lồ đứng ở lối vào công viên.",
+      "collocations": [
+        "a stone / bronze sculpture",
+        "carve a sculpture",
+        "sculptor (n)"
+      ]
+    },
+    {
+      "id": "u14-v08",
+      "word": "artefact",
+      "pos": "n",
+      "ipa": "/ˈɑːtɪfækt/",
+      "meaning": "cổ vật, hiện vật",
+      "example": "Archaeologists discovered several bronze artefacts near the river.",
+      "exampleTranslation": "Các nhà khảo cổ phát hiện nhiều cổ vật bằng đồng gần con sông.",
+      "collocations": [
+        "an ancient / historical artefact",
+        "excavate / display artefacts"
+      ]
+    },
+    {
+      "id": "u14-v09",
+      "word": "craftsmanship",
+      "pos": "n",
+      "ipa": "/ˈkrɑːftsmənʃɪp/",
+      "meaning": "tay nghề thủ công, sự khéo léo",
+      "example": "The craftsmanship of these lacquer boxes is remarkable.",
+      "exampleTranslation": "Tay nghề làm những chiếc hộp sơn mài này thật đáng kinh ngạc.",
+      "collocations": [
+        "fine / traditional craftsmanship",
+        "a high standard of craftsmanship",
+        "craftsman (n)"
+      ]
+    },
+    {
+      "id": "u14-v10",
+      "word": "folk art",
+      "pos": "n",
+      "ipa": "/ˈfəʊk ɑːt/",
+      "meaning": "nghệ thuật dân gian",
+      "example": "Dong Ho paintings are a famous form of Vietnamese folk art.",
+      "exampleTranslation": "Tranh Đông Hồ là một loại hình nghệ thuật dân gian nổi tiếng của Việt Nam.",
+      "collocations": [
+        "folk music / dance / songs",
+        "a folk festival",
+        "folk tradition"
+      ]
+    },
+    {
+      "id": "u14-v11",
+      "word": "traditional",
+      "pos": "adj",
+      "ipa": "/trəˈdɪʃənl/",
+      "meaning": "truyền thống",
+      "example": "Many families still prepare traditional dishes for the New Year.",
+      "exampleTranslation": "Nhiều gia đình vẫn chuẩn bị các món ăn truyền thống cho dịp Tết.",
+      "collocations": [
+        "traditional values / costume / music",
+        "a traditional craft",
+        "tradition (n)"
+      ]
+    },
+    {
+      "id": "u14-v12",
+      "word": "authentic",
+      "pos": "adj",
+      "ipa": "/ɔːˈθentɪk/",
+      "meaning": "thật, chính gốc, đích thực",
+      "example": "Tourists want to try authentic local food, not food made for visitors.",
+      "exampleTranslation": "Du khách muốn thử món ăn địa phương đích thực, không phải món làm riêng cho khách.",
+      "collocations": [
+        "authentic cuisine / experience",
+        "an authentic document",
+        "authenticity (n)"
+      ]
+    },
+    {
+      "id": "u14-v13",
+      "word": "ancient",
+      "pos": "adj",
+      "ipa": "/ˈeɪnʃənt/",
+      "meaning": "cổ đại, rất cổ",
+      "example": "The ancient citadel is more than a thousand years old.",
+      "exampleTranslation": "Tòa thành cổ này đã hơn một nghìn năm tuổi.",
+      "collocations": [
+        "an ancient civilisation / temple",
+        "ancient history",
+        "in ancient times"
+      ]
+    },
+    {
+      "id": "u14-v14",
+      "word": "landmark",
+      "pos": "n",
+      "ipa": "/ˈlændmɑːk/",
+      "meaning": "địa danh nổi bật, công trình biểu tượng",
+      "example": "The Temple of Literature is one of Hanoi's best-known landmarks.",
+      "exampleTranslation": "Văn Miếu là một trong những địa danh nổi tiếng nhất Hà Nội.",
+      "collocations": [
+        "a historic / famous landmark",
+        "a local landmark",
+        "a landmark decision"
+      ]
+    },
+    {
+      "id": "u14-v15",
+      "word": "historic",
+      "pos": "adj",
+      "ipa": "/hɪˈstɒrɪk/",
+      "meaning": "có ý nghĩa lịch sử, đáng ghi nhớ",
+      "example": "Visitors can walk through the historic centre of the city.",
+      "exampleTranslation": "Du khách có thể đi dạo qua khu trung tâm lịch sử của thành phố.",
+      "collocations": [
+        "a historic building / event / moment",
+        "historic site",
+        "historical (thuộc về lịch sử)"
+      ]
+    },
+    {
+      "id": "u14-v16",
+      "word": "restore",
+      "pos": "v",
+      "ipa": "/rɪˈstɔː(r)/",
+      "meaning": "trùng tu, khôi phục",
+      "example": "Volunteers worked for months to restore the old pagoda.",
+      "exampleTranslation": "Các tình nguyện viên đã làm việc nhiều tháng để trùng tu ngôi chùa cổ.",
+      "collocations": [
+        "restore a building / painting",
+        "carefully restored",
+        "restoration (n)"
+      ]
+    },
+    {
+      "id": "u14-v17",
+      "word": "preserve",
+      "pos": "v",
+      "ipa": "/prɪˈzɜːv/",
+      "meaning": "bảo tồn, gìn giữ",
+      "example": "We have a duty to preserve these traditions for future generations.",
+      "exampleTranslation": "Chúng ta có trách nhiệm gìn giữ những truyền thống này cho các thế hệ tương lai.",
+      "collocations": [
+        "preserve heritage / culture / traditions",
+        "well preserved",
+        "preservation (n)"
+      ]
+    },
+    {
+      "id": "u14-v18",
+      "word": "pass down",
+      "pos": "phr v",
+      "ipa": "/pɑːs ˈdaʊn/",
+      "meaning": "truyền lại (cho thế hệ sau)",
+      "example": "The recipe has been passed down in our family for generations.",
+      "exampleTranslation": "Công thức này đã được truyền lại trong gia đình chúng tôi qua nhiều thế hệ.",
+      "collocations": [
+        "pass down traditions / skills / stories",
+        "from generation to generation",
+        "be handed down"
+      ]
+    },
+    {
+      "id": "u14-v19",
+      "word": "generation",
+      "pos": "n",
+      "ipa": "/ˌdʒenəˈreɪʃn/",
+      "meaning": "thế hệ",
+      "example": "Older generations often worry that young people forget their roots.",
+      "exampleTranslation": "Các thế hệ lớn tuổi thường lo rằng người trẻ quên cội nguồn.",
+      "collocations": [
+        "the older / younger generation",
+        "future generations",
+        "for generations"
+      ]
+    },
+    {
+      "id": "u14-v20",
+      "word": "ancestor",
+      "pos": "n",
+      "ipa": "/ˈænsestə(r)/",
+      "meaning": "tổ tiên",
+      "example": "Many Vietnamese families have an altar to honour their ancestors.",
+      "exampleTranslation": "Nhiều gia đình Việt Nam có bàn thờ để tưởng nhớ tổ tiên.",
+      "collocations": [
+        "honour / worship ancestors",
+        "our ancestors",
+        "ancestral (adj)"
+      ]
+    },
+    {
+      "id": "u14-v21",
+      "word": "ceremony",
+      "pos": "n",
+      "ipa": "/ˈserəməni/",
+      "meaning": "nghi lễ, lễ",
+      "example": "The opening ceremony of the festival included traditional drumming.",
+      "exampleTranslation": "Lễ khai mạc của lễ hội có phần trống truyền thống.",
+      "collocations": [
+        "hold / attend a ceremony",
+        "a wedding / opening ceremony",
+        "a traditional ceremony"
+      ]
+    },
+    {
+      "id": "u14-v22",
+      "word": "festival",
+      "pos": "n",
+      "ipa": "/ˈfestɪvl/",
+      "meaning": "lễ hội, liên hoan",
+      "example": "The harvest festival is held in the village every autumn.",
+      "exampleTranslation": "Lễ hội mùa gặt được tổ chức ở làng mỗi mùa thu.",
+      "collocations": [
+        "hold / organise a festival",
+        "a music / folk festival",
+        "attend a festival"
+      ]
+    },
+    {
+      "id": "u14-v23",
+      "word": "performance",
+      "pos": "n",
+      "ipa": "/pəˈfɔːməns/",
+      "meaning": "buổi biểu diễn; màn trình diễn",
+      "example": "The performance was so moving that many people in the audience cried.",
+      "exampleTranslation": "Buổi biểu diễn cảm động đến mức nhiều khán giả bật khóc.",
+      "collocations": [
+        "give / put on a performance",
+        "a live performance",
+        "perform (v), performer (n)"
+      ]
+    },
+    {
+      "id": "u14-v24",
+      "word": "audience",
+      "pos": "n",
+      "ipa": "/ˈɔːdiəns/",
+      "meaning": "khán giả, người xem",
+      "example": "The theatre was packed with a large and enthusiastic audience.",
+      "exampleTranslation": "Nhà hát chật kín một lượng khán giả đông đảo và nhiệt tình.",
+      "collocations": [
+        "attract / draw a large audience",
+        "a target audience",
+        "the audience applauded"
+      ]
+    },
+    {
+      "id": "u14-v25",
+      "word": "curator",
+      "pos": "n",
+      "ipa": "/kjʊˈreɪtə(r)/",
+      "meaning": "người phụ trách bảo tàng, giám tuyển",
+      "example": "The curator explained how each artefact was found.",
+      "exampleTranslation": "Người phụ trách giải thích từng hiện vật đã được tìm thấy như thế nào.",
+      "collocations": [
+        "a museum curator",
+        "the chief curator",
+        "curate (v)"
+      ]
+    },
+    {
+      "id": "u14-v26",
+      "word": "funding",
+      "pos": "n",
+      "ipa": "/ˈfʌndɪŋ/",
+      "meaning": "kinh phí, nguồn vốn",
+      "example": "The project could not continue because the funding had run out.",
+      "exampleTranslation": "Dự án không thể tiếp tục vì kinh phí đã cạn.",
+      "collocations": [
+        "secure / receive funding",
+        "public / government funding",
+        "a lack of funding"
+      ]
+    },
+    {
+      "id": "u14-v27",
+      "word": "tourist attraction",
+      "pos": "n",
+      "ipa": "/ˈtʊərɪst əˌtrækʃn/",
+      "meaning": "điểm thu hút khách du lịch",
+      "example": "The floating market has become a major tourist attraction.",
+      "exampleTranslation": "Chợ nổi đã trở thành một điểm thu hút khách du lịch lớn.",
+      "collocations": [
+        "a major / popular tourist attraction",
+        "visit an attraction",
+        "cultural tourism"
+      ]
+    },
+    {
+      "id": "u14-v28",
+      "word": "inspire",
+      "pos": "v",
+      "ipa": "/ɪnˈspaɪə(r)/",
+      "meaning": "truyền cảm hứng",
+      "example": "Her grandmother's stories inspired her to become a writer.",
+      "exampleTranslation": "Những câu chuyện của bà đã truyền cảm hứng để cô trở thành nhà văn.",
+      "collocations": [
+        "inspire sb to do sth",
+        "inspire a generation",
+        "inspiration (n), inspiring (adj)"
+      ]
+    },
+    {
+      "id": "u14-v29",
+      "word": "depict",
+      "pos": "v",
+      "ipa": "/dɪˈpɪkt/",
+      "meaning": "miêu tả, khắc họa (bằng tranh, tượng, văn)",
+      "example": "The mural depicts scenes from daily life in the 18th century.",
+      "exampleTranslation": "Bức tranh tường khắc họa cảnh sinh hoạt hằng ngày thế kỷ 18.",
+      "collocations": [
+        "depict a scene / event",
+        "be depicted as …",
+        "depiction (n)"
+      ]
+    },
+    {
+      "id": "u14-v30",
+      "word": "appreciate",
+      "pos": "v",
+      "ipa": "/əˈpriːʃieɪt/",
+      "meaning": "trân trọng, thưởng thức, đánh giá cao",
+      "example": "It takes time to appreciate the beauty of traditional poetry.",
+      "exampleTranslation": "Cần có thời gian để thưởng thức vẻ đẹp của thơ ca truyền thống.",
+      "collocations": [
+        "appreciate art / music / beauty",
+        "fully appreciate",
+        "appreciation (n)"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u14-apply-1",
+      "title": "Bài luận tổng hợp: nên chi tiền bảo tồn di sản hay không?",
+      "mode": "writing",
+      "situation": "Bạn đang luyện VSTEP Writing Task 2. Đề cho hai quan điểm trái ngược về việc dùng ngân sách nhà nước cho di sản văn hóa. Bạn cần bàn cả hai quan điểm và nêu ý kiến riêng — dạng luận tổng hợp.",
+      "prompt": "Some people believe that governments should spend money on preserving traditional buildings, festivals and crafts. Others think that this money should be used for more important things, such as healthcare and education.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "register": "formal",
+      "minWords": 250,
+      "mustUse": [
+        "Ít nhất 3 từ nối thuộc các nhóm khác nhau (tương phản: although / despite / however / whereas; bổ sung: moreover / in addition; ví dụ: for instance)",
+        "Đúng mạo từ khi nói chung chung (cultural heritage, art, public money… không có the) và ít nhất 2 lượng từ phù hợp (a large number of, a great deal of, few, several…)"
+      ],
+      "checklist": [
+        "Mở bài 2–3 câu: paraphrase đề + luận đề nêu rõ sẽ bàn cả hai quan điểm và có ý kiến riêng",
+        "Thân bài 1 trình bày quan điểm ủng hộ bảo tồn: ít nhất 2 lý do, có ví dụ cụ thể",
+        "Thân bài 2 trình bày quan điểm ưu tiên việc khác: ít nhất 2 lý do, dùng từ nối tương phản để chuyển ý",
+        "Đoạn 3 hoặc kết bài nêu rõ lập trường cá nhân (không chỉ liệt kê), nhất quán với mở bài",
+        "Mỗi đoạn có câu chủ đề rõ ràng; không dùng although … but, không dùng despite + mệnh đề, không dùng because of + mệnh đề",
+        "Kiểm tra mạo từ (a/an/the/zero) và số ít – số nhiều của danh từ trước khi nộp",
+        "Kết bài tóm tắt và nhắc lại lập trường, không thêm ý mới; văn phong trang trọng, không viết tắt; đủ ít nhất 250 từ"
+      ],
+      "modelAnswer": "Traditional buildings, festivals and crafts are often described as a nation's heritage. Some people believe that governments should pay to protect them, whereas others argue that public money should go to more urgent needs. This essay will discuss both views before explaining why I support a balanced approach.\n\nThose who favour heritage spending have strong arguments. Firstly, old buildings and customs give a community its cultural identity; once a temple or a craft village disappears, it can never be replaced. Such places also teach children where their families come from. Moreover, heritage sites are major tourist attractions, so a restored area can create a large number of jobs for local people. For instance, many small towns have recovered economically because visitors come to see their ancient streets.\n\nHowever, critics make a fair point. Public money is limited, and there are still many families without adequate healthcare or good schools. Although a museum may be beautiful, it cannot treat the sick or teach children to read. In addition, preserving heritage can be very expensive, and only a few projects ever earn enough from tickets to pay for themselves.\n\nIn my opinion, governments should not have to choose between the past and the future. Despite the pressure on budgets, a small share of public funding should be reserved for heritage, provided that essential services come first. Private companies and ordinary citizens can also help by donating money, sharing skills or volunteering at local events. In conclusion, cultural heritage deserves protection, as long as the protection does not harm people's basic needs.",
+      "modelNotes": "Bài mẫu khoảng 260 từ, đúng dàn 4 đoạn cho đề **Discuss both views + give your opinion**. **Mở bài**: câu 1 paraphrase đề (_traditional buildings, festivals and crafts_ → _a nation's heritage_), câu 2 dùng _whereas_ nêu hai quan điểm, câu 3 là luận đề có hứa hẹn ý kiến riêng. **Thân bài 1** (ủng hộ bảo tồn): lý do 1 về bản sắc văn hóa (_Firstly_), lý do 2 về du lịch và việc làm (_Moreover_), có ví dụ (_For instance_). **Thân bài 2** (quan điểm đối lập): bắt đầu bằng _However_, dùng _Although a museum may be beautiful, it cannot treat the sick…_ (although + mệnh đề, không có but) và _In addition_. **Đoạn 4**: nêu lập trường _In my opinion…_ với _Despite the pressure on budgets_ (despite + cụm danh từ) và _provided that_, _as long as_; kết luận không thêm ý mới. **Mạo từ & lượng từ**: _cultural heritage_, _public money_, _healthcare_ (không mạo từ khi nói chung); _a large number of jobs_, _a small share of_, _only a few projects_.",
+      "theoryTags": [
+        "EN-WR-T2-GENERAL-U14",
+        "EN-GR-LINKERS-U14",
+        "EN-GR-LINKERS-ADD-U14",
+        "EN-GR-ARTICLES-QUANT-U14",
+        "EN-GR-QUANT-U14"
+      ]
+    },
+    {
+      "id": "u14-apply-2",
+      "title": "Nói về nghệ thuật và truyền thống (VSTEP Speaking Part 1)",
+      "mode": "speaking",
+      "situation": "Giám khảo hỏi bạn một số câu về nghệ thuật, lễ hội và truyền thống ở nơi bạn sống. Trả lời mỗi câu trong khoảng 20–30 giây, 2–3 câu, có lý do hoặc ví dụ.",
+      "prompt": "Let's talk about arts and traditions.\n1. What kind of art or music do you enjoy most?\n2. Is there a traditional festival or custom in your hometown that you like? Why?\n3. Do you think young people today are interested in traditional culture? Why or why not?\n4. Have you ever visited a museum or a historic place? What was it like?",
+      "mustUse": [
+        "Ít nhất 2 từ nối tương phản khác nhau (although / whereas / however / but)",
+        "Ít nhất 1 từ nối bổ sung hoặc kết quả (also / moreover / so / as a result)",
+        "Mạo từ đúng: a / an / the và zero article khi nói chung (I love music; the festival in my hometown)",
+        "Ít nhất 1 lượng từ (a few, many, most, every…)"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp câu hỏi ngay câu đầu, sau đó thêm lý do/ví dụ",
+        "Dùng ít nhất 3 từ vựng của bài (heritage, exhibition, ancient, preserve, pass down, audience, performance…)",
+        "Câu 3 có hai phía (although / whereas) rồi nêu ý kiến riêng",
+        "Câu 4 kể có chi tiết: ở đâu, thấy gì, cảm giác ra sao; dùng quá khứ đơn",
+        "Dùng a / an / the đúng khi kể lần đầu và nhắc lại; nói tự nhiên bằng dạng viết tắt nhưng vẫn đúng ngữ pháp"
+      ],
+      "modelAnswer": "1. I enjoy folk music most. I find it relaxing, and the lyrics often tell stories about daily life, so I listen to it while I study.\n2. I really like the Mid-Autumn Festival in my hometown. Every family makes lanterns, and a few of the older people tell stories about the moon. It's also a great chance for relatives to get together.\n3. I think it depends. Although many young people prefer pop music and online games, a number of them are becoming interested in traditional culture again. For example, some of my friends have joined a traditional dance club, whereas others only enjoy modern entertainment.\n4. Yes, last year I visited an exhibition of ancient pottery in a history museum in Hanoi. It was fascinating because the guide explained how each piece was made. However, there were so many people that I couldn't see everything, so I'd like to go back on a weekday.",
+      "modelNotes": "Đây là câu trả lời nói nên **được phép viết tắt** (It's, I'd). Mỗi câu: trả lời thẳng → thêm lý do/ví dụ. Câu 1: _folk music_ không có mạo từ (nói chung). Câu 2: _the Mid-Autumn Festival_ (tên lễ hội cụ thể có the), _Every family_ (every + số ít), _a few of the older people_ (a few + of + the + số nhiều). Câu 3: dùng _Although … , a number of them …_ (không có but) và _whereas_ để so sánh hai nhóm bạn. Câu 4: _an exhibition_ (âm nguyên âm) → _the guide_ (đã xác định); _However_ ở đầu câu mới để chỉ ý đối lập; _so many people_ + _so_ chỉ kết quả.",
+      "theoryTags": [
+        "EN-GR-LINKERS-U14",
+        "EN-GR-LINKERS-ADD-U14",
+        "EN-GR-ARTICLES-QUANT-U14",
+        "EN-GR-QUANT-U14"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Although / though / even though** + mệnh đề; **despite / in spite of** + danh từ, V-ing hoặc the fact that + mệnh đề. **Không** dùng although … but trong một câu; **không** viết despite of.",
+      "**However / nevertheless** mở một câu mới (dấu chấm hoặc chấm phẩy) và luôn có dấu phẩy sau; **whereas / while** nối hai vế đối lập giữa hai đối tượng.",
+      "Từ nối **bổ sung**: moreover, furthermore, in addition (to). **Kết quả**: therefore, as a result, consequently, so. **Nguyên nhân**: because + mệnh đề; because of / due to + danh từ. **Ví dụ**: for example, for instance, such as.",
+      "**a / an** theo **âm** (an hour, a university); **the** khi đã xác định, duy nhất, so sánh nhất; **không mạo từ** khi nói chung về danh từ số nhiều/không đếm được (Art inspires people) và với đa số tên riêng (Vietnam, Ha Long Bay).",
+      "**much / a little / little + không đếm được**; **many / a few / few / several + đếm được số nhiều**. **a few / a little** = có một ít (tích cực), **few / little** = hầu như không (tiêu cực).",
+      "**each / every + danh từ số ít + động từ số ít**; **each of the + số nhiều + động từ số ít**. **The number of + số nhiều + V số ít**; **a number of + số nhiều + V số nhiều**; **the amount of + không đếm được**.",
+      "Học từ nghệ thuật & di sản theo **collocation**: preserve cultural heritage, pass down traditions, hold an exhibition, attract a large audience, secure funding.",
+      "Đọc hiểu: từ nối đảo chiều (however, yet) báo ý quan trọng; thái độ tác giả nằm ở từ biểu cảm; từ tham chiếu (which, this) quay về điều nói ngay trước.",
+      "Bài luận **tổng hợp**: nhận diện dạng đề từ câu hỏi cuối → chọn dàn 4 đoạn → lập trường rõ ràng, nhất quán → từ nối đa dạng → soát mạo từ & lượng từ; tối thiểu 250 từ."
+    ],
+    "phrases": [
+      {
+        "text": "Although preserving heritage is costly, the long-term benefits outweigh the expense.",
+        "translation": "Mặc dù bảo tồn di sản tốn kém, lợi ích lâu dài lớn hơn chi phí."
+      },
+      {
+        "text": "Despite the lack of funding, volunteers restored the old temple.",
+        "translation": "Bất chấp việc thiếu kinh phí, các tình nguyện viên đã trùng tu ngôi đền cổ."
+      },
+      {
+        "text": "Traditional crafts are handmade, whereas most modern goods are produced by machines.",
+        "translation": "Hàng thủ công truyền thống làm bằng tay, trong khi hầu hết hàng hiện đại do máy móc sản xuất."
+      },
+      {
+        "text": "Cultural festivals strengthen community spirit. Moreover, they attract tourists and create jobs.",
+        "translation": "Lễ hội văn hóa củng cố tinh thần cộng đồng. Hơn nữa, chúng thu hút du khách và tạo việc làm."
+      },
+      {
+        "text": "Due to a lack of funding, many historic buildings are falling into ruin.",
+        "translation": "Do thiếu kinh phí, nhiều công trình lịch sử đang xuống cấp."
+      },
+      {
+        "text": "Art plays a vital role in maintaining a nation's cultural identity.",
+        "translation": "Nghệ thuật đóng vai trò thiết yếu trong việc duy trì bản sắc văn hóa của một quốc gia."
+      },
+      {
+        "text": "A large number of young people are learning traditional instruments.",
+        "translation": "Rất nhiều người trẻ đang học các nhạc cụ truyền thống."
+      },
+      {
+        "text": "Each of these customs has been passed down from generation to generation.",
+        "translation": "Mỗi phong tục này đều được truyền từ thế hệ này sang thế hệ khác."
+      },
+      {
+        "text": "In conclusion, while both views have merit, I believe that governments should support heritage provided that essential services come first.",
+        "translation": "Tóm lại, dù cả hai quan điểm đều có giá trị, tôi cho rằng chính phủ nên hỗ trợ di sản với điều kiện dịch vụ thiết yếu được ưu tiên."
+      }
+    ]
+  }
+}

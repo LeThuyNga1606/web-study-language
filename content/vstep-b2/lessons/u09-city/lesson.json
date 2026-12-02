@@ -1,0 +1,542 @@
+{
+  "id": "u09-city",
+  "objectives": [
+    "Dùng đúng so sánh nâng cao: as … as, bội số (twice as … as), từ bổ nghĩa (much / far / slightly), so sánh nhất nhấn mạnh (by far the …) và tránh các lỗi như more cheaper, very better.",
+    "Dùng cấu trúc so sánh kép The + so sánh hơn …, the + so sánh hơn … và so sánh lũy tiến (more and more …), phân biệt fewer / less.",
+    "Nhận biết và dùng câu chẻ để nhấn mạnh: It is … that / who … và What … is …, All …, The reason … is that …",
+    "Dùng chính xác khoảng 30 từ và collocation B1–B2 chủ đề đô thị – giao thông (commute, ease congestion, rely on public transport, affordable housing…).",
+    "Đọc hiểu thái độ tác giả, từ trong ngữ cảnh và tín hiệu nhấn mạnh trong bài đọc VSTEP về đô thị.",
+    "Viết bài luận thảo luận hai quan điểm (VSTEP Writing Task 2) đủ 4 đoạn, ít nhất 250 từ, có so sánh kép và câu chẻ ở luận điểm chính."
+  ],
+  "warmUp": "Thành phố bạn sống đang gặp vấn đề giao thông nào (kẹt xe, thiếu chỗ đậu xe, vỉa hè bị lấn…)? Hãy thử nói một câu bằng tiếng Anh bắt đầu với “The more …, the more …” và một câu bắt đầu với “What I find most difficult about travelling in my city is …”.",
+  "vocab": [
+    {
+      "id": "u09-v01",
+      "word": "urban",
+      "pos": "adj",
+      "ipa": "/ˈɜːbən/",
+      "meaning": "thuộc đô thị, thành thị",
+      "example": "Urban areas have a much higher population density than the countryside.",
+      "exampleTranslation": "Khu vực đô thị có mật độ dân số cao hơn nhiều so với nông thôn.",
+      "collocations": [
+        "urban areas / life / development",
+        "urbanisation (n)",
+        "rural (trái nghĩa)"
+      ]
+    },
+    {
+      "id": "u09-v02",
+      "word": "rural",
+      "pos": "adj",
+      "ipa": "/ˈrʊərəl/",
+      "meaning": "thuộc nông thôn",
+      "example": "Many young people leave rural villages to look for work in the city.",
+      "exampleTranslation": "Nhiều người trẻ rời các làng quê để tìm việc ở thành phố.",
+      "collocations": [
+        "rural areas / communities",
+        "rural-to-urban migration",
+        "the rural population"
+      ]
+    },
+    {
+      "id": "u09-v03",
+      "word": "traffic congestion",
+      "pos": "n",
+      "ipa": "/ˈtræfɪk kənˈdʒestʃən/",
+      "meaning": "tình trạng ùn tắc giao thông",
+      "example": "Traffic congestion costs the economy millions every year.",
+      "exampleTranslation": "Ùn tắc giao thông gây thiệt hại cho nền kinh tế hàng triệu mỗi năm.",
+      "collocations": [
+        "ease / reduce / relieve congestion",
+        "heavy congestion",
+        "a congestion charge"
+      ]
+    },
+    {
+      "id": "u09-v04",
+      "word": "commuter",
+      "pos": "n",
+      "ipa": "/kəˈmjuːtə/",
+      "meaning": "người đi làm hằng ngày (đi lại giữa nhà và nơi làm việc)",
+      "example": "Thousands of commuters travel into the capital by train every morning.",
+      "exampleTranslation": "Hàng nghìn người đi làm vào thủ đô bằng tàu mỗi sáng.",
+      "collocations": [
+        "commuter train / traffic",
+        "a daily commuter",
+        "commute (v, n)"
+      ]
+    },
+    {
+      "id": "u09-v05",
+      "word": "commute",
+      "pos": "v, n",
+      "ipa": "/kəˈmjuːt/",
+      "meaning": "đi lại hằng ngày giữa nhà và nơi làm việc; quãng đường đi làm",
+      "example": "My commute takes about forty minutes each way.",
+      "exampleTranslation": "Quãng đường đi làm của tôi mất khoảng bốn mươi phút mỗi chiều.",
+      "collocations": [
+        "commute to work",
+        "a long / daily commute",
+        "a ten-minute commute"
+      ]
+    },
+    {
+      "id": "u09-v06",
+      "word": "public transport",
+      "pos": "n",
+      "ipa": "/ˌpʌblɪk ˈtrænspɔːt/",
+      "meaning": "phương tiện giao thông công cộng",
+      "example": "Efficient public transport can persuade people to leave their cars at home.",
+      "exampleTranslation": "Giao thông công cộng hiệu quả có thể thuyết phục mọi người để ô tô ở nhà.",
+      "collocations": [
+        "rely on / use public transport",
+        "invest in public transport",
+        "a public transport system"
+      ]
+    },
+    {
+      "id": "u09-v07",
+      "word": "infrastructure",
+      "pos": "n",
+      "ipa": "/ˈɪnfrəstrʌktʃə/",
+      "meaning": "cơ sở hạ tầng",
+      "example": "Rapid population growth has put pressure on the city's infrastructure.",
+      "exampleTranslation": "Dân số tăng nhanh đã gây áp lực lên hạ tầng của thành phố.",
+      "collocations": [
+        "transport / road infrastructure",
+        "invest in / improve infrastructure",
+        "put pressure on infrastructure"
+      ]
+    },
+    {
+      "id": "u09-v08",
+      "word": "overcrowded",
+      "pos": "adj",
+      "ipa": "/ˌəʊvəˈkraʊdɪd/",
+      "meaning": "quá đông đúc",
+      "example": "The trains are so overcrowded at rush hour that some people cannot get on.",
+      "exampleTranslation": "Tàu quá đông vào giờ cao điểm đến mức một số người không lên được.",
+      "collocations": [
+        "overcrowded buses / schools / cities",
+        "overcrowding (n)",
+        "become overcrowded"
+      ]
+    },
+    {
+      "id": "u09-v09",
+      "word": "rush hour",
+      "pos": "n",
+      "ipa": "/ˈrʌʃ aʊə/",
+      "meaning": "giờ cao điểm",
+      "example": "Avoid driving into the centre during the morning rush hour.",
+      "exampleTranslation": "Hãy tránh lái xe vào trung tâm trong giờ cao điểm buổi sáng.",
+      "collocations": [
+        "rush-hour traffic",
+        "at / during rush hour",
+        "miss the rush hour"
+      ]
+    },
+    {
+      "id": "u09-v10",
+      "word": "pedestrian",
+      "pos": "n, adj",
+      "ipa": "/pəˈdestriən/",
+      "meaning": "người đi bộ; dành cho người đi bộ",
+      "example": "A new bridge for pedestrians and cyclists will open next spring.",
+      "exampleTranslation": "Một cây cầu mới dành cho người đi bộ và xe đạp sẽ khánh thành vào mùa xuân tới.",
+      "collocations": [
+        "a pedestrian crossing",
+        "a pedestrian zone / street",
+        "pedestrianise (v)"
+      ]
+    },
+    {
+      "id": "u09-v11",
+      "word": "pavement",
+      "pos": "n",
+      "ipa": "/ˈpeɪvmənt/",
+      "meaning": "vỉa hè (Anh)",
+      "example": "Motorbikes parked on the pavement force pedestrians to walk in the road.",
+      "exampleTranslation": "Xe máy đậu trên vỉa hè buộc người đi bộ phải đi xuống lòng đường.",
+      "collocations": [
+        "walk along the pavement",
+        "a crowded pavement",
+        "sidewalk (Mỹ)"
+      ]
+    },
+    {
+      "id": "u09-v12",
+      "word": "cycle lane",
+      "pos": "n",
+      "ipa": "/ˈsaɪkl leɪn/",
+      "meaning": "làn đường dành cho xe đạp",
+      "example": "The city has added fifty kilometres of protected cycle lanes.",
+      "exampleTranslation": "Thành phố đã bổ sung năm mươi ki-lô-mét làn xe đạp có rào chắn.",
+      "collocations": [
+        "build / paint a cycle lane",
+        "a protected cycle lane",
+        "bike-sharing scheme"
+      ]
+    },
+    {
+      "id": "u09-v13",
+      "word": "metro",
+      "pos": "n",
+      "ipa": "/ˈmetrəʊ/",
+      "meaning": "tàu điện ngầm / đường sắt đô thị",
+      "example": "Hanoi's first metro line has made commuting much faster for many people.",
+      "exampleTranslation": "Tuyến metro đầu tiên của Hà Nội đã giúp nhiều người đi làm nhanh hơn rất nhiều.",
+      "collocations": [
+        "a metro line / station / network",
+        "take the metro",
+        "underground / subway (tùy vùng)"
+      ]
+    },
+    {
+      "id": "u09-v14",
+      "word": "fare",
+      "pos": "n",
+      "ipa": "/feə/",
+      "meaning": "tiền vé (xe buýt, tàu, taxi)",
+      "example": "Bus fares will rise by ten per cent from January.",
+      "exampleTranslation": "Giá vé xe buýt sẽ tăng mười phần trăm từ tháng Giêng.",
+      "collocations": [
+        "pay / cut / raise the fare",
+        "a single / return fare",
+        "a flat fare"
+      ]
+    },
+    {
+      "id": "u09-v15",
+      "word": "gridlock",
+      "pos": "n",
+      "ipa": "/ˈɡrɪdlɒk/",
+      "meaning": "tình trạng tắc nghẽn hoàn toàn",
+      "example": "A burst water pipe caused complete gridlock in the city centre.",
+      "exampleTranslation": "Một đường ống nước vỡ gây tắc nghẽn hoàn toàn ở trung tâm thành phố.",
+      "collocations": [
+        "total / rush-hour gridlock",
+        "end up in gridlock",
+        "a traffic jam (nhẹ hơn)"
+      ]
+    },
+    {
+      "id": "u09-v16",
+      "word": "exhaust fumes",
+      "pos": "n",
+      "ipa": "/ɪɡˈzɔːst fjuːmz/",
+      "meaning": "khói xả (của xe)",
+      "example": "Children who live beside busy roads breathe in exhaust fumes every day.",
+      "exampleTranslation": "Trẻ em sống cạnh đường lớn hít khói xả mỗi ngày.",
+      "collocations": [
+        "breathe in / inhale exhaust fumes",
+        "toxic fumes",
+        "vehicle emissions"
+      ]
+    },
+    {
+      "id": "u09-v17",
+      "word": "congestion charge",
+      "pos": "n",
+      "ipa": "/kənˈdʒestʃən tʃɑːdʒ/",
+      "meaning": "phí chống ùn tắc (thu khi lái xe vào trung tâm)",
+      "example": "The congestion charge has cut the number of cars in the centre by a fifth.",
+      "exampleTranslation": "Phí chống ùn tắc đã giảm số ô tô ở trung tâm một phần năm.",
+      "collocations": [
+        "introduce / pay a congestion charge",
+        "a daily charge",
+        "a toll road"
+      ]
+    },
+    {
+      "id": "u09-v18",
+      "word": "affordable housing",
+      "pos": "n",
+      "ipa": "/əˈfɔːdəbl ˈhaʊzɪŋ/",
+      "meaning": "nhà ở giá phải chăng",
+      "example": "The mayor has promised to build more affordable housing for young families.",
+      "exampleTranslation": "Thị trưởng hứa sẽ xây thêm nhà ở giá phải chăng cho các gia đình trẻ.",
+      "collocations": [
+        "a shortage of affordable housing",
+        "provide affordable housing",
+        "social housing"
+      ]
+    },
+    {
+      "id": "u09-v19",
+      "word": "cost of living",
+      "pos": "n",
+      "ipa": "/ˌkɒst əv ˈlɪvɪŋ/",
+      "meaning": "chi phí sinh hoạt",
+      "example": "The cost of living in big cities is much higher than in small towns.",
+      "exampleTranslation": "Chi phí sinh hoạt ở các thành phố lớn cao hơn nhiều so với thị trấn nhỏ.",
+      "collocations": [
+        "a high / rising cost of living",
+        "the cost of living crisis",
+        "living costs"
+      ]
+    },
+    {
+      "id": "u09-v20",
+      "word": "migration",
+      "pos": "n",
+      "ipa": "/maɪˈɡreɪʃn/",
+      "meaning": "sự di cư",
+      "example": "Rural-to-urban migration has changed the face of many Asian cities.",
+      "exampleTranslation": "Làn sóng di cư từ nông thôn ra thành thị đã thay đổi diện mạo nhiều thành phố châu Á.",
+      "collocations": [
+        "rural-to-urban migration",
+        "mass / internal migration",
+        "migrate (v), migrant (n)"
+      ]
+    },
+    {
+      "id": "u09-v21",
+      "word": "suburb",
+      "pos": "n",
+      "ipa": "/ˈsʌbɜːb/",
+      "meaning": "khu ngoại ô",
+      "example": "Many families move to the suburbs in search of larger, cheaper homes.",
+      "exampleTranslation": "Nhiều gia đình chuyển ra ngoại ô để tìm nhà rộng hơn, rẻ hơn.",
+      "collocations": [
+        "live in the suburbs",
+        "a quiet / leafy suburb",
+        "suburban (adj)"
+      ]
+    },
+    {
+      "id": "u09-v22",
+      "word": "overpopulation",
+      "pos": "n",
+      "ipa": "/ˌəʊvəpɒpjuˈleɪʃn/",
+      "meaning": "tình trạng quá tải dân số",
+      "example": "Overpopulation puts enormous pressure on housing, water and transport.",
+      "exampleTranslation": "Quá tải dân số tạo áp lực rất lớn lên nhà ở, nước sạch và giao thông.",
+      "collocations": [
+        "suffer from overpopulation",
+        "the problem of overpopulation",
+        "populated / densely populated (adj)"
+      ]
+    },
+    {
+      "id": "u09-v23",
+      "word": "amenities",
+      "pos": "n",
+      "ipa": "/əˈmiːnətiz/",
+      "meaning": "tiện ích (công viên, thư viện, siêu thị…)",
+      "example": "The neighbourhood has excellent amenities, including parks and a sports centre.",
+      "exampleTranslation": "Khu phố có nhiều tiện ích tốt, gồm công viên và trung tâm thể thao.",
+      "collocations": [
+        "local / public amenities",
+        "modern amenities",
+        "basic amenities"
+      ]
+    },
+    {
+      "id": "u09-v24",
+      "word": "pedestrianise",
+      "pos": "v",
+      "ipa": "/pəˈdestriənaɪz/",
+      "meaning": "biến thành khu chỉ dành cho người đi bộ",
+      "example": "The city decided to pedestrianise the main shopping street.",
+      "exampleTranslation": "Thành phố quyết định biến phố mua sắm chính thành phố đi bộ.",
+      "collocations": [
+        "pedestrianise a street / the centre",
+        "a pedestrianised zone",
+        "pedestrianisation (n)"
+      ]
+    },
+    {
+      "id": "u09-v25",
+      "word": "green space",
+      "pos": "n",
+      "ipa": "/ˈɡriːn speɪs/",
+      "meaning": "không gian xanh (công viên, vườn…)",
+      "example": "Green spaces make the city cooler and improve residents' mental health.",
+      "exampleTranslation": "Không gian xanh làm thành phố mát hơn và cải thiện sức khỏe tinh thần của cư dân.",
+      "collocations": [
+        "urban green spaces",
+        "preserve / create green space",
+        "a lack of green space"
+      ]
+    },
+    {
+      "id": "u09-v26",
+      "word": "reliable",
+      "pos": "adj",
+      "ipa": "/rɪˈlaɪəbl/",
+      "meaning": "đáng tin cậy, đúng giờ",
+      "example": "A reliable bus service is more important to commuters than a cheap one.",
+      "exampleTranslation": "Dịch vụ xe buýt đáng tin cậy quan trọng với người đi làm hơn là rẻ.",
+      "collocations": [
+        "a reliable service / source",
+        "reliable and affordable",
+        "unreliable (trái nghĩa)"
+      ]
+    },
+    {
+      "id": "u09-v27",
+      "word": "carpool",
+      "pos": "v, n",
+      "ipa": "/ˈkɑːpuːl/",
+      "meaning": "đi chung xe (nhiều người dùng chung một ô tô)",
+      "example": "Colleagues who live nearby can carpool to reduce costs and traffic.",
+      "exampleTranslation": "Đồng nghiệp ở gần nhau có thể đi chung xe để giảm chi phí và giảm kẹt xe.",
+      "collocations": [
+        "carpool to work",
+        "a carpool lane",
+        "share a ride"
+      ]
+    },
+    {
+      "id": "u09-v28",
+      "word": "ring road",
+      "pos": "n",
+      "ipa": "/ˈrɪŋ rəʊd/",
+      "meaning": "đường vành đai",
+      "example": "A new ring road should keep heavy lorries out of the centre.",
+      "exampleTranslation": "Một tuyến vành đai mới sẽ giúp giữ xe tải nặng ra khỏi trung tâm.",
+      "collocations": [
+        "build / drive along the ring road",
+        "an outer ring road",
+        "bypass (n)"
+      ]
+    },
+    {
+      "id": "u09-v29",
+      "word": "resident",
+      "pos": "n",
+      "ipa": "/ˈrezɪdənt/",
+      "meaning": "cư dân",
+      "example": "Local residents have complained about the noise from the night market.",
+      "exampleTranslation": "Cư dân địa phương đã phàn nàn về tiếng ồn từ chợ đêm.",
+      "collocations": [
+        "local residents",
+        "a resident of …",
+        "residential area (khu dân cư)"
+      ]
+    },
+    {
+      "id": "u09-v30",
+      "word": "efficient",
+      "pos": "adj",
+      "ipa": "/ɪˈfɪʃnt/",
+      "meaning": "hiệu quả, tiết kiệm công sức/nguồn lực",
+      "example": "A metro is a far more efficient way of moving large numbers of people than cars.",
+      "exampleTranslation": "Tàu điện ngầm là cách vận chuyển số đông hiệu quả hơn ô tô rất nhiều.",
+      "collocations": [
+        "an efficient system / use of …",
+        "energy-efficient",
+        "efficiency (n)"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u09-apply-1",
+      "title": "Bài luận: xây thêm đường hay đầu tư giao thông công cộng?",
+      "mode": "writing",
+      "situation": "Bạn đang luyện VSTEP Writing Task 2, dạng thảo luận hai quan điểm. Đề đưa ra hai ý kiến trái ngược về cách giải quyết ùn tắc giao thông ở thành phố; bạn phải trình bày công bằng cả hai và nêu ý kiến riêng.",
+      "prompt": "Some people believe that the best way to solve traffic problems in big cities is to build more roads and highways. Others argue that governments should invest in public transport instead.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "register": "formal",
+      "minWords": 250,
+      "mustUse": [
+        "Ít nhất 1 câu so sánh kép (The more …, the more / the fewer …)",
+        "Ít nhất 2 cấu trúc so sánh nâng cao (far / much + so sánh hơn; not nearly as … as; by far the most …; twice as … as)",
+        "Ít nhất 1 câu chẻ (It is … that … hoặc What … is …)"
+      ],
+      "checklist": [
+        "Mở bài 2–3 câu: paraphrase đề (Opinions are divided on whether …) + luận đề nêu rõ sẽ bàn cả hai quan điểm và có ý kiến riêng",
+        "Thân bài 1 trình bày quan điểm A (xây thêm đường) với ít nhất 2 lý do, có giải thích hoặc ví dụ",
+        "Thân bài 2 trình bày quan điểm B (giao thông công cộng) với ít nhất 2 lý do, có giải thích hoặc ví dụ; bàn đủ cả hai phía, không bỏ sót phía nào",
+        "Ý kiến cá nhân rõ ràng (In my opinion, …) và nhất quán từ mở bài đến kết bài",
+        "So sánh dùng đúng dạng: không viết more cheaper, very better, as … than; kiểm tra the + so sánh hơn ở cả hai vế của cấu trúc càng … càng …; fewer + danh từ đếm được, less + không đếm được",
+        "Câu chẻ đúng: It is … that / who …, hoặc What … is … (không viết what thay that, không lặp đại từ it)",
+        "Dùng từ nối đối chiếu (whereas, however, on the other hand, although) và từ vựng chủ đề (congestion, commuters, infrastructure…)",
+        "Kết bài tóm tắt, nêu lại ý kiến, không thêm ý mới; văn phong trang trọng, không viết tắt; đủ ít nhất 250 từ"
+      ],
+      "modelAnswer": "Opinions are divided on how cities should deal with traffic problems. Some people believe that building more roads and highways is the answer, while others argue that investing in public transport would be more effective. This essay will discuss both views before explaining why I support the second.\n\nSupporters of new roads argue that drivers need faster and more direct routes. A modern ring road, for example, can keep heavy lorries out of the centre, and wider streets allow goods and emergency vehicles to move quickly. In addition, many families live in suburbs that are poorly served by buses, so a car is often the only realistic choice. For these people, better roads mean shorter journeys and less stress.\n\nHowever, those who favour public transport point out that new roads rarely solve the problem for long. The more roads a city builds, the more traffic it attracts, and congestion soon returns. A metro line, by contrast, can carry far more passengers than a motorway lane, and it is not nearly as harmful to the environment. Moreover, the more reliable and affordable the service is, the fewer people will feel the need to drive. It is the quality of the service that persuades commuters to change their habits, not the existence of a ban or a fine.\n\nIn my opinion, public transport deserves priority. Although some roads are necessary, they treat the symptoms of congestion rather than the cause. What cities really need is a fast, reliable network that makes private cars less necessary.\n\nIn conclusion, both views have some merit, but investment in public transport offers by far the better long-term solution for crowded cities.",
+      "modelNotes": "Bài mẫu khoảng 275 từ, đúng dàn 4 đoạn. **Mở bài**: câu 1 paraphrase đề (_Opinions are divided on how …_), câu 2 là luận đề: bàn cả hai quan điểm và cho biết mình ủng hộ quan điểm thứ hai. **Thân bài 1** trình bày công bằng quan điểm xây đường (ring road, xe cứu thương, người ở ngoại ô). **Thân bài 2** phản biện bằng **so sánh kép** (_The more roads a city builds, the more traffic it attracts_; _the more reliable and affordable the service is, the fewer people will feel the need to drive_), **so sánh nâng cao** (_far more passengers than a motorway lane_, _not nearly as harmful_), và **câu chẻ** (_It is the quality of the service that persuades commuters …_). **Đoạn 3** nêu ý kiến riêng rõ ràng và dùng wh-cleft (_What cities really need is …_). **Kết bài** tóm tắt, dùng _by far the better long-term solution_, không thêm ý mới.",
+      "theoryTags": [
+        "EN-WR-T2-DISCUSS-U09",
+        "EN-GR-COMPARISON-DOUBLE-U09",
+        "EN-GR-CLEFT-U09"
+      ]
+    },
+    {
+      "id": "u09-apply-2",
+      "title": "Nói về thành phố và giao thông (VSTEP Speaking Part 1)",
+      "mode": "speaking",
+      "situation": "Giám khảo hỏi bạn vài câu về nơi bạn sống và cách bạn di chuyển. Trả lời mỗi câu 20–30 giây, 2–3 câu, có lý do hoặc ví dụ.",
+      "prompt": "Let's talk about the place where you live and how you travel.\n1. What do you like most about your city or town?\n2. How do you usually get to work or school, and why?\n3. Is traffic in your city better or worse than it was five years ago?\n4. What is the biggest problem for people who live in big cities?",
+      "mustUse": [
+        "Wh-cleft ở câu 1 (What I like most about … is …)",
+        "So sánh nâng cao hoặc so sánh kép ở câu 2–3 (much / far + so sánh hơn; The more …, the more …)",
+        "Câu chẻ it-cleft ở câu 4 (It is … that …)"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp ngay câu đầu, sau đó thêm lý do/ví dụ",
+        "Câu 1 dùng What … is … với động từ is (số ít), không thêm it",
+        "Câu 2–3 so sánh đúng dạng (much cheaper, far more crowded, not as … as; không dùng very trước so sánh hơn)",
+        "Câu 4 dùng It is … that … và động từ sau that hòa hợp với thành phần nhấn mạnh",
+        "Dùng ít nhất 3 từ vựng của bài (commute, congestion, public transport, rush hour, affordable housing…)",
+        "Nói tự nhiên bằng dạng viết tắt (it's, I'd) nhưng vẫn đúng ngữ pháp"
+      ],
+      "modelAnswer": "1. What I like most about my city is the street food and the friendly atmosphere. It's much livelier than the small town where I grew up, and there's always something to do at the weekend.\n2. I usually take the bus, because it's far cheaper than driving and I don't have to worry about parking. My commute takes about forty minutes, which is not nearly as bad as the traffic at rush hour on the main roads.\n3. I'd say it's worse. The more people move to the city, the more motorbikes and cars there are on the road, and the roads are more and more crowded every year. However, the new metro line has made things slightly easier.\n4. In my opinion, it is the high cost of living that causes the biggest problem, especially the price of housing. Many young people can't afford to live near the centre, so they have to commute a long way every day.",
+      "modelNotes": "Câu trả lời nói nên **được phép viết tắt** (it's, I'd, don't). Mỗi câu: trả lời thẳng → thêm lý do/ví dụ. Câu 1: wh-cleft _What I like most about my city is …_ (động từ **is**) + so sánh _much livelier than_. Câu 2: _far cheaper than_, _not nearly as bad as_. Câu 3: so sánh kép _The more people move …, the more motorbikes and cars there are_ và lũy tiến _more and more crowded_, _slightly easier_ (không dùng _very easier_). Câu 4: it-cleft _it is the high cost of living that causes …_ — động từ _causes_ hòa hợp với _the high cost_ (số ít).",
+      "theoryTags": [
+        "EN-GR-COMPARISON-ADV-U09",
+        "EN-GR-COMPARISON-DOUBLE-U09",
+        "EN-GR-CLEFT-U09",
+        "EN-GR-CLEFT-WH-U09"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**So sánh bằng**: as + adj/adv gốc + as; phủ định not as/so … as = kém hơn. **Bội số** đặt trước as: twice / three times / half as … as. Danh từ: as many + đếm được / as much + không đếm được.",
+      "**Bổ nghĩa so sánh hơn** bằng much / far / a lot / considerably (nhiều) hoặc slightly / a little (ít). **KHÔNG** dùng very. Tính từ ngắn đã có -er thì không thêm more (sai: more cheaper).",
+      "**So sánh nhất** nhấn mạnh bằng by far the … / easily the …; so sánh **hai** vật dùng the + so sánh hơn (of the two); từ ba vật trở lên dùng so sánh nhất.",
+      "**So sánh kép**: The + so sánh hơn + S + V, the + so sánh hơn + S + V = càng … càng …; có the ở cả hai vế. Lũy tiến: more and more + adj / adj-er and adj-er. fewer + đếm được, less + không đếm được.",
+      "**It-cleft**: It is/was + thành phần nhấn mạnh + that / who + phần còn lại; động từ sau that hòa hợp với thành phần nhấn mạnh; không dùng what và không lặp đại từ it.",
+      "**Wh-cleft**: What + S + V + is/was + phần nhấn mạnh; All (that) … is …; The reason (why) … is that … (không dùng because). Có thể đảo: N + is what …",
+      "Học từ đô thị theo **collocation**: ease congestion, commute to work, rely on public transport, put pressure on infrastructure, affordable housing; chú ý _fare_ (vé) ≠ _fee_ (phí) ≠ _fine_ (phạt).",
+      "**Đọc hiểu**: câu chẻ và so sánh là tín hiệu ý quan trọng; far more than expected = vượt kỳ vọng; claim = chưa chắc đúng; not X but Y → ý chính nằm sau but.",
+      "**Luận thảo luận hai quan điểm**: mở bài (paraphrase + luận đề) → thân bài A → thân bài B (công bằng) → kết bài có **ý kiến riêng**; ít nhất 250 từ; chèn một câu so sánh kép và một câu chẻ vào luận điểm chính."
+    ],
+    "phrases": [
+      {
+        "text": "The more roads a city builds, the more traffic it attracts.",
+        "translation": "Thành phố càng xây nhiều đường thì càng thu hút nhiều xe."
+      },
+      {
+        "text": "Public transport is far more efficient than private cars in crowded cities.",
+        "translation": "Giao thông công cộng hiệu quả hơn ô tô cá nhân rất nhiều ở các thành phố đông đúc."
+      },
+      {
+        "text": "Rents here are twice as high as they were a decade ago.",
+        "translation": "Tiền thuê nhà ở đây cao gấp đôi so với mười năm trước."
+      },
+      {
+        "text": "It is the lack of reliable buses that forces people to buy motorbikes.",
+        "translation": "Chính việc thiếu xe buýt đáng tin cậy buộc người ta mua xe máy."
+      },
+      {
+        "text": "What cities really need is fast, affordable public transport.",
+        "translation": "Điều các thành phố thực sự cần là giao thông công cộng nhanh và giá phải chăng."
+      },
+      {
+        "text": "Opinions are divided on whether cities should build more roads.",
+        "translation": "Ý kiến chia rẽ về việc thành phố có nên xây thêm đường hay không."
+      },
+      {
+        "text": "While both views have merit, I believe that public transport is the better investment.",
+        "translation": "Dù cả hai quan điểm đều có giá trị, tôi tin rằng giao thông công cộng là khoản đầu tư tốt hơn."
+      },
+      {
+        "text": "Rural-to-urban migration has put enormous pressure on housing and infrastructure.",
+        "translation": "Di cư từ nông thôn ra thành thị đã tạo áp lực lớn lên nhà ở và hạ tầng."
+      }
+    ]
+  }
+}

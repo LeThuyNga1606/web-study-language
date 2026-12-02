@@ -1,0 +1,497 @@
+{
+  "id": "s4-speaking",
+  "objectives": [
+    "Nắm khung trả lời cho từng Part của bài Nói VSTEP: S1 (trả lời – lý do – ví dụ), S2 (chọn 1, 2 lý do, loại 2 phương án), S3 (3 ý + ý riêng + kết luận).",
+    "Dùng công thức PEEL / ARE để mỗi ý đủ 30–40 giây, có ví dụ cụ thể.",
+    "Kéo dài câu trả lời khi bí ý bằng câu đệm tiếng Anh và bộ mở rộng Why? For example?, không dùng đệm tiếng Việt.",
+    "Sửa các lỗi phát âm hay gặp của người Việt: âm cuối, /θ ð/, cụm phụ âm, trọng âm từ và ngữ điệu.",
+    "Dùng khoảng 30 từ và cụm khi nói (từ nối, câu đệm, cụm nêu ý kiến) để bài nói mạch lạc.",
+    "Dùng 1 phút chuẩn bị để chọn và ghi từ khóa; tự sửa lỗi gọn khi lỡ lời; hiểu các tiêu chí task, fluency, pronunciation, vocabulary, grammar."
+  ],
+  "warmUp": "Hãy thử tự trả lời thành tiếng câu “What do you usually do at the weekend?” trong 20 giây, bấm giờ và ghi âm. Sau đó nghe lại và đếm: bạn nói được mấy câu? Có lý do và ví dụ chưa? Có “ừm, à” không? Cuối bài này bạn sẽ làm lại đúng câu hỏi này.",
+  "vocab": [
+    {
+      "id": "s4-v01",
+      "word": "let me think",
+      "pos": "phr",
+      "ipa": "/let miː θɪŋk/",
+      "meaning": "để tôi nghĩ đã (câu giờ)",
+      "example": "Let me think… I'd probably choose the second option.",
+      "exampleTranslation": "Để tôi nghĩ… có lẽ tôi sẽ chọn phương án thứ hai.",
+      "collocations": [
+        "Let me think for a second",
+        "Let me think about it"
+      ]
+    },
+    {
+      "id": "s4-v02",
+      "word": "that's an interesting question",
+      "pos": "phr",
+      "ipa": "/ðæts ən ˈɪntrəstɪŋ ˈkwestʃən/",
+      "meaning": "đó là một câu hỏi thú vị",
+      "example": "That's an interesting question. I've never really thought about it.",
+      "exampleTranslation": "Đó là câu hỏi thú vị. Tôi chưa từng nghĩ về nó.",
+      "collocations": [
+        "That's an interesting question.",
+        "a tough question"
+      ]
+    },
+    {
+      "id": "s4-v03",
+      "word": "to be honest",
+      "pos": "phr",
+      "ipa": "/tə bi ˈɒnɪst/",
+      "meaning": "thành thật mà nói",
+      "example": "To be honest, I don't cook very often.",
+      "exampleTranslation": "Thành thật mà nói, tôi không nấu ăn thường xuyên.",
+      "collocations": [
+        "To be honest, …",
+        "to be honest with you"
+      ]
+    },
+    {
+      "id": "s4-v04",
+      "word": "in my opinion",
+      "pos": "phr",
+      "ipa": "/ɪn maɪ əˈpɪnjən/",
+      "meaning": "theo ý kiến của tôi",
+      "example": "In my opinion, the park is the best choice.",
+      "exampleTranslation": "Theo tôi, công viên là lựa chọn tốt nhất.",
+      "collocations": [
+        "in my opinion, …",
+        "In my opinion, it's worth it"
+      ]
+    },
+    {
+      "id": "s4-v05",
+      "word": "as far as I'm concerned",
+      "pos": "phr",
+      "ipa": "/əz fɑːr əz aɪm kənˈsɜːnd/",
+      "meaning": "theo tôi thì, về phần tôi",
+      "example": "As far as I'm concerned, learning online saves time.",
+      "exampleTranslation": "Theo tôi, học trực tuyến tiết kiệm thời gian.",
+      "collocations": [
+        "As far as I'm concerned, …"
+      ]
+    },
+    {
+      "id": "s4-v06",
+      "word": "for instance",
+      "pos": "phr",
+      "ipa": "/fər ˈɪnstəns/",
+      "meaning": "ví dụ như",
+      "example": "For instance, my sister joined a cooking club last year.",
+      "exampleTranslation": "Ví dụ, chị tôi tham gia một câu lạc bộ nấu ăn năm ngoái.",
+      "collocations": [
+        "For instance, …",
+        "take … for instance"
+      ]
+    },
+    {
+      "id": "s4-v07",
+      "word": "on the other hand",
+      "pos": "phr",
+      "ipa": "/ɒn ði ˈʌðə hænd/",
+      "meaning": "mặt khác",
+      "example": "On the other hand, it can be quite expensive.",
+      "exampleTranslation": "Mặt khác, nó có thể khá đắt.",
+      "collocations": [
+        "On the one hand, …; on the other hand, …"
+      ]
+    },
+    {
+      "id": "s4-v08",
+      "word": "what I mean is",
+      "pos": "phr",
+      "ipa": "/wɒt aɪ miːn ɪz/",
+      "meaning": "ý tôi là",
+      "example": "What I mean is that people need more time to rest.",
+      "exampleTranslation": "Ý tôi là mọi người cần thêm thời gian để nghỉ ngơi.",
+      "collocations": [
+        "What I mean is that…"
+      ]
+    },
+    {
+      "id": "s4-v09",
+      "word": "to put it another way",
+      "pos": "phr",
+      "ipa": "/tə pʊt ɪt əˈnʌðə weɪ/",
+      "meaning": "nói cách khác",
+      "example": "To put it another way, practice makes progress.",
+      "exampleTranslation": "Nói cách khác, luyện tập tạo ra tiến bộ.",
+      "collocations": [
+        "to put it simply",
+        "In other words, …"
+      ]
+    },
+    {
+      "id": "s4-v10",
+      "word": "I'd go for",
+      "pos": "phr",
+      "ipa": "/aɪd ɡəʊ fɔː/",
+      "meaning": "tôi sẽ chọn",
+      "example": "I'd go for the second option because it's cheaper.",
+      "exampleTranslation": "Tôi sẽ chọn phương án thứ hai vì nó rẻ hơn.",
+      "collocations": [
+        "go for the first / second option",
+        "I'd go for …"
+      ]
+    },
+    {
+      "id": "s4-v11",
+      "word": "all things considered",
+      "pos": "phr",
+      "ipa": "/ɔːl θɪŋz kənˈsɪdəd/",
+      "meaning": "xét mọi mặt",
+      "example": "All things considered, the national park is the best choice.",
+      "exampleTranslation": "Xét mọi mặt, vườn quốc gia là lựa chọn tốt nhất.",
+      "collocations": [
+        "All things considered, …"
+      ]
+    },
+    {
+      "id": "s4-v12",
+      "word": "it depends on",
+      "pos": "phr",
+      "ipa": "/ɪt dɪˈpendz ɒn/",
+      "meaning": "tùy thuộc vào",
+      "example": "It depends on how much time we have.",
+      "exampleTranslation": "Điều đó tùy thuộc vào việc chúng ta có bao nhiêu thời gian.",
+      "collocations": [
+        "It depends on the weather",
+        "depend on"
+      ]
+    },
+    {
+      "id": "s4-v13",
+      "word": "the main reason",
+      "pos": "phr",
+      "ipa": "/ðə meɪn ˈriːzn/",
+      "meaning": "lý do chính",
+      "example": "The main reason is that it's much cheaper.",
+      "exampleTranslation": "Lý do chính là nó rẻ hơn nhiều.",
+      "collocations": [
+        "the main reason for …",
+        "The main reason is that…"
+      ]
+    },
+    {
+      "id": "s4-v14",
+      "word": "first of all",
+      "pos": "phr",
+      "ipa": "/fɜːst əv ɔːl/",
+      "meaning": "trước hết",
+      "example": "First of all, it helps us relax.",
+      "exampleTranslation": "Trước hết, nó giúp chúng ta thư giãn.",
+      "collocations": [
+        "First of all, …"
+      ]
+    },
+    {
+      "id": "s4-v15",
+      "word": "in addition",
+      "pos": "phr",
+      "ipa": "/ɪn əˈdɪʃn/",
+      "meaning": "ngoài ra",
+      "example": "In addition, tickets are quite cheap.",
+      "exampleTranslation": "Ngoài ra, vé khá rẻ.",
+      "collocations": [
+        "in addition to …",
+        "In addition, …"
+      ]
+    },
+    {
+      "id": "s4-v16",
+      "word": "as a result",
+      "pos": "phr",
+      "ipa": "/əz ə rɪˈzʌlt/",
+      "meaning": "kết quả là",
+      "example": "I practised daily, and as a result I felt more confident.",
+      "exampleTranslation": "Tôi luyện tập hằng ngày, và kết quả là tôi thấy tự tin hơn.",
+      "collocations": [
+        "As a result, …",
+        "as a result of"
+      ]
+    },
+    {
+      "id": "s4-v17",
+      "word": "having said that",
+      "pos": "phr",
+      "ipa": "/ˈhævɪŋ sed ðæt/",
+      "meaning": "dù vậy, tuy thế",
+      "example": "Having said that, I don't have much free time.",
+      "exampleTranslation": "Dù vậy, tôi không có nhiều thời gian rảnh.",
+      "collocations": [
+        "Having said that, …"
+      ]
+    },
+    {
+      "id": "s4-v18",
+      "word": "to sum up",
+      "pos": "phr",
+      "ipa": "/tə sʌm ʌp/",
+      "meaning": "tóm lại",
+      "example": "To sum up, the park is cheap, fresh and fun.",
+      "exampleTranslation": "Tóm lại, công viên rẻ, trong lành và vui.",
+      "collocations": [
+        "To sum up, …"
+      ]
+    },
+    {
+      "id": "s4-v19",
+      "word": "come to think of it",
+      "pos": "phr",
+      "ipa": "/kʌm tə θɪŋk əv ɪt/",
+      "meaning": "nghĩ lại thì",
+      "example": "Come to think of it, I did join a club last year.",
+      "exampleTranslation": "Nghĩ lại thì, năm ngoái tôi có tham gia một câu lạc bộ.",
+      "collocations": [
+        "Come to think of it, …"
+      ]
+    },
+    {
+      "id": "s4-v20",
+      "word": "what's more",
+      "pos": "phr",
+      "ipa": "/wɒts mɔː/",
+      "meaning": "hơn nữa",
+      "example": "What's more, it's close to our school.",
+      "exampleTranslation": "Hơn nữa, nó gần trường của chúng tôi.",
+      "collocations": [
+        "What's more, …"
+      ]
+    },
+    {
+      "id": "s4-v21",
+      "word": "by contrast",
+      "pos": "phr",
+      "ipa": "/baɪ ˈkɒntrɑːst/",
+      "meaning": "ngược lại",
+      "example": "By contrast, the museum is quiet and less crowded.",
+      "exampleTranslation": "Ngược lại, bảo tàng yên tĩnh và ít đông đúc hơn.",
+      "collocations": [
+        "In contrast, …",
+        "by contrast with"
+      ]
+    },
+    {
+      "id": "s4-v22",
+      "word": "weigh up",
+      "pos": "v",
+      "ipa": "/weɪ ʌp/",
+      "meaning": "cân nhắc",
+      "example": "I need to weigh up the pros and cons first.",
+      "exampleTranslation": "Tôi cần cân nhắc ưu và nhược điểm trước.",
+      "collocations": [
+        "weigh up the options",
+        "weigh up the pros and cons"
+      ]
+    },
+    {
+      "id": "s4-v23",
+      "word": "pros and cons",
+      "pos": "n",
+      "ipa": "/prəʊz ən kɒnz/",
+      "meaning": "ưu và nhược điểm",
+      "example": "Every option has its pros and cons.",
+      "exampleTranslation": "Phương án nào cũng có ưu và nhược điểm.",
+      "collocations": [
+        "weigh the pros and cons",
+        "the pros and cons of …"
+      ]
+    },
+    {
+      "id": "s4-v24",
+      "word": "take into account",
+      "pos": "phr",
+      "ipa": "/teɪk ˈɪntu əˈkaʊnt/",
+      "meaning": "tính đến, cân nhắc",
+      "example": "We should take the cost into account.",
+      "exampleTranslation": "Chúng ta nên tính đến chi phí.",
+      "collocations": [
+        "take … into account",
+        "taking everything into account"
+      ]
+    },
+    {
+      "id": "s4-v25",
+      "word": "a matter of",
+      "pos": "phr",
+      "ipa": "/ə ˈmætər əv/",
+      "meaning": "vấn đề là, tùy thuộc vào",
+      "example": "It's a matter of time and money.",
+      "exampleTranslation": "Đó là vấn đề thời gian và tiền bạc.",
+      "collocations": [
+        "a matter of time",
+        "a matter of opinion"
+      ]
+    },
+    {
+      "id": "s4-v26",
+      "word": "stress",
+      "pos": "n/v",
+      "ipa": "/stres/",
+      "meaning": "trọng âm; nhấn trọng âm",
+      "example": "The stress in “record” (noun) is on the first syllable.",
+      "exampleTranslation": "Trọng âm của “record” (danh từ) rơi vào âm tiết thứ nhất.",
+      "collocations": [
+        "word stress",
+        "stress the second syllable"
+      ]
+    },
+    {
+      "id": "s4-v27",
+      "word": "intonation",
+      "pos": "n",
+      "ipa": "/ˌɪntəˈneɪʃn/",
+      "meaning": "ngữ điệu",
+      "example": "Falling intonation shows that a statement is finished.",
+      "exampleTranslation": "Ngữ điệu xuống giọng cho thấy một câu trần thuật đã kết thúc.",
+      "collocations": [
+        "rising / falling intonation",
+        "good intonation"
+      ]
+    },
+    {
+      "id": "s4-v28",
+      "word": "pronunciation",
+      "pos": "n",
+      "ipa": "/prəˌnʌnsiˈeɪʃn/",
+      "meaning": "phát âm",
+      "example": "My pronunciation of final sounds is improving.",
+      "exampleTranslation": "Cách phát âm âm cuối của tôi đang tiến bộ.",
+      "collocations": [
+        "improve your pronunciation",
+        "clear pronunciation"
+      ]
+    },
+    {
+      "id": "s4-v29",
+      "word": "fluency",
+      "pos": "n",
+      "ipa": "/ˈfluːənsi/",
+      "meaning": "sự trôi chảy",
+      "example": "Speaking every day builds fluency.",
+      "exampleTranslation": "Nói mỗi ngày giúp tăng sự trôi chảy.",
+      "collocations": [
+        "speak with fluency",
+        "fluency and coherence"
+      ]
+    },
+    {
+      "id": "s4-v30",
+      "word": "rephrase",
+      "pos": "v",
+      "ipa": "/ˌriːˈfreɪz/",
+      "meaning": "diễn đạt lại",
+      "example": "Let me rephrase that to make it clearer.",
+      "exampleTranslation": "Để tôi diễn đạt lại cho rõ hơn.",
+      "collocations": [
+        "rephrase a sentence",
+        "Let me rephrase that."
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "s4-apply-1",
+      "title": "Part 2: chọn địa điểm kỷ niệm của câu lạc bộ",
+      "mode": "speaking",
+      "situation": "Bạn có 1 phút chuẩn bị (ghi từ khóa) rồi nói khoảng 2–3 phút, thu âm hoặc tự bấm giờ.",
+      "prompt": "Situation: Your English club is celebrating its first anniversary. Three ideas have been suggested: a picnic in a park, a movie night at school, and a cooking contest. Which do you think is the best choice? Explain why, and say why you did not choose the other two.",
+      "mustUse": [
+        "Nêu rõ lựa chọn ngay câu đầu (I'd go for…)",
+        "2 lý do, mỗi lý do có ví dụ (PEEL)",
+        "Ít nhất 3 từ nối: first of all, in addition, however / having said that",
+        "Giải thích vì sao không chọn hai phương án còn lại",
+        "Kết luận (All things considered, …)"
+      ],
+      "checklist": [
+        "Mở đầu bằng cách chọn một phương án và báo trước số lý do (for two main reasons)",
+        "Mỗi lý do có Point – Explain – Example (ví dụ cụ thể)",
+        "Nói vì sao không chọn từng phương án còn lại (mỗi cái 1–2 câu)",
+        "Dùng ít nhất 3 từ nối tự nhiên, không nhồi quá dày",
+        "Không dùng “ừm, à” tiếng Việt; chỉ dùng câu đệm tiếng Anh (well, let me think)",
+        "Có câu kết luận khi còn khoảng 15 giây",
+        "Phát âm rõ âm cuối (cheaper, planned, games) và các âm /θ ð/ (think, together)"
+      ],
+      "modelAnswer": "OK, so our club is celebrating its first anniversary, and we have three ideas: a picnic in a park, a movie night at school, or a cooking contest. In my opinion, the picnic is the best choice, for two main reasons.\n\nFirst of all, it's a great way to bring everyone together. In a park we can play games, talk and take photos, so even new members will feel relaxed. For example, last summer our class had a small picnic by West Lake, and people who had never spoken before became friends. Secondly, it's cheap. We only need to bring some food and drinks, which means more members can join. In addition, we don't need to book a room.\n\nNow, why not the other two? A movie night is quite passive: we'd sit and watch, so we wouldn't practise speaking English together. The cooking contest could be fun, but, having said that, it needs a lot of equipment and preparation, and it might be expensive.\n\nSo, all things considered, I'd go for the picnic because it's friendly, cheap and gives us time to speak English.",
+      "modelNotes": "**Task**: chọn rõ một phương án, 2 lý do, giải thích loại 2 phương án còn lại, có kết luận. **PEEL**: lý do 1 có ví dụ cụ thể (picnic ở Hồ Tây); lý do 2 có giải thích (_which means more members can join_). **Từ nối**: First of all, Secondly, In addition, having said that, So, all things considered. **Từ vựng**: bring everyone together, passive, equipment. **Ghi chú thời lượng**: đọc to bài mẫu mất khoảng 1,5 phút; bài thật nên mở rộng thêm ví dụ để đạt 2–3 phút.",
+      "theoryTags": [
+        "EN-ST-SPEAK-STRUCTURE-S4",
+        "EN-ST-SPEAK-PEEL-S4",
+        "EN-ST-SPEAK-LINKERS-S4",
+        "EN-ST-SPEAK-PREP-S4"
+      ]
+    },
+    {
+      "id": "s4-apply-2",
+      "title": "Part 3: làm việc tại nhà có tốt không?",
+      "mode": "speaking",
+      "situation": "Bạn có 1 phút chuẩn bị rồi nói khoảng 3 phút, sau đó trả lời 1–2 câu hỏi mở rộng (20–30 giây mỗi câu).",
+      "prompt": "Topic: Working from home. Do you think working from home is better than working in an office?\nYou can talk about: • time and money • flexibility • teamwork and communication.\nThen add one idea of your own.\nFollow-up questions: 1. Which kind of job is not suitable for working from home? 2. Do you think more people will work from home in the future?",
+      "mustUse": [
+        "Mở bài: nêu quan điểm rõ ràng",
+        "3 ý theo gợi ý + 1 ý riêng",
+        "Từ nối: In addition / What's more / On the other hand",
+        "Ít nhất 1 lần tự sửa lỗi hoặc diễn đạt lại bằng What I mean is / In other words",
+        "Kết luận bằng To sum up / All things considered"
+      ],
+      "checklist": [
+        "Mở bài nêu quan điểm (I'd say / As far as I'm concerned) trong khoảng 20 giây",
+        "Có đủ 3 ý theo gợi ý, mỗi ý khoảng 35–40 giây theo PEEL",
+        "Có ít nhất một ý riêng (trải nghiệm cá nhân hoặc ví dụ ở Việt Nam)",
+        "Có ít nhất một mặt đối lập (On the other hand / Having said that)",
+        "Trả lời mỗi câu hỏi mở rộng theo khung quan điểm → lý do → ví dụ, 20–30 giây",
+        "Dùng câu đệm tiếng Anh khi cần nghĩ; không im lặng quá vài giây",
+        "Chú ý trọng âm (flexible, communication) và xuống giọng ở cuối câu kết luận"
+      ],
+      "modelAnswer": "Well, working from home has become really common, and I'd say it's better than working in an office for many people, although not for everyone.\n\nFirst of all, it saves time and money. When you work from home, you don't have to commute, which means you can sleep a bit longer or spend more time with your family. For example, my uncle in Ho Chi Minh City used to spend almost two hours a day in traffic, and now he uses that time to exercise. Secondly, it's flexible. You can choose when to take breaks and organise your day to match your energy. What's more, you save money on transport and lunch.\n\nOn the other hand, teamwork can be harder. Having said that, with video calls and chat apps, many teams still communicate quite effectively. Now I'd like to add an idea of my own: working from home can help people live in a smaller city and be close to their parents instead of moving to a big city for a job.\n\nTo sum up, I think working from home is a great option, especially if people keep regular contact with colleagues.\n\nFollow-up 1: Jobs like nursing, teaching young children or construction aren't suitable because they need physical presence. For instance, a nurse can't check a patient through a screen.\nFollow-up 2: Yes, I think so. As technology improves, more companies will see that employees can be productive at home, and as a result remote work will probably grow.",
+      "modelNotes": "**Mở bài** nêu rõ quan điểm kèm giới hạn (_although not for everyone_). **Ba ý** theo gợi ý: thời gian & tiền, linh hoạt, làm việc nhóm (có mặt đối lập _On the other hand / Having said that_). **Ý riêng**: sống ở thành phố nhỏ gần cha mẹ. **Từ nối**: First of all, Secondly, What's more, On the other hand, Having said that, To sum up. **Câu hỏi mở rộng**: mỗi câu theo quan điểm → lý do → ví dụ ngắn (For instance, …), dùng _as a result_ để nối nguyên nhân – kết quả. Khi tự luyện hãy ghi âm và kiểm tra âm cuối (_commute, organise, costs_).",
+      "theoryTags": [
+        "EN-ST-SPEAK-STRUCTURE-S4",
+        "EN-ST-SPEAK-PEEL-S4",
+        "EN-ST-SPEAK-FILLERS-S4",
+        "EN-ST-SPEAK-LINKERS-S4",
+        "EN-ST-SPEAK-REPAIR-S4"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**S1**: trả lời thẳng → lý do → ví dụ (3–4 câu, 20–30 giây). **S2**: chọn 1 phương án, 2 lý do, loại 2 phương án còn lại, kết luận. **S3**: mở bài → 3 ý + ý riêng → kết luận → câu hỏi mở rộng.",
+      "**PEEL**: Point → Explain → Example → Link; ví dụ phải **cụ thể** (người, nơi, thời gian). Bản ngắn cho S1: **ARE** (Answer – Reason – Example).",
+      "Khi bí ý: câu đệm tiếng Anh (_Well, … / Let me think…_) + bộ mở rộng (_Why? For example? Who else? What about the opposite?_); quên từ thì diễn đạt vòng; không đệm bằng tiếng Việt.",
+      "Phát âm: nói rõ **âm cuối** (works, worked), phân biệt **/θ/ /ð/**, không chèn nguyên âm vào cụm phụ âm, nhấn **trọng âm từ** và từ khóa trong câu, xuống giọng cuối câu trần thuật.",
+      "Từ nối nói: một cụm cho mỗi chức năng (First of all – In addition – However / Having said that – As a result – All things considered).",
+      "1 phút chuẩn bị: chọn phương án, ghi **từ khóa** (không viết câu), chia mốc thời gian và kết luận khi còn khoảng 15 giây.",
+      "Lỡ lời: sửa gọn một lần (_I go— I went_) rồi nói tiếp. Tiêu chí chấm: **task, fluency, pronunciation, vocabulary, grammar**."
+    ],
+    "phrases": [
+      {
+        "text": "I'd go for the second option, mainly for two reasons.",
+        "translation": "Tôi sẽ chọn phương án thứ hai, chủ yếu vì hai lý do."
+      },
+      {
+        "text": "Well, that's an interesting question. Let me think for a second.",
+        "translation": "Chà, đó là một câu hỏi thú vị. Để tôi nghĩ một chút."
+      },
+      {
+        "text": "For example, last summer my cousin joined a running club.",
+        "translation": "Ví dụ, mùa hè năm ngoái anh họ tôi tham gia một câu lạc bộ chạy bộ."
+      },
+      {
+        "text": "Having said that, I don't have much free time.",
+        "translation": "Dù vậy, tôi không có nhiều thời gian rảnh."
+      },
+      {
+        "text": "What I mean is that practice builds fluency.",
+        "translation": "Ý tôi là luyện tập giúp tăng sự trôi chảy."
+      },
+      {
+        "text": "All things considered, I'd choose the park.",
+        "translation": "Xét mọi mặt, tôi sẽ chọn công viên."
+      }
+    ]
+  }
+}

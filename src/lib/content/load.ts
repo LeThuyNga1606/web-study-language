@@ -163,6 +163,9 @@ export async function loadMock(slug: CourseSlug, mockId: string): Promise<MockBu
   return sections.length ? { def, exam, sections } : null;
 }
 
+/** Số câu ngữ pháp/từ vựng lấy từ mỗi bài trong bài kiểm tra đầu vào: ~30 câu tổng, 1–6 câu/bài. */
+export const placementPerLesson = (lessonCount: number) => Math.min(6, Math.max(1, Math.floor(30 / Math.max(1, lessonCount))));
+
 /** Bài kiểm tra đầu vào (~20 phút): ngữ pháp & từ vựng từ các bài đã có + 1 bài đọc + vài đoạn nghe. */
 export async function loadPlacement(slug: CourseSlug): Promise<MockBundle | null> {
   const course = await loadCourse(slug);
@@ -171,7 +174,8 @@ export async function loadPlacement(slug: CourseSlug): Promise<MockBundle | null
   const exam = await loadExam(slug, examId);
   const sections: MockSection[] = [];
 
-  // 1. Ngữ pháp & từ vựng: tối đa 6 câu đơn dễ–vừa mỗi bài
+  // 1. Ngữ pháp & từ vựng: ~30 câu đơn dễ–vừa, chia đều cho các bài đã có (tối đa 6 câu/bài)
+  const perLesson = placementPerLesson((await loadAvailableLessons(slug)).length);
   const gv: Question[] = [];
   const lessonOf: Record<string, string> = {};
   for (const l of course.lessons.toSorted((a, b) => a.order - b.order)) {
@@ -184,7 +188,7 @@ export async function loadPlacement(slug: CourseSlug): Promise<MockBundle | null
           q.difficulty <= 3 &&
           (q.skill === "grammar" || q.skill === "vocabulary"),
       )
-      .slice(0, 6);
+      .slice(0, perLesson);
     for (const q of picked) lessonOf[q.id] = l.id;
     gv.push(...picked);
   }

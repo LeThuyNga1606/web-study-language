@@ -1,0 +1,528 @@
+{
+  "id": "u11-science",
+  "objectives": [
+    "Dùng đúng mệnh đề danh ngữ với that, whether/if và các từ wh- (what, why, how, where…) làm tân ngữ, chủ ngữ, bổ ngữ và sau giới từ.",
+    "Đặt câu hỏi gián tiếp đúng trật tự S + V (Could you tell me where the lab is?) và tường thuật câu hỏi.",
+    "Dùng chính xác khoảng 30 từ và collocation B1–B2 chủ đề khoa học, nghiên cứu, phát minh (carry out research, make a breakthrough…).",
+    "Đọc hiểu nghĩa từ theo ngữ cảnh, mục đích tác giả và thái độ trong bài đọc khoa học VSTEP.",
+    "Viết bài luận vấn đề – giải pháp (VSTEP Writing Task 2) đủ 4 đoạn, ít nhất 250 từ, dùng mệnh đề danh ngữ trong câu chủ đề; trả lời ngắn gọn tự nhiên ở Speaking Part 1."
+  ],
+  "warmUp": "Bạn từng thắc mắc điều gì về khoa học (vũ trụ, cơ thể người, trí tuệ nhân tạo…)? Hãy thử nói bằng tiếng Anh một câu bắt đầu bằng “I wonder whether…” hoặc “I'd like to know how…” và một câu bắt đầu bằng “I believe that…”.",
+  "vocab": [
+    {
+      "id": "u11-v01",
+      "word": "research",
+      "pos": "n, v",
+      "ipa": "/rɪˈsɜːtʃ/ (v) · /ˈriːsɜːtʃ/ (n)",
+      "meaning": "nghiên cứu; điều tra",
+      "example": "Scientists are carrying out research into the causes of the disease.",
+      "exampleTranslation": "Các nhà khoa học đang nghiên cứu nguyên nhân của căn bệnh.",
+      "collocations": [
+        "carry out / conduct research",
+        "research into / on",
+        "a researcher"
+      ]
+    },
+    {
+      "id": "u11-v02",
+      "word": "experiment",
+      "pos": "n, v",
+      "ipa": "/ɪkˈsperɪmənt/",
+      "meaning": "thí nghiệm; làm thí nghiệm",
+      "example": "The students did an experiment to test whether plants grow faster in the light.",
+      "exampleTranslation": "Các học sinh làm thí nghiệm để kiểm tra xem cây có lớn nhanh hơn dưới ánh sáng không.",
+      "collocations": [
+        "conduct / carry out an experiment",
+        "experiment with sth",
+        "a successful experiment"
+      ]
+    },
+    {
+      "id": "u11-v03",
+      "word": "discovery",
+      "pos": "n",
+      "ipa": "/dɪˈskʌvəri/",
+      "meaning": "sự khám phá, phát hiện",
+      "example": "The discovery that the Earth moves around the Sun changed science forever.",
+      "exampleTranslation": "Phát hiện rằng Trái Đất quay quanh Mặt Trời đã thay đổi khoa học mãi mãi.",
+      "collocations": [
+        "make a discovery",
+        "a major / scientific discovery",
+        "discover (v)"
+      ]
+    },
+    {
+      "id": "u11-v04",
+      "word": "breakthrough",
+      "pos": "n",
+      "ipa": "/ˈbreɪkθruː/",
+      "meaning": "bước đột phá",
+      "example": "Doctors have announced a breakthrough in the treatment of malaria.",
+      "exampleTranslation": "Các bác sĩ vừa công bố một bước đột phá trong điều trị sốt rét.",
+      "collocations": [
+        "make / achieve a breakthrough",
+        "a major breakthrough in …"
+      ]
+    },
+    {
+      "id": "u11-v05",
+      "word": "hypothesis",
+      "pos": "n",
+      "ipa": "/haɪˈpɒθəsɪs/",
+      "meaning": "giả thuyết",
+      "example": "The team's hypothesis is that sleep helps the brain store new information.",
+      "exampleTranslation": "Giả thuyết của nhóm là giấc ngủ giúp não lưu giữ thông tin mới.",
+      "collocations": [
+        "test / prove a hypothesis",
+        "form a hypothesis",
+        "plural: hypotheses"
+      ]
+    },
+    {
+      "id": "u11-v06",
+      "word": "evidence",
+      "pos": "n",
+      "ipa": "/ˈevɪdəns/",
+      "meaning": "bằng chứng (không đếm được)",
+      "example": "There is no evidence that the drug has harmful side effects.",
+      "exampleTranslation": "Không có bằng chứng cho thấy thuốc có tác dụng phụ có hại.",
+      "collocations": [
+        "provide / gather evidence",
+        "strong / clear evidence of",
+        "evidence that …"
+      ]
+    },
+    {
+      "id": "u11-v07",
+      "word": "theory",
+      "pos": "n",
+      "ipa": "/ˈθɪəri/",
+      "meaning": "lý thuyết; học thuyết",
+      "example": "Einstein's theory of relativity explains how gravity works.",
+      "exampleTranslation": "Thuyết tương đối của Einstein giải thích cách trọng lực hoạt động.",
+      "collocations": [
+        "put forward a theory",
+        "support / disprove a theory",
+        "in theory (về lý thuyết)"
+      ]
+    },
+    {
+      "id": "u11-v08",
+      "word": "invention",
+      "pos": "n",
+      "ipa": "/ɪnˈvenʃn/",
+      "meaning": "phát minh",
+      "example": "The invention of the printing press made books cheaper.",
+      "exampleTranslation": "Phát minh ra máy in khiến sách rẻ hơn.",
+      "collocations": [
+        "a useful invention",
+        "invent (v), inventor (n)"
+      ]
+    },
+    {
+      "id": "u11-v09",
+      "word": "innovation",
+      "pos": "n",
+      "ipa": "/ˌɪnəˈveɪʃn/",
+      "meaning": "sự đổi mới, sáng kiến",
+      "example": "Technological innovation has improved the lives of millions of people.",
+      "exampleTranslation": "Sự đổi mới công nghệ đã cải thiện cuộc sống của hàng triệu người.",
+      "collocations": [
+        "technological innovation",
+        "drive / encourage innovation",
+        "innovative (adj)"
+      ]
+    },
+    {
+      "id": "u11-v10",
+      "word": "laboratory",
+      "pos": "n",
+      "ipa": "/ləˈbɒrətri/ (BrE) · /ˈlæbrətɔːri/ (AmE)",
+      "meaning": "phòng thí nghiệm",
+      "example": "The vaccine was first tested in a laboratory.",
+      "exampleTranslation": "Vaccine lần đầu được thử nghiệm trong phòng thí nghiệm.",
+      "collocations": [
+        "a research laboratory",
+        "laboratory equipment",
+        "informal: lab"
+      ]
+    },
+    {
+      "id": "u11-v11",
+      "word": "scientist",
+      "pos": "n",
+      "ipa": "/ˈsaɪəntɪst/",
+      "meaning": "nhà khoa học",
+      "example": "Scientists around the world are working together to find a cure.",
+      "exampleTranslation": "Các nhà khoa học trên khắp thế giới đang hợp tác để tìm phương thuốc chữa.",
+      "collocations": [
+        "a leading scientist",
+        "a team of scientists",
+        "scientific (adj)"
+      ]
+    },
+    {
+      "id": "u11-v12",
+      "word": "researcher",
+      "pos": "n",
+      "ipa": "/rɪˈsɜːtʃə(r)/",
+      "meaning": "nhà nghiên cứu",
+      "example": "The researchers interviewed over a thousand teenagers.",
+      "exampleTranslation": "Các nhà nghiên cứu đã phỏng vấn hơn một nghìn thiếu niên.",
+      "collocations": [
+        "a medical researcher",
+        "a research team"
+      ]
+    },
+    {
+      "id": "u11-v13",
+      "word": "analyse",
+      "pos": "v",
+      "ipa": "/ˈænəlaɪz/",
+      "meaning": "phân tích",
+      "example": "They analysed the data using a computer program.",
+      "exampleTranslation": "Họ phân tích dữ liệu bằng một chương trình máy tính.",
+      "collocations": [
+        "analyse data / results",
+        "carefully analyse",
+        "analysis (n)"
+      ]
+    },
+    {
+      "id": "u11-v14",
+      "word": "data",
+      "pos": "n",
+      "ipa": "/ˈdeɪtə/",
+      "meaning": "dữ liệu",
+      "example": "The data suggests that average temperatures are rising.",
+      "exampleTranslation": "Dữ liệu cho thấy nhiệt độ trung bình đang tăng.",
+      "collocations": [
+        "collect / analyse data",
+        "reliable data",
+        "data shows / suggests"
+      ]
+    },
+    {
+      "id": "u11-v15",
+      "word": "conclude",
+      "pos": "v",
+      "ipa": "/kənˈkluːd/",
+      "meaning": "kết luận",
+      "example": "The researchers concluded that the new method was more efficient.",
+      "exampleTranslation": "Các nhà nghiên cứu kết luận rằng phương pháp mới hiệu quả hơn.",
+      "collocations": [
+        "conclude that …",
+        "draw / reach a conclusion",
+        "conclusion (n)"
+      ]
+    },
+    {
+      "id": "u11-v16",
+      "word": "prove",
+      "pos": "v",
+      "ipa": "/pruːv/",
+      "meaning": "chứng minh",
+      "example": "The experiment proved that the theory was correct.",
+      "exampleTranslation": "Thí nghiệm đã chứng minh lý thuyết đó đúng.",
+      "collocations": [
+        "prove (that) …",
+        "prove a theory",
+        "proof (n)"
+      ]
+    },
+    {
+      "id": "u11-v17",
+      "word": "reveal",
+      "pos": "v",
+      "ipa": "/rɪˈviːl/",
+      "meaning": "tiết lộ, cho thấy",
+      "example": "The study revealed that many teenagers sleep less than six hours a night.",
+      "exampleTranslation": "Nghiên cứu cho thấy nhiều thiếu niên ngủ ít hơn sáu tiếng mỗi đêm.",
+      "collocations": [
+        "reveal that …",
+        "reveal the truth",
+        "a revealing study"
+      ]
+    },
+    {
+      "id": "u11-v18",
+      "word": "explore",
+      "pos": "v",
+      "ipa": "/ɪkˈsplɔː(r)/",
+      "meaning": "khám phá, thăm dò",
+      "example": "Astronomers are using powerful telescopes to explore distant galaxies.",
+      "exampleTranslation": "Các nhà thiên văn dùng kính thiên văn mạnh để khám phá các thiên hà xa xôi.",
+      "collocations": [
+        "explore space / the ocean",
+        "explore an idea",
+        "exploration (n)"
+      ]
+    },
+    {
+      "id": "u11-v19",
+      "word": "investigate",
+      "pos": "v",
+      "ipa": "/ɪnˈvestɪɡeɪt/",
+      "meaning": "điều tra, nghiên cứu",
+      "example": "Scientists are investigating why some people never catch the flu.",
+      "exampleTranslation": "Các nhà khoa học đang nghiên cứu vì sao một số người không bao giờ bị cúm.",
+      "collocations": [
+        "investigate a cause / a case",
+        "investigate whether / why …",
+        "investigation (n)"
+      ]
+    },
+    {
+      "id": "u11-v20",
+      "word": "sample",
+      "pos": "n",
+      "ipa": "/ˈsɑːmpl/",
+      "meaning": "mẫu vật; mẫu khảo sát",
+      "example": "Blood samples were taken from two hundred patients.",
+      "exampleTranslation": "Mẫu máu được lấy từ hai trăm bệnh nhân.",
+      "collocations": [
+        "take / collect a sample",
+        "a blood / water sample",
+        "a representative sample"
+      ]
+    },
+    {
+      "id": "u11-v21",
+      "word": "vaccine",
+      "pos": "n",
+      "ipa": "/ˈvæksiːn/",
+      "meaning": "vaccine, thuốc chủng ngừa",
+      "example": "A new vaccine can protect children from the disease.",
+      "exampleTranslation": "Một loại vaccine mới có thể bảo vệ trẻ em khỏi căn bệnh này.",
+      "collocations": [
+        "develop / test a vaccine",
+        "vaccinate (v)",
+        "vaccination (n)"
+      ]
+    },
+    {
+      "id": "u11-v22",
+      "word": "genetic",
+      "pos": "adj",
+      "ipa": "/dʒəˈnetɪk/",
+      "meaning": "thuộc di truyền, gen",
+      "example": "Some illnesses have a genetic cause.",
+      "exampleTranslation": "Một số bệnh có nguyên nhân di truyền.",
+      "collocations": [
+        "genetic research / disease",
+        "genetically modified (GM)",
+        "genes (n)"
+      ]
+    },
+    {
+      "id": "u11-v23",
+      "word": "clinical trial",
+      "pos": "n",
+      "ipa": "/ˌklɪnɪkl ˈtraɪəl/",
+      "meaning": "thử nghiệm lâm sàng",
+      "example": "The drug is now in its final clinical trial.",
+      "exampleTranslation": "Thuốc này đang ở giai đoạn thử nghiệm lâm sàng cuối cùng.",
+      "collocations": [
+        "run / carry out a clinical trial",
+        "a successful trial"
+      ]
+    },
+    {
+      "id": "u11-v24",
+      "word": "funding",
+      "pos": "n",
+      "ipa": "/ˈfʌndɪŋ/",
+      "meaning": "kinh phí, nguồn tài trợ",
+      "example": "The project lost its funding last year.",
+      "exampleTranslation": "Dự án mất nguồn kinh phí vào năm ngoái.",
+      "collocations": [
+        "secure / receive funding",
+        "cut funding",
+        "government funding"
+      ]
+    },
+    {
+      "id": "u11-v25",
+      "word": "ethical",
+      "pos": "adj",
+      "ipa": "/ˈeθɪkl/",
+      "meaning": "thuộc đạo đức",
+      "example": "Using animals in experiments raises serious ethical questions.",
+      "exampleTranslation": "Việc dùng động vật trong thí nghiệm đặt ra những câu hỏi đạo đức nghiêm trọng.",
+      "collocations": [
+        "an ethical issue / concern",
+        "ethics (n)",
+        "unethical (adj)"
+      ]
+    },
+    {
+      "id": "u11-v26",
+      "word": "reliable",
+      "pos": "adj",
+      "ipa": "/rɪˈlaɪəbl/",
+      "meaning": "đáng tin cậy",
+      "example": "Is this online information reliable?",
+      "exampleTranslation": "Thông tin trên mạng này có đáng tin không?",
+      "collocations": [
+        "a reliable source / result",
+        "reliably (adv)",
+        "reliability (n)"
+      ]
+    },
+    {
+      "id": "u11-v27",
+      "word": "cutting-edge",
+      "pos": "adj",
+      "ipa": "/ˌkʌtɪŋ ˈedʒ/",
+      "meaning": "tiên tiến nhất, hiện đại nhất",
+      "example": "The hospital uses cutting-edge technology to detect cancer early.",
+      "exampleTranslation": "Bệnh viện dùng công nghệ tiên tiến nhất để phát hiện ung thư sớm.",
+      "collocations": [
+        "cutting-edge research / technology",
+        "at the cutting edge of …"
+      ]
+    },
+    {
+      "id": "u11-v28",
+      "word": "outcome",
+      "pos": "n",
+      "ipa": "/ˈaʊtkʌm/",
+      "meaning": "kết quả",
+      "example": "The outcome of the trial was better than expected.",
+      "exampleTranslation": "Kết quả của thử nghiệm tốt hơn mong đợi.",
+      "collocations": [
+        "a positive / successful outcome",
+        "the final outcome"
+      ]
+    },
+    {
+      "id": "u11-v29",
+      "word": "come up with",
+      "pos": "phr v",
+      "ipa": "/kʌm ʌp wɪð/",
+      "meaning": "nghĩ ra, đề xuất (ý tưởng)",
+      "example": "The students came up with a clever way to save water.",
+      "exampleTranslation": "Các học sinh nghĩ ra một cách thông minh để tiết kiệm nước.",
+      "collocations": [
+        "come up with an idea / a solution / a plan"
+      ]
+    },
+    {
+      "id": "u11-v30",
+      "word": "shed light on",
+      "pos": "phr",
+      "ipa": "/ʃed laɪt ɒn/",
+      "meaning": "làm sáng tỏ, làm rõ",
+      "example": "The new findings shed light on how the brain stores memories.",
+      "exampleTranslation": "Những phát hiện mới làm sáng tỏ cách não lưu trữ ký ức.",
+      "collocations": [
+        "shed light on a mystery / problem",
+        "throw light on"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u11-apply-1",
+      "title": "Bài luận: vấn đề và giải pháp khi giới trẻ ít quan tâm khoa học",
+      "mode": "writing",
+      "situation": "Bạn đang luyện VSTEP Writing Task 2. Đề yêu cầu nêu các vấn đề phát sinh khi học sinh ít quan tâm đến khoa học và đề xuất giải pháp — đúng dạng luận vấn đề – giải pháp.",
+      "prompt": "In many countries, fewer and fewer young people are interested in studying science and technology.\n\nWhat problems might this cause, and what can be done to encourage more students to study science?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "register": "formal",
+      "minWords": 250,
+      "mustUse": [
+        "Ít nhất 3 mệnh đề danh ngữ (that / whether / wh-), ví dụ: The main problem is that…; It is widely believed that…; What schools can do is to…",
+        "Ít nhất 1 câu điều kiện (If + quá khứ đơn, would… hoặc If + hiện tại đơn, will…) cho giải pháp",
+        "Ít nhất 5 từ/cụm của bài (research, breakthrough, evidence, funding, carry out…)"
+      ],
+      "checklist": [
+        "Mở bài 2 câu: paraphrase đề + luận đề nêu rõ sẽ bàn về vấn đề và giải pháp",
+        "Thân bài 1 nêu ít nhất 2 vấn đề (hậu quả), mỗi vấn đề có giải thích hoặc ví dụ",
+        "Thân bài 2 nêu ít nhất 2 giải pháp, mỗi giải pháp trả lời một vấn đề ở thân bài 1",
+        "Câu chủ đề mỗi đoạn rõ ràng, dùng ít nhất 3 mệnh đề danh ngữ đúng (có chủ ngữ + động từ, không đảo trật tự sau what/why/how)",
+        "Dùng từ nối đa dạng (Firstly, In addition, As a result, For example, Nevertheless, In conclusion)",
+        "Kết bài tóm tắt vấn đề và giải pháp, không thêm ý mới",
+        "Văn phong trang trọng, không viết tắt, đủ ít nhất 250 từ"
+      ],
+      "modelAnswer": "In recent years, a growing number of students in many countries have chosen to avoid science and technology subjects at school and university. This essay will outline the main problems this trend creates and suggest what governments and schools can do about it.\n\nThe most serious problem is that societies may not have enough trained people to carry out research. It is widely believed that scientific progress drives economic growth, so a shortage of scientists could slow down the development of medicine, energy and agriculture. Another problem is that citizens who know little about science find it hard to judge whether the information they read online is reliable. For example, during a health crisis, people who do not understand how vaccines are tested may believe false rumours, and this can put whole communities at risk.\n\nFortunately, there are several practical solutions. Firstly, schools should make science lessons more interesting. If pupils were allowed to carry out real experiments instead of memorising facts, they would realise that science is closely connected with everyday life. Secondly, governments could offer scholarships to talented students, which would show young people that a career in research can be both respected and well paid. In addition, museums and the media should explain what scientists actually do, so that children can see how exciting discovery can be.\n\nIn conclusion, the decline in interest in science is a problem because it threatens both economic development and public understanding. However, I am convinced that the situation can be improved if schools, governments and the media work together.",
+      "modelNotes": "Bài mẫu khoảng 290 từ, đúng dàn 4 đoạn. **Mở bài**: câu 1 paraphrase đề, câu 2 là luận đề nêu cả _problems_ và _solutions_ (với _what governments and schools can do_ là mệnh đề danh ngữ). **Thân bài 1 (vấn đề)**: hai vấn đề — thiếu nhà nghiên cứu và công chúng khó đánh giá thông tin; có ví dụ về vaccine. Mệnh đề danh ngữ: _The most serious problem is that…_, _It is widely believed that…_, _judge whether…_, _understand how vaccines are tested_. **Thân bài 2 (giải pháp)**: mỗi giải pháp đối ứng một vấn đề (thí nghiệm thực hành ↔ hứng thú; học bổng ↔ thiếu nhà nghiên cứu; truyền thông ↔ hiểu biết công chúng); dùng câu điều kiện loại 2 (_If pupils were allowed…, they would realise that…_) và _what scientists actually do_. **Kết bài** tóm tắt, không thêm ý mới. Bài đạt khoảng 7.5–8/10 nhờ từ vựng chủ đề và cấu trúc phức chính xác.",
+      "theoryTags": [
+        "EN-WR-T2-PROBLEM-SOLUTION-U11",
+        "EN-GR-NOUN-CLAUSE-THAT-U11",
+        "EN-GR-NOUN-CLAUSE-WH-U11",
+        "EN-GR-NOUN-CLAUSE-ROLE-U11"
+      ]
+    },
+    {
+      "id": "u11-apply-2",
+      "title": "Nói về khoa học và khám phá (VSTEP Speaking Part 1)",
+      "mode": "speaking",
+      "situation": "Giám khảo hỏi bạn vài câu quen thuộc về khoa học và công nghệ trong đời sống. Trả lời mỗi câu khoảng 20 giây, 2–3 câu, có lý do hoặc ví dụ.",
+      "prompt": "Let's talk about science and discovery.\n1. Did you enjoy science subjects when you were at school?\n2. Do you think everyone needs to understand some science?\n3. What would you like to find out about, if you were a scientist?\n4. Which invention or discovery do you think has changed our lives most?",
+      "mustUse": [
+        "Ít nhất 2 mệnh đề danh ngữ (I believe that…, What I like most is…, I wonder whether…)",
+        "Ít nhất 3 từ vựng của bài (research, discovery, experiment, vaccine, breakthrough…)"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp câu hỏi ngay câu đầu, sau đó thêm lý do/ví dụ (công thức ARE)",
+        "Có ít nhất 2 mệnh đề danh ngữ đúng ngữ pháp (that / whether / wh-) và không đảo trật tự sau từ để hỏi",
+        "Câu 3 dùng được “I'd like to find out how / why / whether …”",
+        "Dùng ít nhất 3 từ vựng chủ đề của bài",
+        "Mỗi câu 2–3 câu, khoảng 15–25 giây, nói tự nhiên, ngắt hơi hợp lý"
+      ],
+      "modelAnswer": "1. Yes, I did, especially biology. What I liked most was that we did simple experiments, so I could see how things really work.\n2. Definitely. I believe that everyone needs some basic science, because it helps us decide whether the information we read online is reliable. For example, people who understand how vaccines work are less likely to believe rumours.\n3. If I were a scientist, I'd like to find out how the human brain stores memories. It's still not fully understood, and a breakthrough in this area could help patients with serious diseases.\n4. I'd say that the invention of the vaccine has changed our lives most. Thanks to it, many dangerous diseases are now rare, and millions of people live much longer than before.",
+      "modelNotes": "Mỗi câu trả lời theo công thức **ARE**: trả lời thẳng → lý do → ví dụ ngắn. Mệnh đề danh ngữ tự nhiên: _What I liked most was that…_ (chủ ngữ wh- + bổ ngữ that), _I believe that…_, _decide whether the information… is reliable_, _how things really work_, _I'd like to find out how the human brain stores memories_ (trật tự khẳng định sau how). Câu 3 còn dùng điều kiện loại 2 (_If I were a scientist, I'd…_). Dùng từ vựng: _experiments, reliable, breakthrough, vaccine_. Được phép viết tắt khi nói (I'd, it's).",
+      "theoryTags": [
+        "EN-SK-SPEAK-P1-U11",
+        "EN-GR-NOUN-CLAUSE-THAT-U11",
+        "EN-GR-NOUN-CLAUSE-WH-U11"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Mệnh đề danh ngữ** = mệnh đề đóng vai trò danh từ. Dùng **that** cho sự việc/ý kiến (sau động từ, tính từ, danh từ trừu tượng), **whether/if** cho “có… hay không”, **what/who/why/how/where…** cho thông tin.",
+      "Sau **that** phải có đủ **S + V**; **what** vừa là từ nối vừa đóng vai trò (chủ ngữ/tân ngữ) trong mệnh đề. Sau danh từ như _evidence, fact, idea_ **không được bỏ that**.",
+      "**Câu hỏi gián tiếp** dùng trật tự khẳng định, **không** do/does/did và không đảo: _Could you tell me where the lab is?_ Câu hỏi Yes/No dùng **whether/if** (bắt buộc whether sau giới từ, đầu câu, trước to V).",
+      "Mệnh đề danh ngữ làm **chủ ngữ** dùng động từ **số ít** (_What he found is…_); làm **bổ ngữ**: _The problem is that…_ (không dùng because); dùng **It** giả: _It is clear that…_.",
+      "Học từ khoa học theo **collocation**: carry out research, make a breakthrough, put forward a theory, provide solid evidence, shed light on.",
+      "Đọc hiểu: đoán **nghĩa từ theo ngữ cảnh**, xác định **mục đích tác giả** (inform/persuade) và **thái độ** (cautious, supportive, critical); chú ý cấu trúc nhượng bộ (_Critics argue…, but…_).",
+      "Bài luận **vấn đề – giải pháp**: mở bài → vấn đề (hậu quả) → giải pháp (đối ứng từng vấn đề) → kết bài; ≥ 250 từ; câu chủ đề dùng mệnh đề danh ngữ.",
+      "Speaking Part 1: **trả lời thẳng → lý do → ví dụ**, 2–3 câu mỗi câu hỏi."
+    ],
+    "phrases": [
+      {
+        "text": "The study shows that regular exercise improves memory.",
+        "translation": "Nghiên cứu cho thấy tập thể dục đều đặn cải thiện trí nhớ."
+      },
+      {
+        "text": "It remains unclear whether life exists on other planets.",
+        "translation": "Vẫn chưa rõ liệu có sự sống trên các hành tinh khác hay không."
+      },
+      {
+        "text": "Could you tell me how long the experiment will take?",
+        "translation": "Bạn cho tôi biết thí nghiệm sẽ kéo dài bao lâu được không?"
+      },
+      {
+        "text": "What matters most is that the results are reliable.",
+        "translation": "Điều quan trọng nhất là kết quả phải đáng tin cậy."
+      },
+      {
+        "text": "The main problem is that young people are losing interest in science.",
+        "translation": "Vấn đề chính là giới trẻ đang mất hứng thú với khoa học."
+      },
+      {
+        "text": "There is strong evidence that the climate is changing.",
+        "translation": "Có bằng chứng mạnh mẽ cho thấy khí hậu đang thay đổi."
+      },
+      {
+        "text": "If schools offered more practical experiments, students would find science more exciting.",
+        "translation": "Nếu trường học tổ chức nhiều thí nghiệm thực hành hơn, học sinh sẽ thấy khoa học thú vị hơn."
+      },
+      {
+        "text": "I'm not sure whether robots will replace doctors, but I believe that they will help them a lot.",
+        "translation": "Tôi không chắc robot có thay thế bác sĩ không, nhưng tôi tin chúng sẽ giúp ích rất nhiều."
+      }
+    ]
+  }
+}

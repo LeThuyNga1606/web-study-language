@@ -1,0 +1,506 @@
+{
+  "id": "s2-reading",
+  "objectives": [
+    "Phân bổ 60 phút cho 4 bài đọc VSTEP bằng các mốc giờ 10 – 23 – 39 – 59 và quy tắc “chọn tạm, đánh dấu, đi tiếp”, luôn điền đủ 40 câu.",
+    "Skim để nắm khung bài và scan theo từ khóa/từ đồng nghĩa để tìm đáp án nhanh, đúng đoạn.",
+    "Phân biệt ý chính – ý phụ, chọn đúng đáp án main idea / best title và tránh phương án quá hẹp, quá rộng, lạc đề.",
+    "Đoán nghĩa từ trong ngữ cảnh và xác định từ tham chiếu (it, they, this, which) bằng cách thay thử.",
+    "Làm đúng câu suy luận, thái độ tác giả, NOT/EXCEPT và đúng – sai – không có thông tin; nhận diện 6 loại bẫy phổ biến.",
+    "Dùng khoảng 30 từ/cụm học thuật hay gặp trong bài đọc và tóm tắt/thuật lại ý chính của một đoạn bằng lời của mình."
+  ],
+  "warmUp": "Hãy mở một bài báo tiếng Anh ngắn (hoặc đoạn đọc bạn đã làm). Trong 60 giây, chỉ đọc tiêu đề và câu đầu của mỗi đoạn, rồi nói bằng tiếng Việt hoặc tiếng Anh: bài này nói về điều gì, mỗi đoạn làm nhiệm vụ gì? Sau đó đọc kỹ cả bài và kiểm tra xem dự đoán của bạn đúng bao nhiêu phần.",
+  "vocab": [
+    {
+      "id": "s2-v01",
+      "word": "widespread",
+      "pos": "adj",
+      "ipa": "/ˈwaɪdspred/",
+      "meaning": "phổ biến rộng rãi",
+      "example": "Concern about water pollution is widespread among local residents.",
+      "exampleTranslation": "Mối lo về ô nhiễm nước phổ biến trong cư dân địa phương.",
+      "collocations": [
+        "widespread belief / support / use",
+        "become widespread"
+      ]
+    },
+    {
+      "id": "s2-v02",
+      "word": "considerable",
+      "pos": "adj",
+      "ipa": "/kənˈsɪdərəbl/",
+      "meaning": "đáng kể, khá lớn",
+      "example": "The project required a considerable amount of time and money.",
+      "exampleTranslation": "Dự án cần một lượng thời gian và tiền bạc đáng kể.",
+      "collocations": [
+        "a considerable amount of",
+        "considerable progress / difficulty"
+      ]
+    },
+    {
+      "id": "s2-v03",
+      "word": "significant",
+      "pos": "adj",
+      "ipa": "/sɪɡˈnɪfɪkənt/",
+      "meaning": "đáng kể, có ý nghĩa",
+      "example": "There has been a significant rise in the number of cyclists.",
+      "exampleTranslation": "Số người đi xe đạp đã tăng đáng kể.",
+      "collocations": [
+        "a significant increase / difference / impact",
+        "significantly lower"
+      ]
+    },
+    {
+      "id": "s2-v04",
+      "word": "estimate",
+      "pos": "v",
+      "ipa": "/ˈestɪmeɪt/",
+      "meaning": "ước tính",
+      "example": "Officials estimate that 4,000 people visit the market each weekend.",
+      "exampleTranslation": "Các quan chức ước tính mỗi cuối tuần có 4.000 người đến chợ.",
+      "collocations": [
+        "estimate that …",
+        "a rough estimate",
+        "an estimated 4,000"
+      ]
+    },
+    {
+      "id": "s2-v05",
+      "word": "emerge",
+      "pos": "v",
+      "ipa": "/ɪˈmɜːdʒ/",
+      "meaning": "xuất hiện, nổi lên",
+      "example": "New evidence emerged during the investigation.",
+      "exampleTranslation": "Bằng chứng mới xuất hiện trong quá trình điều tra.",
+      "collocations": [
+        "emerge from",
+        "it emerged that …",
+        "emerging markets"
+      ]
+    },
+    {
+      "id": "s2-v06",
+      "word": "approach",
+      "pos": "n",
+      "ipa": "/əˈprəʊtʃ/",
+      "meaning": "cách tiếp cận",
+      "example": "The school takes a practical approach to language teaching.",
+      "exampleTranslation": "Nhà trường có cách tiếp cận thực tế đối với việc dạy ngôn ngữ.",
+      "collocations": [
+        "take a … approach",
+        "an approach to",
+        "a new approach"
+      ]
+    },
+    {
+      "id": "s2-v07",
+      "word": "reluctant",
+      "pos": "adj",
+      "ipa": "/rɪˈlʌktənt/",
+      "meaning": "miễn cưỡng, không muốn",
+      "example": "Many farmers were reluctant to try the new method.",
+      "exampleTranslation": "Nhiều nông dân miễn cưỡng thử phương pháp mới.",
+      "collocations": [
+        "be reluctant to do sth",
+        "reluctantly (adv)"
+      ]
+    },
+    {
+      "id": "s2-v08",
+      "word": "tend to",
+      "pos": "phr v",
+      "ipa": "/tend tuː/",
+      "meaning": "có xu hướng",
+      "example": "Young people tend to prefer online shopping.",
+      "exampleTranslation": "Người trẻ có xu hướng thích mua sắm trực tuyến.",
+      "collocations": [
+        "tend to be / do",
+        "a tendency to"
+      ]
+    },
+    {
+      "id": "s2-v09",
+      "word": "undermine",
+      "pos": "v",
+      "ipa": "/ˌʌndəˈmaɪn/",
+      "meaning": "làm suy yếu, làm xói mòn",
+      "example": "Frequent errors undermine readers' trust in the report.",
+      "exampleTranslation": "Những lỗi thường xuyên làm suy yếu niềm tin của người đọc vào báo cáo.",
+      "collocations": [
+        "undermine confidence / trust / authority"
+      ]
+    },
+    {
+      "id": "s2-v10",
+      "word": "acknowledge",
+      "pos": "v",
+      "ipa": "/əkˈnɒlɪdʒ/",
+      "meaning": "thừa nhận",
+      "example": "The minister acknowledged that the policy had failed.",
+      "exampleTranslation": "Bộ trưởng thừa nhận chính sách đã thất bại.",
+      "collocations": [
+        "acknowledge a problem",
+        "acknowledge that …",
+        "widely acknowledged"
+      ]
+    },
+    {
+      "id": "s2-v11",
+      "word": "dismiss",
+      "pos": "v",
+      "ipa": "/dɪsˈmɪs/",
+      "meaning": "gạt bỏ, bác bỏ",
+      "example": "Critics dismissed the plan as unrealistic.",
+      "exampleTranslation": "Các nhà phê bình bác bỏ kế hoạch vì cho là phi thực tế.",
+      "collocations": [
+        "dismiss a claim / idea / suggestion",
+        "dismiss sth as …"
+      ]
+    },
+    {
+      "id": "s2-v12",
+      "word": "imply",
+      "pos": "v",
+      "ipa": "/ɪmˈplaɪ/",
+      "meaning": "ngụ ý",
+      "example": "The writer implies that the council ignored the warnings.",
+      "exampleTranslation": "Tác giả ngụ ý rằng hội đồng đã phớt lờ các cảnh báo.",
+      "collocations": [
+        "imply that …",
+        "an implication",
+        "be implied"
+      ]
+    },
+    {
+      "id": "s2-v13",
+      "word": "contend",
+      "pos": "v",
+      "ipa": "/kənˈtend/",
+      "meaning": "khẳng định, cho rằng (trang trọng)",
+      "example": "Some experts contend that homework does more harm than good.",
+      "exampleTranslation": "Một số chuyên gia cho rằng bài tập về nhà gây hại nhiều hơn lợi.",
+      "collocations": [
+        "contend that …",
+        "a contention"
+      ]
+    },
+    {
+      "id": "s2-v14",
+      "word": "shortage",
+      "pos": "n",
+      "ipa": "/ˈʃɔːtɪdʒ/",
+      "meaning": "sự thiếu hụt",
+      "example": "The country faces a shortage of qualified nurses.",
+      "exampleTranslation": "Đất nước đang thiếu hụt y tá có trình độ.",
+      "collocations": [
+        "a shortage of",
+        "a labour / housing shortage"
+      ]
+    },
+    {
+      "id": "s2-v15",
+      "word": "adopt",
+      "pos": "v",
+      "ipa": "/əˈdɒpt/",
+      "meaning": "áp dụng, chọn theo",
+      "example": "Several cities have adopted a ban on plastic bags.",
+      "exampleTranslation": "Nhiều thành phố đã áp dụng lệnh cấm túi nhựa.",
+      "collocations": [
+        "adopt a policy / approach / strategy"
+      ]
+    },
+    {
+      "id": "s2-v16",
+      "word": "evidence",
+      "pos": "n",
+      "ipa": "/ˈevɪdəns/",
+      "meaning": "bằng chứng",
+      "example": "There is little evidence that the programme works.",
+      "exampleTranslation": "Có rất ít bằng chứng cho thấy chương trình có hiệu quả.",
+      "collocations": [
+        "evidence of / for / that",
+        "strong / clear evidence",
+        "scientific evidence"
+      ]
+    },
+    {
+      "id": "s2-v17",
+      "word": "outweigh",
+      "pos": "v",
+      "ipa": "/ˌaʊtˈweɪ/",
+      "meaning": "nặng hơn, quan trọng hơn",
+      "example": "For most people, the benefits outweigh the risks.",
+      "exampleTranslation": "Với hầu hết mọi người, lợi ích lớn hơn rủi ro.",
+      "collocations": [
+        "outweigh the risks / disadvantages"
+      ]
+    },
+    {
+      "id": "s2-v18",
+      "word": "beneficial",
+      "pos": "adj",
+      "ipa": "/ˌbenɪˈfɪʃl/",
+      "meaning": "có lợi",
+      "example": "Regular exercise is beneficial to mental health.",
+      "exampleTranslation": "Tập thể dục đều đặn có lợi cho sức khỏe tinh thần.",
+      "collocations": [
+        "beneficial to / for",
+        "highly beneficial",
+        "mutually beneficial"
+      ]
+    },
+    {
+      "id": "s2-v19",
+      "word": "ongoing",
+      "pos": "adj",
+      "ipa": "/ˈɒnɡəʊɪŋ/",
+      "meaning": "đang diễn ra, tiếp diễn",
+      "example": "The ongoing drought has destroyed much of the harvest.",
+      "exampleTranslation": "Đợt hạn hán kéo dài đã phá hủy phần lớn vụ mùa.",
+      "collocations": [
+        "an ongoing process / debate / investigation"
+      ]
+    },
+    {
+      "id": "s2-v20",
+      "word": "prompt",
+      "pos": "v",
+      "ipa": "/prɒmpt/",
+      "meaning": "thúc đẩy, khiến (ai làm gì)",
+      "example": "The accident prompted calls for stricter safety rules.",
+      "exampleTranslation": "Vụ tai nạn thúc đẩy các lời kêu gọi siết chặt quy định an toàn.",
+      "collocations": [
+        "prompt sb to do sth",
+        "prompt a debate / response"
+      ]
+    },
+    {
+      "id": "s2-v21",
+      "word": "raise concerns",
+      "pos": "phr",
+      "ipa": "/reɪz kənˈsɜːnz/",
+      "meaning": "gây lo ngại",
+      "example": "The report raises concerns about the quality of tap water.",
+      "exampleTranslation": "Báo cáo gây lo ngại về chất lượng nước máy.",
+      "collocations": [
+        "raise concerns about / over",
+        "express concern"
+      ]
+    },
+    {
+      "id": "s2-v22",
+      "word": "fuel",
+      "pos": "v",
+      "ipa": "/ˈfjuːəl/",
+      "meaning": "thúc đẩy, làm trầm trọng thêm",
+      "example": "Cheap loans fuelled the rapid growth of the housing market.",
+      "exampleTranslation": "Các khoản vay rẻ đã thúc đẩy sự tăng trưởng nhanh của thị trường nhà ở.",
+      "collocations": [
+        "fuel growth / debate / speculation"
+      ]
+    },
+    {
+      "id": "s2-v23",
+      "word": "account for",
+      "pos": "phr v",
+      "ipa": "/əˈkaʊnt fɔː/",
+      "meaning": "chiếm (tỷ lệ); giải thích",
+      "example": "Tourism accounts for 12 per cent of the country's income.",
+      "exampleTranslation": "Du lịch chiếm 12% thu nhập của đất nước.",
+      "collocations": [
+        "account for X per cent",
+        "account for the difference"
+      ]
+    },
+    {
+      "id": "s2-v24",
+      "word": "scarce",
+      "pos": "adj",
+      "ipa": "/skeəs/",
+      "meaning": "khan hiếm",
+      "example": "Fresh water is scarce in many desert regions.",
+      "exampleTranslation": "Nước ngọt khan hiếm ở nhiều vùng sa mạc.",
+      "collocations": [
+        "scarce resources",
+        "become scarce",
+        "scarcity (n)"
+      ]
+    },
+    {
+      "id": "s2-v25",
+      "word": "trigger",
+      "pos": "v",
+      "ipa": "/ˈtrɪɡə/",
+      "meaning": "gây ra, châm ngòi",
+      "example": "The announcement triggered protests across the country.",
+      "exampleTranslation": "Thông báo đó đã châm ngòi cho các cuộc biểu tình khắp cả nước.",
+      "collocations": [
+        "trigger a reaction / protest / debate"
+      ]
+    },
+    {
+      "id": "s2-v26",
+      "word": "drawback",
+      "pos": "n",
+      "ipa": "/ˈdrɔːbæk/",
+      "meaning": "nhược điểm",
+      "example": "The main drawback of the plan is its high cost.",
+      "exampleTranslation": "Nhược điểm chính của kế hoạch là chi phí cao.",
+      "collocations": [
+        "a major drawback",
+        "a drawback of / to"
+      ]
+    },
+    {
+      "id": "s2-v27",
+      "word": "initiative",
+      "pos": "n",
+      "ipa": "/ɪˈnɪʃətɪv/",
+      "meaning": "sáng kiến, chương trình",
+      "example": "The city launched an initiative to plant 10,000 trees.",
+      "exampleTranslation": "Thành phố đã khởi động một sáng kiến trồng 10.000 cây xanh.",
+      "collocations": [
+        "launch / introduce an initiative",
+        "take the initiative"
+      ]
+    },
+    {
+      "id": "s2-v28",
+      "word": "ultimately",
+      "pos": "adv",
+      "ipa": "/ˈʌltɪmətli/",
+      "meaning": "cuối cùng, xét cho cùng",
+      "example": "Ultimately, the decision rests with the voters.",
+      "exampleTranslation": "Xét cho cùng, quyết định thuộc về cử tri.",
+      "collocations": [
+        "ultimately depend on",
+        "the ultimate goal"
+      ]
+    },
+    {
+      "id": "s2-v29",
+      "word": "rely on",
+      "pos": "phr v",
+      "ipa": "/rɪˈlaɪ ɒn/",
+      "meaning": "dựa vào, phụ thuộc vào",
+      "example": "Many rural families rely on farming for their income.",
+      "exampleTranslation": "Nhiều gia đình nông thôn dựa vào nghề nông để có thu nhập.",
+      "collocations": [
+        "rely heavily on",
+        "reliance on"
+      ]
+    },
+    {
+      "id": "s2-v30",
+      "word": "crucial",
+      "pos": "adj",
+      "ipa": "/ˈkruːʃl/",
+      "meaning": "then chốt, cực kỳ quan trọng",
+      "example": "Early diagnosis is crucial to successful treatment.",
+      "exampleTranslation": "Chẩn đoán sớm là yếu tố then chốt để điều trị thành công.",
+      "collocations": [
+        "crucial to / for",
+        "play a crucial role",
+        "of crucial importance"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "s2-apply-1",
+      "title": "Tóm tắt đoạn văn bằng lời của mình",
+      "mode": "writing",
+      "situation": "Giáo viên yêu cầu bạn tóm tắt một đoạn đọc cho bạn cùng lớp, không chép lại nguyên câu. Đây cũng là cách luyện hiểu ý chính và paraphrase, hai kỹ năng quyết định điểm Đọc.",
+      "prompt": "Read the passage and write a summary in 40–60 words, using your own words.\n\nMany people assume that learning a language is mostly a matter of memorising vocabulary. However, researchers who followed 300 adult learners for two years found that vocabulary lists were the least effective tool in the study. Learners who read short texts every day and then summarised them aloud improved twice as fast. The researchers argue that this approach forces learners to use new words in context, which helps the words stay in memory. They also acknowledge that the study has limits: all of the participants were highly motivated, so the results may not apply to everyone.\n\nYour summary should: (1) state the main idea; (2) mention ONE key finding; (3) mention ONE limitation.",
+      "register": "formal",
+      "minWords": 40,
+      "mustUse": [
+        "The passage mainly discusses … / The main idea of the passage is that …",
+        "Ít nhất 2 từ vựng của bài (evidence, tend to, acknowledge, approach, context…)",
+        "Ít nhất 1 từ nối (however, whereas, moreover, as a result…)"
+      ],
+      "checklist": [
+        "Câu đầu nêu ý chính (không chép nguyên văn câu của bài)",
+        "Có đúng 1 phát hiện chính (đọc ngắn rồi tóm tắt bằng lời nói giúp học nhanh gấp đôi)",
+        "Có nhắc hạn chế của nghiên cứu (người tham gia đều có động lực cao nên kết quả có thể không áp dụng cho mọi người)",
+        "Không thêm thông tin bài không nói (không suy diễn, không ý kiến cá nhân)",
+        "Dùng từ nối chính xác và 40–60 từ"
+      ],
+      "modelAnswer": "The passage mainly discusses how adults learn languages most effectively. According to a two-year study, learners who read short texts daily and summarised them aloud progressed twice as fast as those who relied on word lists. However, the researchers acknowledge that the participants were unusually motivated, so the findings may not apply to all learners.",
+      "modelNotes": "Bài mẫu 55 từ. **Câu 1** nêu ý chính bằng mẫu _The passage mainly discusses…_ (xem điểm **Ý chính**). **Câu 2** có một phát hiện chính, đã **paraphrase** (_vocabulary lists_ → _word lists_; _improved twice as fast_ → _progressed twice as fast_). **Câu 3** dùng _However_ để nêu hạn chế (_acknowledge_, _may not apply_). Không có số liệu 300 người hay quan điểm cá nhân vì chúng là ý phụ.",
+      "theoryTags": [
+        "EN-ST-READ-MAIN-S2",
+        "EN-ST-READ-REFER-S2"
+      ]
+    },
+    {
+      "id": "s2-apply-2",
+      "title": "Nói thuật lại ý chính của bài đọc",
+      "mode": "speaking",
+      "situation": "Bạn vừa đọc xong một bài và bạn của bạn hỏi: “Bài nói gì vậy?”. Hãy thuật lại ngắn gọn trong khoảng 45–60 giây, không đọc lại từng câu.",
+      "prompt": "Read the passage again (or use your own short text). Then tell a friend about it in 45–60 seconds.\n\nMany people assume that learning a language is mostly a matter of memorising vocabulary. However, researchers who followed 300 adult learners for two years found that vocabulary lists were the least effective tool in the study. Learners who read short texts every day and then summarised them aloud improved twice as fast. The researchers argue that this approach forces learners to use new words in context, which helps the words stay in memory. They also acknowledge that the study has limits: all of the participants were highly motivated, so the results may not apply to everyone.\n\nSay: (1) what the text is about; (2) what the researchers found; (3) why the results might not apply to everyone; (4) whether you agree and why.",
+      "mustUse": [
+        "The text is about … / According to the text, …",
+        "Ít nhất 1 từ rào đón (tend to, may, might, probably)",
+        "Ít nhất 2 từ vựng của bài (evidence, acknowledge, approach, beneficial, crucial…)"
+      ],
+      "checklist": [
+        "Mở đầu bằng 1 câu nêu chủ đề/ý chính, không bắt đầu từ chi tiết",
+        "Nêu đúng phát hiện chính và hạn chế của nghiên cứu theo thứ tự rõ ràng",
+        "Dùng từ nối (first, then, however, so) để giữ mạch nói",
+        "Có ý kiến cá nhân kèm lý do hoặc ví dụ ngắn ở cuối",
+        "Nói 45–60 giây, không ngắt quãng bằng “ừm… à…” quá nhiều"
+      ],
+      "modelAnswer": "The text is about the best way for adults to learn a language. According to a study that followed 300 learners for two years, memorising word lists was the least effective method. People who read short texts every day and then summarised them aloud improved twice as fast, probably because they had to use the new words in context. However, the researchers acknowledge that everyone in the study was highly motivated, so the results may not apply to all learners. Personally, I agree with the approach. When I summarise an article aloud, I remember the words much better than when I just copy them into a notebook. I think this kind of active practice is crucial.",
+      "modelNotes": "Câu trả lời dài khoảng 100 từ, nói trong ~50 giây. Cấu trúc: **chủ đề → phát hiện → hạn chế → ý kiến**. Dùng từ rào đón (_probably, may not apply_) và từ nối _However_ như hướng dẫn ở điểm **Thái độ tác giả** và **Từ nối**. Ý kiến cá nhân có ví dụ thật (tự tóm tắt bằng lời nói) nên thuyết phục.",
+      "theoryTags": [
+        "EN-ST-READ-MAIN-S2",
+        "EN-ST-READ-ATTITUDE-S2"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Thời gian**: 40 câu / 60 phút. Mốc cộng dồn **10 – 23 – 39 – 59**; mỗi bài có ngân sách phút. Quá ~90 giây chưa chắc → **chọn tạm, đánh dấu, đi tiếp**; còn 60 giây thì **điền hết**, không bỏ trống (không trừ điểm câu sai).",
+      "**Skim rồi scan**: skim tiêu đề + câu đầu mỗi đoạn (1–3 phút) để biết khung bài; scan từ khóa và **từ đồng nghĩa** (số, tên riêng, từ viết hoa) cho từng câu hỏi theo thứ tự bài.",
+      "**Ý chính** = chủ đề + điều tác giả nói về nó; thường ở câu đầu, câu cuối hoặc sau _However/Yet_. Phương án sai điển hình: **quá hẹp, quá rộng, lạc đề**. Làm câu ý chính **sau cùng**.",
+      "**Từ vựng ngữ cảnh**: đọc cả câu → tích cực/tiêu cực → manh mối (đối lập, định nghĩa, ví dụ, nhắc lại) → **thay thử** phương án. Cẩn thận nghĩa quen thuộc làm bẫy (reserved, address, run).",
+      "**Tham chiếu & từ nối**: đại từ khớp **số** và **nghĩa**; **this + danh từ** gói cả ý câu trước; không chọn danh từ gần nhất theo phản xạ. **However / nevertheless** = đối lập, **as a result** = kết quả, **moreover** = bổ sung.",
+      "**Suy luận & thái độ**: đáp án phải có **căn cứ trong bài**, chỉ đi một bước từ thông tin cho sẵn; tránh từ cực đoan (always, never, all). Thái độ tác giả nằm ở **từ mang sắc thái** và cấu trúc _Some claim… but…_.",
+      "**NOT/EXCEPT và bẫy**: chấm mỗi phương án ✓ (ủng hộ) / ✗ (trái bài) / ? (không nhắc). Câu thường chọn ✓; câu NOT chọn phương án **không phải ✓**. Nhận diện 6 bẫy: trùng chữ sai ý, cực đoan, đúng ngoài đời, sai đoạn, đúng một nửa, đảo nguyên nhân – kết quả."
+    ],
+    "phrases": [
+      {
+        "text": "The passage mainly discusses how cities can reduce traffic.",
+        "translation": "Bài đọc chủ yếu bàn về cách các thành phố có thể giảm ùn tắc giao thông."
+      },
+      {
+        "text": "The main idea of the paragraph is that regular exercise is beneficial to mental health.",
+        "translation": "Ý chính của đoạn là tập thể dục đều đặn có lợi cho sức khỏe tinh thần."
+      },
+      {
+        "text": "According to the writer, the benefits outweigh the risks.",
+        "translation": "Theo tác giả, lợi ích lớn hơn rủi ro."
+      },
+      {
+        "text": "It can be inferred that the council ignored the warnings.",
+        "translation": "Có thể suy ra rằng hội đồng đã phớt lờ các cảnh báo."
+      },
+      {
+        "text": "The writer is sceptical about the claim that online learning will replace universities.",
+        "translation": "Tác giả hoài nghi tuyên bố rằng học trực tuyến sẽ thay thế các trường đại học."
+      },
+      {
+        "text": "The first trial failed. Nevertheless, the team decided to try again.",
+        "translation": "Thử nghiệm đầu tiên thất bại. Tuy vậy, nhóm quyết định thử lại."
+      },
+      {
+        "text": "Most visitors arrive by bus, whereas a few come by bicycle.",
+        "translation": "Hầu hết du khách đến bằng xe buýt, trong khi một số ít đi xe đạp."
+      },
+      {
+        "text": "I will mark this question and move on; I can come back if I have time.",
+        "translation": "Mình sẽ đánh dấu câu này và đi tiếp; nếu còn thời gian mình sẽ quay lại."
+      }
+    ]
+  }
+}

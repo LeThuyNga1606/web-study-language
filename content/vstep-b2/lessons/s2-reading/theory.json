@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "EN-ST-READ-TIME-S2",
+    "lessonId": "s2-reading",
+    "kind": "strategy",
+    "group": "Chiến thuật Đọc",
+    "title": "Phân bổ 60 phút cho 4 bài đọc",
+    "anchor": "phan-bo-thoi-gian",
+    "summary": "Phần Đọc VSTEP có 40 câu trong 60 phút, tức **1,5 phút/câu** gồm cả thời gian đọc. Dùng các **mốc giờ** (10 – 23 – 39 – 59) và quy tắc “chọn tạm, đánh dấu, đi tiếp” để không bài nào ngốn thời gian của bài sau.",
+    "source": "Cấu trúc đề VSTEP Reading (4 bài × 10 câu, 60 phút)",
+    "intro": "Đa số thí sinh không thua vì không hiểu bài mà vì **hết giờ ở bài 4** — bài dài và khó nhất. Mục tiêu của điểm này là biến 60 phút thành một kế hoạch cụ thể: mỗi bài có **ngân sách phút**, mỗi câu có **ngưỡng bỏ cuộc**, và cuối giờ luôn còn 1 phút để **điền hết mọi câu**. Bài này bổ sung cho hướng dẫn riêng từng bài ở trang Luyện thi (R1–R4): ở đó bạn xem cách làm từng bài, ở đây bạn học cách **quản lý cả 60 phút**.",
+    "forms": [
+      {
+        "label": "Ngân sách",
+        "pattern": "Bài 1: ~10 phút · Bài 2: ~13 phút · Bài 3: ~16 phút · Bài 4: ~20 phút (còn ~1 phút soát lại)"
+      },
+      {
+        "label": "Mốc giờ (cộng dồn)",
+        "pattern": "Xong bài 1 ở phút 10 → bài 2 ở phút 23 → bài 3 ở phút 39 → bài 4 ở phút 59"
+      },
+      {
+        "label": "Ngưỡng bỏ cuộc",
+        "pattern": "1 câu chưa chắc sau ~90 giây (bài 1–2) hoặc ~2 phút (bài 3–4) → chọn đáp án khả dĩ nhất, đánh dấu, đi tiếp"
+      },
+      {
+        "label": "Phút cuối",
+        "pattern": "Còn 60 giây: điền ngay mọi câu còn trống, rồi mới quay lại câu đã đánh dấu"
+      }
+    ],
+    "usage": [
+      "**Ghi mốc giờ trước khi vào bài**: viết nhanh lên giấy nháp “10 – 23 – 39 – 59”. Sau mỗi bài, liếc đồng hồ một lần; chậm hơn mốc quá 2 phút thì giảm thời gian đọc kỹ ở bài kế tiếp, **không** hy sinh bài 4 vì bài 4 có điểm tương đương bài 1.",
+      "**Mỗi bài chia 3 pha**: (1) skim 1–3 phút, (2) làm từng câu theo thứ tự trong bài, (3) soát câu đã đánh dấu và làm câu ý chính. Đừng đọc kỹ từng chữ ở pha 1.",
+      "**Không có điểm âm** ở phần Đọc → bỏ trống là mất điểm chắc chắn; chọn bừa vẫn có 25% cơ hội đúng. Vì vậy trước khi hết giờ, **mọi câu đều phải có đáp án**.",
+      "**Bài dễ đừng làm quá chậm vì sợ sai**: sai một câu bài 1 và sai một câu bài 4 mất điểm như nhau. Tiết kiệm 1–2 phút ở bài 1–2 cho bài 3–4.",
+      "**Câu ý chính làm sau cùng** của mỗi bài (đã nói ở hướng dẫn R1) vì khi đó bạn đã hiểu cả bài, tiết kiệm thời gian đoán.",
+      "**Tập với đồng hồ**: khi luyện ở trang Luyện thi hoặc Thi thử, hãy ghi lại thời gian thật của từng bài; sau 3–4 lần, bạn sẽ thấy mình thường “lố” ở đâu và chỉnh được."
+    ],
+    "examples": [
+      {
+        "text": "I will mark this question and move on; I can come back if I have time.",
+        "translation": "Mình sẽ đánh dấu câu này và đi tiếp; nếu còn thời gian mình sẽ quay lại.",
+        "note": "Câu tự nhủ khi một câu vượt ngưỡng 90 giây."
+      },
+      {
+        "text": "It is minute 23 and I have just finished Passage 2, so I am on schedule.",
+        "translation": "Đã phút 23 và mình vừa xong bài 2, vậy là đúng tiến độ.",
+        "note": "Kiểm tra mốc giờ sau mỗi bài."
+      },
+      {
+        "text": "There is one minute left, so I will fill in every blank before I check anything else.",
+        "translation": "Còn một phút, nên mình sẽ điền hết mọi câu trống trước khi soát thứ khác.",
+        "note": "Ưu tiên “không bỏ trống” ở phút cuối."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Đọc kỹ cả bài trước vs skim rồi tìm theo câu hỏi",
+        "text": "Đọc kỹ từng chữ cả bài 4 mất 6–8 phút, chưa tính làm câu hỏi — **không đủ giờ**. Cách đúng: skim 2–3 phút để hiểu khung, rồi dò theo từng câu hỏi (xem điểm **Skimming & scanning**)."
+      },
+      {
+        "title": "Tốc độ đều vs tốc độ tăng dần",
+        "text": "Chia đều 15 phút/bài nghe công bằng nhưng sai: bài 1 (mức B1) dễ hơn nhiều bài 4 (B2 cao). Ngân sách **tăng dần 10 → 13 → 16 → 20** phản ánh độ khó thật."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Sa lầy 4–5 phút vào một câu khó ở bài 2 vì “không chịu bỏ”.",
+        "right": "Quá 90 giây chưa chắc → chọn đáp án khả dĩ nhất, đánh dấu, đi tiếp.",
+        "explain": "Một câu khó chỉ đáng 1 câu, nhưng 4 phút đó có thể làm bạn mất 3 câu dễ ở bài 4."
+      },
+      {
+        "wrong": "Hết giờ mà còn 4–5 câu bài 4 chưa đọc, để trống.",
+        "right": "Còn 1 phút thì điền hết mọi câu (ưu tiên đáp án nghe hợp lý nhất).",
+        "explain": "Phần Đọc không trừ điểm câu sai; để trống chắc chắn mất điểm."
+      },
+      {
+        "wrong": "Làm bài 1 thật kỹ, mất 16 phút “cho chắc”.",
+        "right": "Bài 1 chủ yếu hỏi chi tiết rõ ràng: làm nhanh trong ~10 phút.",
+        "explain": "Dư thời gian bài đầu là “vốn” cho bài 3–4, nơi bạn thật sự cần suy nghĩ."
+      }
+    ],
+    "examTip": "Viết 4 mốc **10 – 23 – 39 – 59** lên giấy nháp ngay khi vào phòng thi. Khi luyện, **tự bấm giờ từng bài** và ghi mốc thực tế để biết bài nào bạn hay lố giờ.",
+    "scoringPhrases": [
+      "Mốc 10 – 23 – 39 – 59",
+      "1,5 phút/câu gồm cả đọc",
+      "Chọn tạm – đánh dấu – đi tiếp",
+      "Phút cuối: điền hết, không bỏ trống"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-01-1",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Đồng hồ chỉ phút 25 nhưng bạn mới làm xong bài 2 (mốc dự kiến là phút 23). Cách xử lý hợp lý nhất?",
+        "options": [
+          "Quay lại bài 1 để soát hết các câu cho chắc",
+          "Đọc kỹ từng chữ bài 3 để đảm bảo đúng tuyệt đối",
+          "Bỏ hẳn bài 4 để dành thời gian cho bài 3",
+          "Tiếp tục bài 3 với ngân sách khoảng 16 phút, chọn tạm những câu chưa chắc để không lố thêm"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Soát bài 1 khi chưa làm xong bài 3, 4 là lãng phí giờ.",
+          "1": "Đọc kỹ từng chữ làm bạn lố giờ nặng hơn.",
+          "2": "Bài 4 vẫn đáng 10 câu; bỏ cả bài là mất điểm không cần thiết."
+        },
+        "explanation": "Chậm 2 phút là chuyện nhỏ: giữ ngân sách bài 3 và dùng quy tắc “chọn tạm, đánh dấu, đi tiếp” để lấy lại giờ.",
+        "theoryTags": [
+          "EN-ST-READ-TIME-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-01-2",
+        "type": "true_false",
+        "skill": "reading",
+        "difficulty": 1,
+        "statement": "Phần Đọc VSTEP trừ điểm câu sai, vì vậy nên bỏ trống những câu mình không chắc.",
+        "answer": false,
+        "explanation": "Sai. Theo hướng dẫn của phần Đọc, câu sai không bị trừ điểm; bỏ trống thì chắc chắn mất điểm. Mọi câu phải có đáp án trước khi hết giờ.",
+        "theoryTags": [
+          "EN-ST-READ-TIME-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-01-3",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Ở bài 1, bạn đã mất 2 phút cho một câu chi tiết mà vẫn phân vân giữa hai phương án. Nên làm gì?",
+        "options": [
+          "Để trống cho đến cuối giờ rồi tính",
+          "Đọc lại toàn bộ bài từ đầu",
+          "Dịch từng chữ của hai phương án sang tiếng Việt",
+          "Chọn phương án hợp lý hơn, đánh dấu câu và làm câu tiếp theo"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Để trống dễ bị quên và mất điểm; chọn tạm rồi đánh dấu an toàn hơn.",
+          "1": "Đọc lại cả bài tốn thêm vài phút mà chưa chắc giải quyết được.",
+          "2": "Dịch từng chữ rất chậm và không giúp phân biệt ý."
+        },
+        "explanation": "Vượt ngưỡng ~90 giây thì chọn đáp án khả dĩ nhất, đánh dấu và đi tiếp; quay lại nếu còn giờ.",
+        "theoryTags": [
+          "EN-ST-READ-TIME-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-ST-READ-SKIM-S2",
+    "lessonId": "s2-reading",
+    "kind": "strategy",
+    "group": "Chiến thuật Đọc",
+    "title": "Skimming và scanning: đọc lướt để hiểu khung, quét để tìm đích",
+    "anchor": "skimming-scanning",
+    "summary": "**Skimming** = đọc lướt tiêu đề, câu đầu mỗi đoạn, câu kết để nắm **khung bài** trong 1–3 phút. **Scanning** = quét tìm **từ khóa hoặc từ đồng nghĩa** (số, tên riêng, từ viết hoa) khi đã biết câu hỏi cần gì.",
+    "source": "Kỹ năng đọc học thuật (skimming & scanning)",
+    "intro": "Hai kỹ thuật này làm việc theo cặp. **Skim** trả lời “bài nói gì, mỗi đoạn làm nhiệm vụ gì?”, nên bạn biết đoạn nào chứa đáp án khi đọc câu hỏi. **Scan** trả lời “chỗ nào trong đoạn đó chứa đúng thông tin tôi cần?”. Vì câu hỏi VSTEP gần như luôn **theo thứ tự bài đọc**, scan xong câu 1 thì câu 2 nằm ở phía sau — bạn chỉ đi một chiều từ trên xuống, không phải đọc lại.",
+    "forms": [
+      {
+        "label": "Skim (1–3 phút)",
+        "pattern": "Tiêu đề → câu đầu mỗi đoạn → câu cuối đoạn cuối → liếc từ nối (however, as a result…)"
+      },
+      {
+        "label": "Ghi chú",
+        "pattern": "Mỗi đoạn 2–4 chữ: ¶1 = problem, ¶2 = causes, ¶3 = solutions…"
+      },
+      {
+        "label": "Scan",
+        "pattern": "Gạch chân từ khóa trong câu hỏi → tìm từ đó **hoặc từ đồng nghĩa** trong đoạn → đọc kỹ 1–2 câu quanh đó"
+      },
+      {
+        "label": "Từ khóa dễ dò nhất",
+        "pattern": "Con số, năm, tên riêng, từ viết hoa, từ đặc biệt (only, mainly, most) — ưu tiên hơn từ chung chung"
+      }
+    ],
+    "usage": [
+      "**Khi skim**, đừng cố hiểu từng từ. Mục đích là dựng “bản đồ” bài. Tiêu đề và câu đầu mỗi đoạn thường là **topic sentence** nên cho bạn ý chính từng đoạn.",
+      "**Chú ý từ nối khi lướt**: _however, but, in contrast_ báo đổi hướng; _for example, such as_ báo ví dụ (thường không cần đọc kỹ); _in conclusion, overall_ báo tóm tắt.",
+      "**Scan theo từ đồng nghĩa (paraphrase)**: đề hỏi _reduce costs_ thì đoạn có thể viết _cut spending_ hoặc _save money_. Đừng chỉ tìm chữ y hệt, hãy nghĩ trước 2–3 cách nói khác.",
+      "**Câu hỏi theo thứ tự bài**: đáp án câu n+1 nằm **sau** đáp án câu n. Dùng điều này để thu hẹp vùng cần quét. Ngoại lệ thường gặp: câu ý chính, câu hỏi cả bài.",
+      "**Khi đã tìm thấy vị trí**, hãy đọc kỹ cả câu đó cùng câu trước và câu sau: nhiều đáp án sai chỉ khác đúng ở một từ như _not_, _only_, _before_, _because_.",
+      "**Câu quan trọng nhất của đoạn thường nằm ở đầu hoặc cuối**; nhưng đoạn có _Yet / However_ ở giữa thì ý quan trọng nằm **sau** từ đó."
+    ],
+    "examples": [
+      {
+        "text": "Question keyword: reduce traffic jams → Passage: cut congestion in the city centre.",
+        "translation": "Từ khóa câu hỏi: giảm kẹt xe → Trong bài: giảm tắc nghẽn ở trung tâm.",
+        "note": "Scan theo từ đồng nghĩa, không chỉ chữ y hệt."
+      },
+      {
+        "text": "Question: When did the museum reopen? → scan for a year or month: “In March 2021, the doors opened again.”",
+        "translation": "Câu hỏi: Bảo tàng mở lại khi nào? → quét tìm năm/tháng: “Tháng 3 năm 2021, cửa mở lại.”",
+        "note": "Số liệu, năm là từ khóa dễ nhất."
+      },
+      {
+        "text": "First sentences: “Tea is Britain's national drink.” / “Its history, however, begins in China.” / “Today, new trends are changing how people drink it.”",
+        "translation": "Câu đầu các đoạn: “Trà là thức uống quốc dân của Anh.” / “Tuy nhiên, lịch sử của nó bắt đầu ở Trung Quốc.” / “Ngày nay, các xu hướng mới đang thay đổi cách người ta uống trà.”",
+        "note": "Chỉ đọc 3 câu này đã nắm khung: hiện tại – lịch sử – xu hướng mới."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Skim vs scan",
+        "text": "**Skim**: chưa biết cần tìm gì, đọc lướt để biết **bài nói gì**. **Scan**: đã biết cần tìm gì, quét để thấy **chi tiết đó ở đâu**. Làm skim trước, scan sau — đảo ngược thì bạn sẽ quét mà không biết nên nhìn đoạn nào."
+      },
+      {
+        "title": "Tìm từ y hệt vs tìm ý tương đương",
+        "text": "Phương án trùng chữ với bài chưa chắc đúng (xem điểm **bẫy**). Ngược lại, đáp án đúng hay là **paraphrase**: _a rise in prices_ = _things cost more_. Scan bằng ý, rồi kiểm tra bằng chữ."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Đọc kỹ cả bài từng chữ một rồi mới nhìn câu hỏi.",
+        "right": "Skim 1–3 phút → đọc câu hỏi → scan từng câu.",
+        "explain": "Đọc kỹ cả bài khiến bạn hết giờ và nhớ không nổi chi tiết; câu hỏi mới là “la bàn”."
+      },
+      {
+        "wrong": "Chỉ tìm đúng chữ trong câu hỏi, không thấy là kết luận “bài không nói”.",
+        "right": "Nghĩ trước từ đồng nghĩa (cost = price = expense) rồi tìm.",
+        "explain": "Người ra đề cố ý đổi chữ để bạn phải hiểu ý, không chỉ so khớp mặt chữ."
+      },
+      {
+        "wrong": "Tìm được từ khóa ở đoạn 2 thì chọn ngay phương án chứa từ đó.",
+        "right": "Đọc kỹ câu quanh từ khóa rồi so với từng phương án.",
+        "explain": "Từ khóa xuất hiện không đồng nghĩa với việc câu đó trả lời đúng câu hỏi."
+      }
+    ],
+    "examTip": "Chiến lược nhanh cho mỗi bài: **(1) skim 90 giây và ghi nhãn từng đoạn; (2) gạch chân 1–2 từ khóa trong câu hỏi; (3) scan đúng đoạn bạn đã gán nhãn; (4) đọc kỹ 1–2 câu quanh vị trí tìm được.**",
+    "scoringPhrases": [
+      "Câu đầu đoạn = ý chính đoạn",
+      "However / Yet = ý quan trọng ở sau",
+      "Quét số, tên riêng, từ viết hoa trước",
+      "Nghĩ sẵn từ đồng nghĩa của từ khóa"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-02-1",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 1,
+        "prompt": "Bạn chỉ có 90 giây để skim một bài đọc 4 đoạn. Nên đọc những gì?",
+        "options": [
+          "Chỉ các từ in đậm trong câu hỏi",
+          "Câu cuối của mỗi đoạn, bỏ qua tiêu đề",
+          "Tiêu đề và câu đầu của mỗi đoạn, rồi liếc câu cuối bài",
+          "Toàn bộ đoạn 1 thật kỹ rồi dừng"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Câu hỏi chỉ giúp scan, không thay được việc nắm khung bài.",
+          "1": "Bỏ tiêu đề là mất thông tin quan trọng nhất; câu đầu đoạn mới là topic sentence.",
+          "3": "Chỉ đọc đoạn 1 không cho bạn khung của cả bài."
+        },
+        "explanation": "Skim hiệu quả = tiêu đề + câu đầu mỗi đoạn + câu cuối bài; từ đó biết mỗi đoạn làm nhiệm vụ gì.",
+        "theoryTags": [
+          "EN-ST-READ-SKIM-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-02-2",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 1,
+        "prompt": "Đoạn: “In 2018 the town spent 2.4 million dollars on a new bridge, a figure that surprised many residents.” Câu hỏi: “How much did the town pay for the bridge?” Từ khóa nên quét là gì?",
+        "options": [
+          "Từ “residents”",
+          "Con số tiền (2.4 million dollars)",
+          "Từ “surprised”",
+          "Từ “town”"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "“residents” không trả lời “how much”.",
+          "2": "Đây là cảm xúc của cư dân, không phải số tiền.",
+          "3": "“town” xuất hiện khắp nơi, không giúp định vị."
+        },
+        "explanation": "Câu hỏi “How much” → quét số tiền. Con số là từ khóa dễ dò nhất vì nổi bật trong đoạn.",
+        "theoryTags": [
+          "EN-ST-READ-SKIM-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-02-3",
+        "type": "true_false",
+        "skill": "reading",
+        "difficulty": 2,
+        "statement": "Khi scan, chỉ cần tìm đúng từ giống hệt trong câu hỏi; nếu không thấy thì kết luận bài không nói đến.",
+        "answer": false,
+        "explanation": "Sai. Câu hỏi thường được paraphrase trong bài (vd. _cut costs_ = _save money_). Hãy tìm cả từ đồng nghĩa và ý tương đương.",
+        "theoryTags": [
+          "EN-ST-READ-SKIM-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-ST-READ-MAIN-S2",
+    "lessonId": "s2-reading",
+    "kind": "strategy",
+    "group": "Chiến thuật Đọc",
+    "title": "Tìm ý chính và ý phụ: topic sentence, ví dụ, câu kết",
+    "anchor": "y-chinh-y-phu",
+    "summary": "**Ý chính** là điều tác giả muốn bạn nhớ nhất, thường nằm ở topic sentence (đầu đoạn) hoặc câu kết; **ý phụ** là lý do, ví dụ, số liệu **chống đỡ** ý chính. Phương án đúng cho câu “main idea / best title” phải **bao quát vừa đủ**: không quá hẹp, không quá rộng, không lạc đề.",
+    "source": "Kỹ năng đọc học thuật (main idea vs supporting details)",
+    "intro": "Một đoạn văn tốt giống một cái bàn: **ý chính là mặt bàn, ý phụ là chân bàn**. Bài thi hay hỏi _What is the main idea / What is the best title / What is the passage mainly about?_. Muốn trả lời nhanh, hãy phân biệt **chủ đề (topic)** — chỉ là một cụm danh từ như “remote work” — với **ý chính (main idea)** là một nhận định đầy đủ về chủ đề đó, ví dụ “remote work boosts productivity but risks isolation”.",
+    "forms": [
+      {
+        "label": "Công thức",
+        "pattern": "Main idea = Topic (nói về cái gì) + Controlling idea (tác giả nói gì về nó)"
+      },
+      {
+        "label": "Vị trí hay gặp",
+        "pattern": "Câu 1 đoạn → câu cuối đoạn → câu sau However/Yet; cả bài: đoạn 1 (luận điểm) và đoạn cuối (kết luận)"
+      },
+      {
+        "label": "Tín hiệu ý phụ",
+        "pattern": "for example, for instance, such as, including, in particular, a survey found…, according to…"
+      },
+      {
+        "label": "Tín hiệu kết luận",
+        "pattern": "In short, Overall, In conclusion, As a result, This shows that, Therefore"
+      }
+    ],
+    "usage": [
+      "**Đọc câu đầu và câu cuối** của mỗi đoạn trước. Nếu hai câu này cùng ý, đó gần như chắc chắn là ý chính đoạn.",
+      "**Gạch bỏ ví dụ**: những câu bắt đầu bằng _for example, such as_ hay có số liệu chỉ **minh họa**. Nếu bỏ chúng đi mà ý vẫn trọn thì chúng là ý phụ — đừng chọn phương án chỉ nói về một ví dụ.",
+      "**Ba kiểu phương án sai cho câu ý chính**: (a) **quá hẹp** — chỉ nói một chi tiết hoặc một đoạn; (b) **quá rộng** — nói chung chung hơn những gì bài bàn; (c) **lạc đề / trái ngược** — dùng từ trong bài nhưng sai hướng.",
+      "**Câu “best title”**: tiêu đề tốt vừa gói được **luận điểm chính** vừa không hứa điều bài không nói; thường chứa cả vấn đề lẫn hướng giải quyết/kết quả.",
+      "**Câu hỏi mục đích đoạn (purpose of paragraph)**: nhìn vào động từ của đáp án — _to explain the causes, to give an example, to introduce a counter-argument, to describe a problem_ — rồi đối chiếu với cách đoạn đó vận hành, không chỉ với chủ đề.",
+      "**Làm câu ý chính sau cùng** trong mỗi bài, khi bạn đã đọc đủ chi tiết để loại phương án hẹp và rộng."
+    ],
+    "examples": [
+      {
+        "text": "Cities around the world are discovering that planting trees cools streets, cleans the air and improves residents' mood.",
+        "translation": "Các thành phố trên thế giới đang nhận ra rằng trồng cây làm mát đường phố, làm sạch không khí và cải thiện tâm trạng cư dân.",
+        "note": "Topic: trồng cây ở đô thị. Controlling idea: mang nhiều lợi ích. Đây là ý chính; ba lợi ích là ý phụ."
+      },
+      {
+        "text": "Best title: “How Green Streets Improve City Life” (đúng) vs “Trees” (quá rộng) vs “Why Shade Lowers Temperature” (quá hẹp).",
+        "translation": "Tiêu đề tốt: “Đường phố xanh cải thiện đời sống đô thị thế nào” (đúng) so với “Cây” (quá rộng) và “Vì sao bóng râm hạ nhiệt độ” (quá hẹp).",
+        "note": "Quá rộng và quá hẹp là hai bẫy kinh điển."
+      },
+      {
+        "text": "For instance, in Singapore every new building must include a rooftop garden.",
+        "translation": "Chẳng hạn, ở Singapore mọi tòa nhà mới đều phải có vườn trên mái.",
+        "note": "Ví dụ minh họa: ý phụ, không phải ý chính."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Topic vs main idea",
+        "text": "**Topic**: “Online learning” (chỉ là đề tài). **Main idea**: “Online learning is convenient, but many students struggle to stay motivated” (nhận định hoàn chỉnh). Phương án đúng luôn là **nhận định**, không phải đề tài trần trụi."
+      },
+      {
+        "title": "Main idea vs supporting detail",
+        "text": "Hỏi “Nếu bỏ câu này đi, đoạn còn nguyên ý không?”. Còn nguyên → câu đó là **ý phụ**. Mất ý → nó là **ý chính** hoặc rất gần ý chính."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Chọn phương án chứa nhiều từ khóa nhất trong bài làm ý chính.",
+        "right": "Chọn phương án **tóm được các ý phụ** thành một nhận định chung.",
+        "explain": "Phương án chứa nhiều chữ trong bài thường chỉ lặp lại một ví dụ (quá hẹp)."
+      },
+      {
+        "wrong": "Chọn “Environmental problems are serious” cho bài chỉ bàn về rác thải nhựa ở một thành phố.",
+        "right": "Chọn phương án nêu đúng phạm vi của bài (rác thải nhựa + giải pháp ở thành phố đó).",
+        "explain": "Phương án quá rộng nghe “đúng” ngoài đời nhưng bài không bàn rộng như vậy."
+      },
+      {
+        "wrong": "Cho rằng đoạn nào cũng có ý chính ở câu đầu.",
+        "right": "Kiểm tra cả câu cuối và câu sau However/Yet.",
+        "explain": "Đoạn kiểu “nhượng bộ – phản bác” đặt ý chính SAU từ chuyển (Yet, But)."
+      }
+    ],
+    "examTip": "Với câu **best title / main idea**, sau khi đọc xong cả bài, thử **tóm tắt trong một câu bằng lời mình** rồi chọn phương án gần nhất. Loại ngay phương án nào chỉ nói một đoạn (hẹp) hoặc nói chuyện chung chung hơn cả bài (rộng).",
+    "scoringPhrases": [
+      "The passage mainly discusses …",
+      "The main purpose of the passage is to …",
+      "The author's main argument is that …",
+      "Paragraph 2 gives an example of …"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-03-1",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Đoạn văn: “Urban beekeeping is spreading. Rooftop hives in Paris and Tokyo yield honey, help pollinate city parks and teach residents about nature.” Ý chính của đoạn là gì?",
+        "options": [
+          "Nuôi ong trên mái nhà ở đô thị đang lan rộng và mang lại nhiều lợi ích",
+          "Ong là loài côn trùng quan trọng nhất đối với con người",
+          "Mọi hoạt động nông nghiệp đều nên chuyển vào thành phố",
+          "Paris và Tokyo là hai thành phố có nhiều mật ong nhất"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Lạc đề: bài không so sánh tầm quan trọng của ong với các loài khác.",
+          "2": "Quá rộng: đoạn chỉ nói về nuôi ong, không nói mọi hoạt động nông nghiệp.",
+          "3": "Quá hẹp và sai trọng tâm: Paris, Tokyo chỉ là ví dụ."
+        },
+        "explanation": "Câu đầu nêu ý chính (urban beekeeping is spreading); câu sau liệt kê lợi ích làm ý phụ. Đáp án đúng gộp cả hai.",
+        "theoryTags": [
+          "EN-ST-READ-MAIN-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-03-2",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Câu nào sau đây gần như chắc chắn là ý phụ (ví dụ minh họa) trong một đoạn văn?",
+        "options": [
+          "Overall, energy saving is worth the effort.",
+          "In short, small changes bring big savings.",
+          "For instance, a school in Leeds cut its energy bill by 20 per cent.",
+          "Schools can save energy in many simple ways."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Overall = tín hiệu kết luận.",
+          "1": "In short = tín hiệu tóm tắt/kết luận, thường là ý chính.",
+          "3": "Đây là câu nêu luận điểm chung (topic sentence), thường là ý chính."
+        },
+        "explanation": "For instance + một trường cụ thể + số liệu = ví dụ minh họa (ý phụ). Ba câu còn lại là khái quát hóa.",
+        "theoryTags": [
+          "EN-ST-READ-MAIN-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-03-3",
+        "type": "true_false",
+        "skill": "reading",
+        "difficulty": 1,
+        "statement": "Phương án nào chỉ nhắc lại một ví dụ trong bài thì thường là một đáp án quá hẹp cho câu hỏi ý chính.",
+        "answer": true,
+        "explanation": "Đúng. Ví dụ chỉ chống đỡ cho ý chính; một phương án chỉ nói về ví dụ sẽ bỏ sót phần còn lại của bài.",
+        "theoryTags": [
+          "EN-ST-READ-MAIN-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-ST-READ-CONTEXT-S2",
+    "lessonId": "s2-reading",
+    "kind": "strategy",
+    "group": "Chiến thuật Đọc",
+    "title": "Từ vựng trong ngữ cảnh: đoán nghĩa từ manh mối",
+    "anchor": "tu-vung-ngu-canh",
+    "summary": "Câu hỏi “The word X in paragraph N is closest in meaning to…” đòi hỏi **nghĩa trong câu đó**, không phải nghĩa quen thuộc nhất. Đọc cả câu, xác định **tích cực/tiêu cực**, tìm 4 loại manh mối (đối lập, định nghĩa, ví dụ, nhắc lại), rồi **thay thử** từng phương án vào chỗ trống.",
+    "source": "Kỹ năng đọc học thuật (lexical inference)",
+    "intro": "Từ tiếng Anh có nhiều nghĩa: _reserved_ vừa là “đặt chỗ trước” vừa là “kín đáo”; _run_ có hàng chục nghĩa. Người ra đề cố ý chọn từ **có nghĩa quen thuộc làm bẫy**, trong khi đáp án đúng là nghĩa **phù hợp ngữ cảnh**. Vì thế đừng chọn nghĩa mình thuộc, hãy hỏi: “Trong câu này, tác giả muốn nói điều gì?”.",
+    "forms": [
+      {
+        "label": "Bước 1",
+        "pattern": "Đọc cả câu (và câu liền trước/sau) → từ đó là danh từ, động từ hay tính từ?"
+      },
+      {
+        "label": "Bước 2",
+        "pattern": "Nghĩa tích cực hay tiêu cực? (dựa vào từ xung quanh: success, failed, praise, complain…)"
+      },
+      {
+        "label": "Bước 3",
+        "pattern": "Tìm manh mối: đối lập (but, whereas, unlike) · định nghĩa (that is, which means, or) · ví dụ (such as, like) · nhắc lại (in other words)"
+      },
+      {
+        "label": "Bước 4",
+        "pattern": "Che phương án, tự đoán nghĩa → thay từng phương án vào câu → chọn cái giữ nguyên ý"
+      }
+    ],
+    "usage": [
+      "**Manh mối đối lập**: nếu câu có _but, however, unlike_, từ lạ thường **trái nghĩa** với phần còn lại. _Unlike his outgoing sister, Tom is rather reserved_ → reserved là kiểu **ít nói, kín đáo**, trái với _outgoing_.",
+      "**Manh mối định nghĩa**: _which means_, _that is_, _in other words_, dấu phẩy hoặc ngoặc đơn thường chứa nghĩa của từ ngay sau đó.",
+      "**Manh mối ví dụ**: _such as, like, including_ giới thiệu các ví dụ cùng nhóm với từ lạ: _nutritious foods, such as spinach and beans_ → nutritious là “bổ dưỡng”.",
+      "**Từ loại**: phương án phải **cùng từ loại** với từ gốc khi thay vào câu; loại ngay phương án sai từ loại.",
+      "**Đừng bỏ qua nghĩa phái sinh**: câu hỏi hay chọn từ có **nghĩa phổ biến** và **nghĩa ít gặp** (_run a business_, _draw a conclusion_, _address a problem_). Nghĩa phù hợp ngữ cảnh thắng.",
+      "**Nếu vẫn chưa đoán được**: dùng loại trừ — bỏ phương án trái hướng tích cực/tiêu cực, bỏ phương án sai từ loại, trong hai phương án còn lại chọn cái hợp logic hơn."
+    ],
+    "examples": [
+      {
+        "text": "Unlike his outgoing sister, Tom is rather reserved and rarely speaks at parties.",
+        "translation": "Không như cô chị hướng ngoại, Tom khá kín đáo và hiếm khi nói chuyện ở các bữa tiệc.",
+        "note": "Manh mối đối lập: unlike + outgoing → reserved = quiet, not open."
+      },
+      {
+        "text": "The council hopes the fine will act as a deterrent, that is, something that discourages people from littering.",
+        "translation": "Hội đồng hy vọng khoản phạt sẽ là một biện pháp răn đe, tức là thứ khiến người ta không dám xả rác.",
+        "note": "Manh mối định nghĩa: that is …"
+      },
+      {
+        "text": "Several fruits, such as mangoes and papayas, are abundant in the south.",
+        "translation": "Nhiều loại trái cây, như xoài và đu đủ, rất dồi dào ở miền Nam.",
+        "note": "Ví dụ gợi nghĩa: abundant = có rất nhiều."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Nghĩa quen thuộc vs nghĩa trong ngữ cảnh",
+        "text": "_The firm will address the problem next week._ ở đây **address** = “giải quyết”, không phải “gửi tới địa chỉ”. Nếu bạn chọn nghĩa mình thuộc mà câu trở nên vô lý, đó là dấu hiệu phải đổi nghĩa."
+      },
+      {
+        "title": "Từ đồng nghĩa gần đúng vs đúng ngữ cảnh",
+        "text": "Hai phương án có thể cùng “gần nghĩa” với từ gốc, nhưng chỉ một phương án **giữ nguyên sắc thái** (tích cực/tiêu cực, mức độ). _Strict_ ≠ _cruel_: cả hai nghiêm, nhưng cruel nặng và tiêu cực hơn."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Thấy từ quen (vd. _book_, _run_, _reserve_) thì chọn ngay nghĩa thông dụng.",
+        "right": "Đọc cả câu rồi chọn nghĩa hợp ngữ cảnh.",
+        "explain": "Đề cố ý chọn từ nhiều nghĩa; nghĩa quen thuộc thường là bẫy."
+      },
+      {
+        "wrong": "Cố nhớ lại từ điển để dịch chính xác.",
+        "right": "Dựa vào manh mối trong câu để đoán nghĩa; không cần dịch chính xác.",
+        "explain": "Đề đã bảo đảm ngữ cảnh đủ để đoán; bạn chỉ cần chọn phương án gần nghĩa nhất."
+      },
+      {
+        "wrong": "Chọn phương án sai từ loại vì nghĩa “nghe giống”.",
+        "right": "Thay phương án vào câu và kiểm tra ngữ pháp trước.",
+        "explain": "Phương án sai từ loại không thể thay thế từ gốc trong câu."
+      }
+    ],
+    "examTip": "Che hết phương án, **tự đoán nghĩa bằng tiếng Việt** (vd. “kín đáo”), rồi mới đọc phương án để tìm cái trùng. Cách này tránh bị phương án bẫy dẫn đi.",
+    "scoringPhrases": [
+      "…is closest in meaning to …",
+      "The word “…” in paragraph 2 refers to …",
+      "Manh mối: but / unlike / such as / that is",
+      "Thay thử phương án vào câu"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-04-1",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "“Fresh water is becoming scarce in the region; in other words, there is less and less of it.” Từ “scarce” gần nghĩa nhất với:",
+        "options": [
+          "easy to collect",
+          "rare and hard to find enough of",
+          "expensive to transport",
+          "dirty and unsafe"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Trái với “less and less of it”.",
+          "2": "Bài không nói về chi phí vận chuyển.",
+          "3": "Bài không nói về độ bẩn."
+        },
+        "explanation": "Manh mối nhắc lại “in other words, there is less and less of it” → scarce = khan hiếm.",
+        "theoryTags": [
+          "EN-ST-READ-CONTEXT-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-04-2",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "“Although the mayor is usually calm, she became irate when the plan was rejected.” “irate” nhiều khả năng nghĩa là:",
+        "options": [
+          "confused",
+          "extremely pleased",
+          "very angry",
+          "relieved"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Không có manh mối về sự bối rối.",
+          "1": "Although tạo đối lập với calm: không thể là vui.",
+          "3": "Kế hoạch bị bác bỏ thì khó là nhẹ nhõm."
+        },
+        "explanation": "Manh mối đối lập: Although + usually calm → irate = tức giận dữ dội (thái độ tiêu cực khi kế hoạch bị bác bỏ).",
+        "theoryTags": [
+          "EN-ST-READ-CONTEXT-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-04-3",
+        "type": "true_false",
+        "skill": "reading",
+        "difficulty": 1,
+        "statement": "Khi gặp từ quen thuộc ở câu hỏi từ vựng, nên chọn ngay nghĩa thông dụng nhất mà bạn đã học.",
+        "answer": false,
+        "explanation": "Sai. Từ nhiều nghĩa thường được dùng với nghĩa ít gặp để tạo bẫy; hãy xác nhận nghĩa bằng ngữ cảnh.",
+        "theoryTags": [
+          "EN-ST-READ-CONTEXT-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-ST-READ-REFER-S2",
+    "lessonId": "s2-reading",
+    "kind": "skill",
+    "group": "Chiến thuật Đọc",
+    "title": "Từ tham chiếu và từ nối: theo dấu liên kết trong đoạn văn",
+    "anchor": "tu-tham-chieu-lien-ket",
+    "summary": "**Từ tham chiếu** (it, they, this, which, such…) quay lại điều đã nói; chọn phương án bằng cách **thay thử** vào câu, không chọn danh từ gần nhất theo phản xạ. **Từ nối** (however, as a result, for example…) cho biết **quan hệ logic** giữa các ý nên là “bản đồ” của đoạn văn.",
+    "source": "Cohesion & coherence (English Grammar Profile: reference & linking)",
+    "intro": "Bài đọc VSTEP B2 dày đặc **đại từ và từ nối** vì tác giả không muốn lặp từ. Hai loại câu hỏi hay gặp: (1) _The word “they” in line X refers to…_ — kiểm tra bạn có theo dõi được đối tượng; (2) câu hỏi lý do/kết quả/đối lập mà đáp án nằm **ngay sau** từ nối. Nắm tốt hai thứ này giúp bạn hiểu mạch văn mà không cần hiểu từng từ khó.",
+    "forms": [
+      {
+        "label": "Tham chiếu ngược",
+        "pattern": "it / they / them / their → danh từ số ít/nhiều đã nhắc; this / that / these + danh từ → cả ý ở câu trước; which → cả mệnh đề trước"
+      },
+      {
+        "label": "Thay thử",
+        "pattern": "Chép từng phương án vào chỗ đại từ → câu vẫn đúng **nghĩa** và **số** (ít/nhiều) → đó là đáp án"
+      },
+      {
+        "label": "Đối lập / nhượng bộ",
+        "pattern": "however, but, yet, nevertheless, whereas, while, although, in contrast"
+      },
+      {
+        "label": "Nguyên nhân – kết quả – bổ sung – ví dụ",
+        "pattern": "because, since, due to · as a result, therefore, which means · moreover, in addition · for example, such as"
+      }
+    ],
+    "usage": [
+      "**Đại từ cùng số với danh từ nó thay**: _they/them/their_ → danh từ số nhiều; _it/its_ → số ít hoặc cả ý. Loại ngay phương án sai số.",
+      "**Đừng chọn danh từ gần nhất theo phản xạ**: _The council asked residents about the new bus routes. Most of them were pleased._ Danh từ gần nhất là _routes_ nhưng **người hài lòng** là _residents_. Thay thử để biết.",
+      "**This + danh từ** (this trend, this decision, this problem) thường gói cả **ý của câu trước**; **which** sau dấu phẩy thường nói về cả mệnh đề trước: _Prices rose, which worried shoppers._",
+      "**Từ nối đối lập** báo ý quan trọng ở **vế sau**: _The plan looks good on paper. However, it ignores the cost._ — câu hỏi hay xoáy vào chỗ sau However.",
+      "**Từ nối nguyên nhân/kết quả** là chỗ nằm của đáp án cho câu “why / what is the result”: _…because_, _…which means_, _As a result…_.",
+      "**Dùng từ nối để hoàn thành câu (điền câu / sắp xếp)**: nhìn câu trước và sau chỗ trống, hỏi “quan hệ của hai ý là đối lập, bổ sung hay nguyên nhân?” rồi chọn câu có từ nối phù hợp."
+    ],
+    "examples": [
+      {
+        "text": "The council asked residents about the new bus routes. Most of them were pleased.",
+        "translation": "Hội đồng hỏi cư dân về các tuyến xe buýt mới. Hầu hết họ đều hài lòng.",
+        "note": "them = residents (ai hài lòng?), không phải routes dù routes đứng gần nhất."
+      },
+      {
+        "text": "Rents have doubled in ten years. This has forced many families to leave the city.",
+        "translation": "Tiền thuê nhà đã tăng gấp đôi trong mười năm. Điều này buộc nhiều gia đình rời thành phố.",
+        "note": "This = việc tiền thuê tăng gấp đôi (cả ý của câu trước)."
+      },
+      {
+        "text": "The first trial failed. Nevertheless, the team decided to try again.",
+        "translation": "Thử nghiệm đầu tiên thất bại. Tuy vậy, nhóm quyết định thử lại.",
+        "note": "Nevertheless = đối lập: thất bại nhưng vẫn tiếp tục."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "this + danh từ vs this đứng riêng",
+        "text": "**This + danh từ** (_this decision_) gọi lại một hành động/ý cụ thể và dễ nhận biết. **This** đứng một mình ở đầu câu có thể chỉ cả đoạn trước hoặc một ý khó xác định; hãy đọc lại câu liền trước để biết nó gói điều gì."
+      },
+      {
+        "title": "however vs therefore",
+        "text": "**However** báo **đối lập** (ý sau trái hoặc hạn chế ý trước), **therefore / as a result** báo **hệ quả**. Nhầm hai nhóm này là lỗi điền từ nối phổ biến: _It was cheap; therefore, it broke easily_ (sai logic) ≠ _It was cheap; however, it broke easily_ (đúng)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Chọn danh từ đứng gần đại từ nhất làm đáp án.",
+        "right": "Thay thử từng phương án vào câu, kiểm tra số (ít/nhiều) và nghĩa.",
+        "explain": "Đại từ thường quay về chủ thể của câu trước, không nhất thiết là danh từ cuối cùng."
+      },
+      {
+        "wrong": "Coi however, nevertheless, moreover đều là “nối ý” nên chọn cái đầu tiên thấy.",
+        "right": "Xác định quan hệ: đối lập → however/nevertheless; bổ sung → moreover/in addition; kết quả → therefore.",
+        "explain": "Mỗi từ nối biểu thị một quan hệ logic khác nhau."
+      },
+      {
+        "wrong": "Chọn phương án sai số: “they” → “the city”.",
+        "right": "“they” → danh từ số nhiều.",
+        "explain": "Đại từ phải khớp số với danh từ nó thay thế."
+      }
+    ],
+    "examTip": "Câu tham chiếu: **gạch chân đại từ → đọc lại câu trước → thay từng phương án vào chỗ đại từ → chọn phương án cho câu hợp nghĩa nhất**. Mất khoảng 30 giây và gần như không sai.",
+    "scoringPhrases": [
+      "This + noun = ý của câu trước",
+      "However / Nevertheless = đối lập",
+      "As a result / Therefore = kết quả",
+      "Thay thử vào chỗ đại từ"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-05-1",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 1,
+        "prompt": "“Many students buy cheap laptops. They often break within a year.” “They” trong câu thứ hai chỉ:",
+        "options": [
+          "the shops",
+          "many students",
+          "a year",
+          "cheap laptops"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "“the shops” không xuất hiện trong đoạn.",
+          "1": "Sinh viên không “break”; phải là đồ vật.",
+          "2": "“a year” là khoảng thời gian, không thể hỏng."
+        },
+        "explanation": "Thay thử: laptops often break within a year → hợp nghĩa. “They” khớp số nhiều và nghĩa.",
+        "theoryTags": [
+          "EN-ST-READ-REFER-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-05-2",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "“The new tax is popular with voters. ___, many business owners say it will damage their profits.” Từ nối thích hợp nhất?",
+        "options": [
+          "Therefore",
+          "However",
+          "For example",
+          "In addition"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Therefore báo kết quả, nhưng hai vế đối lập chứ không phải nguyên nhân – kết quả.",
+          "2": "For example giới thiệu ví dụ của ý trước; ở đây là ý ngược lại.",
+          "3": "In addition bổ sung ý cùng hướng; ở đây hai ý đối lập."
+        },
+        "explanation": "Cử tri ủng hộ nhưng chủ doanh nghiệp phản đối → quan hệ **đối lập** → However.",
+        "theoryTags": [
+          "EN-ST-READ-REFER-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-05-3",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "“Housing costs have risen sharply. This has pushed many young people to rent rooms with friends.” “This” chỉ:",
+        "options": [
+          "the cost of renting a room",
+          "young people",
+          "rooms and friends",
+          "the sharp rise in housing costs"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài không nói đến chi phí thuê phòng riêng.",
+          "1": "Young people là bị đẩy tới hành động, không phải “this”.",
+          "2": "Quá cụ thể; “this” gói ý ở câu trước."
+        },
+        "explanation": "This gói cả ý câu trước: nhà ở đắt lên nhanh → điều đó thúc đẩy giới trẻ ở ghép.",
+        "theoryTags": [
+          "EN-ST-READ-REFER-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-ST-READ-ATTITUDE-S2",
+    "lessonId": "s2-reading",
+    "kind": "strategy",
+    "group": "Chiến thuật Đọc",
+    "title": "Câu hỏi suy luận và thái độ tác giả",
+    "anchor": "suy-luan-thai-do",
+    "summary": "**Suy luận (inference)** = điều bài **ngụ ý chắc chắn** dù không viết thẳng; đáp án phải có **căn cứ trong bài**, không phải điều “có thể đúng ngoài đời”. **Thái độ tác giả** lộ ra qua từ mang sắc thái (tính từ, động từ trích dẫn) và các từ rào đón (may, tend to, arguably).",
+    "source": "Kỹ năng đọc học thuật (inference, tone & attitude)",
+    "intro": "Hai dạng câu hỏi khó nhất ở bài 3–4 là _What can be inferred from paragraph 3?_ và _What is the author's attitude towards…?_. Chúng khó vì đáp án không nằm sẵn trong câu nào. Mẹo là bám vào **bằng chứng**: mỗi đáp án đúng đều có thể chỉ ra **một hoặc hai câu** làm căn cứ. Còn thái độ tác giả thể hiện ở **cách chọn từ**, không ở việc tác giả có nói “I think” hay không.",
+    "forms": [
+      {
+        "label": "Suy luận",
+        "pattern": "Bằng chứng A (câu x) + bằng chứng B (câu y) → kết luận C (được bài ngụ ý)"
+      },
+      {
+        "label": "Từ rào đón (hedging)",
+        "pattern": "may, might, tend to, seem, appear, arguably, in some cases, generally → ít tuyệt đối"
+      },
+      {
+        "label": "Từ cực đoan (thường là bẫy)",
+        "pattern": "always, never, all, none, only, completely, impossible, must"
+      },
+      {
+        "label": "Từ chỉ thái độ",
+        "pattern": "supportive / critical / sceptical / optimistic / pessimistic / cautious / neutral / disapproving"
+      }
+    ],
+    "usage": [
+      "**Quy tắc “căn cứ”**: trước khi chọn đáp án suy luận, tự hỏi “Câu nào trong bài chứng minh điều này?”. Không có câu làm căn cứ thì loại.",
+      "**Đừng đi quá xa**: suy luận chỉ **một bước** từ thông tin cho sẵn. Nếu bài nói _the café now opens at 9 instead of 6_ thì có thể suy ra giờ mở cửa muộn hơn, nhưng **không** suy ra nó đang thua lỗ.",
+      "**Tránh từ cực đoan** trong phương án (always, never, all, only, completely) trừ khi bài cũng dùng mức độ đó; bài viết học thuật thường dùng từ rào (_tend to, may, often_).",
+      "**Thái độ tác giả** nhìn qua: tính từ (_thin evidence_, _disappointing results_), động từ chỉ quan điểm (_claim_, _insist_, _admit_ khác _show_, _point out_) và cấu trúc đối lập (_Some argue… Yet…_).",
+      "**Phân biệt quan điểm tác giả và quan điểm người được trích dẫn**: _Some experts claim… but the evidence is weak_ → người trích dẫn (experts) ủng hộ, tác giả **hoài nghi**.",
+      "**Câu hỏi “what will probably follow?”**: nhìn đoạn cuối; nội dung tiếp theo thường là điều đoạn cuối vừa **mở ra** (vấn đề → giải pháp, đề xuất → chi tiết cách làm)."
+    ],
+    "examples": [
+      {
+        "text": "Some commentators have rushed to declare that online learning will replace universities. Yet the evidence is thin.",
+        "translation": "Một số nhà bình luận vội tuyên bố rằng học trực tuyến sẽ thay thế đại học. Tuy nhiên, bằng chứng còn mỏng.",
+        "note": "Rushed to declare + thin → tác giả hoài nghi (sceptical)."
+      },
+      {
+        "text": "The café now starts serving at 9 a.m. instead of 6 a.m., and has hired two extra baristas for the afternoon.",
+        "translation": "Quán cà phê giờ bắt đầu phục vụ lúc 9 giờ thay vì 6 giờ sáng, và đã thuê thêm hai nhân viên pha chế cho buổi chiều.",
+        "note": "Có thể suy ra khách đến muộn hơn; không thể kết luận quán thua lỗ."
+      },
+      {
+        "text": "The results are encouraging, but more research is needed.",
+        "translation": "Kết quả đáng khích lệ, nhưng cần nghiên cứu thêm.",
+        "note": "Thái độ thận trọng, hơi lạc quan (cautiously optimistic)."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Suy luận vs suy đoán",
+        "text": "**Suy luận** có căn cứ trong bài. **Suy đoán** dựa vào kiến thức ngoài hoặc tưởng tượng thêm. Phương án đúng của câu infer **luôn có căn cứ**, phương án suy đoán luôn thiếu căn cứ."
+      },
+      {
+        "title": "Neutral vs critical",
+        "text": "Giọng **neutral** chỉ liệt kê, dùng động từ trung tính (_report, state, show_). Giọng **critical** có từ đánh giá (_unrealistic, disappointing, thin evidence_) và thường có cấu trúc _Some claim… but…_."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Chọn phương án nghe hợp lý ngoài đời (“quán chắc đang thua lỗ”).",
+        "right": "Chỉ chọn điều có căn cứ trực tiếp trong bài.",
+        "explain": "Câu suy luận là kiểm tra khả năng **đọc ra** ý có sẵn, không phải đoán thêm."
+      },
+      {
+        "wrong": "Chọn phương án có từ cực đoan (always, never) vì cho là “mạnh”.",
+        "right": "Ưu tiên phương án giữ mức độ như bài (often, tend to, may).",
+        "explain": "Từ cực đoan khiến phương án rất dễ trái với bài."
+      },
+      {
+        "wrong": "Gán quan điểm của người được trích dẫn cho tác giả.",
+        "right": "Tách rõ ai nói gì: tác giả đánh giá bằng từ nào, người trích dẫn nói gì.",
+        "explain": "Tác giả có thể trích dẫn để phản bác."
+      }
+    ],
+    "examTip": "Với câu **attitude**, gạch chân 2–3 từ mang sắc thái (tính từ/động từ) trong đoạn, rồi chọn từ chỉ thái độ khớp: tích cực → supportive/optimistic; tiêu cực → critical/sceptical; chỉ báo cáo → neutral/objective.",
+    "scoringPhrases": [
+      "The author implies that …",
+      "It can be inferred from paragraph 3 that …",
+      "The author's attitude towards … is …",
+      "Từ chỉ thái độ: sceptical, cautious, supportive, critical"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-06-1",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "“Residents had been promised a new park by 2020. Six years later, the land is still a car park.” Điều gì có thể suy ra?",
+        "options": [
+          "The council built an even bigger park.",
+          "Residents no longer own cars.",
+          "The land was never available.",
+          "The promise was not kept."
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Trái bài: đất vẫn là bãi đỗ xe.",
+          "1": "Không có căn cứ về việc cư dân không có xe.",
+          "2": "Không có thông tin đất “không bao giờ có sẵn”."
+        },
+        "explanation": "Hứa có công viên năm 2020, sáu năm sau vẫn là bãi đỗ xe → lời hứa chưa được thực hiện.",
+        "theoryTags": [
+          "EN-ST-READ-ATTITUDE-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-06-2",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "“Supporters call the scheme a triumph, but the figures show that fewer than 5 per cent of eligible families have joined.” Thái độ của tác giả đối với phát biểu của những người ủng hộ là:",
+        "options": [
+          "enthusiastic",
+          "sceptical",
+          "indifferent",
+          "grateful"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Nhiệt tình sẽ ủng hộ “triumph”; tác giả lại nêu số liệu phản bác.",
+          "2": "Tác giả có đưa số liệu để phản biện, không phải thờ ơ.",
+          "3": "Không có sắc thái biết ơn."
+        },
+        "explanation": "Từ nối but + số liệu thấp (<5%) → tác giả nghi ngờ việc gọi chương trình là “triumph”.",
+        "theoryTags": [
+          "EN-ST-READ-ATTITUDE-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-06-3",
+        "type": "true_false",
+        "skill": "reading",
+        "difficulty": 1,
+        "statement": "Một phương án chứa từ cực đoan như “always” hay “never” thường đáng ngờ hơn phương án dùng “often” hay “tend to”.",
+        "answer": true,
+        "explanation": "Đúng. Văn bản học thuật thường dùng từ rào đón; phương án tuyệt đối dễ sai trừ khi bài cũng nói tuyệt đối như vậy.",
+        "theoryTags": [
+          "EN-ST-READ-ATTITUDE-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-ST-READ-TRAP-S2",
+    "lessonId": "s2-reading",
+    "kind": "strategy",
+    "group": "Chiến thuật Đọc",
+    "title": "NOT/EXCEPT, đúng – sai – không có thông tin và loại trừ đáp án bẫy",
+    "anchor": "not-except-bay",
+    "summary": "Mỗi phương án chỉ có 3 số phận: **được bài ủng hộ (True)**, **trái với bài (False)** hoặc **bài không nhắc (Not Given)**. Câu thường: chọn True. Câu **NOT/EXCEPT**: chọn phương án **False hoặc Not Given**. Biết **6 loại bẫy** phổ biến giúp loại phương án nhanh.",
+    "source": "Kỹ năng làm bài đọc đa lựa chọn (elimination)",
+    "intro": "Khi bạn không chắc, đừng nhìn phương án như “nghe có vẻ đúng” mà hãy **chấm từng phương án** bằng 3 nhãn: ✓ bài ủng hộ, ✗ bài trái lại, ? bài không nhắc. Với câu thường, chỉ ✓ mới được chọn; với **NOT/EXCEPT**, bạn tìm phương án **không phải ✓**. Cách chấm này biến cảm giác thành quy trình và giúp bạn phát hiện bẫy.",
+    "forms": [
+      {
+        "label": "Câu thường",
+        "pattern": "Gạch chân từ khóa → chấm ✓/✗/? cho từng phương án → chọn ✓ duy nhất"
+      },
+      {
+        "label": "Câu NOT / EXCEPT",
+        "pattern": "Gạch chữ NOT → tìm 3 phương án ✓ → phương án còn lại (✗ hoặc ?) là đáp án"
+      },
+      {
+        "label": "True – False – Not Given",
+        "pattern": "True = bài nói đúng như vậy · False = bài nói ngược lại · Not Given = bài không có thông tin để kết luận"
+      },
+      {
+        "label": "6 loại bẫy",
+        "pattern": "(1) trùng chữ nhưng sai ý (2) từ cực đoan (3) đúng ngoài đời nhưng bài không nói (4) đúng nhưng ở đoạn/câu hỏi khác (5) đúng một nửa (6) đảo nguyên nhân – kết quả"
+      }
+    ],
+    "usage": [
+      "**Gạch chân NOT/EXCEPT** ngay khi đọc đề: nhiều bạn làm đúng bước tìm thông tin nhưng chọn phương án có trong bài vì quên đề hỏi điều ngược lại.",
+      "**Bẫy 1 – trùng chữ, sai ý**: phương án chép nhiều chữ từ đoạn nhưng ghép lại thành ý khác. Luôn kiểm tra **quan hệ** (ai làm gì, vì sao) chứ không chỉ chữ.",
+      "**Bẫy 2 – cực đoan**: _all, always, never, only, completely_ trong khi bài nói _some, often, mainly_.",
+      "**Bẫy 3 – đúng ngoài đời, bài không nói (Not Given)**: loại dù bạn biết nó đúng. Phần Đọc chỉ kiểm tra điều **bài nói**.",
+      "**Bẫy 4 – sai đoạn / sai câu hỏi**: chi tiết đúng nhưng trả lời câu hỏi khác (đúng với đoạn 1, mà câu hỏi hỏi đoạn 3). Luôn xác định đoạn mà đề chỉ định.",
+      "**Bẫy 5 – đúng một nửa**: phương án có hai vế, một vế đúng, một vế sai hoặc không được nhắc → cả phương án sai. **Bẫy 6 – đảo chiều**: bài nói A gây ra B, phương án nói B gây ra A.",
+      "**Khi vẫn phân vân**: chấm lại bằng nhãn ✓/✗/?; nếu còn hai phương án, chọn cái có **căn cứ trực tiếp** hơn và có **mức độ** giống bài hơn."
+    ],
+    "examples": [
+      {
+        "text": "Passage: Most volunteers were retired people. → Option: All volunteers were retired people.",
+        "translation": "Bài: Hầu hết tình nguyện viên là người đã nghỉ hưu. → Phương án: Tất cả tình nguyện viên là người đã nghỉ hưu.",
+        "note": "Bẫy cực đoan: most ≠ all → False."
+      },
+      {
+        "text": "Passage: Because sales fell, the shop cut its prices. → Option: The shop cut its prices, so sales fell.",
+        "translation": "Bài: Vì doanh số giảm nên cửa hàng hạ giá. → Phương án: Cửa hàng hạ giá nên doanh số giảm.",
+        "note": "Bẫy đảo nguyên nhân – kết quả."
+      },
+      {
+        "text": "Passage: The new library has a café and a quiet study zone. → Option: The new library offers free Wi-Fi.",
+        "translation": "Bài: Thư viện mới có quán cà phê và khu học yên tĩnh. → Phương án: Thư viện mới có Wi-Fi miễn phí.",
+        "note": "Bài không nhắc → Not Given (dù ngoài đời rất có thể có)."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "False vs Not Given",
+        "text": "**False**: bài nói **ngược lại** (có câu bác bỏ). **Not Given**: bài **không đề cập**, bạn không tìm được câu nào xác nhận hay bác bỏ. Hỏi: “Tôi có thể chỉ ra câu nào chứng minh điều này **sai** không?” Có → False; không → Not Given."
+      },
+      {
+        "title": "NOT mentioned vs NOT true",
+        "text": "Đề **NOT mentioned** → đáp án là phương án bài không nhắc. Đề **NOT true** → đáp án là phương án trái với bài. Cả hai khác câu thường ở chỗ **bạn tìm phương án sai/không có**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Thấy phương án đầu có trong bài thì chọn ngay, quên chữ NOT trong đề.",
+        "right": "Gạch chân NOT; chấm ✓ cho 3 phương án có trong bài, chọn phương án còn lại.",
+        "explain": "Câu NOT thưởng cho người chấm đủ 4 phương án."
+      },
+      {
+        "wrong": "Chọn phương án đúng với kiến thức ngoài đời dù bài không nhắc.",
+        "right": "Chỉ chọn điều bài nói; không có căn cứ thì loại.",
+        "explain": "Đó là Not Given."
+      },
+      {
+        "wrong": "Chọn phương án có 2 vế khi chỉ kiểm tra vế đầu.",
+        "right": "Kiểm tra **cả hai vế**.",
+        "explain": "Phương án “đúng một nửa” là bẫy rất hay gặp."
+      }
+    ],
+    "examTip": "Trước khi chốt đáp án, **chấm lại 4 phương án bằng ✓ ✗ ?** trên giấy nháp (mất 15 giây). Với câu NOT/EXCEPT, đáp án là phương án **duy nhất không có ✓**.",
+    "scoringPhrases": [
+      "NOT / EXCEPT: tìm phương án KHÔNG có trong bài",
+      "True = ✓ · False = ✗ · Not Given = ?",
+      "Cực đoan: all / always / never / only",
+      "Kiểm tra cả hai vế của phương án"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-07-1",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Đoạn: “Most visitors arrive by bus; a few come by bicycle.” Phương án nào là bẫy cực đoan (sai so với bài)?",
+        "options": [
+          "Bus is the most common way to arrive.",
+          "Some visitors cycle.",
+          "All visitors arrive by bus.",
+          "Few visitors use bicycles."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đúng với bài (most).",
+          "1": "Đúng với bài (a few).",
+          "3": "Đúng với bài (a few ≈ few)."
+        },
+        "explanation": "“All” trái với “a few come by bicycle”. Phương án chứa all/always/never rất hay là bẫy.",
+        "theoryTags": [
+          "EN-ST-READ-TRAP-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-07-2",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Đề: “Which of the following is NOT mentioned?” Bài nhắc đến: lợi ích sức khỏe, tiết kiệm tiền, giảm ô nhiễm khi đi xe đạp. Phương án nào là đáp án?",
+        "options": [
+          "Cycling is good for health.",
+          "Cycling helps people make new friends.",
+          "Cycling can save money.",
+          "Cycling reduces pollution."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Có trong bài (sức khỏe).",
+          "2": "Có trong bài (tiết kiệm tiền).",
+          "3": "Có trong bài (giảm ô nhiễm)."
+        },
+        "explanation": "Ba phương án có ✓ trong bài; phương án “kết bạn” không được nhắc (?) nên là đáp án của câu NOT.",
+        "theoryTags": [
+          "EN-ST-READ-TRAP-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-07-3",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Đoạn: “Because rents rose, many students moved to the suburbs.” Phương án nào đảo ngược nguyên nhân – kết quả (sai so với bài)?",
+        "options": [
+          "Many students moved to the suburbs, so rents rose.",
+          "Students moved out because housing became more expensive.",
+          "Higher rents pushed students out of the city centre.",
+          "Rising rents led many students to leave the centre."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đúng, paraphrase của bài.",
+          "2": "Đúng, chỉ diễn đạt khác.",
+          "3": "Đúng nguyên nhân – kết quả như bài."
+        },
+        "explanation": "Bài: rents rose → students moved. Phương án 0 đảo ngược: students moved → rents rose.",
+        "theoryTags": [
+          "EN-ST-READ-TRAP-S2"
+        ]
+      }
+    ]
+  }
+]

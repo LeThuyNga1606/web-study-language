@@ -1,0 +1,992 @@
+[
+  {
+    "id": "EN-GR-NOUN-CLAUSE-THAT-U11",
+    "lessonId": "u11-science",
+    "kind": "grammar",
+    "group": "Mệnh đề danh ngữ",
+    "title": "Mệnh đề danh ngữ với that",
+    "anchor": "menh-de-danh-ngu-that",
+    "summary": "**Mệnh đề danh ngữ** (noun clause) là một mệnh đề đóng vai trò **danh từ** trong câu. Mệnh đề **that + S + V** diễn đạt một **sự việc/ý kiến**: sau động từ tường thuật/tư duy (say, believe, show, find, suggest…), sau tính từ (It is clear that…) và sau danh từ trừu tượng (the fact that…, the idea that…).",
+    "source": "English Grammar Profile: Noun clauses – that-clauses (B1–B2)",
+    "intro": "Trong bài đọc khoa học và bài luận, câu hay có dạng “Các nhà nghiên cứu **phát hiện rằng**…”, “Người ta **tin rằng**…”. Tiếng Anh dùng mệnh đề **that** cho phần “rằng…”. Người Việt thường quên that, hoặc nhầm that với what. Nhớ: **that không giữ vai trò gì trong mệnh đề của nó** (chỉ là từ nối), nên sau that phải có **đủ chủ ngữ + động từ**.",
+    "forms": [
+      {
+        "label": "Sau động từ",
+        "pattern": "S + say / think / believe / show / find / suggest / prove / discover + (that) + S + V"
+      },
+      {
+        "label": "Sau tính từ",
+        "pattern": "It is + clear / obvious / true / likely / essential + that + S + V"
+      },
+      {
+        "label": "Sau danh từ (đồng vị)",
+        "pattern": "the fact / idea / belief / claim / evidence + that + S + V"
+      },
+      {
+        "label": "Làm chủ ngữ",
+        "pattern": "That + S + V + is / seems / remains + adj / noun (trang trọng, ít dùng)"
+      },
+      {
+        "label": "Bỏ that",
+        "pattern": "được phép bỏ that sau động từ/tính từ thông dụng: I think (that) …, She said (that) …"
+      }
+    ],
+    "usage": [
+      "**Sau động từ**: _The study shows **that** regular sleep improves memory._ Với các động từ thông dụng (say, think, know, believe, find, hope) có thể **bỏ that** trong văn nói và văn viết thường.",
+      "**Không được bỏ that** khi mệnh đề that làm **chủ ngữ** (_That the drug works is clear_) hoặc đứng sau **danh từ** như fact, idea, evidence, claim (_the evidence that smoking causes cancer_).",
+      "**Sau tính từ** cảm xúc/đánh giá: _I am glad that…, It is essential that…, It is surprising that…_",
+      "**It + be + adj + that…**: dùng chữ **It** làm chủ ngữ giả để câu gọn hơn: _It is widely believed that…_ thay cho _That… is widely believed_.",
+      "**Mệnh đề đồng vị** (appositive): that-clause giải thích nội dung của danh từ đứng trước: _The belief **that** the Earth is flat was common._",
+      "Sau **that** luôn là một mệnh đề **đầy đủ chủ ngữ + động từ** (khác với _what_ có thể làm chủ ngữ của chính mệnh đề, xem mục wh-).",
+      "**Thì trong mệnh đề that** theo logic bình thường; khi động từ chính ở quá khứ (_She said_), động từ trong that-clause thường lùi thì, trừ khi nói về sự thật còn đúng: _Galileo showed that the Earth moves._"
+    ],
+    "examples": [
+      {
+        "text": "Scientists believe that the universe is still expanding.",
+        "translation": "Các nhà khoa học tin rằng vũ trụ vẫn đang giãn nở.",
+        "note": "that-clause làm tân ngữ của believe."
+      },
+      {
+        "text": "The experiment proved that the new method was more accurate.",
+        "translation": "Thí nghiệm đã chứng minh rằng phương pháp mới chính xác hơn.",
+        "note": "Động từ chính ở quá khứ, mệnh đề that cũng ở quá khứ."
+      },
+      {
+        "text": "It is clear that more funding is needed for medical research.",
+        "translation": "Rõ ràng là cần nhiều kinh phí hơn cho nghiên cứu y học.",
+        "note": "It + be + adj + that."
+      },
+      {
+        "text": "I'm delighted that our team has won the science prize.",
+        "translation": "Tôi rất vui vì nhóm chúng tôi đã giành giải khoa học.",
+        "note": "that sau tính từ cảm xúc."
+      },
+      {
+        "text": "There is strong evidence that the climate is warming.",
+        "translation": "Có bằng chứng mạnh mẽ cho thấy khí hậu đang nóng lên.",
+        "note": "that sau danh từ evidence — không được bỏ that."
+      },
+      {
+        "text": "That the results were published so quickly surprised many experts.",
+        "translation": "Việc kết quả được công bố nhanh như vậy khiến nhiều chuyên gia ngạc nhiên.",
+        "note": "that-clause làm chủ ngữ (trang trọng)."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "that vs what",
+        "text": "**that** chỉ là từ nối, sau nó là một mệnh đề **đủ** S + V: _I know **that** she made a discovery._ **what** vừa là từ nối vừa giữ **vai trò (chủ ngữ/tân ngữ)** trong mệnh đề, nghĩa “điều mà/cái mà”: _I know **what** she discovered._ (discovered thiếu tân ngữ vì what đã là tân ngữ)."
+      },
+      {
+        "title": "that-clause vs mệnh đề quan hệ that",
+        "text": "_The fact **that** he lied is shocking_ (that-clause: _he lied_ đã đủ S + V, that **không** thay danh từ). _The book **that** he wrote is famous_ (quan hệ: that thay _the book_ làm tân ngữ của wrote, nên _he wrote_ thiếu tân ngữ). Mẹo: nếu mệnh đề sau that đã đủ S + V + tân ngữ thì đó là mệnh đề danh ngữ."
+      },
+      {
+        "title": "that vs if/whether",
+        "text": "**that** nêu sự việc được coi là **có thật/được tin**; **whether/if** nêu **sự không chắc chắn** (có hay không). _She knows that it works_ (cô ấy biết nó hiệu quả) ≠ _She wonders whether it works_ (cô ấy băn khoăn liệu nó có hiệu quả không)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "The study shows what the drug is safe.",
+        "right": "The study shows that the drug is safe.",
+        "explain": "Sau động từ tường thuật + một mệnh đề đầy đủ (_the drug is safe_) phải dùng **that**, không dùng what."
+      },
+      {
+        "wrong": "It is important that to protect biodiversity.",
+        "right": "It is important to protect biodiversity. / It is important that we protect biodiversity.",
+        "explain": "Sau **that** cần có **chủ ngữ + động từ**; không đưa to-V trực tiếp sau that."
+      },
+      {
+        "wrong": "The evidence the Earth is warming is strong.",
+        "right": "The evidence that the Earth is warming is strong.",
+        "explain": "Sau danh từ trừu tượng (evidence, fact, idea…) phải giữ **that**."
+      },
+      {
+        "wrong": "I am agree that science is important.",
+        "right": "I agree that science is important.",
+        "explain": "_agree_ là động từ thường, không đi với _am_. Người Việt hay thêm “am/is/are” trước động từ."
+      }
+    ],
+    "examTip": "Ở **Grammar/Reading** điền từ, nhìn phía sau chỗ trống: nếu có **đủ chủ ngữ + động từ** → chọn **that** (hoặc whether nếu có nghĩa “có… hay không”); nếu thiếu chủ ngữ hoặc tân ngữ → chọn **what**. Ở **Writing**, mở câu bằng _It is widely believed / argued / acknowledged that…_ là cách đưa quan điểm khách quan rất ăn điểm.",
+    "scoringPhrases": [
+      "It is widely believed that …",
+      "There is strong evidence that …",
+      "Research suggests / shows that …",
+      "It cannot be denied that …",
+      "The fact that … means that …"
+    ],
+    "quiz": [
+      {
+        "id": "u11-tq-n1-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Researchers have found ___ the new drug reduces pain.",
+        "options": [
+          "that",
+          "what",
+          "whether",
+          "which"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_what_ phải đóng vai trò trong mệnh đề; ở đây _the new drug reduces pain_ đã đủ S + V.",
+          "2": "_whether_ chỉ sự có/không; _found_ nêu một kết quả chắc chắn.",
+          "3": "_which_ không dùng làm từ nối của mệnh đề danh ngữ ở đây."
+        },
+        "explanation": "Sau _found_ là một sự việc đã có kết quả, mệnh đề đầy đủ → dùng **that**.",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-THAT-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-n1-2",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Có thể bỏ that trong câu: “There is clear evidence that smoking harms health.”",
+        "answer": false,
+        "explanation": "Sai: that đứng sau danh từ trừu tượng **evidence** (mệnh đề đồng vị) nên **không được bỏ**.",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-THAT-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-n1-3",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "It is widely believed ___ sleep is essential for learning.",
+        "accepted": [
+          "that"
+        ],
+        "explanation": "Cấu trúc **It is + p.p./adj + that + S + V** → _It is widely believed **that**…_",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-THAT-U11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-NOUN-CLAUSE-WH-U11",
+    "lessonId": "u11-science",
+    "kind": "grammar",
+    "group": "Mệnh đề danh ngữ",
+    "title": "Mệnh đề danh ngữ với whether / if và wh- (câu hỏi gián tiếp)",
+    "anchor": "menh-de-danh-ngu-wh-whether",
+    "summary": "**Whether / if** (có… hay không) và các từ **what, who, which, where, when, why, how** mở đầu mệnh đề danh ngữ. Trật tự từ **như câu khẳng định (S + V)**, không đảo trợ động từ, không dùng trợ động từ do/does/did: _Could you tell me **where the laboratory is**?_",
+    "source": "English Grammar Profile: Noun clauses – wh-clauses, indirect questions (B1–B2)",
+    "intro": "Câu hỏi trực tiếp có đảo ngữ (_Where **is** the laboratory?_). Khi câu hỏi **nằm trong** một câu khác (_Could you tell me …_, _I wonder …_, _Nobody knows …_), nó trở thành **mệnh đề danh ngữ** và quay về **trật tự khẳng định**. Đây là lỗi người Việt rất hay mắc (_Do you know where is he?_). Dạng này còn dùng để diễn đạt sự **không chắc chắn** trong văn khoa học: _It remains unclear whether…_",
+    "forms": [
+      {
+        "label": "Có / không",
+        "pattern": "… whether / if + S + V …  (I wonder whether it will work.)"
+      },
+      {
+        "label": "Từ để hỏi",
+        "pattern": "… what / who / which / where / when / why / how (many, much, long…) + S + V …"
+      },
+      {
+        "label": "wh- làm chủ ngữ",
+        "pattern": "… what / who + V … (không có S riêng): I know who discovered penicillin."
+      },
+      {
+        "label": "Hỏi lịch sự",
+        "pattern": "Could you tell me / Do you know / I'd like to know + wh- + S + V …?"
+      },
+      {
+        "label": "wh- + to V",
+        "pattern": "S + V + whether / what / how / where + to V (We don't know what to do.)"
+      }
+    ],
+    "usage": [
+      "**Trật tự khẳng định**: _I don't know **how long the experiment will take**._ (không viết _how long will the experiment take_).",
+      "**Không dùng do/does/did**: _Nobody knows **why the signal stopped**._ (không phải _why did the signal stop_). Thì của động từ chính mang luôn thông tin thì.",
+      "**Câu hỏi Yes/No** → dùng **whether** hoặc **if**: _She asked **whether** the sample was clean._ **Chỉ dùng whether** (không dùng if) khi: đứng **đầu câu** làm chủ ngữ, **sau giới từ**, đi với **to V**, hoặc có **or not** ngay sau: _Whether it works is unknown. / The debate is about whether to build it._",
+      "**Dấu câu**: nếu câu ngoài là câu hỏi (_Do you know…?_) thì kết thúc bằng **?**; nếu câu ngoài là câu khẳng định (_I wonder …_) thì dùng dấu chấm.",
+      "**wh- làm chủ ngữ của mệnh đề**: giữ nguyên, không đảo: _Do you know **who invented** the telephone?_",
+      "**Câu tường thuật**: câu hỏi trực tiếp → mệnh đề danh ngữ + lùi thì khi động từ tường thuật ở quá khứ: _“Where is the lab?” → She asked where the lab was._",
+      "**Wh-ever**: _whatever, whoever, however_ mở mệnh đề danh ngữ với nghĩa “bất cứ điều gì/ai”: _Scientists should publish **whatever** they discover._"
+    ],
+    "examples": [
+      {
+        "text": "Could you tell me where the new telescope is installed?",
+        "translation": "Bạn có thể cho tôi biết kính thiên văn mới được lắp ở đâu không?",
+        "note": "Hỏi lịch sự — trật tự khẳng định."
+      },
+      {
+        "text": "Nobody knows whether life exists on other planets.",
+        "translation": "Không ai biết liệu có sự sống trên các hành tinh khác hay không.",
+        "note": "whether = có… hay không."
+      },
+      {
+        "text": "The report does not explain how the virus spreads so quickly.",
+        "translation": "Báo cáo không giải thích virus lây lan nhanh như vậy bằng cách nào.",
+        "note": "how + S + V; không dùng does."
+      },
+      {
+        "text": "What caused the explosion remains a mystery.",
+        "translation": "Nguyên nhân gây ra vụ nổ vẫn còn là bí ẩn.",
+        "note": "what làm chủ ngữ của mệnh đề và cả mệnh đề làm chủ ngữ câu."
+      },
+      {
+        "text": "She asked me if I had ever seen a comet.",
+        "translation": "Cô ấy hỏi tôi đã bao giờ nhìn thấy sao chổi chưa.",
+        "note": "Tường thuật câu hỏi Yes/No, lùi thì sang quá khứ hoàn thành."
+      },
+      {
+        "text": "The committee has not yet decided whether to fund the project.",
+        "translation": "Ủy ban vẫn chưa quyết định có tài trợ cho dự án hay không.",
+        "note": "whether + to V."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "whether vs if",
+        "text": "Nghĩa gần nhau, nhưng **if** chỉ dùng sau động từ như ask, wonder, know, see… Với chủ ngữ đứng đầu câu, sau giới từ, trước **to V** hoặc **or not** thì bắt buộc **whether**: _The question is **whether** to continue_; _It depends on **whether** it rains._"
+      },
+      {
+        "title": "Câu hỏi trực tiếp vs gián tiếp",
+        "text": "Trực tiếp: _What time **does the lecture start**?_ → Gián tiếp: _Do you know what time **the lecture starts**?_ Bỏ trợ động từ **does**, động từ trở lại dạng **starts**."
+      },
+      {
+        "title": "what vs that (nhắc lại)",
+        "text": "_I know **what** she found_ (found cần tân ngữ → what là tân ngữ) và _I know **that** she found a cure_ (found đã có tân ngữ _a cure_ → that chỉ là từ nối)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Could you tell me where is the laboratory?",
+        "right": "Could you tell me where the laboratory is?",
+        "explain": "Trong câu hỏi gián tiếp **không đảo** động từ lên trước chủ ngữ."
+      },
+      {
+        "wrong": "I wonder what does this machine do.",
+        "right": "I wonder what this machine does.",
+        "explain": "Bỏ trợ động từ **does** và chia động từ chính (does)."
+      },
+      {
+        "wrong": "She asked me that I had finished the experiment.",
+        "right": "She asked me whether / if I had finished the experiment.",
+        "explain": "Câu hỏi Yes/No tường thuật dùng **whether/if**, không dùng that."
+      },
+      {
+        "wrong": "We are not sure if or not the results are reliable.",
+        "right": "We are not sure whether (or not) the results are reliable.",
+        "explain": "**if or not** sai; dùng _whether or not_ hoặc chỉ _whether_."
+      },
+      {
+        "wrong": "It depends on if the weather is good.",
+        "right": "It depends on whether the weather is good.",
+        "explain": "Sau giới từ nên dùng **whether**, tránh if."
+      }
+    ],
+    "examTip": "Trong **Grammar** bài thi, dấu hiệu nhận ra câu hỏi gián tiếp: có cụm mở đầu như _Could you tell me / I wonder / Nobody knows / It is unclear_. Khi đó chọn phương án **trật tự S + V** và **không có do/does/did**. Trong **Writing**, _It remains unclear whether…_ và _What matters most is…_ cho thấy bạn dùng được cấu trúc phức.",
+    "scoringPhrases": [
+      "It remains unclear whether …",
+      "The question is whether (or not) …",
+      "What matters most is that …",
+      "It depends on whether …",
+      "There is no agreement on how / why …"
+    ],
+    "quiz": [
+      {
+        "id": "u11-tq-n2-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Do you know what time ___?",
+        "options": [
+          "the lecture starts",
+          "does the lecture start",
+          "the lecture does start",
+          "starts the lecture"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Câu hỏi gián tiếp không dùng trợ động từ does.",
+          "2": "Không dùng does sau từ để hỏi trong mệnh đề danh ngữ.",
+          "3": "Không đảo động từ lên trước chủ ngữ."
+        },
+        "explanation": "Trật tự khẳng định S + V: _what time **the lecture starts**_.",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-WH-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-n2-2",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "The debate is about ___ we should spend more money on space exploration.",
+        "options": [
+          "whether",
+          "that",
+          "what",
+          "which"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "that không đứng sau giới từ.",
+          "2": "what cần đóng vai trò trong mệnh đề; ở đây _we should spend…_ đã đủ.",
+          "3": "which không hợp nghĩa."
+        },
+        "explanation": "Sau giới từ **about** và nghĩa “có nên… hay không” → **whether**.",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-WH-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-n2-3",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu đúng ngữ pháp: “She asked me where did I find the sample.”",
+        "answer": false,
+        "explanation": "Sai: câu tường thuật/gián tiếp dùng trật tự khẳng định và lùi thì → _She asked me where I had found the sample._",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-WH-U11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-NOUN-CLAUSE-ROLE-U11",
+    "lessonId": "u11-science",
+    "kind": "grammar",
+    "group": "Mệnh đề danh ngữ",
+    "title": "Vai trò của mệnh đề danh ngữ: chủ ngữ, tân ngữ, bổ ngữ, sau giới từ",
+    "anchor": "menh-de-danh-ngu-vai-tro",
+    "summary": "Mệnh đề danh ngữ có thể là **chủ ngữ** (What he said was…), **tân ngữ** (I know what he said), **bổ ngữ** (The problem is that…), **bổ nghĩa cho danh từ/tính từ** (the fact that…, I'm sure that…) hoặc đứng **sau giới từ** (depends on whether…). Mệnh đề làm chủ ngữ dùng **động từ số ít**.",
+    "source": "English Grammar Profile: Noun clauses – functions (B2)",
+    "intro": "Muốn dùng mệnh đề danh ngữ linh hoạt, hãy nhớ nguyên tắc **thay bằng một danh từ**: nếu thay cả mệnh đề bằng _it_, _this_ hoặc _the answer_ mà câu vẫn đúng, đó là mệnh đề danh ngữ. Bài này giúp bạn dùng chúng ở **mọi vị trí** trong câu và biết khi nào dùng **it** làm chủ ngữ giả, rất hữu ích trong bài luận và bài nói B2.",
+    "forms": [
+      {
+        "label": "Chủ ngữ",
+        "pattern": "What / That / Whether / How … + V (số ít) …: What scientists need is more time."
+      },
+      {
+        "label": "Tân ngữ",
+        "pattern": "S + V + (that / whether / wh-) + S + V: I realised what the data meant."
+      },
+      {
+        "label": "Bổ ngữ (sau be)",
+        "pattern": "S + be + that / whether / wh- clause: The problem is that funding is limited."
+      },
+      {
+        "label": "Sau giới từ",
+        "pattern": "S + V + prep + whether / wh-clause (không dùng that): We talked about how it works."
+      },
+      {
+        "label": "Chủ ngữ giả It",
+        "pattern": "It + be + adj / p.p. + that / whether / wh-: It is not known whether …"
+      },
+      {
+        "label": "Sau tính từ",
+        "pattern": "S + be + adj (sure, aware, afraid, certain) + that / wh- …"
+      }
+    ],
+    "usage": [
+      "**Chủ ngữ**: mệnh đề danh ngữ làm chủ ngữ luôn đi với **động từ số ít**: _What scientists discover **is** often unexpected._",
+      "**Bổ ngữ** sau **be**: _The main problem **is that** …; The question **is whether** …; The result **was what** we expected._ Cấu trúc _The problem is that…_ rất tự nhiên trong bài luận vấn đề – giải pháp.",
+      "**Sau giới từ**: chỉ dùng **whether / wh-** (không dùng that và thường tránh if): _They argued **about what** to do next; She is interested **in how** the brain stores memories._ Ngoại lệ hiếm: _except that, in that, given that_.",
+      "**Sau tính từ**: _I'm not sure **whether** the result is reliable; We are aware **that** funding is limited._ Có thể dùng that hoặc wh- tùy nghĩa.",
+      "**Wh- + to V**: rút gọn mệnh đề danh ngữ khi chủ ngữ giống nhau: _She didn't know **what to say**._ = _She didn't know what she should say._",
+      "**Rút ngắn câu** bằng cách gộp hai câu: _Scientists discovered something. It surprised everyone._ → _What scientists discovered surprised everyone._",
+      "**Dấu câu**: không đặt dấu phẩy giữa động từ và mệnh đề danh ngữ: ✗ _I know, that he is right._ ✓ _I know that he is right._"
+    ],
+    "examples": [
+      {
+        "text": "What the researchers found surprised the whole scientific community.",
+        "translation": "Điều các nhà nghiên cứu tìm ra khiến cả cộng đồng khoa học ngạc nhiên.",
+        "note": "Mệnh đề làm chủ ngữ; động từ chính surprised."
+      },
+      {
+        "text": "The biggest problem is that young people are losing interest in science.",
+        "translation": "Vấn đề lớn nhất là giới trẻ đang mất hứng thú với khoa học.",
+        "note": "Mệnh đề làm bổ ngữ sau be."
+      },
+      {
+        "text": "Our teacher explained how vaccines train the immune system.",
+        "translation": "Thầy giáo giải thích vaccine huấn luyện hệ miễn dịch như thế nào.",
+        "note": "Tân ngữ — wh-clause."
+      },
+      {
+        "text": "There was a long discussion about whether animals should be used in experiments.",
+        "translation": "Đã có cuộc thảo luận dài về việc có nên dùng động vật trong thí nghiệm hay không.",
+        "note": "Sau giới từ about — whether."
+      },
+      {
+        "text": "It is still not known why some people never catch the disease.",
+        "translation": "Hiện vẫn chưa biết tại sao một số người không bao giờ mắc bệnh.",
+        "note": "It giả + wh-clause."
+      },
+      {
+        "text": "I'm not sure how to explain the results.",
+        "translation": "Tôi không chắc cách giải thích các kết quả này.",
+        "note": "wh- + to V sau tính từ."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Mệnh đề danh ngữ vs mệnh đề quan hệ",
+        "text": "_The thing **that** impressed me was the speed_ (quan hệ, bổ nghĩa cho the thing) ≈ _**What** impressed me was the speed_ (danh ngữ, tự mang nghĩa “điều mà”). **what** = **the thing that**: không cần danh từ đứng trước."
+      },
+      {
+        "title": "Chủ ngữ giả It vs chủ ngữ thật",
+        "text": "_That the experiment failed was a surprise_ (trang trọng, chủ ngữ dài) = _It was a surprise **that** the experiment failed_ (tự nhiên hơn). Cả hai đều đúng; trong văn nói và bài thi nên ưu tiên dạng có **It**."
+      },
+      {
+        "title": "what + V vs that + S + V",
+        "text": "_What matters is quality_ (what làm chủ ngữ của matters) ≠ _The fact is that quality matters_ (that nối, quality là chủ ngữ riêng)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "What the scientists discovered were important.",
+        "right": "What the scientists discovered was important.",
+        "explain": "Mệnh đề danh ngữ làm chủ ngữ → động từ **số ít**, dù trong mệnh đề có danh từ số nhiều."
+      },
+      {
+        "wrong": "The problem is because funding is limited.",
+        "right": "The problem is that funding is limited.",
+        "explain": "Sau _The problem is_ dùng **that**, không dùng _because_ (lỗi dịch “vấn đề là vì”)."
+      },
+      {
+        "wrong": "We talked about that the results were wrong.",
+        "right": "We talked about whether the results were wrong. / We said that the results were wrong.",
+        "explain": "Không dùng **that** ngay sau giới từ; đổi sang whether/wh- hoặc bỏ giới từ."
+      },
+      {
+        "wrong": "I am sure what he is right.",
+        "right": "I am sure (that) he is right.",
+        "explain": "Mệnh đề **he is right** đã đủ S + V → dùng that/bỏ that, không dùng what."
+      }
+    ],
+    "examTip": "Trong **Writing**, một câu như _What many people overlook is that science affects every aspect of daily life._ dùng **chủ ngữ là mệnh đề + bổ ngữ that** — thể hiện rõ phạm vi **ngữ pháp phức** (tiêu chí điểm Grammar). Chỉ cần một vài câu như vậy, chính xác, là đủ; đừng cố nhồi nhét.",
+    "scoringPhrases": [
+      "What matters most is that …",
+      "The main problem is that …",
+      "What many people fail to realise is that …",
+      "It is not known whether …",
+      "The question remains how / whether …"
+    ],
+    "quiz": [
+      {
+        "id": "u11-tq-n3-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "What the researchers discovered ___ important for future medicine.",
+        "options": [
+          "is",
+          "are",
+          "were",
+          "be"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Mệnh đề làm chủ ngữ cần động từ số ít, không phải _are_.",
+          "2": "_were_ số nhiều và quá khứ — không hợp với mệnh đề chủ ngữ số ít.",
+          "3": "_be_ không chia."
+        },
+        "explanation": "Mệnh đề danh ngữ làm chủ ngữ → động từ **số ít**: _What the researchers discovered **is** important…_",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-ROLE-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-n3-2",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "The main problem is ___ many students find physics too difficult.",
+        "options": [
+          "that",
+          "because",
+          "what",
+          "whether"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không dùng _because_ sau _The problem is_ (lỗi dịch “vì”).",
+          "2": "_what_ cần đóng vai trò trong mệnh đề.",
+          "3": "_whether_ nói về sự không chắc chắn, không hợp nghĩa."
+        },
+        "explanation": "Bổ ngữ sau **be** nêu một sự thật → **that**.",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-ROLE-U11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-VO-U11",
+    "lessonId": "u11-science",
+    "kind": "vocabulary",
+    "title": "Từ vựng & collocation chủ đề Khoa học & khám phá",
+    "anchor": "tu-vung-khoa-hoc",
+    "summary": "Khoảng 30 từ/cụm B1–B2 về nghiên cứu, thí nghiệm, phát minh, y học và công nghệ. Học theo **collocation** (carry out research, make a breakthrough, put forward a theory) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
+    "intro": "Chủ đề **khoa học** thường xuất hiện trong bài Đọc (báo khoa học thường thức), bài Nghe (thông báo, bài giảng ngắn), đề luận Task 2 và Speaking Part 3. Nhiều từ có **dạng đồng gốc** (discover – discovery; invent – invention – inventor), nên học theo họ từ để vừa tăng vốn từ, vừa dùng trong mệnh đề danh ngữ (_discover that…, evidence that…_). Danh sách đầy đủ kèm phiên âm và ví dụ nằm ở mục **Từ vựng** của bài này.",
+    "usage": [
+      "**Nghiên cứu**: _carry out / conduct research, do an experiment, collect and analyse data, draw a conclusion, reach a conclusion_.",
+      "**Phát hiện**: _make a discovery / a breakthrough, come up with an idea, put forward a theory, reveal the truth, shed light on a mystery_.",
+      "**Bằng chứng**: _strong / solid evidence, provide / gather evidence, prove a hypothesis, support a theory, a reliable source_.",
+      "**Y học**: _develop a vaccine, run a clinical trial, a genetic disease, side effects, cure a disease_.",
+      "**Kinh phí & đạo đức**: _secure / cut funding, ethical issues, raise ethical concerns, space exploration_.",
+      "**Họ từ**: _discover – discovery; invent – invention – inventor; research – researcher; analyse – analysis (n); investigate – investigation; reliable – reliability; innovate – innovation – innovative_.",
+      "**Đi với mệnh đề danh ngữ**: _discover / find / conclude / prove / reveal + that…; evidence / proof / belief + that…; wonder / investigate + whether / how / why…_"
+    ],
+    "examples": [
+      {
+        "text": "Researchers carried out a series of experiments to find out whether the drug is safe.",
+        "translation": "Các nhà nghiên cứu tiến hành một loạt thí nghiệm để tìm hiểu xem thuốc có an toàn không."
+      },
+      {
+        "text": "The discovery that bacteria can resist antibiotics has changed modern medicine.",
+        "translation": "Phát hiện rằng vi khuẩn có thể kháng kháng sinh đã thay đổi y học hiện đại."
+      },
+      {
+        "text": "There is no reliable evidence that the new diet improves memory.",
+        "translation": "Không có bằng chứng đáng tin cậy cho thấy chế độ ăn mới cải thiện trí nhớ."
+      },
+      {
+        "text": "Without enough funding, many cutting-edge projects will have to be abandoned.",
+        "translation": "Nếu không đủ kinh phí, nhiều dự án tiên tiến sẽ phải bị bỏ dở."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Scientists make research about cancer.",
+        "right": "Scientists carry out / conduct research into cancer.",
+        "explain": "Collocation: _carry out / conduct research_; giới từ thường dùng là **into/on**, không phải about."
+      },
+      {
+        "wrong": "The experiment was succeed.",
+        "right": "The experiment was successful. / The experiment succeeded.",
+        "explain": "Cần tính từ **successful** sau was, hoặc động từ **succeeded**. Không dùng động từ nguyên mẫu sau was."
+      },
+      {
+        "wrong": "They discovered a new invention.",
+        "right": "They invented a new device. / They made a new discovery.",
+        "explain": "**Discover** (tìm ra cái đã có sẵn) ≠ **invent** (tạo ra cái chưa từng có)."
+      },
+      {
+        "wrong": "The scientist proved that the hypothesis can be wrong.",
+        "right": "The scientist showed that the hypothesis can be wrong.",
+        "explain": "**prove** nghĩa là chứng minh là đúng; với ý “có thể sai” nên dùng show / suggest."
+      }
+    ],
+    "examTip": "Khi viết về khoa học, đổi từ để tránh lặp: _scientists → researchers / experts; show → reveal / demonstrate / indicate; study → investigation / research project_. Dùng **collocation** (make a breakthrough, shed light on) cho bài viết giàu từ vựng hơn nhiều so với từ đơn lẻ.",
+    "scoringPhrases": [
+      "make a significant breakthrough in …",
+      "carry out in-depth research into …",
+      "shed light on …",
+      "provide solid evidence that …",
+      "raise serious ethical concerns"
+    ],
+    "quiz": [
+      {
+        "id": "u11-tq-v1-1",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "Scientists have ___ a major breakthrough in cancer treatment.",
+        "options": [
+          "made",
+          "done",
+          "taken",
+          "got"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không nói _do a breakthrough_.",
+          "2": "Không nói _take a breakthrough_.",
+          "3": "_got_ không tự nhiên trong văn viết với breakthrough."
+        },
+        "explanation": "Collocation: **make a breakthrough**.",
+        "theoryTags": [
+          "EN-VO-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-v1-2",
+        "type": "fill_blank",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "Galileo did not invent Jupiter's moons; he ___ four of them in 1610. (discover / invent: write the correct past form)",
+        "accepted": [
+          "discovered"
+        ],
+        "explanation": "Mặt trăng của Sao Mộc đã tồn tại sẵn → **discovered** (tìm ra), không phải invented.",
+        "theoryTags": [
+          "EN-VO-U11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-SK-READ-PURPOSE-U11",
+    "lessonId": "u11-science",
+    "kind": "skill",
+    "group": "Đọc",
+    "title": "Đọc: từ vựng theo ngữ cảnh, mục đích tác giả, thái độ",
+    "anchor": "doc-muc-dich-thai-do",
+    "summary": "Ba dạng câu hỏi khó của VSTEP Reading: **từ vựng theo ngữ cảnh** (nghĩa gần nhất của từ), **mục đích tác giả** (author's purpose: inform, persuade, warn, compare…), **thái độ/quan điểm** (attitude: supportive, doubtful, critical, neutral). Đều cần hiểu mạch văn, không dịch từng chữ.",
+    "intro": "Sau kỹ năng ý chính và suy luận ở các bài trước, bạn sẽ gặp thêm câu hỏi về **cách tác giả nhìn vấn đề**. Bài đọc khoa học thường chứa nhiều từ lạ, nhưng câu hỏi chỉ kiểm tra bạn có đoán được nghĩa từ **manh mối trong câu** (từ đồng nghĩa, ví dụ, từ nối tương phản) và có nhận ra **giọng điệu** tác giả hay không.",
+    "usage": [
+      "**Từ vựng theo ngữ cảnh**: đọc cả câu và câu trước/sau, đoán từ loại và nghĩa, rồi **thay thử** từng đáp án vào câu gốc. Manh mối: dấu phẩy giải thích, _that is, such as, which means_, từ trái nghĩa sau _but/however_.",
+      "**Mục đích tác giả**: nhìn **động từ trong đáp án** (to inform, to persuade, to criticise, to compare, to warn, to describe a process) rồi đối chiếu với **toàn bài**: bài kể một dự án → inform; bài đưa nhiều lý do kêu gọi hành động → persuade.",
+      "**Thái độ tác giả**: tìm **từ biểu cảm** (unfortunately, remarkable, disappointing, merely, so-called) và **cấu trúc nhượng bộ** (_Critics argue…, but…_). Tác giả đưa quan điểm đối lập rồi phản bác → thường ủng hộ ý phản bác.",
+      "**Phân biệt quan điểm tác giả và nhân vật**: câu hỏi “What does Dr X think?” khác “What does the writer think?”. Kiểm tra ai là người nói trong câu.",
+      "**Mệnh đề danh ngữ giúp nhận ra quan điểm**: _It is clear that…_ (tác giả chắc chắn), _It is claimed that…_ (tác giả đứng ngoài, chưa khẳng định), _What worries experts is that…_ (lo ngại).",
+      "**Bẫy**: đáp án cực đoan (_completely, always, only_), đáp án đúng sự thật bên ngoài bài nhưng không có trong bài, hoặc đáp án chỉ đúng với một đoạn."
+    ],
+    "examples": [
+      {
+        "text": "“Many colleagues were sceptical, arguing that volunteers would make too many mistakes.” → sceptical = doubtful.",
+        "translation": "“Nhiều đồng nghiệp tỏ ra hoài nghi, cho rằng người tình nguyện sẽ mắc quá nhiều lỗi.” → sceptical = nghi ngờ.",
+        "note": "Manh mối: mệnh đề giải thích sau arguing that."
+      },
+      {
+        "text": "“Critics point out that … so the picture may be incomplete. Marsh accepts that this is a genuine weakness, but she insists that …” → the writer presents both views fairly.",
+        "translation": "Người chỉ trích nêu điểm yếu; Marsh thừa nhận nhưng vẫn bảo vệ dự án → tác giả trình bày cả hai phía một cách cân bằng.",
+        "note": "Thái độ trung lập/cân bằng."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Inform vs persuade",
+        "text": "**Inform**: trình bày sự việc, số liệu, không kêu gọi. **Persuade**: có lời kêu gọi, từ mạnh (should, must, urgent), lập luận một chiều."
+      },
+      {
+        "title": "Doubtful vs critical",
+        "text": "**Doubtful (sceptical)**: chưa tin, cần thêm bằng chứng. **Critical**: chê trách, chỉ ra lỗi. Một người có thể sceptical mà chưa critical."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Chọn nghĩa quen thuộc nhất của từ (ví dụ _sample_ = mẫu thử) mà không đọc ngữ cảnh.",
+        "right": "Kiểm tra từ trong câu — nhiều từ có nhiều nghĩa (_trial_ = thử nghiệm / phiên tòa).",
+        "explain": "Câu hỏi nghĩa theo ngữ cảnh thường dùng nghĩa ít quen hơn."
+      },
+      {
+        "wrong": "Cho rằng tác giả đồng ý với mọi quan điểm được nhắc trong bài.",
+        "right": "Xác định **ai** nói và tác giả có đánh giá lại không.",
+        "explain": "Bài thường nêu quan điểm đối lập để phản bác."
+      },
+      {
+        "wrong": "Chọn mục đích “to persuade” cho mọi bài về khoa học.",
+        "right": "Bài thường thức khoa học thường có mục đích **to inform**.",
+        "explain": "Persuade chỉ chọn khi có lời kêu gọi/lập luận một chiều."
+      }
+    ],
+    "examTip": "Với câu hỏi từ vựng, hãy **gạch chân từ**, đọc cả đoạn rồi tự nghĩ một từ thay thế **trước khi nhìn đáp án**. Với câu hỏi thái độ, loại ngay đáp án quá mạnh (_angry, outraged_) vì tác giả báo chí khoa học thường dùng giọng trung tính hoặc thận trọng.",
+    "scoringPhrases": [
+      "the writer's attitude towards … is …",
+      "the main purpose of the passage is to …",
+      "The word “…” is closest in meaning to …"
+    ],
+    "quiz": [
+      {
+        "id": "u11-tq-r1-1",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "“Not everyone is convinced that the results are reliable.” The writer's tone here is best described as:",
+        "options": [
+          "cautious",
+          "enthusiastic",
+          "angry",
+          "humorous"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Câu nói về những người chưa tin, không thể hiện sự phấn khích.",
+          "2": "Không có từ biểu cảm mạnh thể hiện giận dữ.",
+          "3": "Không có yếu tố hài hước."
+        },
+        "explanation": "Câu nêu sự hoài nghi của một số người, giọng **thận trọng/trung tính**.",
+        "theoryTags": [
+          "EN-SK-READ-PURPOSE-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-r1-2",
+        "type": "true_false",
+        "skill": "reading",
+        "difficulty": 2,
+        "statement": "Nếu bài nêu ý kiến của người chỉ trích rồi nói “but the evidence shows that…”, thì thường tác giả ủng hộ ý kiến của người chỉ trích.",
+        "answer": false,
+        "explanation": "Sai: sau but, tác giả đưa ý phản bác — thường ủng hộ ý **sau but**.",
+        "theoryTags": [
+          "EN-SK-READ-PURPOSE-U11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-WR-T2-PROBLEM-SOLUTION-U11",
+    "lessonId": "u11-science",
+    "kind": "skill",
+    "group": "Viết",
+    "title": "Viết Task 2: Luận vấn đề – giải pháp",
+    "anchor": "luan-van-de-giai-phap",
+    "summary": "Dàn 4 đoạn: **Mở bài** (bối cảnh + luận đề) → **Thân bài 1: các vấn đề/hậu quả** (2 ý, có giải thích + ví dụ) → **Thân bài 2: giải pháp** (mỗi giải pháp trả lời một vấn đề) → **Kết bài**. Khác dạng nguyên nhân – giải pháp: trọng tâm là **vấn đề (hậu quả)** nó gây ra. Tối thiểu **250 từ**.",
+    "intro": "Đề **problem – solution** thường hỏi: _What problems does this cause? What can be done?_ Khác với đề nguyên nhân – giải pháp, bạn không phân tích **vì sao** vấn đề xảy ra mà nêu **vấn đề/hậu quả** nó gây ra rồi đề xuất **giải pháp thiết thực**. Mệnh đề danh ngữ (_It is widely believed that…, What worries experts is that…, The main problem is that…_) giúp câu văn của bạn vừa trang trọng vừa mạch lạc.",
+    "forms": [
+      {
+        "label": "Đoạn 1 — Mở bài",
+        "pattern": "Câu 1: paraphrase đề. Câu 2: This essay will outline the main problems associated with … and suggest some possible solutions."
+      },
+      {
+        "label": "Đoạn 2 — Vấn đề",
+        "pattern": "The most serious problem is that … → giải thích (As a result, …) → ví dụ (For example, …) → Another problem is that …"
+      },
+      {
+        "label": "Đoạn 3 — Giải pháp",
+        "pattern": "One effective solution would be to … → If …, … will / would … → In addition, governments could … which would …"
+      },
+      {
+        "label": "Đoạn 4 — Kết bài",
+        "pattern": "In conclusion, … poses serious problems. Nevertheless, I am convinced that … can be improved if …"
+      }
+    ],
+    "usage": [
+      "**Cân bằng hai phần**: thân bài 1 ~100–120 từ cho vấn đề, thân bài 2 ~110–130 từ cho giải pháp; mỗi giải pháp trả lời một vấn đề ở đoạn trước.",
+      "**Câu chủ đề** mỗi đoạn dùng mệnh đề danh ngữ: _The most serious problem is that…_, _What can be done is to…_.",
+      "**Cách nêu vấn đề**: _poses a serious threat to, leads to, results in, makes it difficult for sb to V, widens the gap between…_",
+      "**Cách nêu giải pháp**: _A practical solution would be to…, Governments should…, It is essential that schools + V nguyên mẫu / should V, Steps could be taken to…_",
+      "**Nối ý**: _Firstly, In addition, Moreover, As a result, For instance, Consequently, Nevertheless, In conclusion_.",
+      "**Văn phong**: trang trọng, không viết tắt, tránh “I think” lặp; nêu ý kiến cá nhân tối đa 1–2 lần (_I am convinced that…_).",
+      "**Lỗi cần tránh**: chỉ nêu vấn đề mà thiếu giải pháp; giải pháp quá chung chung (_People should be better_); ví dụ không liên quan; kết bài đưa ý mới."
+    ],
+    "examples": [
+      {
+        "text": "In recent years, a decreasing number of students have chosen to study science subjects at university.",
+        "translation": "Trong những năm gần đây, ngày càng ít sinh viên chọn học các ngành khoa học ở đại học.",
+        "note": "Mở bài: paraphrase đề."
+      },
+      {
+        "text": "The most serious problem is that countries may lack enough trained researchers to develop new medicines.",
+        "translation": "Vấn đề nghiêm trọng nhất là các quốc gia có thể thiếu nhà nghiên cứu được đào tạo để phát triển thuốc mới.",
+        "note": "Topic sentence dùng mệnh đề danh ngữ."
+      },
+      {
+        "text": "If students were allowed to carry out real experiments, they would realise that science is connected with everyday life.",
+        "translation": "Nếu học sinh được tự tiến hành thí nghiệm thực tế, các em sẽ nhận ra khoa học gắn với đời sống hằng ngày.",
+        "note": "Giải pháp dùng câu điều kiện loại 2."
+      },
+      {
+        "text": "It is essential that governments invest more in science education.",
+        "translation": "Điều thiết yếu là chính phủ đầu tư nhiều hơn vào giáo dục khoa học.",
+        "note": "It is essential that + S + V."
+      },
+      {
+        "text": "In conclusion, falling interest in science creates serious problems, but I am convinced that they can be solved if schools and governments work together.",
+        "translation": "Tóm lại, sự giảm hứng thú với khoa học tạo ra nhiều vấn đề nghiêm trọng, nhưng tôi tin rằng có thể giải quyết nếu nhà trường và chính phủ cùng hợp tác.",
+        "note": "Kết bài tóm tắt, không thêm ý mới."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Vấn đề – giải pháp vs nguyên nhân – giải pháp",
+        "text": "**Nguyên nhân – giải pháp** (bài u05): thân bài 1 nêu **vì sao** xảy ra (causes). **Vấn đề – giải pháp**: thân bài 1 nêu **hậu quả/khó khăn** (problems) mà hiện tượng gây ra. Đọc kỹ đề: _What problems…?_ khác _What are the causes…?_"
+      },
+      {
+        "title": "Giải pháp vs lời khuyên",
+        "text": "Giải pháp trong luận nên có **chủ thể** rõ (governments, schools, individuals) và **hành động cụ thể**. Tránh lời khuyên chung chung (_People should change_)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Science is important. Many students don't like science. We should do something.",
+        "right": "In recent years, many students have lost interest in science. This essay will outline the main problems this causes and suggest practical solutions.",
+        "explain": "Mở bài cần paraphrase đề và có luận đề rõ ràng; các câu ngắn, rời rạc, chung chung làm mất điểm."
+      },
+      {
+        "wrong": "The problem is because there are not enough scientists.",
+        "right": "The problem is that there are not enough scientists.",
+        "explain": "Sau _The problem is_ dùng **that**."
+      },
+      {
+        "wrong": "In conclusion, I will also say that the government should build more labs.",
+        "right": "In conclusion, … (chỉ tóm tắt ý đã nêu).",
+        "explain": "Kết bài không thêm ý mới; dùng _In conclusion_ rồi tóm tắt."
+      },
+      {
+        "wrong": "Firstly, governments should offer scholarships. Secondly, governments should offer scholarships to…",
+        "right": "Dùng các giải pháp khác nhau và từ nối đa dạng.",
+        "explain": "Lặp ý/lặp cấu trúc làm giảm điểm Từ vựng và Mạch lạc."
+      }
+    ],
+    "examTip": "Trước khi viết, ghi nhanh 2 vấn đề + 2 giải pháp tương ứng (bảng 2 cột) trong 3–4 phút. Dùng **ít nhất 3 câu có mệnh đề danh ngữ** (_It is widely believed that…, The main problem is that…, What schools can do is to…_). Dành 3 phút cuối kiểm tra: thì, mạo từ, số ít/số nhiều và đủ **250 từ**.",
+    "scoringPhrases": [
+      "This essay will outline the main problems associated with … and suggest …",
+      "The most serious problem is that …",
+      "What can be done is to …",
+      "It is essential that …",
+      "If …, … would …",
+      "In conclusion, … Nevertheless, I am convinced that …"
+    ],
+    "quiz": [
+      {
+        "id": "u11-tq-w1-1",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Which sentence is the best topic sentence for the “problems” paragraph?",
+        "options": [
+          "The most serious problem is that fewer graduates are choosing careers in research.",
+          "I will talk about problem.",
+          "Science is very big topic.",
+          "There are many things."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Sai ngữ pháp, không nêu ý chính.",
+          "2": "Thiếu mạo từ, không nêu ý chính.",
+          "3": "Không rõ ràng, không dùng từ vựng học thuật."
+        },
+        "explanation": "Câu A nêu ý chính bằng mệnh đề danh ngữ **The most serious problem is that…**.",
+        "theoryTags": [
+          "EN-WR-T2-PROBLEM-SOLUTION-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-w1-2",
+        "type": "true_false",
+        "skill": "writing",
+        "difficulty": 2,
+        "statement": "Trong bài luận vấn đề – giải pháp, kết bài nên thêm một giải pháp mới mà thân bài chưa nhắc.",
+        "answer": false,
+        "explanation": "Sai: kết bài chỉ **tóm tắt** vấn đề và giải pháp đã nêu, không thêm ý mới.",
+        "theoryTags": [
+          "EN-WR-T2-PROBLEM-SOLUTION-U11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-SK-SPEAK-P1-U11",
+    "lessonId": "u11-science",
+    "kind": "skill",
+    "group": "Nói",
+    "title": "Nói Part 1: trả lời ngắn, tự nhiên về bản thân và thế giới quanh bạn",
+    "anchor": "noi-part-1",
+    "summary": "Part 1 gồm các câu hỏi quen thuộc (đời sống, học tập, sở thích). Mỗi câu trả lời khoảng **2–3 câu, 15–25 giây**: **trả lời thẳng → lý do → ví dụ ngắn**. Dùng mệnh đề danh ngữ (_I think that…, What I like most is…_) để nói tự nhiên và dài hơn một câu đơn.",
+    "intro": "Nhiều thí sinh trả lời Part 1 chỉ bằng một cụm từ (_Yes, I like._) khiến giám khảo không đủ ngôn ngữ để chấm. Mục tiêu của bạn là **mở rộng vừa đủ**: không đọc thuộc lòng, không kéo quá dài. Công thức **ARE**: **A**nswer (trả lời) → **R**eason (lý do) → **E**xample (ví dụ). Mệnh đề danh ngữ giúp bạn nối ý mà không cần nghĩ nhiều cấu trúc mới.",
+    "forms": [
+      {
+        "label": "Công thức ARE",
+        "pattern": "Answer (I'd say that …) → Reason (because / since …) → Example (For example, …)"
+      },
+      {
+        "label": "Nêu ý kiến",
+        "pattern": "I think / believe / feel that … / In my opinion, … / What I like most is that …"
+      },
+      {
+        "label": "Chưa chắc chắn",
+        "pattern": "I'm not sure whether … / It depends on what … / I haven't really thought about how …"
+      },
+      {
+        "label": "Câu mồi khi cần thời gian",
+        "pattern": "That's an interesting question. / Let me think … / Well, what I mean is that …"
+      }
+    ],
+    "usage": [
+      "**Trả lời thẳng câu hỏi ngay câu đầu**: _Do you enjoy science? — Yes, I do, mainly because it helps me understand how things work._",
+      "**Mỗi câu 2–3 mệnh đề**; sau câu trả lời thêm **một lý do** và **một ví dụ ngắn**. Quá ngắn mất điểm phát triển ý; quá dài dễ sai và lạc đề.",
+      "**Dùng mệnh đề danh ngữ tự nhiên**: _I believe that science makes our lives easier; What interests me most is how medicines are discovered; I wonder whether robots will replace doctors._",
+      "**Dạng viết tắt** (I'm, don't, I'd) được phép khi nói.",
+      "**Phát âm & nhấn**: nhấn từ nội dung (science, discover, experiment), nói với tốc độ vừa phải; ngắt hơi tự nhiên ở cuối mệnh đề.",
+      "**Khi quên từ**: giải thích bằng từ đơn giản (_a machine that helps doctors see inside the body_) thay vì im lặng.",
+      "**Không lặp** một mẫu câu mở đầu cho mọi câu trả lời; đổi _I think…, In my opinion, I'd say that…, To be honest, …_"
+    ],
+    "examples": [
+      {
+        "text": "I'd say that science was my favourite subject because it taught me how things work.",
+        "translation": "Tôi sẽ nói khoa học là môn học yêu thích của tôi vì nó dạy tôi mọi thứ vận hành thế nào.",
+        "note": "Answer + reason, có mệnh đề danh ngữ."
+      },
+      {
+        "text": "What I find most fascinating is how doctors can now treat diseases that were once incurable.",
+        "translation": "Điều tôi thấy hấp dẫn nhất là bác sĩ ngày nay có thể chữa những bệnh trước đây vô phương cứu chữa.",
+        "note": "Chủ ngữ là mệnh đề wh-."
+      },
+      {
+        "text": "I'm not sure whether robots will replace doctors, but I believe that they will help them a lot.",
+        "translation": "Tôi không chắc robot có thay thế bác sĩ không, nhưng tôi tin chúng sẽ giúp ích rất nhiều.",
+        "note": "whether + that."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Part 1 vs Part 2–3",
+        "text": "**Part 1**: câu hỏi quen thuộc, trả lời ngắn (2–3 câu). **Part 2**: thảo luận một tình huống với 3 lựa chọn. **Part 3**: nói dài về một chủ đề, có ý chính và ví dụ. Part 1 đánh giá phát âm, độ trôi chảy và ngữ pháp cơ bản."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Yes. I like.",
+        "right": "Yes, I like it because it helps me understand how the world works.",
+        "explain": "Câu quá ngắn và thiếu tân ngữ; cần thêm **it** và một lý do."
+      },
+      {
+        "wrong": "I think that science is very very very important.",
+        "right": "I think that science is extremely important, especially in medicine.",
+        "explain": "Lặp very làm nghèo từ vựng; thêm chi tiết cụ thể thay vì lặp từ."
+      },
+      {
+        "wrong": "I don't know.",
+        "right": "I haven't really thought about it, but I believe that …",
+        "explain": "Dùng cụm câu mồi và nêu ý kiến thay vì dừng lại."
+      }
+    ],
+    "examTip": "Luyện nói với **đồng hồ 20 giây** cho mỗi câu. Ghi âm, nghe lại để kiểm tra **mệnh đề that/wh- có đủ S + V** và trật tự câu hỏi gián tiếp (_I wonder what it does_). Một câu mở rộng chính xác tốt hơn ba câu ngắn mắc lỗi.",
+    "scoringPhrases": [
+      "I'd say that …",
+      "What I find most interesting is …",
+      "I'm not sure whether …, but I believe that …",
+      "The main reason is that …"
+    ],
+    "quiz": [
+      {
+        "id": "u11-tq-s1-1",
+        "type": "single_choice",
+        "skill": "speaking",
+        "difficulty": 2,
+        "prompt": "Which answer to “Do you think science is important?” is best for Part 1?",
+        "options": [
+          "Yes, I do, because it improves our health and daily life. For example, vaccines have saved millions of lives.",
+          "Yes.",
+          "Science is a subject.",
+          "I do not know about this at all."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Quá ngắn, không có lý do.",
+          "2": "Không trả lời câu hỏi.",
+          "3": "Không thử trả lời, mất điểm phát triển ý."
+        },
+        "explanation": "Câu A có **trả lời + lý do + ví dụ**, đúng công thức ARE.",
+        "theoryTags": [
+          "EN-SK-SPEAK-P1-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-s1-2",
+        "type": "true_false",
+        "skill": "speaking",
+        "difficulty": 2,
+        "statement": "Ở Part 1, nên trả lời mỗi câu bằng một đoạn thuộc lòng dài 2 phút.",
+        "answer": false,
+        "explanation": "Sai: mỗi câu khoảng **15–25 giây** (2–3 câu); đọc thuộc và quá dài dễ lạc đề, ngữ điệu thiếu tự nhiên.",
+        "theoryTags": [
+          "EN-SK-SPEAK-P1-U11"
+        ]
+      }
+    ]
+  }
+]

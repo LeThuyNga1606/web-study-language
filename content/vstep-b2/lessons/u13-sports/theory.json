@@ -1,0 +1,592 @@
+[
+  {
+    "id": "EN-GR-PHRASAL-U13",
+    "lessonId": "u13-sports",
+    "kind": "grammar",
+    "group": "Cụm động từ",
+    "title": "Cụm động từ: tách được, không tách được và ba thành phần",
+    "anchor": "cum-dong-tu-cau-truc",
+    "summary": "**Cụm động từ** = động từ + tiểu từ (up, out, off…). Có 4 kiểu: **nội động từ** (không tân ngữ), **tách được** (_turn it down_), **không tách được** (_look after them_) và **ba thành phần** (_look forward to, keep up with_). **Đại từ tân ngữ** của cụm tách được luôn đứng **giữa**.",
+    "source": "English Grammar Profile: Phrasal verbs – transitive, intransitive, separable (B1–B2)",
+    "intro": "Tiếng Việt không có cấu trúc tương tự, nên người học thường học thuộc “nghĩa” mà quên **vị trí của tân ngữ**. Trong tiếng Anh, thêm một tiểu từ vào sau động từ có thể đổi hẳn nghĩa (_give_ = cho, _give up_ = từ bỏ). Cụm động từ xuất hiện dày đặc trong bài Nghe và Speaking của VSTEP, và là bẫy thường gặp trong câu điền từ. Chủ đề thể thao – giải trí có rất nhiều cụm hữu ích (_take up, work out, call off, drop out of_).",
+    "forms": [
+      { "label": "Nội động từ", "pattern": "S + V + particle (không tân ngữ): The match kicked off. / Tickets sold out." },
+      { "label": "Ngoại động từ tách được", "pattern": "S + V + O (danh từ) + particle  hoặc  S + V + particle + O: She turned the offer down / turned down the offer." },
+      { "label": "Tách được + đại từ", "pattern": "S + V + pronoun + particle (bắt buộc): She turned it down. (không viết turned down it)" },
+      { "label": "Không tách được", "pattern": "S + V + particle + O (luôn): They look after the young players. / He got over his injury." },
+      { "label": "Ba thành phần", "pattern": "S + V + particle + preposition + O (không tách): I'm looking forward to the final. / keep up with, put up with, come up with, cut down on" }
+    ],
+    "usage": [
+      "**Nội động từ** không có tân ngữ: _The match kicked off_, _Fans turned up early_, _She works out every morning_.",
+      "**Tách được** (_turn down, put off, call off, take up, set up, pick up, give up, carry out_): nếu tân ngữ là **danh từ ngắn**, có thể đứng giữa hoặc sau tiểu từ; nếu tân ngữ là **đại từ** (_it, them, him_) thì **bắt buộc** đứng giữa.",
+      "Nếu tân ngữ là **cụm danh từ dài**, nên đặt sau tiểu từ: _She took up a challenging new sport_ (nghe tự nhiên hơn _took a challenging new sport up_).",
+      "**Không tách được** (_look after, get over, run into, come across, take after_): tân ngữ luôn đứng sau tiểu từ, kể cả đại từ: _look after them_, _get over it_.",
+      "**Ba thành phần** (_look forward to, put up with, keep up with, come up with, cut down on, drop out of_): không tách; sau cụm là tân ngữ. Với _look forward to_, _to_ là **giới từ**, nên theo sau là **danh từ hoặc V-ing**.",
+      "Cụm động từ khác **động từ + giới từ** thông thường (_look at, depend on_): ở cụm động từ, nghĩa thường là nghĩa bóng, không đoán được từ nghĩa từng từ (_give up_ ≠ cho lên)."
+    ],
+    "examples": [
+      { "text": "The match kicked off at seven o'clock.", "translation": "Trận đấu bắt đầu lúc bảy giờ.", "note": "Nội động từ: không có tân ngữ." },
+      { "text": "She turned the offer down, but I would have turned it down too.", "translation": "Cô ấy đã từ chối lời đề nghị, và tôi cũng sẽ từ chối nó.", "note": "Tách được: tân ngữ danh từ đứng giữa; đại từ it bắt buộc đứng giữa." },
+      { "text": "The organisers called off the tournament.", "translation": "Ban tổ chức đã hủy giải đấu.", "note": "Tân ngữ danh từ đứng sau tiểu từ; có thể viết called the tournament off." },
+      { "text": "He took up sailing at the age of forty.", "translation": "Ông ấy bắt đầu chơi thuyền buồm ở tuổi bốn mươi.", "note": "take up + danh từ/V-ing." },
+      { "text": "She is looking after her injured teammate.", "translation": "Cô ấy đang chăm sóc người đồng đội bị thương.", "note": "Không tách được: không viết looking her injured teammate after." },
+      { "text": "I'm really looking forward to watching the final.", "translation": "Tôi thật sự háo hức được xem trận chung kết.", "note": "to là giới từ nên theo sau là V-ing." }
+    ],
+    "contrasts": [
+      { "title": "Tách được vs không tách được", "text": "Thử thay tân ngữ bằng đại từ. **turn it down** (đúng) → tách được; **look after it** (đúng, không phải _look it after_) → không tách. Khi tra từ điển, ký hiệu _sth_ hoặc _sb_ nằm giữa (_turn sth down_) cho biết cụm tách được." },
+      { "title": "Cụm động từ vs động từ + giới từ", "text": "_She **looked up** the word in a dictionary_ (tra cứu = cụm động từ, nghĩa bóng, tách được: _looked it up_) khác _She **looked up** at the sky_ (nhìn lên: động từ + trạng từ chỉ hướng, nghĩa đen). Đừng suy luận nghĩa từ từng từ; hãy xét cả ngữ cảnh." }
+    ],
+    "commonErrors": [
+      { "wrong": "She picked up it from the floor.", "right": "She picked it up from the floor.", "explain": "Cụm tách được: **đại từ tân ngữ phải đứng giữa**." },
+      { "wrong": "I'm looking forward to meet you.", "right": "I'm looking forward to meeting you.", "explain": "_to_ ở đây là giới từ, sau đó là danh từ hoặc V-ing, không phải V nguyên mẫu." },
+      { "wrong": "They looked the injured players after.", "right": "They looked after the injured players.", "explain": "_look after_ không tách được: tân ngữ luôn đứng sau tiểu từ." },
+      { "wrong": "He gave up to play football.", "right": "He gave up playing football.", "explain": "Sau _give up_ dùng V-ing hoặc danh từ, không dùng to-V." },
+      { "wrong": "We must keep up the others.", "right": "We must keep up with the others.", "explain": "Cụm ba thành phần cần đủ cả tiểu từ **up** và giới từ **with**." }
+    ],
+    "examTip": "Trong câu **điền từ/chọn đáp án** (VSTEP Reading, Grammar), hãy nhìn **tân ngữ và giới từ theo sau** để loại phương án: có _of/with/to_ ngay sau chỗ trống thường là cụm ba thành phần; có đại từ ngay trước tiểu từ thường là cụm tách được. Trong **Speaking**, dùng 2–3 cụm động từ chính xác (_took up, look forward to, keep up with_) cho thấy vốn từ tự nhiên, nhưng đừng cố dùng cụm bạn chưa chắc vị trí tân ngữ.",
+    "scoringPhrases": [
+      "I took up … a few months ago, and I've been enjoying it ever since.",
+      "I'm really looking forward to + V-ing / noun.",
+      "It's hard to keep up with …",
+      "The event was called off because of …",
+      "I turned it down because …"
+    ],
+    "quiz": [
+      {
+        "id": "u13-tq-ph1-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "I found an old tennis racket in the attic, so I decided to ___.",
+        "options": ["try it out", "try out it", "try on it", "try it on out"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đại từ **it** không đứng sau tiểu từ của cụm tách được.",
+          "2": "_try on_ dùng cho quần áo (thử mặc), không dùng cho vợt.",
+          "3": "_on out_ thừa tiểu từ."
+        },
+        "explanation": "**try out** (thử dùng) là cụm tách được; tân ngữ là đại từ _it_ nên đứng giữa: _try it out_.",
+        "theoryTags": ["EN-GR-PHRASAL-U13"]
+      },
+      {
+        "id": "u13-tq-ph1-2",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu sau đúng ngữ pháp: “We are looking forward to see the match.”",
+        "answer": false,
+        "explanation": "Sai: _to_ trong _look forward to_ là giới từ → _We are looking forward to seeing the match._",
+        "theoryTags": ["EN-GR-PHRASAL-U13"]
+      },
+      {
+        "id": "u13-tq-ph1-3",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "He ran into his old coach at the supermarket yesterday.",
+          "He ran his old coach into at the supermarket yesterday.",
+          "He ran his old coach at the supermarket into yesterday.",
+          "He ran in his old coach at the supermarket yesterday."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_run into_ không tách được: tân ngữ đứng sau _into_.",
+          "2": "Thứ tự từ sai hoàn toàn.",
+          "3": "_run in_ có nghĩa khác (chạy vào / chạy thử máy), không phải “tình cờ gặp”."
+        },
+        "explanation": "**run into** = tình cờ gặp: cụm không tách, tân ngữ đứng sau _into_.",
+        "theoryTags": ["EN-GR-PHRASAL-U13"]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-PHRASAL-MEANING-U13",
+    "lessonId": "u13-sports",
+    "kind": "grammar",
+    "group": "Cụm động từ",
+    "title": "Nhiều nghĩa của cụm động từ và từ trang trọng tương đương",
+    "anchor": "cum-dong-tu-nghia",
+    "summary": "Nhiều cụm động từ có **nhiều nghĩa** (_work out_: tập luyện / giải quyết / diễn ra tốt; _take up_: bắt đầu theo / chiếm chỗ). Hãy đoán theo ngữ cảnh. Trong bài viết **trang trọng**, ưu tiên động từ đơn: _call off → cancel, put off → postpone, carry out → conduct_.",
+    "source": "English Vocabulary Profile: phrasal verbs (B1–B2)",
+    "intro": "Một lý do khiến cụm động từ khó là **một cụm, nhiều nghĩa**: bạn hiểu _work out_ là “tập thể dục” nhưng đề lại viết _The plan worked out well_ (kế hoạch diễn ra tốt đẹp). Ngoài ra, văn phong Task 2 trang trọng hơn lời nói, nên nhiều cụm động từ thông thường nên được thay bằng động từ đơn Latin hóa. Hiểu cả hai điểm này giúp bạn đọc đề chính xác và viết bài ghi điểm từ vựng.",
+    "forms": [
+      { "label": "work out", "pattern": "1) tập luyện (nội động từ): He works out daily. 2) tìm ra, giải quyết (tách được): work out a solution. 3) diễn ra tốt (nội động từ): Everything worked out." },
+      { "label": "take up", "pattern": "1) bắt đầu theo (môn, sở thích): take up golf. 2) chiếm (thời gian, chỗ): Training takes up most of my evenings." },
+      { "label": "turn out", "pattern": "1) hóa ra là: It turned out to be a good idea. 2) kết quả là: It all turned out well. 3) có mặt, đến dự: Thousands turned out to watch." },
+      { "label": "pay off / sell out", "pattern": "pay off: mang lại kết quả (nội động từ): Hard work pays off. sell out: bán hết vé: The concert sold out in minutes." },
+      { "label": "Bảng thay thế trang trọng", "pattern": "call off → cancel; put off → postpone; carry out → conduct; set up → establish; look into → investigate; put up with → tolerate; turn down → reject / decline; bring about → cause; go up → increase; take part in → participate in" }
+    ],
+    "usage": [
+      "**Đoán nghĩa theo ngữ cảnh**: nhìn tân ngữ và chủ ngữ. _work out_ có tân ngữ _a solution/the answer_ → “tìm ra”; không có tân ngữ và chủ ngữ là người → “tập luyện”; chủ ngữ là _the plan_ → “diễn ra tốt”.",
+      "**Nghĩa đen vs nghĩa bóng**: _take off_ có nghĩa đen là cất cánh (_The plane took off_), nghĩa bóng là phát triển nhanh (_The club's popularity took off_).",
+      "**Trong Task 2** (trang trọng): dùng _cancel, postpone, conduct, establish, investigate, tolerate, reject, cause, increase, participate in_ thay cho cụm động từ thông tục tương ứng.",
+      "**Trong Speaking và thư thân mật**: cụm động từ giúp lời nói tự nhiên, nhưng nên dùng những cụm bạn chắc chắn về nghĩa và vị trí tân ngữ.",
+      "Một số cụm động từ ở thể **bị động** vẫn tự nhiên: _The match was called off_, _The event has been put off_ — thường dùng khi không rõ ai thực hiện hành động."
+    ],
+    "examples": [
+      { "text": "He works out at the gym every morning.", "translation": "Anh ấy tập thể dục ở phòng gym mỗi sáng.", "note": "work out = tập luyện (nội động từ)." },
+      { "text": "The coach worked out a new strategy for the semi-final.", "translation": "Huấn luyện viên đã nghĩ ra một chiến thuật mới cho trận bán kết.", "note": "work out = tìm ra, xây dựng (ngoại động từ)." },
+      { "text": "Training takes up most of my evenings.", "translation": "Việc tập luyện chiếm phần lớn các buổi tối của tôi.", "note": "take up = chiếm (thời gian)." },
+      { "text": "Her hard work finally paid off when she won the gold medal.", "translation": "Sự chăm chỉ của cô ấy cuối cùng đã được đền đáp khi cô giành huy chương vàng.", "note": "pay off = mang lại kết quả." },
+      { "text": "Heavy rain forced the organisers to cancel the event. (= call off)", "translation": "Mưa lớn buộc ban tổ chức phải hủy sự kiện.", "note": "Dạng trang trọng của call off." },
+      { "text": "Local residents are unwilling to tolerate the noise from the stadium. (= put up with)", "translation": "Cư dân địa phương không muốn chịu đựng tiếng ồn từ sân vận động.", "note": "Dạng trang trọng của put up with." }
+    ],
+    "contrasts": [
+      { "title": "put off vs call off", "text": "**put off** = hoãn lại sang lúc khác (_The match was put off until Saturday_); **call off** = hủy hẳn hoặc dừng (_The match was called off_). Một số người dùng lẫn lộn; trong bài thi hãy phân biệt: hoãn = _postpone_, hủy = _cancel_." },
+      { "title": "give up vs give in", "text": "**give up** = từ bỏ, thôi không làm nữa (_give up smoking_); **give in** = chịu thua, nhượng bộ (_The goalkeeper never gave in to pressure_). _give up_ có tân ngữ, _give in_ thường dùng không tân ngữ hoặc với _to_." }
+    ],
+    "commonErrors": [
+      { "wrong": "The match was put off forever because of the war.", "right": "The match was called off because of the war.", "explain": "_put off_ chỉ hoãn tạm thời; hủy hẳn thì dùng _call off_ (hoặc _cancel_)." },
+      { "wrong": "Many people believe that the government should call off the new sports tax. (bài viết trang trọng)", "right": "Many people believe that the government should cancel the new sports tax.", "explain": "Trong Task 2 hãy dùng động từ đơn trang trọng; _call off_ phù hợp với lời nói hơn." },
+      { "wrong": "I will carry out my dream of becoming a professional player.", "right": "I will pursue my dream of becoming a professional player.", "explain": "_carry out_ đi với kế hoạch, thí nghiệm, nghiên cứu, hướng dẫn; “theo đuổi ước mơ” là _pursue_." },
+      { "wrong": "The team put up with a new coach.", "right": "The team came up with a new training plan. / The team put up with a difficult coach.", "explain": "_come up with_ = nghĩ ra; _put up with_ = chịu đựng. Hai cụm khác hẳn nghĩa dù cùng có _up_." }
+    ],
+    "examTip": "Trong bài **Reading**, câu hỏi “closest in meaning to” thường kiểm tra cụm động từ nghĩa bóng. Thay thử từng phương án vào câu, đọc lại cả câu. Trong **Task 2**, một vài từ trang trọng (_cancel, tolerate, conduct_) kết hợp với một vài cụm động từ chính xác trong ví dụ cá nhân sẽ cho thấy vốn từ đa dạng mà vẫn đúng văn phong.",
+    "scoringPhrases": [
+      "Hard work eventually pays off.",
+      "This has brought about a significant change in …",
+      "Researchers have carried out a number of studies on …",
+      "Local clubs have been set up to …",
+      "Some residents refuse to put up with …"
+    ],
+    "quiz": [
+      {
+        "id": "u13-tq-pm-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Everything ___ well in the end, and our team won the cup.",
+        "options": ["worked out", "worked up", "worked off", "worked in"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_work up_ = kích thích (sự hứng thú), thường đi với tân ngữ (work up an appetite).",
+          "2": "_work off_ = giảm bớt bằng vận động (work off stress/calories).",
+          "3": "_work in_ không hợp nghĩa."
+        },
+        "explanation": "**work out** (nghĩa “diễn ra tốt đẹp”) với chủ ngữ là sự việc: _Everything worked out well_.",
+        "theoryTags": ["EN-GR-PHRASAL-MEANING-U13"]
+      },
+      {
+        "id": "u13-tq-pm-2",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "In a formal essay, which sentence uses the most appropriate verb?",
+        "options": [
+          "The authorities decided to cancel the festival because of safety concerns.",
+          "The authorities decided to call off the festival because of safety concerns.",
+          "The authorities decided to knock off the festival because of safety concerns.",
+          "The authorities decided to turn the festival off because of safety concerns."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đúng ngữ pháp nhưng _call off_ thân mật hơn _cancel_ nên kém phù hợp trong bài trang trọng.",
+          "2": "_knock off_ có nghĩa khác (nghỉ làm, giảm giá, ăn trộm), không dùng cho sự kiện.",
+          "3": "_turn off_ = tắt (thiết bị), không dùng cho sự kiện."
+        },
+        "explanation": "Trong bài viết trang trọng, ưu tiên **cancel** hơn _call off_; hai phương án còn lại sai nghĩa.",
+        "theoryTags": ["EN-GR-PHRASAL-MEANING-U13"]
+      },
+      {
+        "id": "u13-tq-pm-3",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "“Take up” chỉ có một nghĩa là “bắt đầu theo một sở thích”.",
+        "answer": false,
+        "explanation": "Sai: _take up_ còn có nghĩa “chiếm (thời gian, chỗ)”: _Training takes up most of my evenings_. Nhiều cụm động từ có nhiều nghĩa — hãy đoán theo ngữ cảnh.",
+        "theoryTags": ["EN-GR-PHRASAL-MEANING-U13"]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-PHRASAL-PARTICLE-U13",
+    "lessonId": "u13-sports",
+    "kind": "grammar",
+    "group": "Cụm động từ",
+    "title": "Học cụm động từ theo tiểu từ: up, out, off, down, on…",
+    "anchor": "cum-dong-tu-tieu-tu",
+    "summary": "Tiểu từ thường gợi **ý nghĩa chung**: **up** (bắt đầu, hoàn tất, tăng), **out** (cạn, ra, giải quyết), **off** (rời, hủy, khởi đầu), **down** (giảm, từ chối, hỏng), **on** (tiếp tục), **back** (trở lại). Học theo nhóm tiểu từ và theo chủ đề giúp nhớ lâu hơn học từng cụm rời rạc.",
+    "source": "English Vocabulary Profile: phrasal verbs by particle (B1–B2)",
+    "intro": "Học thuộc hàng trăm cụm động từ là không thực tế. Cách hiệu quả hơn là nhận ra **hình ảnh của tiểu từ**: _up_ thường là “hướng lên, tăng, hoàn tất”, _out_ là “ra ngoài, hết”, _off_ là “rời khỏi, bắt đầu, ngắt”. Khi gặp cụm mới, bạn có thể đoán nghĩa gần đúng rồi xác nhận bằng ngữ cảnh. Bài này giúp hệ thống hóa các cụm ở chủ đề thể thao – giải trí.",
+    "forms": [
+      { "label": "up", "pattern": "bắt đầu / tăng / hoàn tất: take up (a sport), speed up, warm up, set up (a club), use up" },
+      { "label": "out", "pattern": "ra ngoài / cạn / giải quyết: work out, run out of, sell out, carry out, find out, drop out of" },
+      { "label": "off", "pattern": "rời đi / hủy / khởi đầu / ngắt: call off, kick off, set off, put off, take off" },
+      { "label": "down", "pattern": "giảm / từ chối / hỏng: cut down on, turn down, slow down, break down, let down" },
+      { "label": "on / back / in", "pattern": "on: carry on, keep on, hold on; back: fight back, cut back on, bounce back; in: join in, give in, sign in" }
+    ],
+    "usage": [
+      "**Đoán nghĩa**: gặp cụm lạ, hãy nghĩ tới tiểu từ (_cut down on sugar_ → giảm; _warm up_ → làm nóng, chuẩn bị) rồi kiểm tra bằng ngữ cảnh.",
+      "**Học theo nhóm chủ đề**: thể thao (_warm up, work out, kick off, drop out of, sign up for, cheer on_), giải trí (_sell out, turn up, join in, show off_).",
+      "**Cụm đồng nghĩa dùng thay thế**: _give up_ ≈ _quit_; _carry on_ ≈ _continue_; _find out_ ≈ _discover_; _run out of_ ≈ _use up_ (nhưng _use up_ là tách được, _run out of_ thì không).",
+      "Một số cụm chỉ dùng với nghĩa **không tách**: _drop out of, run out of, sign up for, get over_ — hãy ghi nhớ giới từ đi kèm.",
+      "Ghi vào **sổ từ vựng** cụm + ví dụ + ký hiệu (T = tách được / K = không tách / 3 = ba thành phần) để lúc ôn không phải đoán lại."
+    ],
+    "examples": [
+      { "text": "Players should warm up for at least ten minutes before a match.", "translation": "Cầu thủ nên khởi động ít nhất mười phút trước trận đấu.", "note": "up: làm nóng, chuẩn bị." },
+      { "text": "The tickets sold out within an hour.", "translation": "Vé đã bán hết trong vòng một giờ.", "note": "out: hết sạch." },
+      { "text": "The final kicks off at eight o'clock.", "translation": "Trận chung kết bắt đầu lúc tám giờ.", "note": "off: khởi đầu." },
+      { "text": "You should cut down on sugary drinks if you want to stay fit.", "translation": "Bạn nên giảm đồ uống có đường nếu muốn giữ dáng.", "note": "down: giảm." },
+      { "text": "Even after losing the first set, she carried on and won the match.", "translation": "Dù thua set đầu, cô ấy vẫn tiếp tục và thắng trận.", "note": "on: tiếp tục." },
+      { "text": "He bounced back from his injury and returned to the team.", "translation": "Anh ấy hồi phục sau chấn thương và trở lại đội.", "note": "back: trở lại." }
+    ],
+    "contrasts": [
+      { "title": "take off vs kick off vs set off", "text": "**take off**: máy bay cất cánh / phát triển nhanh; **kick off**: trận đấu (hoặc sự kiện) bắt đầu; **set off**: bắt đầu hành trình, khởi hành (_We set off at dawn for the stadium_)." },
+      { "title": "run out of vs use up", "text": "**run out of** + danh từ (không tách; chủ ngữ là người cạn): _We ran out of time_. **use up** (tách được): _We used up all the time_. Chủ ngữ của _run out_ (không giới từ) có thể là thứ cạn: _Time ran out_." }
+    ],
+    "commonErrors": [
+      { "wrong": "We run out time every match.", "right": "We run out of time every match.", "explain": "Cần giới từ **of** trong _run out of_." },
+      { "wrong": "She signed up a swimming class.", "right": "She signed up for a swimming class.", "explain": "_sign up for_ cần giới từ **for** trước lớp học/giải đấu." },
+      { "wrong": "The players warmed before the match.", "right": "The players warmed up before the match.", "explain": "Thiếu tiểu từ **up**; _warm_ một mình có nghĩa khác (ấm lên)." },
+      { "wrong": "Don't let me down it.", "right": "Don't let me down.", "explain": "_let down_ tách được nhưng tân ngữ là người (me); không thêm đại từ thứ hai." }
+    ],
+    "examTip": "Khi gặp cụm động từ lạ trong **Reading**, đừng bỏ qua: tách tiểu từ, nghĩ hình ảnh của nó, rồi nhìn câu trước/sau để kiểm chứng. Trong **Listening**, cụm động từ thường xuất hiện ở dạng viết tắt tự nhiên (_I'm gonna sign up for…_ ), nên cần nghe nhận ra cả tiểu từ. Trong **Writing/Speaking**, chỉ dùng cụm bạn nhớ chắc cả giới từ đi kèm.",
+    "scoringPhrases": [
+      "Hard work always pays off.",
+      "He bounced back from his injury.",
+      "She never gives up, no matter how difficult it is.",
+      "We need to cut down on our screen time.",
+      "I signed up for a course to build up my stamina."
+    ],
+    "quiz": [
+      {
+        "id": "u13-tq-pt-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Before the match, the players ___ for ten minutes to avoid injuries.",
+        "options": ["warmed up", "warmed off", "warmed in", "warmed down it"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_warm off_ không tồn tại.",
+          "2": "_warm in_ không tồn tại.",
+          "3": "_warm down_ có nghĩa “thả lỏng sau tập”, hơn nữa _it_ thừa."
+        },
+        "explanation": "**warm up** = khởi động (nội động từ) trước khi chơi thể thao.",
+        "theoryTags": ["EN-GR-PHRASAL-PARTICLE-U13"]
+      },
+      {
+        "id": "u13-tq-pt-2",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "We ran ___ of time before we could finish the second half of the training session.",
+        "accepted": ["out"],
+        "explanation": "**run out of** + danh từ = cạn kiệt, hết: _ran out of time_.",
+        "theoryTags": ["EN-GR-PHRASAL-PARTICLE-U13"]
+      }
+    ]
+  },
+  {
+    "id": "EN-VO-U13",
+    "lessonId": "u13-sports",
+    "kind": "vocabulary",
+    "title": "Từ vựng & collocation chủ đề Thể thao & giải trí",
+    "anchor": "tu-vung-the-thao-giai-tri",
+    "summary": "Khoảng 30 từ/cụm B1–B2 về thi đấu, người tham gia, truyền thông giải trí và các cụm động từ hay gặp. Học theo **collocation** (win a championship, break a record, suffer an injury, build up stamina) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
+    "intro": "Chủ đề **thể thao và giải trí** xuất hiện nhiều trong Listening (thông báo giải đấu, câu lạc bộ), Reading (bài báo về chương trình giải trí) và Speaking Part 1–2 (sở thích, thời gian rảnh). Nhiều từ đi theo cụm cố định, vì thế hãy học cả cụm: **break a record**, **score a goal**, **take part in a tournament**. Danh sách đầy đủ có phiên âm và ví dụ nằm ở mục **Từ vựng**.",
+    "usage": [
+      "**Thi đấu**: _enter / take part in a tournament, win a championship, defeat an opponent, compete against / in, break a record, score a goal_.",
+      "**Người tham gia**: _athlete, opponent, spectator, referee, sponsor_; _amateur_ (nghiệp dư) ≠ _professional_ (chuyên nghiệp).",
+      "**Thể chất**: _improve / build up your fitness, have plenty of stamina, suffer / recover from an injury_.",
+      "**Truyền thông giải trí**: _a live broadcast, a streaming service, a summer blockbuster, attract a large audience_.",
+      "**Sở thích**: _take up a hobby, in your leisure time, team spirit_.",
+      "**Từ loại**: _compete (v) – competition (n) – competitive (adj); injure (v) – injury (n) – injured (adj); sponsor (n, v) – sponsorship (n); athlete – athletic – athletics_.",
+      "**Cụm động từ thể thao**: _take up, work out, give up, call off, sign up for, look forward to, keep up with, drop out of_."
+    ],
+    "examples": [
+      { "text": "The team trained for months to win the national championship.", "translation": "Đội đã tập luyện nhiều tháng để giành chức vô địch quốc gia." },
+      { "text": "Team sports help children develop team spirit.", "translation": "Các môn thể thao đồng đội giúp trẻ phát triển tinh thần đồng đội." },
+      { "text": "A serious injury forced the striker to retire early.", "translation": "Một chấn thương nghiêm trọng buộc tiền đạo phải giải nghệ sớm." },
+      { "text": "Streaming services have attracted a huge audience of young viewers.", "translation": "Các dịch vụ xem trực tuyến đã thu hút lượng khán giả trẻ rất lớn." }
+    ],
+    "contrasts": [
+      { "title": "spectator vs audience", "text": "**spectator** thường chỉ người xem **thể thao** tại chỗ (_a crowd of spectators_); **audience** chỉ khán giả xem **phim, kịch, buổi hòa nhạc, chương trình truyền hình**. _viewer_ là người xem truyền hình." },
+      { "title": "tournament vs championship vs competition", "text": "**tournament**: giải đấu gồm nhiều trận loại trực tiếp hoặc vòng tròn; **championship**: giải xác định nhà vô địch; **competition**: cuộc thi nói chung (có thể phi thể thao)." }
+    ],
+    "commonErrors": [
+      { "wrong": "The team made a goal in the last minute.", "right": "The team scored a goal in the last minute.", "explain": "Collocation: _score a goal_, không dùng _make a goal_." },
+      { "wrong": "She did a new world record.", "right": "She set / broke a new world record.", "explain": "Dùng _set_ (lập) hoặc _break_ (phá) với _record_." },
+      { "wrong": "Thousands of audiences watched the match.", "right": "Thousands of spectators watched the match.", "explain": "_audience_ là danh từ tập hợp (a large audience); người xem thể thao là _spectators_." },
+      { "wrong": "He is a professional amateur player.", "right": "He is an amateur player. / He is a professional player.", "explain": "Hai từ đối lập nghĩa, không đi cùng nhau." }
+    ],
+    "examTip": "Khi paraphrase đề Task 2, thay từ chung bằng từ cụ thể trong chủ đề: _sports stars_ → _professional athletes_, _watch_ → _follow_, _hobby_ → _leisure activity_. Từ hiếm nhưng dùng đúng ghi điểm hơn nhiều từ khó dùng sai.",
+    "scoringPhrases": [
+      "A growing number of people are taking up …",
+      "Taking part in team sports helps young people build team spirit.",
+      "Professional athletes devote years to training.",
+      "Streaming services have changed the way we enjoy entertainment.",
+      "Regular exercise improves both physical fitness and mental health."
+    ],
+    "quiz": [
+      {
+        "id": "u13-tq-vo-1",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "A large ___ gathered in the theatre to watch the new play.",
+        "options": ["audience", "referee", "opponent", "athlete"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_referee_ = trọng tài thể thao.",
+          "2": "_opponent_ = đối thủ thi đấu.",
+          "3": "_athlete_ = vận động viên."
+        },
+        "explanation": "Người xem kịch, phim, buổi biểu diễn gọi là **audience** (danh từ tập hợp: _a large audience_).",
+        "theoryTags": ["EN-VO-U13"]
+      },
+      {
+        "id": "u13-tq-vo-2",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 3,
+        "prompt": "Which word is a verb meaning “to give money to support a team or an event”?",
+        "options": ["sponsor", "amateur", "stadium", "stamina"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_amateur_ = nghiệp dư (tính từ/danh từ).",
+          "2": "_stadium_ = sân vận động (danh từ).",
+          "3": "_stamina_ = sức bền (danh từ)."
+        },
+        "explanation": "**sponsor** vừa là danh từ (nhà tài trợ) vừa là động từ (tài trợ): _A bank will sponsor the tournament_.",
+        "theoryTags": ["EN-VO-U13"]
+      }
+    ]
+  },
+  {
+    "id": "EN-SK-READ-INFER-U13",
+    "lessonId": "u13-sports",
+    "kind": "skill",
+    "group": "Đọc",
+    "title": "Đọc: giọng điệu, quan điểm tác giả và đoán nghĩa theo ngữ cảnh",
+    "anchor": "doc-giong-dieu-ngu-canh",
+    "summary": "Câu hỏi **giọng điệu/quan điểm** (writer's attitude, tone) cần đọc các từ mang cảm xúc (_remarkable, unfortunately, disappointing_). Câu **đoán nghĩa theo ngữ cảnh** (closest in meaning to) cần đọc cả câu, đoán nghĩa rồi thay thử từng phương án, kể cả với cụm động từ nghĩa bóng.",
+    "intro": "Sau khi luyện ý chính, suy luận và tham chiếu, bài này bổ sung hai loại câu thường xuyên trong Reading B2: **giọng điệu của tác giả** và **nghĩa của từ/cụm theo ngữ cảnh**. Cả hai đều không thể trả lời bằng cách tìm từ khóa — bạn phải hiểu **cảm xúc** và **mạch ý** của đoạn văn.",
+    "usage": [
+      "**Giọng điệu thường gặp**: _admiring_ (ngưỡng mộ), _critical_ (phê phán), _neutral/objective_ (khách quan), _optimistic_, _sceptical_ (hoài nghi), _humorous_ (hài hước), _concerned_ (lo ngại).",
+      "**Tín hiệu** của thái độ: tính từ/trạng từ mạnh (_remarkable, disappointing, unfortunately, surprisingly_), động từ nêu ý kiến (_claim, argue, admit_), dấu chấm than, câu hỏi tu từ.",
+      "**Khách quan vs cá nhân**: bài báo trình bày số liệu, trích lời nhiều nhân vật thường có giọng _neutral_; bài có _I believe_, tính từ đánh giá thường _subjective_.",
+      "**Đoán nghĩa theo ngữ cảnh**: (1) đọc cả câu và câu liền kề; (2) tự đoán nghĩa (ví dụ _numbers took off_ → tăng nhanh); (3) thay thử từng phương án vào câu gốc; (4) loại phương án nghĩa đen khi ngữ cảnh cho thấy nghĩa bóng.",
+      "**Cụm động từ nghĩa bóng**: tách tiểu từ, nghĩ hình ảnh (_took off_ = cất cánh → phát triển nhanh), rồi kiểm chứng bằng thông tin đã có trong bài.",
+      "**Bẫy thường gặp**: đáp án có từ cực đoan (_always, never, completely_) hiếm khi đúng cho câu về thái độ; đáp án nói đúng một chi tiết nhưng không phải điều hỏi."
+    ],
+    "examples": [
+      { "text": "“Sadly, the stadium, once the pride of the city, now lies empty most of the year.” → tone: regretful (tiếc nuối).", "translation": "“Đáng buồn thay, sân vận động từng là niềm tự hào của thành phố nay bỏ trống phần lớn thời gian.” → giọng tiếc nuối.", "note": "Tín hiệu: _Sadly_, _once the pride_." },
+      { "text": "“The film's remarkable box-office success surprised even its director.” → tone: admiring / positive.", "translation": "“Thành công phòng vé đáng kinh ngạc của bộ phim khiến cả đạo diễn cũng bất ngờ.” → giọng tích cực.", "note": "Tín hiệu: _remarkable_." },
+      { "text": "“Numbers took off after a local paper wrote about the club.” → took off = increased rapidly.", "translation": "“Số lượng thành viên tăng nhanh sau khi một tờ báo địa phương viết về câu lạc bộ.”", "note": "Đoán nghĩa theo ngữ cảnh." }
+    ],
+    "contrasts": [
+      { "title": "Ý chính vs giọng điệu", "text": "**Ý chính** là bài **nói về cái gì**; **giọng điệu** là tác giả **cảm thấy thế nào** về điều đó. Một bài báo về lương cầu thủ (ý chính) có thể mang giọng _critical_ (giọng điệu)." },
+      { "title": "Nghĩa đen vs nghĩa bóng", "text": "_The plane took off_ (nghĩa đen) khác _The business took off_ (nghĩa bóng: phát triển nhanh). Nếu tân ngữ/ chủ ngữ là vật cụ thể (máy bay) → nghĩa đen; nếu là khái niệm trừu tượng (số lượng, doanh nghiệp) → nghĩa bóng." }
+    ],
+    "commonErrors": [
+      { "wrong": "Chọn đáp án có từ giống bài đọc nhất (nhìn thấy “training” trong bài và trong đáp án).", "right": "Chọn đáp án đúng ý dù dùng từ khác (paraphrase).", "explain": "Đáp án lặp lại từ trong bài nhưng sai ý là bẫy phổ biến." },
+      { "wrong": "Dịch cụm động từ theo từng từ (took + off = lấy ra).", "right": "Đoán nghĩa của cả cụm theo ngữ cảnh.", "explain": "Cụm động từ nghĩa bóng không bằng tổng nghĩa từng từ." },
+      { "wrong": "Chọn “critical” chỉ vì bài nêu một khó khăn của câu lạc bộ.", "right": "Xét toàn bài: nếu khó khăn được kể kèm cách giải quyết thành công, giọng thường tích cực.", "explain": "Giọng điệu đánh giá toàn bài, không phải một chi tiết." }
+    ],
+    "examTip": "Với câu **“What is the writer's attitude?”**, gạch chân 2–3 từ biểu cảm trong bài rồi chọn từ miêu tả giọng điệu phù hợp. Với câu **“closest in meaning”**, luôn thay thử vào câu gốc — đáp án đúng giữ nguyên nghĩa của câu. Dành tối đa 1,5 phút cho mỗi câu; nếu chưa chắc, loại hai đáp án sai rõ rệt rồi chọn.",
+    "scoringPhrases": [
+      "The writer clearly admires …",
+      "The tone of the passage is mainly positive / critical.",
+      "In this context, … is closest in meaning to …",
+      "It can be inferred from the passage that …"
+    ],
+    "quiz": [
+      {
+        "id": "u13-tq-rd-1",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 3,
+        "prompt": "“Despite the heavy defeat, the young team refused to give up, and their courage impressed everyone.” What is the writer's tone?",
+        "options": ["admiring", "bored", "angry", "humorous"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không có tín hiệu chán nản; câu dùng từ tích cực.",
+          "2": "Không có từ thể hiện giận dữ hay phê phán.",
+          "3": "Không có chi tiết hài hước."
+        },
+        "explanation": "Từ _refused to give up_, _courage_, _impressed everyone_ thể hiện sự ngưỡng mộ → **admiring**.",
+        "theoryTags": ["EN-SK-READ-INFER-U13"]
+      },
+      {
+        "id": "u13-tq-rd-2",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 3,
+        "prompt": "“After the new coach arrived, the team's results really picked up.” In this sentence, “picked up” is closest in meaning to",
+        "options": ["improved", "lifted", "collected", "stopped"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_lifted_ là nghĩa đen của pick up (nhấc lên) và không hợp với “results”.",
+          "2": "_collected_ = đi lấy (người/đồ vật), không hợp với “results”.",
+          "3": "_stopped_ trái nghĩa với ngữ cảnh tích cực (_after the new coach arrived_)."
+        },
+        "explanation": "**pick up** (nghĩa bóng, nội động từ, chủ ngữ là kết quả/tình hình) = **improve** (khởi sắc).",
+        "theoryTags": ["EN-SK-READ-INFER-U13", "EN-GR-PHRASAL-MEANING-U13"]
+      }
+    ]
+  },
+  {
+    "id": "EN-WR-T2-GENERAL-U13",
+    "lessonId": "u13-sports",
+    "kind": "skill",
+    "group": "Viết",
+    "title": "Viết Task 2: Luận tổng hợp — nhận diện dạng đề và khung bài",
+    "anchor": "luan-tong-hop-khung-bai",
+    "summary": "Task 2 có 5 dạng chính: **ý kiến** (agree/disagree), **thảo luận hai quan điểm** (discuss both views), **ưu – nhược điểm**, **nguyên nhân – giải pháp**, **câu hỏi hai phần**. Dàn chung: Mở bài → Thân bài 1 → Thân bài 2 → Kết bài, ≥ 250 từ, **trả lời đủ mọi phần của đề**.",
+    "intro": "Sau khi luyện từng dạng riêng lẻ (luận về giáo dục, công nghệ, môi trường…), bạn cần nhận diện nhanh **dạng đề** từ từ khóa và chọn khung bài tương ứng. Đây là kỹ năng “luận tổng hợp”: một khung cấu trúc, nhiều nội dung. Việc **đọc kỹ đề** và **trả lời đủ mọi câu hỏi** ảnh hưởng trực tiếp tới tiêu chí Hoàn thành nhiệm vụ.",
+    "forms": [
+      { "label": "Dạng 1 — Ý kiến", "pattern": "Từ khóa: To what extent do you agree or disagree? → Thân bài 1: lý do 1 (+ ví dụ); Thân bài 2: lý do 2 (+ ví dụ); lập trường nhất quán." },
+      { "label": "Dạng 2 — Thảo luận hai quan điểm", "pattern": "Từ khóa: Discuss both views (and give your opinion). → Thân bài 1: quan điểm A; Thân bài 2: quan điểm B + ý kiến riêng." },
+      { "label": "Dạng 3 — Ưu – nhược điểm", "pattern": "Từ khóa: Do the advantages outweigh the disadvantages? → Thân bài 1: ưu điểm; Thân bài 2: nhược điểm; kết luận bên nào nặng hơn." },
+      { "label": "Dạng 4 — Nguyên nhân – giải pháp", "pattern": "Từ khóa: What are the causes? What can be done? → Thân bài 1: nguyên nhân; Thân bài 2: giải pháp." },
+      { "label": "Dạng 5 — Câu hỏi hai phần", "pattern": "Hai câu hỏi riêng (Why is this happening? Is this positive or negative?) → mỗi câu một đoạn thân bài." }
+    ],
+    "usage": [
+      "**Bước 1 (2 phút)**: gạch chân từ khóa đề; xác định dạng đề và **số việc cần làm** (đếm các câu hỏi/yêu cầu).",
+      "**Bước 2 (3 phút)**: lập dàn: câu luận đề, 2 ý chính mỗi thân bài, ví dụ cho mỗi ý. Quyết định **lập trường** (với dạng 1, 2, 3) và giữ nhất quán.",
+      "**Bước 3 (30 phút)**: viết. Mở bài ~40 từ (paraphrase + luận đề); thân bài ~100–120 từ mỗi đoạn; kết bài ~50 từ. Tổng ≥ 250 từ.",
+      "**Bước 4 (5 phút)**: kiểm tra: đủ yêu cầu? đủ số từ? lỗi mạo từ, thì, chia động từ, dấu câu, viết tắt?",
+      "**Mỗi đoạn thân bài** có cấu trúc: câu chủ đề → giải thích → ví dụ → câu chốt (liên hệ lại đề).",
+      "**Kết bài**: tóm tắt ý chính + khẳng định lại quan điểm bằng cách diễn đạt khác; **không thêm ý mới**."
+    ],
+    "examples": [
+      { "text": "Some people think sport should be compulsory in schools. To what extent do you agree or disagree? → Dạng 1; thesis: “I strongly agree, as compulsory sport improves health and teaches teamwork.”", "translation": "Dạng ý kiến; luận đề nêu rõ lập trường và hai lý do.", "note": "Giữ lập trường “agree” đến hết bài." },
+      { "text": "Some people prefer to watch sport on television; others prefer to attend matches. Discuss both views and give your opinion. → Dạng 2.", "translation": "Dạng thảo luận hai quan điểm: cần cả hai phía và ý kiến riêng.", "note": "Thân bài 1: xem ở nhà; thân bài 2: xem tại sân + ý kiến." },
+      { "text": "Streaming services are replacing cinemas. Do the advantages outweigh the disadvantages? → Dạng 3.", "translation": "Dạng ưu – nhược điểm: phải kết luận bên nào nặng hơn.", "note": "Đừng chỉ liệt kê, hãy so sánh." }
+    ],
+    "contrasts": [
+      { "title": "Discuss both views vs To what extent do you agree", "text": "**Discuss both views** bắt buộc trình bày **cả hai phía** (ý kiến riêng là phần bổ sung). **To what extent do you agree** chỉ cần một lập trường mạnh với lý do, có thể thừa nhận ngắn gọn phía đối lập." },
+      { "title": "Advantages/disadvantages vs causes/solutions", "text": "Ưu – nhược điểm đánh giá một hiện tượng (+/−); nguyên nhân – giải pháp phân tích vì sao có vấn đề và làm gì. Đừng trộn khung của hai dạng này." }
+    ],
+    "commonErrors": [
+      { "wrong": "Chỉ viết một phía trong đề “Discuss both views”.", "right": "Mỗi quan điểm có ít nhất 1 đoạn hoặc 3–4 câu rõ ràng, cộng ý kiến riêng.", "explain": "Thiếu một phía là mất điểm Hoàn thành nhiệm vụ." },
+      { "wrong": "Mở bài chép nguyên văn đề rồi thêm “In my opinion, I agree”.", "right": "Paraphrase đề bằng từ khác rồi nêu luận đề rõ ràng.", "explain": "Chép đề không được tính vào từ vựng và không có ý mới." },
+      { "wrong": "Đổi lập trường giữa bài: mở bài nói agree, kết bài nói disagree.", "right": "Giữ lập trường nhất quán, có thể thừa nhận một phần phía kia (although…).", "explain": "Thiếu nhất quán làm bài lạc hướng, mất điểm Mạch lạc." },
+      { "wrong": "Dùng Nowadays, … ở đầu mọi bài và dùng đi dùng lại “a lot of”.", "right": "Đa dạng: In recent years, … / A growing number of …; many / numerous / a great deal of.", "explain": "Từ lặp lại làm giảm điểm Vốn từ vựng." }
+    ],
+    "examTip": "**Đếm số việc đề yêu cầu** trước khi viết. Đề “Discuss both views and give your opinion” = 3 việc; đề “What are the causes? What can be done?” = 2 việc. Dùng chính cụm từ của đề trong câu chủ đề (_The first view is that…_; _The second view is that…_) để giám khảo thấy rõ bạn đã trả lời đủ. Luôn dành 3–5 phút kiểm tra cuối bài.",
+    "scoringPhrases": [
+      "This essay will discuss both views before explaining why I …",
+      "Supporters of … argue that …",
+      "To a large extent, I agree that …",
+      "The advantages clearly outweigh the disadvantages.",
+      "In conclusion, although …, I believe that …"
+    ],
+    "quiz": [
+      {
+        "id": "u13-tq-wg-1",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "The essay question says: “Discuss both views and give your own opinion.” How many things must you do?",
+        "options": ["Three: view 1, view 2, your opinion", "One: your opinion only", "Two: advantages and disadvantages", "Two: causes and solutions"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Thiếu hai quan điểm của đề; chỉ có ý kiến riêng là chưa đủ.",
+          "2": "Đây là dạng đề ưu – nhược điểm, không phải thảo luận hai quan điểm.",
+          "3": "Đây là dạng nguyên nhân – giải pháp, không phải thảo luận hai quan điểm."
+        },
+        "explanation": "Đề này yêu cầu **ba việc**: quan điểm 1, quan điểm 2 và **ý kiến của bạn**.",
+        "theoryTags": ["EN-WR-T2-GENERAL-U13"]
+      },
+      {
+        "id": "u13-tq-wg-2",
+        "type": "true_false",
+        "skill": "writing",
+        "difficulty": 2,
+        "statement": "Kết bài là nơi tốt để thêm một lý do mới mà bạn chưa nêu ở thân bài.",
+        "answer": false,
+        "explanation": "Sai: kết bài chỉ **tóm tắt** và khẳng định lại quan điểm; ý mới thuộc về thân bài.",
+        "theoryTags": ["EN-WR-T2-GENERAL-U13"]
+      }
+    ]
+  },
+  {
+    "id": "EN-WR-T2-OPINION-U13",
+    "lessonId": "u13-sports",
+    "kind": "skill",
+    "group": "Viết",
+    "title": "Viết Task 2: Ngôn ngữ nêu quan điểm, cân bằng và nhượng bộ",
+    "anchor": "luan-ngon-ngu-quan-diem",
+    "summary": "Bài luận ghi điểm cần **lập trường rõ** (_I strongly believe that…_), **cân bằng** hai phía (_On the one hand… On the other hand…_) và **nhượng bộ** trước khi phản biện (_Although…, … / While it is true that…, …_). Dùng từ nối đa dạng nhưng đúng nghĩa.",
+    "intro": "Luận thảo luận và luận ý kiến đòi hỏi bạn **đối chiếu** các quan điểm và **thể hiện lập trường**. Ngôn ngữ ở đây quan trọng không kém ý tưởng: cùng một lập luận, bài dùng từ nối chính xác (_however, whereas, nevertheless_) mạch lạc hơn hẳn bài chỉ nối bằng _and_ và _but_. Bài này tổng hợp các mẫu câu cần dùng.",
+    "forms": [
+      { "label": "Nêu lập trường", "pattern": "I (firmly) believe that … / In my opinion, … / From my perspective, … / I side with …" },
+      { "label": "Nêu quan điểm của người khác", "pattern": "Supporters of … argue that … / Some people claim that … / It is often said that …" },
+      { "label": "Đối lập, so sánh", "pattern": "However, … / On the other hand, … / Whereas … , … / While …, … / In contrast, …" },
+      { "label": "Nhượng bộ rồi phản biện", "pattern": "Although / Even though + S + V, S + V. / While it is true that …, … / Admittedly, …; nevertheless, …" },
+      { "label": "Thêm ý, kết luận", "pattern": "Moreover, / In addition, / Furthermore, … / In conclusion, / To sum up, / All things considered, …" }
+    ],
+    "usage": [
+      "**Lập trường rõ ngay mở bài** và nhắc lại khi kết luận: người chấm cần thấy quan điểm xuyên suốt.",
+      "**Cân bằng**: khi trình bày quan điểm đối lập, dùng ngôn ngữ khách quan (_Supporters argue_), tránh gọi quan điểm kia là “stupid, silly”.",
+      "**Nhượng bộ**: _Although/While_ + mệnh đề thừa nhận → dấu phẩy → mệnh đề chính thể hiện quan điểm của bạn. Không dùng _but_ sau _although_ trong cùng câu.",
+      "**Từ nối đối lập**: _however, nevertheless, on the other hand_ đứng đầu câu mới, sau dấu chấm và có dấu phẩy; _whereas, while, although_ nối hai mệnh đề trong cùng câu.",
+      "**Tránh lạm dụng ngôi thứ nhất**: không mở mọi đoạn bằng _I think_; thay bằng chủ ngữ khách quan (_It can be argued that…_, _There is a strong case for…_).",
+      "**Hedging (giảm mức tuyệt đối)**: _tend to, may, can, in many cases, to a large extent_ thay cho _always, all, never_."
+    ],
+    "examples": [
+      { "text": "While some people believe that high salaries are fair, others consider them excessive.", "translation": "Trong khi một số người tin rằng mức lương cao là công bằng, những người khác cho là quá mức.", "note": "While nối hai quan điểm trong một câu." },
+      { "text": "Although athletes work extremely hard, this does not justify salaries many times higher than those of nurses.", "translation": "Mặc dù vận động viên làm việc cực kỳ chăm chỉ, điều đó không biện minh cho mức lương cao gấp nhiều lần y tá.", "note": "Nhượng bộ rồi phản biện." },
+      { "text": "On the one hand, team sports teach cooperation; on the other hand, they can create unhealthy rivalry.", "translation": "Một mặt, các môn đồng đội dạy sự hợp tác; mặt khác, chúng có thể tạo sự cạnh tranh không lành mạnh.", "note": "Cân bằng hai phía bằng dấu chấm phẩy." },
+      { "text": "All things considered, I believe that the benefits of regular exercise outweigh the risks.", "translation": "Xét mọi mặt, tôi tin lợi ích của việc tập luyện đều đặn lớn hơn rủi ro.", "note": "Câu mở đầu kết bài, nêu lập trường." }
+    ],
+    "contrasts": [
+      { "title": "although vs however", "text": "**Although** (liên từ) nối hai mệnh đề: _Although it is expensive, many fans buy tickets._ **However** (trạng từ nối) đứng đầu câu mới: _Tickets are expensive. However, many fans buy them._ Không viết _Although it is expensive, but many fans…_." },
+      { "title": "whereas vs while", "text": "Cả hai nối hai vế đối lập: _Team sports develop cooperation, whereas individual sports develop independence._ **While** còn có thể chỉ thời gian (_while he was training_); **whereas** chỉ dùng để đối lập, rõ nghĩa hơn trong văn viết." }
+    ],
+    "commonErrors": [
+      { "wrong": "Although the tickets are expensive, but many fans still buy them.", "right": "Although the tickets are expensive, many fans still buy them.", "explain": "Không dùng **but** cùng **although** trong một câu." },
+      { "wrong": "There are two sides. In my opinion, I think that high salaries are bad.", "right": "There are two sides, but I believe that high salaries are unjustified.", "explain": "Không dùng **In my opinion** và **I think** cùng lúc." },
+      { "wrong": "On the other hand, is not good for children.", "right": "On the other hand, it is not good for children.", "explain": "Thiếu chủ ngữ sau từ nối." },
+      { "wrong": "All athletes are always overpaid.", "right": "Many top athletes appear to be overpaid.", "explain": "Tránh khẳng định tuyệt đối; dùng hedging (many, appear to)." }
+    ],
+    "examTip": "Học thuộc một **bộ khung** gồm: 1 câu mở đầu quan điểm, 1 câu nhượng bộ, 1 câu đối lập và 1 câu kết luận (xem mục Mẫu câu ghi điểm), nhưng điền nội dung theo từng đề. Đừng thuộc cả đoạn văn: giám khảo dễ nhận ra bài học thuộc lòng và không liên quan trực tiếp tới đề. Dùng mỗi từ nối **một lần** là đủ; lặp lại nhiều lần giảm điểm Mạch lạc.",
+    "scoringPhrases": [
+      "Supporters of … argue that …",
+      "While it is true that …, I believe that …",
+      "On the one hand, …; on the other hand, …",
+      "Admittedly, …; nevertheless, …",
+      "All things considered, …",
+      "There is a strong case for / against …"
+    ],
+    "quiz": [
+      {
+        "id": "u13-tq-wo-1",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 3,
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Although some people enjoy watching sport at home, I prefer attending matches in person.",
+          "Although some people enjoy watching sport at home, but I prefer attending matches in person.",
+          "Although some people enjoy watching sport at home. I prefer attending matches in person.",
+          "However some people enjoy watching sport at home, I prefer attending matches in person."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không dùng **but** cùng **although** trong một câu.",
+          "2": "Dấu chấm biến mệnh đề although thành câu chưa hoàn chỉnh.",
+          "3": "**However** là trạng từ nối, không dùng để nối mệnh đề phụ như vậy."
+        },
+        "explanation": "**Although + mệnh đề, mệnh đề chính** (có dấu phẩy, không có but).",
+        "theoryTags": ["EN-WR-T2-OPINION-U13"]
+      },
+      {
+        "id": "u13-tq-wo-2",
+        "type": "word_bank_fill",
+        "skill": "writing",
+        "difficulty": 3,
+        "bank": ["whereas", "moreover", "therefore", "in conclusion"],
+        "prompt": "Team sports develop cooperation, ___ individual sports develop independence.",
+        "answer": 0,
+        "explanation": "**whereas** nối hai vế đối lập trong cùng một câu. _moreover_ (thêm ý) và _therefore_ (kết quả) không đối lập; _in conclusion_ chỉ dùng mở kết luận. Chú ý: từ nối đứng giữa câu viết thường.",
+        "theoryTags": ["EN-WR-T2-OPINION-U13"]
+      }
+    ]
+  }
+]

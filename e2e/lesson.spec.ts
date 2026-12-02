@@ -2,12 +2,26 @@ import { expect, test } from "@playwright/test";
 import { answerCorrectly, loadExercises, markLessonsDone } from "./helpers";
 
 const LESSONS = [
-  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u01-relationships", previous: [] as string[] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u01-relationships", previous: [] },
   { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u02-education", previous: ["u01-relationships"] },
-  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u03-work", previous: ["u01-relationships", "u02-education"] },
-  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u04-technology", previous: ["u01-relationships", "u02-education", "u03-work"] },
-  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u05-environment", previous: ["u01-relationships", "u02-education", "u03-work", "u04-technology"] },
-  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u06-health", previous: ["u01-relationships", "u02-education", "u03-work", "u04-technology", "u05-environment"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "s3-writing", previous: ["u01-relationships", "u02-education"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u03-work", previous: ["u01-relationships", "u02-education", "s3-writing"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u04-technology", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u05-environment", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u06-health", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u07-travel", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment", "u06-health"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u08-media", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment", "u06-health", "u07-travel"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u09-city", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment", "u06-health", "u07-travel", "u08-media"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u10-economy", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment", "u06-health", "u07-travel", "u08-media", "u09-city"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u11-science", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment", "u06-health", "u07-travel", "u08-media", "u09-city", "u10-economy"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u12-society", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment", "u06-health", "u07-travel", "u08-media", "u09-city", "u10-economy", "u11-science"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u13-sports", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment", "u06-health", "u07-travel", "u08-media", "u09-city", "u10-economy", "u11-science", "u12-society"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u14-arts", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment", "u06-health", "u07-travel", "u08-media", "u09-city", "u10-economy", "u11-science", "u12-society", "u13-sports"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u15-globalisation", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment", "u06-health", "u07-travel", "u08-media", "u09-city", "u10-economy", "u11-science", "u12-society", "u13-sports", "u14-arts"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u16-review", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment", "u06-health", "u07-travel", "u08-media", "u09-city", "u10-economy", "u11-science", "u12-society", "u13-sports", "u14-arts", "u15-globalisation"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "s1-listening", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment", "u06-health", "u07-travel", "u08-media", "u09-city", "u10-economy", "u11-science", "u12-society", "u13-sports", "u14-arts", "u15-globalisation", "u16-review"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "s2-reading", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment", "u06-health", "u07-travel", "u08-media", "u09-city", "u10-economy", "u11-science", "u12-society", "u13-sports", "u14-arts", "u15-globalisation", "u16-review", "s1-listening"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "s4-speaking", previous: ["u01-relationships", "u02-education", "s3-writing", "u03-work", "u04-technology", "u05-environment", "u06-health", "u07-travel", "u08-media", "u09-city", "u10-economy", "u11-science", "u12-society", "u13-sports", "u14-arts", "u15-globalisation", "u16-review", "s1-listening", "s2-reading"] },
   { course: "hsk4", courseId: "hsk4", dir: "hsk4", lesson: "l01-family", previous: [] as string[] },
 ];
 

@@ -1,0 +1,385 @@
+{
+  "id": "u13-sports",
+  "objectives": [
+    "Phân biệt cụm động từ tách được, không tách được và cụm ba thành phần; đặt đúng vị trí đại từ tân ngữ (turn it down, look after them, look forward to it).",
+    "Hiểu nhiều nghĩa của một cụm động từ (nghĩa đen – nghĩa bóng) và biết thay bằng động từ đơn trang trọng trong bài viết (call off → cancel, put up with → tolerate).",
+    "Dùng chính xác khoảng 30 từ và cụm từ B1–B2 chủ đề thể thao & giải trí (tournament, stamina, blockbuster, take up, keep up with…).",
+    "Đọc hiểu giọng điệu, quan điểm của tác giả và đoán nghĩa của từ/cụm động từ theo ngữ cảnh trong bài đọc VSTEP.",
+    "Viết bài luận tổng hợp (VSTEP Writing Task 2): nhận diện dạng đề, lập dàn 4 đoạn, trình bày hai quan điểm và nêu ý kiến riêng, tối thiểu 250 từ."
+  ],
+  "warmUp": "Bạn thích chơi hay xem môn thể thao nào, và bạn có vừa bắt đầu (take up) hoạt động giải trí nào mới không? Hãy thử nói bằng tiếng Anh hai câu: một câu bắt đầu với “Last year I took up …” và một câu với “I'm really looking forward to …”.",
+  "vocab": [
+    {
+      "id": "u13-v01",
+      "word": "tournament",
+      "pos": "n",
+      "ipa": "/ˈtʊənəmənt/",
+      "meaning": "giải đấu (gồm nhiều trận, loại dần)",
+      "example": "Our school will host a basketball tournament next month.",
+      "exampleTranslation": "Trường chúng tôi sẽ tổ chức một giải đấu bóng rổ vào tháng tới.",
+      "collocations": ["win / enter a tournament", "a knockout tournament", "take part in a tournament"]
+    },
+    {
+      "id": "u13-v02",
+      "word": "championship",
+      "pos": "n",
+      "ipa": "/ˈtʃæmpiənʃɪp/",
+      "meaning": "giải vô địch; chức vô địch",
+      "example": "The team trained for months to win the national championship.",
+      "exampleTranslation": "Đội đã tập luyện nhiều tháng để giành chức vô địch quốc gia.",
+      "collocations": ["win the championship", "a world championship", "champion (n)"]
+    },
+    {
+      "id": "u13-v03",
+      "word": "opponent",
+      "pos": "n",
+      "ipa": "/əˈpəʊnənt/",
+      "meaning": "đối thủ (trong một trận đấu cụ thể)",
+      "example": "She defeated her opponent in straight sets.",
+      "exampleTranslation": "Cô ấy đánh bại đối thủ với tỷ số hai set không gỡ.",
+      "collocations": ["beat / defeat an opponent", "a tough opponent", "face an opponent"]
+    },
+    {
+      "id": "u13-v04",
+      "word": "spectator",
+      "pos": "n",
+      "ipa": "/spekˈteɪtə(r)/",
+      "meaning": "khán giả (xem trực tiếp tại sân)",
+      "example": "Thousands of spectators filled the stadium to watch the final.",
+      "exampleTranslation": "Hàng nghìn khán giả lấp đầy sân vận động để xem trận chung kết.",
+      "collocations": ["a spectator sport", "attract spectators", "crowds of spectators"]
+    },
+    {
+      "id": "u13-v05",
+      "word": "stadium",
+      "pos": "n",
+      "ipa": "/ˈsteɪdiəm/",
+      "meaning": "sân vận động",
+      "example": "The new stadium can hold sixty thousand people.",
+      "exampleTranslation": "Sân vận động mới có sức chứa sáu mươi nghìn người.",
+      "collocations": ["a football stadium", "an Olympic stadium", "pack the stadium"]
+    },
+    {
+      "id": "u13-v06",
+      "word": "athlete",
+      "pos": "n",
+      "ipa": "/ˈæθliːt/",
+      "meaning": "vận động viên",
+      "example": "Professional athletes often start training in early childhood.",
+      "exampleTranslation": "Các vận động viên chuyên nghiệp thường bắt đầu tập luyện từ thuở nhỏ.",
+      "collocations": ["an elite / professional athlete", "athletics (n)", "athletic (adj)"]
+    },
+    {
+      "id": "u13-v07",
+      "word": "compete",
+      "pos": "v",
+      "ipa": "/kəmˈpiːt/",
+      "meaning": "thi đấu, cạnh tranh",
+      "example": "More than two hundred swimmers will compete in the regional final.",
+      "exampleTranslation": "Hơn hai trăm vận động viên bơi sẽ thi đấu ở vòng chung kết khu vực.",
+      "collocations": ["compete in / for / against", "competition (n)", "competitive (adj)"]
+    },
+    {
+      "id": "u13-v08",
+      "word": "fitness",
+      "pos": "n",
+      "ipa": "/ˈfɪtnəs/",
+      "meaning": "thể lực; sự khỏe mạnh",
+      "example": "Regular swimming is a good way to improve your fitness.",
+      "exampleTranslation": "Bơi lội đều đặn là cách tốt để cải thiện thể lực.",
+      "collocations": ["improve / build up fitness", "a fitness level", "a fitness centre"]
+    },
+    {
+      "id": "u13-v09",
+      "word": "stamina",
+      "pos": "n",
+      "ipa": "/ˈstæmɪnə/",
+      "meaning": "sức bền (khả năng làm việc/chạy lâu)",
+      "example": "Marathon runners need great stamina to keep going for hours.",
+      "exampleTranslation": "Vận động viên marathon cần sức bền lớn để tiếp tục chạy hàng giờ.",
+      "collocations": ["build up stamina", "have plenty of stamina", "physical / mental stamina"]
+    },
+    {
+      "id": "u13-v10",
+      "word": "referee",
+      "pos": "n",
+      "ipa": "/ˌrefəˈriː/",
+      "meaning": "trọng tài",
+      "example": "The referee sent the player off for a dangerous tackle.",
+      "exampleTranslation": "Trọng tài đuổi cầu thủ ra sân vì một pha vào bóng nguy hiểm.",
+      "collocations": ["the referee's decision", "referee a match (v)", "a fair / biased referee"]
+    },
+    {
+      "id": "u13-v11",
+      "word": "sponsor",
+      "pos": "n, v",
+      "ipa": "/ˈspɒnsə(r)/",
+      "meaning": "nhà tài trợ; tài trợ",
+      "example": "A sportswear company has agreed to sponsor the national team.",
+      "exampleTranslation": "Một công ty đồ thể thao đã đồng ý tài trợ cho đội tuyển quốc gia.",
+      "collocations": ["sponsor an event / a team", "a major sponsor", "sponsorship (n)"]
+    },
+    {
+      "id": "u13-v12",
+      "word": "broadcast",
+      "pos": "v, n",
+      "ipa": "/ˈbrɔːdkɑːst/",
+      "meaning": "phát sóng (trên TV, radio); chương trình phát sóng",
+      "example": "The final will be broadcast live in over one hundred countries.",
+      "exampleTranslation": "Trận chung kết sẽ được phát sóng trực tiếp tại hơn một trăm quốc gia.",
+      "collocations": ["broadcast live", "a live broadcast", "broadcasting rights"]
+    },
+    {
+      "id": "u13-v13",
+      "word": "streaming",
+      "pos": "n",
+      "ipa": "/ˈstriːmɪŋ/",
+      "meaning": "dịch vụ xem/nghe trực tuyến (không cần tải về)",
+      "example": "Streaming services have changed the way people watch films.",
+      "exampleTranslation": "Các dịch vụ xem trực tuyến đã thay đổi cách mọi người xem phim.",
+      "collocations": ["a streaming service / platform", "stream a film (v)", "live streaming"]
+    },
+    {
+      "id": "u13-v14",
+      "word": "blockbuster",
+      "pos": "n",
+      "ipa": "/ˈblɒkbʌstə(r)/",
+      "meaning": "phim/sách ăn khách, thu hút rất nhiều người xem",
+      "example": "The summer blockbuster broke box-office records in its first week.",
+      "exampleTranslation": "Bộ phim bom tấn mùa hè đã phá kỷ lục doanh thu phòng vé ngay tuần đầu.",
+      "collocations": ["a Hollywood blockbuster", "a summer blockbuster", "a box-office hit"]
+    },
+    {
+      "id": "u13-v15",
+      "word": "audience",
+      "pos": "n",
+      "ipa": "/ˈɔːdiəns/",
+      "meaning": "khán giả, thính giả (xem phim, kịch, chương trình)",
+      "example": "The audience applauded loudly at the end of the concert.",
+      "exampleTranslation": "Khán giả vỗ tay vang dội khi buổi hòa nhạc kết thúc.",
+      "collocations": ["a large / live audience", "attract / reach an audience", "a target audience"]
+    },
+    {
+      "id": "u13-v16",
+      "word": "entertainment",
+      "pos": "n",
+      "ipa": "/ˌentəˈteɪnmənt/",
+      "meaning": "sự giải trí; ngành giải trí",
+      "example": "The city offers a wide range of entertainment, from theatres to street festivals.",
+      "exampleTranslation": "Thành phố có nhiều hình thức giải trí, từ nhà hát đến lễ hội đường phố.",
+      "collocations": ["the entertainment industry", "a form of entertainment", "entertain (v)"]
+    },
+    {
+      "id": "u13-v17",
+      "word": "hobby",
+      "pos": "n",
+      "ipa": "/ˈhɒbi/",
+      "meaning": "sở thích, thú vui riêng",
+      "example": "Photography started as a hobby, but it became his career.",
+      "exampleTranslation": "Nhiếp ảnh bắt đầu như một sở thích, nhưng rồi trở thành nghề của anh ấy.",
+      "collocations": ["take up a hobby", "pursue a hobby", "a relaxing hobby"]
+    },
+    {
+      "id": "u13-v18",
+      "word": "leisure time",
+      "pos": "n",
+      "ipa": "/ˈleʒə taɪm/",
+      "meaning": "thời gian rảnh rỗi",
+      "example": "Many teenagers spend most of their leisure time online.",
+      "exampleTranslation": "Nhiều thiếu niên dành phần lớn thời gian rảnh để lên mạng.",
+      "collocations": ["in your leisure time", "leisure activities", "a leisure centre"]
+    },
+    {
+      "id": "u13-v19",
+      "word": "amateur",
+      "pos": "adj, n",
+      "ipa": "/ˈæmətə(r)/",
+      "meaning": "(người) nghiệp dư, không lấy việc đó làm nghề",
+      "example": "He is only an amateur player, but he beat several professionals.",
+      "exampleTranslation": "Anh ấy chỉ là một tay chơi nghiệp dư nhưng đã đánh bại vài tay chuyên nghiệp.",
+      "collocations": ["an amateur club / footballer", "amateur sport", "amateur vs professional"]
+    },
+    {
+      "id": "u13-v20",
+      "word": "professional",
+      "pos": "adj, n",
+      "ipa": "/prəˈfeʃənl/",
+      "meaning": "chuyên nghiệp; vận động viên/người làm nghề chuyên nghiệp",
+      "example": "She became a professional tennis player at the age of seventeen.",
+      "exampleTranslation": "Cô ấy trở thành tay vợt chuyên nghiệp ở tuổi mười bảy.",
+      "collocations": ["turn professional", "a professional footballer", "a professional career"]
+    },
+    {
+      "id": "u13-v21",
+      "word": "team spirit",
+      "pos": "n",
+      "ipa": "/ˌtiːm ˈspɪrɪt/",
+      "meaning": "tinh thần đồng đội",
+      "example": "Team sports help children develop team spirit and cooperation.",
+      "exampleTranslation": "Các môn thể thao đồng đội giúp trẻ phát triển tinh thần đồng đội và sự hợp tác.",
+      "collocations": ["build / show team spirit", "a sense of teamwork", "team-building activities"]
+    },
+    {
+      "id": "u13-v22",
+      "word": "injury",
+      "pos": "n",
+      "ipa": "/ˈɪndʒəri/",
+      "meaning": "chấn thương",
+      "example": "A serious knee injury forced the striker to retire early.",
+      "exampleTranslation": "Một chấn thương đầu gối nghiêm trọng buộc tiền đạo phải giải nghệ sớm.",
+      "collocations": ["suffer / recover from an injury", "a sports injury", "injure (v), injured (adj)"]
+    },
+    {
+      "id": "u13-v23",
+      "word": "take up",
+      "pos": "phr v",
+      "ipa": "/teɪk ˈʌp/",
+      "meaning": "bắt đầu theo (một môn thể thao, sở thích); chiếm (thời gian, chỗ)",
+      "example": "She took up cycling after she moved to the countryside.",
+      "exampleTranslation": "Cô ấy bắt đầu đạp xe sau khi chuyển về vùng nông thôn.",
+      "collocations": ["take up a hobby / a sport", "take it up", "take up too much time"]
+    },
+    {
+      "id": "u13-v24",
+      "word": "work out",
+      "pos": "phr v",
+      "ipa": "/wɜːk ˈaʊt/",
+      "meaning": "tập thể dục (nội động từ); giải quyết, tìm ra; diễn ra tốt đẹp",
+      "example": "He works out at the gym three times a week.",
+      "exampleTranslation": "Anh ấy tập thể dục ở phòng gym ba lần một tuần.",
+      "collocations": ["work out regularly", "work out a solution (tách được)", "a workout (n)"]
+    },
+    {
+      "id": "u13-v25",
+      "word": "give up",
+      "pos": "phr v",
+      "ipa": "/ɡɪv ˈʌp/",
+      "meaning": "từ bỏ, thôi không làm nữa",
+      "example": "Don't give up swimming just because you lost one race.",
+      "exampleTranslation": "Đừng bỏ bơi lội chỉ vì bạn thua một cuộc đua.",
+      "collocations": ["give up + V-ing / noun", "give it up", "never give up"]
+    },
+    {
+      "id": "u13-v26",
+      "word": "call off",
+      "pos": "phr v",
+      "ipa": "/kɔːl ˈɒf/",
+      "meaning": "hủy bỏ (một sự kiện đã lên kế hoạch)",
+      "example": "The organisers called off the match because of the storm.",
+      "exampleTranslation": "Ban tổ chức đã hủy trận đấu vì cơn bão.",
+      "collocations": ["call off a match / strike / wedding", "call it off", "be called off"]
+    },
+    {
+      "id": "u13-v27",
+      "word": "sign up for",
+      "pos": "phr v",
+      "ipa": "/saɪn ˈʌp fɔː(r)/",
+      "meaning": "đăng ký tham gia (khóa học, câu lạc bộ, giải đấu)",
+      "example": "I signed up for a swimming course at the local pool.",
+      "exampleTranslation": "Tôi đã đăng ký một khóa bơi ở hồ bơi địa phương.",
+      "collocations": ["sign up for a class / a race", "sign up to a club", "a sign-up sheet"]
+    },
+    {
+      "id": "u13-v28",
+      "word": "look forward to",
+      "pos": "phr v",
+      "ipa": "/lʊk ˈfɔːwəd tə/",
+      "meaning": "mong đợi, háo hức chờ (+ danh từ / V-ing)",
+      "example": "We are looking forward to watching the final together.",
+      "exampleTranslation": "Chúng tôi háo hức được cùng nhau xem trận chung kết.",
+      "collocations": ["look forward to + V-ing", "look forward to it", "I look forward to hearing from you"]
+    },
+    {
+      "id": "u13-v29",
+      "word": "keep up with",
+      "pos": "phr v",
+      "ipa": "/kiːp ˈʌp wɪð/",
+      "meaning": "theo kịp (tốc độ, thông tin, xu hướng)",
+      "example": "I run slowly, so it is hard to keep up with my faster friends.",
+      "exampleTranslation": "Tôi chạy chậm nên khó theo kịp những người bạn nhanh hơn.",
+      "collocations": ["keep up with the news / the latest trends", "keep up with the others", "keep it up (cố gắng duy trì)"]
+    },
+    {
+      "id": "u13-v30",
+      "word": "drop out of",
+      "pos": "phr v",
+      "ipa": "/drɒp ˈaʊt əv/",
+      "meaning": "bỏ dở, rút lui khỏi (giải đấu, khóa học, trường học)",
+      "example": "Two players had to drop out of the tournament because of injuries.",
+      "exampleTranslation": "Hai cầu thủ phải rút khỏi giải đấu vì chấn thương.",
+      "collocations": ["drop out of school / a race / a course", "a dropout (n)", "drop out early"]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u13-apply-1",
+      "title": "Bài luận tổng hợp: lương của vận động viên chuyên nghiệp",
+      "mode": "writing",
+      "situation": "Bạn đang luyện VSTEP Writing Task 2 với dạng luận thảo luận hai quan điểm kèm ý kiến riêng — một dạng “luận tổng hợp” rất thường gặp trong đề thi.",
+      "prompt": "Some people think that professional sports stars are paid too much. Others believe that their high salaries are fair.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "register": "formal",
+      "minWords": 250,
+      "mustUse": [
+        "Ít nhất 3 cụm động từ của bài (ví dụ: give up, carry out, keep up with, take up, drop out of, call off, put up with…) dùng đúng vị trí tân ngữ",
+        "Ít nhất 2 từ nối đối lập hoặc nhượng bộ (However, While, Although, On the other hand…)"
+      ],
+      "checklist": [
+        "Mở bài 2–3 câu: paraphrase đề (không chép nguyên văn) + câu luận đề nói rõ sẽ bàn cả hai quan điểm và nêu ý kiến riêng",
+        "Thân bài 1 trình bày quan điểm thứ nhất (lương cao là hợp lý) với ít nhất 2 lý do, mỗi lý do có giải thích hoặc ví dụ",
+        "Thân bài 2 trình bày quan điểm thứ hai và ý kiến riêng của bạn, rõ ràng và nhất quán với mở bài",
+        "Mỗi đoạn có câu chủ đề; dùng từ nối đa dạng (Firstly, Moreover, However, In conclusion…), không lặp lại một từ nối quá 2 lần",
+        "Cụm động từ đúng ngữ pháp: đại từ tân ngữ nằm giữa động từ và tiểu từ (give it up), không viết give up it; không dùng cụm động từ quá thông tục (kind of, a lot of stuff)",
+        "Kết bài tóm tắt hai quan điểm, khẳng định lại ý kiến của bạn, không thêm ý mới",
+        "Văn phong trang trọng, không viết tắt (don't → do not), đủ ít nhất 250 từ"
+      ],
+      "modelAnswer": "Professional athletes such as footballers and tennis players often earn millions of dollars a year. While some people believe that these salaries are fair, others consider them excessive. This essay will discuss both views before explaining why I side with the second.\n\nSupporters of high salaries make two main points. Firstly, elite athletes devote their whole youth to training, and many have to give up their education or a normal social life. Their careers are also short and unpredictable, and a single injury can end them overnight. Secondly, top clubs and tournaments make enormous profits from tickets, advertising and broadcasting. It therefore seems reasonable that the people who attract the crowds should receive a fair share of that money.\n\nHowever, I find the opposing view more convincing. Nurses, teachers and firefighters carry out work that is vital to society, yet they earn only a fraction of a star player's pay. Moreover, extremely high salaries can harm sport itself: wealthy clubs buy the best players, smaller clubs cannot keep up with them, and competition becomes less exciting. If part of that money were invested in local sports facilities, many young people would take up a sport and lead healthier lives.\n\nIn conclusion, although athletes deserve a good income because of their effort and the short length of their careers, I believe that current salaries are too high. Governments and sports bodies should limit pay and use the extra money to support sport at community level.",
+      "modelNotes": "Bài mẫu khoảng 290 từ, đúng dàn 4 đoạn của luận thảo luận. **Mở bài**: câu 1 paraphrase đề (_professional sports stars_ → _professional athletes such as…_), câu 3 là luận đề nêu cả hai quan điểm và lập trường (_I side with the second_). **Thân bài 1** trình bày quan điểm “lương cao là hợp lý” bằng hai lý do (sự hy sinh/rủi ro; lợi nhuận của các câu lạc bộ). **Thân bài 2** chuyển bằng _However_, nêu ý kiến riêng với lý do so sánh (y tá, giáo viên) và hậu quả cho thể thao, kèm một câu điều kiện loại 2 để đề xuất giải pháp. **Cụm động từ**: _give up_ (từ bỏ học hành), _carry out_ (thực hiện công việc), _keep up with_ (theo kịp), _take up_ (bắt đầu chơi một môn) — mọi tân ngữ đều đứng sau tiểu từ vì là danh từ dài, không dùng đại từ. **Kết bài** tóm tắt cả hai phía rồi khẳng định lại ý kiến; dùng _limit_ thay vì _put limits on_ để giữ văn phong trang trọng.",
+      "theoryTags": ["EN-WR-T2-GENERAL-U13", "EN-WR-T2-OPINION-U13", "EN-GR-PHRASAL-U13", "EN-GR-PHRASAL-MEANING-U13"]
+    },
+    {
+      "id": "u13-apply-2",
+      "title": "Nói về thể thao và thời gian rảnh (VSTEP Speaking Part 1)",
+      "mode": "speaking",
+      "situation": "Giám khảo hỏi bạn vài câu về thể thao và giải trí. Trả lời mỗi câu trong khoảng 20–30 giây, 2–3 câu, có lý do hoặc ví dụ.",
+      "prompt": "Let's talk about sports and free time.\n1. What do you usually do in your leisure time?\n2. Have you taken up any new hobby or sport recently? Tell me about it.\n3. Do you prefer playing sport or watching it? Why?\n4. What are you looking forward to in the next few weeks?",
+      "mustUse": [
+        "Ít nhất 3 cụm động từ của bài (take up, look forward to, keep up with, give up, work out, sign up for…)",
+        "Đại từ tân ngữ đúng vị trí ít nhất 1 lần (I gave it up / I'm looking forward to it)"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp câu hỏi ngay câu đầu, sau đó thêm lý do/ví dụ",
+        "Câu 2 kể rõ bắt đầu khi nào, vì sao (took up + thời gian) và cảm nhận hiện tại",
+        "Câu 3 nêu lựa chọn + ít nhất một lý do + một ví dụ ngắn",
+        "Câu 4 dùng look forward to + V-ing hoặc danh từ (không dùng look forward to + động từ nguyên mẫu)",
+        "Dùng ít nhất 3 từ vựng của bài (stamina, fitness, tournament, spectator, entertainment, injury…)",
+        "Nói tự nhiên, được dùng dạng viết tắt (I'm, I've, it's) nhưng vẫn đúng ngữ pháp"
+      ],
+      "modelAnswer": "1. I usually watch films or go out with friends, and at the weekend I work out at a gym near my house. It helps me relax after a busy week.\n2. Yes, I took up badminton about three months ago. A colleague invited me to a club, and I signed up for a beginners' class. At first I couldn't keep up with the other players, but my stamina is getting better.\n3. I prefer playing because I get fitter and I can meet new people. Watching a match on TV is fun, but after a while I feel I should be doing something active myself.\n4. I'm really looking forward to our company sports day next month. We'll take part in a small tournament, and I'd love to win a medal for my team.",
+      "modelNotes": "Đây là câu trả lời nói nên **được phép viết tắt** (I'm, couldn't). Mỗi câu: trả lời thẳng → thêm lý do/ví dụ. Cụm động từ dùng đúng: _work out_ (nội động từ, không có tân ngữ), _took up badminton_ (tân ngữ sau tiểu từ), _signed up for_ (cụm có giới từ đi kèm), _keep up with the other players_ (cụm ba thành phần), _looking forward to our company sports day_ (to là giới từ nên sau đó là danh từ hoặc V-ing). Câu 3 dùng _because_ và _but_ để nối ý, thể hiện sự mạch lạc.",
+      "theoryTags": ["EN-GR-PHRASAL-U13", "EN-GR-PHRASAL-PARTICLE-U13", "EN-VO-U13"]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Cụm động từ** = động từ + tiểu từ (up, out, off, down, on, in, away…) và thường có nghĩa **khác** nghĩa từng từ riêng lẻ: _give up_ = từ bỏ, _call off_ = hủy bỏ.",
+      "**Nội động từ** không có tân ngữ (_The match kicked off._). **Tách được**: tân ngữ danh từ đứng giữa hoặc sau tiểu từ (_turn the offer down / turn down the offer_), nhưng **đại từ bắt buộc đứng giữa** (_turn it down_, **không** _turn down it_).",
+      "**Không tách được**: _look after, get over, run into, come across_ — tân ngữ luôn đứng sau (_look after them_). **Ba thành phần** (_look forward to, put up with, keep up with, come up with, cut down on_) cũng không tách; _to_ trong _look forward to_ là giới từ nên theo sau là **danh từ hoặc V-ing**.",
+      "Một cụm động từ thường có **nhiều nghĩa** (_work out_: tập luyện / giải quyết / diễn ra tốt; _take up_: bắt đầu theo / chiếm chỗ) — đoán nghĩa theo ngữ cảnh. Tiểu từ gợi nghĩa: **up** (bắt đầu, hoàn tất, tăng), **out** (cạn, ra, giải quyết), **off** (hủy, khởi hành, tắt), **down** (giảm, từ chối).",
+      "Trong **bài viết trang trọng** (Task 2) ưu tiên động từ đơn tương đương: _call off → cancel, put off → postpone, carry out → conduct, set up → establish, put up with → tolerate, turn down → reject_. Trong **Speaking** và thư thân mật, cụm động từ giúp bạn nghe tự nhiên.",
+      "Học từ thể thao & giải trí theo **collocation**: win a championship, break a record, score a goal, suffer an injury, build up stamina, take part in a tournament, broadcast live.",
+      "Đọc hiểu: xác định **giọng điệu/quan điểm** của tác giả qua từ biểu cảm (_unfortunately, remarkable, disappointing_); đoán nghĩa từ/cụm động từ từ **ngữ cảnh** rồi thay thử vào câu gốc.",
+      "**Luận tổng hợp** Task 2: nhận diện dạng đề (ý kiến, thảo luận hai quan điểm, ưu – nhược điểm, nguyên nhân – giải pháp, câu hỏi hai phần); dàn 4 đoạn, ≥ 250 từ, **trả lời đúng và đủ mọi phần của đề**, ý kiến nhất quán từ mở bài đến kết bài."
+    ],
+    "phrases": [
+      { "text": "She took up tennis when she was ten.", "translation": "Cô ấy bắt đầu chơi quần vợt khi mới mười tuổi." },
+      { "text": "The coach offered me a place, but I turned it down.", "translation": "Huấn luyện viên đề nghị tôi một suất trong đội, nhưng tôi đã từ chối." },
+      { "text": "The match was called off because of the storm.", "translation": "Trận đấu bị hủy vì cơn bão." },
+      { "text": "I'm looking forward to watching the final.", "translation": "Tôi háo hức được xem trận chung kết." },
+      { "text": "It is hard to keep up with the latest sports news.", "translation": "Thật khó để theo kịp tin tức thể thao mới nhất." },
+      { "text": "While some people believe that high salaries are fair, others consider them excessive.", "translation": "Trong khi một số người tin rằng mức lương cao là công bằng, những người khác lại cho rằng chúng quá mức." },
+      { "text": "On the one hand, athletes train for years; on the other hand, their careers are short.", "translation": "Một mặt, vận động viên tập luyện nhiều năm; mặt khác, sự nghiệp của họ ngắn ngủi." },
+      { "text": "In my opinion, the benefits of team sports outweigh the drawbacks.", "translation": "Theo tôi, lợi ích của các môn thể thao đồng đội lớn hơn mặt hạn chế." },
+      { "text": "To sum up, high salaries are understandable, but they should be limited.", "translation": "Tóm lại, mức lương cao là dễ hiểu, nhưng cần được hạn chế." }
+    ]
+  }
+}

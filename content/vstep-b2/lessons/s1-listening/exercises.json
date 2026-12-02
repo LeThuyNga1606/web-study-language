@@ -1,0 +1,608 @@
+[
+  {
+    "id": "s1-q01",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 1,
+    "prompt": "Before listening you read: “Why has the 9:15 train to Hue been cancelled?” What should you focus on while listening?",
+    "options": [
+      "A reason (because of, due to, owing to)",
+      "The platform number",
+      "The ticket price",
+      "The departure time"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Câu hỏi là _Why_, không hỏi nơi chốn.",
+      "2": "Không có từ khóa về giá vé.",
+      "3": "Giờ tàu đã có trong câu hỏi; điều cần tìm là lý do."
+    },
+    "explanation": "**Why** hỏi lý do → chú ý các từ chỉ nguyên nhân như _because of, due to, owing to_.",
+    "theoryTags": [
+      "EN-ST-LISTEN-PREDICT-S1"
+    ]
+  },
+  {
+    "id": "s1-q02",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "prompt": "Transcript: “The workshop will begin at ten o’clock — sorry, I mean ten thirty, because the projector is still being repaired.” When will the workshop begin?",
+    "options": [
+      "10:00",
+      "10:30",
+      "11:00",
+      "9:30"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Đây là giờ cũ bị đính chính bằng _sorry, I mean_.",
+      "2": "11:00 không được nhắc đến.",
+      "3": "9:30 không được nhắc đến."
+    },
+    "explanation": "_Sorry, I mean_ báo đính chính; giờ sau cùng là **10:30**.",
+    "theoryTags": [
+      "EN-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q03",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "prompt": "Transcript: “Anyone who hands in the form after the deadline will have to pay an extra fee.” Which sentence has the same meaning?",
+    "options": [
+      "Late forms cost more money.",
+      "Late forms will not be accepted.",
+      "Forms can only be handed in after the deadline.",
+      "Everyone must pay a fee to hand in the form."
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Bài nói phải trả thêm phí, không nói bị từ chối.",
+      "2": "Ngược nghĩa: nộp sau hạn bị phạt.",
+      "3": "Chỉ người nộp trễ mới phải trả thêm phí."
+    },
+    "explanation": "_Hand in after the deadline_ = nộp trễ; _extra fee_ = trả thêm tiền → **late forms cost more money**. Đây là phương án paraphrase, không lặp từ.",
+    "theoryTags": [
+      "EN-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q04",
+    "type": "multi_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "prompt": "Transcript: “Please bring your student card and a pen. You don’t need a calculator, and drinks are not allowed in the exam hall.” Which TWO items must students bring?",
+    "options": [
+      "a student card",
+      "a pen",
+      "a calculator",
+      "a bottle of water"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "explanation": "Phải mang **student card** và **pen**. Máy tính không cần (_don’t need_) và nước uống bị cấm (_not allowed_).",
+    "theoryTags": [
+      "EN-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q05",
+    "type": "true_false",
+    "skill": "listening",
+    "difficulty": 2,
+    "statement": "Transcript: “Although the museum is free on Sundays, the special exhibition still costs five dollars.” Statement: The special exhibition is free on Sundays.",
+    "answer": false,
+    "explanation": "**Sai.** Bảo tàng miễn phí vào Chủ nhật nhưng triển lãm đặc biệt **vẫn** (_still_) tính 5 đô. Chú ý _although_ và _still_.",
+    "theoryTags": [
+      "EN-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q06",
+    "type": "fill_blank",
+    "skill": "listening",
+    "difficulty": 2,
+    "prompt": "Transcript: “Please register by the thirteenth of March.” Complete the note: Deadline: March ___",
+    "accepted": [
+      "13",
+      "13th",
+      "thirteenth",
+      "the 13th"
+    ],
+    "explanation": "_Thirteenth_ (13th) nhấn ở âm cuối **-teenth**; _thirtieth_ mới là 30th. Ghi bằng chữ số là **13**.",
+    "theoryTags": [
+      "EN-ST-LISTEN-NUMBERS-S1"
+    ]
+  },
+  {
+    "id": "s1-q07",
+    "type": "word_bank_fill",
+    "skill": "listening",
+    "difficulty": 2,
+    "bank": [
+      "However",
+      "Therefore",
+      "For instance",
+      "In addition"
+    ],
+    "prompt": "The flight was supposed to leave at nine; ___, it was delayed until noon.",
+    "answer": 0,
+    "explanation": "Hai vế đối lập (dự kiến 9 giờ – thực tế trễ đến trưa) → **However**. _Therefore_ chỉ kết quả, _for instance_ đưa ví dụ, _in addition_ thêm ý cùng hướng.",
+    "theoryTags": [
+      "EN-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q08",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "prompt": "Transcript: “The shop opens at eight on weekdays, but at ten at the weekend, and it’s closed on public holidays.” Which note is the most efficient?",
+    "options": [
+      "wd 8 / we 10 / hol X",
+      "The shop opens at eight on weekdays and ten at the weekend",
+      "shop open eight ten holiday",
+      "shop weekdays"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Chép gần nguyên câu nên quá chậm.",
+      "2": "Có con số nhưng thiếu nhãn nên dễ lẫn.",
+      "3": "Thiếu giờ và thiếu thông tin ngày lễ."
+    },
+    "explanation": "Ghi **nhãn + giá trị** và dùng X cho “đóng cửa”: wd 8 / we 10 / hol X.",
+    "theoryTags": [
+      "EN-ST-LISTEN-NOTES-S1"
+    ]
+  },
+  {
+    "id": "s1-q09",
+    "type": "reorder",
+    "skill": "listening",
+    "difficulty": 3,
+    "tokens": [
+      "Please",
+      "arrive",
+      "at",
+      "least",
+      "thirty",
+      "minutes",
+      "before",
+      "departure"
+    ],
+    "accepted": [
+      [
+        "Please",
+        "arrive",
+        "at",
+        "least",
+        "thirty",
+        "minutes",
+        "before",
+        "departure"
+      ]
+    ],
+    "explanation": "Câu hoàn chỉnh: **Please arrive at least thirty minutes before departure.** _At least_ = tối thiểu; chú ý “thirty” (nhấn đầu) khác “thirteen”.",
+    "theoryTags": [
+      "EN-ST-LISTEN-NUMBERS-S1"
+    ]
+  },
+  {
+    "id": "s1-q10",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 3,
+    "prompt": "In a lecture you hear: “Let me turn now to the second cause.” What does this phrase signal?",
+    "options": [
+      "A new section is beginning",
+      "The talk is ending",
+      "The speaker is correcting a mistake",
+      "The speaker is asking a question"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Kết thúc bài thường dùng _To sum up_ hoặc _In conclusion_.",
+      "2": "Đính chính dùng _sorry, I mean_ hoặc _actually_.",
+      "3": "Đây không phải câu hỏi."
+    },
+    "explanation": "_Let me turn to…_ là **signpost** chuyển sang phần mới — thường tương ứng câu hỏi kế tiếp.",
+    "theoryTags": [
+      "EN-ST-LISTEN-PARTS-S1"
+    ]
+  },
+  {
+    "id": "s1-q11",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "prompt": "You miss the answer to question 3 and the recording moves on to question 4’s topic. What should you do?",
+    "options": [
+      "Guess question 3, mark it, and read question 4 now",
+      "Keep trying to remember question 3",
+      "Stop and wait for the next recording",
+      "Leave question 3 blank and ignore question 4"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Cố nhớ sẽ làm bạn lỡ luôn câu 4.",
+      "2": "Audio không dừng; bạn sẽ mất thêm điểm.",
+      "3": "Bỏ trống thì chắc chắn mất điểm; còn câu 4 vẫn nên làm."
+    },
+    "explanation": "Đoán nhanh, đánh dấu ?, rồi **chuyển sang câu 4** ngay.",
+    "theoryTags": [
+      "EN-ST-LISTEN-RECOVER-S1"
+    ]
+  },
+  {
+    "id": "s1-q12",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 3,
+    "prompt": "You hear “che-kout at ten” and cannot tell the words. Which explanation is most likely?",
+    "options": [
+      "The final consonant links to the next vowel: “check out”",
+      "The speaker used a different language",
+      "The speaker dropped the word “at”",
+      "The speaker said “cake out”"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Đây là tiếng Anh nối âm bình thường.",
+      "2": "“at ten” vẫn được nói rõ.",
+      "3": "Không có từ “cake out” có nghĩa phù hợp."
+    },
+    "explanation": "Phụ âm cuối _k_ nối với nguyên âm _ou_ → “che-kout” = **check out**.",
+    "theoryTags": [
+      "EN-ST-LISTEN-SOUNDS-S1"
+    ]
+  },
+  {
+    "id": "s1-q13",
+    "type": "true_false",
+    "skill": "listening",
+    "difficulty": 2,
+    "statement": "The final-syllable stress in “sevenTEEN” helps you tell it apart from “SEVenty”.",
+    "answer": true,
+    "explanation": "**Đúng.** -TEEN nhấn ở cuối và kéo dài; -ty nhấn ở âm đầu và ngắn. Nghe trọng âm để phân biệt 17 và 70.",
+    "theoryTags": [
+      "EN-ST-LISTEN-NUMBERS-S1"
+    ]
+  },
+  {
+    "id": "s1-q14",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "prompt": "M: “Shall we meet at the café at six?” W: “Six is a bit early for me. How about half past?” M: “Fine, six thirty then.” When will they meet?",
+    "options": [
+      "6:00",
+      "6:30",
+      "5:30",
+      "7:30"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Đây là giờ đầu tiên được đề nghị nhưng bị từ chối.",
+      "2": "_Half past_ ở đây là half past six, không phải five.",
+      "3": "7:30 không được nhắc đến."
+    },
+    "explanation": "Người nữ đề nghị _half past_ (six) và người nam đồng ý: **6:30**. Giờ đầu tiên (6:00) bị loại.",
+    "theoryTags": [
+      "EN-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q15",
+    "type": "reading_passage",
+    "skill": "listening",
+    "difficulty": 3,
+    "title": "Conversation: choosing a presentation topic",
+    "passage": "M: Have you decided on a topic for the group presentation?\nW: I was going to do renewable energy, but Professor Hale says it has been done to death.\nM: What about food waste? There are plenty of statistics.\nW: Hmm, it sounds interesting, though I’m not sure we’ll find enough local data.\nM: I could ask the canteen manager for figures. She’s quite helpful.\nW: Okay, if she agrees, let’s go for it. Otherwise, I’ll stick with energy.",
+    "questions": [
+      {
+        "id": "s1-q15-1",
+        "prompt": "Why does the woman reject renewable energy at first?",
+        "options": [
+          "It is too difficult to research.",
+          "Many students have already used the topic.",
+          "The professor has forbidden it.",
+          "There are no statistics."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bài không nói khó nghiên cứu.",
+          "2": "Giáo sư chỉ nhận xét, không cấm.",
+          "3": "Thiếu số liệu là lo ngại với đề tài khác (food waste)."
+        },
+        "explanation": "_Done to death_ = bị dùng quá nhiều → **nhiều người đã làm đề tài này**.",
+        "theoryTags": [
+          "EN-ST-LISTEN-TRAPS-S1"
+        ]
+      },
+      {
+        "id": "s1-q15-2",
+        "prompt": "What worries the woman about food waste?",
+        "options": [
+          "The topic is boring.",
+          "The professor dislikes it.",
+          "It may be hard to find local data.",
+          "The canteen manager is unhelpful."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Cô nói đề tài này _sounds interesting_.",
+          "1": "Bài không nhắc giáo sư không thích.",
+          "3": "Người nam nói quản lý căng tin khá giúp đỡ."
+        },
+        "explanation": "Cô nói _I’m not sure we’ll find enough local data_ → lo ngại về **số liệu địa phương**.",
+        "theoryTags": [
+          "EN-ST-LISTEN-PARTS-S1"
+        ]
+      },
+      {
+        "id": "s1-q15-3",
+        "prompt": "What will the woman do if the canteen manager refuses?",
+        "options": [
+          "Choose renewable energy",
+          "Ask the professor for help",
+          "Change to another group",
+          "Stop the project"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài không nhắc đến việc hỏi giáo sư.",
+          "2": "Không có thông tin đổi nhóm.",
+          "3": "Bài không nói dừng dự án."
+        },
+        "explanation": "_Otherwise, I’ll stick with energy_ → nếu bị từ chối cô sẽ **quay lại đề tài năng lượng**.",
+        "theoryTags": [
+          "EN-ST-LISTEN-PARTS-S1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s1-q16",
+    "type": "reading_passage",
+    "skill": "listening",
+    "difficulty": 3,
+    "title": "Talk: why teenagers struggle to wake up early",
+    "passage": "Today I want to talk about why teenagers find it hard to wake up early. There are two main reasons. The first is biological: during adolescence the body clock shifts, so teenagers naturally feel sleepy later at night. Many people assume this is just laziness, but research suggests otherwise. The second reason is social. Homework, part-time jobs and phones keep young people up late. Some schools in the UK started lessons an hour later, and exam results rose by about ten percent. However, critics point out that changing school hours can be expensive for families and bus companies.",
+    "questions": [
+      {
+        "id": "s1-q16-1",
+        "prompt": "What is the main purpose of the talk?",
+        "options": [
+          "To explain why teenagers find early mornings difficult",
+          "To criticise teenagers for being lazy",
+          "To advertise a new bus service",
+          "To describe how exams are marked"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Người nói bác bỏ ý kiến “lười biếng”.",
+          "2": "Bus chỉ là chi tiết ở cuối bài.",
+          "3": "Bài không nói cách chấm thi."
+        },
+        "explanation": "Câu mở đầu nêu mục đích: nói về **lý do thanh thiếu niên khó dậy sớm**.",
+        "theoryTags": [
+          "EN-ST-LISTEN-PARTS-S1"
+        ]
+      },
+      {
+        "id": "s1-q16-2",
+        "prompt": "What do many people assume about teenagers who wake up late?",
+        "options": [
+          "They are lazy.",
+          "They study too hard.",
+          "They have too many friends.",
+          "They need less sleep."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài nói họ thức khuya vì nhiều việc, không nói học quá chăm.",
+          "2": "Không có thông tin về bạn bè.",
+          "3": "Bài không nói họ cần ít ngủ hơn."
+        },
+        "explanation": "_Many people assume this is just laziness, but research suggests otherwise_ → nhiều người cho rằng do **lười**, bài bác bỏ.",
+        "theoryTags": [
+          "EN-ST-LISTEN-TRAPS-S1"
+        ]
+      },
+      {
+        "id": "s1-q16-3",
+        "prompt": "What happened in the schools that started lessons later?",
+        "options": [
+          "Exam results improved.",
+          "Attendance fell.",
+          "Teachers left.",
+          "Buses became cheaper."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không nhắc tỷ lệ đi học.",
+          "2": "Không nhắc giáo viên rời đi.",
+          "3": "Chi phí xe buýt là lo ngại của người phản đối."
+        },
+        "explanation": "_Exam results rose by about ten percent_ → **kết quả thi tăng**.",
+        "theoryTags": [
+          "EN-ST-LISTEN-PARTS-S1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s1-q17",
+    "type": "multi_choice",
+    "skill": "listening",
+    "difficulty": 3,
+    "prompt": "Which TWO phrases signal that earlier information is being corrected or replaced?",
+    "options": [
+      "“Actually, it’s on Tuesday.”",
+      "“Instead of the main hall, we’ll use room four.”",
+      "“In addition, bring a pen.”",
+      "“For example, bring a pen.”"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "explanation": "**Actually** và **instead of** báo thông tin mới thay thế thông tin cũ. _In addition_ thêm ý; _for example_ đưa ví dụ.",
+    "theoryTags": [
+      "EN-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q18",
+    "type": "fill_blank",
+    "skill": "listening",
+    "difficulty": 2,
+    "prompt": "Transcript: “Passengers for Hue should go to platform fourteen.” Complete the note: Platform ___",
+    "accepted": [
+      "14",
+      "fourteen"
+    ],
+    "explanation": "_Fourteen_ có trọng âm ở cuối (-TEEN) → **14**; _forty_ nhấn đầu → 40.",
+    "theoryTags": [
+      "EN-ST-LISTEN-NUMBERS-S1"
+    ]
+  },
+  {
+    "id": "s1-q19",
+    "type": "word_bank_fill",
+    "skill": "listening",
+    "difficulty": 2,
+    "bank": [
+      "Whereas",
+      "Because",
+      "Unless",
+      "So that"
+    ],
+    "prompt": "Most students prefer evening lessons, ___ teachers prefer to work in the morning.",
+    "answer": 0,
+    "explanation": "Hai nhóm có sở thích trái ngược → dùng **whereas** (trong khi). Bốn từ còn lại không biểu thị đối lập.",
+    "theoryTags": [
+      "EN-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q20",
+    "type": "true_false",
+    "skill": "listening",
+    "difficulty": 2,
+    "statement": "The correct answer always repeats the exact words you hear in the recording.",
+    "answer": false,
+    "explanation": "**Sai.** Đáp án đúng thường là **paraphrase**; phương án lặp đúng từ trong bài thường là bẫy.",
+    "theoryTags": [
+      "EN-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q21",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 3,
+    "prompt": "Transcript: “You won’t need your passport on the day trip, but do bring it for the hotel.” When must tourists have their passport?",
+    "options": [
+      "At the hotel",
+      "On the day trip",
+      "Both on the trip and at the hotel",
+      "Never"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_Won’t need_ → không cần khi đi tham quan trong ngày.",
+      "2": "Chỉ cần ở khách sạn.",
+      "3": "Có cần, nhưng để ở khách sạn."
+    },
+    "explanation": "_Won’t need … but do bring it for the hotel_ → chỉ cần xuất trình **ở khách sạn**.",
+    "theoryTags": [
+      "EN-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q22",
+    "type": "fill_blank",
+    "skill": "listening",
+    "difficulty": 3,
+    "prompt": "Transcript: “I’m afraid the lecture has been put off until next week.” Complete the paraphrase: The lecture has been ___ until next week.",
+    "accepted": [
+      "postponed"
+    ],
+    "explanation": "_Put off_ = **postponed** (hoãn). Đây là cặp paraphrase thường gặp.",
+    "theoryTags": [
+      "EN-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q23",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "prompt": "There are 20 seconds between two questions. What is the best use of the time?",
+    "options": [
+      "Read the next question and underline key words",
+      "Check the previous answer again",
+      "Close your eyes and rest",
+      "Count how many questions are left"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Kiểm tra lại làm bạn mất cơ hội đọc trước câu kế.",
+      "2": "Nghỉ ngơi làm mất lợi thế dự đoán.",
+      "3": "Đếm số câu không giúp trả lời đúng."
+    },
+    "explanation": "Dùng khoảng nghỉ để **đọc trước và gạch từ khóa** của câu tiếp theo.",
+    "theoryTags": [
+      "EN-ST-LISTEN-RECOVER-S1"
+    ]
+  },
+  {
+    "id": "s1-q24",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "prompt": "Transcript: “This is a reminder that, from next month, fines for overdue books will increase from fifty cents to one dollar a day.” What is the main purpose of the announcement?",
+    "options": [
+      "To tell readers about a change in library fines",
+      "To ask people to return books today",
+      "To announce a new library opening",
+      "To advertise a book sale"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Bài không yêu cầu trả sách hôm nay.",
+      "2": "Không nhắc thư viện mới.",
+      "3": "Không nhắc bán sách."
+    },
+    "explanation": "_Fines … will increase_ → mục đích là **thông báo thay đổi mức phạt**.",
+    "theoryTags": [
+      "EN-ST-LISTEN-PARTS-S1"
+    ]
+  },
+  {
+    "id": "s1-q25",
+    "type": "multi_choice",
+    "skill": "listening",
+    "difficulty": 3,
+    "prompt": "Which TWO strategies are useful during a Part 3 talk?",
+    "options": [
+      "Listen for signpost words such as “firstly” and “to sum up”",
+      "Note keywords and numbers with short labels",
+      "Write every sentence in full",
+      "Keep thinking about the question you missed"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "explanation": "Hai chiến thuật đúng là nghe **signpost** và ghi chú **từ khóa/con số có nhãn**. Chép cả câu hoặc nghĩ lại câu cũ làm bạn lỡ thông tin mới.",
+    "theoryTags": [
+      "EN-ST-LISTEN-PARTS-S1"
+    ]
+  }
+]

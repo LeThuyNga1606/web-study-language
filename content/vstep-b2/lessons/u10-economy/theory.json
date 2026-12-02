@@ -1,0 +1,880 @@
+[
+  {
+    "id": "EN-GR-INVERSION-NEG-U10",
+    "lessonId": "u10-economy",
+    "kind": "grammar",
+    "group": "Đảo ngữ",
+    "title": "Đảo ngữ sau trạng từ phủ định / hạn chế",
+    "anchor": "dao-ngu-phu-dinh",
+    "summary": "Khi đưa trạng từ phủ định hoặc mang nghĩa hạn chế (**never, rarely, seldom, little, hardly, scarcely, no sooner, under no circumstances, at no time, in no way**) lên đầu câu để nhấn mạnh, **trợ động từ đứng trước chủ ngữ**: _Never have I seen…_, _Rarely does a bank…_. Hardly/Scarcely đi với **when**, No sooner đi với **than**.",
+    "source": "English Grammar Profile: Inversion after negative adverbials (B2–C1)",
+    "intro": "Trong tiếng Việt ta nhấn mạnh bằng giọng nói hoặc từ như “hề”, “chưa bao giờ”, nhưng trật tự câu không đổi. Tiếng Anh trang trọng thì khác: khi một trạng từ **phủ định** đứng đầu câu, câu chuyển sang trật tự **câu hỏi** (trợ động từ + chủ ngữ + động từ chính). Cấu trúc này thường gặp trong bài đọc học thuật, báo kinh tế và là cách ghi điểm “ngữ pháp đa dạng” ở Writing/Speaking, nhưng chỉ nên dùng **một đến hai lần** trong bài để tự nhiên.",
+    "forms": [
+      {
+        "label": "Never / Rarely / Seldom / Little + trợ động từ",
+        "pattern": "Never / Rarely / Seldom / Little + trợ động từ + S + V: Never have I seen… ; Rarely does a firm… ; Little did he know…"
+      },
+      {
+        "label": "Hardly / Scarcely … when",
+        "pattern": "Hardly / Scarcely + had + S + V3 + when (hoặc before) + S + V (quá khứ đơn)"
+      },
+      {
+        "label": "No sooner … than",
+        "pattern": "No sooner + had + S + V3 + than + S + V (quá khứ đơn)"
+      },
+      {
+        "label": "Under no circumstances / At no time / In no way / On no account",
+        "pattern": "Under no circumstances + should / must / can + S + V: Under no circumstances should you share your PIN."
+      },
+      {
+        "label": "Chọn trợ động từ",
+        "pattern": "Hiện tại đơn → do/does; quá khứ đơn → did; thì hoàn thành → have/has/had; động từ be → đảo be lên trước S; có modal → modal lên trước S."
+      }
+    ],
+    "usage": [
+      "**Never / Rarely / Seldom** (hiếm khi) + trợ động từ + S: _Rarely does a government cut taxes during a recession._ Chọn trợ động từ theo thì của câu bình thường (không đảo).",
+      "**Little** (hầu như không biết/không nhận ra) đi với các động từ nhận thức: _Little did they realise that prices would double._ Dùng cho quá khứ, văn kể chuyện.",
+      "**Hardly / Scarcely … when** và **No sooner … than** = “vừa mới … thì”. Vế thứ nhất ở **quá khứ hoàn thành** có đảo (_had + S + V3_), vế thứ hai ở **quá khứ đơn**: _No sooner had the shop opened than customers rushed in._",
+      "**Under no circumstances, at no time, in no way, on no account** (tuyệt đối không): thường đi với **should/must/can**: _Under no circumstances can we offer a refund after 30 days._",
+      "Chỉ đảo **mệnh đề có trạng từ phủ định**. Mệnh đề sau (when/than…) giữ trật tự bình thường.",
+      "Câu đã có nghĩa phủ định rồi thì **không thêm not**: _Never have I seen…_ (không viết _Never have I not seen_)."
+    ],
+    "examples": [
+      {
+        "text": "Never have consumers had so many ways to compare prices.",
+        "translation": "Chưa bao giờ người tiêu dùng có nhiều cách so sánh giá đến thế.",
+        "note": "Never + have + S + V3 (hiện tại hoàn thành)."
+      },
+      {
+        "text": "Rarely does a small business survive without a loyal customer base.",
+        "translation": "Hiếm khi một doanh nghiệp nhỏ tồn tại được mà không có nhóm khách hàng trung thành.",
+        "note": "Hiện tại đơn → mượn trợ động từ does; động từ chính về nguyên mẫu (survive)."
+      },
+      {
+        "text": "Little did the owner know that his main supplier was about to raise prices.",
+        "translation": "Ông chủ hầu như không biết rằng nhà cung cấp chính của mình sắp tăng giá.",
+        "note": "Little did + S + V (quá khứ)."
+      },
+      {
+        "text": "Hardly had the sale started when the website crashed.",
+        "translation": "Đợt giảm giá vừa bắt đầu thì trang web đã bị sập.",
+        "note": "Hardly + had + S + V3 … when + quá khứ đơn."
+      },
+      {
+        "text": "No sooner had the bank raised interest rates than house prices began to fall.",
+        "translation": "Ngân hàng vừa tăng lãi suất thì giá nhà bắt đầu giảm.",
+        "note": "No sooner … than (không dùng when)."
+      },
+      {
+        "text": "Under no circumstances should customers pay in cash before the goods arrive.",
+        "translation": "Trong bất kỳ trường hợp nào khách hàng cũng không nên trả tiền mặt trước khi hàng đến.",
+        "note": "Modal should đảo lên trước chủ ngữ."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Hardly … when vs No sooner … than",
+        "text": "Cùng nghĩa “vừa mới … thì”, cùng cấu trúc **had + S + V3**, nhưng liên từ khác nhau: **hardly / scarcely … when (before)** và **no sooner … than**. Nhầm _no sooner … when_ hoặc _hardly … than_ là lỗi rất hay gặp trong bài điền từ."
+      },
+      {
+        "title": "Câu thường vs câu đảo",
+        "text": "_Consumers rarely read the small print._ (bình thường, nhấn mạnh nhẹ) ≠ _Rarely do consumers read the small print._ (trang trọng, nhấn mạnh). Hai câu cùng nghĩa; chỉ câu thứ hai có đảo ngữ. Nếu trạng từ đứng **giữa câu** (sau chủ ngữ) thì **không** đảo."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Never I have been so disappointed with a service.",
+        "right": "Never have I been so disappointed with a service.",
+        "explain": "Trạng từ phủ định đứng đầu câu → trợ động từ **have** phải đứng trước chủ ngữ I."
+      },
+      {
+        "wrong": "No sooner had the shop opened when the queue formed.",
+        "right": "No sooner had the shop opened than the queue formed.",
+        "explain": "**No sooner** luôn đi với **than**; **when** dùng với hardly/scarcely."
+      },
+      {
+        "wrong": "Rarely the company raises its prices.",
+        "right": "Rarely does the company raise its prices.",
+        "explain": "Thì hiện tại đơn không có trợ động từ sẵn nên phải mượn **does**, động từ chính trở về nguyên mẫu (raise)."
+      }
+    ],
+    "examTip": "Trong bài **điền từ / chọn đáp án** (Reading, Grammar), thấy câu bắt đầu bằng _Never, Rarely, Hardly, No sooner, Under no circumstances…_ hãy tìm ngay **trợ động từ đứng trước chủ ngữ**. Trong **Writing Task 2**, một câu như _Rarely do governments solve inflation by themselves_ ở thân bài đủ để chứng minh cấu trúc nâng cao; đừng lạm dụng.",
+    "scoringPhrases": [
+      "Never before have + S + V3 … — chưa bao giờ trước đây",
+      "Rarely / Seldom does + S + V … — hiếm khi",
+      "No sooner had + S + V3 than … — vừa mới … thì",
+      "Under no circumstances should + S + V … — tuyệt đối không nên"
+    ],
+    "quiz": [
+      {
+        "id": "u10-tq-neg-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Seldom ___ a customer read the whole contract before signing.",
+        "options": ["does", "do", "is", "are"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chủ ngữ _a customer_ số ít nên không dùng _do_.",
+          "2": "Sau _is_ không thể là động từ nguyên mẫu _read_.",
+          "3": "_are_ không hợp với chủ ngữ số ít và không đi với _read_."
+        },
+        "explanation": "Hiện tại đơn + trạng từ hạn chế đứng đầu câu → mượn **does** đứng trước chủ ngữ, động từ chính ở nguyên mẫu: _Seldom does a customer read_.",
+        "theoryTags": ["EN-GR-INVERSION-NEG-U10"]
+      },
+      {
+        "id": "u10-tq-neg-2",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Hardly had she left the shop ___ she realised she had lost her purse.",
+        "options": ["when", "than", "that", "while"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_than_ đi với _no sooner_, không đi với _hardly_.",
+          "2": "_that_ không tạo nghĩa “vừa mới … thì” trong cấu trúc này.",
+          "3": "_while_ nghĩa là “trong khi”, sai nghĩa."
+        },
+        "explanation": "Cấu trúc cố định: **Hardly + had + S + V3 + when + S + V (quá khứ đơn)**.",
+        "theoryTags": ["EN-GR-INVERSION-NEG-U10"]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-INVERSION-FOCUS-U10",
+    "lessonId": "u10-economy",
+    "kind": "grammar",
+    "group": "Đảo ngữ",
+    "title": "Đảo ngữ với Not only … but also, Only + trạng ngữ, Not until",
+    "anchor": "dao-ngu-not-only-only",
+    "summary": "**Not only … but also**, **Only + (after / when / if / by / then…)** và **Not until …** khi đứng đầu câu đều kéo theo **trợ động từ + chủ ngữ** ở mệnh đề chính: _Not only did prices rise, but wages also fell._ _Only when the tax was cut did sales recover._",
+    "source": "English Grammar Profile: Inversion with focusing adverbials (B2–C1)",
+    "intro": "Nhóm này dễ nhầm vì **không phải mệnh đề nào cũng đảo**. Quy tắc gọn: mệnh đề chứa **Only … / Not until …** (when, after, if…) giữ trật tự bình thường, còn **mệnh đề chính đứng sau nó mới đảo**. Người Việt hay đảo nhầm cả hai mệnh đề, hoặc quên đảo mệnh đề chính. Các cấu trúc này đặc biệt hợp với đề kinh tế (nêu hậu quả kép, điều kiện cần để phục hồi).",
+    "forms": [
+      {
+        "label": "Not only … but (also)",
+        "pattern": "Not only + trợ động từ + S + V, but + S + also + V: Not only did the firm cut prices, but it also extended its opening hours."
+      },
+      {
+        "label": "Only + after / when / if / by / then …",
+        "pattern": "Only + trạng ngữ / mệnh đề (S + V, bình thường), + trợ động từ + S + V: Only when prices fell did sales recover."
+      },
+      {
+        "label": "Not until …",
+        "pattern": "Not until + mệnh đề / cụm thời gian, + trợ động từ + S + V: Not until the contract was signed did the supplier deliver."
+      },
+      {
+        "label": "Only then / Only later",
+        "pattern": "Only then / Only later / Only recently + trợ động từ + S + V: Only then did I check the invoice."
+      }
+    ],
+    "usage": [
+      "**Not only … but also**: chỉ đảo **vế đầu**, vế sau giữ trật tự thường: _Not only was the product expensive, but it was also faulty._",
+      "Vế đầu có động từ **be** thì đảo be (_Not only is the phone cheap…_); có động từ thường thì mượn **do/does/did**; có thì hoàn thành thì đảo **have/has/had**.",
+      "**Only + mệnh đề thời gian/điều kiện** (when, after, if): mệnh đề sau Only **không đảo**, mệnh đề chính đảo: _Only if prices stay low will consumers keep buying._",
+      "**Only by + V-ing / Only in this way**: _Only by saving regularly can families protect themselves against rising prices._",
+      "**Not until** = “mãi đến khi … mới”: _Not until the economy recovered did unemployment fall._ Mệnh đề sau Not until đảo, mệnh đề với _until_ thì không.",
+      "Nếu **Not only** đứng trước cụm danh từ (không phải mệnh đề) thì **không đảo**: _Not only the price but also the quality has fallen._"
+    ],
+    "examples": [
+      {
+        "text": "Not only did the supplier raise its prices, but it also reduced the quality of its goods.",
+        "translation": "Nhà cung cấp không chỉ tăng giá mà còn giảm chất lượng hàng hóa.",
+        "note": "Vế đầu đảo với did; vế sau giữ trật tự thường."
+      },
+      {
+        "text": "Not only is online shopping convenient, but it is also usually cheaper.",
+        "translation": "Mua sắm trực tuyến không chỉ tiện lợi mà thường còn rẻ hơn.",
+        "note": "Động từ be: đảo is lên trước it không cần trợ động từ."
+      },
+      {
+        "text": "Only when the government cut the tax did the market begin to recover.",
+        "translation": "Chỉ khi chính phủ giảm thuế thì thị trường mới bắt đầu hồi phục.",
+        "note": "Mệnh đề when giữ nguyên; mệnh đề chính đảo (did the market begin)."
+      },
+      {
+        "text": "Only after the refund had been paid did the customer calm down.",
+        "translation": "Chỉ sau khi tiền hoàn lại được thanh toán thì khách hàng mới bình tĩnh lại.",
+        "note": "Only after + mệnh đề; đảo ở mệnh đề chính."
+      },
+      {
+        "text": "Not until the manager apologised did the customer accept the offer.",
+        "translation": "Mãi đến khi quản lý xin lỗi, khách hàng mới chấp nhận đề nghị.",
+        "note": "Not until + mệnh đề, rồi did + S + V nguyên mẫu."
+      },
+      {
+        "text": "Only by comparing prices can shoppers avoid being overcharged.",
+        "translation": "Chỉ bằng cách so sánh giá, người mua mới tránh được việc bị tính giá quá cao.",
+        "note": "Only by + V-ing; modal can đảo."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Not only + mệnh đề vs Not only + cụm danh từ",
+        "text": "_Not only did the bank lend money, but it also gave advice._ (Not only + mệnh đề → **đảo**). _Not only the bank but also the customers benefited._ (Not only + danh từ chủ ngữ → **không đảo**, động từ chia theo danh từ gần nhất)."
+      },
+      {
+        "title": "Not until vs only when",
+        "text": "Cả hai đều đảo ở mệnh đề chính. **Not until** mang nghĩa phủ định “mãi đến khi mới”, **Only when** mang nghĩa “chỉ khi”. _Not until the price fell did she buy it_ ≈ _Only when the price fell did she buy it_."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Only when the price dropped she bought it.",
+        "right": "Only when the price dropped did she buy it.",
+        "explain": "Sau mệnh đề **Only when …** phải đảo mệnh đề chính: mượn **did**, động từ trở về nguyên mẫu (buy)."
+      },
+      {
+        "wrong": "Not only the company cut prices, but it also hired more staff.",
+        "right": "Not only did the company cut prices, but it also hired more staff.",
+        "explain": "**Not only** + mệnh đề đứng đầu câu cần đảo trợ động từ. Vế sau **but** không đảo."
+      },
+      {
+        "wrong": "Not until did the economy recover did unemployment fall.",
+        "right": "Not until the economy recovered did unemployment fall.",
+        "explain": "Chỉ đảo ở **mệnh đề chính**, không đảo ở mệnh đề đi sau until."
+      }
+    ],
+    "examTip": "Khi gặp đề **viết lại câu** (rewrite) hoặc điền từ có _Not only / Only when / Not until_, tự hỏi: “đâu là mệnh đề chính?” rồi đảo **đúng mệnh đề đó**. Ở **Writing Task 2**, câu _Not only does this policy reduce prices, but it also creates jobs_ vừa đảo ngữ đúng vừa nêu hai lợi ích rõ ràng.",
+    "scoringPhrases": [
+      "Not only does/is/has … but … also … — không những … mà còn",
+      "Only when/after … do/does/did + S + V … — chỉ khi/sau khi",
+      "Not until … does/did + S + V … — mãi đến khi … mới",
+      "Only by + V-ing can + S + V … — chỉ bằng cách …"
+    ],
+    "quiz": [
+      {
+        "id": "u10-tq-focus-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Only after the invoice had been checked ___ the payment.",
+        "options": ["did the manager approve", "the manager approved", "approved the manager", "the manager did approve"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chưa đảo ngữ — sau _Only after …_ mệnh đề chính phải đảo.",
+          "2": "Đảo sai: không thể đặt động từ chính _approved_ lên trước chủ ngữ.",
+          "3": "_did_ đứng sau chủ ngữ là nhấn mạnh thường, không phải đảo ngữ."
+        },
+        "explanation": "Mệnh đề chính sau _Only after + mệnh đề_ đảo trợ động từ: **did + S + V nguyên mẫu** → _did the manager approve_.",
+        "theoryTags": ["EN-GR-INVERSION-FOCUS-U10"]
+      },
+      {
+        "id": "u10-tq-focus-2",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Not only ___ late with the payment, but she also lost her receipt.",
+        "options": ["was she", "she was", "did she", "she did"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chưa đảo ngữ.",
+          "2": "Sau _did_ cần động từ nguyên mẫu, mà _late_ là tính từ — phải đảo động từ be.",
+          "3": "Chưa đảo ngữ và không hợp ngữ pháp."
+        },
+        "explanation": "Vế đầu dùng động từ **be** (_was late_) nên đảo **was** lên trước chủ ngữ: _Not only was she late…_",
+        "theoryTags": ["EN-GR-INVERSION-FOCUS-U10"]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-INVERSION-COND-U10",
+    "lessonId": "u10-economy",
+    "kind": "grammar",
+    "group": "Đảo ngữ",
+    "title": "Đảo ngữ trong câu điều kiện: Should / Were / Had",
+    "anchor": "dao-ngu-dieu-kien",
+    "summary": "Bỏ **if** và đảo trợ động từ lên đầu mệnh đề: **Should + S + V** (loại 1, khả năng thấp/lịch sự), **Were + S + to V / Were + S + adj** (loại 2), **Had + S + V3** (loại 3). Phủ định: đặt **not** sau chủ ngữ — _Had we not…_ (không rút gọn _Hadn't we_).",
+    "source": "English Grammar Profile: Conditionals – inversion (B2–C1)",
+    "intro": "Đảo ngữ điều kiện là cách viết **trang trọng** thay cho _if_, rất hợp với **thư đề nghị, thư khiếu nại** và đoạn kết bài luận. Bạn đã học loại 0, 1, 2, 3 ở bài môi trường; bài này chỉ đổi hình thức: nghĩa của câu **không đổi**. Mẹo nhớ: mệnh đề if có **should / were / had** thì mới đảo được; mệnh đề if hiện tại đơn thông thường (If it rains…) thì không.",
+    "forms": [
+      {
+        "label": "Loại 1 / lịch sự",
+        "pattern": "Should + S + V (nguyên mẫu), S + will / can / V (mệnh lệnh): Should you need help, call us."
+      },
+      {
+        "label": "Loại 2",
+        "pattern": "Were + S + to + V / Were + S + adj, S + would + V: Were prices to rise, demand would fall."
+      },
+      {
+        "label": "Loại 3",
+        "pattern": "Had + S + V3, S + would have + V3: Had the bank acted sooner, we would not have lost money."
+      },
+      {
+        "label": "Dạng phủ định",
+        "pattern": "Had + S + not + V3 / Were + S + not + to V / Should + S + not + V: Had we not cut costs, the firm would have closed."
+      },
+      {
+        "label": "Were it not for / Had it not been for",
+        "pattern": "Were it not for + N (nếu không có) / Had it not been for + N (nếu đã không có): Had it not been for the subsidy, many farms would have closed."
+      }
+    ],
+    "usage": [
+      "**Should + S + V** = _If + S + should / happen to + V_: khả năng xảy ra **thấp** hoặc dùng cho lịch sự trong thư: _Should you require further information, please contact us._",
+      "Với **Should**, vế chính thường là câu mệnh lệnh, will, can, may: _Should prices rise further, the government will introduce a cap._",
+      "**Were + S + to V** thường dùng cho giả định không có thật hoặc khó xảy ra ở hiện tại/tương lai: _Were the bank to raise rates, many families would struggle._ Với **be**: _Were I you, I would complain._",
+      "**Had + S + V3** dùng cho điều **đã không xảy ra** trong quá khứ: _Had I known about the extra fee, I would have chosen another airline._",
+      "Nghĩa phủ định: **not đứng sau chủ ngữ**, không rút gọn: _Had the supplier **not** delivered on time, …_ (không viết _Hadn't the supplier delivered_).",
+      "Không thể đảo ngữ với loại 1 thông thường (If it rains, …) bằng _Does it rain_: chỉ có ba dạng **should / were / had**."
+    ],
+    "examples": [
+      {
+        "text": "Should you have any complaints, please contact our customer service team.",
+        "translation": "Nếu quý khách có bất kỳ khiếu nại nào, xin vui lòng liên hệ nhóm chăm sóc khách hàng.",
+        "note": "= If you should have any complaints… Dùng rất nhiều trong thư."
+      },
+      {
+        "text": "Should the price of fuel rise again, many transport companies will pass the cost on to customers.",
+        "translation": "Nếu giá nhiên liệu lại tăng, nhiều công ty vận tải sẽ chuyển chi phí đó sang khách hàng.",
+        "note": "Should + S + V (rise) — không thêm to hay s."
+      },
+      {
+        "text": "Were the central bank to cut interest rates, more people would be able to afford a home.",
+        "translation": "Nếu ngân hàng trung ương giảm lãi suất, nhiều người sẽ đủ khả năng mua nhà hơn.",
+        "note": "Loại 2: Were + S + to V."
+      },
+      {
+        "text": "Were I a shop owner, I would offer a longer warranty.",
+        "translation": "Nếu tôi là chủ cửa hàng, tôi sẽ cung cấp thời gian bảo hành dài hơn.",
+        "note": "Were I … = If I were …"
+      },
+      {
+        "text": "Had the government acted sooner, inflation would not have reached nine per cent.",
+        "translation": "Nếu chính phủ hành động sớm hơn, lạm phát đã không lên tới chín phần trăm.",
+        "note": "Loại 3 = If the government had acted sooner…"
+      },
+      {
+        "text": "Had it not been for the discount, I would never have bought such an expensive laptop.",
+        "translation": "Nếu không nhờ đợt giảm giá, tôi đã không bao giờ mua chiếc máy tính xách tay đắt như vậy.",
+        "note": "Had it not been for + N."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Should (đảo ngữ) vs should (lời khuyên)",
+        "text": "_You **should** save more._ (khuyên nhủ) ≠ _**Should** you save more, you will …_ (= If you save more…, nghĩa điều kiện). Ở dạng đảo, _should_ đứng **đầu câu** và là dấu hiệu điều kiện."
+      },
+      {
+        "title": "If-clause vs đảo ngữ",
+        "text": "Nghĩa không đổi, chỉ khác **mức trang trọng**: _If you need a refund, contact us._ (trung tính) ≈ _Should you need a refund, contact us._ (trang trọng, hợp thư công việc). Trong **nói** hàng ngày nên dùng if."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Hadn't the supplier delivered on time, we would have lost the contract.",
+        "right": "Had the supplier not delivered on time, we would have lost the contract.",
+        "explain": "Đảo ngữ điều kiện đặt **not** sau chủ ngữ; không dùng dạng rút gọn _hadn't_ đứng đầu câu."
+      },
+      {
+        "wrong": "Should you will need a receipt, ask at the counter.",
+        "right": "Should you need a receipt, ask at the counter.",
+        "explain": "Sau _Should + S_ dùng **động từ nguyên mẫu**, không thêm will."
+      },
+      {
+        "wrong": "Were I would be you, I would complain.",
+        "right": "Were I you, I would complain.",
+        "explain": "_Were I you_ = _If I were you_. Không thêm would vào mệnh đề đảo ngữ."
+      }
+    ],
+    "examTip": "Trong **Writing Task 1** (thư trang trọng), kết thư bằng _Should you require any further information, please do not hesitate to contact me._ là mẫu câu an toàn và ghi điểm. Trong bài **viết lại câu**, thấy _If … had …_ → thử đảo thành _Had + S + V3_; thấy _If I were …_ → _Were I …_; thấy _If you should …_ → _Should you …_.",
+    "scoringPhrases": [
+      "Should you require any further information, please do not hesitate to contact me.",
+      "Should the problem persist, I will have to take further action.",
+      "Were the government to take action, + would …",
+      "Had + S + V3, + would have + V3"
+    ],
+    "quiz": [
+      {
+        "id": "u10-tq-cond-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "___ you need a receipt, please ask at the counter.",
+        "options": ["Should", "Were", "Had", "Do"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_Were_ đi với _to V_ hoặc _I/he/she_, dùng cho giả định loại 2.",
+          "2": "_Had_ cần V3 (loại 3), không hợp với yêu cầu ở hiện tại.",
+          "3": "_Do you need…_ là câu hỏi, không phải mệnh đề điều kiện."
+        },
+        "explanation": "Lời yêu cầu lịch sự, khả năng xảy ra → **Should + S + V** (= If you should need…).",
+        "theoryTags": ["EN-GR-INVERSION-COND-U10"]
+      },
+      {
+        "id": "u10-tq-cond-2",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Had the bank explained the fees, I ___ the account last year.",
+        "options": ["would not have opened", "would not open", "will not open", "had not opened"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Có _last year_ nên là quá khứ; _would not open_ thuộc loại 2.",
+          "2": "_will_ không dùng trong câu điều kiện loại 3.",
+          "3": "_had not opened_ là dạng của mệnh đề if, không phải vế kết quả."
+        },
+        "explanation": "_Had the bank explained_ = _If the bank had explained_ (loại 3) → vế chính **would (not) have + V3**.",
+        "theoryTags": ["EN-GR-INVERSION-COND-U10"]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-INVERSION-SO-U10",
+    "lessonId": "u10-economy",
+    "kind": "grammar",
+    "group": "Đảo ngữ",
+    "title": "Đảo ngữ với So … that, Such … that, Neither / Nor / So + trợ động từ",
+    "anchor": "dao-ngu-so-such-neither",
+    "summary": "**So + adj/adv + trợ động từ/be + S + that …** và **Such + be + N + that …** nhấn mạnh mức độ: _So rapidly did prices rise that…_, _Such was the demand that…_. **Neither / Nor / So + trợ động từ + S** nói “cũng không / cũng vậy” và dùng được cả khi **nói** hàng ngày.",
+    "source": "English Grammar Profile: Inversion – so/such, neither/nor (B1–C1)",
+    "intro": "Hai nhóm này khác nhau về mức trang trọng. **So/Such … that** đảo ngữ là văn viết nhấn mạnh (báo kinh tế, bài luận). **Neither/Nor/So + trợ động từ** thì rất phổ biến trong hội thoại: _So do I_, _Neither can my brother_. Học hai nhóm này giúp bạn có thêm cấu trúc nâng cao “vừa sức” cho Speaking.",
+    "forms": [
+      {
+        "label": "So + adj / adv … that",
+        "pattern": "So + adj + be + S + that + S + V: So high was the price that nobody bought it. / So + adv + trợ động từ + S + V …"
+      },
+      {
+        "label": "Such + be + N … that",
+        "pattern": "Such + be + (a/an) + N + that + S + V: Such was the demand that stores ran out of stock."
+      },
+      {
+        "label": "Neither / Nor + trợ động từ + S",
+        "pattern": "(Câu phủ định), and neither / nor + trợ động từ + S: I can't afford it, and neither can my brother."
+      },
+      {
+        "label": "So + trợ động từ + S",
+        "pattern": "(Câu khẳng định), and so + trợ động từ + S: She invests in shares, and so does her husband."
+      }
+    ],
+    "usage": [
+      "**So + tính từ/trạng từ** đứng đầu → đảo be hoặc trợ động từ: _So expensive was the ticket that she cancelled the trip._",
+      "**Such + be + danh từ**: _Such was the speed of the price rises that families could not plan their budgets._ Danh từ thường là danh từ trừu tượng (demand, speed, scale, popularity).",
+      "Vế **that** không đảo ngữ và nghĩa là “đến nỗi mà”.",
+      "**Neither / Nor** thay cho _also not_; đi sau câu **phủ định**. Chọn trợ động từ giống trợ động từ của câu trước (can't → can, hasn't → has, don't → do).",
+      "**So** + trợ động từ nối với câu **khẳng định**: _He bought a laptop, and so did I._",
+      "Nếu câu trước dùng **động từ thường**, trợ động từ là do/does/did: _Prices didn't fall, and neither did wages._"
+    ],
+    "examples": [
+      {
+        "text": "So rapidly did prices rise that many families had to cut their spending on food.",
+        "translation": "Giá cả tăng nhanh đến mức nhiều gia đình phải cắt giảm chi tiêu cho thực phẩm.",
+        "note": "So + trạng từ + did + S + V."
+      },
+      {
+        "text": "So great was the demand for the new phone that shops ran out of stock within hours.",
+        "translation": "Nhu cầu về chiếc điện thoại mới lớn đến mức các cửa hàng hết hàng chỉ sau vài giờ.",
+        "note": "So + adj + be + S + that."
+      },
+      {
+        "text": "Such was the success of the campaign that the company doubled its production.",
+        "translation": "Chiến dịch thành công đến mức công ty đã tăng gấp đôi sản lượng.",
+        "note": "Such + was + N + that."
+      },
+      {
+        "text": "Our rent hasn't gone down, and neither have our bills.",
+        "translation": "Tiền thuê nhà của chúng tôi chưa giảm, và các hóa đơn cũng vậy.",
+        "note": "hasn't → neither have (chủ ngữ bills số nhiều)."
+      },
+      {
+        "text": "I don't trust online ads, and neither does my sister.",
+        "translation": "Tôi không tin quảng cáo trực tuyến, và chị tôi cũng vậy.",
+        "note": "don't → neither does + S số ít."
+      },
+      {
+        "text": "She saves ten per cent of her salary, and so do most of her colleagues.",
+        "translation": "Cô ấy tiết kiệm mười phần trăm lương, và hầu hết đồng nghiệp cũng vậy.",
+        "note": "Câu khẳng định + so do."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "So vs Such",
+        "text": "**So** + tính từ/trạng từ: _So cheap was the offer…_ **Such** + (a/an) + (tính từ) + danh từ: _Such a cheap offer was hard to refuse._ Trong dạng đảo ngữ, **Such** thường đi trực tiếp với be: _Such was the scale of…_."
+      },
+      {
+        "title": "Neither vs So",
+        "text": "**Neither/Nor** đi sau câu **phủ định**, **So** đi sau câu **khẳng định**. _I like it, so do I_ sai. Đúng: _She likes it, and so do I._ / _She doesn't like it, and neither do I._"
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "So high the price was that nobody bought it.",
+        "right": "So high was the price that nobody bought it.",
+        "explain": "Khi **So + tính từ** đứng đầu câu, đảo **be** lên trước chủ ngữ."
+      },
+      {
+        "wrong": "I don't like shopping, and neither I do.",
+        "right": "I don't like shopping, and neither do I.",
+        "explain": "Sau neither/nor phải đảo: **trợ động từ + chủ ngữ**."
+      },
+      {
+        "wrong": "She doesn't buy brands, and so does her friend.",
+        "right": "She doesn't buy brands, and neither does her friend.",
+        "explain": "Vế trước **phủ định** nên dùng **neither/nor**, không dùng so."
+      }
+    ],
+    "examTip": "Trong **Speaking Part 1–2**, _So do I_, _Neither do I_, _So have I_ là cách phản hồi tự nhiên, ghi điểm ngữ pháp mà không khó. Trong **Writing**, _So … that_ đảo ngữ thích hợp cho một câu nhấn mạnh mức độ nghiêm trọng của lạm phát, thất nghiệp hoặc nhu cầu tiêu dùng.",
+    "scoringPhrases": [
+      "So + adj + be + S + that … — đến mức mà",
+      "Such was the + N + that … — … lớn đến mức",
+      "… , and neither/nor do/does/did + S — và … cũng không",
+      "… , and so do/does/did + S — và … cũng vậy"
+    ],
+    "quiz": [
+      {
+        "id": "u10-tq-so-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "So high ___ the price that nobody bought it.",
+        "options": ["was", "did", "is", "had"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_did_ chỉ dùng với động từ thường, còn đây là tính từ _high_ đi với be.",
+          "2": "Sai thì: _bought_ là quá khứ nên be phải là _was_.",
+          "3": "_had_ không đi với tính từ _high_ ở dạng đảo ngữ này."
+        },
+        "explanation": "**So + adj + be + S + that**; câu ở quá khứ → _So high **was** the price that…_",
+        "theoryTags": ["EN-GR-INVERSION-SO-U10"]
+      },
+      {
+        "id": "u10-tq-so-2",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "I don't trust online ads, and ___ my sister.",
+        "options": ["neither does", "so does", "neither do", "nor she does"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Câu trước phủ định nên không dùng _so_.",
+          "2": "Chủ ngữ _my sister_ số ít → _does_, không phải _do_.",
+          "3": "Sau _nor_ phải đảo trợ động từ lên trước chủ ngữ."
+        },
+        "explanation": "Câu trước phủ định → **neither + trợ động từ + S**; chủ ngữ số ít → _neither does my sister_.",
+        "theoryTags": ["EN-GR-INVERSION-SO-U10"]
+      }
+    ]
+  },
+  {
+    "id": "EN-VO-U10",
+    "lessonId": "u10-economy",
+    "kind": "vocabulary",
+    "title": "Từ vựng & collocation chủ đề Kinh tế & tiêu dùng",
+    "anchor": "tu-vung-kinh-te",
+    "summary": "Khoảng 30 từ/cụm B1–B2 về kinh tế vĩ mô, mua bán – tiêu dùng, tiền bạc cá nhân. Học theo **collocation** (make a profit, stick to a budget, claim compensation, cost of living) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
+    "intro": "Chủ đề **kinh tế và tiêu dùng** thường xuất hiện trong bài Nghe (mua sắm, quảng cáo), bài Đọc (giá cả, việc làm), **thư đề nghị/khiếu nại** (Writing Task 1) và luận về chi tiêu, quảng cáo, thương mại. Từ vựng chia thành ba nhóm: kinh tế chung, mua bán – dịch vụ, và tiền bạc cá nhân. Hãy học cả cụm động từ + danh từ thay vì từng từ riêng lẻ.",
+    "usage": [
+      "**Kinh tế chung**: _the economy grows / shrinks, inflation rises, enter a recession, high unemployment, a shortage of workers, imports and exports_.",
+      "**Mua bán**: _make a purchase, offer a discount, issue an invoice, a two-year warranty, request / claim a refund, brand loyalty_.",
+      "**Tiền bạc cá nhân**: _stick to a budget, cut down on expenses, save money, put money into savings, get into debt, can / cannot afford sth, cost of living_.",
+      "**Khiếu nại**: _be overcharged, demand / claim compensation, a faulty product, a late delivery_.",
+      "**Từ loại**: _economy – economic – economical (tiết kiệm) – economist; consume – consumer – consumption; invest – investment – investor_.",
+      "**Cụm giới từ**: _invest in, spend … on, pay for, afford to V, compensation for_."
+    ],
+    "examples": [
+      {
+        "text": "Rising inflation has pushed up the cost of living for ordinary families.",
+        "translation": "Lạm phát gia tăng đã đẩy chi phí sinh hoạt của các gia đình bình thường lên cao."
+      },
+      {
+        "text": "If a product is faulty, customers are entitled to a full refund or compensation.",
+        "translation": "Nếu sản phẩm bị lỗi, khách hàng có quyền được hoàn tiền đầy đủ hoặc bồi thường."
+      },
+      {
+        "text": "To stick to a tight budget, she cut down on unnecessary expenses.",
+        "translation": "Để bám sát ngân sách eo hẹp, cô ấy cắt giảm các khoản chi không cần thiết."
+      },
+      {
+        "text": "The country imports most of its oil but exports large quantities of rice.",
+        "translation": "Quốc gia này nhập khẩu phần lớn dầu mỏ nhưng xuất khẩu lượng lớn gạo."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "make a refund / do a profit",
+        "right": "give / claim a refund; make a profit",
+        "explain": "Collocation: **make** a profit, **claim/get/give** a refund. Không thay thế bằng _do_ hoặc _win_."
+      },
+      {
+        "wrong": "I can't afford to buying a new car.",
+        "right": "I can't afford to buy a new car. / I can't afford a new car.",
+        "explain": "**afford** đi với **to V** hoặc danh từ, không đi với V-ing."
+      },
+      {
+        "wrong": "an economic holiday (kỳ nghỉ tiết kiệm)",
+        "right": "an economical holiday / a budget holiday",
+        "explain": "**economic** = thuộc kinh tế; **economical** = tiết kiệm, rẻ. Nhầm hai từ này rất phổ biến."
+      }
+    ],
+    "examTip": "Khi đề hỏi về giá cả hoặc chi tiêu, hãy dùng ít nhất 3 collocation đúng (_cut down on expenses, stick to a budget, the cost of living_) thay vì lặp _money_ và _expensive_. Trong thư khiếu nại, nhớ bộ từ **refund – replacement – compensation – overcharge – warranty**.",
+    "scoringPhrases": [
+      "The cost of living has risen sharply in recent years.",
+      "Consumers are increasingly reluctant to spend money on non-essential goods.",
+      "Unemployment and inflation remain major economic concerns.",
+      "I would like to request a full refund / compensation for the inconvenience."
+    ],
+    "quiz": [
+      {
+        "id": "u10-tq-vo-1",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "When the economy shrinks for two quarters in a row, we say it is in a ___.",
+        "options": ["recession", "inflation", "supplier", "warranty"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_inflation_ = lạm phát (giá tăng), không phải kinh tế thu hẹp.",
+          "2": "_supplier_ = nhà cung cấp.",
+          "3": "_warranty_ = bảo hành."
+        },
+        "explanation": "Nền kinh tế thu hẹp liên tục trong nhiều quý gọi là **recession** (suy thoái).",
+        "theoryTags": ["EN-VO-U10"]
+      },
+      {
+        "id": "u10-tq-vo-2",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "A shop can ___ a profit only if its income is higher than its costs.",
+        "options": ["make", "do", "take", "give"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không có collocation _do a profit_.",
+          "2": "_take a profit_ không phải cách nói thông dụng với nghĩa này.",
+          "3": "_give a profit_ không tự nhiên."
+        },
+        "explanation": "Collocation cố định: **make a profit** (có lãi).",
+        "theoryTags": ["EN-VO-U10"]
+      }
+    ]
+  },
+  {
+    "id": "EN-SK-READ-WRITER-U10",
+    "lessonId": "u10-economy",
+    "kind": "skill",
+    "group": "Đọc",
+    "title": "Đọc: quan điểm tác giả, câu NOT/EXCEPT và đối chiếu số liệu",
+    "anchor": "doc-quan-diem-tac-gia",
+    "summary": "Ba dạng câu khó trong VSTEP Reading: câu hỏi **thái độ / quan điểm tác giả**, câu **NOT / EXCEPT** (chọn đáp án **không** có trong bài) và câu **số liệu** (đối chiếu con số, phần trăm đã được paraphrase). Cả ba đều cần đọc đúng câu liên quan và **loại trừ**.",
+    "intro": "Sau kỹ năng ý chính và suy luận (bài môi trường), bài này luyện thêm ba dạng thường làm mất điểm. Với đề kinh tế/tiêu dùng, bài đọc hay có **số liệu** (per cent, a third, doubled), **quan điểm trái chiều** (supporters say… critics fear…) và nhiều ý liệt kê, nên rất dễ gặp ba dạng này.",
+    "usage": [
+      "**Quan điểm tác giả (attitude, tone)**: để ý từ đánh giá (_worrying, encouraging, unfair, impressive_), từ giảm nhẹ (_seem, perhaps_) và liên từ nhượng bộ (_however, although_). Phân biệt **tác giả nói** với **người được trích dẫn nói** (supporters say…, critics fear…).",
+      "**NOT / EXCEPT**: đánh dấu từng đáp án A, B, C, D, **tìm từng ý trong bài**; ba ý có trong bài, ý còn lại là đáp án. Không chọn ý “nghe sai” theo kiến thức riêng.",
+      "**Số liệu**: đề thường **paraphrase** con số: _a quarter_ = 25%; _doubled_ = tăng gấp đôi; _almost a tenth_ ≈ gần 10%; _fell by 85%_ ≠ _fell to 85%_. Gạch dưới giới từ **by / to / from**.",
+      "**Từ gây bẫy**: _all, always, never, only, completely_ (tuyệt đối) thường sai; _some, may, tend to_ thường đúng hơn.",
+      "**Thứ tự đoạn**: mỗi đoạn thường có một ý chính; câu số liệu thường ở **đoạn giữa**, quan điểm trái chiều ở **đoạn cuối**."
+    ],
+    "examples": [
+      {
+        "text": "“Sales rose by an average of 20 per cent.” → Đúng: sales increased by one fifth. Sai: sales reached 20 per cent of the total.",
+        "translation": "“Doanh số tăng trung bình 20%.” → Đúng: tăng một phần năm. Sai: đạt 20% tổng doanh số.",
+        "note": "**by** = mức tăng; **to** = mức cuối cùng."
+      },
+      {
+        "text": "“Supporters say the rules will protect shoppers; critics fear they will make credit harder to obtain.”",
+        "translation": "“Người ủng hộ nói quy định sẽ bảo vệ người mua; người phản đối lo rằng chúng sẽ khiến việc vay khó hơn.”",
+        "note": "Đây là ý kiến của **hai nhóm**, không phải của tác giả. Câu hỏi “tác giả nghĩ gì” cần dấu hiệu khác."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Tác giả nói vs người được trích dẫn nói",
+        "text": "Câu hỏi _What does the writer think?_ cần từ đánh giá của **người viết** (_worryingly, unfortunately_). Câu hỏi _What do critics say?_ chỉ cần tìm ý của **nhóm đó**."
+      },
+      {
+        "title": "NOT/EXCEPT vs câu thông thường",
+        "text": "Câu thông thường tìm **một** ý đúng. Câu NOT/EXCEPT phải xác nhận **ba** ý có trong bài rồi chọn ý còn lại, nên cần nhiều thời gian hơn: để câu này làm sau."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Chọn ý của người được trích dẫn làm quan điểm của tác giả.",
+        "right": "Tìm từ đánh giá của người viết; nếu bài chỉ nêu hai phía thì tác giả trung lập.",
+        "explain": "Đề hay đặt bẫy “critics fear…” để học viên tưởng đó là ý kiến tác giả."
+      },
+      {
+        "wrong": "Đọc phần trăm mà bỏ qua giới từ: “fell by 85%” hiểu là “còn 85%”.",
+        "right": "**by** = mức thay đổi; **to** = giá trị sau thay đổi.",
+        "explain": "Giảm 85% nghĩa là còn 15%, không phải 85%."
+      },
+      {
+        "wrong": "Ở câu NOT/EXCEPT, chọn đáp án đầu tiên mà mình thấy có trong bài.",
+        "right": "Chọn đáp án **không có** trong bài.",
+        "explain": "Đọc kỹ câu hỏi; đây là dạng đảo ngược yêu cầu."
+      }
+    ],
+    "examTip": "Khi gặp câu NOT/EXCEPT hoặc số liệu, **gạch chân** từ khóa trong câu hỏi trước rồi quét bài. Gặp câu quan điểm tác giả, hãy tìm từ cảm xúc và từ nhượng bộ. Nếu còn hai đáp án, chọn đáp án **ít tuyệt đối** hơn.",
+    "scoringPhrases": [
+      "The writer's attitude towards … is … — thái độ của tác giả",
+      "According to the passage, which … is NOT mentioned?",
+      "The figure of … per cent refers to …",
+      "It can be inferred from the final paragraph that …"
+    ],
+    "quiz": [
+      {
+        "id": "u10-tq-rd-1",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 3,
+        "prompt": "The report says prices “climbed by almost a tenth” last year. Which figure matches this?",
+        "options": ["about 10%", "about 1%", "about 50%", "about 25%"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "1% chỉ bằng một phần trăm của tổng, không phải một phần mười.",
+          "2": "50% là một nửa, quá lớn.",
+          "3": "25% là một phần tư."
+        },
+        "explanation": "_a tenth_ = một phần mười = 10%; _almost_ = gần bằng; _by_ = mức tăng.",
+        "theoryTags": ["EN-SK-READ-WRITER-U10"]
+      },
+      {
+        "id": "u10-tq-rd-2",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 3,
+        "prompt": "“The shop offers free delivery, a one-year warranty and a 30-day return policy.” Which of the following is NOT mentioned?",
+        "options": ["a loyalty card", "free delivery", "a one-year warranty", "a 30-day return policy"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Free delivery có trong bài.",
+          "2": "One-year warranty có trong bài.",
+          "3": "30-day return policy có trong bài."
+        },
+        "explanation": "Ba ý (free delivery, warranty, return policy) đều được nêu; **a loyalty card** không xuất hiện nên là đáp án của câu NOT.",
+        "theoryTags": ["EN-SK-READ-WRITER-U10"]
+      }
+    ]
+  },
+  {
+    "id": "EN-WR-T1-REQUEST-U10",
+    "lessonId": "u10-economy",
+    "kind": "skill",
+    "group": "Viết",
+    "title": "Viết thư đề nghị / yêu cầu (VSTEP Writing Task 1)",
+    "anchor": "thu-de-nghi-yeu-cau",
+    "summary": "Thư đề nghị / yêu cầu trang trọng dài **ít nhất 120 từ**, gồm: lời chào đúng → lý do viết → trình bày vấn đề (có chi tiết) → **yêu cầu cụ thể** bằng ngôn ngữ lịch sự → kết thư (mong hồi âm, hạn chót) → ký tên. **Dear Sir or Madam → Yours faithfully; Dear Mr/Ms X → Yours sincerely.**",
+    "intro": "Task 1 chấm theo bốn tiêu chí: hoàn thành yêu cầu đề, tổ chức, từ vựng, ngữ pháp. Thư đề nghị/yêu cầu (hoàn tiền, đổi hàng, hỏi thông tin, xin gia hạn) cần **giọng trang trọng nhưng kiên quyết**: không giận dữ, không viết tắt, mỗi yêu cầu nêu **rõ ràng** và có lý do. Bài này kết hợp với đảo ngữ điều kiện (**Should you…**) và phủ định (**Not only … but also**) để nâng điểm ngữ pháp.",
+    "forms": [
+      {
+        "label": "Chào và lý do viết",
+        "pattern": "Dear Sir or Madam, / Dear Mr Hall, → I am writing to request / complain about / enquire about …"
+      },
+      {
+        "label": "Trình bày vấn đề",
+        "pattern": "I bought … on [date] from … (order no. …). Unfortunately, … Not only … but also … (chi tiết cụ thể, 3–4 câu)"
+      },
+      {
+        "label": "Yêu cầu cụ thể",
+        "pattern": "I would be grateful if you could … / I would like you to … / I would appreciate it if you would … + hạn chót: within 7 days."
+      },
+      {
+        "label": "Kết thư",
+        "pattern": "Should you require any further information, please do not hesitate to contact me. I look forward to hearing from you. Yours faithfully / sincerely, + họ tên"
+      }
+    ],
+    "usage": [
+      "**Mở đầu bằng lý do**: câu đầu nói ngay mục đích (_I am writing to request a refund for…_), không kể lể dài.",
+      "**Trình bày vấn đề đủ chi tiết**: ngày mua, mã đơn, tình trạng lỗi, số tiền; mỗi ý một câu, dùng từ nối (_Firstly, In addition, Moreover_).",
+      "**Yêu cầu lịch sự nhưng rõ**: _I would be grateful if you could…_, _I would appreciate it if you would…_, _Could you please…_; tránh _I want_, _You must_.",
+      "**Nêu hạn chót hoặc hành động tiếp theo**: _within seven working days_, _otherwise I will contact the consumer protection agency_ (nhẹ nhàng, không đe dọa).",
+      "**Đảo ngữ**: một câu như _Should you require proof of purchase, I can send a copy_ hoặc _Had I known about the extra charge, I would not have ordered_ là đủ.",
+      "**Kết thư**: Dear Sir or Madam → **Yours faithfully**; Dear Mr/Ms + họ → **Yours sincerely**. Viết tên đầy đủ ở dưới.",
+      "Phải **trả lời đủ các ý đề cho** (thường 3 ý); mỗi ý một đoạn hoặc một nhóm câu."
+    ],
+    "examples": [
+      {
+        "text": "I am writing to request a refund for a washing machine that I purchased from your online store on 5 March.",
+        "translation": "Tôi viết thư này để yêu cầu hoàn tiền cho chiếc máy giặt mà tôi đã mua tại cửa hàng trực tuyến của quý công ty vào ngày 5 tháng 3.",
+        "note": "Câu mở đầu: nêu mục đích + chi tiết đơn hàng."
+      },
+      {
+        "text": "Not only was the machine delivered three days late, but its door was also badly scratched.",
+        "translation": "Máy không những được giao muộn ba ngày mà cửa máy còn bị trầy xước nặng.",
+        "note": "Đảo ngữ Not only trong phần mô tả vấn đề."
+      },
+      {
+        "text": "I would be grateful if you could send a replacement within seven days.",
+        "translation": "Tôi sẽ rất biết ơn nếu quý công ty có thể gửi sản phẩm thay thế trong vòng bảy ngày.",
+        "note": "Yêu cầu lịch sự có hạn chót."
+      },
+      {
+        "text": "Should you require any further information, please do not hesitate to contact me.",
+        "translation": "Nếu quý công ty cần thêm thông tin, xin đừng ngần ngại liên hệ tôi.",
+        "note": "Đảo ngữ điều kiện ở kết thư."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Yêu cầu lịch sự vs thô lỗ",
+        "text": "_Send me a replacement now._ (mệnh lệnh, thô lỗ) ≠ _I would be grateful if you could send me a replacement as soon as possible._ (lịch sự, nhưng vẫn rõ yêu cầu). Thư trang trọng luôn chọn dạng sau."
+      },
+      {
+        "title": "Yours faithfully vs Yours sincerely",
+        "text": "**faithfully** khi mở đầu _Dear Sir or Madam_ (không biết tên người nhận); **sincerely** khi mở đầu _Dear Mr/Ms + họ_."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "I want my money back immediately because your product is rubbish.",
+        "right": "I would like to request a full refund as the product was faulty.",
+        "explain": "Thư trang trọng không dùng lời lẽ gay gắt; nêu lý do khách quan (faulty, damaged)."
+      },
+      {
+        "wrong": "Dear Sir or Madam, … Yours sincerely, John",
+        "right": "Dear Sir or Madam, … Yours faithfully, John Nguyen",
+        "explain": "Không biết tên người nhận → **Yours faithfully**; ký tên đầy đủ."
+      },
+      {
+        "wrong": "I'm writing 'cause the delivery was late & I'd like a refund.",
+        "right": "I am writing because the delivery was late, and I would like to request a refund.",
+        "explain": "Không viết tắt, không dùng ký hiệu & hay từ thân mật trong thư trang trọng."
+      }
+    ],
+    "examTip": "Quản lý thời gian: **3 phút lập dàn ý (3 ý đề cho), 15 phút viết, 2 phút kiểm tra**. Đếm chắc **≥ 120 từ** (nên 140–170). Kiểm tra ba lỗi hay mất điểm: sai kết thư (faithfully/sincerely), viết tắt, và quên một ý đề yêu cầu.",
+    "scoringPhrases": [
+      "I am writing to request / complain about / enquire about …",
+      "I would be grateful if you could … / I would appreciate it if you would …",
+      "I look forward to hearing from you at your earliest convenience.",
+      "Should you require any further information, please do not hesitate to contact me."
+    ],
+    "quiz": [
+      {
+        "id": "u10-tq-wr-1",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "A letter begins “Dear Mr Hall,”. Which closing is correct?",
+        "options": ["Yours sincerely", "Yours faithfully", "See you soon", "Love"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_Yours faithfully_ chỉ dùng khi mở đầu bằng _Dear Sir or Madam_.",
+          "2": "Quá thân mật cho thư trang trọng.",
+          "3": "Dùng với bạn thân hoặc người thân, không dùng trong thư công việc."
+        },
+        "explanation": "Biết tên người nhận (Dear Mr Hall) → kết **Yours sincerely**.",
+        "theoryTags": ["EN-WR-T1-REQUEST-U10"]
+      },
+      {
+        "id": "u10-tq-wr-2",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Which sentence is the politest way to make a request in a formal letter?",
+        "options": [
+          "I would be grateful if you could send me a replacement.",
+          "You must send me a replacement.",
+          "I want a replacement now.",
+          "Send me a replacement immediately."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_You must_ là mệnh lệnh, không lịch sự.",
+          "2": "_I want … now_ quá trực tiếp.",
+          "3": "Câu mệnh lệnh trần trụi, không hợp thư trang trọng."
+        },
+        "explanation": "Cấu trúc lịch sự chuẩn: **I would be grateful if you could + V**.",
+        "theoryTags": ["EN-WR-T1-REQUEST-U10"]
+      }
+    ]
+  }
+]

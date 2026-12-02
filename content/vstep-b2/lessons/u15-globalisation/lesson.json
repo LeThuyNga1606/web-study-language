@@ -1,0 +1,519 @@
+{
+  "id": "u15-globalisation",
+  "objectives": [
+    "Dùng đúng các collocation B2 với make / do / take / have / play / pay khi nói và viết về toàn cầu hóa (make a decision, do business, take advantage of, play a role in…).",
+    "Dùng đúng cặp tính từ/trạng từ + danh từ (fierce competition, high unemployment, highly skilled, deeply rooted) và giới từ đi kèm động từ/tính từ/danh từ (depend on, lead to, benefit from, access to, an increase in).",
+    "Dùng chính xác khoảng 30 từ và cụm B1–B2 về thương mại, văn hóa, di cư, doanh nghiệp (outsource, tariff, brain drain, cultural identity, widen the gap…).",
+    "Đọc hiểu: đoán nghĩa từ trong ngữ cảnh, suy ra thái độ của tác giả trong bài đọc VSTEP về toàn cầu hóa.",
+    "Viết bài luận tổng hợp (thảo luận hai quan điểm + nêu ý kiến riêng) đủ 5 đoạn, ít nhất 250 từ, và trả lời Speaking Part 1 bằng câu trả lời mở rộng có collocation chính xác."
+  ],
+  "warmUp": "Hãy nghĩ tới ba thứ bạn dùng hôm nay có nguồn gốc từ nước ngoài (điện thoại, quần áo, món ăn…). Thử nói bằng tiếng Anh: “Globalisation has had a big impact on my life because …” và “One disadvantage of globalisation is that …”.",
+  "vocab": [
+    {
+      "id": "u15-v01",
+      "word": "globalisation",
+      "pos": "n",
+      "ipa": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+      "meaning": "toàn cầu hóa",
+      "example": "Globalisation has connected markets and cultures around the world.",
+      "exampleTranslation": "Toàn cầu hóa đã kết nối thị trường và văn hóa khắp thế giới.",
+      "collocations": [
+        "the effects of globalisation",
+        "economic globalisation",
+        "globalise (v), global (adj)"
+      ]
+    },
+    {
+      "id": "u15-v02",
+      "word": "multinational corporation",
+      "pos": "n",
+      "ipa": "/ˌmʌltiˈnæʃnəl ˌkɔːpəˈreɪʃn/",
+      "meaning": "tập đoàn đa quốc gia",
+      "example": "Many multinational corporations have factories in several countries.",
+      "exampleTranslation": "Nhiều tập đoàn đa quốc gia có nhà máy ở nhiều nước.",
+      "collocations": [
+        "a giant multinational corporation",
+        "multinational companies"
+      ]
+    },
+    {
+      "id": "u15-v03",
+      "word": "import",
+      "pos": "v, n",
+      "ipa": "/ɪmˈpɔːt/ (v) – /ˈɪmpɔːt/ (n)",
+      "meaning": "nhập khẩu; hàng nhập khẩu",
+      "example": "The country imports most of its oil from abroad.",
+      "exampleTranslation": "Đất nước này nhập khẩu phần lớn dầu từ nước ngoài.",
+      "collocations": [
+        "import goods / food / oil",
+        "cheap imports",
+        "ban / restrict imports"
+      ]
+    },
+    {
+      "id": "u15-v04",
+      "word": "export",
+      "pos": "v, n",
+      "ipa": "/ɪkˈspɔːt/ (v) – /ˈekspɔːt/ (n)",
+      "meaning": "xuất khẩu; hàng xuất khẩu",
+      "example": "Vietnam exports rice and coffee to dozens of countries.",
+      "exampleTranslation": "Việt Nam xuất khẩu gạo và cà phê sang hàng chục quốc gia.",
+      "collocations": [
+        "export goods to …",
+        "a major export",
+        "export earnings"
+      ]
+    },
+    {
+      "id": "u15-v05",
+      "word": "trade",
+      "pos": "n, v",
+      "ipa": "/treɪd/",
+      "meaning": "thương mại; buôn bán",
+      "example": "International trade has grown rapidly since the 1990s.",
+      "exampleTranslation": "Thương mại quốc tế đã tăng nhanh kể từ thập niên 1990.",
+      "collocations": [
+        "international / world trade",
+        "trade with …",
+        "a trade agreement / deal"
+      ]
+    },
+    {
+      "id": "u15-v06",
+      "word": "tariff",
+      "pos": "n",
+      "ipa": "/ˈtærɪf/",
+      "meaning": "thuế quan (thuế đánh vào hàng nhập khẩu)",
+      "example": "The government raised tariffs on foreign cars to protect local makers.",
+      "exampleTranslation": "Chính phủ tăng thuế quan lên ô tô nước ngoài để bảo vệ nhà sản xuất trong nước.",
+      "collocations": [
+        "impose / cut tariffs",
+        "tariffs on imports",
+        "a tariff barrier"
+      ]
+    },
+    {
+      "id": "u15-v07",
+      "word": "outsource",
+      "pos": "v",
+      "ipa": "/ˈaʊtsɔːs/",
+      "meaning": "thuê ngoài (giao một phần công việc cho công ty khác, thường ở nước ngoài)",
+      "example": "Some banks outsource their customer service to call centres abroad.",
+      "exampleTranslation": "Một số ngân hàng thuê ngoài dịch vụ khách hàng cho các trung tâm cuộc gọi ở nước ngoài.",
+      "collocations": [
+        "outsource work / production",
+        "outsource sth to …",
+        "outsourcing (n)"
+      ]
+    },
+    {
+      "id": "u15-v08",
+      "word": "foreign investment",
+      "pos": "n",
+      "ipa": "/ˌfɒrən ɪnˈvestmənt/",
+      "meaning": "đầu tư nước ngoài",
+      "example": "Foreign investment has created thousands of jobs in the region.",
+      "exampleTranslation": "Đầu tư nước ngoài đã tạo ra hàng nghìn việc làm trong vùng.",
+      "collocations": [
+        "attract foreign investment",
+        "foreign direct investment (FDI)",
+        "invest in …"
+      ]
+    },
+    {
+      "id": "u15-v09",
+      "word": "free trade",
+      "pos": "n",
+      "ipa": "/ˌfriː ˈtreɪd/",
+      "meaning": "thương mại tự do",
+      "example": "Supporters of free trade say it lowers prices for consumers.",
+      "exampleTranslation": "Người ủng hộ thương mại tự do nói rằng nó làm giảm giá cho người tiêu dùng.",
+      "collocations": [
+        "a free trade agreement",
+        "promote / support free trade"
+      ]
+    },
+    {
+      "id": "u15-v10",
+      "word": "economic growth",
+      "pos": "n",
+      "ipa": "/ˌiːkəˈnɒmɪk ɡrəʊθ/",
+      "meaning": "tăng trưởng kinh tế",
+      "example": "Tourism has contributed to rapid economic growth in the area.",
+      "exampleTranslation": "Du lịch đã góp phần vào tăng trưởng kinh tế nhanh ở khu vực này.",
+      "collocations": [
+        "boost / promote economic growth",
+        "rapid / sustained economic growth",
+        "slow economic growth"
+      ]
+    },
+    {
+      "id": "u15-v11",
+      "word": "competitive",
+      "pos": "adj",
+      "ipa": "/kəmˈpetətɪv/",
+      "meaning": "có tính cạnh tranh; cạnh tranh gay gắt",
+      "example": "The mobile phone market is extremely competitive.",
+      "exampleTranslation": "Thị trường điện thoại di động cực kỳ cạnh tranh.",
+      "collocations": [
+        "a highly competitive market",
+        "competitive prices",
+        "competition (n), compete (v)"
+      ]
+    },
+    {
+      "id": "u15-v12",
+      "word": "consumer",
+      "pos": "n",
+      "ipa": "/kənˈsjuːmə(r)/",
+      "meaning": "người tiêu dùng",
+      "example": "Consumers now have a much wider choice of products.",
+      "exampleTranslation": "Người tiêu dùng giờ có nhiều lựa chọn sản phẩm hơn hẳn.",
+      "collocations": [
+        "consumer goods / demand",
+        "consumer habits",
+        "protect consumers"
+      ]
+    },
+    {
+      "id": "u15-v13",
+      "word": "goods",
+      "pos": "n (pl)",
+      "ipa": "/ɡʊdz/",
+      "meaning": "hàng hóa",
+      "example": "The port handles goods from more than fifty countries.",
+      "exampleTranslation": "Cảng này xử lý hàng hóa từ hơn năm mươi quốc gia.",
+      "collocations": [
+        "consumer goods",
+        "export / import goods",
+        "goods and services"
+      ]
+    },
+    {
+      "id": "u15-v14",
+      "word": "workforce",
+      "pos": "n",
+      "ipa": "/ˈwɜːkfɔːs/",
+      "meaning": "lực lượng lao động",
+      "example": "The company has a young and highly skilled workforce.",
+      "exampleTranslation": "Công ty có một lực lượng lao động trẻ và tay nghề cao.",
+      "collocations": [
+        "a skilled / unskilled workforce",
+        "join the workforce",
+        "the global workforce"
+      ]
+    },
+    {
+      "id": "u15-v15",
+      "word": "cheap labour",
+      "pos": "n",
+      "ipa": "/ˌtʃiːp ˈleɪbə(r)/",
+      "meaning": "nhân công giá rẻ",
+      "example": "Many firms move production to countries with cheap labour.",
+      "exampleTranslation": "Nhiều công ty chuyển sản xuất sang các nước có nhân công giá rẻ.",
+      "collocations": [
+        "rely on cheap labour",
+        "a source of cheap labour",
+        "labour costs"
+      ]
+    },
+    {
+      "id": "u15-v16",
+      "word": "migration",
+      "pos": "n",
+      "ipa": "/maɪˈɡreɪʃn/",
+      "meaning": "sự di cư",
+      "example": "Migration from rural areas to cities has increased sharply.",
+      "exampleTranslation": "Làn sóng di cư từ nông thôn ra thành thị đã tăng mạnh.",
+      "collocations": [
+        "international / mass migration",
+        "migrate (v), migrant (n)",
+        "a migrant worker"
+      ]
+    },
+    {
+      "id": "u15-v17",
+      "word": "brain drain",
+      "pos": "n",
+      "ipa": "/ˈbreɪn dreɪn/",
+      "meaning": "chảy máu chất xám",
+      "example": "Poorer countries often suffer from a brain drain when graduates move abroad.",
+      "exampleTranslation": "Các nước nghèo thường chịu cảnh chảy máu chất xám khi sinh viên tốt nghiệp ra nước ngoài.",
+      "collocations": [
+        "suffer from a brain drain",
+        "prevent / reverse the brain drain"
+      ]
+    },
+    {
+      "id": "u15-v18",
+      "word": "cultural identity",
+      "pos": "n",
+      "ipa": "/ˌkʌltʃərəl aɪˈdentəti/",
+      "meaning": "bản sắc văn hóa",
+      "example": "Language is an important part of a nation's cultural identity.",
+      "exampleTranslation": "Ngôn ngữ là một phần quan trọng trong bản sắc văn hóa của một dân tộc.",
+      "collocations": [
+        "lose / preserve cultural identity",
+        "a strong sense of cultural identity"
+      ]
+    },
+    {
+      "id": "u15-v19",
+      "word": "cultural diversity",
+      "pos": "n",
+      "ipa": "/ˌkʌltʃərəl daɪˈvɜːsəti/",
+      "meaning": "sự đa dạng văn hóa",
+      "example": "Big cities are known for their cultural diversity.",
+      "exampleTranslation": "Các thành phố lớn nổi tiếng nhờ sự đa dạng văn hóa.",
+      "collocations": [
+        "celebrate / promote cultural diversity",
+        "cultural exchange"
+      ]
+    },
+    {
+      "id": "u15-v20",
+      "word": "erode",
+      "pos": "v",
+      "ipa": "/ɪˈrəʊd/",
+      "meaning": "làm xói mòn, làm suy yếu dần",
+      "example": "Some people fear that global brands will erode local traditions.",
+      "exampleTranslation": "Một số người lo rằng các thương hiệu toàn cầu sẽ làm xói mòn truyền thống địa phương.",
+      "collocations": [
+        "erode traditions / trust / values",
+        "erosion (n)"
+      ]
+    },
+    {
+      "id": "u15-v21",
+      "word": "local business",
+      "pos": "n",
+      "ipa": "/ˌləʊkl ˈbɪznəs/",
+      "meaning": "doanh nghiệp địa phương",
+      "example": "Many local businesses cannot compete with international chains.",
+      "exampleTranslation": "Nhiều doanh nghiệp địa phương không thể cạnh tranh với các chuỗi quốc tế.",
+      "collocations": [
+        "support / protect local businesses",
+        "a small local business"
+      ]
+    },
+    {
+      "id": "u15-v22",
+      "word": "interdependent",
+      "pos": "adj",
+      "ipa": "/ˌɪntədɪˈpendənt/",
+      "meaning": "phụ thuộc lẫn nhau",
+      "example": "Modern economies are deeply interdependent.",
+      "exampleTranslation": "Các nền kinh tế hiện đại phụ thuộc lẫn nhau rất sâu sắc.",
+      "collocations": [
+        "increasingly interdependent",
+        "interdependence (n)"
+      ]
+    },
+    {
+      "id": "u15-v23",
+      "word": "cross-border",
+      "pos": "adj",
+      "ipa": "/ˌkrɒs ˈbɔːdə(r)/",
+      "meaning": "xuyên biên giới",
+      "example": "Online shopping has made cross-border trade much easier.",
+      "exampleTranslation": "Mua sắm trực tuyến đã giúp thương mại xuyên biên giới dễ dàng hơn nhiều.",
+      "collocations": [
+        "cross-border trade / travel",
+        "cross-border cooperation"
+      ]
+    },
+    {
+      "id": "u15-v24",
+      "word": "lifestyle",
+      "pos": "n",
+      "ipa": "/ˈlaɪfstaɪl/",
+      "meaning": "lối sống",
+      "example": "Western fast food has changed the lifestyle of many young people.",
+      "exampleTranslation": "Đồ ăn nhanh phương Tây đã thay đổi lối sống của nhiều người trẻ.",
+      "collocations": [
+        "a healthy / modern lifestyle",
+        "change your lifestyle"
+      ]
+    },
+    {
+      "id": "u15-v25",
+      "word": "mass-produced",
+      "pos": "adj",
+      "ipa": "/ˌmæs prəˈdjuːst/",
+      "meaning": "được sản xuất hàng loạt",
+      "example": "Mass-produced clothes are cheap but often poorly made.",
+      "exampleTranslation": "Quần áo sản xuất hàng loạt thì rẻ nhưng thường chất lượng kém.",
+      "collocations": [
+        "mass-produced goods",
+        "mass production (n)"
+      ]
+    },
+    {
+      "id": "u15-v26",
+      "word": "widen the gap",
+      "pos": "phr",
+      "ipa": "/ˈwaɪdn ðə ɡæp/",
+      "meaning": "nới rộng khoảng cách",
+      "example": "Critics say free trade has widened the gap between rich and poor.",
+      "exampleTranslation": "Những người chỉ trích nói thương mại tự do đã nới rộng khoảng cách giàu nghèo.",
+      "collocations": [
+        "widen / narrow the gap between … and …",
+        "the gap between rich and poor"
+      ]
+    },
+    {
+      "id": "u15-v27",
+      "word": "raise living standards",
+      "pos": "phr",
+      "ipa": "/reɪz ˈlɪvɪŋ ˈstændədz/",
+      "meaning": "nâng cao mức sống",
+      "example": "Foreign investment can raise living standards in poorer regions.",
+      "exampleTranslation": "Đầu tư nước ngoài có thể nâng cao mức sống ở các vùng nghèo hơn.",
+      "collocations": [
+        "a high / low standard of living",
+        "improve living conditions"
+      ]
+    },
+    {
+      "id": "u15-v28",
+      "word": "keep pace with",
+      "pos": "phr",
+      "ipa": "/kiːp ˈpeɪs wɪð/",
+      "meaning": "theo kịp (tốc độ thay đổi của)",
+      "example": "Schools must keep pace with changes in the global job market.",
+      "exampleTranslation": "Nhà trường phải theo kịp những thay đổi của thị trường lao động toàn cầu.",
+      "collocations": [
+        "keep pace with technology / demand",
+        "at a rapid pace"
+      ]
+    },
+    {
+      "id": "u15-v29",
+      "word": "adapt to",
+      "pos": "phr v",
+      "ipa": "/əˈdæpt tuː/",
+      "meaning": "thích nghi với",
+      "example": "Employees have to adapt to different working cultures abroad.",
+      "exampleTranslation": "Nhân viên phải thích nghi với các văn hóa làm việc khác nhau ở nước ngoài.",
+      "collocations": [
+        "adapt to change / new conditions",
+        "adaptable (adj), adaptation (n)"
+      ]
+    },
+    {
+      "id": "u15-v30",
+      "word": "preserve",
+      "pos": "v",
+      "ipa": "/prɪˈzɜːv/",
+      "meaning": "bảo tồn, gìn giữ",
+      "example": "Many villages try to preserve their traditional festivals.",
+      "exampleTranslation": "Nhiều làng cố gắng gìn giữ các lễ hội truyền thống của mình.",
+      "collocations": [
+        "preserve traditions / heritage / a language",
+        "preservation (n)"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u15-apply-1",
+      "title": "Bài luận tổng hợp: toàn cầu hóa — hai quan điểm và ý kiến riêng",
+      "mode": "writing",
+      "situation": "Bạn đang luyện VSTEP Writing Task 2. Đề là dạng luận tổng hợp: vừa yêu cầu bàn hai quan điểm, vừa yêu cầu nêu ý kiến cá nhân. Hãy dùng collocation chính xác (take advantage of, play a role in, raise living standards…).",
+      "prompt": "Some people believe that globalisation has improved life for everyone. Others think that it has caused serious problems, such as the loss of cultural identity.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "register": "formal",
+      "minWords": 250,
+      "mustUse": [
+        "Ít nhất 5 collocation của bài (ví dụ: boost economic growth, raise living standards, widen the gap, take measures, take advantage of, play a role in)",
+        "Ít nhất 3 cụm động từ/tính từ/danh từ + giới từ đúng (depend on, lead to, benefit from, adapt to, access to…)",
+        "Một câu nêu ý kiến rõ ràng có điều kiện (provided that / as long as / if…)"
+      ],
+      "checklist": [
+        "Mở bài 2–3 câu: nêu bối cảnh (paraphrase đề) + câu luận đề cho biết sẽ bàn cả hai quan điểm và nêu ý kiến",
+        "Thân bài 1 trình bày quan điểm ủng hộ với ít nhất 2 ý, mỗi ý có giải thích hoặc ví dụ",
+        "Thân bài 2 trình bày quan điểm phản đối với ít nhất 2 ý, có từ nối đối lập (However, Critics argue…)",
+        "Có một đoạn nêu ý kiến cá nhân rõ ràng, nhất quán với kết bài",
+        "Collocation đúng (make/do/take/have; strong/heavy/high; giới từ đi kèm) — không dịch từng chữ từ tiếng Việt",
+        "Kết bài tóm tắt, không thêm ý mới; văn phong trang trọng, không viết tắt; đủ ít nhất 250 từ"
+      ],
+      "modelAnswer": "Over the past few decades, the world has become increasingly interconnected through trade, travel and technology. While some people believe that globalisation has improved life for everyone, others argue that it has caused serious problems, especially the loss of cultural identity. This essay will discuss both views before giving my own opinion.\n\nSupporters of globalisation point first to its economic benefits. Free trade and foreign investment have created millions of jobs and helped developing countries to boost economic growth. Consumers also gain from fierce competition, because they can buy a wide range of goods at lower prices. In addition, ordinary people now have greater access to information, education and healthcare from abroad, which has raised living standards in many regions.\n\nHowever, critics have a strong case as well. Multinational corporations often drive small local businesses out of the market, and workers in some industries have lost their jobs when factories moved abroad in search of cheap labour. Moreover, global brands and entertainment can erode traditions, so young people in particular may feel less attached to their own cultural identity. A further concern is that wealthy countries benefit more than poor ones, which widens the gap between them.\n\nIn my opinion, the advantages outweigh the drawbacks, provided that governments take measures to protect vulnerable workers and preserve local traditions. If countries invest in education and training, their citizens will be able to adapt to change and take advantage of new opportunities.\n\nIn conclusion, globalisation is neither completely good nor completely bad; its impact depends largely on how wisely it is managed.",
+      "modelNotes": "Bài mẫu khoảng 260 từ, 5 đoạn (đủ cho dạng **luận tổng hợp**: hai quan điểm + ý kiến riêng). **Mở bài**: câu 1 là bối cảnh, câu 2 paraphrase hai quan điểm của đề, câu 3 là luận đề nói rõ sẽ bàn cả hai và nêu ý kiến. **Thân bài 1 và 2**: mỗi đoạn có câu chủ đề (_Supporters… point first to…_, _critics have a strong case as well_), có ví dụ và từ nối (_In addition, Moreover, However_). **Đoạn ý kiến**: rõ ràng (_the advantages outweigh the drawbacks_) và có điều kiện (_provided that…_, _If countries invest…, their citizens will…_). **Collocation dùng đúng**: _boost economic growth, fierce competition, have access to, raise living standards, a strong case, in search of cheap labour, erode traditions, widen the gap, take measures, adapt to, take advantage of_. **Kết bài** tóm tắt, không thêm ý mới.",
+      "theoryTags": [
+        "EN-WR-T2-GENERAL-U15",
+        "EN-GR-COLLOCATIONS-U15",
+        "EN-GR-COLLOC-ADJ-U15",
+        "EN-GR-COLLOC-PREP-U15"
+      ]
+    },
+    {
+      "id": "u15-apply-2",
+      "title": "Nói về toàn cầu hóa trong đời sống (VSTEP Speaking Part 1)",
+      "mode": "speaking",
+      "situation": "Giám khảo hỏi bạn một số câu quen thuộc về đời sống hằng ngày có liên quan tới yếu tố quốc tế. Trả lời mỗi câu trong khoảng 20–30 giây, 2–3 câu, có lý do hoặc ví dụ.",
+      "prompt": "Let's talk about international influences.\n1. Do you often use products from other countries, such as clothes, phones or food?\n2. Have you ever tried food from another country? What did you think of it?\n3. Do you think it is important to learn foreign languages? Why?\n4. Would you like to work or study abroad in the future? Why or why not?",
+      "mustUse": [
+        "Ít nhất 3 collocation đúng (pay attention to, take advantage of, have an impact on, play a role in, make friends…)",
+        "Ít nhất 2 cụm động từ/tính từ + giới từ đúng (depend on, be interested in, adapt to, be famous for…)"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp ngay câu đầu (Yes, I do… / Honestly, I…) rồi mới thêm lý do",
+        "Mỗi câu 2–3 câu, có một ví dụ cụ thể từ cuộc sống của bạn",
+        "Dùng ít nhất 3 collocation đúng và không dịch từng chữ từ tiếng Việt",
+        "Giới từ đi kèm đúng (interested in, depend on, adapt to…)",
+        "Nói tự nhiên, có từ nối ngắn (because, so, for example); được phép viết tắt khi nói"
+      ],
+      "modelAnswer": "1. Yes, I do, almost every day. Most of my clothes are made in other countries, and my phone is from a multinational company. Honestly, I often depend on imported goods because they are cheaper or better quality.\n2. Yes, last month I tried Korean barbecue with my friends. I really enjoyed it because the meat was fresh and the side dishes were very different from what I normally eat at home.\n3. Definitely. Learning English, for example, helps people take advantage of job opportunities abroad. It also plays a big role in understanding other cultures, so you can make friends from all over the world.\n4. I'd love to study abroad for a year. I'm very interested in international business, and I think living in another country would help me adapt to new situations. The only problem is that it's quite expensive, so I'd have to apply for a scholarship.",
+      "modelNotes": "Mỗi câu: **trả lời thẳng** rồi **lý do/ví dụ**. Collocation dùng đúng: _depend on, take advantage of, play a big role in, make friends, be interested in, adapt to, apply for a scholarship_. Lưu ý **make friends** (không phải _do friends_) và **take advantage of** (không phải _take the advantage_). Khi nói được phép viết tắt (_I'd, I'm_). Câu 4 dùng _would_ để nói điều chưa chắc xảy ra.",
+      "theoryTags": [
+        "EN-SK-SPEAK-P1-U15",
+        "EN-GR-COLLOCATIONS-U15",
+        "EN-GR-COLLOC-PREP-U15"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Collocation** là cách các từ “đi cùng nhau” một cách tự nhiên. Không dịch từng chữ từ tiếng Việt: _make progress_ (không phải _do progress_), _do research_ (không phải _make research_).",
+      "**make / do / take / have / play / pay**: _make a profit / a decision / progress / a contribution_; _do business / research / damage_; _take advantage of / part in / measures / into account_; _have an impact / an effect on_; _play a role in_; _pay attention to_.",
+      "**Tính từ + danh từ**: _fierce competition, high unemployment, strong evidence, a sharp rise, a wide range of, widespread use_. Mỗi danh từ có tính từ “quen” riêng: không nói _big competition_ hay _tall price_.",
+      "**Trạng từ + tính từ/quá khứ phân từ**: _highly skilled, deeply rooted, fully aware, increasingly interconnected_.",
+      "**Giới từ đi kèm**: _depend / rely on, contribute to, lead to, result in, benefit from, suffer from, invest in, adapt to, be aware of, be responsible for_; danh từ: _access to, demand for, reason for, an increase in, an impact on, a solution to_.",
+      "**Luận tổng hợp** (hai quan điểm + ý kiến riêng): mở bài nêu cả hai quan điểm và ý kiến; mỗi quan điểm một đoạn; một đoạn ý kiến rõ ràng; kết bài tóm tắt. Tối thiểu 250 từ.",
+      "**Đọc**: đoán nghĩa từ trong ngữ cảnh, nhận ra thái độ của tác giả (ủng hộ / phản đối / thực tế) qua từ đánh giá và từ nối. **Nói Part 1**: trả lời thẳng + lý do + ví dụ, khoảng 2–3 câu."
+    ],
+    "phrases": [
+      {
+        "text": "Globalisation has had a profound impact on the way we live and work.",
+        "translation": "Toàn cầu hóa đã tác động sâu sắc đến cách chúng ta sống và làm việc."
+      },
+      {
+        "text": "Free trade can boost economic growth and raise living standards.",
+        "translation": "Thương mại tự do có thể thúc đẩy tăng trưởng kinh tế và nâng cao mức sống."
+      },
+      {
+        "text": "Small local businesses find it hard to compete with multinational corporations.",
+        "translation": "Các doanh nghiệp địa phương nhỏ khó cạnh tranh với các tập đoàn đa quốc gia."
+      },
+      {
+        "text": "Many developing countries suffer from a brain drain.",
+        "translation": "Nhiều nước đang phát triển chịu cảnh chảy máu chất xám."
+      },
+      {
+        "text": "Governments should take measures to preserve local traditions.",
+        "translation": "Chính phủ nên thi hành các biện pháp để gìn giữ truyền thống địa phương."
+      },
+      {
+        "text": "Young people must adapt to change and take advantage of new opportunities.",
+        "translation": "Người trẻ phải thích nghi với thay đổi và tận dụng các cơ hội mới."
+      },
+      {
+        "text": "Critics argue that global brands erode cultural identity.",
+        "translation": "Những người chỉ trích cho rằng các thương hiệu toàn cầu làm xói mòn bản sắc văn hóa."
+      },
+      {
+        "text": "In my opinion, the benefits outweigh the drawbacks, provided that the process is managed carefully.",
+        "translation": "Theo tôi, lợi ích lớn hơn bất lợi, với điều kiện quá trình này được quản lý cẩn thận."
+      }
+    ]
+  }
+}

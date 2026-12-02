@@ -1,0 +1,386 @@
+{
+  "id": "u10-economy",
+  "objectives": [
+    "Dùng đúng đảo ngữ sau trạng từ phủ định/hạn chế: Never, Rarely, Seldom, Little, Hardly … when, No sooner … than, Under no circumstances.",
+    "Dùng đảo ngữ với Not only … but also, Only when/after/by, Not until và đảo ngữ điều kiện Should / Were / Had thay cho if.",
+    "Dùng chính xác khoảng 30 từ và collocation B1–B2 chủ đề kinh tế & tiêu dùng (inflation, refund, warranty, stick to a budget, cost of living…).",
+    "Đọc hiểu quan điểm tác giả, câu NOT/EXCEPT và đối chiếu số liệu trong bài đọc VSTEP về kinh tế.",
+    "Viết thư đề nghị / yêu cầu trang trọng (VSTEP Writing Task 1), ít nhất 120 từ, đủ bố cục, yêu cầu lịch sự và kết thư đúng."
+  ],
+  "warmUp": "Lần gần nhất bạn mua một món đồ bị lỗi hoặc bị tính giá cao hơn dự kiến là khi nào? Hãy thử nói bằng tiếng Anh một câu bắt đầu bằng “Never have I …” (ví dụ: Never have I paid so much for so little) và một câu bắt đầu bằng “Should you …” để mời ai đó liên hệ với bạn.",
+  "vocab": [
+    {
+      "id": "u10-v01",
+      "word": "economy",
+      "pos": "n",
+      "ipa": "/ɪˈkɒnəmi/",
+      "meaning": "nền kinh tế",
+      "example": "The economy grew by three per cent last year.",
+      "exampleTranslation": "Nền kinh tế đã tăng trưởng ba phần trăm vào năm ngoái.",
+      "collocations": ["a strong / weak economy", "boost the economy", "the global economy", "economic (adj), economist (n)"]
+    },
+    {
+      "id": "u10-v02",
+      "word": "inflation",
+      "pos": "n",
+      "ipa": "/ɪnˈfleɪʃn/",
+      "meaning": "lạm phát (giá cả tăng chung)",
+      "example": "High inflation means that salaries buy less than before.",
+      "exampleTranslation": "Lạm phát cao nghĩa là tiền lương mua được ít hàng hơn trước.",
+      "collocations": ["rising / high / low inflation", "control / reduce inflation", "the rate of inflation"]
+    },
+    {
+      "id": "u10-v03",
+      "word": "recession",
+      "pos": "n",
+      "ipa": "/rɪˈseʃn/",
+      "meaning": "suy thoái kinh tế",
+      "example": "Many small businesses closed during the recession.",
+      "exampleTranslation": "Nhiều doanh nghiệp nhỏ đã đóng cửa trong thời kỳ suy thoái.",
+      "collocations": ["enter / fall into a recession", "a deep / global recession", "recover from a recession"]
+    },
+    {
+      "id": "u10-v04",
+      "word": "consumer",
+      "pos": "n",
+      "ipa": "/kənˈsjuːmə(r)/",
+      "meaning": "người tiêu dùng",
+      "example": "Consumers are becoming more careful about how they spend money.",
+      "exampleTranslation": "Người tiêu dùng ngày càng cẩn trọng hơn trong cách chi tiêu.",
+      "collocations": ["consumer rights / spending / confidence", "a consumer society", "consume (v), consumption (n)"]
+    },
+    {
+      "id": "u10-v05",
+      "word": "income",
+      "pos": "n",
+      "ipa": "/ˈɪnkʌm/",
+      "meaning": "thu nhập",
+      "example": "Families on a low income struggle with rising rents.",
+      "exampleTranslation": "Các gia đình thu nhập thấp chật vật với tiền thuê nhà tăng.",
+      "collocations": ["a low / high / steady income", "household income", "income tax"]
+    },
+    {
+      "id": "u10-v06",
+      "word": "budget",
+      "pos": "n, v",
+      "ipa": "/ˈbʌdʒɪt/",
+      "meaning": "ngân sách; lập ngân sách",
+      "example": "I try to stick to a monthly budget so that I can save money.",
+      "exampleTranslation": "Tôi cố bám sát ngân sách hằng tháng để có thể tiết kiệm.",
+      "collocations": ["stick to / keep within a budget", "a tight / limited budget", "budget for sth"]
+    },
+    {
+      "id": "u10-v07",
+      "word": "afford",
+      "pos": "v",
+      "ipa": "/əˈfɔːd/",
+      "meaning": "có đủ khả năng chi trả",
+      "example": "Many young people cannot afford to buy their own flat.",
+      "exampleTranslation": "Nhiều người trẻ không đủ khả năng mua căn hộ riêng.",
+      "collocations": ["can / cannot afford sth", "afford to do sth", "affordable (adj)"]
+    },
+    {
+      "id": "u10-v08",
+      "word": "expenses",
+      "pos": "n",
+      "ipa": "/ɪkˈspensɪz/",
+      "meaning": "chi phí, các khoản chi",
+      "example": "Travel expenses are paid by the company.",
+      "exampleTranslation": "Chi phí đi lại do công ty chi trả.",
+      "collocations": ["cut / reduce expenses", "living / travel expenses", "unexpected expenses"]
+    },
+    {
+      "id": "u10-v09",
+      "word": "refund",
+      "pos": "n, v",
+      "ipa": "/ˈriːfʌnd/ (n), /rɪˈfʌnd/ (v)",
+      "meaning": "tiền hoàn lại; hoàn tiền",
+      "example": "I asked the shop for a full refund because the camera was faulty.",
+      "exampleTranslation": "Tôi yêu cầu cửa hàng hoàn lại toàn bộ tiền vì chiếc máy ảnh bị lỗi.",
+      "collocations": ["claim / request / get a refund", "a full refund", "refund policy"]
+    },
+    {
+      "id": "u10-v10",
+      "word": "discount",
+      "pos": "n, v",
+      "ipa": "/ˈdɪskaʊnt/",
+      "meaning": "giảm giá; khoản giảm giá",
+      "example": "Students get a ten per cent discount on all books.",
+      "exampleTranslation": "Sinh viên được giảm mười phần trăm cho tất cả sách.",
+      "collocations": ["offer / give a discount", "a discount of 20%", "at a discount"]
+    },
+    {
+      "id": "u10-v11",
+      "word": "invoice",
+      "pos": "n",
+      "ipa": "/ˈɪnvɔɪs/",
+      "meaning": "hóa đơn (yêu cầu thanh toán)",
+      "example": "Please check the invoice carefully before you pay.",
+      "exampleTranslation": "Xin hãy kiểm tra kỹ hóa đơn trước khi thanh toán.",
+      "collocations": ["issue / send / pay an invoice", "an invoice for £200", "an unpaid invoice"]
+    },
+    {
+      "id": "u10-v12",
+      "word": "warranty",
+      "pos": "n",
+      "ipa": "/ˈwɒrənti/",
+      "meaning": "bảo hành",
+      "example": "The washing machine has a two-year warranty.",
+      "exampleTranslation": "Chiếc máy giặt có bảo hành hai năm.",
+      "collocations": ["under warranty", "a two-year warranty", "the warranty expires"]
+    },
+    {
+      "id": "u10-v13",
+      "word": "supplier",
+      "pos": "n",
+      "ipa": "/səˈplaɪə(r)/",
+      "meaning": "nhà cung cấp",
+      "example": "The restaurant buys its vegetables from a local supplier.",
+      "exampleTranslation": "Nhà hàng mua rau của một nhà cung cấp địa phương.",
+      "collocations": ["a major / local supplier", "a supplier of / to …", "supply (v, n)"]
+    },
+    {
+      "id": "u10-v14",
+      "word": "demand",
+      "pos": "n, v",
+      "ipa": "/dɪˈmɑːnd/",
+      "meaning": "nhu cầu, cầu (thị trường); đòi hỏi",
+      "example": "There is a growing demand for electric bicycles.",
+      "exampleTranslation": "Nhu cầu về xe đạp điện đang tăng.",
+      "collocations": ["supply and demand", "meet / satisfy demand", "in demand"]
+    },
+    {
+      "id": "u10-v15",
+      "word": "supply",
+      "pos": "n, v",
+      "ipa": "/səˈplaɪ/",
+      "meaning": "nguồn cung; cung cấp",
+      "example": "Bad weather reduced the supply of fresh fruit.",
+      "exampleTranslation": "Thời tiết xấu làm giảm nguồn cung trái cây tươi.",
+      "collocations": ["short supply", "supply sth to sb", "supply chain"]
+    },
+    {
+      "id": "u10-v16",
+      "word": "unemployment",
+      "pos": "n",
+      "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+      "meaning": "tình trạng thất nghiệp",
+      "example": "Youth unemployment has fallen for the third year in a row.",
+      "exampleTranslation": "Tình trạng thất nghiệp ở thanh niên đã giảm năm thứ ba liên tiếp.",
+      "collocations": ["high / rising unemployment", "the unemployment rate", "unemployed (adj)"]
+    },
+    {
+      "id": "u10-v17",
+      "word": "profit",
+      "pos": "n, v",
+      "ipa": "/ˈprɒfɪt/",
+      "meaning": "lợi nhuận; có lãi",
+      "example": "The company made a profit of two million dollars.",
+      "exampleTranslation": "Công ty đạt lợi nhuận hai triệu đô la.",
+      "collocations": ["make / earn a profit", "a profit margin", "profit and loss"]
+    },
+    {
+      "id": "u10-v18",
+      "word": "tax",
+      "pos": "n, v",
+      "ipa": "/tæks/",
+      "meaning": "thuế; đánh thuế",
+      "example": "The government plans to put a higher tax on sugary drinks.",
+      "exampleTranslation": "Chính phủ dự định áp thuế cao hơn lên đồ uống có đường.",
+      "collocations": ["pay / cut / raise taxes", "income tax", "tax-free"]
+    },
+    {
+      "id": "u10-v19",
+      "word": "import",
+      "pos": "v, n",
+      "ipa": "/ɪmˈpɔːt/ (v), /ˈɪmpɔːt/ (n)",
+      "meaning": "nhập khẩu; hàng nhập khẩu",
+      "example": "The country imports most of its electronic goods from abroad.",
+      "exampleTranslation": "Quốc gia này nhập khẩu hầu hết hàng điện tử từ nước ngoài.",
+      "collocations": ["import goods from …", "cheap imports", "import duty (thuế nhập khẩu)"]
+    },
+    {
+      "id": "u10-v20",
+      "word": "export",
+      "pos": "v, n",
+      "ipa": "/ɪkˈspɔːt/ (v), /ˈekspɔːt/ (n)",
+      "meaning": "xuất khẩu; hàng xuất khẩu",
+      "example": "Vietnam exports large quantities of coffee and rice.",
+      "exampleTranslation": "Việt Nam xuất khẩu lượng lớn cà phê và gạo.",
+      "collocations": ["export goods to …", "a major export", "exporter (n)"]
+    },
+    {
+      "id": "u10-v21",
+      "word": "trade",
+      "pos": "n, v",
+      "ipa": "/treɪd/",
+      "meaning": "thương mại, buôn bán",
+      "example": "International trade creates jobs but can harm local producers.",
+      "exampleTranslation": "Thương mại quốc tế tạo việc làm nhưng có thể gây hại cho nhà sản xuất địa phương.",
+      "collocations": ["international / free trade", "a trade agreement", "trade with sb"]
+    },
+    {
+      "id": "u10-v22",
+      "word": "invest",
+      "pos": "v",
+      "ipa": "/ɪnˈvest/",
+      "meaning": "đầu tư",
+      "example": "She decided to invest part of her salary in shares.",
+      "exampleTranslation": "Cô ấy quyết định đầu tư một phần lương vào cổ phiếu.",
+      "collocations": ["invest in sth", "invest money / time in …", "investment (n), investor (n)"]
+    },
+    {
+      "id": "u10-v23",
+      "word": "savings",
+      "pos": "n",
+      "ipa": "/ˈseɪvɪŋz/",
+      "meaning": "tiền tiết kiệm",
+      "example": "He spent all his savings on a motorbike.",
+      "exampleTranslation": "Anh ấy tiêu hết tiền tiết kiệm vào một chiếc xe máy.",
+      "collocations": ["a savings account", "life savings", "live off your savings"]
+    },
+    {
+      "id": "u10-v24",
+      "word": "debt",
+      "pos": "n",
+      "ipa": "/det/",
+      "meaning": "khoản nợ",
+      "example": "Many students leave university with a large debt.",
+      "exampleTranslation": "Nhiều sinh viên ra trường với một khoản nợ lớn.",
+      "collocations": ["get into / be in debt", "pay off a debt", "a huge / personal debt"]
+    },
+    {
+      "id": "u10-v25",
+      "word": "shortage",
+      "pos": "n",
+      "ipa": "/ˈʃɔːtɪdʒ/",
+      "meaning": "sự thiếu hụt",
+      "example": "A shortage of skilled workers is slowing down the industry.",
+      "exampleTranslation": "Tình trạng thiếu công nhân lành nghề đang làm chậm ngành công nghiệp.",
+      "collocations": ["a shortage of sth", "food / housing shortage", "short (adj)"]
+    },
+    {
+      "id": "u10-v26",
+      "word": "purchase",
+      "pos": "n, v",
+      "ipa": "/ˈpɜːtʃəs/",
+      "meaning": "việc mua; mua (trang trọng)",
+      "example": "Keep your receipt as proof of purchase.",
+      "exampleTranslation": "Hãy giữ biên lai làm bằng chứng đã mua hàng.",
+      "collocations": ["make a purchase", "proof of purchase", "an online purchase"]
+    },
+    {
+      "id": "u10-v27",
+      "word": "brand",
+      "pos": "n",
+      "ipa": "/brænd/",
+      "meaning": "thương hiệu, nhãn hiệu",
+      "example": "Some consumers always buy the same brand out of habit.",
+      "exampleTranslation": "Một số người tiêu dùng luôn mua cùng một thương hiệu theo thói quen.",
+      "collocations": ["a well-known brand", "brand loyalty", "own-brand products"]
+    },
+    {
+      "id": "u10-v28",
+      "word": "overcharge",
+      "pos": "v",
+      "ipa": "/ˌəʊvəˈtʃɑːdʒ/",
+      "meaning": "tính giá quá cao, thu quá tiền",
+      "example": "The taxi driver overcharged us by twenty dollars.",
+      "exampleTranslation": "Tài xế taxi đã tính thừa của chúng tôi hai mươi đô la.",
+      "collocations": ["be overcharged for sth", "overcharge customers", "undercharge (trái nghĩa)"]
+    },
+    {
+      "id": "u10-v29",
+      "word": "compensation",
+      "pos": "n",
+      "ipa": "/ˌkɒmpenˈseɪʃn/",
+      "meaning": "tiền bồi thường",
+      "example": "The airline paid compensation to passengers whose flight was cancelled.",
+      "exampleTranslation": "Hãng hàng không đã bồi thường cho hành khách bị hủy chuyến bay.",
+      "collocations": ["claim / receive compensation", "compensation for sth", "compensate sb for sth"]
+    },
+    {
+      "id": "u10-v30",
+      "word": "cost of living",
+      "pos": "n",
+      "ipa": "/ˌkɒst əv ˈlɪvɪŋ/",
+      "meaning": "chi phí sinh hoạt",
+      "example": "The cost of living in big cities is much higher than in the countryside.",
+      "exampleTranslation": "Chi phí sinh hoạt ở các thành phố lớn cao hơn nhiều so với nông thôn.",
+      "collocations": ["a rise in the cost of living", "the cost-of-living crisis", "a high cost of living"]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u10-apply-1",
+      "title": "Thư yêu cầu đổi hàng và bồi thường (VSTEP Writing Task 1)",
+      "mode": "writing",
+      "situation": "Bạn đang luyện VSTEP Writing Task 1. Đề yêu cầu viết thư trang trọng gửi bộ phận chăm sóc khách hàng của một cửa hàng điện máy trực tuyến để yêu cầu xử lý một đơn hàng bị lỗi.",
+      "prompt": "You ordered a washing machine from an online store, HomeTech. It arrived three days late, the door was scratched, and you were also charged an extra delivery fee that you did not expect.\n\nWrite a letter to the customer service manager. In your letter,\n- explain what went wrong with your order\n- say what you would like the company to do\n- ask for compensation for the extra fee\n\nYou should write at least 120 words. You do not need to include your name and address.\n\nBegin your letter as follows:\nDear Sir or Madam,",
+      "register": "formal",
+      "minWords": 120,
+      "mustUse": [
+        "Ít nhất 1 câu đảo ngữ: Not only … but also …, hoặc Had + S + V3, …",
+        "Câu điều kiện đảo ngữ Should you … ở kết thư",
+        "Yêu cầu lịch sự bằng I would be grateful if you could … / I would like to request …"
+      ],
+      "checklist": [
+        "Mở thư bằng Dear Sir or Madam và kết bằng Yours faithfully (vì không biết tên người nhận)",
+        "Câu đầu nêu ngay mục đích viết thư (I am writing to…) kèm chi tiết đơn hàng (sản phẩm, ngày mua, mã đơn)",
+        "Giải thích đủ 3 vấn đề: giao muộn, cửa máy bị trầy, phí giao hàng phát sinh",
+        "Nêu rõ yêu cầu: đổi sản phẩm hoặc hoàn tiền, và bồi thường khoản phí thêm, có hạn chót (within seven days)",
+        "Không viết tắt (I'm, can't), không dùng lời lẽ gay gắt; giọng trang trọng, kiên quyết",
+        "Có ít nhất một câu đảo ngữ đúng ngữ pháp (Not only was… but also…; Had I known…, I would not have ordered…)",
+        "Kết thư bằng lời mong hồi âm; ít nhất 120 từ (nên 140–170 từ)"
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI am writing to complain about a washing machine that I ordered from your website on 5 March (order number HT-48213). Not only was the machine delivered three days late, but its door was also badly scratched when it arrived. In addition, I was charged an extra delivery fee of £15, which was not mentioned when I placed the order.\n\nHad I been told about this fee in advance, I would have chosen another store. As the machine is clearly damaged, I would be grateful if you could arrange a replacement within seven days. If this is not possible, I would like to request a full refund. I would also appreciate it if you would compensate me for the unexpected delivery charge.\n\nI have attached photographs of the damage and a copy of the invoice. Should you require any further information, please do not hesitate to contact me. I look forward to hearing from you at your earliest convenience.\n\nYours faithfully,\nLinh Tran",
+      "modelNotes": "Bài mẫu khoảng 160 từ. **Mở thư**: _I am writing to complain about…_ kèm ngày và mã đơn. **Vấn đề**: đảo ngữ _Not only was the machine delivered three days late, but its door was also badly scratched_ nêu hai lỗi cùng lúc; ý thứ ba (phí thêm) có _In addition_. **Yêu cầu**: _Had I been told…, I would have chosen another store_ (đảo ngữ loại 3) để nhấn mạnh lý do; _I would be grateful if you could…_ (yêu cầu lịch sự, có hạn chót), _I would like to request a full refund_ (phương án dự phòng), _I would appreciate it if you would compensate…_ (đòi bồi thường). **Kết thư**: _Should you require any further information…_ (đảo ngữ điều kiện), _I look forward to hearing from you…_, **Yours faithfully** vì mở đầu Dear Sir or Madam.",
+      "theoryTags": ["EN-WR-T1-REQUEST-U10", "EN-GR-INVERSION-COND-U10", "EN-GR-INVERSION-FOCUS-U10"]
+    },
+    {
+      "id": "u10-apply-2",
+      "title": "Nói về mua sắm và tiền bạc (VSTEP Speaking Part 1)",
+      "mode": "speaking",
+      "situation": "Giám khảo hỏi bạn một số câu về thói quen mua sắm và quản lý tiền. Trả lời mỗi câu trong khoảng 20–30 giây, 2–3 câu, có lý do hoặc ví dụ.",
+      "prompt": "Let's talk about money and shopping.\n1. How do you usually pay for things — in cash, by card or online?\n2. Do you prefer shopping online or in shops? Why?\n3. Have you ever bought something and then regretted it?\n4. Do you think young people should learn to manage money at school?",
+      "mustUse": [
+        "Ít nhất 1 câu đảo ngữ tự nhiên: Rarely do I…, Never have I…, Not only … but also…",
+        "Phản hồi bằng So do I / Neither do I hoặc cấu trúc tương tự khi so sánh với người khác",
+        "Ít nhất 3 từ vựng của bài (budget, afford, discount, refund, savings, cost of living…)"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp câu hỏi ngay câu đầu, sau đó thêm lý do/ví dụ",
+        "Dùng ít nhất một câu đảo ngữ đúng ngữ pháp (Rarely do I…, Never have I…)",
+        "Câu 3 dùng được thì quá khứ và cấu trúc Had I known…, I wouldn't have bought it",
+        "Câu 4 nêu quan điểm rõ + lý do (budget, savings, debt…)",
+        "Nói tự nhiên bằng dạng viết tắt (I'd, don't), nhưng không dùng lặp một từ nối quá nhiều"
+      ],
+      "modelAnswer": "1. I mostly pay by card or with my phone. Rarely do I carry cash, because it is easier to keep track of my spending in the banking app.\n2. I prefer shopping online. Not only is it more convenient, but it is also usually cheaper, because I can compare prices and look for a discount. However, I still go to shops for clothes, as I like to try them on.\n3. Yes, last year I bought an expensive pair of headphones because they were on sale. Had I thought about my budget, I wouldn't have bought them. I hardly ever used them, and the shop refused to give me a refund.\n4. Definitely. Few young people know how to save money or avoid debt, and neither do many of their parents. If schools taught basic budgeting, students would make better decisions when they start earning their own income.",
+      "modelNotes": "Đây là câu trả lời nói nên **được phép viết tắt** (I'd, wouldn't). Mỗi câu: trả lời thẳng → thêm lý do/ví dụ. Câu 1 dùng _Rarely do I carry cash_ (đảo ngữ hạn chế, mượn do). Câu 2 dùng _Not only is it more convenient, but it is also usually cheaper_ (đảo be). Câu 3 dùng _Had I thought about my budget, I wouldn't have bought them_ (đảo ngữ loại 3) và từ vựng budget, refund, discount. Câu 4 dùng _neither do many of their parents_ (đảo với neither), cùng câu điều kiện loại 2 _If schools taught…, students would…_ để nêu giải pháp.",
+      "theoryTags": ["EN-GR-INVERSION-NEG-U10", "EN-GR-INVERSION-FOCUS-U10", "EN-GR-INVERSION-SO-U10", "EN-VO-U10"]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Đảo ngữ** = đưa trợ động từ/be/modal lên **trước chủ ngữ** khi một trạng từ phủ định hoặc nhấn mạnh đứng đầu câu. Hiện tại đơn → do/does; quá khứ đơn → did; thì hoàn thành → have/has/had; động từ thường về nguyên mẫu.",
+      "**Phủ định/hạn chế**: Never, Rarely, Seldom, Little + trợ động từ + S + V. **Hardly / Scarcely + had + S + V3 + when**; **No sooner + had + S + V3 + than**. **Under no circumstances / At no time / In no way + should / did / is + S**.",
+      "**Not only … but also**: chỉ đảo vế đầu (_Not only did prices rise, but wages also fell_). **Only + when/after/if/by**, **Not until**: mệnh đề đi sau Only/Until giữ nguyên, **mệnh đề chính đảo**.",
+      "**Đảo ngữ điều kiện**: _Should you need…_ (loại 1, lịch sự), _Were + S + to V_ (loại 2), _Had + S + V3_ (loại 3); phủ định đặt **not sau chủ ngữ** (_Had we not…_, không rút gọn).",
+      "**So/Such … that**: _So high was the price that…_, _Such was the demand that…_. **Neither/Nor/So + trợ động từ + S** (_Neither do I_, _So does she_) dùng được cả khi nói.",
+      "Học từ kinh tế theo **collocation**: make a profit, stick to a budget, claim a refund / compensation, the cost of living; phân biệt **economic** (thuộc kinh tế) và **economical** (tiết kiệm).",
+      "Đọc hiểu: phân biệt **quan điểm tác giả** với ý của người được trích dẫn; câu **NOT/EXCEPT**: tìm 3 ý có trong bài, chọn ý còn lại; số liệu chú ý **by** (mức thay đổi) và **to** (giá trị cuối).",
+      "**Thư đề nghị / yêu cầu**: mở bài nêu mục đích + chi tiết đơn hàng → vấn đề cụ thể → yêu cầu lịch sự (_I would be grateful if you could…_) + hạn chót → kết thư (_Should you require…_). **Dear Sir or Madam → Yours faithfully**; **Dear Mr X → Yours sincerely**; ít nhất 120 từ."
+    ],
+    "phrases": [
+      { "text": "Never have consumers had so many ways to compare prices.", "translation": "Chưa bao giờ người tiêu dùng có nhiều cách so sánh giá đến thế." },
+      { "text": "Rarely does a small business survive without loyal customers.", "translation": "Hiếm khi một doanh nghiệp nhỏ tồn tại được mà không có khách hàng trung thành." },
+      { "text": "No sooner had the sale started than the website crashed.", "translation": "Đợt giảm giá vừa bắt đầu thì trang web đã bị sập." },
+      { "text": "Not only did prices rise, but wages also fell.", "translation": "Không chỉ giá cả tăng mà tiền lương cũng giảm." },
+      { "text": "Only when the tax was cut did the market recover.", "translation": "Chỉ khi thuế được cắt giảm thì thị trường mới hồi phục." },
+      { "text": "Should you require any further information, please do not hesitate to contact me.", "translation": "Nếu quý vị cần thêm thông tin, xin đừng ngần ngại liên hệ tôi." },
+      { "text": "Had the government acted sooner, inflation would not have reached nine per cent.", "translation": "Nếu chính phủ hành động sớm hơn, lạm phát đã không lên tới chín phần trăm." },
+      { "text": "I would be grateful if you could send me a replacement within seven days.", "translation": "Tôi sẽ rất biết ơn nếu quý công ty có thể gửi sản phẩm thay thế trong vòng bảy ngày." },
+      { "text": "I look forward to hearing from you at your earliest convenience.", "translation": "Tôi mong sớm nhận được hồi âm của quý vị." }
+    ]
+  }
+}

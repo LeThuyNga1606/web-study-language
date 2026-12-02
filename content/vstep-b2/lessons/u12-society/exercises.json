@@ -1,0 +1,456 @@
+[
+  {
+    "id": "u12-q01",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "prompt": "Teenagers and their grandparents sometimes find it hard to understand each other because of the ___.",
+    "options": ["generation gap", "neighbourhood", "pension", "charity"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_neighbourhood_ = khu phố, không nói về sự khác biệt giữa các thế hệ.",
+      "2": "_pension_ = lương hưu.",
+      "3": "_charity_ = tổ chức từ thiện."
+    },
+    "explanation": "Sự khó hiểu nhau giữa người trẻ và người già là do **generation gap** (khoảng cách thế hệ).",
+    "theoryTags": ["EN-VO-U12"]
+  },
+  {
+    "id": "u12-q02",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "She was ___ by her grandmother after her parents moved abroad for work.",
+    "options": ["brought up", "looked up", "taken up", "grown up"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_look up_ = tra cứu; _looked up_ không có nghĩa “nuôi dưỡng”.",
+      "2": "_take up_ = bắt đầu một sở thích; không dùng cho nuôi dạy trẻ.",
+      "3": "_grow up_ là nội động từ (lớn lên), không dùng bị động với by."
+    },
+    "explanation": "Cụm bị động **be brought up by sb** = được ai nuôi dạy.",
+    "theoryTags": ["EN-VO-U12"]
+  },
+  {
+    "id": "u12-q03",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "bank": ["volunteer", "pension", "stereotype", "tolerance", "upbringing"],
+    "prompt": "Many retired people depend on their state ___ as their main source of income.",
+    "answer": 1,
+    "explanation": "**pension** = lương hưu, nguồn thu nhập chính của người đã nghỉ hưu. _volunteer_ (tình nguyện viên), _stereotype_ (định kiến), _tolerance_ (khoan dung), _upbringing_ (cách nuôi dạy) không hợp nghĩa.",
+    "theoryTags": ["EN-VO-U12"]
+  },
+  {
+    "id": "u12-q04",
+    "type": "multi_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "Which expressions are natural English? Choose ALL correct answers.",
+    "options": ["bring up children", "raise money for charity", "donate to a charity", "make a generation gap", "do a donation"],
+    "answers": [0, 1, 2],
+    "explanation": "Collocation đúng: **bring up children**, **raise money for charity**, **donate to a charity**. _make a generation gap_ và _do a donation_ là lỗi dịch từ “tạo ra/làm” — dùng _make a donation_, và khoảng cách thế hệ không do ai “tạo ra”.",
+    "theoryTags": ["EN-VO-U12"]
+  },
+  {
+    "id": "u12-q05",
+    "type": "true_false",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "statement": "A nuclear family usually consists of parents and their children only.",
+    "answer": true,
+    "explanation": "Đúng: **nuclear family** = gia đình hạt nhân (cha mẹ và con cái). Gia đình có thêm ông bà, họ hàng là **extended family**.",
+    "theoryTags": ["EN-VO-U12"]
+  },
+  {
+    "id": "u12-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "I wish I ___ more time to spend with my grandparents, but my timetable is too busy.",
+    "options": ["had", "have", "would have", "had had"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Hiện tại không có thật phải lùi thì, không dùng hiện tại đơn.",
+      "2": "_would_ không dùng khi chủ ngữ sau wish giống chủ ngữ của would.",
+      "3": "_had had_ nói về quá khứ, trong khi ý ở đây là hiện tại (_my timetable is too busy_)."
+    },
+    "explanation": "Ước về hiện tại không có thật → **wish + quá khứ đơn**: _I wish I had more time_.",
+    "theoryTags": ["EN-GR-WISH-U12"]
+  },
+  {
+    "id": "u12-q07",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "If only we ___ to our new neighbours more kindly when they moved in; now they avoid us.",
+    "options": ["had spoken", "spoke", "would speak", "have spoken"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Quá khứ đơn dùng cho điều ước ở hiện tại, còn ở đây tiếc nuối chuyện đã qua (_when they moved in_).",
+      "2": "_would_ không dùng để tiếc nuối chuyện đã xảy ra.",
+      "3": "Hiện tại hoàn thành không dùng sau if only."
+    },
+    "explanation": "Tiếc nuối về quá khứ → **if only + had V3**: _had spoken_.",
+    "theoryTags": ["EN-GR-WISH-U12"]
+  },
+  {
+    "id": "u12-q08",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "I wish my brother ___ (stop) leaving his dirty dishes in the sink. It drives me crazy!",
+    "accepted": ["would stop"],
+    "explanation": "Phàn nàn hành vi lặp lại của người khác → **wish + would + V** → _would stop_.",
+    "theoryTags": ["EN-GR-WISH-U12"]
+  },
+  {
+    "id": "u12-q09",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "Câu “I wish I would have more free time” là đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "Sai: sau wish, khi cùng chủ ngữ và nói về hoàn cảnh hiện tại, dùng quá khứ đơn: _I wish I had more free time_. Không dùng _would have_.",
+    "theoryTags": ["EN-GR-WISH-U12"]
+  },
+  {
+    "id": "u12-q10",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "It’s high time the government ___ more support for single parents.",
+    "options": ["provided", "provides", "will provide", "to provide"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Sau _It’s high time_ + chủ ngữ không dùng hiện tại đơn.",
+      "2": "Không dùng will sau _It’s time_.",
+      "3": "Đã có chủ ngữ the government nên cần động từ chia, không dùng to + V."
+    },
+    "explanation": "**It’s high time + S + quá khứ đơn** (nghĩa hiện tại) → _provided_.",
+    "theoryTags": ["EN-GR-ITS-TIME-U12"]
+  },
+  {
+    "id": "u12-q11",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "It’s about time you ___ (apologise) to your sister for what you said.",
+    "accepted": ["apologised", "apologized"],
+    "explanation": "**It’s about time + S + quá khứ đơn** → _you apologised_ (nghĩa hiện tại: đã đến lúc xin lỗi).",
+    "theoryTags": ["EN-GR-ITS-TIME-U12"]
+  },
+  {
+    "id": "u12-q12",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "I’d rather you ___ smoke in the house because of the children.",
+    "options": ["didn’t", "don’t", "won’t", "not to"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Khác chủ ngữ (I … you) phải lùi sang quá khứ đơn.",
+      "2": "Không dùng will sau would rather + S2.",
+      "3": "Không dùng to + V sau would rather + S2."
+    },
+    "explanation": "**would rather + S2 + quá khứ đơn** (nghĩa hiện tại/tương lai) → _you didn’t smoke_.",
+    "theoryTags": ["EN-GR-WOULD-RATHER-U12"]
+  },
+  {
+    "id": "u12-q13",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "My grandfather would rather ___ at home than go to a nursing home.",
+    "options": ["stay", "to stay", "staying", "stayed"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Sau would rather không dùng to.",
+      "2": "Không dùng V-ing sau would rather.",
+      "3": "Cùng chủ ngữ nên dùng nguyên mẫu; quá khứ đơn chỉ dùng khi đổi chủ ngữ."
+    },
+    "explanation": "Cùng chủ ngữ → **would rather + V nguyên mẫu** (không to): _would rather stay_.",
+    "theoryTags": ["EN-GR-WOULD-RATHER-U12"]
+  },
+  {
+    "id": "u12-q14",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "I’d rather I ___ that argument with my parents last night; I feel terrible now.",
+    "options": ["hadn’t had", "didn’t have", "wouldn’t have", "don’t have"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Quá khứ đơn dùng cho hiện tại/tương lai; ở đây nói về chuyện đã xảy ra _last night_.",
+      "2": "Không dùng would sau would rather + S.",
+      "3": "Hiện tại đơn không dùng được sau would rather + S2."
+    },
+    "explanation": "Tiếc nuối chuyện quá khứ → **would rather + S + had V3**: _I’d rather I hadn’t had that argument_.",
+    "theoryTags": ["EN-GR-WOULD-RATHER-U12"]
+  },
+  {
+    "id": "u12-q15",
+    "type": "word_bank_fill",
+    "skill": "grammar",
+    "difficulty": 3,
+    "bank": ["had", "have", "would have", "had had"],
+    "prompt": "I wish I ___ a bigger flat so that my grandparents could live with us.",
+    "answer": 0,
+    "explanation": "Ước hiện tại không có thật → **wish + quá khứ đơn** → _had_. _have_ không lùi thì; _would have_ sai; _had had_ dành cho quá khứ.",
+    "theoryTags": ["EN-GR-WISH-U12"]
+  },
+  {
+    "id": "u12-q16",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "Which sentences are grammatically correct? Choose ALL correct answers.",
+    "options": [
+      "I wish I had listened to my mother’s advice.",
+      "I wish I would be taller.",
+      "She suggested that he apologise to his neighbour.",
+      "It’s time we to go home.",
+      "I’d rather you stayed with us tonight."
+    ],
+    "answers": [0, 2, 4],
+    "explanation": "Đúng: (1) wish + had V3 (tiếc nuối quá khứ); (3) suggest that + V nguyên mẫu; (5) would rather + S2 + quá khứ đơn. Sai: (2) không dùng _would_ khi cùng chủ ngữ — phải là _I wish I were taller_; (4) _It’s time we went_ hoặc _It’s time to go_, không có _we to go_.",
+    "theoryTags": ["EN-GR-WISH-U12", "EN-GR-SUBJUNCTIVE-U12", "EN-GR-WOULD-RATHER-U12", "EN-GR-ITS-TIME-U12"]
+  },
+  {
+    "id": "u12-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": ["I", "wish", "I", "had", "spent", "more", "time", "with", "my", "grandfather."],
+    "accepted": [["I", "wish", "I", "had", "spent", "more", "time", "with", "my", "grandfather."]],
+    "explanation": "Tiếc nuối quá khứ: **I wish + S + had V3** → _I wish I had spent more time with my grandfather._",
+    "theoryTags": ["EN-GR-WISH-U12"]
+  },
+  {
+    "id": "u12-q18",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": ["It’s", "high", "time", "the", "city", "built", "more", "affordable", "housing."],
+    "accepted": [["It’s", "high", "time", "the", "city", "built", "more", "affordable", "housing."]],
+    "explanation": "**It’s high time + S + quá khứ đơn** → _the city built more affordable housing_.",
+    "theoryTags": ["EN-GR-ITS-TIME-U12"]
+  },
+  {
+    "id": "u12-q19",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 4,
+    "tokens": ["I’d", "rather", "you", "didn’t", "tell", "my", "parents", "about", "the", "accident."],
+    "accepted": [["I’d", "rather", "you", "didn’t", "tell", "my", "parents", "about", "the", "accident."]],
+    "explanation": "**would rather + S2 + quá khứ đơn**: _I’d rather you didn’t tell my parents about the accident._",
+    "theoryTags": ["EN-GR-WOULD-RATHER-U12"]
+  },
+  {
+    "id": "u12-q20",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "My mother insisted that I ___ the umbrella, although it was sunny.",
+    "options": ["take", "took", "will take", "taking"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Sau insist that dùng giả định (V nguyên mẫu), không chia quá khứ.",
+      "2": "Không dùng will sau insist that.",
+      "3": "V-ing không phù hợp cấu trúc insist that + S + V."
+    },
+    "explanation": "**insist that + S + V nguyên mẫu (hoặc should + V)** → _I take_ (không chia). Có thể viết _insisted that I should take_.",
+    "theoryTags": ["EN-GR-SUBJUNCTIVE-U12"]
+  },
+  {
+    "id": "u12-q21",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "He talks about Paris as if he ___ there many times, although he has never left Vietnam.",
+    "options": ["had been", "has been", "was", "would be"],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Hiện tại hoàn thành khẳng định điều có thật, mâu thuẫn với _has never left Vietnam_.",
+      "2": "Quá khứ đơn _was_ không diễn đạt đúng sự việc “đã đến nhiều lần”.",
+      "3": "_would be_ không dùng sau as if để chỉ quá khứ."
+    },
+    "explanation": "**as if + had V3** diễn tả điều **không có thật trong quá khứ** → _as if he had been there many times_.",
+    "theoryTags": ["EN-GR-SUBJUNCTIVE-U12"]
+  },
+  {
+    "id": "u12-q22",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "Trong câu “I hope you will feel better soon”, có thể thay hope bằng wish mà không đổi cấu trúc phía sau.",
+    "answer": false,
+    "explanation": "Sai: sau **hope** dùng thì bình thường (will feel), còn sau **wish** phải lùi thì (_I wish you would feel better_ mang nghĩa khác, nghe như phàn nàn). Hope nói điều có thể xảy ra.",
+    "theoryTags": ["EN-GR-WISH-U12"]
+  },
+  {
+    "id": "u12-q23",
+    "type": "passage_sentence_fill",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "vstep.writing.T1",
+    "passage": "Dear Aunt Mai, thank you so much for the beautiful scarf you sent me; it was extremely thoughtful. [1] I had been able to come to your party, but I was ill that weekend. I am sorry [2] I did not call you earlier. I would rather you [3] that I had forgotten you, so I am writing this letter. It is high time we [4] a family reunion!",
+    "options": ["If only", "that", "did not think", "organised", "Unless", "do not think", "will organise", "whether"],
+    "answers": [0, 1, 2, 3],
+    "explanation": "[1] _If only_ + had V3 = tiếc nuối chuyện quá khứ. [2] _I am sorry that + S + V_ = xin lỗi vì. [3] _would rather you did not think_ = would rather + S2 + quá khứ đơn. [4] _It is high time we organised_ = quá khứ đơn nghĩa hiện tại. Các phương án còn lại (_Unless, do not think, will organise, whether_) sai ngữ pháp hoặc sai nghĩa.",
+    "theoryTags": ["EN-WR-T1-THANKS-SORRY-U12", "EN-GR-WISH-U12", "EN-GR-WOULD-RATHER-U12", "EN-GR-ITS-TIME-U12"]
+  },
+  {
+    "id": "u12-q24",
+    "type": "single_choice",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "vstep.writing.T1",
+    "prompt": "You are writing to a neighbour to apologise for a noisy party. Which closing sentence is the most appropriate?",
+    "options": [
+      "Once again, I sincerely apologise for the disturbance, and I wish I had warned you in advance.",
+      "Anyway, that’s your problem if you didn’t like the music.",
+      "You should have told me earlier that the noise was too loud.",
+      "I don’t see why you are so upset about one party."
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Đổ lỗi và thiếu lịch sự, không phù hợp thư xin lỗi.",
+      "2": "Trách ngược người nhận, mất thiện chí.",
+      "3": "Phủ nhận cảm xúc người nhận, không thể hiện sự xin lỗi."
+    },
+    "explanation": "Câu kết thư xin lỗi cần **lặp lại lời xin lỗi** và thể hiện hối tiếc (_I wish I had warned you_).",
+    "theoryTags": ["EN-WR-T1-THANKS-SORRY-U12"]
+  },
+  {
+    "id": "u12-q25",
+    "type": "true_false",
+    "skill": "writing",
+    "difficulty": 2,
+    "examPart": "vstep.writing.T1",
+    "statement": "Trong thư cảm ơn, chỉ cần viết “Thank you very much” là đủ để đạt điểm cao về Hoàn thành nhiệm vụ.",
+    "answer": false,
+    "explanation": "Sai: cần **cảm ơn cụ thể** (việc gì, vì sao ý nghĩa) và đáp ứng đủ các ý của đề; một câu chung chung không đủ.",
+    "theoryTags": ["EN-WR-T1-THANKS-SORRY-U12"]
+  },
+  {
+    "id": "u12-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "vstep.reading",
+    "title": "Three generations under one roof",
+    "passage": "In the Pham household in Da Nang, three generations share one house: grandparents, parents and two teenagers. Many neighbours assume such arrangements cause constant arguments, but Mrs Pham, a primary school teacher, disagrees. “Of course we have disagreements,” she admits, “usually about screens at the dinner table or how late the children may stay out. But we have learned to listen before we judge.”\n\nThe benefits, she says, are practical as well as emotional. Her mother-in-law looks after the children after school, which saves the family a fortune in childcare, and in return the teenagers help their grandfather use his smartphone to video-call relatives abroad. “He used to say he wished he had learned all this earlier,” she laughs, “and now he is the one teaching his friends.”\n\nSociologists note that multigenerational households are becoming less common as young people move to cities for work. Dr Linh Vo, who studies family life, believes this trend has a cost. “It is understandable that people want independence,” she says, “but I would rather see policies that make it easier for families to stay close, such as cheaper housing near parents. Otherwise, elderly people risk loneliness.”\n\nNot everyone is convinced. Mr Pham’s younger brother, who lives alone in Ho Chi Minh City, says he values his privacy too much. “It’s high time we stopped assuming that one lifestyle is right for everybody,” he says.",
+    "questions": [
+      {
+        "id": "u12-q26-1",
+        "prompt": "What is the main idea of the passage?",
+        "options": [
+          "Living with several generations has both benefits and challenges, and people hold different views about it.",
+          "Teenagers should always teach their grandparents how to use technology.",
+          "Young people should not move to big cities.",
+          "Single people are happier than people living in large families."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chỉ là một chi tiết, không bao quát cả bài.",
+          "2": "Dr Vo chỉ lo ngại về xu hướng, không cấm; ý này quá tuyệt đối.",
+          "3": "Bài không so sánh mức độ hạnh phúc."
+        },
+        "explanation": "Bài nêu **lợi ích** (chăm sóc trẻ, học công nghệ), **khó khăn** (bất đồng), và **các quan điểm khác nhau** (bà Pham, tiến sĩ Vo, em trai ông Pham) → ý chính ở đáp án A.",
+        "theoryTags": ["EN-SK-READ-ATTITUDE-U12"]
+      },
+      {
+        "id": "u12-q26-2",
+        "prompt": "According to Mrs Pham, what helps the family avoid serious conflict?",
+        "options": [
+          "They listen to each other before judging.",
+          "They ban screens at the dinner table.",
+          "The children are not allowed to stay out late.",
+          "The grandparents do not express their opinions."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Màn hình chỉ là chủ đề bất đồng, không phải giải pháp.",
+          "2": "Đó cũng là chủ đề bất đồng chứ không phải cách giải quyết.",
+          "3": "Bài không nói vậy."
+        },
+        "explanation": "Bà Pham nói: _we have learned to listen before we judge_ → A.",
+        "theoryTags": ["EN-SK-READ-ATTITUDE-U12"]
+      },
+      {
+        "id": "u12-q26-3",
+        "prompt": "What does “He used to say he wished he had learned all this earlier” imply about the grandfather?",
+        "options": [
+          "He regrets not learning to use technology sooner.",
+          "He dislikes using a smartphone.",
+          "He has never used a smartphone.",
+          "He wants his friends to teach him."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Ông giờ đã dạy bạn bè, nên không ghét công nghệ.",
+          "2": "Ông đã dùng điện thoại để gọi video.",
+          "3": "Ngược lại: ông đang dạy bạn bè."
+        },
+        "explanation": "**wished he had learned** (wish + had V3) = tiếc vì đã không học sớm hơn.",
+        "theoryTags": ["EN-SK-READ-ATTITUDE-U12", "EN-GR-WISH-U12"]
+      },
+      {
+        "id": "u12-q26-4",
+        "prompt": "What is Dr Vo’s attitude to the decline of multigenerational households?",
+        "options": [
+          "She is concerned and wants supportive policies.",
+          "She is completely indifferent.",
+          "She thinks it is a good thing for the elderly.",
+          "She believes young people are selfish."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bà đề xuất chính sách và cảnh báo nguy cơ cô đơn, nên không thờ ơ.",
+          "2": "Bà cảnh báo người già có thể cô đơn, nên không cho là điều tốt.",
+          "3": "Bà nói việc muốn độc lập là _understandable_ nên không phê phán họ."
+        },
+        "explanation": "_believes this trend has a cost_, _I would rather see policies…_, _Otherwise, elderly people risk loneliness_ → bà **lo ngại** và muốn chính sách hỗ trợ.",
+        "theoryTags": ["EN-SK-READ-ATTITUDE-U12", "EN-GR-WOULD-RATHER-U12"]
+      },
+      {
+        "id": "u12-q26-5",
+        "prompt": "What does “this trend” refer to in the third paragraph?",
+        "options": [
+          "The decline of multigenerational households as young people move to cities",
+          "The rise of smartphones among older people",
+          "Mrs Pham’s success as a teacher",
+          "The cost of childcare"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Smartphone được nhắc ở đoạn 2, không phải ngay trước “this trend”.",
+          "2": "Không liên quan tới xu hướng xã hội ở đoạn này.",
+          "3": "Chi phí chăm trẻ là lợi ích ở đoạn 2."
+        },
+        "explanation": "Từ tham chiếu quay về điều **ngay trước đó**: _multigenerational households are becoming less common as young people move to cities_.",
+        "theoryTags": ["EN-SK-READ-ATTITUDE-U12"]
+      },
+      {
+        "id": "u12-q26-6",
+        "prompt": "What can be inferred from Mr Pham’s brother’s comment?",
+        "options": [
+          "He thinks people should be free to choose their own lifestyle.",
+          "He wants to move in with his brother’s family.",
+          "He believes living alone is the only good lifestyle.",
+          "He regrets leaving his family."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Ông nói mình coi trọng sự riêng tư, không muốn chung sống.",
+          "2": "Ông nói “không phải một lối sống đúng cho tất cả”, nên không tuyệt đối hóa lối sống một mình.",
+          "3": "Không có dấu hiệu hối tiếc trong bài."
+        },
+        "explanation": "_It’s high time we stopped assuming that one lifestyle is right for everybody_ → ông kêu gọi **tôn trọng lựa chọn khác nhau** của mỗi người.",
+        "theoryTags": ["EN-SK-READ-ATTITUDE-U12", "EN-GR-ITS-TIME-U12"]
+      }
+    ]
+  }
+]

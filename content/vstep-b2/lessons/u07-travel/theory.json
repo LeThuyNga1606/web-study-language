@@ -1,0 +1,1069 @@
+[
+  {
+    "id": "EN-GR-REPORTED-STATEMENTS-U07",
+    "lessonId": "u07-travel",
+    "kind": "grammar",
+    "group": "Câu tường thuật",
+    "title": "Câu tường thuật: lùi thì, đổi đại từ và trạng từ",
+    "anchor": "cau-tuong-thuat-lui-thi",
+    "summary": "Tường thuật = kể lại lời người khác bằng lời của mình. Khi động từ tường thuật ở **quá khứ**, **lùi thì** (is → was, will → would, have done → had done), **đổi đại từ** theo người nói và **đổi trạng từ** (tomorrow → the next day). Không lùi thì khi sự việc vẫn đúng hoặc động từ tường thuật ở hiện tại.",
+    "source": "English Grammar Profile: Reported speech – statements, backshift (B1–B2)",
+    "intro": "Tiếng Việt kể lại lời người khác rất đơn giản: “Cô ấy nói là cô ấy mệt” — động từ không đổi dạng. Tiếng Anh thì khác: vì lời nói đã xảy ra **trong quá khứ**, ta thường **lùi động từ về một thì** và phải đổi cả đại từ, trạng từ chỉ thời gian/nơi chốn cho khớp với thời điểm người kể. Đây là phần ngữ pháp bắt buộc khi viết thư phàn nàn (kể lại điều nhân viên đã nói) và khi nói về chuyến đi (kể lại lời khuyên của bạn bè).",
+    "forms": [
+      {
+        "label": "Công thức chung",
+        "pattern": "S + said / told + O + (that) + S + động từ lùi một thì"
+      },
+      {
+        "label": "Lùi thì (1)",
+        "pattern": "hiện tại đơn → quá khứ đơn: “I am tired.” → She said she was tired."
+      },
+      {
+        "label": "Lùi thì (2)",
+        "pattern": "hiện tại tiếp diễn → quá khứ tiếp diễn; hiện tại hoàn thành / quá khứ đơn → quá khứ hoàn thành (had + V3)"
+      },
+      {
+        "label": "Lùi thì (3)",
+        "pattern": "will → would; can → could; may → might; must → had to; shall → should"
+      },
+      {
+        "label": "Trạng từ",
+        "pattern": "now → then / at that time; today → that day; tonight → that night; yesterday → the day before / the previous day; tomorrow → the next day / the following day; last week → the week before; next month → the following month; two days ago → two days before; here → there; this → that; these → those"
+      },
+      {
+        "label": "Không lùi",
+        "pattern": "would, could, might, should, ought to, had better, và thì quá khứ hoàn thành giữ nguyên"
+      }
+    ],
+    "usage": [
+      "**say** không có tân ngữ trực tiếp: _She said (that) she was late_ / _She said to me that…_. **tell** luôn cần tân ngữ: _She told me (that) she was late_. Không viết _said me_ hay _told that_.",
+      "Từ **that** có thể bỏ trong văn nói và văn viết bình thường: _He said (that) the flight was delayed._",
+      "**Lùi thì** khi động từ tường thuật ở quá khứ (said, told, explained…). Nếu động từ tường thuật ở hiện tại/hiện tại hoàn thành (_She says…, He has told me…_), **không** lùi thì.",
+      "**Không bắt buộc lùi** khi điều được nói **vẫn đúng** ở thời điểm kể: _The guide said the museum opens at 8 a.m. every day._ Tuy nhiên, lùi thì vẫn luôn đúng nên trong bài thi hãy lùi thì cho an toàn trừ khi có dấu hiệu rõ ràng.",
+      "Hiện tại hoàn thành và quá khứ đơn đều trở thành **had + V3**: _“I lost my bag.”_ và _“I have lost my bag.”_ → _She said she had lost her bag._",
+      "**Đại từ và sở hữu** đổi theo ngữ cảnh: _“I love my job,” she said_ → _She said she loved her job_; _“You are late,” he told me_ → _He told me I was late._",
+      "**must** chỉ bắt buộc → **had to**; **must** chỉ suy đoán chắc chắn giữ nguyên **must**: _“He must be tired.”_ → _She said he must be tired._"
+    ],
+    "examples": [
+      {
+        "text": "“I am staying at a small hotel near the beach,” Lan said. → Lan said (that) she was staying at a small hotel near the beach.",
+        "translation": "Lan nói rằng cô ấy đang ở một khách sạn nhỏ gần bãi biển.",
+        "note": "Hiện tại tiếp diễn → quá khứ tiếp diễn; I → she."
+      },
+      {
+        "text": "“We will pick you up tomorrow,” the driver told us. → The driver told us (that) they would pick us up the next day.",
+        "translation": "Tài xế nói với chúng tôi rằng họ sẽ đón chúng tôi vào hôm sau.",
+        "note": "will → would; tomorrow → the next day; we/you → they/us."
+      },
+      {
+        "text": "“I have lost my passport,” Tom said. → Tom said he had lost his passport.",
+        "translation": "Tom nói anh ấy đã làm mất hộ chiếu.",
+        "note": "Hiện tại hoàn thành → quá khứ hoàn thành; my → his."
+      },
+      {
+        "text": "“The cruise was cancelled yesterday,” the agent said. → The agent said the cruise had been cancelled the day before.",
+        "translation": "Nhân viên nói rằng chuyến du thuyền đã bị hủy hôm trước.",
+        "note": "Quá khứ đơn → quá khứ hoàn thành (bị động: had been cancelled); yesterday → the day before."
+      },
+      {
+        "text": "“You must show your ticket here,” the guard said. → The guard said we had to show our tickets there.",
+        "translation": "Bảo vệ nói chúng tôi phải xuất trình vé ở đó.",
+        "note": "must → had to; here → there."
+      },
+      {
+        "text": "“Paris is the most visited city in the world,” she said. → She said that Paris is / was the most visited city in the world.",
+        "translation": "Cô ấy nói Paris là thành phố được ghé thăm nhiều nhất thế giới.",
+        "note": "Sự thật hiển nhiên: có thể không lùi thì."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "say vs tell",
+        "text": "**tell + người** (_told me / told the guests_); **say** không cần người (_said that…_), nếu có người thì dùng **say to**: _She said to me that…_ (hiếm). Công thức nhớ nhanh: _tell someone_, _say something_."
+      },
+      {
+        "title": "Lùi thì vs không lùi thì",
+        "text": "Lời nói đã cũ, đã kết thúc → lùi (_He said he was tired_). Điều vẫn đúng/đang đúng ngay lúc kể, hoặc động từ tường thuật ở hiện tại → không cần lùi (_He says he is tired_). Với **would, could, might, should** thì không lùi thêm."
+      },
+      {
+        "title": "Hai cách đổi “yesterday”",
+        "text": "_the day before_ / _the previous day_ khi kể lại trong quá khứ; nếu người kể nói **ngay cùng ngày** và vẫn là “hôm qua” của người kể thì có thể giữ _yesterday_. Trong bài thi, đáp án thường là _the day before_."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "She said me that the flight was delayed.",
+        "right": "She told me that the flight was delayed.",
+        "explain": "**said** không có tân ngữ; muốn có “me” phải dùng **told**."
+      },
+      {
+        "wrong": "He told that he was tired.",
+        "right": "He told me / us that he was tired. (hoặc: He said that he was tired.)",
+        "explain": "**tell** bắt buộc có tân ngữ chỉ người."
+      },
+      {
+        "wrong": "She said she will come tomorrow.",
+        "right": "She said she would come the next day.",
+        "explain": "Động từ tường thuật ở quá khứ → will → **would**, tomorrow → **the next day**."
+      },
+      {
+        "wrong": "He said he has lost his bag the day before.",
+        "right": "He said he had lost his bag the day before.",
+        "explain": "Hiện tại hoàn thành → **had + V3** khi lùi thì."
+      },
+      {
+        "wrong": "She said I was late. (khi lời gốc là “I am late” và người nói là Lan)",
+        "right": "She said she was late.",
+        "explain": "Đại từ **I** trong lời gốc là người nói → đổi thành **she**, không giữ nguyên."
+      },
+      {
+        "wrong": "The guide told us that we must to wear helmets.",
+        "right": "The guide told us that we had to wear helmets.",
+        "explain": "**must** + V (không có to); khi tường thuật nghĩa bắt buộc dùng **had to**."
+      }
+    ],
+    "examTip": "Trong **Grammar/Reading điền từ** và **Writing Task 1**, các đề kiểm tra tường thuật thường chỉ có **một** thay đổi cần chú ý: lùi thì hoặc đổi trạng từ. Hãy gạch dưới ba thứ theo thứ tự: (1) động từ tường thuật ở quá khứ hay hiện tại? (2) đại từ của ai? (3) có trạng từ thời gian/nơi chốn nào không? Trong thư phàn nàn, tường thuật là cách tốt nhất để **dẫn chứng** điều nhân viên đã nói hoặc hứa.",
+    "scoringPhrases": [
+      "The receptionist told me that … had been …",
+      "The staff assured me that … would be …",
+      "I was told that the problem would be solved by …",
+      "According to the brochure, …"
+    ],
+    "quiz": [
+      {
+        "id": "u07-tq-rs-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "“I am hungry,” said Nam. → Nam said that he ___ hungry.",
+        "options": [
+          "was",
+          "is",
+          "has been",
+          "would be"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Động từ tường thuật _said_ ở quá khứ nên cần lùi thì; _is_ không lùi.",
+          "2": "_has been_ là hiện tại hoàn thành, không phải kết quả lùi của hiện tại đơn.",
+          "3": "_would be_ lùi của _will be_, không phải của _am_."
+        },
+        "explanation": "Hiện tại đơn → quá khứ đơn: **am/is → was**. _Nam said that he was hungry._",
+        "theoryTags": [
+          "EN-GR-REPORTED-STATEMENTS-U07"
+        ]
+      },
+      {
+        "id": "u07-tq-rs-2",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "“We will leave tomorrow,” they said. → They said that they ___ the next day.",
+        "options": [
+          "would leave",
+          "will leave",
+          "left",
+          "had left"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_will_ phải lùi thành _would_ khi động từ tường thuật ở quá khứ.",
+          "2": "_left_ là quá khứ đơn, mất nghĩa tương lai.",
+          "3": "_had left_ là quá khứ hoàn thành, nói về điều đã xảy ra trước."
+        },
+        "explanation": "**will → would**, và **tomorrow → the next day**. _They said that they would leave the next day._",
+        "theoryTags": [
+          "EN-GR-REPORTED-STATEMENTS-U07"
+        ]
+      },
+      {
+        "id": "u07-tq-rs-3",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu sau đúng ngữ pháp: “She told that the hotel was fully booked.”",
+        "answer": false,
+        "explanation": "Sai: **told** cần tân ngữ chỉ người → _She told me that…_ hoặc dùng **said**: _She said that the hotel was fully booked._",
+        "theoryTags": [
+          "EN-GR-REPORTED-STATEMENTS-U07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-REPORTED-QUESTIONS-U07",
+    "lessonId": "u07-travel",
+    "kind": "grammar",
+    "group": "Câu tường thuật",
+    "title": "Tường thuật câu hỏi, mệnh lệnh và lời yêu cầu",
+    "anchor": "tuong-thuat-cau-hoi-menh-lenh",
+    "summary": "**Câu hỏi**: dùng trật tự câu khẳng định (S + V), bỏ trợ động từ do/does/did, bỏ dấu hỏi; yes/no → **if / whether**, wh- giữ từ để hỏi. **Mệnh lệnh/yêu cầu**: ask / tell / order + O + **(not) to V**. Cũng lùi thì và đổi đại từ như câu thường.",
+    "source": "English Grammar Profile: Reported speech – questions, commands and requests (B1–B2)",
+    "intro": "Lỗi lớn nhất của người Việt khi tường thuật câu hỏi là **giữ nguyên trật tự câu hỏi**: _She asked me where did I stay_. Trong tiếng Anh, câu hỏi gián tiếp hoạt động như một mệnh đề danh từ nên **trật tự là chủ ngữ + động từ**, giống câu khẳng định. Mệnh lệnh và lời yêu cầu thì được tường thuật bằng động từ ask/tell + người + **to V**, không dùng that.",
+    "forms": [
+      {
+        "label": "Yes/no question",
+        "pattern": "S + asked (+ O) + if / whether + S + V (lùi thì): “Do you have a reservation?” → He asked me if I had a reservation."
+      },
+      {
+        "label": "Wh-question",
+        "pattern": "S + asked (+ O) + wh-word + S + V (lùi thì): “Where did you stay?” → She asked me where I had stayed."
+      },
+      {
+        "label": "Wh-word là chủ ngữ",
+        "pattern": "S + asked + who / what + V (không đảo): “Who has the keys?” → He asked who had the keys."
+      },
+      {
+        "label": "Mệnh lệnh (khẳng định)",
+        "pattern": "S + told / ordered / asked + O + to V: “Wait here.” → She told us to wait there."
+      },
+      {
+        "label": "Mệnh lệnh (phủ định)",
+        "pattern": "S + told / warned / asked + O + not to V: “Don't touch it!” → He told me not to touch it."
+      },
+      {
+        "label": "Lời yêu cầu",
+        "pattern": "“Could you open the window?” → She asked me to open the window."
+      }
+    ],
+    "usage": [
+      "Câu hỏi tường thuật **không còn dấu hỏi (?)**; kết thúc bằng dấu chấm.",
+      "**Bỏ do / does / did** và đưa động từ về dạng khẳng định (đã lùi thì): _“What time does the tour start?” → He asked what time the tour started._",
+      "Yes/no question dùng **if** hoặc **whether** (nghĩa như nhau). **whether** trang trọng hơn và bắt buộc khi có **or not** đi liền: _whether or not it was open_; sau giới từ cũng chỉ dùng whether: _the question of whether_.",
+      "Wh-question giữ nguyên từ để hỏi (what, where, when, why, how, how long, how much…): _“How long have you been waiting?” → She asked how long I had been waiting._",
+      "**ask** có thể dùng với hoặc không có tân ngữ: _He asked (me) if…_. **tell** luôn cần tân ngữ.",
+      "Mệnh lệnh và yêu cầu dùng **to V**, phủ định đặt **not** trước **to**: _told us **not to** park here_ (không viết _to not park_ trong bài thi trang trọng).",
+      "Với câu có _could you… / would you… / please_, dùng **ask + O + to V**; với lệnh cứng dùng **tell / order**: _The officer ordered everyone to leave the building._"
+    ],
+    "examples": [
+      {
+        "text": "“Where did you stay?” the officer asked me. → The officer asked me where I had stayed.",
+        "translation": "Nhân viên hỏi tôi đã ở đâu.",
+        "note": "Trật tự S + V; quá khứ đơn → quá khứ hoàn thành; không có did."
+      },
+      {
+        "text": "“Do you have a reservation?” the waiter asked. → The waiter asked (us) if we had a reservation.",
+        "translation": "Người phục vụ hỏi chúng tôi có đặt bàn trước không.",
+        "note": "Yes/no → if; bỏ do."
+      },
+      {
+        "text": "“Can I pay by card?” she asked. → She asked whether she could pay by card.",
+        "translation": "Cô ấy hỏi liệu cô có thể trả bằng thẻ không.",
+        "note": "can → could; whether = if."
+      },
+      {
+        "text": "“What time is the check-out?” he asked. → He asked what time the check-out was.",
+        "translation": "Anh ấy hỏi giờ trả phòng là mấy giờ.",
+        "note": "Không đảo “is the check-out”."
+      },
+      {
+        "text": "“Don't leave your bags unattended,” the guard said. → The guard told us not to leave our bags unattended.",
+        "translation": "Bảo vệ dặn chúng tôi không được để hành lý không người trông.",
+        "note": "Lệnh phủ định → not to V."
+      },
+      {
+        "text": "“Could you show me the way to the station?” a tourist asked me. → A tourist asked me to show him the way to the station.",
+        "translation": "Một du khách nhờ tôi chỉ đường đến nhà ga.",
+        "note": "Lời yêu cầu → ask + O + to V."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "if vs whether",
+        "text": "Hầu hết trường hợp dùng được cả hai: _asked if / whether it was open_. Nhưng chỉ dùng **whether** khi có **or not** ngay sau (_whether or not_), sau giới từ (_about whether_) và trước to V (_not sure whether to go_)."
+      },
+      {
+        "title": "ask vs tell cho lệnh",
+        "text": "**ask** = nhờ, đề nghị lịch sự (_asked me to wait_). **tell** = bảo, dặn (_told me to wait_). **order** = ra lệnh mạnh (_ordered us to leave_). Cả ba đều cần **tân ngữ** và **to V**."
+      },
+      {
+        "title": "Câu hỏi trực tiếp vs gián tiếp",
+        "text": "Trực tiếp: _Where did you stay?_ (đảo, có did, có ?). Gián tiếp (tường thuật hoặc lịch sự): _She asked where I had stayed_ / _Could you tell me where the station is?_ — cùng một quy tắc **S + V**, không đảo."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "She asked me where did I stay.",
+        "right": "She asked me where I had stayed.",
+        "explain": "Câu hỏi tường thuật dùng trật tự khẳng định, không có **did**; động từ lùi thì."
+      },
+      {
+        "wrong": "He asked if could he park there.",
+        "right": "He asked if he could park there.",
+        "explain": "Không đảo trợ động từ lên trước chủ ngữ trong mệnh đề gián tiếp."
+      },
+      {
+        "wrong": "The waiter asked do we have a reservation.",
+        "right": "The waiter asked if we had a reservation.",
+        "explain": "Câu yes/no phải có **if / whether** làm từ nối."
+      },
+      {
+        "wrong": "The guide told us don't touch the statues.",
+        "right": "The guide told us not to touch the statues.",
+        "explain": "Mệnh lệnh tường thuật dùng **(not) to V**, không giữ nguyên dạng mệnh lệnh."
+      },
+      {
+        "wrong": "She asked me what was my name.",
+        "right": "She asked me what my name was.",
+        "explain": "Giữ S + V: _my name was_, không đảo _was my name_."
+      },
+      {
+        "wrong": "He told to me to wait.",
+        "right": "He told me to wait.",
+        "explain": "**tell** + tân ngữ trực tiếp, không có _to_ trước tân ngữ."
+      }
+    ],
+    "examTip": "Trong bài **sắp xếp từ** và **viết lại câu**, hãy tìm từ **if / whether / wh-word** làm điểm nối rồi đặt **chủ ngữ ngay sau**, động từ sau chủ ngữ. Nếu thấy **did / does / do** trong lựa chọn của mệnh đề gián tiếp thì hầu như chắc chắn là đáp án sai.",
+    "scoringPhrases": [
+      "I asked the receptionist whether the room could be changed.",
+      "The manager asked me to fill in a complaint form.",
+      "I was asked to wait for another two hours.",
+      "I was told not to worry about the delay."
+    ],
+    "quiz": [
+      {
+        "id": "u07-tq-rq-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "“Where do you live?” the guide asked me. → The guide asked me where ___.",
+        "options": [
+          "I lived",
+          "did I live",
+          "I live did",
+          "do I live"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không giữ trật tự câu hỏi (_did I live_).",
+          "2": "Sai cấu trúc.",
+          "3": "Không giữ trật tự câu hỏi và không lùi thì."
+        },
+        "explanation": "Câu hỏi tường thuật: **wh-word + S + V** (lùi thì): _where I lived_.",
+        "theoryTags": [
+          "EN-GR-REPORTED-QUESTIONS-U07"
+        ]
+      },
+      {
+        "id": "u07-tq-rq-2",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "“Is the museum open on Mondays?” he asked. → He asked ___ the museum was open on Mondays.",
+        "accepted": [
+          "if",
+          "whether"
+        ],
+        "explanation": "Câu hỏi yes/no tường thuật dùng **if** hoặc **whether**, và động từ lùi thì (_was open_).",
+        "theoryTags": [
+          "EN-GR-REPORTED-QUESTIONS-U07"
+        ]
+      },
+      {
+        "id": "u07-tq-rq-3",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu đúng: “The officer told us to not leave the room” và “The officer told us not to leave the room” đều là cách viết chuẩn trong văn bản trang trọng.",
+        "answer": false,
+        "explanation": "Chuẩn trang trọng: **not to V** (_told us not to leave_). _to not leave_ gặp trong văn nói nhưng nên tránh trong bài thi.",
+        "theoryTags": [
+          "EN-GR-REPORTED-QUESTIONS-U07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-REPORTING-VERBS-U07",
+    "lessonId": "u07-travel",
+    "kind": "grammar",
+    "group": "Câu tường thuật",
+    "title": "Động từ tường thuật và cấu trúc đi kèm",
+    "anchor": "dong-tu-tuong-thuat",
+    "summary": "Ngoài say/tell, B2 cần dùng **động từ tường thuật** để nói rõ **mục đích/thái độ** của người nói. Mỗi động từ có cấu trúc riêng: + that (explain, complain, admit), + to V (promise, refuse, offer), + O + to V (advise, warn, remind), + V-ing (admit, deny, suggest), + giới từ + V-ing (apologise for, accuse sb of, insist on).",
+    "source": "English Grammar Profile: Reporting verbs (B2)",
+    "intro": "Câu như _He said that he was sorry_ không sai nhưng rất “đơn giản”. Bạn có thể nâng cấp thành _He **apologised for** being late_ — ngắn hơn, tự nhiên hơn và cho thấy bạn nắm cấu trúc. Điểm khó là mỗi động từ đòi hỏi một cấu trúc khác nhau: _promise to V_ nhưng _suggest V-ing_, _accuse sb **of** V-ing_ nhưng _blame sb **for** V-ing_. Hãy học động từ **cùng cấu trúc**, đừng dịch từng chữ từ tiếng Việt.",
+    "forms": [
+      {
+        "label": "V + that-clause",
+        "pattern": "say, explain, mention, announce, complain, claim, admit, deny, insist, suggest, warn, assure sb: She explained that the flight had been cancelled."
+      },
+      {
+        "label": "V + to V",
+        "pattern": "promise, refuse, offer, agree, threaten, demand, claim, decide: The manager refused to give us a refund."
+      },
+      {
+        "label": "V + O + to V",
+        "pattern": "tell, ask, advise, warn, remind, order, invite, encourage, persuade, urge, beg: She advised us to book early."
+      },
+      {
+        "label": "V + V-ing",
+        "pattern": "admit, deny, suggest, recommend, mention, regret: He admitted losing the tickets. / She suggested taking the train."
+      },
+      {
+        "label": "V + giới từ + V-ing",
+        "pattern": "apologise (to sb) for, accuse sb of, blame sb for, insist on, complain about, congratulate sb on, thank sb for, warn sb against / about: They apologised for making us wait."
+      },
+      {
+        "label": "suggest / recommend / insist / demand",
+        "pattern": "+ (that) S + (should) + V nguyên mẫu: He suggested (that) we (should) take a taxi."
+      }
+    ],
+    "usage": [
+      "**promise, refuse, offer, agree, threaten, demand** đi với **to V**: _The airline offered to pay for our hotel._ Có thể dùng **promise + that + S + would**: _He promised that he would call._",
+      "**admit, deny** đi với **V-ing** hoặc **that**: _She admitted breaking the vase_ / _She admitted (that) she had broken the vase._ **deny** thường dùng ở phủ định: _He denied taking the money_.",
+      "**advise, warn, remind, order, invite, encourage, persuade** có **tân ngữ chỉ người** rồi mới đến **to V**: _He reminded me to bring my passport._ **warn** phủ định: _warned us not to swim here_.",
+      "**suggest** không đi với O + to V. Dùng **suggest + V-ing** (_suggested going_), hoặc **suggest + that + S + (should) V** (_suggested that we go_). Nếu có người, ta nói _suggested to me that…_ chứ không phải _suggested me to…_.",
+      "**apologise** đi với **for + danh từ / V-ing**, và **to + người**: _She apologised to us for the delay._ Không viết _apologise that…_ hay _apologise to V_.",
+      "**accuse sb of + V-ing** (buộc tội), **blame sb for + V-ing** (đổ lỗi), **insist on + V-ing** (khăng khăng): _He accused the driver of overcharging him._",
+      "**complain** đi với **about + danh từ/V-ing** hoặc **that**: _complained about the noise_ / _complained that the room was dirty_; **complain to + người** (_complained to the manager_).",
+      "**Không nhầm nghĩa**: _claim_ (cho rằng, đòi hỏi – có thể chưa chắc đúng), _insist_ (khăng khăng), _assure_ (đảm bảo, trấn an), _threaten_ (đe dọa) — mỗi từ thể hiện thái độ khác nhau của người nói."
+    ],
+    "examples": [
+      {
+        "text": "The manager refused to give us a refund.",
+        "translation": "Quản lý từ chối hoàn tiền cho chúng tôi.",
+        "note": "refuse + to V."
+      },
+      {
+        "text": "The tour guide promised to send us the photos by Friday.",
+        "translation": "Hướng dẫn viên hứa sẽ gửi ảnh cho chúng tôi trước thứ Sáu.",
+        "note": "promise + to V."
+      },
+      {
+        "text": "My friend advised me to book the hotel in advance.",
+        "translation": "Bạn tôi khuyên tôi nên đặt khách sạn trước.",
+        "note": "advise + O + to V."
+      },
+      {
+        "text": "The officer warned us not to swim near the rocks.",
+        "translation": "Nhân viên cảnh báo chúng tôi không được bơi gần những tảng đá.",
+        "note": "warn + O + not to V."
+      },
+      {
+        "text": "She apologised for losing my luggage.",
+        "translation": "Cô ấy xin lỗi vì làm thất lạc hành lý của tôi.",
+        "note": "apologise for + V-ing."
+      },
+      {
+        "text": "The passenger accused the airline of ignoring his complaints.",
+        "translation": "Hành khách cáo buộc hãng hàng không phớt lờ các khiếu nại của ông.",
+        "note": "accuse sb of + V-ing."
+      },
+      {
+        "text": "He insisted on paying for the meal.",
+        "translation": "Anh ấy khăng khăng đòi trả tiền bữa ăn.",
+        "note": "insist on + V-ing."
+      },
+      {
+        "text": "She suggested visiting the old town in the early morning.",
+        "translation": "Cô ấy gợi ý đi thăm khu phố cổ vào sáng sớm.",
+        "note": "suggest + V-ing."
+      },
+      {
+        "text": "The receptionist assured us that our rooms would be ready by noon.",
+        "translation": "Lễ tân đảm bảo với chúng tôi rằng phòng sẽ sẵn sàng trước buổi trưa.",
+        "note": "assure sb + that-clause (lùi thì: will → would)."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "say / tell / explain / mention",
+        "text": "**say** (không O), **tell** (O bắt buộc), **explain** (_explained to me that…_ — không viết _explained me_), **mention** (nhắc đến, không bắt buộc O: _mentioned that…_). Chỉ **tell** và **assure/remind/warn** nhận người làm tân ngữ trực tiếp."
+      },
+      {
+        "title": "accuse vs blame",
+        "text": "**accuse sb of + V-ing**: buộc tội ai đã làm gì (_accused him of stealing_). **blame sb for + V-ing / blame sth on sb**: đổ lỗi (_blamed the driver for the delay_). Giới từ khác nhau: **of** và **for**."
+      },
+      {
+        "title": "suggest vs advise",
+        "text": "**suggest + V-ing / that-clause** (không O + to V). **advise + O + to V** (_advised me to go_). Có thể dùng **advise + V-ing**: _advised going early_, nhưng hiếm."
+      },
+      {
+        "title": "admit vs deny",
+        "text": "**admit** = thừa nhận; **deny** = phủ nhận. Cả hai đi được với V-ing: _admitted leaving / denied leaving_; không đi với to V."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "He suggested me to take the train.",
+        "right": "He suggested taking the train. / He suggested that I take the train.",
+        "explain": "**suggest** không có cấu trúc O + to V."
+      },
+      {
+        "wrong": "She apologised that she was late.",
+        "right": "She apologised for being late.",
+        "explain": "**apologise** đi với **for + V-ing/danh từ**, không đi với that-clause."
+      },
+      {
+        "wrong": "The manager refused giving us a refund.",
+        "right": "The manager refused to give us a refund.",
+        "explain": "**refuse** + **to V**."
+      },
+      {
+        "wrong": "He accused me for breaking the window.",
+        "right": "He accused me of breaking the window.",
+        "explain": "**accuse … of**; **blame … for**."
+      },
+      {
+        "wrong": "She explained me the problem.",
+        "right": "She explained the problem to me.",
+        "explain": "**explain** không có tân ngữ chỉ người trực tiếp; dùng **explain to sb**."
+      },
+      {
+        "wrong": "He promised me giving a refund.",
+        "right": "He promised (me) to give a refund. / He promised (me) that he would give a refund.",
+        "explain": "**promise** + **to V** (hoặc that-clause), không dùng V-ing."
+      },
+      {
+        "wrong": "The guide reminded to bring a hat.",
+        "right": "The guide reminded us to bring a hat.",
+        "explain": "**remind** cần tân ngữ chỉ người trước **to V**."
+      }
+    ],
+    "examTip": "Nhóm này rất hay xuất hiện trong **Grammar** (chọn động từ + cấu trúc) và **Reading** (từ đồng nghĩa với _said_). Khi làm bài, nhìn **từ ngay sau chỗ trống**: **to V** → promise/refuse/offer; **O + to V** → advise/warn/remind; **V-ing** → admit/deny/suggest; **for / of / on** → apologise / accuse / insist. Trong **Writing**, thay _said_ bằng động từ phù hợp để tăng điểm Từ vựng và Ngữ pháp.",
+    "scoringPhrases": [
+      "The staff assured me that the problem would be resolved.",
+      "The manager refused to take responsibility for …",
+      "I was advised to wait, but …",
+      "I would like to point out that …"
+    ],
+    "quiz": [
+      {
+        "id": "u07-tq-rv-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "The airline ___ to pay for our hotel because of the delay.",
+        "options": [
+          "offered",
+          "suggested",
+          "denied",
+          "apologised"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_suggested_ dùng V-ing hoặc that-clause, không dùng to V.",
+          "2": "_denied_ + V-ing/that, không + to V, và nghĩa “phủ nhận” không hợp.",
+          "3": "_apologised_ dùng for + V-ing, không dùng to V."
+        },
+        "explanation": "**offer + to V** = đề nghị làm gì: _The airline offered to pay for our hotel._",
+        "theoryTags": [
+          "EN-GR-REPORTING-VERBS-U07"
+        ]
+      },
+      {
+        "id": "u07-tq-rv-2",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "The guide ___ us not to feed the monkeys.",
+        "options": [
+          "warned",
+          "suggested",
+          "admitted",
+          "complained"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_suggested_ không có cấu trúc O + (not) to V.",
+          "2": "_admitted_ + V-ing/that, và nghĩa không hợp.",
+          "3": "_complained_ + about/that, không có O + not to V."
+        },
+        "explanation": "**warn + O + (not) to V**: _warned us not to feed the monkeys._",
+        "theoryTags": [
+          "EN-GR-REPORTING-VERBS-U07"
+        ]
+      },
+      {
+        "id": "u07-tq-rv-3",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 3,
+        "statement": "Câu đúng ngữ pháp: “She suggested me to book a table in advance.”",
+        "answer": false,
+        "explanation": "Sai: **suggest** không đi với O + to V. Sửa: _She suggested booking a table_ hoặc _She suggested that I book a table_ hoặc _She advised me to book a table._",
+        "theoryTags": [
+          "EN-GR-REPORTING-VERBS-U07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-VO-U07",
+    "lessonId": "u07-travel",
+    "kind": "vocabulary",
+    "title": "Từ vựng & collocation chủ đề Du lịch & Văn hóa",
+    "anchor": "tu-vung-du-lich-van-hoa",
+    "summary": "Khoảng 30 từ/cụm B1–B2 về lập kế hoạch chuyến đi, chỗ ở, di sản – phong tục, và ngôn ngữ phàn nàn (refund, compensation, inconvenience). Học theo **collocation** (plan an itinerary, claim a refund, respect local customs) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
+    "intro": "Chủ đề **du lịch và văn hóa** xuất hiện đều đặn ở cả 4 kỹ năng VSTEP B2: bài Nghe (thông báo ở sân bay, hội thoại với lễ tân), bài Đọc (bài báo về điểm đến, khác biệt văn hóa), Writing Task 1 (thư phàn nàn/hỏi thông tin) và Speaking Part 1–2. Từ vựng nên học theo **nhóm tình huống**: _lên kế hoạch → di chuyển → lưu trú → trải nghiệm văn hóa → khi có vấn đề_. Danh sách đầy đủ kèm phiên âm và ví dụ nằm ở mục **Từ vựng** của bài này.",
+    "usage": [
+      "**Lên kế hoạch**: _plan an itinerary, choose a destination, book / make a reservation, a package holiday vs independent travel, travel off the beaten track_.",
+      "**Di chuyển**: _pay the fare, check in (your luggage), miss a connecting flight, suffer a long delay, hand luggage vs checked luggage_.",
+      "**Lưu trú**: _book accommodation, budget accommodation, a double room with a sea view, an overbooked hotel_. **accommodation** và **luggage** là danh từ **không đếm được**.",
+      "**Văn hóa**: _respect local customs, preserve our cultural heritage, a multicultural society, experience culture shock, sample the local cuisine, warm hospitality_.",
+      "**Phàn nàn & giải quyết**: _a disappointing experience, cause inconvenience, demand / claim a refund, receive compensation for sth, reimburse sb for sth_.",
+      "**Tính từ miêu tả**: _breathtaking scenery, a tourist trap (phê phán), a hidden gem, crowded, picturesque_.",
+      "**Từ loại**: _tour – tourist – tourism; compensate – compensation; reserve – reservation; disappoint – disappointing / disappointed – disappointment_."
+    ],
+    "examples": [
+      {
+        "text": "We planned a detailed itinerary, but we left one day free to explore on our own.",
+        "translation": "Chúng tôi lên lịch trình chi tiết nhưng để trống một ngày để tự do khám phá."
+      },
+      {
+        "text": "Travelling off the beaten track allowed us to experience the genuine hospitality of local people.",
+        "translation": "Du lịch xa lối mòn cho phép chúng tôi cảm nhận lòng hiếu khách chân thật của người dân địa phương."
+      },
+      {
+        "text": "Tourists should respect local customs and dress modestly when visiting temples.",
+        "translation": "Du khách nên tôn trọng phong tục địa phương và ăn mặc kín đáo khi thăm đền chùa."
+      },
+      {
+        "text": "The hotel had overbooked, so I demanded a refund and compensation for the inconvenience.",
+        "translation": "Khách sạn nhận đặt quá số phòng, nên tôi yêu cầu hoàn tiền và bồi thường cho sự bất tiện."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "We stayed in a good accommodation.",
+        "right": "We stayed in good accommodation. / We stayed in a good hotel.",
+        "explain": "**accommodation** không đếm được: không có _a_ và không có dạng số nhiều."
+      },
+      {
+        "wrong": "I lost all my luggages at the airport.",
+        "right": "I lost all my luggage at the airport.",
+        "explain": "**luggage** không đếm được; muốn đếm dùng _pieces of luggage_ hoặc _bags_."
+      },
+      {
+        "wrong": "I made a booking of a room for two nights.",
+        "right": "I booked a room for two nights. / I made a reservation for a room for two nights.",
+        "explain": "Dùng động từ **book** hoặc cụm **make a reservation**; tránh dịch từ “đặt” sang _put_ hay _order_ một phòng."
+      },
+      {
+        "wrong": "The service was very disappointed.",
+        "right": "The service was very disappointing.",
+        "explain": "**-ing** miêu tả thứ gây cảm xúc; **-ed** miêu tả người cảm thấy: _I was disappointed with the service._"
+      },
+      {
+        "wrong": "We did sightseeing in the city centre.",
+        "right": "We went sightseeing in the city centre.",
+        "explain": "Collocation đúng là **go sightseeing**."
+      }
+    ],
+    "examTip": "Trong **Writing Task 1** (thư phàn nàn), dùng **từ vựng trang trọng** thay cho từ thông thường: _very bad → unacceptable / disappointing_, _give money back → refund / reimburse_, _problem → inconvenience_. Trong **Reading**, câu hỏi “từ gần nghĩa nhất” thường rơi vào _heritage, hospitality, itinerary_ hoặc các cụm như _off the beaten track_.",
+    "scoringPhrases": [
+      "The standard of service was well below what I had expected.",
+      "I would like to request a full refund.",
+      "I am afraid the accommodation did not match the description.",
+      "This caused me considerable inconvenience."
+    ],
+    "quiz": [
+      {
+        "id": "u07-tq-vo-1",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "The airline lost my bag, so I asked for ___ for the inconvenience.",
+        "options": [
+          "compensation",
+          "itinerary",
+          "souvenir",
+          "landmark"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_itinerary_ = lịch trình chuyến đi.",
+          "2": "_souvenir_ = quà lưu niệm.",
+          "3": "_landmark_ = địa danh nổi tiếng."
+        },
+        "explanation": "**compensation** = khoản bồi thường, đi với _ask for / claim compensation (for sth)_.",
+        "theoryTags": [
+          "EN-VO-U07"
+        ]
+      },
+      {
+        "id": "u07-tq-vo-2",
+        "type": "fill_blank",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "We went ___ in the old town and visited three temples in one morning.",
+        "accepted": [
+          "sightseeing"
+        ],
+        "explanation": "Collocation: **go sightseeing** (đi tham quan ngắm cảnh).",
+        "theoryTags": [
+          "EN-VO-U07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-SK-READ-ATTITUDE-U07",
+    "lessonId": "u07-travel",
+    "kind": "skill",
+    "group": "Đọc",
+    "title": "Đọc: lời dẫn, thái độ và từ trong ngữ cảnh",
+    "anchor": "doc-loi-dan-thai-do",
+    "summary": "Bài báo thường **trích lời người khác** (said, claimed, admitted…). Động từ tường thuật cho biết **thái độ** của người nói; câu hỏi suy luận hay hỏi “who believes what”. Kết hợp với kỹ năng ý chính, chi tiết, tham chiếu và đoán nghĩa từ theo ngữ cảnh.",
+    "intro": "Ở bài u05 bạn đã luyện ý chính và suy luận. Với bài đọc về du lịch – văn hóa, văn bản thường là **phóng sự hoặc phỏng vấn**: có lời của du khách, người địa phương, chuyên gia, được trích bằng câu tường thuật hoặc dấu ngoặc kép. Câu hỏi hay yêu cầu bạn phân biệt **ai nói gì**, **người đó đồng ý hay hoài nghi**, và nghĩa của từ trong câu trích dẫn.",
+    "usage": [
+      "**Ai nói gì (attribution)**: khoanh tên người trước mỗi động từ tường thuật (_said, explained, claimed_). Đáp án sai thường **gán lời của người A cho người B**.",
+      "**Thái độ qua động từ**: _claim_ (cho rằng — có thể chưa chắc đúng), _admit_ (thừa nhận điều bất lợi), _insist_ (khăng khăng), _warn_ (cảnh báo), _complain_ (phàn nàn), _point out_ (chỉ ra), _argue_ (lập luận). Trung tính: _say, explain, mention_.",
+      "**Lời tường thuật vs ý kiến tác giả**: _According to the local guide, …_ là ý của hướng dẫn viên, không phải tác giả; đừng chọn đáp án “writer thinks” khi chỉ là lời trích.",
+      "**Ý chính**: đáp án bao quát cả bài; **chi tiết**: tìm từ khóa/paraphrase; **suy luận**: ý ngụ ý, không tuyệt đối; **tham chiếu**: danh từ/ý gần nhất phía trước.",
+      "**Từ trong ngữ cảnh**: đọc cả câu, đoán nghĩa dựa vào vế đối lập hoặc ví dụ đi kèm, rồi **thay thử** vào câu gốc.",
+      "**Từ tuyệt đối** (_all, never, always, only, completely_) trong đáp án thường sai trừ khi bài cũng dùng chính xác như vậy."
+    ],
+    "examples": [
+      {
+        "text": "“Visitors were never expected to know every custom,” her host explained. → Suy luận: a guest who makes a mistake would not be criticised.",
+        "translation": "“Du khách không bao giờ bị mong đợi biết hết mọi phong tục,” chủ nhà giải thích. → Suy luận: khách mắc lỗi sẽ không bị chê trách.",
+        "note": "Câu suy luận lấy từ lời trích."
+      },
+      {
+        "text": "The company claimed that all tours ran on time. (Nhưng bài sau đó cho thấy ba chuyến bị hủy.)",
+        "translation": "Công ty tuyên bố mọi chuyến đi đều đúng giờ.",
+        "note": "**claimed** gợi ý tác giả hoài nghi lời tuyên bố."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "said vs claimed vs admitted",
+        "text": "**said** trung tính. **claimed** = nói rằng điều gì đúng (người viết có thể hoài nghi). **admitted** = thừa nhận điều bất lợi cho chính người nói. Đọc kỹ để chọn đáp án có sắc thái đúng."
+      },
+      {
+        "title": "Ý của tác giả vs ý của người được trích",
+        "text": "Chỉ chọn “the writer believes” khi bài dùng nhận định của tác giả (_It is clear that…, Unfortunately…_). Nếu chỉ thấy _the manager said…_ thì đó là ý của người quản lý."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Chọn đáp án đúng với lời của một nhân vật khác trong bài.",
+        "right": "Dò lại **ai** nói câu đó.",
+        "explain": "Bẫy phổ biến: thông tin đúng nhưng gán sai người."
+      },
+      {
+        "wrong": "Coi mọi lời trích dẫn là sự thật được tác giả xác nhận.",
+        "right": "Phân biệt lời trích (claim) và sự thật (fact).",
+        "explain": "Động từ như _claim, allege, insist_ cho thấy tính chủ quan."
+      },
+      {
+        "wrong": "Chọn đáp án chứa từ tuyệt đối vì nó “mạnh”.",
+        "right": "Chọn đáp án ôn hòa, có căn cứ trong bài.",
+        "explain": "Từ _always/never/all_ ít khi đúng trong câu suy luận."
+      }
+    ],
+    "examTip": "Khi gặp câu hỏi “Which statement does the writer/person agree with?”, hãy **gạch tên người** và **động từ tường thuật** trong đoạn liên quan, rồi so từng đáp án với đúng người đó. Với câu hỏi từ gần nghĩa nhất, thay thử từng phương án vào câu gốc để chắc chắn câu vẫn hợp lý.",
+    "scoringPhrases": [],
+    "quiz": [
+      {
+        "id": "u07-tq-rd-1",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "“The manager claimed that the hotel had never been overbooked.” What does “claimed” suggest?",
+        "options": [
+          "The statement may not be true",
+          "The manager was lying for certain",
+          "The writer is sure it is correct",
+          "The manager did not speak"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_claim_ chỉ gợi nghi ngờ, không khẳng định chắc chắn là nói dối.",
+          "2": "Người viết dùng _claimed_ thường để giữ khoảng cách với lời đó.",
+          "3": "Người quản lý có nói; vấn đề là mức độ đáng tin."
+        },
+        "explanation": "**claim** = nói rằng điều gì đúng, nhưng người viết có thể hoài nghi → phương án 0.",
+        "theoryTags": [
+          "EN-SK-READ-ATTITUDE-U07"
+        ]
+      },
+      {
+        "id": "u07-tq-rd-2",
+        "type": "true_false",
+        "skill": "reading",
+        "difficulty": 2,
+        "statement": "Nếu bài đọc viết “According to the tour guide, the museum is crowded in July,” thì đó là nhận định chắc chắn của tác giả bài.",
+        "answer": false,
+        "explanation": "Sai: đó là **lời của hướng dẫn viên** (according to…), không phải nhận định trực tiếp của tác giả.",
+        "theoryTags": [
+          "EN-SK-READ-ATTITUDE-U07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-WR-T1-COMPLAINT-U07",
+    "lessonId": "u07-travel",
+    "kind": "skill",
+    "group": "Viết",
+    "title": "Viết Task 1: Thư phàn nàn",
+    "anchor": "thu-phan-nan",
+    "summary": "Thư phàn nàn trang trọng: **mở thư** (Dear Sir or Madam + mục đích) → **vấn đề** (theo thứ tự, có dẫn chứng/tường thuật lời nhân viên) → **yêu cầu giải quyết + thời hạn** → **kết** (Yours faithfully). Bình tĩnh, lịch sự, không viết tắt, ≥ 120 từ.",
+    "intro": "**Writing Task 1** của VSTEP là viết thư/email, gợi ý làm khoảng 20 phút, **tối thiểu 120 từ**, chiếm 1/3 điểm Viết. Với thư phàn nàn, giám khảo kiểm tra: (1) bạn đã đề cập đủ các ý trong đề chưa, (2) giọng văn có đúng **register** (trang trọng, lịch sự) không, (3) ngữ pháp và từ vựng chính xác, (4) bố cục mạch lạc. **Tường thuật** rất hữu ích: _The receptionist told me that…_ giúp bạn dẫn chứng một cách khách quan thay vì chỉ trích cảm tính.",
+    "forms": [
+      {
+        "label": "Mở thư",
+        "pattern": "Dear Sir or Madam, (không biết tên) / Dear Mr Nguyen, (biết tên)"
+      },
+      {
+        "label": "Đoạn 1 — Mục đích (1–2 câu)",
+        "pattern": "I am writing to complain about … / I am writing to express my dissatisfaction with … + (thông tin đặt chỗ: when, where, reference)"
+      },
+      {
+        "label": "Đoạn 2 — Vấn đề (4–6 câu)",
+        "pattern": "Firstly, … Secondly, … Most seriously, … + tường thuật: The receptionist told me that …, but …; a member of staff promised to …, but …"
+      },
+      {
+        "label": "Đoạn 3 — Yêu cầu (2–3 câu)",
+        "pattern": "I would be grateful if you could … / I would like to request a full refund … within 14 days. Otherwise, I will have to …"
+      },
+      {
+        "label": "Kết thư",
+        "pattern": "I look forward to your prompt reply. + Yours faithfully, (Dear Sir or Madam) / Yours sincerely, (Dear Mr Nguyen) + tên"
+      }
+    ],
+    "usage": [
+      "**Đúng 3 việc**: nêu vấn đề, kể rõ điều nhân viên đã nói/hứa, đề nghị cách giải quyết — bám đúng các ý trong đề, thiếu một ý sẽ mất điểm Hoàn thành nhiệm vụ.",
+      "**Bố cục**: 3–4 đoạn ngắn; mỗi đoạn một chức năng; không cần địa chỉ nếu đề không yêu cầu.",
+      "**Register trang trọng**: không viết tắt (_did not, I am_), không từ lóng, không dấu chấm than, không viết hoa cả từ để nhấn mạnh.",
+      "**Giọng điệu**: cứng nhưng lịch sự. Tránh xúc phạm (_you are stupid_); dùng _unacceptable, extremely disappointing, I am afraid that_.",
+      "**Tường thuật** để dẫn chứng: _was told that…, was assured that…, was promised that…_; dùng thể bị động khi không biết tên nhân viên.",
+      "**Câu yêu cầu lịch sự**: _I would be grateful if you could…; I would appreciate it if you would…; I would like to request…; Could you please…?_",
+      "**Hậu quả nếu không giải quyết**: _Otherwise, I will have to take further action / contact the consumer protection agency._",
+      "**Yours faithfully** đi với **Dear Sir or Madam**; **Yours sincerely** đi với **Dear + tên**. Mẹo: _Sir/Madam → faithfully; name → sincerely_."
+    ],
+    "examples": [
+      {
+        "text": "I am writing to complain about the three-day tour that I booked with your company last month.",
+        "translation": "Tôi viết thư này để phàn nàn về chuyến đi ba ngày mà tôi đã đặt với công ty quý vị vào tháng trước.",
+        "note": "Câu mở đầu nêu mục đích."
+      },
+      {
+        "text": "A member of your staff told me that the cruise had been cancelled because of the weather.",
+        "translation": "Một nhân viên của quý công ty nói với tôi rằng chuyến du thuyền đã bị hủy vì thời tiết.",
+        "note": "Tường thuật: lùi thì (is cancelled → had been cancelled)."
+      },
+      {
+        "text": "The guide promised to arrange a full refund, but I have not received it.",
+        "translation": "Hướng dẫn viên hứa sắp xếp hoàn tiền đầy đủ, nhưng tôi vẫn chưa nhận được.",
+        "note": "promise + to V."
+      },
+      {
+        "text": "I would be grateful if you could refund the cost of the tour within 14 days.",
+        "translation": "Tôi sẽ rất biết ơn nếu quý công ty có thể hoàn lại chi phí chuyến đi trong vòng 14 ngày.",
+        "note": "Yêu cầu lịch sự + thời hạn."
+      },
+      {
+        "text": "I look forward to your prompt reply.",
+        "translation": "Tôi mong sớm nhận được phản hồi của quý công ty.",
+        "note": "Câu kết chuẩn."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Thư phàn nàn vs thư yêu cầu",
+        "text": "**Thư phàn nàn** nêu sự không hài lòng rồi đòi giải quyết; **thư yêu cầu** chỉ cần lịch sự nêu nhu cầu. Phàn nàn cần có **dẫn chứng** (ngày, mã đặt chỗ, lời nhân viên đã nói)."
+      },
+      {
+        "title": "Phàn nàn trang trọng vs suồng sã",
+        "text": "Trang trọng: _I am writing to complain about…_ / _I was extremely disappointed._ Suồng sã: _I'm writing because I'm really angry about…_. Đề VSTEP thường chỉ rõ người nhận (manager, company) → dùng trang trọng."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Dear Sir or Madam, … Yours sincerely,",
+        "right": "Dear Sir or Madam, … Yours faithfully,",
+        "explain": "Không biết tên người nhận → **Yours faithfully**."
+      },
+      {
+        "wrong": "I'm writing 'cause your service was terrible!!!",
+        "right": "I am writing to complain about the standard of service I received.",
+        "explain": "Tránh viết tắt, từ lóng và dấu chấm than."
+      },
+      {
+        "wrong": "The receptionist said me that the room is ready.",
+        "right": "The receptionist told me that the room was ready.",
+        "explain": "**told me** (không **said me**) và lùi thì **is → was**."
+      },
+      {
+        "wrong": "Give me my money back immediately.",
+        "right": "I would be grateful if you could refund my money within 14 days.",
+        "explain": "Yêu cầu dưới dạng mệnh lệnh nghe thô lỗ; dùng cấu trúc lịch sự."
+      },
+      {
+        "wrong": "Viết thư chỉ phàn nàn mà không nói muốn giải quyết ra sao.",
+        "right": "Luôn nêu cụ thể: hoàn tiền / đổi dịch vụ / xin lỗi bằng văn bản.",
+        "explain": "Thiếu ý bắt buộc → mất điểm Hoàn thành nhiệm vụ."
+      }
+    ],
+    "examTip": "Lập sơ đồ **ba ý trong đề** trước khi viết: mỗi ý một đoạn hoặc ít nhất một câu rõ ràng. Dành 2 phút cuối để rà **register** (viết tắt, dấu chấm than) và **lời kết** (faithfully/sincerely). Viết 140–170 từ là an toàn: đủ ≥ 120 nhưng không quá dài để mắc nhiều lỗi.",
+    "scoringPhrases": [
+      "I am writing to express my dissatisfaction with …",
+      "I was assured / promised / told that …, however, …",
+      "This caused me considerable inconvenience.",
+      "I would be grateful if you could … within 14 days.",
+      "I look forward to your prompt reply."
+    ],
+    "quiz": [
+      {
+        "id": "u07-tq-wr-1",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Which sentence is the most suitable opening for a formal complaint letter?",
+        "options": [
+          "I am writing to complain about the tour that I booked with your company.",
+          "Hi! I want to tell you that your tour was awful!",
+          "I'm writing 'cause I'm so angry with you.",
+          "Dear friend, can you help me with a problem?"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Giọng suồng sã, dấu chấm than — sai register.",
+          "2": "Có viết tắt và lời lẽ cảm xúc, không trang trọng.",
+          "3": "Sai người nhận và không nêu mục đích phàn nàn."
+        },
+        "explanation": "Thư phàn nàn trang trọng mở bằng **I am writing to complain about…** nêu rõ mục đích và đối tượng.",
+        "theoryTags": [
+          "EN-WR-T1-COMPLAINT-U07"
+        ]
+      },
+      {
+        "id": "u07-tq-wr-2",
+        "type": "true_false",
+        "skill": "writing",
+        "difficulty": 2,
+        "statement": "Thư bắt đầu bằng “Dear Sir or Madam,” thì kết thư đúng là “Yours faithfully,”.",
+        "answer": true,
+        "explanation": "Đúng: không biết tên người nhận (Sir or Madam) → **Yours faithfully**; biết tên (Dear Mr Nguyen) → Yours sincerely.",
+        "theoryTags": [
+          "EN-WR-T1-COMPLAINT-U07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-SK-SPEAK-P1-U07",
+    "lessonId": "u07-travel",
+    "kind": "skill",
+    "group": "Nói",
+    "title": "Nói Part 1: kể lại lời khuyên và sự cố khi du lịch",
+    "anchor": "noi-part-1-du-lich",
+    "summary": "Part 1 là hỏi đáp ngắn về bản thân. Mỗi câu 20–30 giây: **trả lời thẳng → lý do → ví dụ**. Với chủ đề du lịch, dùng câu tường thuật (_She told me that…, He advised me to…_) để kể lại lời khuyên hoặc sự cố — vừa tự nhiên vừa ghi điểm ngữ pháp.",
+    "intro": "Ở VSTEP Speaking Part 1, giám khảo hỏi 3–6 câu về chủ đề quen thuộc (travel, accommodation, food…). Thí sinh thường chỉ nói câu cụt: _Yes, I like travel._ Muốn đạt B2 bạn cần **mở rộng** bằng lý do, ví dụ và **kể lại lời người khác**. Tường thuật giúp câu trả lời có **chi tiết cụ thể** (ai nói gì, hứa gì) và thể hiện bạn kiểm soát được thì động từ.",
+    "forms": [
+      {
+        "label": "Công thức 3 bước",
+        "pattern": "Trả lời thẳng (I prefer… / Yes, …) → Lý do (because / since) → Ví dụ (For example, last year…)"
+      },
+      {
+        "label": "Kể lại lời khuyên",
+        "pattern": "My friend advised me to … / She told me that I should … / He suggested (that) I …"
+      },
+      {
+        "label": "Kể lại sự cố",
+        "pattern": "The staff told us that … had been …, and they promised to … , but …"
+      },
+      {
+        "label": "Từ nối nói",
+        "pattern": "Actually, / To be honest, / Luckily, / In the end, / What I remember most is …"
+      }
+    ],
+    "usage": [
+      "**Thời gian**: 20–30 giây/câu (~40–60 từ). Không nói quá ngắn (một câu) hoặc quá dài (dễ lặp và mắc lỗi).",
+      "**Dùng thì quá khứ đơn** khi kể chuyện; **hiện tại đơn** khi nói thói quen; **hiện tại hoàn thành** khi nói trải nghiệm chung (_I have been to…_).",
+      "**Tường thuật khi nói**: được phép viết tắt (_I'd_, _it's_), nhưng vẫn cần lùi thì đúng: _She said that the hotel had been full._",
+      "**Từ vựng đa dạng**: thay _good_ bằng _breathtaking, memorable, enjoyable_; thay _very expensive_ bằng _overpriced_; dùng collocation (_off the beaten track, local cuisine_).",
+      "**Phát âm & trôi chảy**: nhấn từ nội dung; có thể dùng _well, let me think_ để câu giờ nhưng không lạm dụng.",
+      "**Không biết nói gì?** Kể một trải nghiệm có thật hoặc bịa hợp lý — giám khảo chấm ngôn ngữ chứ không kiểm tra sự thật."
+    ],
+    "examples": [
+      {
+        "text": "My cousin advised me to book my hotel early because it was the holiday season.",
+        "translation": "Chị họ khuyên tôi đặt khách sạn sớm vì đang là mùa lễ.",
+        "note": "advise + O + to V."
+      },
+      {
+        "text": "The airline told us that the flight had been delayed, and they promised to give us free meals.",
+        "translation": "Hãng hàng không nói chuyến bay bị hoãn và hứa cho chúng tôi ăn miễn phí.",
+        "note": "Tường thuật + promise to V."
+      },
+      {
+        "text": "To be honest, I prefer travelling with friends, because we can share the costs.",
+        "translation": "Thành thật mà nói, tôi thích đi du lịch với bạn bè hơn vì có thể chia sẻ chi phí.",
+        "note": "Trả lời thẳng + lý do."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Part 1 vs Part 2–3",
+        "text": "Part 1: ngắn, về bản thân, trả lời tự nhiên. Part 2: chọn một phương án và giải thích ~1–2 phút. Part 3: phát triển chủ đề, trình bày quan điểm sâu hơn — cần lập luận nhiều hơn."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "My friend said me to book early.",
+        "right": "My friend told me to book early. / My friend advised me to book early.",
+        "explain": "**said** không đi với tân ngữ + to V; dùng **told / advised**."
+      },
+      {
+        "wrong": "The staff told that the flight was cancel.",
+        "right": "The staff told us that the flight had been cancelled.",
+        "explain": "Thiếu tân ngữ sau **told**, và thể bị động đúng là **had been cancelled**."
+      },
+      {
+        "wrong": "Yes. I like travelling.",
+        "right": "Yes, I love travelling because it lets me discover different cultures, especially local food.",
+        "explain": "Câu quá cụt; cần lý do và chi tiết."
+      }
+    ],
+    "examTip": "Chuẩn bị sẵn 2–3 **câu chuyện du lịch** (một chuyến vui, một sự cố, một lời khuyên) và luyện kể mỗi chuyện bằng 40–60 từ với tường thuật. Bạn có thể tái sử dụng chúng cho nhiều câu hỏi khác nhau (travel, holidays, accommodation, advice).",
+    "scoringPhrases": [
+      "To be honest, …",
+      "What I remember most is …",
+      "Luckily, …",
+      "In the end, …",
+      "I'd say that …"
+    ],
+    "quiz": [
+      {
+        "id": "u07-tq-sp-1",
+        "type": "single_choice",
+        "skill": "speaking",
+        "difficulty": 2,
+        "prompt": "Which answer is best for “Do you prefer travelling alone or with others?” in Part 1?",
+        "options": [
+          "I prefer travelling with friends because we can share costs, and it's more fun to explore together.",
+          "With friends.",
+          "Travelling is good and I like it very much and it is good.",
+          "I do not know."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Quá ngắn, không có lý do.",
+          "2": "Lặp từ _good_, không có lý do cụ thể.",
+          "3": "Không trả lời câu hỏi."
+        },
+        "explanation": "Câu trả lời tốt: **trả lời thẳng + lý do + chi tiết**, 2 câu, tự nhiên.",
+        "theoryTags": [
+          "EN-SK-SPEAK-P1-U07"
+        ]
+      },
+      {
+        "id": "u07-tq-sp-2",
+        "type": "true_false",
+        "skill": "speaking",
+        "difficulty": 2,
+        "statement": "Khi nói, kể lại lời người khác thì có thể bỏ qua việc lùi thì vì đây là bài thi nói.",
+        "answer": false,
+        "explanation": "Sai: viết tắt được phép khi nói, nhưng **lùi thì vẫn cần đúng** (_He said that the flight had been delayed_).",
+        "theoryTags": [
+          "EN-SK-SPEAK-P1-U07"
+        ]
+      }
+    ]
+  }
+]

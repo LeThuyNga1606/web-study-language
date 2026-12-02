@@ -1,0 +1,1094 @@
+[
+ {
+  "id": "EN-GR-GERUND-INF-U08",
+  "lessonId": "u08-media",
+  "kind": "grammar",
+  "group": "Dạng của động từ",
+  "title": "Động từ + V-ing hay to V",
+  "anchor": "v-ing-hay-to-v",
+  "summary": "Mỗi động từ “chọn” sẵn dạng theo sau: **enjoy / avoid / suggest / consider + V-ing**; **decide / hope / manage / afford / refuse + to V**; **allow / advise / encourage + O + to V**; **make / let + O + V**. Phải học thuộc theo nhóm.",
+  "source": "English Grammar Profile: Verb patterns – gerund and to-infinitive (B1–B2)",
+  "intro": "Tiếng Việt không chia động từ nên “thích xem”, “quyết định xem”, “tránh xem” đều chỉ cần ghép động từ lại với nhau. Tiếng Anh thì khác: động từ thứ hai phải ở dạng **V-ing** hoặc **to V** tùy vào động từ đứng trước. Không có quy tắc nghĩa nào giải thích hết, nhưng có thể nhớ theo **nhóm**: nhóm “ngừng/tránh/cân nhắc” (đối diện với một việc có thật hoặc đã có) thường dùng V-ing; nhóm “quyết định/hy vọng/cố gắng” (hướng tới tương lai) thường dùng to V. Bài thi VSTEP hay kiểm tra điều này ở phần điền từ, đọc hiểu và đặc biệt là **chất lượng ngữ pháp trong bài viết**.",
+  "forms": [
+   {
+    "label": "V + V-ing",
+    "pattern": "enjoy, avoid, suggest, consider, finish, keep, mind, admit, deny, risk, practise, postpone, imagine, recommend, give up, put off, carry on, can't help"
+   },
+   {
+    "label": "V + to V",
+    "pattern": "decide, hope, plan, agree, refuse, manage, afford, promise, fail, offer, expect, want, would like, learn, seem, tend, aim, arrange, pretend"
+   },
+   {
+    "label": "V + O + to V",
+    "pattern": "allow, advise, encourage, persuade, force, enable, warn, remind, invite, tell, ask, expect, want — _allow / advise sb to do_"
+   },
+   {
+    "label": "V + O + V (không to)",
+    "pattern": "make, let (+ help: có thể có hoặc không to) — _make sb do, let sb do_. Bị động của make: _be made to do_"
+   },
+   {
+    "label": "V + V-ing hoặc to V (nghĩa gần như không đổi)",
+    "pattern": "start, begin, continue, like, love, hate, prefer, intend, can't bear"
+   }
+  ],
+  "usage": [
+   "**V-ing** đi sau nhóm động từ chỉ việc **đang/đã diễn ra hoặc được hình dung**: _enjoy reading, avoid using, suggest posting, consider deleting, risk losing_.",
+   "**to V** đi sau nhóm động từ chỉ **ý định, quyết định, mong muốn, khả năng, thái độ**: _decide to quit, hope to get, manage to find, afford to buy, refuse to comment_.",
+   "**Có tân ngữ chen vào** (advise sb, allow sb, encourage sb, persuade sb) thì thường là **O + to V**: _The school encourages students to read the news._",
+   "**suggest / recommend / admit / deny** không dùng _sb + to V_: dùng **V-ing** hoặc mệnh đề _that_: _suggest posting_ = _suggest (that) we post_.",
+   "**make / let + O + V**: _The law makes companies remove illegal content._ Khi chuyển sang **bị động** của make, thêm _to_: _Companies are made **to** remove…_",
+   "**like / love / hate / prefer** dùng được cả hai; **V-ing** nói về sở thích chung, **to V** nói về lựa chọn/thói quen cụ thể: _I like reading_ ≈ _I like to read before bed_.",
+   "Phủ định: đặt **not** trước V-ing hoặc to V: _consider not posting_, _decide not to reply_."
+  ],
+  "examples": [
+   {
+    "text": "Many teenagers enjoy sharing photos with their friends.",
+    "translation": "Nhiều thanh thiếu niên thích chia sẻ ảnh với bạn bè.",
+    "note": "enjoy + V-ing."
+   },
+   {
+    "text": "The editor refused to publish the unverified story.",
+    "translation": "Biên tập viên từ chối đăng bài báo chưa được kiểm chứng.",
+    "note": "refuse + to V."
+   },
+   {
+    "text": "Experts suggest limiting screen time for young children.",
+    "translation": "Các chuyên gia khuyên hạn chế thời gian dùng màn hình của trẻ nhỏ.",
+    "note": "suggest + V-ing."
+   },
+   {
+    "text": "The school advises students not to share personal information online.",
+    "translation": "Nhà trường khuyên học sinh không chia sẻ thông tin cá nhân lên mạng.",
+    "note": "advise + O + (not) to V."
+   },
+   {
+    "text": "Social media enables small businesses to reach customers all over the world.",
+    "translation": "Mạng xã hội giúp doanh nghiệp nhỏ tiếp cận khách hàng trên khắp thế giới.",
+    "note": "enable + O + to V."
+   },
+   {
+    "text": "The new rules make platforms delete harmful posts quickly.",
+    "translation": "Quy định mới buộc các nền tảng xóa nhanh những bài đăng có hại.",
+    "note": "make + O + V (không to)."
+   },
+   {
+    "text": "Most users can't help checking their notifications every few minutes.",
+    "translation": "Hầu hết người dùng không thể không kiểm tra thông báo vài phút một lần.",
+    "note": "can't help + V-ing."
+   }
+  ],
+  "contrasts": [
+   {
+    "title": "enjoy doing vs would like to do",
+    "text": "**enjoy + V-ing** = thích (một hoạt động có thật); **would like + to V** = muốn (điều chưa xảy ra). _I enjoy making videos_ (tôi thích làm video nói chung) ≠ _I'd like to make a video about my town_ (tôi muốn làm một video)."
+   },
+   {
+    "title": "allow sb to do vs allow doing",
+    "text": "Có tân ngữ: **allow sb to do** (_The app allows users to hide their location_). Không có tân ngữ: **allow doing** (_The app allows hiding your location_). Hai cách đều đúng nhưng không được trộn lẫn."
+   },
+   {
+    "title": "suggest doing vs suggest that…",
+    "text": "**suggest** không có cấu trúc _suggest sb to do_. Muốn nói người thực hiện, dùng mệnh đề: _He suggested that we turn off our phones_ (hoặc _He suggested turning off our phones_)."
+   },
+   {
+    "title": "let sb do vs allow sb to do",
+    "text": "Nghĩa gần nhau, nhưng **let + O + V** (không to) mang sắc thái thân mật; **allow + O + to V** trang trọng hơn và hợp văn viết học thuật. _Let_ **không dùng ở dạng bị động** thông thường: dùng _be allowed to_."
+   }
+  ],
+  "commonErrors": [
+   {
+    "wrong": "I enjoy to chat with my friends online.",
+    "right": "I enjoy chatting with my friends online.",
+    "explain": "**enjoy** chỉ đi với V-ing."
+   },
+   {
+    "wrong": "She decided deleting her account.",
+    "right": "She decided to delete her account.",
+    "explain": "**decide** đi với to V."
+   },
+   {
+    "wrong": "The teacher suggested me to read more news.",
+    "right": "The teacher suggested (that) I read more news. / The teacher suggested reading more news.",
+    "explain": "**suggest** không đi với _sb + to V_."
+   },
+   {
+    "wrong": "The government wants that people use social media responsibly.",
+    "right": "The government wants people to use social media responsibly.",
+    "explain": "Tiếng Việt “muốn rằng” → tiếng Anh dùng **want + O + to V**, không dùng _that_."
+   },
+   {
+    "wrong": "The law makes companies to remove illegal posts.",
+    "right": "The law makes companies remove illegal posts.",
+    "explain": "**make + O + V** không có to ở câu chủ động."
+   },
+   {
+    "wrong": "He avoided to answer the question.",
+    "right": "He avoided answering the question.",
+    "explain": "**avoid** + V-ing."
+   }
+  ],
+  "examTip": "Ở bài điền từ/ngữ pháp, nhìn **động từ đứng trước** và xem có **tân ngữ** chen giữa không. Trong **Writing Task 2** (mỗi lỗi động từ + V-ing/to V ảnh hưởng điểm Ngữ pháp), hãy ưu tiên các động từ bạn chắc chắn: _allow / enable / encourage sb **to** do_, _avoid / consider / suggest doing_, _tend / seem / fail **to** do_. Nếu phân vân, hãy đổi sang động từ khác mà bạn chắc cấu trúc.",
+  "scoringPhrases": [
+   "Social media enables people to keep in touch with relatives abroad.",
+   "Users tend to believe whatever they see online.",
+   "Governments should consider introducing stricter rules.",
+   "Parents should encourage their children to use the internet responsibly.",
+   "It is important to verify information before sharing it.",
+   "People often avoid reading long articles."
+  ],
+  "quiz": [
+   {
+    "id": "u08-tq-gi-1",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "My brother avoids ___ the news because it makes him anxious.",
+    "options": [
+     "watching",
+     "to watch",
+     "watch",
+     "to watching"
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "_avoid_ không đi với to V.",
+     "2": "Sau _avoid_ phải dùng V-ing.",
+     "3": "Không có dạng _avoid to watching_."
+    },
+    "explanation": "**avoid + V-ing**.",
+    "theoryTags": [
+     "EN-GR-GERUND-INF-U08"
+    ]
+   },
+   {
+    "id": "u08-tq-gi-2",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "The government plans ___ stricter rules for online advertising next year.",
+    "options": [
+     "to introduce",
+     "introducing",
+     "introduce",
+     "for introducing"
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "_plan_ đi với to V (hướng tới tương lai).",
+     "2": "Thiếu _to_ sau _plan_.",
+     "3": "_plan for introducing_ sai cấu trúc."
+    },
+    "explanation": "**plan + to V** (nhóm decide, hope, plan, agree…).",
+    "theoryTags": [
+     "EN-GR-GERUND-INF-U08"
+    ]
+   },
+   {
+    "id": "u08-tq-gi-3",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "The sentence “The teacher suggested us to turn off our phones.” is grammatically correct.",
+    "answer": false,
+    "explanation": "Sai: **suggest** không đi với _sb + to V_. Sửa: _The teacher suggested (that) we turn off our phones_ hoặc _suggested turning off our phones_.",
+    "theoryTags": [
+     "EN-GR-GERUND-INF-U08"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EN-GR-GERUND-MEANING-U08",
+  "lessonId": "u08-media",
+  "kind": "grammar",
+  "group": "Dạng của động từ",
+  "title": "Đổi nghĩa: stop, remember, forget, try, regret, go on, mean, need",
+  "anchor": "doi-nghia-v-ing-to-v",
+  "summary": "Một số động từ đi được với **cả hai dạng nhưng nghĩa khác hẳn**: **stop doing** (ngừng) / **stop to do** (dừng lại để làm); **remember/forget doing** (nhớ/quên việc đã làm) / **to do** (nhớ/quên việc phải làm); **try doing** (thử) / **to do** (cố gắng); **regret doing** (hối hận vì đã) / **to do** (tiếc phải).",
+  "source": "English Grammar Profile: Verbs followed by -ing or to-infinitive with change of meaning (B2)",
+  "intro": "Đây là bẫy kinh điển trong các bài ngữ pháp B2. Quy tắc dễ nhớ: **V-ing** hướng về việc **đã làm hoặc đang làm** (quá khứ/hiện tại), còn **to V** hướng về việc **chưa làm, sắp làm, có chủ đích** (tương lai/mục đích). Chỉ cần xác định việc đó **đã xảy ra chưa** là chọn được dạng đúng.",
+  "forms": [
+   {
+    "label": "stop",
+    "pattern": "stop + V-ing = ngừng hẳn việc đang làm | stop + to V = dừng lại để làm việc khác"
+   },
+   {
+    "label": "remember / forget",
+    "pattern": "remember / forget + V-ing = nhớ / quên việc ĐÃ xảy ra | remember / forget + to V = nhớ / quên việc CẦN làm"
+   },
+   {
+    "label": "try",
+    "pattern": "try + V-ing = thử làm (xem kết quả thế nào) | try + to V = cố gắng làm (có thể không được)"
+   },
+   {
+    "label": "regret",
+    "pattern": "regret + V-ing = hối hận vì đã làm | regret + to V = tiếc phải (thông báo) — _regret to inform_"
+   },
+   {
+    "label": "go on",
+    "pattern": "go on + V-ing = tiếp tục việc đang làm | go on + to V = chuyển sang làm việc kế tiếp"
+   },
+   {
+    "label": "mean",
+    "pattern": "mean + V-ing = kéo theo, đồng nghĩa với | mean + to V = có ý định"
+   },
+   {
+    "label": "need",
+    "pattern": "need + V-ing = cần được (nghĩa bị động) | need + to V = cần (chủ ngữ tự làm)"
+   }
+  ],
+  "usage": [
+   "**stop**: nghĩ xem “việc A có tiếp tục không”. _She stopped scrolling_ (cô ấy thôi lướt) khác _She stopped **to scroll**_ (cô ấy dừng lại **để** lướt).",
+   "**remember / forget**: _I'll never forget seeing that video_ (kỷ niệm đã xảy ra); _Don't forget to log out_ (việc cần nhớ làm). Quá khứ → V-ing, tương lai/nhiệm vụ → to V.",
+   "**try**: _try restarting the app_ = thử bấm khởi động lại (cách giải quyết); _try to open the app_ = cố gắng mở (có thể không mở được).",
+   "**regret**: thường gặp nhất trong **văn bản trang trọng** _We regret to inform you…_ và trong _I regret posting that comment_ (tôi hối hận vì đã đăng bình luận đó).",
+   "**go on**: _He went on talking for an hour_ (cứ nói mãi); _She went on **to become** a famous journalist_ (rồi sau đó trở thành nhà báo nổi tiếng).",
+   "**need + V-ing** có nghĩa **bị động**: _The website needs updating_ = _The website needs to be updated_.",
+   "Khi không chắc, **thay thử nghĩa**: nếu việc đó đã xảy ra rồi → V-ing; nếu đang chuẩn bị/chưa làm → to V."
+  ],
+  "examples": [
+   {
+    "text": "He stopped checking his phone during meals.",
+    "translation": "Anh ấy thôi không kiểm tra điện thoại trong bữa ăn.",
+    "note": "stop + V-ing = ngừng hẳn."
+   },
+   {
+    "text": "She stopped to read a message from her editor.",
+    "translation": "Cô ấy dừng lại để đọc tin nhắn từ biên tập viên.",
+    "note": "stop + to V = dừng lại để làm gì."
+   },
+   {
+    "text": "I remember reading about this scandal last year.",
+    "translation": "Tôi nhớ là đã đọc về vụ bê bối này hồi năm ngoái.",
+    "note": "remember + V-ing = việc đã xảy ra."
+   },
+   {
+    "text": "Remember to turn off notifications before the exam.",
+    "translation": "Hãy nhớ tắt thông báo trước kỳ thi.",
+    "note": "remember + to V = việc cần làm."
+   },
+   {
+    "text": "If the video won't load, try clearing your browser history.",
+    "translation": "Nếu video không tải được, hãy thử xóa lịch sử trình duyệt.",
+    "note": "try + V-ing = thử một cách."
+   },
+   {
+    "text": "I tried to explain the problem, but nobody listened.",
+    "translation": "Tôi đã cố giải thích vấn đề nhưng không ai nghe.",
+    "note": "try + to V = cố gắng."
+   },
+   {
+    "text": "We regret to announce that the live broadcast is cancelled.",
+    "translation": "Chúng tôi rất tiếc phải thông báo buổi phát sóng trực tiếp đã bị hủy.",
+    "note": "regret + to V (trang trọng)."
+   }
+  ],
+  "contrasts": [
+   {
+    "title": "stop doing vs stop to do",
+    "text": "_stop smoking_ (ngừng hút thuốc) ≠ _stop to smoke_ (dừng lại để hút thuốc). Sau **stop to** luôn là **mục đích** của việc dừng lại."
+   },
+   {
+    "title": "remember doing vs remember to do",
+    "text": "_I remember locking the door_ = cửa đã khóa, tôi nhớ việc đó. _I remembered to lock the door_ = tôi không quên và đã khóa. Hai câu đều nói đã khóa nhưng góc nhìn khác nhau: một bên là **ký ức**, một bên là **nhớ để làm**."
+   },
+   {
+    "title": "try doing vs try to do",
+    "text": "_try to open the window_ → cố mở, có thể thất bại. _try opening the window_ → thử mở cửa (như một giải pháp, ví dụ để cho mát) — hành động **đã được thực hiện**."
+   },
+   {
+    "title": "forget doing vs forget to do",
+    "text": "_I'll never forget meeting her_ (không bao giờ quên đã gặp) ≠ _I forgot to meet her_ (quên mất không đến gặp). Thường chỉ dùng **forget doing** trong câu phủ định hoặc _never forget_."
+   }
+  ],
+  "commonErrors": [
+   {
+    "wrong": "I stopped to use social media last year.",
+    "right": "I stopped using social media last year.",
+    "explain": "Ý là ngừng hẳn → **stop + V-ing**."
+   },
+   {
+    "wrong": "Don't forget locking the door.",
+    "right": "Don't forget to lock the door.",
+    "explain": "Việc cần nhớ làm (chưa xảy ra) → **forget + to V**."
+   },
+   {
+    "wrong": "I regret to say that to her yesterday.",
+    "right": "I regret saying that to her yesterday.",
+    "explain": "Hối hận vì việc đã nói → **regret + V-ing**."
+   },
+   {
+    "wrong": "The website needs to update.",
+    "right": "The website needs updating. / The website needs to be updated.",
+    "explain": "Chủ ngữ là vật cần được cập nhật → **need + V-ing** hoặc **need to be V3**."
+   },
+   {
+    "wrong": "She went on to talk for three hours without a break.",
+    "right": "She went on talking for three hours without a break.",
+    "explain": "Tiếp tục làm cùng việc → **go on + V-ing**."
+   }
+  ],
+  "examTip": "Dạng này hay xuất hiện ở **câu chọn đáp án đổi nghĩa**: đề cho cả hai dạng và bạn phải đọc ngữ cảnh. Gạch chân từ chỉ thời gian (_last year, yesterday_ → V-ing; _tomorrow, before Friday, don't_ → to V). Trong **Speaking**, bạn có thể dùng _I remember … -ing_ để kể kỷ niệm một cách tự nhiên (_I remember using the internet for the first time at the age of ten_).",
+  "scoringPhrases": [
+   "I remember using social media for the first time when I was twelve.",
+   "I have tried to reduce my screen time, but it isn't easy.",
+   "I stopped following accounts that made me feel bad.",
+   "Don't forget to verify the source before sharing.",
+   "We regret to inform you that …"
+  ],
+  "quiz": [
+   {
+    "id": "u08-tq-gm-1",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "I'll never forget ___ my first viral video — thousands of people watched it overnight.",
+    "options": [
+     "posting",
+     "to post",
+     "post",
+     "to posting"
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "_forget to post_ = quên không đăng (việc cần làm).",
+     "2": "Sau _forget_ không dùng nguyên mẫu trần.",
+     "3": "Không có dạng _forget to posting_."
+    },
+    "explanation": "Ký ức về điều đã xảy ra → **forget / remember + V-ing**.",
+    "theoryTags": [
+     "EN-GR-GERUND-MEANING-U08"
+    ]
+   },
+   {
+    "id": "u08-tq-gm-2",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "She was tired, so she stopped ___ a coffee on the way to the studio.",
+    "options": [
+     "to buy",
+     "buying",
+     "buy",
+     "bought"
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "_stopped buying_ = ngừng mua; không hợp ý “dừng lại để mua cà phê”.",
+     "2": "Không dùng nguyên mẫu trần sau _stop_.",
+     "3": "Không dùng quá khứ đơn sau _stopped_."
+    },
+    "explanation": "Dừng lại **để** làm việc khác → **stop + to V**.",
+    "theoryTags": [
+     "EN-GR-GERUND-MEANING-U08"
+    ]
+   },
+   {
+    "id": "u08-tq-gm-3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "We regret ___ (inform) you that the broadcast has been cancelled.",
+    "accepted": [
+     "to inform"
+    ],
+    "explanation": "**regret to inform** = rất tiếc phải thông báo (cụm trang trọng cố định); nếu dùng _regret informing_ thì nghĩa là hối hận vì đã thông báo.",
+    "theoryTags": [
+     "EN-GR-GERUND-MEANING-U08"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EN-GR-ING-ROLES-U08",
+  "lessonId": "u08-media",
+  "kind": "grammar",
+  "group": "Dạng của động từ",
+  "title": "V-ing sau giới từ, to là giới từ, V-ing làm chủ ngữ và to V chỉ mục đích",
+  "anchor": "v-ing-sau-gioi-tu",
+  "summary": "Sau **giới từ** luôn dùng **V-ing** (_by posting, without asking, interested in learning_). **to** có thể là giới từ (_look forward to hearing, be used to working_) — khi đó cũng + V-ing. **to V** dùng chỉ mục đích (_to stay informed_), sau tính từ (_easy to share_), sau _too/enough_.",
+  "source": "English Grammar Profile: Gerunds after prepositions; infinitive of purpose (B1–B2)",
+  "intro": "Người Việt hay dịch “để / bằng cách / mà không / trước khi” thẳng sang tiếng Anh nên dễ viết _before to share_ hay _without to ask_. Quy tắc cứng: **giới từ + V-ing**, ngoại lệ duy nhất cần nhớ là khi **to** đóng vai trò **to + động từ nguyên mẫu** (chỉ mục đích hoặc theo sau tính từ). Hai nguyên tắc này giúp bạn ghi điểm ở ngữ pháp trong cả Writing và Speaking.",
+  "forms": [
+   {
+    "label": "Giới từ + V-ing",
+    "pattern": "by, without, before, after, while, instead of, in spite of, on, thanks to, (be) interested in, good at, afraid of, keen on, insist on, apologise for, prevent sb from"
+   },
+   {
+    "label": "to là giới từ + V-ing",
+    "pattern": "look forward to, be / get used to, object to, be committed to, contribute to, in addition to, be addicted to, be devoted to"
+   },
+   {
+    "label": "Cụm cố định + V-ing",
+    "pattern": "it's worth, it's no use / no good, there's no point (in), can't help, can't stand, feel like, spend / waste time, have difficulty (in), be busy"
+   },
+   {
+    "label": "V-ing làm chủ ngữ",
+    "pattern": "V-ing + V (số ít): _Using social media for hours can be harmful._"
+   },
+   {
+    "label": "to V chỉ mục đích",
+    "pattern": "to V / in order to V / so as to V — _He opened the app to read the news._"
+   },
+   {
+    "label": "Tính từ / danh từ + to V",
+    "pattern": "It is + adj + to V; adj + enough + to V; too + adj + to V; the ability / chance / decision / need + to V"
+   }
+  ],
+  "usage": [
+   "**Giới từ + V-ing**: _Journalists must verify facts **before publishing** a story._ Không dùng _before to publish_.",
+   "**by + V-ing** diễn tả cách thức: _You can reduce your screen time **by turning off** notifications._",
+   "**to có phải giới từ không?** Thay thử bằng danh từ: _look forward to **the trip**_ được → **to** là giới từ → _look forward to **travelling**_. _want to **the trip**_ không được → to V.",
+   "**used to + V** (đã từng làm, hiện không còn) khác **be / get used to + V-ing** (quen với): _I used to watch TV every evening_ ≠ _I'm used to watching TV in English._",
+   "**V-ing làm chủ ngữ** thường dùng trong bài viết học thuật; cũng có thể dùng **It is + adj + to V** với nghĩa tương đương: _Spreading rumours is harmful_ = _It is harmful to spread rumours._",
+   "**Mục đích**: **to V** (không dùng _for + V_ để chỉ mục đích của một hành động cụ thể): _He turned on his phone **to check** the news._ **for + V-ing** nói công dụng chung của vật: _A smartphone is used for taking photos._",
+   "**too / enough + to V**: _The font is too small to read_; _The password is not strong enough to protect your account._"
+  ],
+  "examples": [
+   {
+    "text": "You can stay informed by following reliable news websites.",
+    "translation": "Bạn có thể nắm được tin tức bằng cách theo dõi các trang tin đáng tin cậy.",
+    "note": "by + V-ing."
+   },
+   {
+    "text": "He posted the video without asking his friend's permission.",
+    "translation": "Anh ấy đăng video mà không xin phép bạn mình.",
+    "note": "without + V-ing."
+   },
+   {
+    "text": "I am looking forward to reading your comments on my article.",
+    "translation": "Tôi mong đọc được ý kiến của bạn về bài viết của tôi.",
+    "note": "to là giới từ → V-ing."
+   },
+   {
+    "text": "Many teenagers are not used to spending a day without their phones.",
+    "translation": "Nhiều thanh thiếu niên không quen với việc sống một ngày không có điện thoại.",
+    "note": "be used to + V-ing."
+   },
+   {
+    "text": "Reading the comment section is a waste of time.",
+    "translation": "Đọc phần bình luận là mất thời gian.",
+    "note": "V-ing làm chủ ngữ."
+   },
+   {
+    "text": "She created an account to promote her small business.",
+    "translation": "Cô ấy lập một tài khoản để quảng bá việc kinh doanh nhỏ của mình.",
+    "note": "to V chỉ mục đích."
+   },
+   {
+    "text": "It is easy to share a post, but difficult to undo the damage.",
+    "translation": "Chia sẻ một bài đăng thì dễ, nhưng khó mà khắc phục thiệt hại.",
+    "note": "It is + adj + to V."
+   }
+  ],
+  "contrasts": [
+   {
+    "title": "to + V vs to + V-ing",
+    "text": "Cùng là từ **to** nhưng khác vai trò: **to + V** (nguyên mẫu) trong _decide to leave, want to know_; **to + V-ing** khi **to là giới từ** trong _look forward to leaving, be used to knowing_. Mẹo: thử thay bằng danh từ/đại từ."
+   },
+   {
+    "title": "used to do vs be used to doing",
+    "text": "_I used to read newspapers_ = ngày xưa tôi hay đọc báo (bây giờ không). _I am used to reading the news on my phone_ = tôi đã quen đọc tin trên điện thoại. _get used to doing_ = dần dần quen."
+   },
+   {
+    "title": "to do vs for doing (mục đích)",
+    "text": "Mục đích của một hành động cụ thể → **to V**: _I called to complain._ Công dụng chung của đồ vật/phương tiện → **for + V-ing**: _This app is for editing videos._"
+   }
+  ],
+  "commonErrors": [
+   {
+    "wrong": "You should think carefully before to share a post.",
+    "right": "You should think carefully before sharing a post.",
+    "explain": "Sau **giới từ** dùng V-ing."
+   },
+   {
+    "wrong": "I'm looking forward to see you at the conference.",
+    "right": "I'm looking forward to seeing you at the conference.",
+    "explain": "Trong _look forward to_, **to là giới từ** nên theo sau là V-ing."
+   },
+   {
+    "wrong": "She is interested to learn about online journalism.",
+    "right": "She is interested in learning about online journalism.",
+    "explain": "**interested in** + V-ing (giới từ _in_)."
+   },
+   {
+    "wrong": "I'm used to get up early to check the news.",
+    "right": "I'm used to getting up early to check the news.",
+    "explain": "**be used to** + V-ing (quen với)."
+   },
+   {
+    "wrong": "He opened an account for promoting his business.",
+    "right": "He opened an account to promote his business.",
+    "explain": "Mục đích của hành động cụ thể dùng **to V**, không dùng _for + V-ing_."
+   },
+   {
+    "wrong": "It is no use to complain about the algorithm.",
+    "right": "It is no use complaining about the algorithm.",
+    "explain": "**It's no use** + V-ing."
+   }
+  ],
+  "examTip": "Khi **viết**, hãy dùng **by + V-ing** để nêu giải pháp (_Governments can tackle fake news by funding fact-checking services_) và **to V** để nêu mục đích (_to protect young users_). Đây là hai khung câu an toàn, ngắn gọn, đúng ngữ pháp và tạo sự đa dạng cấu trúc cho tiêu chí Ngữ pháp. Trong bài **điền từ**, nếu ngay trước chỗ trống là giới từ → chọn V-ing; nếu là _used to_/_look forward to_ → hãy tự hỏi “to” là gì.",
+  "scoringPhrases": [
+   "Governments can reduce misinformation by funding fact-checking services.",
+   "Users should think twice before sharing unverified content.",
+   "Spending too much time online can lead to poor concentration.",
+   "Platforms ought to do more to protect young users.",
+   "It is worth remembering that not everything online is true.",
+   "Instead of reading the whole article, many people only skim the headline."
+  ],
+  "quiz": [
+   {
+    "id": "u08-tq-ir-1",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "We are looking forward ___ your feedback on the new app.",
+    "options": [
+     "to receiving",
+     "to receive",
+     "receiving",
+     "for receiving"
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "Trong _look forward to_, **to** là giới từ nên không dùng nguyên mẫu.",
+     "2": "Thiếu giới từ _to_.",
+     "3": "Giới từ đúng là _to_, không phải _for_."
+    },
+    "explanation": "**look forward to + V-ing** (to là giới từ).",
+    "theoryTags": [
+     "EN-GR-ING-ROLES-U08"
+    ]
+   },
+   {
+    "id": "u08-tq-ir-2",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "He took out his phone ___ a photo of the sunset.",
+    "options": [
+     "to take",
+     "for take",
+     "for to take",
+     "to taking"
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "_for_ không đi trực tiếp với động từ nguyên mẫu.",
+     "2": "Không có cấu trúc _for to take_ trong tiếng Anh hiện đại.",
+     "3": "Mục đích dùng _to_ + V nguyên mẫu (to là to V, không phải giới từ)."
+    },
+    "explanation": "Mục đích của một hành động cụ thể → **to V**.",
+    "theoryTags": [
+     "EN-GR-ING-ROLES-U08"
+    ]
+   },
+   {
+    "id": "u08-tq-ir-3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "She apologised for ___ (spread) a rumour about her classmate.",
+    "accepted": [
+     "spreading"
+    ],
+    "explanation": "**apologise for + V-ing**: sau giới từ _for_ dùng V-ing → _spreading_.",
+    "theoryTags": [
+     "EN-GR-ING-ROLES-U08"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EN-VO-U08",
+  "lessonId": "u08-media",
+  "kind": "vocabulary",
+  "title": "Từ vựng & collocation chủ đề Truyền thông & mạng xã hội",
+  "anchor": "tu-vung-truyen-thong",
+  "summary": "Khoảng 30 từ/cụm B1–B2 về báo chí, tin giả, mạng xã hội, quyền riêng tư. Học theo **collocation** (spread misinformation, verify information, protect your privacy, go viral) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
+  "intro": "**Truyền thông** là chủ đề quen thuộc của VSTEP: bài Nghe về chương trình radio/thông báo, bài Đọc về ảnh hưởng của mạng xã hội, đề luận về “social media: harm or good?”, Speaking Part 1–3. Một số từ có dạng danh từ – động từ – tính từ khác nhau (_misinformation / inform / informative_), nên hãy học cả họ từ. Danh sách đầy đủ với phiên âm và ví dụ nằm ở mục **Từ vựng** của bài này.",
+  "usage": [
+   "**Tin tức**: _break the news (đưa tin nóng), headline news, a reliable / trusted source, a news outlet, publish / broadcast a story, keep up with the news_.",
+   "**Tin giả & kiểm chứng**: _spread fake news / misinformation, verify information, check the source, a biased report, sensational headlines, circulate rumours_.",
+   "**Mạng xã hội**: _post a photo, go viral, gain followers, a content creator, an influencer, scroll through a feed, share content, subscribe to a channel_.",
+   "**Mặt trái**: _be addicted to social media, cyberbullying, peer pressure, limit screen time, invade someone's privacy, leave a digital footprint_.",
+   "**Quảng cáo & truyền thông đại chúng**: _a TV advertisement, target an audience, reach a wide audience, the mass media, censorship_.",
+   "**Họ từ**: _inform – information – informative; mislead – misleading; addict – addictive – addiction; rely – reliable – reliability_."
+  ],
+  "examples": [
+   {
+    "text": "Fake news can spread faster than the truth on social networks.",
+    "translation": "Tin giả có thể lan nhanh hơn sự thật trên mạng xã hội."
+   },
+   {
+    "text": "You should always verify information before sharing it.",
+    "translation": "Bạn luôn nên xác minh thông tin trước khi chia sẻ."
+   },
+   {
+    "text": "Influencers can shape what teenagers buy, wear and believe.",
+    "translation": "Những người có sức ảnh hưởng trên mạng có thể định hình việc thanh thiếu niên mua, mặc và tin cái gì."
+   },
+   {
+    "text": "Excessive screen time may harm children's sleep and concentration.",
+    "translation": "Thời gian dùng màn hình quá mức có thể hại giấc ngủ và sự tập trung của trẻ."
+   }
+  ],
+  "commonErrors": [
+   {
+    "wrong": "Social media makes people addict.",
+    "right": "Social media makes people addicted / Social media can be addictive.",
+    "explain": "**addict** là danh từ (người nghiện); dùng tính từ **addicted** hoặc **addictive**."
+   },
+   {
+    "wrong": "The news are always interesting.",
+    "right": "The news is always interesting.",
+    "explain": "**news** là danh từ **không đếm được**, chia động từ số ít."
+   },
+   {
+    "wrong": "make a post fake news",
+    "right": "spread / publish fake news",
+    "explain": "Không dùng _make_ cho tin giả; collocation là _spread / publish / circulate_."
+   },
+   {
+    "wrong": "She has a lot of follow.",
+    "right": "She has a lot of followers.",
+    "explain": "**follow** là động từ; danh từ chỉ người theo dõi là **follower(s)**."
+   },
+   {
+    "wrong": "We have to protect our private.",
+    "right": "We have to protect our privacy.",
+    "explain": "Danh từ là **privacy**; _private_ là tính từ."
+   }
+  ],
+  "examTip": "Ở **Writing Task 2**, đổi từ trong đề thành từ đồng nghĩa: _social media ↔ online platforms / social networks; harm ↔ damage / have a negative impact on; spread fake news ↔ circulate false information_. Ở **bài Đọc**, các từ như _reliable, biased, sensational_ thường nằm trong câu hỏi thái độ của tác giả.",
+  "scoringPhrases": [
+   "spread misinformation / fake news",
+   "go viral within hours",
+   "verify information before sharing it",
+   "have a negative impact on mental health",
+   "protect users' privacy",
+   "keep up with current events"
+  ],
+  "quiz": [
+   {
+    "id": "u08-tq-vo-1",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "Because anyone can post a story without checking it, ___ often spreads quickly online.",
+    "options": [
+     "misinformation",
+     "censorship",
+     "an audience",
+     "a broadcast"
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "_censorship_ = kiểm duyệt, không phải thông tin sai lệch.",
+     "2": "_an audience_ không phải thứ “lan truyền”.",
+     "3": "_a broadcast_ = chương trình phát sóng."
+    },
+    "explanation": "**misinformation** = thông tin sai lệch, thường đi với _spread_.",
+    "theoryTags": [
+     "EN-VO-U08"
+    ]
+   },
+   {
+    "id": "u08-tq-vo-2",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "Which sentence is correct?",
+    "options": [
+     "Social media can be very addictive.",
+     "Social media can be very addict.",
+     "Social media can be very addicting to.",
+     "Social media can be very addiction."
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "_addict_ là danh từ/động từ, không phải tính từ.",
+     "2": "Sai cấu trúc.",
+     "3": "_addiction_ là danh từ, không dùng sau _very_."
+    },
+    "explanation": "Tính từ cho “gây nghiện” là **addictive**; người bị nghiện là **addicted**.",
+    "theoryTags": [
+     "EN-VO-U08"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EN-SK-READ-INFER-U08",
+  "lessonId": "u08-media",
+  "kind": "skill",
+  "group": "Đọc",
+  "title": "Đọc: ý chính, suy luận, từ trong ngữ cảnh và thái độ của tác giả",
+  "anchor": "doc-thai-do-tac-gia",
+  "summary": "Với bài đọc về truyền thông, chú ý 4 loại câu: **ý chính**, **chi tiết (số liệu)**, **suy luận** (câu trích dẫn gợi ý điều gì) và **từ/cụm từ trong ngữ cảnh**. Dùng **giọng điệu** (worrying, interestingly, however) để đoán thái độ.",
+  "intro": "Bài đọc chủ đề truyền thông thường là bài báo ngắn có **số liệu khảo sát**, **trích dẫn chuyên gia** và một **chuyển hướng** (_However, …_). Nhận ra cấu trúc này giúp bạn tìm đáp án nhanh. Bài này nối tiếp kỹ năng ý chính/suy luận của các bài trước và thêm hai dạng mới: **câu hỏi về cụm từ trong ngữ cảnh** và **thái độ của tác giả**.",
+  "usage": [
+   "**Ý chính**: nối ý của câu đầu và câu cuối mỗi đoạn; loại đáp án chỉ đúng với 1 chi tiết hoặc quá tuyệt đối (_always, never, all_).",
+   "**Số liệu**: câu hỏi _roughly doubled / fell by half / a third_ yêu cầu bạn **tính nhanh** (31% → 64% = gần gấp đôi). Đọc kỹ mốc thời gian (before / after).",
+   "**Trích dẫn**: câu hỏi _What does X's comment suggest?_ → chọn kết luận **bao quát, ít tuyệt đối**, không chọn đáp án lặp nguyên văn câu trích.",
+   "**Từ trong ngữ cảnh**: đọc cả câu và câu kế tiếp, thay thử từng đáp án vào câu. _a worrying pattern_ → _a concerning trend_.",
+   "**Thái độ tác giả**: các trạng từ/ tính từ như _worrying, unfortunately, surprisingly, interestingly_ cho biết tác giả lo ngại, ngạc nhiên hay ủng hộ; từ _however, although, but_ báo hiệu ý đối lập.",
+   "**Câu NOT mentioned**: gạch từ khóa từng đáp án, gạch ở đoạn tương ứng; đáp án bị loại là đáp án sai hoặc **không xuất hiện**."
+  ],
+  "examples": [
+   {
+    "text": "“Fewer than a third of the students could name the original source.” → This means less than 33%.",
+    "translation": "“Chưa tới một phần ba sinh viên nêu được nguồn gốc.” → nghĩa là dưới 33%.",
+    "note": "Chuyển cụm từ số lượng thành con số."
+   },
+   {
+    "text": "“Interestingly, the students did not give up using social media.” → The writer finds this result a little surprising.",
+    "translation": "“Điều thú vị là sinh viên không bỏ mạng xã hội.” → Tác giả thấy kết quả hơi bất ngờ.",
+    "note": "Trạng từ thể hiện thái độ."
+   }
+  ],
+  "contrasts": [
+   {
+    "title": "Suy luận vs lặp lại chi tiết",
+    "text": "Đáp án sao chép nguyên văn từ bài thường là **chi tiết**; đáp án suy luận **diễn đạt lại và khái quát hóa** từ nhiều câu."
+   },
+   {
+    "title": "Tác giả vs nhân vật được trích dẫn",
+    "text": "Câu hỏi _What does the writer think?_ hỏi ý **tác giả**, không phải ý người được phỏng vấn. Chú ý ai đang nói: _he says / one student explained_ → ý của người đó."
+   }
+  ],
+  "commonErrors": [
+   {
+    "wrong": "Chọn đáp án có số liệu giống bài mà không kiểm tra mốc thời gian.",
+    "right": "Đối chiếu **trước/sau** khóa học (31% trước, 64% sau).",
+    "explain": "Bẫy phổ biến là lấy con số của một thời điểm khác."
+   },
+   {
+    "wrong": "Chọn đáp án có từ “always/never/all” vì nghe mạnh mẽ.",
+    "right": "Chọn đáp án có mức độ vừa phải (_often, many, some_).",
+    "explain": "Từ tuyệt đối hiếm khi đúng trong câu suy luận."
+   },
+   {
+    "wrong": "Dịch từng từ rồi chọn nghĩa quen thuộc của từ.",
+    "right": "Xác định nghĩa theo **ngữ cảnh** của câu.",
+    "explain": "_pattern_ ở bài này là “xu hướng”, không phải “họa tiết”."
+   }
+  ],
+  "examTip": "Quy trình 4 bước cho mỗi bài đọc VSTEP: (1) đọc lướt tiêu đề + câu đầu mỗi đoạn để nắm ý chính; (2) đọc câu hỏi, gạch từ khóa; (3) tìm vùng chứa đáp án, với câu số liệu thì **gạch số + mốc thời gian**; (4) loại 2 đáp án sai rõ ràng, so sánh 2 đáp án còn lại bằng cách thay thử vào bài.",
+  "scoringPhrases": [],
+  "quiz": [
+   {
+    "id": "u08-tq-rd-1",
+    "type": "single_choice",
+    "skill": "reading",
+    "difficulty": 3,
+    "prompt": "In a passage, 31% of students could name a source before a course and 64% after it. This means the proportion",
+    "options": [
+     "roughly doubled",
+     "fell sharply",
+     "stayed the same",
+     "tripled"
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "Số liệu tăng.",
+     "2": "Có thay đổi lớn.",
+     "3": "64/31 ≈ 2, chưa gấp ba."
+    },
+    "explanation": "64% so với 31% → khoảng gấp đôi (**roughly doubled**).",
+    "theoryTags": [
+     "EN-SK-READ-INFER-U08"
+    ]
+   },
+   {
+    "id": "u08-tq-rd-2",
+    "type": "single_choice",
+    "skill": "reading",
+    "difficulty": 3,
+    "prompt": "The writer says: “Interestingly, the students did not give up using social media.” The word “interestingly” suggests the writer",
+    "options": [
+     "finds the result somewhat surprising",
+     "disagrees with the students",
+     "is angry about social media",
+     "has no opinion"
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "Không có dấu hiệu phản đối sinh viên.",
+     "2": "_Interestingly_ không biểu thị giận dữ.",
+     "3": "Trạng từ thái độ cho thấy tác giả **có** nhận xét riêng."
+    },
+    "explanation": "_Interestingly_ báo hiệu điều đáng chú ý, hơi bất ngờ.",
+    "theoryTags": [
+     "EN-SK-READ-INFER-U08"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EN-WR-T2-AGREE-U08",
+  "lessonId": "u08-media",
+  "kind": "skill",
+  "group": "Viết",
+  "title": "Viết Task 2: Luận đồng ý / không đồng ý (to what extent)",
+  "anchor": "luan-dong-y-khong-dong-y",
+  "summary": "Dàn 4 đoạn: **Mở bài** (paraphrase đề + **nêu rõ mức độ đồng ý**) → **Thân bài 1** (lý do 1) → **Thân bài 2** (lý do 2 hoặc nhượng bộ + phản bác) → **Kết bài** (nhắc lại quan điểm, không thêm ý mới). Tối thiểu **250 từ**, quan điểm nhất quán.",
+  "intro": "Đề dạng **opinion** thường viết _To what extent do you agree or disagree?_ hoặc _Do you agree or disagree?_ Bạn có thể đồng ý hoàn toàn, đồng ý một phần hoặc phản đối. Điều quan trọng nhất của **Task Achievement** là **quan điểm rõ ràng và nhất quán**. Quan điểm “đồng ý một phần” (_partly agree_) an toàn nhưng phải **nói rõ phần nào đồng ý, phần nào không**.",
+  "forms": [
+   {
+    "label": "Đoạn 1 — Mở bài (2–3 câu)",
+    "pattern": "Câu 1: paraphrase đề (It is often claimed that …). Câu 2: quan điểm + 2 lý do chính (I largely agree because … and …)."
+   },
+   {
+    "label": "Đoạn 2 — Lý do 1 (5–6 câu)",
+    "pattern": "Topic sentence → giải thích → ví dụ (For instance, …) → hậu quả/ý nghĩa."
+   },
+   {
+    "label": "Đoạn 3 — Lý do 2 + nhượng bộ (5–6 câu)",
+    "pattern": "Another reason is … → ví dụ → Admittedly, … (thừa nhận ý ngược) → However, … (phản bác ngắn)."
+   },
+   {
+    "label": "Đoạn 4 — Kết bài (2–3 câu)",
+    "pattern": "In conclusion, although …, I believe that … Nhắc lại quan điểm, không thêm ý mới."
+   }
+  ],
+  "usage": [
+   "**Nêu quan điểm ngay ở mở bài**: _I strongly agree / I partly agree / I disagree with this view._ Không để người đọc đoán.",
+   "**Mỗi đoạn thân bài một lý do** có giải thích và ví dụ cụ thể; ví dụ có thể là kinh nghiệm cá nhân hoặc hiện tượng phổ biến.",
+   "**Nhượng bộ rồi phản bác** (_Admittedly, …; However, …_) cho thấy lập luận chín chắn, đặc biệt khi bạn chọn _partly agree_.",
+   "**Dùng V-ing/to V trong lập luận**: _Spending too much time online can damage sleep_ (V-ing chủ ngữ); _Schools should teach students to verify information_ (teach sb to V); _by encouraging…_ (by + V-ing).",
+   "**Từ nối**: _firstly, moreover, in addition, as a result, for instance, however, admittedly, therefore, in conclusion_.",
+   "**Giọng văn trang trọng**: không viết tắt, tránh _a lot of, kids, stuff_; dùng _a great deal of, children, issues_. Tránh lặp “I think”; thay bằng _I believe, in my view, it seems to me that_.",
+   "**Độ dài**: mở bài ~45 từ, thân bài mỗi đoạn ~100–120 từ, kết bài ~50 từ → tổng ≥ 250 (nên 270–320)."
+  ],
+  "examples": [
+   {
+    "text": "It is often claimed that social media does more harm than good to modern society.",
+    "translation": "Người ta thường cho rằng mạng xã hội gây hại nhiều hơn có lợi cho xã hội hiện đại.",
+    "note": "Câu 1 mở bài: paraphrase đề."
+   },
+   {
+    "text": "I largely agree with this view, because these platforms damage young people's well-being and spread misinformation.",
+    "translation": "Tôi phần lớn đồng ý với quan điểm này vì những nền tảng này làm tổn hại sức khỏe tinh thần của giới trẻ và lan truyền thông tin sai lệch.",
+    "note": "Câu luận đề: quan điểm + 2 lý do."
+   },
+   {
+    "text": "Admittedly, social media has some advantages; however, these benefits do not outweigh the risks.",
+    "translation": "Phải thừa nhận mạng xã hội có một số lợi ích; tuy nhiên những lợi ích này không lớn hơn rủi ro.",
+    "note": "Nhượng bộ rồi phản bác."
+   },
+   {
+    "text": "In conclusion, although social media is useful for communicating, I believe its harmful effects are greater.",
+    "translation": "Tóm lại, tuy mạng xã hội hữu ích cho việc giao tiếp, tôi cho rằng tác hại của nó lớn hơn.",
+    "note": "Kết bài nhắc lại quan điểm."
+   }
+  ],
+  "contrasts": [
+   {
+    "title": "Opinion essay vs Discussion essay",
+    "text": "**Opinion** (agree/disagree): bạn phải chọn **một phía** và bảo vệ. **Discussion** (discuss both views): trình bày **cả hai phía** rồi nêu ý kiến cá nhân (xem bài đô thị & giao thông)."
+   },
+   {
+    "title": "Strongly agree vs partly agree",
+    "text": "_Strongly agree_ → cả hai thân bài ủng hộ một phía; _partly agree_ → thân bài 1 nói phần đồng ý, thân bài 2 nói phần không đồng ý, nhưng kết luận phải nghiêng rõ về một phía."
+   }
+  ],
+  "commonErrors": [
+   {
+    "wrong": "There are two views about this topic. I will discuss both.",
+    "right": "I largely agree with this view because …",
+    "explain": "Đề đồng ý/không đồng ý cần **quan điểm cá nhân rõ ràng**."
+   },
+   {
+    "wrong": "In my opinion, I think that …",
+    "right": "In my opinion, … / I believe that …",
+    "explain": "Lặp _opinion_ và _think_ làm câu thừa và kém trang trọng."
+   },
+   {
+    "wrong": "Social media is very bad. Everyone knows it.",
+    "right": "Social media can be harmful, particularly to teenagers, because …",
+    "explain": "Tránh khẳng định tuyệt đối, thiếu lý lẽ và ví dụ."
+   },
+   {
+    "wrong": "In conclusion, another problem is cyberbullying.",
+    "right": "In conclusion, … (tóm tắt các ý đã nêu)",
+    "explain": "Kết bài **không đưa ý mới**."
+   }
+  ],
+  "examTip": "Chọn quan điểm mà bạn **có nhiều ý và từ vựng nhất**, không nhất thiết là quan điểm bạn thực sự tin. Lên **dàn ý 3 phút** (quan điểm → lý do 1 + ví dụ → lý do 2 + ví dụ → nhượng bộ) rồi mới viết. Dành 3–5 phút cuối **soát lỗi V-ing/to V, mạo từ, chia động từ**.",
+  "scoringPhrases": [
+   "It is often claimed that …",
+   "I largely / partly agree with this view because …",
+   "Admittedly, … However, …",
+   "These benefits do not outweigh the risks.",
+   "In my view, the most serious drawback is …",
+   "In conclusion, although …, I believe that …"
+  ],
+  "quiz": [
+   {
+    "id": "u08-tq-wr-1",
+    "type": "single_choice",
+    "skill": "writing",
+    "difficulty": 2,
+    "prompt": "In an agree/disagree essay, where should you state your opinion first?",
+    "options": [
+     "In the introduction",
+     "Only in the conclusion",
+     "In the second body paragraph",
+     "You should not state an opinion"
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "Giám khảo cần thấy quan điểm ngay từ đầu bài.",
+     "2": "Quá muộn; thân bài 1 đã thiếu định hướng.",
+     "3": "Dạng đề này **yêu cầu** quan điểm cá nhân."
+    },
+    "explanation": "Quan điểm cần nêu ở **mở bài**, phát triển ở thân bài, nhắc lại ở kết bài.",
+    "theoryTags": [
+     "EN-WR-T2-AGREE-U08"
+    ]
+   },
+   {
+    "id": "u08-tq-wr-2",
+    "type": "single_choice",
+    "skill": "writing",
+    "difficulty": 3,
+    "prompt": "Which sentence is the most suitable concession (admission) in the body of an essay?",
+    "options": [
+     "Admittedly, social media helps families keep in touch.",
+     "I think everybody loves social media.",
+     "Social media is bad, full stop.",
+     "Many kids use it a lot of."
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "Khẳng định tuyệt đối, thiếu logic nhượng bộ.",
+     "2": "Không trang trọng, thiếu lý lẽ.",
+     "3": "Sai ngữ pháp và dùng từ chưa trang trọng."
+    },
+    "explanation": "**Admittedly, …** thừa nhận một ý đối lập trước khi phản bác bằng _However,…_",
+    "theoryTags": [
+     "EN-WR-T2-AGREE-U08"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EN-SK-SPEAK-P1-U08",
+  "lessonId": "u08-media",
+  "kind": "skill",
+  "group": "Nói",
+  "title": "Nói Part 1: trả lời câu hỏi quen thuộc (answer – reason – example)",
+  "anchor": "noi-part-1",
+  "summary": "Part 1 là phần **tương tác xã hội** với các câu hỏi đời thường. Mỗi câu trả lời 2–3 câu (khoảng 20–30 giây) theo công thức **Answer – Reason – Example**; dùng V-ing và to V đúng một cách tự nhiên.",
+  "intro": "Ở **Speaking Part 1**, giám khảo hỏi 3–6 câu về hai chủ đề quen thuộc (bản thân, gia đình, công việc, sở thích, thói quen dùng điện thoại…). Điểm được chấm theo **trôi chảy, từ vựng, ngữ pháp, phát âm**. Câu trả lời một chữ (“Yes”) là lỗi phổ biến nhất; bạn cần **trả lời trực tiếp rồi mở rộng**.",
+  "forms": [
+   {
+    "label": "Answer",
+    "pattern": "Trả lời ngay câu hỏi: Yes, I do. / Not really. / I'd say it's …"
+   },
+   {
+    "label": "Reason",
+    "pattern": "Because … / The main reason is … / It helps me to …"
+   },
+   {
+    "label": "Example",
+    "pattern": "For example, … / Last week I … / I remember …ing …"
+   }
+  ],
+  "usage": [
+   "**Trả lời trực tiếp** ở câu đầu rồi thêm 1–2 câu lý do, ví dụ. Thời lượng ~20–30 giây.",
+   "**Dùng V-ing để nói sở thích**: _I enjoy watching short videos / I spend about two hours scrolling every day._",
+   "**Dùng to V để nói mục đích, dự định**: _I use it to stay in touch with friends. I'd like to become a content creator._",
+   "**Dùng remember doing** để kể kỷ niệm: _I remember using the internet for the first time at the age of ten._",
+   "**Cụm kéo dài thời gian suy nghĩ**: _Well, …, That's an interesting question, Let me think…_ (dùng vừa phải).",
+   "**Cho phép viết tắt** trong nói (I'd, it's, don't); phát âm rõ trọng âm từ nội dung.",
+   "Nếu không nghe rõ câu hỏi, có thể nhờ lặp lại lịch sự: _Sorry, could you repeat that, please?_"
+  ],
+  "examples": [
+   {
+    "text": "Q: Do you use social media a lot? — A: Yes, quite a lot. I spend about two hours a day scrolling through my feed, mostly to stay in touch with friends.",
+    "translation": "Q: Bạn có dùng mạng xã hội nhiều không? — A: Có, khá nhiều. Tôi dành khoảng hai tiếng mỗi ngày lướt trang chủ, chủ yếu để giữ liên lạc với bạn bè.",
+    "note": "Answer + Reason."
+   },
+   {
+    "text": "Q: Do you remember your first online account? — A: Yes, I do. I remember creating an email address when I was twelve, and I was really proud of it.",
+    "translation": "Q: Bạn có nhớ tài khoản trực tuyến đầu tiên không? — A: Có. Tôi nhớ đã tạo một địa chỉ email năm 12 tuổi, và tôi rất tự hào.",
+    "note": "remember + V-ing."
+   }
+  ],
+  "commonErrors": [
+   {
+    "wrong": "Yes. (dừng lại)",
+    "right": "Yes, I do. I use it every day to read the news and chat with friends.",
+    "explain": "Mở rộng bằng lý do và ví dụ."
+   },
+   {
+    "wrong": "I like to scrolling videos.",
+    "right": "I like scrolling through videos. / I like to watch videos.",
+    "explain": "**like** + V-ing hoặc to V, không trộn _to + V-ing_."
+   },
+   {
+    "wrong": "I use it for to stay in touch.",
+    "right": "I use it to stay in touch.",
+    "explain": "Mục đích dùng **to V**; không dùng _for to_."
+   }
+  ],
+  "examTip": "Luyện **ghi âm** trả lời mỗi câu trong 25 giây rồi nghe lại: kiểm tra có đủ 3 phần Answer–Reason–Example và có V-ing/to V đúng không. Dùng 1–2 cụm kéo dài ý (_what I mean is, to be honest_) thay vì im lặng.",
+  "scoringPhrases": [
+   "I'd say that … because …",
+   "To be honest, I don't spend much time on …",
+   "I use it mainly to stay in touch with friends.",
+   "I remember using … for the first time when I was …",
+   "I'd like to … in the future."
+  ],
+  "quiz": [
+   {
+    "id": "u08-tq-sp-1",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Which is the best answer to: “Do you use social media a lot?”",
+    "options": [
+     "Yes, quite a lot. I use it mainly to keep in touch with my friends and to watch short videos.",
+     "Yes.",
+     "I use social media because social media is social media.",
+     "No answer."
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "Quá ngắn, không có lý do/ví dụ.",
+     "2": "Lặp ý, vô nghĩa.",
+     "3": "Không trả lời sẽ mất điểm hoàn toàn."
+    },
+    "explanation": "Câu trả lời tốt: **trả lời trực tiếp + lý do + ví dụ**, dùng _to keep_, _to watch_ đúng cấu trúc mục đích.",
+    "theoryTags": [
+     "EN-SK-SPEAK-P1-U08"
+    ]
+   },
+   {
+    "id": "u08-tq-sp-2",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 3,
+    "prompt": "Choose the correct sentence.",
+    "options": [
+     "I remember using the internet for the first time at the age of ten.",
+     "I remember to use the internet for the first time at the age of ten.",
+     "I remember use the internet for the first time at ten.",
+     "I remember used the internet at ten."
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "Ký ức đã xảy ra → _remember + V-ing_.",
+     "2": "Sau _remember_ không dùng nguyên mẫu trần.",
+     "3": "Không dùng quá khứ đơn sau _remember_."
+    },
+    "explanation": "**remember + V-ing** dùng để kể lại kỷ niệm đã xảy ra.",
+    "theoryTags": [
+     "EN-SK-SPEAK-P1-U08"
+    ]
+   }
+  ]
+ }
+]

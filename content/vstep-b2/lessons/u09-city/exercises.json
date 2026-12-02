@@ -1,0 +1,659 @@
+[
+  {
+    "id": "u09-q01",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "type": "single_choice",
+    "prompt": "A person who travels regularly between home and work, especially over a long distance, is called a ___.",
+    "options": [
+      "commuter",
+      "pedestrian",
+      "resident",
+      "passenger"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_pedestrian_ là người đi bộ trên đường.",
+      "2": "_resident_ là cư dân sống ở một nơi, không nói đến việc đi lại hằng ngày.",
+      "3": "_passenger_ là hành khách trên một chuyến đi cụ thể, không nhất thiết đi làm đều đặn."
+    },
+    "explanation": "**Commuter** = người đi lại đều đặn giữa nhà và nơi làm việc (động từ: _commute_).",
+    "theoryTags": [
+      "EN-VO-U09"
+    ]
+  },
+  {
+    "id": "u09-q02",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "type": "single_choice",
+    "prompt": "The council plans to ___ the old market street so that cars can no longer enter it.",
+    "options": [
+      "pedestrianise",
+      "congest",
+      "commute",
+      "migrate"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_congest_ nghĩa là làm tắc nghẽn — trái với mục đích cấm xe.",
+      "2": "_commute_ là đi lại giữa nhà và nơi làm việc.",
+      "3": "_migrate_ là di cư."
+    },
+    "explanation": "**Pedestrianise** = biến một con phố thành khu chỉ dành cho người đi bộ.",
+    "theoryTags": [
+      "EN-VO-U09"
+    ]
+  },
+  {
+    "id": "u09-q03",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "type": "word_bank_fill",
+    "bank": [
+      "infrastructure",
+      "fare",
+      "suburb",
+      "amenities",
+      "gridlock"
+    ],
+    "prompt": "Roads, bridges, railways and sewers are all part of a city's ___.",
+    "answer": 0,
+    "explanation": "Hệ thống đường, cầu, đường sắt, cống… = **infrastructure** (hạ tầng). _fare_ là tiền vé, _suburb_ là ngoại ô, _amenities_ là tiện ích (công viên, thư viện, siêu thị…), _gridlock_ là tình trạng tắc nghẽn hoàn toàn.",
+    "theoryTags": [
+      "EN-VO-U09"
+    ]
+  },
+  {
+    "id": "u09-q04",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "type": "multi_choice",
+    "prompt": "Which expressions are natural English? Choose ALL correct answers.",
+    "options": [
+      "commute to work",
+      "heavy traffic",
+      "ease congestion",
+      "strong traffic",
+      "do a traffic jam"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Collocation đúng: **commute to work**, **heavy traffic**, **ease congestion**. _strong traffic_ và _do a traffic jam_ là lỗi dịch từ tiếng Việt (“giao thông mạnh”, “làm kẹt xe”); đúng là _heavy traffic_ và _get stuck in a traffic jam_.",
+    "theoryTags": [
+      "EN-VO-U09"
+    ]
+  },
+  {
+    "id": "u09-q05",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "type": "true_false",
+    "statement": "“Rural areas” là những khu vực nằm ngay trong hoặc sát cạnh một thành phố lớn.",
+    "answer": false,
+    "explanation": "Sai: **rural** = thuộc nông thôn, vùng quê. Khu vực trong thành phố là **urban**; khu ven thành phố là **suburban**.",
+    "theoryTags": [
+      "EN-VO-U09"
+    ]
+  },
+  {
+    "id": "u09-q06",
+    "skill": "grammar",
+    "difficulty": 2,
+    "type": "single_choice",
+    "prompt": "The more public transport improves, ___ people will drive to work.",
+    "options": [
+      "the fewer",
+      "fewer",
+      "the less",
+      "the least"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Thiếu **the** ở vế sau của cấu trúc The more …, the …",
+      "2": "_people_ là danh từ đếm được → dùng _fewer_, không dùng _less_.",
+      "3": "_the least_ là so sánh nhất, không dùng trong cấu trúc càng … càng …."
+    },
+    "explanation": "**The more …, the fewer + danh từ đếm được**: _the fewer people_. Vế sau cũng phải có **the**.",
+    "theoryTags": [
+      "EN-GR-COMPARISON-DOUBLE-U09"
+    ]
+  },
+  {
+    "id": "u09-q07",
+    "skill": "grammar",
+    "difficulty": 2,
+    "type": "fill_blank",
+    "prompt": "At rush hour the metro is twice ___ fast as the bus.",
+    "accepted": [
+      "as"
+    ],
+    "explanation": "Bội số + **as + adj + as**: _twice as fast as_ = nhanh gấp đôi.",
+    "theoryTags": [
+      "EN-GR-COMPARISON-ADV-U09"
+    ]
+  },
+  {
+    "id": "u09-q08",
+    "skill": "grammar",
+    "difficulty": 2,
+    "type": "true_false",
+    "statement": "Câu sau đúng ngữ pháp: “The new tram line is more cheaper than the bus.”",
+    "answer": false,
+    "explanation": "Sai: _cheap_ là tính từ ngắn, so sánh hơn là **cheaper**; không thêm _more_. Câu đúng: _The new tram line is cheaper than the bus_ / _much cheaper than the bus_.",
+    "theoryTags": [
+      "EN-GR-COMPARISON-ADV-U09"
+    ]
+  },
+  {
+    "id": "u09-q09",
+    "skill": "grammar",
+    "difficulty": 3,
+    "type": "single_choice",
+    "prompt": "Living in the suburbs is ___ cheaper than living in the city centre.",
+    "options": [
+      "much",
+      "very",
+      "most",
+      "more"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_very_ không đứng trước so sánh hơn.",
+      "2": "_most_ dùng cho so sánh nhất (the most …).",
+      "3": "_more cheaper_ là so sánh kép sai."
+    },
+    "explanation": "Trước so sánh hơn (**cheaper**) dùng **much / far / a lot** để nhấn mạnh mức độ.",
+    "theoryTags": [
+      "EN-GR-COMPARISON-ADV-U09"
+    ]
+  },
+  {
+    "id": "u09-q10",
+    "skill": "grammar",
+    "difficulty": 3,
+    "type": "single_choice",
+    "prompt": "Of all the capital cities I have visited, Copenhagen is ___ the best for cycling.",
+    "options": [
+      "by far",
+      "very",
+      "more",
+      "so"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_very_ không đi với _the best_ (so sánh nhất).",
+      "2": "_more_ không hợp trước _the best_.",
+      "3": "_so_ không dùng để nhấn mạnh so sánh nhất theo cách này."
+    },
+    "explanation": "Nhấn mạnh so sánh nhất bằng **by far the + adj-est/most adj**: _by far the best_.",
+    "theoryTags": [
+      "EN-GR-COMPARISON-ADV-U09"
+    ]
+  },
+  {
+    "id": "u09-q11",
+    "skill": "grammar",
+    "difficulty": 3,
+    "type": "single_choice",
+    "prompt": "The journey on the new bus route takes ___ the journey on the old one.",
+    "options": [
+      "twice as long as",
+      "twice longer than",
+      "as twice long as",
+      "twice so long as"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Với bội số, dạng chuẩn là as … as; “twice longer than” không được xem là chuẩn trong văn viết.",
+      "2": "Sai trật tự: bội số phải đứng **trước** as.",
+      "3": "Không dùng _so … as_ trong câu khẳng định bội số."
+    },
+    "explanation": "**twice as long as** = lâu gấp đôi. Công thức: bội số + as + adj + as.",
+    "theoryTags": [
+      "EN-GR-COMPARISON-ADV-U09"
+    ]
+  },
+  {
+    "id": "u09-q12",
+    "skill": "grammar",
+    "difficulty": 3,
+    "type": "fill_blank",
+    "prompt": "The ___ (heavy) the traffic is, the more stressed drivers become.",
+    "accepted": [
+      "heavier"
+    ],
+    "explanation": "Cấu trúc The + so sánh hơn, the + so sánh hơn. _heavy_ → **heavier**.",
+    "theoryTags": [
+      "EN-GR-COMPARISON-DOUBLE-U09"
+    ]
+  },
+  {
+    "id": "u09-q13",
+    "skill": "grammar",
+    "difficulty": 3,
+    "type": "word_bank_fill",
+    "bank": [
+      "as",
+      "than",
+      "the",
+      "much",
+      "more"
+    ],
+    "prompt": "Public transport in this city is not nearly ___ reliable as it is in Tokyo.",
+    "answer": 0,
+    "explanation": "**not nearly as + adj + as** = kém xa. Chỗ trống cần **as** (as reliable as).",
+    "theoryTags": [
+      "EN-GR-COMPARISON-ADV-U09"
+    ]
+  },
+  {
+    "id": "u09-q14",
+    "skill": "grammar",
+    "difficulty": 3,
+    "type": "single_choice",
+    "prompt": "___ the lack of parking spaces that annoys most drivers in the city centre.",
+    "options": [
+      "It is",
+      "What is",
+      "This is that",
+      "There is"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_What is … that_ không phải cấu trúc câu chẻ đúng.",
+      "2": "Không có cấu trúc “This is that” theo nghĩa nhấn mạnh.",
+      "3": "_There is_ không dùng để tạo câu chẻ."
+    },
+    "explanation": "It-cleft: **It is + thành phần nhấn mạnh + that + V** → _It is the lack of parking spaces that annoys …_",
+    "theoryTags": [
+      "EN-GR-CLEFT-U09"
+    ]
+  },
+  {
+    "id": "u09-q15",
+    "skill": "grammar",
+    "difficulty": 3,
+    "type": "single_choice",
+    "prompt": "___ we need most is a reliable and affordable bus network.",
+    "options": [
+      "What",
+      "That",
+      "It",
+      "Which"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_That_ không mở đầu mệnh đề chủ ngữ nghĩa “điều mà”.",
+      "2": "_It_ chỉ dùng trong cấu trúc It is … that …",
+      "3": "_Which_ cần tiền ngữ đứng trước."
+    },
+    "explanation": "Wh-cleft: **What + S + V + is + phần nhấn mạnh**.",
+    "theoryTags": [
+      "EN-GR-CLEFT-WH-U09"
+    ]
+  },
+  {
+    "id": "u09-q16",
+    "skill": "grammar",
+    "difficulty": 3,
+    "type": "single_choice",
+    "prompt": "It was the commuters ___ complained most loudly about the fare rise.",
+    "options": [
+      "who",
+      "what",
+      "whom",
+      "which"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_what_ không dùng trong it-cleft.",
+      "2": "_whom_ là dạng tân ngữ; ở đây chỗ trống là chủ ngữ của _complained_.",
+      "3": "_which_ dùng cho vật, không dùng cho người."
+    },
+    "explanation": "Thành phần nhấn mạnh là người (_the commuters_) làm chủ ngữ → **who** (hoặc that).",
+    "theoryTags": [
+      "EN-GR-CLEFT-U09"
+    ]
+  },
+  {
+    "id": "u09-q17",
+    "skill": "grammar",
+    "difficulty": 3,
+    "type": "fill_blank",
+    "prompt": "It was in 2018 ___ the city opened its first metro line.",
+    "accepted": [
+      "that"
+    ],
+    "explanation": "Nhấn mạnh trạng ngữ thời gian: **It was + in 2018 + that + S + V**.",
+    "theoryTags": [
+      "EN-GR-CLEFT-U09"
+    ]
+  },
+  {
+    "id": "u09-q18",
+    "skill": "grammar",
+    "difficulty": 3,
+    "type": "fill_blank",
+    "prompt": "What really worries residents ___ the noise from the ring road.",
+    "accepted": [
+      "is"
+    ],
+    "explanation": "Mệnh đề **What really worries residents** làm chủ ngữ số ít → động từ **is**.",
+    "theoryTags": [
+      "EN-GR-CLEFT-WH-U09"
+    ]
+  },
+  {
+    "id": "u09-q19",
+    "skill": "grammar",
+    "difficulty": 4,
+    "type": "single_choice",
+    "prompt": "Which sentence is grammatically correct?",
+    "options": [
+      "It is the buses what cause delays.",
+      "It is the buses that cause delays.",
+      "It is the buses that causes delays.",
+      "What cause delays is the buses."
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Dùng **that** trong it-cleft, không dùng _what_.",
+      "2": "Động từ sau _that_ chia theo _the buses_ (số nhiều) → _cause_.",
+      "3": "_What cause_ sai hòa hợp: _what_-mệnh đề là số ít (_What causes delays is …_)."
+    },
+    "explanation": "Câu đúng: **It is the buses that cause delays.** — that + động từ số nhiều theo _buses_.",
+    "theoryTags": [
+      "EN-GR-CLEFT-U09"
+    ]
+  },
+  {
+    "id": "u09-q20",
+    "skill": "grammar",
+    "difficulty": 4,
+    "type": "multi_choice",
+    "prompt": "Which sentences are correct? Choose ALL correct answers.",
+    "options": [
+      "It was last winter that the council banned cars from the square.",
+      "What the council did was to raise the parking fees.",
+      "It is the cheap fares that make the metro popular.",
+      "It is the cheap fares what make the metro popular.",
+      "What I enjoy it is walking to work."
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Đúng: câu 1 (it-cleft nhấn mạnh thời gian), câu 2 (wh-cleft nhấn mạnh hành động), câu 3 (it-cleft nhấn mạnh chủ ngữ). Sai: câu 4 dùng _what_ thay _that_; câu 5 thừa đại từ _it_.",
+    "theoryTags": [
+      "EN-GR-CLEFT-U09",
+      "EN-GR-CLEFT-WH-U09"
+    ]
+  },
+  {
+    "id": "u09-q21",
+    "skill": "grammar",
+    "difficulty": 3,
+    "type": "reorder",
+    "tokens": [
+      "It",
+      "is",
+      "the",
+      "high",
+      "cost",
+      "of",
+      "living",
+      "that",
+      "forces",
+      "many",
+      "people",
+      "out",
+      "of",
+      "the",
+      "city."
+    ],
+    "accepted": [
+      [
+        "It",
+        "is",
+        "the",
+        "high",
+        "cost",
+        "of",
+        "living",
+        "that",
+        "forces",
+        "many",
+        "people",
+        "out",
+        "of",
+        "the",
+        "city."
+      ]
+    ],
+    "explanation": "It-cleft: **It is + the high cost of living (nhấn mạnh) + that + forces many people out of the city.**",
+    "theoryTags": [
+      "EN-GR-CLEFT-U09"
+    ]
+  },
+  {
+    "id": "u09-q22",
+    "skill": "grammar",
+    "difficulty": 4,
+    "type": "reorder",
+    "tokens": [
+      "The",
+      "higher",
+      "the",
+      "fares",
+      "are,",
+      "the",
+      "fewer",
+      "passengers",
+      "the",
+      "metro",
+      "attracts."
+    ],
+    "accepted": [
+      [
+        "The",
+        "higher",
+        "the",
+        "fares",
+        "are,",
+        "the",
+        "fewer",
+        "passengers",
+        "the",
+        "metro",
+        "attracts."
+      ]
+    ],
+    "explanation": "So sánh kép: **The + so sánh hơn + S + V, the + so sánh hơn + S + V**. _passengers_ đếm được → _fewer_.",
+    "theoryTags": [
+      "EN-GR-COMPARISON-DOUBLE-U09"
+    ]
+  },
+  {
+    "id": "u09-q23",
+    "type": "passage_sentence_fill",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "vstep.writing.T2",
+    "passage": "Some people argue that building more roads is the best way to reduce congestion, [1] others believe that investing in public transport is far more effective. [2] extra lanes may bring short-term relief, they soon fill up with new cars. [3] the more roads a city builds, the more traffic it attracts. [4], in my opinion, a metro system offers a better long-term solution.",
+    "options": [
+      "whereas",
+      "Although",
+      "Research suggests that",
+      "Taking both views into account,",
+      "Despite",
+      "Unless",
+      "Because of",
+      "In contrast,"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "[1] _whereas_ nối hai quan điểm đối lập trong cùng một câu. [2] _Although_ + mệnh đề (_extra lanes may bring …_); _Despite_ phải đi với danh từ/V-ing. [3] _Research suggests that_ + mệnh đề chứa so sánh kép _the more …, the more …_. [4] _Taking both views into account,_ mở đầu ý kiến riêng (kết luận); _In contrast,_ sẽ sai logic vì ý sau cùng chiều với đoạn trước.",
+    "theoryTags": [
+      "EN-WR-T2-DISCUSS-U09",
+      "EN-GR-COMPARISON-DOUBLE-U09"
+    ]
+  },
+  {
+    "id": "u09-q24",
+    "type": "single_choice",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "vstep.writing.T2",
+    "prompt": "In a “discuss both views and give your opinion” essay, which sentence would be the best way to begin the conclusion?",
+    "options": [
+      "In conclusion, although both approaches have merit, it is investment in public transport that offers the best long-term solution.",
+      "In conclusion, I will now talk about cars and buses.",
+      "In conclusion, cars are terrible and everyone should stop using them.",
+      "In conclusion, some people prefer roads and some prefer buses."
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Kết bài không phải nơi “sẽ bàn” — đó là chức năng của mở bài.",
+      "2": "Quá cực đoan và bỏ qua quan điểm còn lại.",
+      "3": "Chỉ tóm tắt hai phía, không nêu ý kiến riêng."
+    },
+    "explanation": "Kết bài tốt: ghi nhận cả hai quan điểm (**although both approaches have merit**) rồi nêu ý kiến rõ ràng, có thể dùng câu chẻ để nhấn mạnh (**it is … that …**).",
+    "theoryTags": [
+      "EN-WR-T2-DISCUSS-U09",
+      "EN-GR-CLEFT-U09"
+    ]
+  },
+  {
+    "id": "u09-q25",
+    "type": "true_false",
+    "skill": "writing",
+    "difficulty": 2,
+    "examPart": "vstep.writing.T2",
+    "statement": "Trong bài luận “discuss both views”, mỗi thân bài nên bàn một quan điểm và kết bài phải nêu ý kiến riêng của người viết.",
+    "answer": true,
+    "explanation": "Đúng: cấu trúc 4 đoạn chuẩn — mở bài, thân bài về quan điểm A, thân bài về quan điểm B, kết bài có ý kiến cá nhân rõ ràng.",
+    "theoryTags": [
+      "EN-WR-T2-DISCUSS-U09"
+    ]
+  },
+  {
+    "id": "u09-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "vstep.reading",
+    "title": "The case for car-free streets",
+    "passage": "When the city of Valdora closed its central square to cars in 2019, shop owners predicted disaster. It was the loss of passing drivers, they claimed, that would ruin their business. Five years later, the opposite has happened.\n\nFootfall in the square is now almost twice as high as before, and café owners report that takings have risen by roughly a fifth. What surprised the council most, however, was the change in air quality: levels of nitrogen dioxide fell by 30 per cent in just two years, far more than experts had expected.\n\nNot everyone is delighted. Elderly residents say that the nearest bus stop is now considerably further away, and some disabled people find the detour exhausting. The council has responded by introducing a free minibus that circles the square every ten minutes.\n\nPlanners elsewhere are watching closely. The more successful the scheme appears, the more likely other cities are to copy it. Yet Valdora's mayor warns against simple imitation: “What worked here was not the ban itself but the improvements that came with it — better buses, safer cycle lanes and more benches.”",
+    "questions": [
+      {
+        "id": "u09-q26-1",
+        "prompt": "What is the passage mainly about?",
+        "options": [
+          "How a city centre benefited from becoming car-free, although some problems had to be solved.",
+          "Why shop owners were right to fear the loss of drivers.",
+          "Why Valdora has the cleanest air in the world.",
+          "Why every city should ban cars from its centre."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài cho thấy nỗi lo của chủ cửa hàng không đúng — doanh thu quán cà phê còn tăng.",
+          "2": "Bài chỉ nêu mức giảm 30% NO2 ở Valdora, không nói đó là không khí sạch nhất thế giới.",
+          "3": "Thị trưởng còn cảnh báo không nên bắt chước đơn giản — bài không đưa ra ý quá tuyệt đối đó."
+        },
+        "explanation": "Bài kể về hiệu quả tích cực của việc đóng cửa quảng trường với ô tô, kèm một số vấn đề (đi lại của người già/người khuyết tật) được giải quyết → đáp án 0.",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U09"
+        ]
+      },
+      {
+        "id": "u09-q26-2",
+        "prompt": "According to paragraph 2, what surprised the council most?",
+        "options": [
+          "The fall in air pollution",
+          "The rise in café takings",
+          "The increase in the number of visitors",
+          "The introduction of the minibus"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chi tiết có trong bài nhưng không phải điều khiến hội đồng ngạc nhiên nhất.",
+          "2": "Số lượt khách tăng gấp đôi là thông tin có thật nhưng không đi kèm _surprised … most_.",
+          "3": "Xe buýt nhỏ miễn phí xuất hiện ở đoạn 3, là biện pháp phản ứng, không phải điều gây ngạc nhiên."
+        },
+        "explanation": "Câu chẻ **What surprised the council most … was the change in air quality** → điều bất ngờ nhất là mức ô nhiễm giảm.",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U09"
+        ]
+      },
+      {
+        "id": "u09-q26-3",
+        "prompt": "The word “they” in paragraph 1 refers to",
+        "options": [
+          "shop owners",
+          "passing drivers",
+          "the council",
+          "experts"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_passing drivers_ là đối tượng bị mất, không phải người đưa ra tuyên bố.",
+          "2": "Hội đồng thành phố là bên đóng cửa quảng trường, không phải người “claimed”.",
+          "3": "_experts_ chỉ xuất hiện ở đoạn 2."
+        },
+        "explanation": "Câu: _It was the loss of passing drivers, they claimed, …_ — chủ ngữ của “claimed” là _shop owners_ (câu trước: _shop owners predicted disaster_).",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U09"
+        ]
+      },
+      {
+        "id": "u09-q26-4",
+        "prompt": "The word “detour” in paragraph 3 is closest in meaning to",
+        "options": [
+          "a longer way round",
+          "a shortcut",
+          "a pleasant walk",
+          "a bus journey"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_shortcut_ là đường tắt, trái nghĩa với _detour_ và với ý “nearest bus stop is further away”.",
+          "2": "Bài nói _exhausting_ nên không phải “đi dạo dễ chịu”.",
+          "3": "Xe buýt là phương tiện, còn _detour_ là đoạn đường vòng."
+        },
+        "explanation": "Bối cảnh: trạm xe buýt xa hơn và việc đi đó _exhausting_ → **detour = đường vòng, xa hơn**.",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U09"
+        ]
+      },
+      {
+        "id": "u09-q26-5",
+        "prompt": "What does the mayor suggest in the last paragraph?",
+        "options": [
+          "A car ban works best when it is combined with other improvements.",
+          "Other cities should not be allowed to copy Valdora.",
+          "Better buses are more important than safer cycle lanes.",
+          "The ban itself was the only reason for success."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Thị trưởng chỉ cảnh báo chống sao chép **đơn giản**, không nói cấm hoàn toàn.",
+          "2": "Bài liệt kê buýt, làn xe đạp và ghế ngồi nhưng không so sánh mức quan trọng.",
+          "3": "Trái với _not the ban itself but …_."
+        },
+        "explanation": "Câu chẻ _What worked here was not the ban itself but the improvements that came with it_ → lệnh cấm cần đi kèm các cải thiện khác.",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U09"
+        ]
+      }
+    ]
+  }
+]

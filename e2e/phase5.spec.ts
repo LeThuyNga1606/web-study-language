@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { expect, test, type Page } from "@playwright/test";
 import type { Question } from "../src/schemas/question";
@@ -112,11 +112,15 @@ test("kiểm tra đầu vào: làm đúng hết → báo cáo, gợi ý bài đ�
   await page.getByRole("button", { name: /Bắt đầu kiểm tra/ }).click();
 
   // Ngữ pháp & từ vựng — đọc đáp án từ nội dung (cùng cách chọn câu với máy chủ)
-  const picked = ["u01-relationships", "u02-education", "u03-work", "u04-technology", "u05-environment", "u06-health"].flatMap((id) => {
-    const qs: Question[] = JSON.parse(readFileSync(path.join(process.cwd(), "content/vstep-b2/lessons", id, "exercises.json"), "utf8"));
+  const root = path.join(process.cwd(), "content/vstep-b2");
+  const order: string[] = (JSON.parse(readFileSync(path.join(root, "course.json"), "utf8")).lessons as { id: string; order: number }[]).sort((a, b) => a.order - b.order).map((l) => l.id);
+  const withContent = order.filter((id) => existsSync(path.join(root, "lessons", id, "exercises.json")));
+  const perLesson = Math.min(6, Math.max(1, Math.floor(30 / withContent.length))); // cùng quy tắc với placementPerLesson()
+  const picked = withContent.flatMap((id) => {
+    const qs: Question[] = JSON.parse(readFileSync(path.join(root, "lessons", id, "exercises.json"), "utf8"));
     return qs
       .filter((q) => (q.type === "single_choice" || q.type === "fill_blank" || q.type === "word_bank_fill") && q.difficulty <= 3 && (q.skill === "grammar" || q.skill === "vocabulary"))
-      .slice(0, 6);
+      .slice(0, perLesson);
   });
   await page.getByRole("button", { name: /Bắt đầu phần Ngữ pháp/ }).click();
   const cards = page.locator("article");

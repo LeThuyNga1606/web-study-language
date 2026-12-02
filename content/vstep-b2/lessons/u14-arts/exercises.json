@@ -1,0 +1,653 @@
+[
+  {
+    "id": "u14-q01",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "prompt": "The ancient temple has been a major tourist ___ for over a century.",
+    "options": [
+      "attraction",
+      "audience",
+      "ceremony",
+      "funding"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_audience_ = khán giả, người xem một buổi biểu diễn.",
+      "2": "_ceremony_ = nghi lễ; không đi với _tourist_ theo nghĩa này.",
+      "3": "_funding_ = kinh phí; không tạo thành cụm _tourist funding_."
+    },
+    "explanation": "Cụm cố định: **tourist attraction** (điểm thu hút khách du lịch).",
+    "theoryTags": [
+      "EN-VO-U14"
+    ]
+  },
+  {
+    "id": "u14-q02",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "Experts spent two years trying to ___ the damaged 17th-century wall paintings.",
+    "options": [
+      "restore",
+      "depict",
+      "inspire",
+      "appreciate"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_depict_ = miêu tả, khắc họa (bức tranh depict cảnh gì), không phải sửa chữa.",
+      "2": "_inspire_ = truyền cảm hứng.",
+      "3": "_appreciate_ = trân trọng, đánh giá cao."
+    },
+    "explanation": "**restore** = khôi phục, trùng tu lại như ban đầu — đúng nghĩa với tranh tường bị hư hại.",
+    "theoryTags": [
+      "EN-VO-U14"
+    ]
+  },
+  {
+    "id": "u14-q03",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "bank": [
+      "curator",
+      "heritage",
+      "audience",
+      "craftsmanship",
+      "ancestor"
+    ],
+    "prompt": "The ___ of the museum chose each painting for the new exhibition with great care.",
+    "answer": 0,
+    "explanation": "**curator** = người phụ trách, tuyển chọn và quản lý hiện vật trong bảo tàng/phòng tranh. _heritage_ = di sản, _audience_ = khán giả, _craftsmanship_ = tay nghề thủ công, _ancestor_ = tổ tiên — không hợp nghĩa “người chọn tranh”.",
+    "theoryTags": [
+      "EN-VO-U14"
+    ]
+  },
+  {
+    "id": "u14-q04",
+    "type": "multi_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "Which expressions are natural English? Choose ALL correct answers.",
+    "options": [
+      "hold an exhibition",
+      "pass down traditions",
+      "preserve cultural heritage",
+      "make a cultural identity",
+      "do a masterpiece"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Đúng: **hold an exhibition** (tổ chức triển lãm), **pass down traditions** (truyền lại truyền thống), **preserve cultural heritage** (gìn giữ di sản văn hóa). Sai: _make a cultural identity_ (bản sắc không được “làm ra” như vậy; nói _shape / form_ a cultural identity) và _do a masterpiece_ (nói _create / produce a masterpiece_).",
+    "theoryTags": [
+      "EN-VO-U14"
+    ]
+  },
+  {
+    "id": "u14-q05",
+    "type": "true_false",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "statement": "A “curator” is a person who performs on stage in a theatre.",
+    "answer": false,
+    "explanation": "Sai: **curator** là người quản lý, tuyển chọn hiện vật trong bảo tàng hoặc phòng trưng bày. Người biểu diễn trên sân khấu là _performer_ / _actor_.",
+    "theoryTags": [
+      "EN-VO-U14"
+    ]
+  },
+  {
+    "id": "u14-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 1,
+    "prompt": "___ it was raining heavily, the open-air concert went ahead as planned.",
+    "options": [
+      "Although",
+      "Despite",
+      "However",
+      "Because"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_Despite_ + cụm danh từ/V-ing, không + mệnh đề _it was raining_.",
+      "2": "_However_ mở câu mới, không đứng ở đầu mệnh đề phụ như vậy.",
+      "3": "_Because_ chỉ nguyên nhân; việc mưa to không phải lý do để buổi hòa nhạc vẫn diễn ra."
+    },
+    "explanation": "Sau chỗ trống là mệnh đề đầy đủ (_it was raining heavily_) và nghĩa nhượng bộ (mưa nhưng vẫn diễn ra) → **Although**.",
+    "theoryTags": [
+      "EN-GR-LINKERS-U14"
+    ]
+  },
+  {
+    "id": "u14-q07",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "___ the high ticket prices, the exhibition was fully booked.",
+    "options": [
+      "Despite",
+      "Although",
+      "However",
+      "Whereas"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_Although_ cần mệnh đề (S + V); _the high ticket prices_ chỉ là cụm danh từ.",
+      "2": "_However_ đứng đầu câu mới, theo sau là dấu phẩy và một mệnh đề.",
+      "3": "_Whereas_ so sánh hai đối tượng và đi với mệnh đề."
+    },
+    "explanation": "Sau chỗ trống là cụm danh từ → **Despite** (= In spite of).",
+    "theoryTags": [
+      "EN-GR-LINKERS-U14"
+    ]
+  },
+  {
+    "id": "u14-q08",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Traditional music is popular among older people, ___ many teenagers prefer pop. (Gợi ý: một từ bắt đầu bằng chữ w, nối hai nhóm đối lập)",
+    "accepted": [
+      "whereas",
+      "while"
+    ],
+    "explanation": "**whereas** (hoặc **while**) nối hai vế so sánh hai nhóm khác nhau: người lớn tuổi ↔ thanh thiếu niên. Không dùng _although_ vì hai vế không mâu thuẫn theo nghĩa “trái mong đợi”.",
+    "theoryTags": [
+      "EN-GR-LINKERS-U14"
+    ]
+  },
+  {
+    "id": "u14-q09",
+    "type": "word_bank_fill",
+    "skill": "grammar",
+    "difficulty": 2,
+    "bank": [
+      "However",
+      "Moreover",
+      "Therefore",
+      "For instance",
+      "Firstly"
+    ],
+    "prompt": "The old theatre attracts very few visitors. ___, the council plans to spend millions restoring it.",
+    "answer": 0,
+    "explanation": "Hai câu có ý **ngược nhau** (ít khách ↔ vẫn đầu tư lớn) → **However**. _Moreover_ thêm ý cùng chiều, _Therefore_ chỉ kết quả, _For instance_ chỉ ví dụ, _Firstly_ chỉ trình tự — đều không hợp.",
+    "theoryTags": [
+      "EN-GR-LINKERS-U14"
+    ]
+  },
+  {
+    "id": "u14-q10",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "The festival boosts the local economy. ___, it helps young people learn about their traditions.",
+    "options": [
+      "Moreover",
+      "However",
+      "Instead",
+      "Otherwise"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_However_ chỉ ý đối lập; ở đây là một lợi ích thêm.",
+      "2": "_Instead_ = thay vào đó.",
+      "3": "_Otherwise_ = nếu không thì."
+    },
+    "explanation": "Câu sau nêu thêm một lợi ích cùng chiều → **Moreover**.",
+    "theoryTags": [
+      "EN-GR-LINKERS-ADD-U14"
+    ]
+  },
+  {
+    "id": "u14-q11",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "Which sentences are grammatically correct? Choose ALL correct answers.",
+    "options": [
+      "Despite being expensive, the tickets sold out quickly.",
+      "Although the museum is free, but few people visit it.",
+      "The film was long; however, the audience stayed until the end.",
+      "In spite of the actors were famous, the play failed.",
+      "She loves modern art, whereas her husband prefers classical painting."
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Đúng: (1) _Despite + being + adj_; (3) _; however,_ nối hai câu đúng cách; (5) _whereas_ đối lập hai người. Sai: (2) _Although … but_ dùng hai từ nối trong một câu; (4) _In spite of_ không đi với mệnh đề có động từ chia (_were_).",
+    "theoryTags": [
+      "EN-GR-LINKERS-U14"
+    ]
+  },
+  {
+    "id": "u14-q12",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "Despite",
+      "the",
+      "bad",
+      "weather,",
+      "thousands",
+      "of",
+      "people",
+      "attended",
+      "the",
+      "parade."
+    ],
+    "accepted": [
+      [
+        "Despite",
+        "the",
+        "bad",
+        "weather,",
+        "thousands",
+        "of",
+        "people",
+        "attended",
+        "the",
+        "parade."
+      ]
+    ],
+    "explanation": "**Despite + cụm danh từ (the bad weather), mệnh đề chính (thousands of people attended the parade).** Cụm đầu câu có dấu phẩy.",
+    "theoryTags": [
+      "EN-GR-LINKERS-U14"
+    ]
+  },
+  {
+    "id": "u14-q13",
+    "type": "passage_sentence_fill",
+    "skill": "grammar",
+    "difficulty": 4,
+    "passage": "Many old houses in the town centre are in poor condition. [1] they are historically valuable, their owners cannot afford repairs. [2] some of the houses are in danger of collapse. [3] a small government grant, the work is progressing slowly. Some residents want to rebuild in a modern style, [4] others insist that the original design must be kept.",
+    "options": [
+      "Although",
+      "As a result,",
+      "Despite",
+      "whereas",
+      "However,",
+      "Because of"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "[1] _Although_ + mệnh đề (_they are … valuable_) nhượng bộ với vế sau. [2] _As a result,_: không đủ tiền sửa → nhà có nguy cơ sập (kết quả). [3] _Despite_ + cụm danh từ (_a small government grant_): dù có hỗ trợ nhưng tiến độ vẫn chậm. [4] _whereas_ nối hai nhóm cư dân đối lập, đứng giữa câu sau dấu phẩy. _However_ không thể nối hai mệnh đề bằng dấu phẩy; _Because of_ sai nghĩa.",
+    "theoryTags": [
+      "EN-GR-LINKERS-U14",
+      "EN-GR-LINKERS-ADD-U14"
+    ]
+  },
+  {
+    "id": "u14-q14",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "I bought a painting and a vase at the market. ___ painting is now hanging in my living room.",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "(no article)"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "_A painting_ dùng khi nhắc lần đầu; ở đây tranh đã được nhắc ở câu trước.",
+      "1": "_painting_ bắt đầu bằng phụ âm nên không dùng _an_.",
+      "3": "_painting_ là danh từ đếm được số ít, không thể bỏ mạo từ."
+    },
+    "explanation": "Bức tranh đã được nhắc ở câu trước, cả hai bên đều biết → **The painting**.",
+    "theoryTags": [
+      "EN-GR-ARTICLES-QUANT-U14"
+    ]
+  },
+  {
+    "id": "u14-q15",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "She is ___ honest critic who never praises a film without a good reason.",
+    "accepted": [
+      "an"
+    ],
+    "explanation": "_honest_ đọc /ˈɒnɪst/ (chữ h câm), âm đầu là nguyên âm → **an honest critic**.",
+    "theoryTags": [
+      "EN-GR-ARTICLES-QUANT-U14"
+    ]
+  },
+  {
+    "id": "u14-q16",
+    "type": "word_bank_fill",
+    "skill": "grammar",
+    "difficulty": 3,
+    "bank": [
+      "a",
+      "an",
+      "the",
+      "(no article)"
+    ],
+    "prompt": "___ Ha Long Bay attracts millions of visitors every year.",
+    "answer": 3,
+    "explanation": "Tên vịnh, hồ, núi đơn, quốc gia thường **không dùng mạo từ**: _Ha Long Bay_, _Lake Hoan Kiem_, _Vietnam_. Chỉ dùng _the_ với sông, biển, quần đảo và tên số nhiều (_the Mekong, the Pacific_).",
+    "theoryTags": [
+      "EN-GR-ARTICLES-QUANT-U14"
+    ]
+  },
+  {
+    "id": "u14-q17",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "He is ___ best violinist in the orchestra.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "(no article)"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "_a best_ không dùng được vì so sánh nhất xác định cái duy nhất.",
+      "1": "_best_ bắt đầu bằng phụ âm, và so sánh nhất cần _the_.",
+      "3": "So sánh nhất luôn cần mạo từ _the_ (hoặc sở hữu cách)."
+    },
+    "explanation": "Tính từ so sánh nhất (_best_) xác định duy nhất một đối tượng → **the best**.",
+    "theoryTags": [
+      "EN-GR-ARTICLES-QUANT-U14"
+    ]
+  },
+  {
+    "id": "u14-q18",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "Which phrases are correct? Choose ALL correct answers.",
+    "options": [
+      "an hour",
+      "a European tour",
+      "an UNESCO site",
+      "a honest man",
+      "an honour"
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "Chọn a/an theo **âm**, không theo chữ cái: _an hour_ (h câm), _a European tour_ (âm /j/), _an honour_ (h câm). Sai: _UNESCO_ đọc /juːˈneskəʊ/ nên là **a UNESCO site**; _honest_ có h câm nên là **an honest man**.",
+    "theoryTags": [
+      "EN-GR-ARTICLES-QUANT-U14"
+    ]
+  },
+  {
+    "id": "u14-q19",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Unfortunately, ___ people attend classical concerts these days, so many orchestras are losing money.",
+    "options": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_a few_ mang nghĩa tích cực (một vài người), không hợp với việc các dàn nhạc thua lỗ.",
+      "2": "_little_ đi với danh từ không đếm được; _people_ đếm được.",
+      "3": "_a little_ đi với danh từ không đếm được."
+    },
+    "explanation": "_people_ đếm được số nhiều; nghĩa tiêu cực (hầu như không ai, nên dàn nhạc thua lỗ) → **few**.",
+    "theoryTags": [
+      "EN-GR-QUANT-U14"
+    ]
+  },
+  {
+    "id": "u14-q20",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "How ___ money does the gallery spend on new paintings each year?",
+    "accepted": [
+      "much"
+    ],
+    "explanation": "_money_ là danh từ không đếm được, câu hỏi → **much**.",
+    "theoryTags": [
+      "EN-GR-QUANT-U14"
+    ]
+  },
+  {
+    "id": "u14-q21",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "___ of the 20 sculptures in the garden has a name plate.",
+    "options": [
+      "Each",
+      "Every",
+      "All",
+      "Most"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_Every of_ không tồn tại; phải nói _every one of_.",
+      "2": "_All of the sculptures_ đi với động từ số nhiều (_have_), không phải _has_.",
+      "3": "_Most of the sculptures_ đi với động từ số nhiều (_have_)."
+    },
+    "explanation": "Động từ là _has_ (số ít) và có _of the + số nhiều_ → **Each of the sculptures has**.",
+    "theoryTags": [
+      "EN-GR-QUANT-U14"
+    ]
+  },
+  {
+    "id": "u14-q22",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "Which sentences are grammatically correct? Choose ALL correct answers.",
+    "options": [
+      "There is little evidence that the painting is a fake.",
+      "A number of tourists was waiting outside the gate.",
+      "Every student in the class has visited the museum.",
+      "Much of the festival's activities are free.",
+      "The amount of visitors has doubled this year.",
+      "Several artists have joined the project."
+    ],
+    "answers": [
+      0,
+      2,
+      5
+    ],
+    "explanation": "Đúng: (1) _little + không đếm được_; (3) _every + số ít + has_; (6) _several + số nhiều + have_. Sai: (2) _a number of + số nhiều_ đi với _were_; (4) _activities_ đếm được nên không dùng _much_ (dùng _many of the …_); (5) _visitors_ đếm được → _the number of visitors_.",
+    "theoryTags": [
+      "EN-GR-QUANT-U14"
+    ]
+  },
+  {
+    "id": "u14-q23",
+    "type": "single_choice",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "vstep.writing.T2",
+    "prompt": "Đề: “Some people believe governments should spend money on preserving cultural heritage. Others think this money should be used for health and education. Discuss both views and give your opinion.” Dàn bài đúng nhất là?",
+    "options": [
+      "Mở bài → quan điểm ủng hộ bảo tồn → quan điểm ưu tiên y tế, giáo dục → ý kiến bản thân + kết luận",
+      "Mở bài → chỉ bảo vệ ý bảo tồn di sản → kết bài",
+      "Mở bài → ba nguyên nhân → ba giải pháp → kết bài",
+      "Mở bài → liệt kê mọi ưu điểm của di sản → kết bài"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Thiếu một quan điểm → không “discuss both views”.",
+      "2": "Dàn nguyên nhân – giải pháp không phù hợp với đề này.",
+      "3": "Chỉ liệt kê ưu điểm, không bàn cả hai quan điểm và không nêu ý kiến."
+    },
+    "explanation": "Đề “Discuss both views and give your opinion” cần **một đoạn cho mỗi quan điểm** rồi nêu ý kiến riêng, có thể ở mở bài và nhắc lại ở kết bài.",
+    "theoryTags": [
+      "EN-WR-T2-GENERAL-U14"
+    ]
+  },
+  {
+    "id": "u14-q24",
+    "type": "true_false",
+    "skill": "writing",
+    "difficulty": 2,
+    "examPart": "vstep.writing.T2",
+    "statement": "Trong phần kết bài, bạn nên đưa thêm một ví dụ mới để bài viết thuyết phục hơn.",
+    "answer": false,
+    "explanation": "Sai: kết bài chỉ **tóm tắt** ý chính và nhắc lại lập trường, **không** thêm ý hay ví dụ mới.",
+    "theoryTags": [
+      "EN-WR-T2-GENERAL-U14"
+    ]
+  },
+  {
+    "id": "u14-q25",
+    "type": "passage_sentence_fill",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "vstep.writing.T2",
+    "passage": "Supporters of heritage spending argue that old buildings link the present with the past. [1], a restored temple can become a tourist attraction and create jobs for local people. [2], critics point out that there is only [3] limited amount of public money, and that hospitals and schools also need funding. In my view, governments should support heritage [4] essential services come first.",
+    "options": [
+      "For example",
+      "However",
+      "a",
+      "much",
+      "Despite",
+      "provided that",
+      "an"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "explanation": "[1] _For example,_ đưa ví dụ minh họa cho ý trước. [2] _However,_ chuyển sang ý phản đối của những người chỉ trích. [3] _only a limited amount_: _amount_ đi với _a_; _limited_ đọc bắt đầu bằng phụ âm nên không dùng _an_. [4] _provided that_ + mệnh đề, nghĩa “với điều kiện”. _Despite_ cần cụm danh từ nên sai chỗ này.",
+    "theoryTags": [
+      "EN-WR-T2-GENERAL-U14",
+      "EN-GR-LINKERS-U14",
+      "EN-GR-ARTICLES-QUANT-U14"
+    ]
+  },
+  {
+    "id": "u14-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "vstep.reading",
+    "title": "Silk, tradition and a village that refused to disappear",
+    "passage": "The village of Dong Phu has been famous for hand-woven silk for more than three hundred years. Until recently, however, the craft seemed to be dying. Young people left for factory jobs in the city, and by 2015 only eleven weavers remained, most of them over seventy.\n\nThen a small group of designers arrived. Rather than simply buying the silk, they spent several months living in the village, learning how the looms work and listening to the elders. They soon realised that the old patterns were far more valuable than anyone had imagined. Using these designs, they created a modern collection of scarves and jackets, which sold out within a week at an exhibition in the capital.\n\nThe success brought both money and new problems. Visitors began to arrive by the busload, and a few local families started selling cheap machine-made cloth as “authentic” village silk. Many weavers were angry, because this damaged the reputation that they had spent generations building. In response, the village cooperative introduced a label guaranteeing that each piece is made by hand, and the number of cheap imitations has since fallen.\n\nToday, forty-two weavers work in Dong Phu, and several of them are in their twenties. One of them, Linh, says she once wanted to leave. “I thought tradition was a burden,” she admits. “Now I believe it is the only thing that makes us different.”",
+    "questions": [
+      {
+        "id": "u14-q26-1",
+        "prompt": "What is the main idea of the passage?",
+        "options": [
+          "A village revived its dying silk craft with the help of designers, although success created new problems.",
+          "Machine-made cloth is better than hand-woven silk.",
+          "Young people should never leave their villages.",
+          "Exhibitions in the capital are the best way to sell silk."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài chỉ nói vải máy rẻ hơn gây hại cho danh tiếng; không so sánh chất lượng như vậy.",
+          "2": "Đây là ý không có trong bài; bài chỉ kể thanh niên rời làng từng khiến nghề mai một.",
+          "3": "Triển lãm chỉ là một chi tiết ở đoạn 2, không bao quát cả bài."
+        },
+        "explanation": "Bài kể về làng Dong Phu: nghề lụa suýt mất, nhà thiết kế giúp hồi sinh, sau đó xuất hiện vấn đề hàng giả và được giải quyết → đáp án 0 bao quát cả bài.",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U14"
+        ]
+      },
+      {
+        "id": "u14-q26-2",
+        "prompt": "Why were many weavers angry, according to paragraph 3?",
+        "options": [
+          "Some families sold cheap machine-made cloth as authentic village silk.",
+          "Too many visitors made the village noisy.",
+          "The designers kept all the profits.",
+          "The cooperative raised the price of silk."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài chỉ nói khách đến đông, không nói họ phàn nàn về tiếng ồn.",
+          "2": "Bài không nói nhà thiết kế giữ toàn bộ lợi nhuận.",
+          "3": "Bài không nhắc việc hợp tác xã tăng giá; hợp tác xã chỉ dán nhãn bảo đảm hàng thủ công."
+        },
+        "explanation": "Câu: _a few local families started selling cheap machine-made cloth as “authentic” village silk. Many weavers were angry, because this damaged the reputation…_ → đáp án 0.",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U14"
+        ]
+      },
+      {
+        "id": "u14-q26-3",
+        "prompt": "In paragraph 2, the word “which” refers to",
+        "options": [
+          "a modern collection of scarves and jackets",
+          "the old patterns",
+          "the exhibition",
+          "the capital"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_the old patterns_ là các họa tiết, không phải thứ “sold out within a week”.",
+          "2": "_the exhibition_ là nơi bán, không phải thứ được bán hết.",
+          "3": "_the capital_ là địa điểm, không bán hết được."
+        },
+        "explanation": "_which sold out within a week_ bổ nghĩa cho danh từ ngay trước đó: **a modern collection of scarves and jackets**.",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U14"
+        ]
+      },
+      {
+        "id": "u14-q26-4",
+        "prompt": "The word “authentic” in paragraph 3 is closest in meaning to",
+        "options": [
+          "genuine",
+          "expensive",
+          "modern",
+          "foreign"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Vải giả được bán như hàng thật, chứ không nhất thiết là hàng đắt tiền.",
+          "2": "Lụa làng là truyền thống, không phải hiện đại.",
+          "3": "Đây là lụa của làng, không phải hàng ngoại."
+        },
+        "explanation": "_authentic village silk_ = lụa làng **thật, chính gốc** → **genuine**. Tác giả đặt “authentic” trong ngoặc kép để cho thấy các gia đình đó bán hàng không đúng như vậy.",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U14",
+          "EN-VO-U14"
+        ]
+      },
+      {
+        "id": "u14-q26-5",
+        "prompt": "What can be inferred about Linh from the last paragraph?",
+        "options": [
+          "Her attitude towards tradition has changed in a positive way.",
+          "She still plans to leave the village.",
+          "She is one of the eleven weavers who remained in 2015.",
+          "She thinks the designers harmed the village."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Cô nói _once wanted to leave_ (đã từng muốn rời đi), nay đã thay đổi.",
+          "2": "Bài nói cô ở độ tuổi hai mươi, còn 11 thợ dệt năm 2015 hầu hết trên 70 tuổi.",
+          "3": "Bài không nói cô phàn nàn về nhà thiết kế; cô đánh giá cao truyền thống."
+        },
+        "explanation": "Linh từng thấy truyền thống là gánh nặng (_I thought_ …) nhưng nay tin nó là điều làm làng khác biệt → thái độ chuyển sang tích cực.",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U14"
+        ]
+      }
+    ]
+  }
+]

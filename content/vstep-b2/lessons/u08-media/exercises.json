@@ -1,0 +1,654 @@
+[
+ {
+  "id": "u08-q01",
+  "type": "single_choice",
+  "skill": "vocabulary",
+  "difficulty": 1,
+  "prompt": "A false story that is deliberately spread to mislead people is called ___.",
+  "options": [
+   "fake news",
+   "a headline",
+   "a broadcast",
+   "a subscription"
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "_headline_ = dòng tiêu đề của bài báo, không nói về tin giả.",
+   "2": "_broadcast_ = chương trình phát sóng trên radio/TV.",
+   "3": "_subscription_ = việc đăng ký (theo dõi/trả phí) dài hạn."
+  },
+  "explanation": "Tin bịa đặt có chủ ý nhằm đánh lừa người đọc là **fake news** (tin giả).",
+  "theoryTags": [
+   "EN-VO-U08"
+  ]
+ },
+ {
+  "id": "u08-q02",
+  "type": "single_choice",
+  "skill": "vocabulary",
+  "difficulty": 2,
+  "prompt": "The phone company paid a famous ___ with two million followers to promote its new model.",
+  "options": [
+   "influencer",
+   "journalist",
+   "censorship",
+   "headline"
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "_journalist_ = nhà báo, người viết/đưa tin; không phải người có lượng người theo dõi để quảng cáo.",
+   "2": "_censorship_ = sự kiểm duyệt (danh từ trừu tượng, không phải một người).",
+   "3": "_headline_ = tiêu đề báo."
+  },
+  "explanation": "Người nổi tiếng trên mạng có nhiều người theo dõi và được trả tiền quảng bá sản phẩm là **influencer**.",
+  "theoryTags": [
+   "EN-VO-U08"
+  ]
+ },
+ {
+  "id": "u08-q03",
+  "type": "word_bank_fill",
+  "skill": "vocabulary",
+  "difficulty": 2,
+  "bank": [
+   "reliable",
+   "biased",
+   "addictive",
+   "sensational",
+   "viral"
+  ],
+  "prompt": "Many teenagers find social media so ___ that they check their phones every few minutes.",
+  "answer": 2,
+  "explanation": "**addictive** = gây nghiện, khó dừng lại. _reliable_ (đáng tin), _biased_ (thiên vị), _sensational_ (giật gân) và _viral_ (lan truyền chóng mặt) đều không diễn đạt việc “khó rời điện thoại”.",
+  "theoryTags": [
+   "EN-VO-U08"
+  ]
+ },
+ {
+  "id": "u08-q04",
+  "type": "multi_choice",
+  "skill": "vocabulary",
+  "difficulty": 2,
+  "prompt": "Which expressions are natural English? Choose ALL correct answers.",
+  "options": [
+   "verify information",
+   "keep up with the news",
+   "do fake news",
+   "protect your privacy",
+   "make cyberbullying"
+  ],
+  "answers": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Collocation đúng: **verify information** (xác minh thông tin), **keep up with the news** (theo kịp tin tức), **protect your privacy** (bảo vệ quyền riêng tư). _do fake news_ và _make cyberbullying_ là lỗi dịch từ “làm/tạo ra”; dùng _spread fake news_, _be a victim of cyberbullying_.",
+  "theoryTags": [
+   "EN-VO-U08"
+  ]
+ },
+ {
+  "id": "u08-q05",
+  "type": "true_false",
+  "skill": "vocabulary",
+  "difficulty": 2,
+  "statement": "A “biased” news report presents the facts fairly, without favouring any side.",
+  "answer": false,
+  "explanation": "Sai: **biased** = **thiên vị**, ủng hộ một phía. Từ trái nghĩa là _impartial / balanced_ (khách quan, cân bằng).",
+  "theoryTags": [
+   "EN-VO-U08"
+  ]
+ },
+ {
+  "id": "u08-q06",
+  "type": "fill_blank",
+  "skill": "vocabulary",
+  "difficulty": 3,
+  "prompt": "Before sharing a shocking story, it is wise to ___ (v) it by checking other reliable sources.",
+  "accepted": [
+   "verify"
+  ],
+  "explanation": "**verify** = xác minh tính đúng đắn của thông tin; đi cùng _information, a claim, a story_. Sau _to_ dùng động từ nguyên mẫu.",
+  "theoryTags": [
+   "EN-VO-U08"
+  ]
+ },
+ {
+  "id": "u08-q07",
+  "type": "single_choice",
+  "skill": "grammar",
+  "difficulty": 1,
+  "prompt": "I really enjoy ___ short videos in my free time.",
+  "options": [
+   "watching",
+   "to watch",
+   "watch",
+   "to watching"
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "_enjoy_ không đi với to V.",
+   "2": "Sau _enjoy_ không dùng động từ nguyên mẫu.",
+   "3": "Không có dạng _enjoy to watching_."
+  },
+  "explanation": "**enjoy + V-ing** (nhóm enjoy, avoid, suggest, consider, finish, keep…).",
+  "theoryTags": [
+   "EN-GR-GERUND-INF-U08"
+  ]
+ },
+ {
+  "id": "u08-q08",
+  "type": "single_choice",
+  "skill": "grammar",
+  "difficulty": 2,
+  "prompt": "The journalist managed ___ the source of the false rumour within a few hours.",
+  "options": [
+   "to trace",
+   "tracing",
+   "trace",
+   "traced"
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "_manage_ đi với to V, không đi với V-ing.",
+   "2": "Sau _manage_ phải có _to_.",
+   "3": "Quá khứ phân từ không dùng sau _managed_ trong nghĩa này."
+  },
+  "explanation": "**manage + to V** (xoay xở được, thành công làm gì), giống _decide, hope, plan, afford, fail, refuse_.",
+  "theoryTags": [
+   "EN-GR-GERUND-INF-U08"
+  ]
+ },
+ {
+  "id": "u08-q09",
+  "type": "fill_blank",
+  "skill": "grammar",
+  "difficulty": 2,
+  "prompt": "The school suggested ___ (limit) screen time for children under ten.",
+  "accepted": [
+   "limiting"
+  ],
+  "explanation": "**suggest + V-ing**: _suggested limiting_. Không dùng _suggest to limit_ hoặc _suggest + sb + to V_ (nếu có người thì dùng _suggest (that) they limit_).",
+  "theoryTags": [
+   "EN-GR-GERUND-INF-U08"
+  ]
+ },
+ {
+  "id": "u08-q10",
+  "type": "single_choice",
+  "skill": "grammar",
+  "difficulty": 3,
+  "prompt": "Linh was scrolling through her feed when her mother called. She stopped ___ and answered the phone.",
+  "options": [
+   "scrolling",
+   "to scroll",
+   "scroll",
+   "to scrolling"
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "_stopped to scroll_ nghĩa là dừng lại **để** lướt, ngược với ý đoạn văn.",
+   "2": "Sau _stop_ không dùng nguyên mẫu không to.",
+   "3": "Không có dạng _stop to scrolling_."
+  },
+  "explanation": "**stop + V-ing** = ngừng hẳn việc đang làm (ngừng lướt rồi nghe máy). **stop + to V** = dừng lại để làm việc khác.",
+  "theoryTags": [
+   "EN-GR-GERUND-MEANING-U08"
+  ]
+ },
+ {
+  "id": "u08-q11",
+  "type": "single_choice",
+  "skill": "grammar",
+  "difficulty": 3,
+  "prompt": "On her way home, Mai stopped ___ a newspaper at the kiosk.",
+  "options": [
+   "to buy",
+   "buying",
+   "buy",
+   "for buying"
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "_stopped buying_ = thôi không mua nữa, không hợp ngữ cảnh “ghé quầy báo”.",
+   "2": "Sau _stop_ không dùng nguyên mẫu trần.",
+   "3": "_for buying_ không dùng để chỉ mục đích sau _stop_ trong cấu trúc này."
+  },
+  "explanation": "Mai dừng lại **để** mua báo → **stop + to V** (to V chỉ mục đích của việc dừng).",
+  "theoryTags": [
+   "EN-GR-GERUND-MEANING-U08"
+  ]
+ },
+ {
+  "id": "u08-q12",
+  "type": "single_choice",
+  "skill": "grammar",
+  "difficulty": 3,
+  "prompt": "I remember ___ that video last year, but I can't recall who posted it.",
+  "options": [
+   "seeing",
+   "to see",
+   "see",
+   "saw"
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "_remember to see_ = nhớ là phải xem (việc chưa làm).",
+   "2": "Sau _remember_ không dùng nguyên mẫu trần.",
+   "3": "_remember saw_ sai cấu trúc; sau _remember_ phải là V-ing hoặc to V."
+  },
+  "explanation": "**remember + V-ing** = nhớ lại việc **đã xảy ra** trong quá khứ (_I remember seeing…_). **remember + to V** = nhớ để làm việc cần làm.",
+  "theoryTags": [
+   "EN-GR-GERUND-MEANING-U08"
+  ]
+ },
+ {
+  "id": "u08-q13",
+  "type": "single_choice",
+  "skill": "grammar",
+  "difficulty": 3,
+  "prompt": "Please remember ___ the online survey about your media habits before Friday.",
+  "options": [
+   "to complete",
+   "completing",
+   "complete",
+   "completed"
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "_remember completing_ = nhớ là đã hoàn thành rồi; ở đây việc chưa làm.",
+   "2": "Thiếu _to_.",
+   "3": "Sau _remember_ không dùng quá khứ phân từ."
+  },
+  "explanation": "Việc hoàn thành khảo sát nằm ở **tương lai** (trước thứ Sáu) → **remember + to V** (nhớ phải làm).",
+  "theoryTags": [
+   "EN-GR-GERUND-MEANING-U08"
+  ]
+ },
+ {
+  "id": "u08-q14",
+  "type": "single_choice",
+  "skill": "grammar",
+  "difficulty": 3,
+  "prompt": "My phone keeps freezing. I tried ___ it off and on, but the problem didn't go away.",
+  "options": [
+   "turning",
+   "to turn",
+   "turn",
+   "turned"
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "_tried to turn_ = cố gắng bật/tắt (nhưng có thể không làm được). Ở đây việc tắt-bật **đã thực hiện** như một cách thử.",
+   "2": "Sau _try_ không dùng nguyên mẫu trần.",
+   "3": "_tried turned_ sai cấu trúc."
+  },
+  "explanation": "**try + V-ing** = thử làm gì như một cách xem kết quả; **try + to V** = cố gắng làm (có thể không được).",
+  "theoryTags": [
+   "EN-GR-GERUND-MEANING-U08"
+  ]
+ },
+ {
+  "id": "u08-q15",
+  "type": "multi_choice",
+  "skill": "grammar",
+  "difficulty": 4,
+  "prompt": "Which sentences are grammatically correct? Choose ALL correct answers.",
+  "options": [
+   "She suggested posting the photo later.",
+   "He avoided to answer the reporter's question.",
+   "They can't afford to buy a new camera.",
+   "I look forward to hear from you.",
+   "Posting private details online can be dangerous."
+  ],
+  "answers": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "Đúng: _suggested posting_ (suggest + V-ing); _can't afford to buy_ (afford + to V); _Posting…_ làm chủ ngữ. Sai: _avoided to answer_ (phải _avoided answering_); _look forward to hear_ (_to_ là giới từ → _look forward to hearing_).",
+  "theoryTags": [
+   "EN-GR-GERUND-INF-U08",
+   "EN-GR-ING-ROLES-U08"
+  ]
+ },
+ {
+  "id": "u08-q16",
+  "type": "single_choice",
+  "skill": "grammar",
+  "difficulty": 3,
+  "prompt": "Thanks to social media, people have no difficulty ___ in touch with distant relatives.",
+  "options": [
+   "keeping",
+   "to keep",
+   "keep",
+   "kept"
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "_have difficulty_ đi với V-ing (có thể có _in_), không đi với to V.",
+   "2": "Không dùng nguyên mẫu trần sau _difficulty_.",
+   "3": "Quá khứ phân từ không phù hợp."
+  },
+  "explanation": "**have difficulty (in) + V-ing**, cùng nhóm _spend time doing, waste time doing, be busy doing_.",
+  "theoryTags": [
+   "EN-GR-ING-ROLES-U08"
+  ]
+ },
+ {
+  "id": "u08-q17",
+  "type": "word_bank_fill",
+  "skill": "grammar",
+  "difficulty": 3,
+  "bank": [
+   "before",
+   "in order",
+   "so as",
+   "in case"
+  ],
+  "prompt": "Journalists must verify their information ___ publishing it.",
+  "answer": 0,
+  "explanation": "**before + V-ing** (giới từ + V-ing): _before publishing_. _in order_ và _so as_ cần có _to_ (in order to / so as to) nên không đi trực tiếp với V-ing; _in case_ + V-ing là không tự nhiên.",
+  "theoryTags": [
+   "EN-GR-ING-ROLES-U08"
+  ]
+ },
+ {
+  "id": "u08-q18",
+  "type": "word_bank_fill",
+  "skill": "grammar",
+  "difficulty": 3,
+  "bank": [
+   "to",
+   "for",
+   "of",
+   "at",
+   "by"
+  ],
+  "prompt": "He is very good ___ editing short videos.",
+  "answer": 3,
+  "explanation": "**be good at + V-ing**. Tính từ + giới từ cố định: _good at, interested in, afraid of, keen on_; sau giới từ luôn dùng V-ing.",
+  "theoryTags": [
+   "EN-GR-ING-ROLES-U08"
+  ]
+ },
+ {
+  "id": "u08-q19",
+  "type": "single_choice",
+  "skill": "grammar",
+  "difficulty": 3,
+  "prompt": "Parents should encourage their children ___ critically about what they see online.",
+  "options": [
+   "to think",
+   "thinking",
+   "think",
+   "thought"
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "_encourage sb thinking_ không dùng; có tân ngữ thì dùng to V.",
+   "2": "Chỉ _make / let_ + tân ngữ mới dùng nguyên mẫu trần.",
+   "3": "Không dùng quá khứ."
+  },
+  "explanation": "**encourage + O + to V** (cũng như _allow, advise, persuade, enable, force, warn_).",
+  "theoryTags": [
+   "EN-GR-GERUND-INF-U08"
+  ]
+ },
+ {
+  "id": "u08-q20",
+  "type": "single_choice",
+  "skill": "grammar",
+  "difficulty": 4,
+  "prompt": "The new law will make social media companies ___ harmful content within 24 hours.",
+  "options": [
+   "remove",
+   "to remove",
+   "removing",
+   "removed"
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "_make_ + tân ngữ + V **không to** (chỉ dùng _to_ khi ở bị động: be made to remove).",
+   "2": "Sau _make sb_ không dùng V-ing trong nghĩa bắt buộc.",
+   "3": "Không dùng quá khứ phân từ."
+  },
+  "explanation": "**make + O + V (nguyên mẫu không to)** = bắt/buộc ai làm gì. Bị động: _Companies will be made **to** remove…_.",
+  "theoryTags": [
+   "EN-GR-GERUND-INF-U08"
+  ]
+ },
+ {
+  "id": "u08-q21",
+  "type": "single_choice",
+  "skill": "grammar",
+  "difficulty": 4,
+  "prompt": "The platform's settings are not strong enough ___ users' privacy.",
+  "options": [
+   "to protect",
+   "protecting",
+   "for protect",
+   "to protecting"
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "_enough_ + V-ing không dùng để chỉ kết quả/mục đích.",
+   "2": "Sau _for_ cần danh từ hoặc V-ing, không phải nguyên mẫu.",
+   "3": "_to_ ở đây là to V, không phải giới từ."
+  },
+  "explanation": "**adj + enough + to V** (đủ … để làm gì): _strong enough to protect_. Tương tự _too + adj + to V_.",
+  "theoryTags": [
+   "EN-GR-ING-ROLES-U08"
+  ]
+ },
+ {
+  "id": "u08-q22",
+  "type": "reorder",
+  "skill": "grammar",
+  "difficulty": 3,
+  "tokens": [
+   "Spending",
+   "hours",
+   "on",
+   "social",
+   "media",
+   "can",
+   "harm",
+   "your",
+   "sleep."
+  ],
+  "accepted": [
+   [
+    "Spending",
+    "hours",
+    "on",
+    "social",
+    "media",
+    "can",
+    "harm",
+    "your",
+    "sleep."
+   ]
+  ],
+  "explanation": "V-ing làm **chủ ngữ**: **Spending hours on social media** (cụm danh động từ) + can harm + your sleep. Chủ ngữ số ít → động từ chia theo can + V.",
+  "theoryTags": [
+   "EN-GR-ING-ROLES-U08"
+  ]
+ },
+ {
+  "id": "u08-q23",
+  "type": "passage_sentence_fill",
+  "skill": "grammar",
+  "difficulty": 4,
+  "examPart": "vstep.reading",
+  "passage": "Many people use social media [1] informed about current events. However, it is risky [2] every post they see. Experts recommend [3] the source of a story before [4] it with friends.",
+  "options": [
+   "to stay",
+   "staying",
+   "to believe",
+   "believe",
+   "to check",
+   "checking",
+   "sharing",
+   "to share"
+  ],
+  "answers": [
+   0,
+   2,
+   5,
+   6
+  ],
+  "explanation": "[1] _to stay_ chỉ mục đích (dùng mạng xã hội **để** luôn nắm tin tức). [2] _It is risky **to believe**_ (it + adj + to V). [3] _recommend **checking**_ (recommend + V-ing khi không có tân ngữ). [4] _before **sharing**_ (giới từ + V-ing). Các phương án còn lại sai cấu trúc: _recommend to check_, _before to share_, _use … staying_.",
+  "theoryTags": [
+   "EN-GR-GERUND-INF-U08",
+   "EN-GR-ING-ROLES-U08"
+  ]
+ },
+ {
+  "id": "u08-q24",
+  "type": "reading_passage",
+  "skill": "reading",
+  "difficulty": 4,
+  "examPart": "vstep.reading",
+  "title": "Where do young people get their news?",
+  "passage": "A survey of 1,200 students at Hartley College found that 78 per cent now get most of their news from social media rather than from newspapers or television. Many said they like scrolling through headlines between classes because it is quick and free.\n\nHowever, the researchers noticed a worrying pattern. Fewer than a third of the students could name the original source of the last story they had shared. Several admitted sharing articles after reading only the headline. “It feels pointless opening the whole article when the main point is already there,” one student explained.\n\nThe college responded by introducing a short course on media literacy. Students practise checking who published a story, looking for evidence and comparing different reports of the same event. After one term, the proportion of students able to identify the original source had risen from 31 to 64 per cent. Interestingly, the students did not give up using social media; they simply became more careful about what to trust.\n\nCourse leader Dr Alan Pryce believes the lesson goes beyond the classroom. “We cannot expect people to stop getting news online,” he says. “What we can do is teach them to ask a few simple questions before they press the share button.”",
+  "questions": [
+   {
+    "id": "u08-q24-1",
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "A college course helped students become more critical users of news on social media.",
+     "Students at Hartley College have stopped using social media.",
+     "Newspapers and television are still the main source of news for young people.",
+     "Headlines on social media are always false."
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "Bài nói rõ học sinh **không** bỏ mạng xã hội (_did not give up using social media_).",
+     "2": "Ngược với khảo sát: 78% dùng mạng xã hội là nguồn tin chính.",
+     "3": "Quá tuyệt đối; bài không nói tiêu đề luôn sai."
+    },
+    "explanation": "Bài mô tả vấn đề (chia sẻ tin không kiểm tra) rồi khóa học giúp sinh viên cẩn trọng hơn → ý chính là đáp án A.",
+    "theoryTags": [
+     "EN-SK-READ-INFER-U08"
+    ]
+   },
+   {
+    "id": "u08-q24-2",
+    "prompt": "At the start of the research, what could fewer than a third of the students do?",
+    "options": [
+     "Name the original source of the last story they shared.",
+     "Open the full article after reading a headline.",
+     "Use social media between classes.",
+     "Compare different reports of the same event."
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "Bài nói nhiều sinh viên chỉ đọc tiêu đề, không mở bài.",
+     "2": "Việc lướt tin giữa các tiết là điều **nhiều** sinh viên làm.",
+     "3": "Đây là điều họ học trong khóa, không phải số liệu ban đầu."
+    },
+    "explanation": "Đoạn 2: _Fewer than a third … could name the original source of the last story they had shared._",
+    "theoryTags": [
+     "EN-SK-READ-INFER-U08"
+    ]
+   },
+   {
+    "id": "u08-q24-3",
+    "prompt": "What does Dr Pryce's comment suggest?",
+    "options": [
+     "Teaching careful habits is more realistic than trying to stop people using online news.",
+     "Online news should be banned from colleges.",
+     "Students will soon stop sharing stories altogether.",
+     "Teachers should avoid social media."
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "Ông nói _We cannot expect people to stop_ → không đề xuất cấm.",
+     "2": "Bài không dự đoán điều đó; _stop sharing altogether_ quá tuyệt đối.",
+     "3": "Không có thông tin này trong bài."
+    },
+    "explanation": "Câu suy luận: ông cho rằng không thể bắt mọi người ngừng đọc tin online, nên điều thực tế là dạy họ hỏi vài câu trước khi chia sẻ.",
+    "theoryTags": [
+     "EN-SK-READ-INFER-U08"
+    ]
+   },
+   {
+    "id": "u08-q24-4",
+    "prompt": "The phrase “a worrying pattern” in paragraph 2 is closest in meaning to",
+    "options": [
+     "a concerning trend",
+     "a fashionable design",
+     "a sudden change",
+     "an exciting discovery"
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "_pattern_ ở đây là xu hướng lặp lại, không phải họa tiết/thiết kế.",
+     "2": "Bài không nói điều gì thay đổi đột ngột.",
+     "3": "_worrying_ mang nghĩa lo ngại, trái với _exciting_."
+    },
+    "explanation": "_worrying_ = đáng lo, _pattern_ = hành vi lặp lại → **a concerning trend**. Dựa vào ngữ cảnh: sau đó là chuyện sinh viên chia sẻ tin mà không kiểm tra.",
+    "theoryTags": [
+     "EN-SK-READ-INFER-U08"
+    ]
+   },
+   {
+    "id": "u08-q24-5",
+    "prompt": "After one term of the course, the proportion of students able to identify the original source",
+    "options": [
+     "roughly doubled",
+     "fell by half",
+     "stayed the same",
+     "rose to 31 per cent"
+    ],
+    "answer": 0,
+    "optionNotes": {
+     "1": "Số liệu tăng, không giảm.",
+     "2": "Có thay đổi rõ rệt (31 → 64%).",
+     "3": "31% là số **trước** khóa học."
+    },
+    "explanation": "Từ 31% lên 64% → gần gấp đôi (**roughly doubled**).",
+    "theoryTags": [
+     "EN-SK-READ-INFER-U08"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "u08-q25",
+  "type": "single_choice",
+  "skill": "writing",
+  "difficulty": 3,
+  "prompt": "Question: “Some people think social media does more harm than good. To what extent do you agree or disagree?” Which is the best thesis statement?",
+  "options": [
+   "This essay will explain why I largely agree, because social media damages young people's well-being and spreads misinformation.",
+   "Social media is a very popular thing in the world today, and many people use it.",
+   "There are two sides to this issue and I will discuss them.",
+   "I will tell you about my favourite social network."
+  ],
+  "answer": 0,
+  "optionNotes": {
+   "1": "Chỉ nêu thực tế, **không có quan điểm** và không trả lời đề.",
+   "2": "Đây là mở bài của dạng _discuss both views_; đề “to what extent” cần nêu rõ mức độ đồng ý.",
+   "3": "Lạc đề, văn phong không trang trọng."
+  },
+  "explanation": "Bài luận đồng ý/không đồng ý phải nêu **quan điểm rõ ràng ngay ở mở bài** kèm lý do chính. Đáp án A paraphrase đề, nêu mức độ (_largely agree_) và 2 lý do.",
+  "theoryTags": [
+   "EN-WR-T2-AGREE-U08"
+  ]
+ },
+ {
+  "id": "u08-q26",
+  "type": "true_false",
+  "skill": "writing",
+  "difficulty": 2,
+  "examPart": "vstep.writing.T2",
+  "statement": "In an agree/disagree essay, it is acceptable to keep your opinion secret until the conclusion.",
+  "answer": false,
+  "explanation": "Sai: giám khảo chấm **Task Achievement** dựa trên việc bạn nêu **quan điểm nhất quán xuyên suốt**. Cần nêu ở mở bài, phát triển ở thân bài và nhắc lại ở kết bài.",
+  "theoryTags": [
+   "EN-WR-T2-AGREE-U08"
+  ]
+ }
+]

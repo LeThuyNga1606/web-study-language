@@ -1,0 +1,551 @@
+{
+  "id": "u16-review",
+  "objectives": [
+    "Hệ thống hóa toàn bộ ngữ pháp u01–u15: thì, bị động & tường thuật, điều kiện & câu ước, mệnh đề quan hệ & danh ngữ, V-ing/to V, cụm động từ, từ nối & mạo từ.",
+    "Nhận ra và tự sửa các lỗi ngữ pháp hay gặp của người Việt trong bài Viết và bài Nói.",
+    "Dùng chính xác 30 từ/cụm giao thoa nhiều chủ đề (tackle, impact, outweigh, come up with, in the long run…) trong cả Viết và Nói.",
+    "Đọc hiểu ý chính, chi tiết, suy luận, từ tham chiếu và thái độ của tác giả trong một bài đọc VSTEP.",
+    "Hoàn thành một đề Viết trọn vẹn gồm thư Task 1 (≥ 120 từ) và bài luận Task 2 (≥ 250 từ) trong thời gian thi, rồi trả lời một phần Nói tổng hợp."
+  ],
+  "warmUp": "Hãy nhìn lại 15 bài đã học: ngữ pháp nào bạn vẫn hay sai nhất (thì hoàn thành, câu điều kiện, mạo từ…)? Thử nói bằng tiếng Anh 3 câu về bản thân, mỗi câu dùng một cấu trúc khác nhau: một câu hiện tại hoàn thành, một câu điều kiện loại 2 (If I were…, I would…) và một câu có mệnh đề quan hệ (…, which…).",
+  "vocab": [
+    {
+      "id": "u16-v01",
+      "word": "tackle",
+      "pos": "v",
+      "ipa": "/ˈtækl/",
+      "meaning": "giải quyết, xử lý (vấn đề khó)",
+      "example": "The government has promised to tackle youth unemployment.",
+      "exampleTranslation": "Chính phủ đã hứa sẽ giải quyết tình trạng thất nghiệp của thanh niên.",
+      "collocations": [
+        "tackle a problem / an issue",
+        "tackle climate change"
+      ]
+    },
+    {
+      "id": "u16-v02",
+      "word": "impact",
+      "pos": "n, v",
+      "ipa": "/ˈɪmpækt/",
+      "meaning": "tác động, ảnh hưởng",
+      "example": "Social media has had a huge impact on the way we communicate.",
+      "exampleTranslation": "Mạng xã hội đã có tác động lớn tới cách chúng ta giao tiếp.",
+      "collocations": [
+        "have an impact on",
+        "a positive / negative impact",
+        "environmental impact"
+      ]
+    },
+    {
+      "id": "u16-v03",
+      "word": "crucial",
+      "pos": "adj",
+      "ipa": "/ˈkruːʃl/",
+      "meaning": "cực kỳ quan trọng, mang tính quyết định",
+      "example": "Practice is crucial if you want to improve your speaking.",
+      "exampleTranslation": "Luyện tập là điều cốt yếu nếu bạn muốn nói tốt hơn.",
+      "collocations": [
+        "play a crucial role in",
+        "crucial to / for sth",
+        "a crucial factor"
+      ]
+    },
+    {
+      "id": "u16-v04",
+      "word": "widespread",
+      "pos": "adj",
+      "ipa": "/ˈwaɪdspred/",
+      "meaning": "phổ biến, lan rộng",
+      "example": "The use of smartphones is now widespread among older people too.",
+      "exampleTranslation": "Việc dùng điện thoại thông minh giờ cũng đã phổ biến ở người lớn tuổi.",
+      "collocations": [
+        "widespread belief / use",
+        "widespread concern",
+        "become widespread"
+      ]
+    },
+    {
+      "id": "u16-v05",
+      "word": "enhance",
+      "pos": "v",
+      "ipa": "/ɪnˈhɑːns/",
+      "meaning": "nâng cao, cải thiện (chất lượng)",
+      "example": "Good public transport can enhance the quality of life in big cities.",
+      "exampleTranslation": "Giao thông công cộng tốt có thể nâng cao chất lượng sống ở các thành phố lớn.",
+      "collocations": [
+        "enhance quality / performance",
+        "enhance your career prospects"
+      ]
+    },
+    {
+      "id": "u16-v06",
+      "word": "access",
+      "pos": "n, v",
+      "ipa": "/ˈækses/",
+      "meaning": "sự tiếp cận, quyền sử dụng",
+      "example": "Many rural students still have no access to the internet.",
+      "exampleTranslation": "Nhiều học sinh nông thôn vẫn không có điều kiện tiếp cận internet.",
+      "collocations": [
+        "have access to sth",
+        "gain / provide access to",
+        "easy access"
+      ]
+    },
+    {
+      "id": "u16-v07",
+      "word": "reliable",
+      "pos": "adj",
+      "ipa": "/rɪˈlaɪəbl/",
+      "meaning": "đáng tin cậy",
+      "example": "It is important to get news from reliable sources.",
+      "exampleTranslation": "Điều quan trọng là lấy tin từ các nguồn đáng tin cậy.",
+      "collocations": [
+        "a reliable source / service",
+        "reliable information",
+        "reliability (n)"
+      ]
+    },
+    {
+      "id": "u16-v08",
+      "word": "maintain",
+      "pos": "v",
+      "ipa": "/meɪnˈteɪn/",
+      "meaning": "duy trì; bảo dưỡng",
+      "example": "It is hard to maintain a healthy lifestyle when you work long hours.",
+      "exampleTranslation": "Rất khó duy trì lối sống lành mạnh khi bạn làm việc nhiều giờ.",
+      "collocations": [
+        "maintain a balance / a standard",
+        "maintain good relationships",
+        "well maintained"
+      ]
+    },
+    {
+      "id": "u16-v09",
+      "word": "contribute (to)",
+      "pos": "v",
+      "ipa": "/kənˈtrɪbjuːt/",
+      "meaning": "góp phần (gây ra); đóng góp",
+      "example": "Poor diet contributes to many serious illnesses.",
+      "exampleTranslation": "Chế độ ăn kém góp phần gây ra nhiều bệnh nghiêm trọng.",
+      "collocations": [
+        "contribute to sth",
+        "contribute to society",
+        "make a contribution (n)"
+      ]
+    },
+    {
+      "id": "u16-v10",
+      "word": "trend",
+      "pos": "n",
+      "ipa": "/trend/",
+      "meaning": "xu hướng",
+      "example": "There is a growing trend towards working from home.",
+      "exampleTranslation": "Đang có xu hướng làm việc tại nhà ngày càng tăng.",
+      "collocations": [
+        "a growing / current trend",
+        "follow / reverse a trend",
+        "a trend towards sth"
+      ]
+    },
+    {
+      "id": "u16-v11",
+      "word": "approach",
+      "pos": "n, v",
+      "ipa": "/əˈprəʊtʃ/",
+      "meaning": "cách tiếp cận; tiếp cận",
+      "example": "Schools need a new approach to teaching languages.",
+      "exampleTranslation": "Các trường cần cách tiếp cận mới trong việc dạy ngoại ngữ.",
+      "collocations": [
+        "an approach to sth",
+        "adopt / take a different approach"
+      ]
+    },
+    {
+      "id": "u16-v12",
+      "word": "afford",
+      "pos": "v",
+      "ipa": "/əˈfɔːd/",
+      "meaning": "có đủ khả năng (chi trả / làm)",
+      "example": "Many young people cannot afford to buy a flat in the city.",
+      "exampleTranslation": "Nhiều bạn trẻ không đủ khả năng mua căn hộ trong thành phố.",
+      "collocations": [
+        "can/cannot afford to V",
+        "afford sth",
+        "affordable (adj)"
+      ]
+    },
+    {
+      "id": "u16-v13",
+      "word": "generation",
+      "pos": "n",
+      "ipa": "/ˌdʒenəˈreɪʃn/",
+      "meaning": "thế hệ",
+      "example": "The older generation often finds new technology difficult.",
+      "exampleTranslation": "Thế hệ lớn tuổi thường thấy công nghệ mới khó dùng.",
+      "collocations": [
+        "the younger / older generation",
+        "future generations",
+        "a generation gap"
+      ]
+    },
+    {
+      "id": "u16-v14",
+      "word": "influence",
+      "pos": "n, v",
+      "ipa": "/ˈɪnfluəns/",
+      "meaning": "ảnh hưởng; tác động tới",
+      "example": "Friends have a strong influence on teenagers.",
+      "exampleTranslation": "Bạn bè có ảnh hưởng mạnh tới thanh thiếu niên.",
+      "collocations": [
+        "have an influence on sb/sth",
+        "a positive / bad influence",
+        "be influenced by"
+      ]
+    },
+    {
+      "id": "u16-v15",
+      "word": "awareness",
+      "pos": "n",
+      "ipa": "/əˈweənəs/",
+      "meaning": "nhận thức, sự hiểu biết",
+      "example": "Campaigns have raised awareness of the dangers of smoking.",
+      "exampleTranslation": "Các chiến dịch đã nâng cao nhận thức về tác hại của thuốc lá.",
+      "collocations": [
+        "raise awareness of",
+        "public awareness",
+        "be aware of (adj)"
+      ]
+    },
+    {
+      "id": "u16-v16",
+      "word": "resource",
+      "pos": "n",
+      "ipa": "/rɪˈzɔːs/",
+      "meaning": "tài nguyên; nguồn lực",
+      "example": "Schools in poor areas lack basic resources.",
+      "exampleTranslation": "Các trường ở vùng nghèo thiếu nguồn lực cơ bản.",
+      "collocations": [
+        "natural / human resources",
+        "limited resources",
+        "allocate resources"
+      ]
+    },
+    {
+      "id": "u16-v17",
+      "word": "policy",
+      "pos": "n",
+      "ipa": "/ˈpɒləsi/",
+      "meaning": "chính sách",
+      "example": "The new policy aims to reduce traffic in the city centre.",
+      "exampleTranslation": "Chính sách mới nhằm giảm giao thông ở trung tâm thành phố.",
+      "collocations": [
+        "a government / education policy",
+        "introduce / adopt a policy",
+        "policy maker"
+      ]
+    },
+    {
+      "id": "u16-v18",
+      "word": "challenge",
+      "pos": "n, v",
+      "ipa": "/ˈtʃælɪndʒ/",
+      "meaning": "thách thức",
+      "example": "Finding affordable housing is a major challenge for young workers.",
+      "exampleTranslation": "Tìm nhà ở giá hợp lý là thách thức lớn với lao động trẻ.",
+      "collocations": [
+        "face / pose a challenge",
+        "a major / great challenge",
+        "challenging (adj)"
+      ]
+    },
+    {
+      "id": "u16-v19",
+      "word": "shortage",
+      "pos": "n",
+      "ipa": "/ˈʃɔːtɪdʒ/",
+      "meaning": "sự thiếu hụt",
+      "example": "There is a shortage of qualified nurses in rural hospitals.",
+      "exampleTranslation": "Có sự thiếu hụt y tá có trình độ ở các bệnh viện nông thôn.",
+      "collocations": [
+        "a shortage of sth",
+        "a water / labour shortage",
+        "suffer from a shortage"
+      ]
+    },
+    {
+      "id": "u16-v20",
+      "word": "adopt",
+      "pos": "v",
+      "ipa": "/əˈdɒpt/",
+      "meaning": "áp dụng, chấp nhận (cách làm); nhận nuôi",
+      "example": "Many companies have adopted flexible working hours.",
+      "exampleTranslation": "Nhiều công ty đã áp dụng giờ làm việc linh hoạt.",
+      "collocations": [
+        "adopt a policy / an approach / a strategy",
+        "adopt a child"
+      ]
+    },
+    {
+      "id": "u16-v21",
+      "word": "drawback",
+      "pos": "n",
+      "ipa": "/ˈdrɔːbæk/",
+      "meaning": "mặt hạn chế, bất lợi",
+      "example": "The main drawback of online shopping is that you cannot try things on.",
+      "exampleTranslation": "Hạn chế chính của mua sắm trực tuyến là bạn không thể thử đồ.",
+      "collocations": [
+        "a major drawback",
+        "the drawbacks of sth",
+        "advantages and drawbacks"
+      ]
+    },
+    {
+      "id": "u16-v22",
+      "word": "outweigh",
+      "pos": "v",
+      "ipa": "/ˌaʊtˈweɪ/",
+      "meaning": "lớn hơn, quan trọng hơn",
+      "example": "The advantages of remote work outweigh the disadvantages.",
+      "exampleTranslation": "Ưu điểm của làm việc từ xa nhiều hơn nhược điểm.",
+      "collocations": [
+        "outweigh the benefits/risks/costs",
+        "far outweigh"
+      ]
+    },
+    {
+      "id": "u16-v23",
+      "word": "prospects",
+      "pos": "n",
+      "ipa": "/ˈprɒspekts/",
+      "meaning": "triển vọng (nghề nghiệp, tương lai)",
+      "example": "A degree in engineering improves your career prospects.",
+      "exampleTranslation": "Bằng kỹ sư làm tăng triển vọng nghề nghiệp của bạn.",
+      "collocations": [
+        "career / job prospects",
+        "good / poor prospects",
+        "prospects of doing sth"
+      ]
+    },
+    {
+      "id": "u16-v24",
+      "word": "tend to",
+      "pos": "phr",
+      "ipa": "/tend tuː/",
+      "meaning": "có xu hướng, thường",
+      "example": "Teenagers tend to spend a lot of time on their phones.",
+      "exampleTranslation": "Thanh thiếu niên có xu hướng dành nhiều thời gian cho điện thoại.",
+      "collocations": [
+        "tend to + V",
+        "a tendency to + V",
+        "tend to be"
+      ]
+    },
+    {
+      "id": "u16-v25",
+      "word": "rely on",
+      "pos": "phr v",
+      "ipa": "/rɪˈlaɪ ɒn/",
+      "meaning": "dựa vào, phụ thuộc vào",
+      "example": "Many people rely on public transport to get to work.",
+      "exampleTranslation": "Nhiều người dựa vào phương tiện công cộng để đi làm.",
+      "collocations": [
+        "rely on sb/sth (for sth)",
+        "rely heavily on",
+        "reliance on (n)"
+      ]
+    },
+    {
+      "id": "u16-v26",
+      "word": "look into",
+      "pos": "phr v",
+      "ipa": "/lʊk ˈɪntuː/",
+      "meaning": "điều tra, xem xét kỹ",
+      "example": "The council will look into the complaints about noise.",
+      "exampleTranslation": "Hội đồng sẽ xem xét các khiếu nại về tiếng ồn.",
+      "collocations": [
+        "look into a matter / a complaint",
+        "look into the possibility of"
+      ]
+    },
+    {
+      "id": "u16-v27",
+      "word": "come up with",
+      "pos": "phr v",
+      "ipa": "/kʌm ˈʌp wɪð/",
+      "meaning": "nghĩ ra, đề xuất (ý tưởng, giải pháp)",
+      "example": "We need to come up with a plan before the deadline.",
+      "exampleTranslation": "Chúng ta cần nghĩ ra một kế hoạch trước hạn chót.",
+      "collocations": [
+        "come up with an idea / a solution",
+        "come up with a plan"
+      ]
+    },
+    {
+      "id": "u16-v28",
+      "word": "deal with",
+      "pos": "phr v",
+      "ipa": "/diːl wɪð/",
+      "meaning": "giải quyết, xử lý; đối phó",
+      "example": "Teachers must learn how to deal with difficult students.",
+      "exampleTranslation": "Giáo viên phải học cách xử lý những học sinh khó bảo.",
+      "collocations": [
+        "deal with a problem / a situation",
+        "deal with customers"
+      ]
+    },
+    {
+      "id": "u16-v29",
+      "word": "in the long run",
+      "pos": "phr",
+      "ipa": "/ɪn ðə lɒŋ rʌn/",
+      "meaning": "về lâu dài",
+      "example": "Investing in education pays off in the long run.",
+      "exampleTranslation": "Đầu tư vào giáo dục sẽ sinh lời về lâu dài.",
+      "collocations": [
+        "in the short / long term",
+        "in the long run, …"
+      ]
+    },
+    {
+      "id": "u16-v30",
+      "word": "make a difference",
+      "pos": "phr",
+      "ipa": "/meɪk ə ˈdɪfrəns/",
+      "meaning": "tạo ra sự khác biệt, có ích",
+      "example": "Small changes in daily habits can make a big difference.",
+      "exampleTranslation": "Những thay đổi nhỏ trong thói quen hằng ngày có thể tạo khác biệt lớn.",
+      "collocations": [
+        "make a difference to sb/sth",
+        "make a real difference"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u16-apply-1",
+      "title": "Đề Viết hoàn chỉnh: thư Task 1 + bài luận Task 2",
+      "mode": "writing",
+      "situation": "Bạn đang làm một đề Viết VSTEP trọn vẹn: 60 phút cho cả hai phần. Hãy dành khoảng 20 phút cho thư Task 1 (≥ 120 từ) và 40 phút cho bài luận Task 2 (≥ 250 từ). Viết lần lượt theo thứ tự Task 1 rồi Task 2, chừa 3–5 phút cuối để rà lỗi.",
+      "prompt": "TASK 1\nYou enrolled in a Wednesday evening English course at a language centre last month. Yesterday you received an email saying that the class had been moved from 6 pm to 4 pm, which is too early for you because you are still at work. Write a letter to the centre manager. In your letter:\n- explain why you are writing\n- describe the problem and how it affects you\n- say what you would like the centre to do\n\nWrite at least 120 words. You do NOT need to write any addresses. Begin your letter with “Dear Ms Collins,”.\n\nTASK 2\nSome people believe that studying abroad is better than studying in one's own country. Others think that students can get an equally good education at home.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "register": "formal",
+      "minWords": 370,
+      "mustUse": [
+        "Task 1: câu lịch sự “I would be grateful if you could …” và một cấu trúc bị động (it had been moved…)",
+        "Task 2: ít nhất 1 câu điều kiện (loại 1, 2 hoặc 3) hoặc provided that / unless",
+        "Task 2: ít nhất 1 mệnh đề quan hệ không xác định (…, which / who …) và 1 từ nối nhượng bộ (although, however, admittedly)",
+        "Cả bài: ít nhất 5 từ/cụm trong bảng từ vựng ôn (tackle, impact, outweigh, prospects, in the long run, come up with…)"
+      ],
+      "checklist": [
+        "Task 1 — Mở thư nêu rõ mục đích viết (I am writing to complain about…) và đủ 3 ý theo đề: lý do viết, vấn đề & ảnh hưởng, yêu cầu mong muốn",
+        "Task 1 — Giọng văn trang trọng: không viết tắt, không dùng từ lóng; kết thư đúng (Yours sincerely, + tên) vì đã mở bằng Dear Ms Collins",
+        "Task 1 — Đủ tối thiểu 120 từ, chia 3–4 đoạn ngắn rõ ràng",
+        "Task 2 — Bài 4 đoạn: mở bài (paraphrase đề + luận đề), thân bài 1 (quan điểm thứ nhất), thân bài 2 (quan điểm thứ hai), kết bài có nêu ý kiến cá nhân",
+        "Task 2 — Mỗi đoạn có câu chủ đề; mỗi ý có giải thích hoặc ví dụ; không thêm ý mới ở kết bài",
+        "Task 2 — Có ít nhất 1 câu điều kiện đúng, 1 mệnh đề quan hệ không xác định (có dấu phẩy), 1 cấu trúc nhấn mạnh hoặc bị động; không dùng will trong mệnh đề if/unless",
+        "Task 2 — Từ nối đa dạng và dùng đúng loại từ theo sau (Although + mệnh đề, Despite + danh từ); không dùng although … but",
+        "Cả bài — Rà lỗi: danh từ không đếm được (information, advice), chủ vị (the number of … has), mạo từ, giới từ (discuss sth, depend on) và dấu câu",
+        "Cả bài — Quản lý thời gian: ~20 phút Task 1, ~40 phút Task 2 (Task 2 chiếm nhiều điểm hơn nên không bỏ dở)"
+      ],
+      "modelAnswer": "TASK 1\n\nDear Ms Collins,\n\nI am writing to complain about the change made to the Wednesday evening English course that I enrolled in at your centre last month.\n\nWhen I registered, I was told that the class would take place from 6 pm to 8 pm. However, I received an email yesterday saying that it had been moved to 4 pm, which is impossible for me because I am still at work at that time. Moreover, nobody asked whether the new schedule would suit the students, and the person who answered the phone seemed unaware of the change.\n\nI would therefore be grateful if you could either return the class to its original time or offer me a place in another evening group. Should neither option be possible, I would like to request a full refund of the fee I have already paid.\n\nI look forward to receiving your reply as soon as possible. If the problem is not solved, I will have to consider taking the matter further.\n\nYours sincerely,\nNguyen Minh Anh\n\nTASK 2\n\nStudying abroad has become increasingly popular among young people in recent years. While some argue that it offers unmatched opportunities, others believe that students can receive an equally good education in their own country. This essay will discuss both views before explaining why I support the first.\n\nThose who prefer studying at home point out that overseas education is extremely expensive. Tuition fees, accommodation and living costs can reach several hundred million dong a year, which most families cannot afford. In addition, students who leave their home country may feel lonely and struggle to adapt to a different culture. Local universities, many of which now cooperate with foreign partners, are also improving rapidly, so a high-quality degree can be obtained without leaving home.\n\nOn the other hand, studying abroad offers advantages that are hard to find elsewhere. Firstly, students are surrounded by the language every day, which helps them become fluent far more quickly than they would in a classroom. Secondly, living independently teaches them to manage money, solve problems and communicate with people from different backgrounds. These skills are highly valued by employers. Furthermore, graduates who have studied overseas tend to have better career prospects, because they are seen as more flexible and open-minded.\n\nIn my opinion, the benefits outweigh the drawbacks, provided that students prepare carefully and choose a programme they can afford. Scholarships, for example, make it possible for talented students from modest families to study abroad. If I had the chance, I would certainly take it.\n\nIn conclusion, although studying at home is cheaper and more comfortable, the experience of living and learning abroad is likely to be far more rewarding in the long run.",
+      "modelNotes": "Bài mẫu gồm thư ~170 từ và luận ~290 từ. **Task 1**: mở thư nêu mục đích (_I am writing to complain about…_), đủ 3 ý của đề (lý do – vấn đề & ảnh hưởng – yêu cầu), giọng trang trọng, có bị động (_it had been moved_), mệnh đề quan hệ (_which is impossible…, who answered…_), câu lịch sự _I would be grateful if you could…_, đảo ngữ điều kiện _Should neither option be possible_, kết thư _Yours sincerely_ (vì biết tên người nhận). **Task 2**: dàn bài discussion + opinion — mở bài (paraphrase + luận đề), thân bài 1 (quan điểm “học trong nước”), thân bài 2 (quan điểm “du học” + ý kiến), kết bài. Ngữ pháp ôn tập: mệnh đề không xác định (_which most families cannot afford_, _many of which_), so sánh (_far more quickly than they would_), điều kiện (_provided that_, _If I had the chance, I would…_), nhượng bộ (_although_), _tend to_, _outweigh_, _career prospects_, _in the long run_. Chú ý mỗi ý đều có lý do hoặc ví dụ đi kèm.",
+      "theoryTags": [
+        "EN-WR-T1-FORMAL-REQUEST",
+        "EN-WR-T2-ADV-DISADV",
+        "EN-GR-REVIEW-REL-NOUN-U16",
+        "EN-GR-REVIEW-COND-WISH-U16",
+        "EN-GR-REVIEW-ERRORS-U16"
+      ]
+    },
+    {
+      "id": "u16-apply-2",
+      "title": "Nói tổng hợp (VSTEP Speaking Part 1–3)",
+      "mode": "speaking",
+      "situation": "Bạn làm một lượt Nói tổng hợp: giám khảo hỏi lần lượt về bản thân, một chủ đề đời sống và một vấn đề xã hội. Mỗi câu trả lời khoảng 30–45 giây, có lý do hoặc ví dụ.",
+      "prompt": "Let's talk about learning and work.\n1. What have you been learning recently, and why?\n2. Describe a time when a plan of yours did not work out. What happened, and what did you do about it?\n3. Some people say that technology is making young people less able to concentrate. Do you agree?\n4. If you could change one thing about the education system in your country, what would you change, and why?",
+      "mustUse": [
+        "Câu 1: hiện tại hoàn thành tiếp diễn (I have been learning…)",
+        "Câu 2: quá khứ đơn + quá khứ tiếp diễn hoặc quá khứ hoàn thành để kể chuyện",
+        "Câu 3: một mệnh đề quan hệ hoặc cấu trúc nhượng bộ (although / admittedly …)",
+        "Câu 4: câu điều kiện loại 2 (If I could …, I would …)"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp ngay câu đầu tiên rồi mới giải thích, không lan man",
+        "Câu 2 kể có trình tự: bối cảnh → điều gì xảy ra → bạn làm gì → kết quả; dùng đúng thì quá khứ",
+        "Câu 3 nêu quan điểm rõ ràng, có một lý do và một ví dụ cá nhân; dùng ít nhất một mẫu câu ghi điểm (I firmly believe…, Admittedly…, On the other hand…)",
+        "Câu 4 dùng đúng If + quá khứ đơn, would + V (không dùng would trong mệnh đề if)",
+        "Dùng ít nhất 4 từ/cụm của bài (tackle, impact, crucial, come up with, in the long run, make a difference…)",
+        "Nói trôi chảy, nếu lỡ sai thì tự sửa ngay; không im lặng quá 3 giây"
+      ],
+      "modelAnswer": "1. I've been learning how to cook for the past few months, mainly because I'm tired of eating out every day. At first it was difficult, but I've been following online videos and now I can prepare several simple dishes.\n2. Last year I planned to take a short course in Da Nang, but just before I left, I found out that the course had been cancelled. I was disappointed, so I looked into other options and came up with another plan: I studied the same subject online. In the end, it was cheaper and I learnt just as much.\n3. Admittedly, phones can be a serious distraction, and many students tend to check their messages every few minutes. However, I wouldn't say that technology is the only cause. If teachers made lessons more interesting, young people would pay more attention. In the long run, I think the key is teaching students how to use technology wisely.\n4. If I could change one thing, I'd reduce the amount of memorising and give students more chances to work on real projects. If lessons were more practical, students would feel more motivated, and they'd also develop skills that are crucial for work.",
+      "modelNotes": "Câu 1 dùng **hiện tại hoàn thành tiếp diễn** (_I've been learning…_, _I've been following…_). Câu 2 kể chuyện bằng **quá khứ đơn + quá khứ hoàn thành** (_I found out that the course had been cancelled_) và cụm động từ _look into_, _come up with_. Câu 3 có **nhượng bộ** (_Admittedly…, However…_), điều kiện loại 2, _tend to_, _in the long run_. Câu 4 là điều kiện **loại 2** hoàn chỉnh, có _crucial_. Khi nói được phép viết tắt (I've, I'd, wouldn't) nhưng vẫn phải đúng ngữ pháp.",
+      "theoryTags": [
+        "EN-GR-REVIEW-TENSES-U16",
+        "EN-GR-REVIEW-COND-WISH-U16",
+        "EN-GR-REVIEW-ERRORS-U16",
+        "EN-VO-U16"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Thì**: hỏi mốc thời gian đã xong hay còn kéo dài → quá khứ đơn hay hoàn thành; việc xảy ra trước một mốc quá khứ → had V3; tương lai: will / be going to / be V-ing / will have V3; **không dùng will** sau if, when, as soon as.",
+      "**Bị động** = be + V3 (đổi be theo thì); **tường thuật** lùi một thì, đổi đại từ/trạng từ; mỗi động từ tường thuật có mẫu riêng (admit + V-ing, promise + to V, advise sb to V).",
+      "**Điều kiện/ước**: loại 0–3 và hỗn hợp; **unless** + khẳng định; **wish / if only / it's time / would rather** + lùi một thì; đảo ngữ Were I…, Had I…, Should you….",
+      "**Mệnh đề quan hệ**: that chỉ dùng trong mệnh đề xác định; không xác định có dấu phẩy và dùng who/which/whose; rút gọn bằng V-ing / V3 / to V. **Câu chẻ** và **đảo ngữ** (Not only did…, Hardly had…) để nhấn mạnh.",
+      "**V-ing/to V** theo nhóm động từ; sau giới từ luôn V-ing; học **cụm động từ & collocation** theo cụm (make a decision, do research, take measures, have an impact on).",
+      "**Từ nối** phải đi đúng loại từ (Although + mệnh đề, Despite + danh từ/V-ing); **mạo từ**: a/an lần đầu, the khi xác định, không mạo từ với danh từ nói chung; few/a few, little/a little, fewer/less.",
+      "**Lỗi người Việt hay mắc**: danh từ không đếm được (information, advice), people/peoples, am agree, although … but, discuss about, bored/boring, trật tự câu hỏi gián tiếp — luôn dành 3–5 phút cuối để rà lỗi.",
+      "**Viết**: Task 1 (≥ 120 từ, đủ 3 ý, đúng giọng) + Task 2 (≥ 250 từ, 4 đoạn, có ý kiến); **Nói**: trả lời thẳng → lý do → ví dụ, dùng giả định và tự sửa lỗi; tái sử dụng từ vựng giao thoa (tackle, impact, outweigh…)."
+    ],
+    "phrases": [
+      {
+        "text": "I am writing to complain about / enquire about / apply for …",
+        "translation": "Tôi viết thư này để phàn nàn về / hỏi về / xin ứng tuyển … (mở thư trang trọng)."
+      },
+      {
+        "text": "I would be grateful if you could …",
+        "translation": "Tôi sẽ rất biết ơn nếu ông/bà có thể … (yêu cầu lịch sự)."
+      },
+      {
+        "text": "While some people argue that …, others believe that …",
+        "translation": "Trong khi một số người cho rằng …, những người khác lại tin rằng … (mở bài thảo luận)."
+      },
+      {
+        "text": "In my opinion, the benefits outweigh the drawbacks.",
+        "translation": "Theo tôi, lợi ích lớn hơn bất lợi."
+      },
+      {
+        "text": "Admittedly, …; however, …",
+        "translation": "Phải thừa nhận rằng …; tuy nhiên … (nhượng bộ)."
+      },
+      {
+        "text": "If governments invested more in …, fewer people would …",
+        "translation": "Nếu chính phủ đầu tư nhiều hơn vào …, sẽ có ít người … hơn."
+      },
+      {
+        "text": "Had the authorities acted earlier, the damage would have been less severe.",
+        "translation": "Nếu chính quyền hành động sớm hơn, thiệt hại đã ít nghiêm trọng hơn."
+      },
+      {
+        "text": "It is widely believed that … / … is said to have …",
+        "translation": "Người ta tin rộng rãi rằng … / … được cho là đã …"
+      },
+      {
+        "text": "Not only does … , but it also …",
+        "translation": "Không những … mà còn … (nhấn mạnh bằng đảo ngữ)."
+      },
+      {
+        "text": "In the long run, small changes can make a big difference.",
+        "translation": "Về lâu dài, những thay đổi nhỏ có thể tạo khác biệt lớn."
+      },
+      {
+        "text": "Taking everything into account, I would argue that …",
+        "translation": "Xét mọi mặt, tôi cho rằng … (kết bài)."
+      },
+      {
+        "text": "That's an interesting question. I would say that the main reason is …",
+        "translation": "Đó là câu hỏi thú vị. Tôi cho rằng lý do chính là … (Nói)."
+      }
+    ]
+  }
+}

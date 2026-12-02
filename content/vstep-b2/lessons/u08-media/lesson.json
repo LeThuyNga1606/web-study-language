@@ -1,0 +1,526 @@
+{
+ "id": "u08-media",
+ "objectives": [
+  "Dùng đúng V-ing và to V sau động từ (enjoy / avoid / suggest + V-ing; decide / manage / afford + to V; allow / encourage + O + to V; make + O + V).",
+  "Phân biệt các động từ đổi nghĩa theo dạng theo sau: stop, remember, forget, try, regret, go on, mean, need.",
+  "Dùng V-ing sau giới từ, nhận biết khi to là giới từ (look forward to, be used to) và dùng to V để chỉ mục đích.",
+  "Dùng chính xác khoảng 30 từ và collocation B1–B2 chủ đề truyền thông, mạng xã hội, tin giả, quyền riêng tư.",
+  "Đọc hiểu bài báo ngắn có số liệu, trích dẫn: ý chính, suy luận, từ trong ngữ cảnh, thái độ tác giả.",
+  "Viết bài luận đồng ý / không đồng ý (VSTEP Writing Task 2) đủ 4–5 đoạn, ít nhất 250 từ, có nhượng bộ và quan điểm nhất quán."
+ ],
+ "warmUp": "Bạn dành bao nhiêu thời gian mỗi ngày cho mạng xã hội, và bạn thường dùng nó để làm gì? Hãy thử nói một câu bắt đầu bằng “I enjoy …ing” và một câu bắt đầu bằng “I use it to …”.",
+ "vocab": [
+  {
+   "id": "u08-v01",
+   "word": "mass media",
+   "pos": "n",
+   "ipa": "/ˌmæs ˈmiːdiə/",
+   "meaning": "phương tiện truyền thông đại chúng",
+   "example": "The mass media play an important role in shaping public opinion.",
+   "exampleTranslation": "Truyền thông đại chúng đóng vai trò quan trọng trong việc định hình dư luận.",
+   "collocations": [
+    "the mass media",
+    "mass media coverage"
+   ]
+  },
+  {
+   "id": "u08-v02",
+   "word": "headline",
+   "pos": "n",
+   "ipa": "/ˈhedlaɪn/",
+   "meaning": "tiêu đề (bài báo); tin chính",
+   "example": "Many people only read the headline and never open the article.",
+   "exampleTranslation": "Nhiều người chỉ đọc tiêu đề mà không bao giờ mở bài viết.",
+   "collocations": [
+    "a catchy / misleading headline",
+    "make headlines",
+    "headline news"
+   ]
+  },
+  {
+   "id": "u08-v03",
+   "word": "broadcast",
+   "pos": "v, n",
+   "ipa": "/ˈbrɔːdkɑːst/",
+   "meaning": "phát sóng; chương trình phát sóng",
+   "example": "The match will be broadcast live in more than fifty countries.",
+   "exampleTranslation": "Trận đấu sẽ được phát sóng trực tiếp tại hơn năm mươi quốc gia.",
+   "collocations": [
+    "broadcast live",
+    "a news broadcast",
+    "a TV / radio broadcast"
+   ]
+  },
+  {
+   "id": "u08-v04",
+   "word": "journalist",
+   "pos": "n",
+   "ipa": "/ˈdʒɜːnəlɪst/",
+   "meaning": "nhà báo",
+   "example": "The journalist spent months investigating the story.",
+   "exampleTranslation": "Nhà báo đã dành nhiều tháng điều tra câu chuyện.",
+   "collocations": [
+    "an investigative journalist",
+    "a freelance journalist",
+    "journalism (n)"
+   ]
+  },
+  {
+   "id": "u08-v05",
+   "word": "audience",
+   "pos": "n",
+   "ipa": "/ˈɔːdiəns/",
+   "meaning": "khán giả, độc giả, đối tượng công chúng",
+   "example": "The programme attracts a young audience.",
+   "exampleTranslation": "Chương trình thu hút khán giả trẻ.",
+   "collocations": [
+    "reach / attract an audience",
+    "a wide / target audience",
+    "the studio audience"
+   ]
+  },
+  {
+   "id": "u08-v06",
+   "word": "advertisement",
+   "pos": "n",
+   "ipa": "/ədˈvɜːtɪsmənt/",
+   "meaning": "quảng cáo",
+   "example": "Online advertisements are often based on what you have searched for.",
+   "exampleTranslation": "Quảng cáo trực tuyến thường dựa trên những gì bạn đã tìm kiếm.",
+   "collocations": [
+    "a TV advertisement",
+    "place / run an advertisement",
+    "advertise (v), advert (informal)"
+   ]
+  },
+  {
+   "id": "u08-v07",
+   "word": "influencer",
+   "pos": "n",
+   "ipa": "/ˈɪnfluənsə(r)/",
+   "meaning": "người có sức ảnh hưởng trên mạng xã hội",
+   "example": "Many brands pay influencers to promote their products.",
+   "exampleTranslation": "Nhiều thương hiệu trả tiền cho người có sức ảnh hưởng để quảng bá sản phẩm.",
+   "collocations": [
+    "a social media influencer",
+    "influence (v, n)",
+    "an influencer with a million followers"
+   ]
+  },
+  {
+   "id": "u08-v08",
+   "word": "go viral",
+   "pos": "phr",
+   "ipa": "/ɡəʊ ˈvaɪrəl/",
+   "meaning": "lan truyền nhanh chóng trên mạng",
+   "example": "Her video went viral within a few hours.",
+   "exampleTranslation": "Video của cô ấy lan truyền chóng mặt chỉ sau vài giờ.",
+   "collocations": [
+    "go viral overnight",
+    "a viral video / post"
+   ]
+  },
+  {
+   "id": "u08-v09",
+   "word": "fake news",
+   "pos": "n",
+   "ipa": "/ˌfeɪk ˈnjuːz/",
+   "meaning": "tin giả",
+   "example": "Fake news spreads quickly when people share stories without checking them.",
+   "exampleTranslation": "Tin giả lan nhanh khi mọi người chia sẻ mà không kiểm tra.",
+   "collocations": [
+    "spread / circulate fake news",
+    "combat / tackle fake news"
+   ]
+  },
+  {
+   "id": "u08-v10",
+   "word": "misinformation",
+   "pos": "n",
+   "ipa": "/ˌmɪsɪnfəˈmeɪʃn/",
+   "meaning": "thông tin sai lệch",
+   "example": "Misinformation about health can put people at risk.",
+   "exampleTranslation": "Thông tin sai lệch về sức khỏe có thể khiến mọi người gặp nguy hiểm.",
+   "collocations": [
+    "spread misinformation",
+    "online misinformation",
+    "misinform (v)"
+   ]
+  },
+  {
+   "id": "u08-v11",
+   "word": "censorship",
+   "pos": "n",
+   "ipa": "/ˈsensəʃɪp/",
+   "meaning": "sự kiểm duyệt",
+   "example": "Some people argue that censorship limits freedom of speech.",
+   "exampleTranslation": "Một số người cho rằng kiểm duyệt hạn chế quyền tự do ngôn luận.",
+   "collocations": [
+    "government censorship",
+    "online censorship",
+    "censor (v)"
+   ]
+  },
+  {
+   "id": "u08-v12",
+   "word": "privacy",
+   "pos": "n",
+   "ipa": "/ˈprɪvəsi/",
+   "meaning": "quyền riêng tư, sự riêng tư",
+   "example": "Sharing personal details online can put your privacy at risk.",
+   "exampleTranslation": "Chia sẻ thông tin cá nhân trên mạng có thể đặt quyền riêng tư của bạn vào nguy cơ.",
+   "collocations": [
+    "protect / invade someone's privacy",
+    "privacy settings",
+    "a breach of privacy"
+   ]
+  },
+  {
+   "id": "u08-v13",
+   "word": "cyberbullying",
+   "pos": "n",
+   "ipa": "/ˈsaɪbəbʊliɪŋ/",
+   "meaning": "bắt nạt trên mạng",
+   "example": "Schools should take cyberbullying seriously.",
+   "exampleTranslation": "Nhà trường nên xem xét nghiêm túc vấn đề bắt nạt trên mạng.",
+   "collocations": [
+    "a victim of cyberbullying",
+    "tackle / prevent cyberbullying"
+   ]
+  },
+  {
+   "id": "u08-v14",
+   "word": "addictive",
+   "pos": "adj",
+   "ipa": "/əˈdɪktɪv/",
+   "meaning": "gây nghiện",
+   "example": "Some games are designed to be highly addictive.",
+   "exampleTranslation": "Một số trò chơi được thiết kế để gây nghiện cao.",
+   "collocations": [
+    "highly addictive",
+    "be addicted to",
+    "addiction (n)"
+   ]
+  },
+  {
+   "id": "u08-v15",
+   "word": "follower",
+   "pos": "n",
+   "ipa": "/ˈfɒləʊə(r)/",
+   "meaning": "người theo dõi (trên mạng)",
+   "example": "She gained over ten thousand followers in a month.",
+   "exampleTranslation": "Cô ấy có thêm hơn mười nghìn người theo dõi chỉ trong một tháng.",
+   "collocations": [
+    "gain / lose followers",
+    "a loyal follower",
+    "follow (v)"
+   ]
+  },
+  {
+   "id": "u08-v16",
+   "word": "post",
+   "pos": "v, n",
+   "ipa": "/pəʊst/",
+   "meaning": "đăng bài; bài đăng",
+   "example": "He regretted posting that comment as soon as he had done it.",
+   "exampleTranslation": "Anh ấy hối hận ngay khi đăng bình luận đó.",
+   "collocations": [
+    "post a photo / comment",
+    "a blog post",
+    "a social media post"
+   ]
+  },
+  {
+   "id": "u08-v17",
+   "word": "scroll",
+   "pos": "v",
+   "ipa": "/skrəʊl/",
+   "meaning": "lướt (màn hình)",
+   "example": "I often scroll through my phone before I fall asleep.",
+   "exampleTranslation": "Tôi thường lướt điện thoại trước khi ngủ.",
+   "collocations": [
+    "scroll through a feed",
+    "scroll down / up",
+    "endless scrolling"
+   ]
+  },
+  {
+   "id": "u08-v18",
+   "word": "keep up with",
+   "pos": "phr v",
+   "ipa": "/kiːp ʌp wɪð/",
+   "meaning": "theo kịp, cập nhật",
+   "example": "It is hard to keep up with the news when there are so many sources.",
+   "exampleTranslation": "Thật khó để theo kịp tin tức khi có quá nhiều nguồn.",
+   "collocations": [
+    "keep up with the news / trends",
+    "keep up with friends"
+   ]
+  },
+  {
+   "id": "u08-v19",
+   "word": "reliable",
+   "pos": "adj",
+   "ipa": "/rɪˈlaɪəbl/",
+   "meaning": "đáng tin cậy",
+   "example": "Always check whether a news source is reliable.",
+   "exampleTranslation": "Hãy luôn kiểm tra xem một nguồn tin có đáng tin cậy không.",
+   "collocations": [
+    "a reliable source",
+    "reliable information",
+    "reliability (n)"
+   ]
+  },
+  {
+   "id": "u08-v20",
+   "word": "biased",
+   "pos": "adj",
+   "ipa": "/ˈbaɪəst/",
+   "meaning": "thiên vị, thiếu khách quan",
+   "example": "The report was biased because it only presented one side.",
+   "exampleTranslation": "Bản tin thiên vị vì chỉ đưa ra một phía.",
+   "collocations": [
+    "a biased report / opinion",
+    "be biased against / towards",
+    "bias (n)"
+   ]
+  },
+  {
+   "id": "u08-v21",
+   "word": "subscribe",
+   "pos": "v",
+   "ipa": "/səbˈskraɪb/",
+   "meaning": "đăng ký theo dõi / đặt mua dài hạn",
+   "example": "Millions of people subscribe to her channel.",
+   "exampleTranslation": "Hàng triệu người đăng ký kênh của cô ấy.",
+   "collocations": [
+    "subscribe to a channel / newsletter",
+    "a subscriber (n)",
+    "a monthly subscription"
+   ]
+  },
+  {
+   "id": "u08-v22",
+   "word": "platform",
+   "pos": "n",
+   "ipa": "/ˈplætfɔːm/",
+   "meaning": "nền tảng (mạng xã hội, ứng dụng)",
+   "example": "Each platform has its own rules about what users can post.",
+   "exampleTranslation": "Mỗi nền tảng có quy định riêng về nội dung người dùng được đăng.",
+   "collocations": [
+    "a social media platform",
+    "an online platform",
+    "a streaming platform"
+   ]
+  },
+  {
+   "id": "u08-v23",
+   "word": "content creator",
+   "pos": "n",
+   "ipa": "/ˈkɒntent kriˈeɪtə(r)/",
+   "meaning": "người sáng tạo nội dung",
+   "example": "Many young people dream of becoming content creators.",
+   "exampleTranslation": "Nhiều bạn trẻ mơ ước trở thành người sáng tạo nội dung.",
+   "collocations": [
+    "a full-time content creator",
+    "create content",
+    "original content"
+   ]
+  },
+  {
+   "id": "u08-v24",
+   "word": "screen time",
+   "pos": "n",
+   "ipa": "/ˈskriːn taɪm/",
+   "meaning": "thời gian dùng màn hình",
+   "example": "Doctors recommend limiting children's screen time.",
+   "exampleTranslation": "Các bác sĩ khuyên hạn chế thời gian dùng màn hình của trẻ.",
+   "collocations": [
+    "limit / reduce screen time",
+    "excessive screen time"
+   ]
+  },
+  {
+   "id": "u08-v25",
+   "word": "digital footprint",
+   "pos": "n",
+   "ipa": "/ˌdɪdʒɪtl ˈfʊtprɪnt/",
+   "meaning": "dấu vết số (lịch sử hoạt động trực tuyến)",
+   "example": "Everything you post adds to your digital footprint.",
+   "exampleTranslation": "Mọi thứ bạn đăng đều làm tăng dấu vết số của bạn.",
+   "collocations": [
+    "leave a digital footprint",
+    "manage your digital footprint"
+   ]
+  },
+  {
+   "id": "u08-v26",
+   "word": "sensational",
+   "pos": "adj",
+   "ipa": "/senˈseɪʃənl/",
+   "meaning": "giật gân",
+   "example": "Some websites use sensational headlines to attract clicks.",
+   "exampleTranslation": "Một số trang web dùng tiêu đề giật gân để thu hút lượt nhấp.",
+   "collocations": [
+    "a sensational story / headline",
+    "sensationalise (v)"
+   ]
+  },
+  {
+   "id": "u08-v27",
+   "word": "circulate",
+   "pos": "v",
+   "ipa": "/ˈsɜːkjəleɪt/",
+   "meaning": "lưu hành, lan truyền",
+   "example": "False rumours circulated on social media for days.",
+   "exampleTranslation": "Những tin đồn sai sự thật lan truyền trên mạng xã hội trong nhiều ngày.",
+   "collocations": [
+    "circulate rumours / information",
+    "in circulation"
+   ]
+  },
+  {
+   "id": "u08-v28",
+   "word": "verify",
+   "pos": "v",
+   "ipa": "/ˈverɪfaɪ/",
+   "meaning": "xác minh",
+   "example": "Journalists must verify their facts before they publish.",
+   "exampleTranslation": "Các nhà báo phải xác minh sự thật trước khi đăng.",
+   "collocations": [
+    "verify information / a claim",
+    "verification (n)"
+   ]
+  },
+  {
+   "id": "u08-v29",
+   "word": "spread",
+   "pos": "v",
+   "ipa": "/spred/",
+   "meaning": "lan truyền, lan rộng",
+   "example": "Rumours spread faster online than in real life.",
+   "exampleTranslation": "Tin đồn lan truyền trên mạng nhanh hơn ngoài đời thật.",
+   "collocations": [
+    "spread rapidly / like wildfire",
+    "spread misinformation"
+   ]
+  },
+  {
+   "id": "u08-v30",
+   "word": "peer pressure",
+   "pos": "n",
+   "ipa": "/ˈpɪə ˌpreʃə(r)/",
+   "meaning": "áp lực từ bạn bè đồng trang lứa",
+   "example": "Peer pressure can push teenagers to copy risky online trends.",
+   "exampleTranslation": "Áp lực từ bạn bè có thể thúc đẩy thanh thiếu niên bắt chước các trào lưu mạng nguy hiểm.",
+   "collocations": [
+    "give in to peer pressure",
+    "under peer pressure"
+   ]
+  }
+ ],
+ "apply": [
+  {
+   "id": "u08-apply-1",
+   "title": "Bài luận: mạng xã hội có hại nhiều hơn có lợi? (đồng ý / không đồng ý)",
+   "mode": "writing",
+   "situation": "Bạn đang luyện VSTEP Writing Task 2. Đề yêu cầu bạn nêu mức độ đồng ý hay không đồng ý với một nhận định về mạng xã hội — dạng bài luận quan điểm (opinion essay).",
+   "prompt": "Some people think that social media does more harm than good to modern society.\n\nTo what extent do you agree or disagree with this view?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+   "register": "formal",
+   "minWords": 250,
+   "mustUse": [
+    "Quan điểm rõ ràng ở mở bài (I largely agree / I partly agree / I disagree …) và nhắc lại ở kết bài",
+    "Ít nhất 3 cấu trúc V-ing/to V đúng (ví dụ: avoid + V-ing, enable/encourage sb to V, by + V-ing, It is + adj + to V)",
+    "Một câu nhượng bộ (Admittedly, …; However, …)",
+    "Ít nhất 4 từ vựng của bài (misinformation, privacy, addictive, verify, go viral, cyberbullying…)"
+   ],
+   "checklist": [
+    "Mở bài 2 câu: paraphrase đề + nêu rõ mức độ đồng ý kèm 1–2 lý do chính",
+    "Mỗi thân bài có 1 lý do làm chủ đề rõ ràng, có giải thích và ví dụ cụ thể",
+    "Có ít nhất một câu nhượng bộ rồi phản bác (Admittedly… However…)",
+    "Dùng đúng V-ing/to V: sau giới từ là V-ing, sau enable/allow/encourage + O là to V, sau make + O là V không to",
+    "Kết bài nhắc lại quan điểm, không thêm ý mới",
+    "Văn phong trang trọng, không viết tắt, không lặp “I think”; đủ ít nhất 250 từ"
+   ],
+   "modelAnswer": "It is often claimed that social media does more harm than good to modern society. Although these platforms offer real benefits, I largely agree with this view, because they damage young people's well-being and make it easier for false information to spread.\n\nThe first reason for my opinion is the effect on mental health. Many teenagers spend hours scrolling through their feeds, comparing themselves with influencers and feeling unhappy about their own lives. Some even suffer from cyberbullying, which can make victims avoid going to school or talking to their families. Moreover, constant notifications encourage users to check their phones all the time, so they find it hard to concentrate on studying or sleeping.\n\nA second reason is the rapid circulation of misinformation. Because anyone can post a story without checking it, fake news often goes viral before experts have a chance to correct it. During a health scare, for example, people may stop taking their medicine simply because they believed a misleading video. Governments are therefore struggling to limit the damage without restricting freedom of speech.\n\nAdmittedly, social media has some advantages. It allows families to keep in touch across continents, and it gives small businesses a cheap way to reach customers. However, these benefits do not outweigh the risks unless users learn to think critically about what they read. Schools should therefore teach students to verify information before sharing it, and platforms ought to stop promoting sensational content.\n\nIn conclusion, although social media is useful for communicating and advertising, I believe that its harmful effects on well-being and public knowledge are greater. Only by encouraging people to use it more responsibly can society enjoy its benefits without paying such a high price.",
+   "modelNotes": "Bài mẫu khoảng 285 từ, 5 đoạn: mở bài, 2 lý do, 1 đoạn nhượng bộ, kết bài. **Mở bài** paraphrase đề (_does more harm than good_ giữ nguyên ý nhưng viết lại) và nêu quan điểm _largely agree_ + hai lý do. **Thân bài 1** nói về sức khỏe tinh thần (cyberbullying, scrolling), **thân bài 2** về thông tin sai lệch (_fake news often goes viral_). **Đoạn nhượng bộ**: _Admittedly… However…_ cho thấy lập luận cân bằng. **Ngữ pháp V-ing/to V**: _avoid going_ (avoid + V-ing), _make victims avoid_ (make + O + V), _encourage users to check_ (encourage + O + to V), _find it hard to concentrate on studying_ (it + adj + to V; giới từ + V-ing), _stop taking_ (stop + V-ing), _without restricting_ (giới từ + V-ing), _teach students to verify_, _ought to stop promoting_, _Only by encouraging…_ (by + V-ing). **Kết bài** nhắc lại quan điểm mà không thêm ý mới.",
+   "theoryTags": [
+    "EN-WR-T2-AGREE-U08",
+    "EN-GR-GERUND-INF-U08",
+    "EN-GR-ING-ROLES-U08"
+   ]
+  },
+  {
+   "id": "u08-apply-2",
+   "title": "Nói về mạng xã hội (VSTEP Speaking Part 1)",
+   "mode": "speaking",
+   "situation": "Giám khảo hỏi bạn vài câu quen thuộc về thói quen dùng mạng xã hội và truyền thông. Trả lời mỗi câu 20–30 giây, 2–3 câu: trả lời trực tiếp, lý do, ví dụ.",
+   "prompt": "Let's talk about social media.\n1. Do you use social media a lot? What do you use it for?\n2. What do you enjoy doing online in your free time?\n3. Do you remember the first time you used the internet? What was it like?\n4. Would you like to become an influencer or a content creator? Why (not)?",
+   "mustUse": [
+    "enjoy / spend time + V-ing cho câu 1–2",
+    "to V chỉ mục đích hoặc dự định (to stay in touch, I'd like to…) cho câu 1 và 4",
+    "remember + V-ing cho câu 3"
+   ],
+   "checklist": [
+    "Trả lời thẳng câu hỏi ở câu đầu rồi thêm lý do/ví dụ",
+    "Câu 3 dùng đúng remember + V-ing (việc đã xảy ra), không dùng remember to V",
+    "Câu 4 dùng would like + to V và nêu lý do rõ ràng",
+    "Dùng ít nhất 3 từ vựng của bài (followers, scroll, influencer, privacy, content creator…)",
+    "Nói tự nhiên, dùng được dạng viết tắt (I'd, it's) và không im lặng quá 3 giây"
+   ],
+   "modelAnswer": "1. Yes, quite a lot. I spend about two hours a day on social media, mainly to stay in touch with my friends and to keep up with the news.\n2. I really enjoy watching short videos and following creators who teach cooking. Sometimes I spend an hour scrolling without noticing.\n3. Yes, I do. I remember using the internet for the first time at the age of ten, at my cousin's house. We spent the whole afternoon watching cartoons, and I couldn't stop smiling.\n4. Not really. I'd like to work in marketing rather than becoming an influencer, because I wouldn't enjoy sharing my private life. Also, I think it's difficult to build a loyal audience.",
+   "modelNotes": "Mỗi câu theo công thức **Answer – Reason – Example**. Câu 1: _spend … on_ + danh từ, _mainly **to stay**_ và _to keep up_ (to V chỉ mục đích). Câu 2: _enjoy watching_, _following_, _spend an hour scrolling_ (spend time + V-ing). Câu 3: _I remember **using**_ (nhớ lại việc đã xảy ra), _couldn't stop smiling_ (stop + V-ing). Câu 4: _I'd like **to work**_, _rather than becoming_ (giới từ/than + V-ing), _sharing_ (enjoy + V-ing), _it's difficult **to build**_ (it + adj + to V).",
+   "theoryTags": [
+    "EN-SK-SPEAK-P1-U08",
+    "EN-GR-GERUND-INF-U08",
+    "EN-GR-GERUND-MEANING-U08"
+   ]
+  }
+ ],
+ "summary": {
+  "keyPoints": [
+   "**V + V-ing**: enjoy, avoid, suggest, consider, finish, keep, mind, admit, deny, risk, recommend, give up, can't help. **V + to V**: decide, hope, plan, agree, refuse, manage, afford, promise, fail, expect, want, would like.",
+   "**V + O + to V**: allow, advise, encourage, persuade, enable, force, warn, remind. **make / let + O + V** (không to; bị động của make có to). **suggest / recommend** không đi với _sb + to V_.",
+   "**Đổi nghĩa**: stop doing (ngừng) / stop to do (dừng để làm); remember / forget doing (đã làm) / to do (cần làm); try doing (thử) / to do (cố gắng); regret doing (hối hận vì đã) / to do (tiếc phải).",
+   "**Giới từ + V-ing**: by, without, before, after, instead of, interested in, good at. **to là giới từ** → V-ing: look forward to, be used to, contribute to, in addition to. **to V** chỉ mục đích, sau tính từ, sau too/enough.",
+   "Từ vựng truyền thông: fake news, misinformation, verify information, reliable / biased source, go viral, privacy, cyberbullying, screen time. Dùng collocation: **spread misinformation, protect privacy, keep up with the news**.",
+   "**Đọc**: câu ý chính, số liệu (gạch số + mốc thời gian), trích dẫn (suy luận), từ trong ngữ cảnh, thái độ tác giả (_worrying, interestingly_).",
+   "**Luận đồng ý / không đồng ý**: nêu quan điểm ngay ở mở bài; mỗi thân bài một lý do có ví dụ; có nhượng bộ rồi phản bác (_Admittedly… However…_); kết bài nhắc lại quan điểm; ≥ 250 từ.",
+   "**Speaking Part 1**: trả lời thẳng → lý do → ví dụ trong 20–30 giây; dùng enjoy doing, to V mục đích, remember doing để câu trả lời tự nhiên."
+  ],
+  "phrases": [
+   {
+    "text": "Social media enables people to keep in touch with relatives abroad.",
+    "translation": "Mạng xã hội giúp mọi người giữ liên lạc với người thân ở nước ngoài."
+   },
+   {
+    "text": "Users should avoid sharing stories before verifying them.",
+    "translation": "Người dùng nên tránh chia sẻ các bài viết trước khi xác minh."
+   },
+   {
+    "text": "Governments can reduce misinformation by funding fact-checking services.",
+    "translation": "Chính phủ có thể giảm thông tin sai lệch bằng cách tài trợ các dịch vụ kiểm chứng sự thật."
+   },
+   {
+    "text": "It is easy to share a post, but difficult to undo the damage.",
+    "translation": "Chia sẻ một bài đăng thì dễ, nhưng khó khắc phục thiệt hại."
+   },
+   {
+    "text": "I remember using the internet for the first time at the age of ten.",
+    "translation": "Tôi nhớ lần đầu dùng internet là năm mười tuổi."
+   },
+   {
+    "text": "Don't forget to check the source before sharing.",
+    "translation": "Đừng quên kiểm tra nguồn trước khi chia sẻ."
+   },
+   {
+    "text": "Admittedly, social media has some advantages. However, these do not outweigh the risks.",
+    "translation": "Phải thừa nhận mạng xã hội có một số lợi ích. Tuy nhiên chúng không lớn hơn rủi ro."
+   },
+   {
+    "text": "I'd like to become a content creator in the future.",
+    "translation": "Tôi muốn trở thành người sáng tạo nội dung trong tương lai."
+   }
+  ]
+ }
+}

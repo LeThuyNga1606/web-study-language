@@ -1,0 +1,385 @@
+{
+  "id": "u12-society",
+  "objectives": [
+    "Dùng đúng câu ước với wish và if only: wish + quá khứ đơn (hiện tại), wish + had V3 (quá khứ), wish + would (phàn nàn/mong thay đổi).",
+    "Dùng chính xác It’s (high / about) time + quá khứ đơn và would rather (+ V, + S + quá khứ đơn, + S + had V3), cùng các giả định suggest/insist that, as if, suppose.",
+    "Dùng đúng khoảng 30 từ và collocation B1–B2 chủ đề gia đình – xã hội (bring up, generation gap, volunteer, donate, apologise for…).",
+    "Đọc hiểu thái độ, quan điểm và ý ngầm của người viết/nhân vật trong bài đọc VSTEP về xã hội.",
+    "Viết thư cảm ơn / xin lỗi (VSTEP Writing Task 1) đủ ý, tối thiểu 120 từ, đúng giọng điệu, có cấu trúc wish / would rather / It’s high time."
+  ],
+  "warmUp": "Bạn có điều gì muốn thay đổi trong mối quan hệ với gia đình hoặc hàng xóm không? Hãy thử nói bằng tiếng Anh một câu bắt đầu với “I wish …”, một câu với “I’d rather …” và một câu với “It’s high time …”.",
+  "vocab": [
+    {
+      "id": "u12-v01",
+      "word": "generation gap",
+      "pos": "n",
+      "ipa": "/ˌdʒenəˈreɪʃn ɡæp/",
+      "meaning": "khoảng cách thế hệ",
+      "example": "Open conversations can help to bridge the generation gap in a family.",
+      "exampleTranslation": "Những cuộc trò chuyện cởi mở có thể giúp thu hẹp khoảng cách thế hệ trong gia đình.",
+      "collocations": ["bridge the generation gap", "a widening generation gap", "a gap between generations"]
+    },
+    {
+      "id": "u12-v02",
+      "word": "upbringing",
+      "pos": "n",
+      "ipa": "/ˈʌpbrɪŋɪŋ/",
+      "meaning": "cách nuôi dạy, sự giáo dục trong gia đình",
+      "example": "Her strict upbringing taught her to value honesty and hard work.",
+      "exampleTranslation": "Cách nuôi dạy nghiêm khắc dạy cô ấy biết coi trọng sự trung thực và chăm chỉ.",
+      "collocations": ["a strict / religious / happy upbringing", "have a traditional upbringing"]
+    },
+    {
+      "id": "u12-v03",
+      "word": "nuclear family",
+      "pos": "n",
+      "ipa": "/ˌnjuːkliə ˈfæməli/",
+      "meaning": "gia đình hạt nhân (cha mẹ và con cái)",
+      "example": "More and more couples in cities prefer to live in a nuclear family.",
+      "exampleTranslation": "Ngày càng nhiều cặp vợ chồng ở thành phố thích sống trong gia đình hạt nhân.",
+      "collocations": ["a typical nuclear family", "the nuclear family model"]
+    },
+    {
+      "id": "u12-v04",
+      "word": "extended family",
+      "pos": "n",
+      "ipa": "/ɪkˌstendɪd ˈfæməli/",
+      "meaning": "đại gia đình (nhiều thế hệ, họ hàng)",
+      "example": "In an extended family, grandparents often help to look after the children.",
+      "exampleTranslation": "Trong đại gia đình, ông bà thường giúp chăm sóc trẻ em.",
+      "collocations": ["live in an extended family", "support from the extended family"]
+    },
+    {
+      "id": "u12-v05",
+      "word": "single parent",
+      "pos": "n",
+      "ipa": "/ˌsɪŋɡl ˈpeərənt/",
+      "meaning": "cha/mẹ đơn thân",
+      "example": "Many single parents struggle to balance work and childcare.",
+      "exampleTranslation": "Nhiều cha mẹ đơn thân vật lộn để cân bằng giữa công việc và chăm con.",
+      "collocations": ["a single-parent family", "support single parents"]
+    },
+    {
+      "id": "u12-v06",
+      "word": "sibling",
+      "pos": "n",
+      "ipa": "/ˈsɪblɪŋ/",
+      "meaning": "anh/chị/em ruột",
+      "example": "Having a younger sibling taught me to be patient.",
+      "exampleTranslation": "Có em nhỏ đã dạy tôi biết kiên nhẫn.",
+      "collocations": ["sibling rivalry", "an older / younger sibling", "get along with your siblings"]
+    },
+    {
+      "id": "u12-v07",
+      "word": "role model",
+      "pos": "n",
+      "ipa": "/ˈrəʊl mɒdl/",
+      "meaning": "tấm gương, hình mẫu",
+      "example": "My mother has always been my role model because she never gives up.",
+      "exampleTranslation": "Mẹ luôn là tấm gương của tôi vì mẹ không bao giờ bỏ cuộc.",
+      "collocations": ["a positive role model", "set a good example", "look up to sb"]
+    },
+    {
+      "id": "u12-v08",
+      "word": "bring up",
+      "pos": "phr v",
+      "ipa": "/ˌbrɪŋ ˈʌp/",
+      "meaning": "nuôi dạy (con cái)",
+      "example": "She was brought up by her grandparents in a small village.",
+      "exampleTranslation": "Cô ấy được ông bà nuôi lớn ở một ngôi làng nhỏ.",
+      "collocations": ["bring up children", "be brought up by sb", "raise a child"]
+    },
+    {
+      "id": "u12-v09",
+      "word": "look after",
+      "pos": "phr v",
+      "ipa": "/ˌlʊk ˈɑːftə/",
+      "meaning": "chăm sóc",
+      "example": "Many people have to look after their elderly parents while working full-time.",
+      "exampleTranslation": "Nhiều người phải chăm sóc cha mẹ già trong khi làm việc toàn thời gian.",
+      "collocations": ["look after the elderly / children", "take care of", "care for"]
+    },
+    {
+      "id": "u12-v10",
+      "word": "community",
+      "pos": "n",
+      "ipa": "/kəˈmjuːnəti/",
+      "meaning": "cộng đồng",
+      "example": "A strong sense of community makes people feel safer.",
+      "exampleTranslation": "Tinh thần cộng đồng mạnh mẽ khiến mọi người cảm thấy an toàn hơn.",
+      "collocations": ["a sense of community", "community service", "give something back to the community"]
+    },
+    {
+      "id": "u12-v11",
+      "word": "volunteer",
+      "pos": "n, v",
+      "ipa": "/ˌvɒlənˈtɪə/",
+      "meaning": "tình nguyện viên; tình nguyện",
+      "example": "She volunteers at a local shelter every weekend.",
+      "exampleTranslation": "Cô ấy làm tình nguyện tại một nơi trú ẩn địa phương mỗi cuối tuần.",
+      "collocations": ["do volunteer work", "volunteer to help", "voluntary (adj)"]
+    },
+    {
+      "id": "u12-v12",
+      "word": "charity",
+      "pos": "n",
+      "ipa": "/ˈtʃærəti/",
+      "meaning": "tổ chức từ thiện; lòng từ thiện",
+      "example": "The students raised money for a children’s charity.",
+      "exampleTranslation": "Các học sinh quyên tiền cho một tổ chức từ thiện dành cho trẻ em.",
+      "collocations": ["raise money for charity", "a charity event", "donate to a charity"]
+    },
+    {
+      "id": "u12-v13",
+      "word": "donate",
+      "pos": "v",
+      "ipa": "/dəʊˈneɪt/",
+      "meaning": "quyên góp, hiến tặng",
+      "example": "Local businesses donated food to the flood victims.",
+      "exampleTranslation": "Các doanh nghiệp địa phương đã quyên góp thực phẩm cho nạn nhân lũ lụt.",
+      "collocations": ["donate money / clothes / blood", "make a donation", "a generous donor"]
+    },
+    {
+      "id": "u12-v14",
+      "word": "neighbourhood",
+      "pos": "n",
+      "ipa": "/ˈneɪbəhʊd/",
+      "meaning": "khu phố, vùng lân cận",
+      "example": "In my neighbourhood, everybody knows each other.",
+      "exampleTranslation": "Ở khu phố tôi, ai cũng biết nhau.",
+      "collocations": ["a friendly / safe neighbourhood", "a neighbourhood watch", "the local neighbourhood"]
+    },
+    {
+      "id": "u12-v15",
+      "word": "tradition",
+      "pos": "n",
+      "ipa": "/trəˈdɪʃn/",
+      "meaning": "truyền thống",
+      "example": "Having dinner together every Sunday is a family tradition.",
+      "exampleTranslation": "Cùng ăn tối vào mỗi Chủ nhật là một truyền thống của gia đình.",
+      "collocations": ["a family tradition", "keep / preserve traditions", "traditional (adj)"]
+    },
+    {
+      "id": "u12-v16",
+      "word": "discipline",
+      "pos": "n, v",
+      "ipa": "/ˈdɪsəplɪn/",
+      "meaning": "kỷ luật; rèn luyện kỷ luật",
+      "example": "Some parents believe that firm discipline helps children grow up responsibly.",
+      "exampleTranslation": "Một số phụ huynh tin rằng kỷ luật chặt chẽ giúp trẻ lớn lên có trách nhiệm.",
+      "collocations": ["strict discipline", "maintain discipline", "discipline a child"]
+    },
+    {
+      "id": "u12-v17",
+      "word": "conflict",
+      "pos": "n",
+      "ipa": "/ˈkɒnflɪkt/",
+      "meaning": "xung đột, mâu thuẫn",
+      "example": "Conflicts between parents and teenagers are quite common.",
+      "exampleTranslation": "Mâu thuẫn giữa cha mẹ và thanh thiếu niên khá phổ biến.",
+      "collocations": ["resolve / avoid a conflict", "a conflict of opinion", "family conflict"]
+    },
+    {
+      "id": "u12-v18",
+      "word": "mutual understanding",
+      "pos": "n",
+      "ipa": "/ˌmjuːtʃuəl ˌʌndəˈstændɪŋ/",
+      "meaning": "sự thấu hiểu lẫn nhau",
+      "example": "A good marriage is built on trust and mutual understanding.",
+      "exampleTranslation": "Một cuộc hôn nhân tốt được xây dựng trên sự tin tưởng và thấu hiểu lẫn nhau.",
+      "collocations": ["promote / build mutual understanding", "mutual respect / trust"]
+    },
+    {
+      "id": "u12-v19",
+      "word": "poverty",
+      "pos": "n",
+      "ipa": "/ˈpɒvəti/",
+      "meaning": "sự nghèo đói",
+      "example": "Education is one of the most effective ways to escape poverty.",
+      "exampleTranslation": "Giáo dục là một trong những cách hiệu quả nhất để thoát nghèo.",
+      "collocations": ["tackle / reduce poverty", "live in poverty", "the poverty line"]
+    },
+    {
+      "id": "u12-v20",
+      "word": "homeless",
+      "pos": "adj",
+      "ipa": "/ˈhəʊmləs/",
+      "meaning": "vô gia cư",
+      "example": "The charity provides hot meals for homeless people in winter.",
+      "exampleTranslation": "Tổ chức từ thiện cung cấp bữa ăn nóng cho người vô gia cư vào mùa đông.",
+      "collocations": ["the homeless", "homeless people", "homelessness (n)"]
+    },
+    {
+      "id": "u12-v21",
+      "word": "welfare",
+      "pos": "n",
+      "ipa": "/ˈwelfeə/",
+      "meaning": "phúc lợi xã hội",
+      "example": "The government should spend more on child welfare.",
+      "exampleTranslation": "Chính phủ nên chi nhiều hơn cho phúc lợi trẻ em.",
+      "collocations": ["social welfare", "the welfare system", "child welfare"]
+    },
+    {
+      "id": "u12-v22",
+      "word": "pension",
+      "pos": "n",
+      "ipa": "/ˈpenʃn/",
+      "meaning": "lương hưu",
+      "example": "Many retired people depend on their state pension.",
+      "exampleTranslation": "Nhiều người đã nghỉ hưu sống dựa vào lương hưu nhà nước.",
+      "collocations": ["a state pension", "draw / receive a pension", "retire on a pension"]
+    },
+    {
+      "id": "u12-v23",
+      "word": "ageing population",
+      "pos": "n",
+      "ipa": "/ˌeɪdʒɪŋ ˌpɒpjuˈleɪʃn/",
+      "meaning": "dân số già hóa",
+      "example": "An ageing population puts pressure on healthcare and pension systems.",
+      "exampleTranslation": "Dân số già hóa gây áp lực lên hệ thống y tế và lương hưu.",
+      "collocations": ["deal with an ageing population", "a rapidly ageing society"]
+    },
+    {
+      "id": "u12-v24",
+      "word": "stereotype",
+      "pos": "n, v",
+      "ipa": "/ˈsteriətaɪp/",
+      "meaning": "định kiến, khuôn mẫu",
+      "example": "We should challenge stereotypes about older people and technology.",
+      "exampleTranslation": "Chúng ta nên thách thức những định kiến về người lớn tuổi và công nghệ.",
+      "collocations": ["challenge / break a stereotype", "gender stereotypes", "a negative stereotype"]
+    },
+    {
+      "id": "u12-v25",
+      "word": "tolerance",
+      "pos": "n",
+      "ipa": "/ˈtɒlərəns/",
+      "meaning": "sự khoan dung, lòng bao dung",
+      "example": "Schools should teach children tolerance and respect for others.",
+      "exampleTranslation": "Nhà trường nên dạy trẻ lòng khoan dung và sự tôn trọng người khác.",
+      "collocations": ["promote tolerance", "religious tolerance", "tolerant (adj)"]
+    },
+    {
+      "id": "u12-v26",
+      "word": "generous",
+      "pos": "adj",
+      "ipa": "/ˈdʒenərəs/",
+      "meaning": "hào phóng, rộng rãi",
+      "example": "It was very generous of you to lend us your car.",
+      "exampleTranslation": "Bạn thật hào phóng khi cho chúng tôi mượn xe.",
+      "collocations": ["a generous donation", "generous support", "generosity (n)"]
+    },
+    {
+      "id": "u12-v27",
+      "word": "gratitude",
+      "pos": "n",
+      "ipa": "/ˈɡrætɪtjuːd/",
+      "meaning": "lòng biết ơn",
+      "example": "I would like to express my gratitude for your kind support.",
+      "exampleTranslation": "Tôi muốn bày tỏ lòng biết ơn vì sự ủng hộ tử tế của bạn.",
+      "collocations": ["express / show gratitude", "deep gratitude", "be grateful to sb for sth"]
+    },
+    {
+      "id": "u12-v28",
+      "word": "apologise",
+      "pos": "v",
+      "ipa": "/əˈpɒlədʒaɪz/",
+      "meaning": "xin lỗi",
+      "example": "I apologise for being late; the traffic was terrible.",
+      "exampleTranslation": "Tôi xin lỗi vì đến muộn; giao thông thật kinh khủng.",
+      "collocations": ["apologise to sb for sth", "sincerely apologise", "an apology (n)"]
+    },
+    {
+      "id": "u12-v29",
+      "word": "misunderstanding",
+      "pos": "n",
+      "ipa": "/ˌmɪsʌndəˈstændɪŋ/",
+      "meaning": "sự hiểu lầm",
+      "example": "The argument started because of a simple misunderstanding.",
+      "exampleTranslation": "Cuộc cãi vã bắt đầu chỉ vì một sự hiểu lầm đơn giản.",
+      "collocations": ["clear up a misunderstanding", "a serious misunderstanding", "misunderstand (v)"]
+    },
+    {
+      "id": "u12-v30",
+      "word": "reconcile",
+      "pos": "v",
+      "ipa": "/ˈrekənsaɪl/",
+      "meaning": "làm lành, hòa giải",
+      "example": "After years of silence, the two brothers finally reconciled.",
+      "exampleTranslation": "Sau nhiều năm im lặng, hai anh em cuối cùng cũng làm lành.",
+      "collocations": ["reconcile with sb", "a reconciliation (n)", "make up with sb"]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u12-apply-1",
+      "title": "Thư cảm ơn và xin lỗi sau khi ở nhà bạn của gia đình",
+      "mode": "writing",
+      "situation": "Bạn đang luyện VSTEP Writing Task 1. Bạn vừa ở nhà một cặp vợ chồng quen của gia đình trong một tuần để học khóa luyện thi. Vào ngày cuối, bạn lỡ làm vỡ một chiếc bình quý. Bạn viết thư cho họ.",
+      "prompt": "You stayed with Mr and Mrs Hoang, friends of your family, for a week while you attended an exam preparation course in their city. On your last day you accidentally broke a valuable vase.\n\nWrite a letter to them. In your letter:\n• thank them for their hospitality\n• apologise for breaking the vase\n• offer to make up for it\n• invite them to visit you\n\nWrite at least 120 words. You do NOT need to include your address or the date.\n\nBegin your letter as follows:\nDear Mr and Mrs Hoang,",
+      "register": "informal",
+      "minWords": 120,
+      "mustUse": [
+        "Ít nhất 1 câu ước: wish + had V3 hoặc If only + had V3 (về chiếc bình đã vỡ)",
+        "would rather + S + quá khứ đơn hoặc would rather + V",
+        "It’s (high / about) time + S + quá khứ đơn (ví dụ khi mời đến thăm)"
+      ],
+      "checklist": [
+        "Đủ 4 ý của đề: cảm ơn, xin lỗi, đề nghị bù đắp, mời đến thăm",
+        "Mở đầu bằng lời chào đúng như đề và nêu mục đích thư trong 1–2 câu",
+        "Cảm ơn cụ thể (nói rõ việc gì họ đã làm và vì sao ý nghĩa)",
+        "Lời xin lỗi gồm: nêu việc sai, giải thích ngắn, thể hiện hối tiếc (wish/if only + had V3)",
+        "Có đề nghị bù đắp (pay for a new one / replace it) dùng I’d rather … hoặc I would like to …",
+        "Có lời mời với It’s high time + quá khứ đơn hoặc It’s time to + V",
+        "Giọng điệu thân mật lịch sự, đủ ít nhất 120 từ; kết thư phù hợp (Best wishes, …)"
+      ],
+      "modelAnswer": "Dear Mr and Mrs Hoang,\n\nThank you so much for letting me stay with you last week. Your kindness made my exam course much easier, and I will never forget the delicious meals Mrs Hoang cooked for me every evening.\n\nI am also writing to say how sorry I am about the blue vase. I know it was a gift from your daughter, and I wish I had been more careful when I was cleaning the living room. If only I had put it back on the high shelf, it would not have fallen. I would rather you let me pay for a new one than feel upset about it, so please tell me the price.\n\nIt’s high time you visited us in Hue, and I would love to show you around. Please come at the end of the month if you are free.\n\nThank you again, and once more, I apologise for the accident.\n\nBest wishes,\nMinh",
+      "modelNotes": "Bài mẫu khoảng 165 từ, đủ 4 ý của đề. **Đoạn 1**: cảm ơn cụ thể (cho ở, bữa ăn). **Đoạn 2**: xin lỗi có hối tiếc bằng **wish + had V3** và **If only + had V3**; bù đắp bằng **would rather + S + quá khứ đơn** (_I would rather you let me pay_). **Đoạn 3**: lời mời bằng **It’s high time + quá khứ đơn** (_you visited_). **Kết thư** lặp lại cảm ơn và xin lỗi. Giọng điệu thân mật nhưng lịch sự, không đổ lỗi, giải thích ngắn.",
+      "theoryTags": ["EN-WR-T1-THANKS-SORRY-U12", "EN-GR-WISH-U12", "EN-GR-WOULD-RATHER-U12", "EN-GR-ITS-TIME-U12"]
+    },
+    {
+      "id": "u12-apply-2",
+      "title": "Nói về gia đình và hàng xóm (VSTEP Speaking Part 1)",
+      "mode": "speaking",
+      "situation": "Giám khảo hỏi bạn một số câu về gia đình và cộng đồng. Trả lời mỗi câu trong khoảng 20–30 giây, 2–3 câu, có lý do hoặc ví dụ.",
+      "prompt": "Let’s talk about family and community.\n1. Do you live with your family? Is there anything you would like to change about it?\n2. Do you prefer spending free time with your family or with friends?\n3. How do you get on with your neighbours?\n4. Is there something you regret not saying or doing for someone in your family?",
+      "mustUse": [
+        "wish + quá khứ đơn hoặc would cho câu 1 (I wish … / I wish … would …)",
+        "would rather … than … cho câu 2",
+        "It’s time / It’s high time + quá khứ đơn hoặc wish + had V3 cho câu 3–4"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp câu hỏi ngay câu đầu, sau đó thêm lý do/ví dụ",
+        "Câu 1 dùng đúng wish + quá khứ đơn/would (không dùng will sau wish)",
+        "Câu 2 dùng would rather + V … than + V (không có to)",
+        "Câu 4 dùng đúng wish + had V3 hoặc If only + had V3 để nói tiếc nuối",
+        "Dùng ít nhất 3 từ vựng của bài (bring up, role model, generous, apologise…)",
+        "Nói tự nhiên bằng dạng viết tắt (I’d rather, I wish I’d) nhưng vẫn đúng ngữ pháp"
+      ],
+      "modelAnswer": "1. Yes, I live with my parents and my younger sister. I get on well with them, but I wish my sister would tidy her room more often, because we share it.\n2. I’d rather spend my free time with my family than go out with friends, because my parents are great role models and we always have fun at dinner.\n3. We’re on very good terms. It’s high time we organised a small party for the whole street, because we never meet except by chance.\n4. Yes. I wish I’d thanked my grandmother properly before she passed away. She brought me up when my parents were abroad, and if only I had told her how grateful I was, I would feel much better now.",
+      "modelNotes": "Câu trả lời nói nên **được phép viết tắt** (I’d, we’re). **Câu 1**: _I wish my sister would tidy…_ (wish + would, phàn nàn hành vi của người khác). **Câu 2**: _I’d rather … than go out_ (would rather + V … than + V). **Câu 3**: _It’s high time we organised_ (quá khứ đơn nhưng nghĩa hiện tại). **Câu 4**: _I wish I’d thanked_ và _if only I had told_ (tiếc nuối quá khứ) cùng từ vựng _brought me up, grateful_. Mỗi câu trả lời thẳng rồi thêm lý do/ví dụ.",
+      "theoryTags": ["EN-GR-WISH-U12", "EN-GR-WOULD-RATHER-U12", "EN-GR-ITS-TIME-U12", "EN-VO-U12"]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**wish / if only** — không có thật: hiện tại → **quá khứ đơn** (were cho mọi ngôi); quá khứ → **had V3**; phàn nàn/muốn người khác đổi → **would + V** (không dùng would khi cùng chủ ngữ). **hope** nói điều có thể xảy ra, không lùi thì.",
+      "**It’s (high / about) time + S + quá khứ đơn** = đã đến lúc làm gì (nghĩa hiện tại, hàm ý hơi chậm). Cùng nghĩa: **It’s time (for sb) to + V**. Không dùng will sau It’s time.",
+      "**would rather**: cùng chủ ngữ → **+ V** (không to), so sánh **would rather … than …**; khác chủ ngữ → **+ S2 + quá khứ đơn** (hiện tại/tương lai) hoặc **+ S2 + had V3** (quá khứ); phủ định **would rather not**.",
+      "**Giả định khác**: suggest/insist/demand/recommend that + S + (should) + **V nguyên mẫu**; **as if/as though + quá khứ** khi điều đó không có thật; **suppose + quá khứ đơn** để đặt giả thiết.",
+      "Học từ **gia đình – xã hội** theo collocation: bring up children, bridge the generation gap, do volunteer work, make a donation, express gratitude, apologise for…, make up for…",
+      "Đọc hiểu: câu hỏi **thái độ** cần chú ý từ nối đối lập (**but**), cấu trúc **wish/would rather/It’s high time** (người nói không hài lòng) và phân biệt ý của từng nhân vật.",
+      "Thư **cảm ơn/xin lỗi**: chào → mục đích → cảm ơn/xin lỗi cụ thể → giải thích ngắn → bù đắp → lời mời/hứa → kết thư; đủ **120 từ**, đúng giọng điệu."
+    ],
+    "phrases": [
+      { "text": "I wish I had more time to spend with my family.", "translation": "Ước gì tôi có nhiều thời gian hơn để ở bên gia đình." },
+      { "text": "If only I had apologised sooner.", "translation": "Giá mà tôi xin lỗi sớm hơn." },
+      { "text": "I wish my neighbours would be quieter at night.", "translation": "Ước gì hàng xóm yên tĩnh hơn vào ban đêm." },
+      { "text": "It’s high time we all took responsibility for caring for the elderly.", "translation": "Đã đến lúc tất cả chúng ta chịu trách nhiệm chăm sóc người già." },
+      { "text": "I’d rather live near my parents than in a big city.", "translation": "Tôi thích sống gần bố mẹ hơn là ở thành phố lớn." },
+      { "text": "I’d rather you didn’t tell them about the accident.", "translation": "Tôi mong bạn đừng kể với họ về vụ tai nạn." },
+      { "text": "I would like to express my sincere gratitude for your support.", "translation": "Tôi xin bày tỏ lòng biết ơn chân thành vì sự ủng hộ của bạn." },
+      { "text": "I sincerely apologise for any inconvenience this may have caused.", "translation": "Tôi chân thành xin lỗi vì mọi bất tiện có thể đã gây ra." }
+    ]
+  }
+}
