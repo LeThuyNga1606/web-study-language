@@ -1,7 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { createClient, type SupabaseClient, type User } from "@supabase/supabase-js";
+import type { SupabaseClient, User } from "@supabase/supabase-js";
 import { COURSES } from "../courses";
 import { applyRemote, readCourse, readMeta, writeMeta } from "../store/store";
 import { syncCourse, type RemoteRow, type SyncBackend } from "./engine";
@@ -17,10 +17,13 @@ const SB_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
 
 export const syncConfigured = !!(SB_URL && SB_KEY);
 
-let client: SupabaseClient | null = null;
-export function getSupabase(): SupabaseClient | null {
+/** Thư viện Supabase (~64 KB nén) chỉ tải khi cần — không làm chậm lần hiển thị đầu tiên của trang. */
+let client: Promise<SupabaseClient> | null = null;
+export async function getSupabase(): Promise<SupabaseClient | null> {
   if (!syncConfigured) return null;
-  client ??= createClient(SB_URL!, SB_KEY!, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } });
+  client ??= import("@supabase/supabase-js").then(({ createClient }) =>
+    createClient(SB_URL!, SB_KEY!, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } }),
+  );
   return client;
 }
 
@@ -83,8 +86,7 @@ function backendFor(sb: SupabaseClient): SyncBackend {
 let running: Promise<void> | null = null;
 
 export function syncNow(): Promise<void> {
-  const sb = getSupabase();
-  if (!sb || !status.user) return Promise.resolve();
+  if (!syncConfigured || !status.user) return Promise.resolve();
   if (typeof navigator !== "undefined" && !navigator.onLine) {
     setStatus({ state: "offline" });
     return Promise.resolve();
@@ -92,6 +94,7 @@ export function syncNow(): Promise<void> {
   running ??= (async () => {
     setStatus({ state: "syncing", error: undefined });
     try {
+      const sb = (await getSupabase())!;
       for (const { id } of Object.values(COURSES)) {
         await syncCourse(id, status.user!.id, backendFor(sb), {
           read: () => readCourse(id),
@@ -112,13 +115,18 @@ export function syncNow(): Promise<void> {
 
 /** Gọi 1 lần ở gốc ứng dụng: theo dõi đăng nhập + tự đồng bộ định kỳ / khi có mạng / khi rời trang. */
 export function startSync(): () => void {
-  const sb = getSupabase();
-  if (!sb) return () => {};
-  const { data: sub } = sb.auth.onAuthStateChange((_event, session) => {
-    const user = session?.user ? { id: session.user.id, email: session.user.email } : null;
-    const changed = user?.id !== status.user?.id;
-    setStatus({ user });
-    if (user && changed) void syncNow();
+  if (!syncConfigured) return () => {};
+  let stopped = false;
+  let unsubscribe = () => {};
+  void getSupabase().then((sb) => {
+    if (!sb || stopped) return;
+    const { data: sub } = sb.auth.onAuthStateChange((_event, session) => {
+      const user = session?.user ? { id: session.user.id, email: session.user.email } : null;
+      const changed = user?.id !== status.user?.id;
+      setStatus({ user });
+      if (user && changed) void syncNow();
+    });
+    unsubscribe = () => sub.subscription.unsubscribe();
   });
 
   let timer: ReturnType<typeof setTimeout> | null = null;
@@ -134,7 +142,8 @@ export function startSync(): () => void {
   window.addEventListener("online", onOnline);
   document.addEventListener("visibilitychange", onVisibility);
   return () => {
-    sub.subscription.unsubscribe();
+    stopped = true;
+    unsubscribe();
     if (timer) clearTimeout(timer);
     clearInterval(interval);
     window.removeEventListener("wsl-dirty", soon);
@@ -146,7 +155,7 @@ export function startSync(): () => void {
 /* ------------------------------- Đăng nhập ------------------------------- */
 
 export async function sendLoginEmail(email: string) {
-  const sb = getSupabase();
+  const sb = await getSupabase();
   if (!sb) throw new Error("Chưa cấu hình Supabase");
   const { error } = await sb.auth.signInWithOtp({
     email,
@@ -156,13 +165,13 @@ export async function sendLoginEmail(email: string) {
 }
 
 export async function verifyLoginCode(email: string, token: string) {
-  const sb = getSupabase();
+  const sb = await getSupabase();
   if (!sb) throw new Error("Chưa cấu hình Supabase");
   const { error } = await sb.auth.verifyOtp({ email, token, type: "email" });
   if (error) throw error;
 }
 
 export async function signOut() {
-  await getSupabase()?.auth.signOut();
+  await (await getSupabase())?.auth.signOut();
   setStatus({ user: null, state: "idle" });
 }

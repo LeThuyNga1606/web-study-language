@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import {
   BookMarked,
   BookOpen,
+  CalendarDays,
   CircleAlert,
   House,
   Languages,
@@ -21,6 +22,7 @@ import { NAV_ITEMS, navHref, type NavKey } from "@/lib/nav";
 
 const ICONS: Record<NavKey, LucideIcon> = {
   dashboard: LayoutDashboard,
+  plan: CalendarDays,
   learn: BookOpen,
   review: Repeat,
   practice: Target,

@@ -1,6 +1,6 @@
 # KẾ HOẠCH THỰC HIỆN — WEB TỰ HỌC & LUYỆN THI VSTEP B2 / HSK 4 (HSK 3.0)
 
-> Phiên bản: 0.7 (GĐ 5: thi thử mô phỏng, đề tổng hợp, kiểm tra đầu vào — xem F03/F15/F16) — 02/12/2026
+> Phiên bản: 0.8 (GĐ 6: kế hoạch học theo ngày thi, gói offline, tối ưu tốc độ — xem F17/F19/F20) — 02/12/2026
 > Người dùng: 1 người (tự học), dùng trên máy tính **và** điện thoại.
 > Giao diện: **tiếng Việt**. Thi dự kiến: **tháng 6/2027**. Làm **khóa VSTEP B2 trước**, HSK 4 sau.
 
@@ -320,6 +320,7 @@ Mỗi khóa có **bộ menu riêng, đầy đủ**:
 - **Tác dụng:** Không phải tự nghĩ hôm nay học gì; biết có đang chậm tiến độ không.
 - **Cách thực hiện:** Thuật toán đơn giản chia số bài còn lại cho số ngày còn lại; tự điều chỉnh khi bị chậm.
 - **Hoàn thành khi:** Dashboard hiện "Việc hôm nay" đúng theo kế hoạch.
+- **Đã làm (GĐ 6):** `src/lib/plan/schedule.ts` (hàm thuần, có test). Tính lại MỖI LẦN mở trang từ tiến độ thật nên tự điều chỉnh. Giai đoạn: học bài → luyện thi (~35% thời gian còn lại, xoay Nghe/Đọc/Viết/Nói/Sổ lỗi sai) → nước rút 3 ngày cuối → ngày thi; mỗi ngày có khối ôn flashcard (25% quỹ phút); thi thử mỗi 14 ngày (7 ngày trong 28 ngày cuối); bỏ qua ngày nghỉ trong tuần (Cài đặt). Học chậm → cảnh báo cần bao nhiêu phút/ngày. Trang `/<khóa>/plan` + khối "Kế hoạch hôm nay" ở Tổng quan. Giới hạn: bài chưa có nội dung vẫn được xếp lịch nhưng gắn "Sắp có".
 
 ### F18. Từ điển & sổ từ vựng
 - **Mô tả:** Danh sách từ vựng của khóa (VSTEP: từ B1–B2 theo chủ đề; HSK: từ cấp 1–4 theo chuẩn HSK 3.0), trạng thái đã học/đang học/chưa học, tìm kiếm.
@@ -332,12 +333,15 @@ Mỗi khóa có **bộ menu riêng, đầy đủ**:
 - **Tác dụng:** Tùy biến theo thói quen; không mất dữ liệu.
 - **Cách thực hiện:** API key lưu ở biến môi trường server (không lưu ở trình duyệt).
 - **Hoàn thành khi:** Sao lưu/khôi phục thành công.
+- **Đã làm (GĐ 6):** sao lưu/khôi phục JSON, ngày nghỉ trong tuần, **xóa dữ liệu học từng khóa** (có hộp xác nhận; nếu đã đăng nhập thì bản trên đám mây tải lại ở lần đồng bộ sau). Giao diện chỉ có chế độ sáng (theo yêu cầu).
 
 ### F20. PWA & dùng trên điện thoại
 - **Mô tả:** Cài web lên màn hình chính, mở toàn màn hình như app; ôn flashcard và đọc lý thuyết đã tải khi offline.
 - **Tác dụng:** Tận dụng thời gian rảnh (đi xe, chờ đợi) để ôn tập, kể cả khi mất mạng.
 - **Cách thực hiện:** `manifest.json`, service worker (Serwist), cache nội dung bài học, hàng đợi đồng bộ khi offline.
 - **Hoàn thành khi:** Cài được trên Android và iPhone; tắt mạng vẫn ôn được thẻ.
+- **Đã làm (GĐ 6):** nút **Tải gói offline** (Cài đặt) lưu sẵn mọi trang + file JS/CSS + audio Nghe của khóa vào Cache Storage (`src/lib/offline/pack.ts`); service worker viết tay (`public/sw.js`): trang "mạng trước, tối đa 4 giây", file tĩnh/audio "cache trước", audio hỗ trợ Range để tua. Playwright kiểm tra: tải gói → tắt mạng → mở bài học, đề luyện, thi thử, audio có tua, làm bài vẫn ghi tiến độ. Giới hạn: chấm AI và đồng bộ cần mạng; Safari/iOS có thể tự xóa cache nếu lâu không mở.
+- **Tối ưu tốc độ (GĐ 6):** bỏ next/font Noto Sans SC (CSS mỗi trang 314 KB → 42 KB giải nén; chữ Hán dùng phông có sẵn trên máy), nạp muộn thư viện Supabase (~64 KB nén) khỏi đường tải đầu. JS còn ~1,1 MB giải nén mỗi trang (~400 KB nén).
 
 ### F21. Sổ tay ngữ pháp (mới — bổ sung sau review)
 - **Mô tả:** Trang tra cứu toàn bộ điểm ngữ pháp của khóa, không phụ thuộc thứ tự bài: tìm kiếm, lọc theo nhóm/cấp/bài; mỗi điểm hiển thị **mức thành thạo** (màu đỏ/vàng/xanh), số lần sai, link về bài học và nút "Luyện điểm này" (10 câu theo 5 bậc ở mục 7.3d).

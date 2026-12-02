@@ -127,6 +127,7 @@ export type CourseSettings = {
   examDate?: string; // YYYY-MM-DD
   newCardsPerDay: number;
   minutesPerDay: number;
+  restDays?: number[]; // ngày nghỉ trong tuần (0 = Chủ nhật … 6 = Thứ bảy) — kế hoạch học bỏ qua
 };
 
 export const DEFAULT_SETTINGS: CourseSettings = { newCardsPerDay: 20, minutesPerDay: 45 };

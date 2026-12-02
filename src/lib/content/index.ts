@@ -7,6 +7,7 @@ import {
   loadLesson,
   loadMock,
   loadMockDefs,
+  loadOfflinePack,
   loadPlacement,
   loadPracticeParts,
   loadTheoryIndex,
@@ -77,4 +78,9 @@ export async function getPlacement(slug: CourseSlug) {
 export async function getBank(slug: CourseSlug, examPart: string) {
   "use cache";
   return loadBank(slug, examPart);
+}
+
+export async function getOfflinePack(slug: CourseSlug) {
+  "use cache";
+  return loadOfflinePack(slug);
 }

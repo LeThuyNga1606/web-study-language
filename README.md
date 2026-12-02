@@ -59,6 +59,12 @@ Chấm **Nói** luôn dùng Gemini (cần `GEMINI_API_KEY`) vì Claude không ng
 3. **Deploy**. Mỗi lần push lên GitHub, Vercel tự build lại.
 4. Trên điện thoại: mở địa chỉ web → menu trình duyệt → **Thêm vào màn hình chính**.
 
+## Học offline & kế hoạch học
+
+- **Cài đặt → Học offline → Tải gói offline**: lưu sẵn bài học, đề luyện và audio của khóa vào máy để học khi không có mạng (chỉ hoạt động trên bản đã build / đã đưa lên mạng, không phải `npm run dev`). Chấm bài bằng AI và đồng bộ cần có mạng.
+- **Cài đặt**: đặt ngày thi, số phút/ngày, ngày nghỉ → mục **Kế hoạch** lập lịch từng ngày và tự điều chỉnh theo tiến độ.
+- **Cài đặt → Xóa dữ liệu khóa này**: xóa tiến độ trên máy (nên tải file sao lưu trước).
+
 ## Cấu trúc chính
 
 - `content/vstep-b2/`, `content/hsk4/` — nội dung 2 khóa (tách biệt): `course.json`, `exams/*.json`, `lessons/<id>/`
@@ -71,4 +77,5 @@ Chấm **Nói** luôn dùng Gemini (cần `GEMINI_API_KEY`) vì Claude không ng
 - `content/<khóa>/question-bank/<đề>/<phần>.json` — câu luyện thi theo phần (F13); `content/<khóa>/practice/*.json` — chiến thuật từng phần
 - `public/audio/` — audio bài Nghe (tạo bằng `scripts/generate_audio.py`)
 - `src/lib/ai/` — chấm bài Viết (Gemini / Claude) & bài Nói (Gemini nghe audio), `src/app/api/ai/*` — API chấm
+- `src/lib/plan/` — thuật toán kế hoạch học theo ngày thi; `src/lib/offline/` — tải gói offline (service worker ở `public/sw.js`)
 - `src/lib/speech/` — ghi âm (MediaRecorder), nhận dạng giọng nói của trình duyệt, lưu file ghi âm (IndexedDB)

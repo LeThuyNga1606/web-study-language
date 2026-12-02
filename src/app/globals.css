@@ -53,7 +53,7 @@
   --color-warn: var(--warn);
   --color-warn-soft: var(--warn-soft);
   --font-sans: var(--font-vi), system-ui, sans-serif;
-  --font-zh: var(--font-noto-sc), "Microsoft YaHei", "PingFang SC", sans-serif;
+  --font-zh: "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", "Source Han Sans SC", "WenQuanYi Micro Hei", sans-serif;
 }
 
 /* Khoảng cách dòng thoáng hơn (tiếng Việt có dấu cần nhiều khoảng trống hơn) */

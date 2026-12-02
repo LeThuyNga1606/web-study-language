@@ -8,6 +8,7 @@ import { mastery } from "@/lib/bank";
 import { buildQueue } from "@/lib/srs";
 import { getSettings, isLessonDone, newCardsLeftToday, streakDays } from "@/lib/store/actions";
 import { todayKey, useCourseData } from "@/lib/store/store";
+import { planFromData, type PlanLessonMeta } from "@/lib/plan/from-data";
 import { LESSON_STEPS } from "./lesson-progress";
 
 const SKILLS: { key: string; label: string }[] = [
@@ -31,11 +32,15 @@ export function Dashboard({
   courseId,
   lessons,
   theory,
+  planLessons,
+  mockId,
 }: {
   course: string;
   courseId: string;
   lessons: { id: string; title: string }[];
   theory: Record<string, TheoryIndexEntry>;
+  planLessons: PlanLessonMeta[];
+  mockId?: string;
 }) {
   const data = useCourseData(courseId);
   if (!data) return <div className="h-96 animate-pulse rounded-2xl bg-card" />;
@@ -46,6 +51,9 @@ export function Dashboard({
   const minutesToday = Math.round((today?.seconds ?? 0) / 60);
   const streak = streakDays(data, now);
   const days = settings.examDate ? daysUntil(settings.examDate, now) : null;
+
+  const planRes = planFromData(data, planLessons, mockId, now);
+  const planToday = planRes?.plan.days.find((d) => d.date === planRes.today);
 
   const cards = Object.values(data.cards);
   const queue = buildQueue(cards, newCardsLeftToday(data), now);
@@ -83,6 +91,35 @@ export function Dashboard({
         <Tile icon={<Flame size={18} />} value={`${streak}`} label="ngày học liên tiếp" />
         <Tile icon={<Timer size={18} />} value={`${minutesToday}/${settings.minutesPerDay}`} label="phút hôm nay" />
       </div>
+
+      {/* Kế hoạch hôm nay (F17) */}
+      {planToday && (
+        <section className="rounded-2xl border-2 border-accent/40 bg-card p-5 shadow-sm" data-testid="plan-today">
+          <div className="flex items-center justify-between gap-2">
+            <h2 className="text-lg font-bold">Kế hoạch hôm nay</h2>
+            <Link href={`/${course}/plan`} className="text-sm font-medium text-accent hover:underline">
+              Xem cả kế hoạch →
+            </Link>
+          </div>
+          {!planRes!.plan.onTrack && <p className="mt-2 rounded-xl bg-warn-soft px-3 py-2 text-sm text-warn">{planRes!.plan.message}</p>}
+          <ul className="mt-3 flex flex-col gap-1.5">
+            {planToday.tasks.map((t, i) => (
+              <li key={i}>
+                {t.href && t.ready ? (
+                  <Link href={`/${course}/${t.href}`} className="flex items-center gap-2 rounded-xl bg-accent-soft/60 px-3 py-2 text-sm hover:ring-2 hover:ring-accent">
+                    <span className="flex-1">{t.label}</span>
+                    {t.minutes > 0 && <span className="text-xs text-muted">{t.minutes}′</span>}
+                  </Link>
+                ) : (
+                  <div className="flex items-center gap-2 rounded-xl bg-accent-soft/60 px-3 py-2 text-sm">
+                    <span className="flex-1">{t.label}</span>
+                  </div>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {/* Việc hôm nay */}
       <section className="rounded-2xl border border-border bg-card p-5 shadow-sm">

@@ -6,7 +6,7 @@ import type { GradeSpeakingMeta, ShadowFeedback, SpeakingFeedback } from "./spea
 
 /** Gọi API chấm bài Viết (kèm phiên đăng nhập Supabase nếu có). */
 export async function requestWritingGrade(input: GradeWritingRequest): Promise<WritingFeedback> {
-  const token = (await getSupabase()?.auth.getSession())?.data.session?.access_token;
+  const token = (await (await getSupabase())?.auth.getSession())?.data.session?.access_token;
   const res = await fetch("/api/ai/grade-writing", {
     method: "POST",
     headers: { "Content-Type": "application/json", ...(token ? { Authorization: `Bearer ${token}` } : {}) },
@@ -29,7 +29,7 @@ export async function requestSpeakingGrade<M extends GradeSpeakingMeta["mode"]>(
   clips: Blob[],
   durationSec = 0,
 ): Promise<M extends "shadow" ? ShadowFeedback : SpeakingFeedback> {
-  const token = (await getSupabase()?.auth.getSession())?.data.session?.access_token;
+  const token = (await (await getSupabase())?.auth.getSession())?.data.session?.access_token;
   const form = new FormData();
   form.set("meta", JSON.stringify(meta));
   form.set("durationSec", String(Math.round(durationSec)));

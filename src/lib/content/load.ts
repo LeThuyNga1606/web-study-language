@@ -564,3 +564,32 @@ export async function validateAllContent(): Promise<{ errors: string[]; checked:
 
   return { errors, checked };
 }
+
+export type OfflinePack = { pages: string[]; audio: string[] };
+
+/** Mọi trang + file audio của một khóa — để nút "Tải gói offline" lưu sẵn vào máy. */
+export async function loadOfflinePack(slug: CourseSlug): Promise<OfflinePack> {
+  const [course, available, parts, mocks] = await Promise.all([loadCourse(slug), loadAvailableLessons(slug), loadPracticeParts(slug), loadMockDefs(slug)]);
+  const base = `/${slug}`;
+  const pages = [
+    base,
+    `${base}/plan`,
+    `${base}/learn`,
+    `${base}/review`,
+    `${base}/practice`,
+    `${base}/speaking`,
+    `${base}/mock`,
+    `${base}/mock/placement`,
+    `${base}/grammar`,
+    `${base}/vocab`,
+    `${base}/mistakes`,
+    `${base}/settings`,
+    `${base}/menu`,
+    ...course.lessons.filter((l) => available.includes(l.id)).flatMap((l) => [`${base}/learn/${l.id}`, `${base}/learn/${l.id}/exercises`, `${base}/learn/${l.id}/apply`, `${base}/learn/${l.id}/summary`]),
+    ...parts.map((p) => `${base}/practice/${p.examPart}`),
+    ...mocks.map((m) => `${base}/mock/${m.id}`),
+  ];
+  const audioDir = path.join(process.cwd(), "public", "audio", slug);
+  const audio = (await exists(audioDir)) ? (await readdir(audioDir)).filter((f) => f.endsWith(".mp3")).sort().map((f) => `/audio/${slug}/${f}`) : [];
+  return { pages: [...new Set(pages)], audio };
+}

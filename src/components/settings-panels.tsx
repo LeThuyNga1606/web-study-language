@@ -1,11 +1,12 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
-import { CloudOff, Download, LogOut, RefreshCw, Upload } from "lucide-react";
+import { useEffect, useState, type ReactNode } from "react";
+import { CloudDownload, CloudOff, Download, LogOut, RefreshCw, Trash2, Upload } from "lucide-react";
 import { COURSES } from "@/lib/courses";
+import { clearPack, downloadPack, offlineSupported, packStatus, type Pack, type PackProgress, type PackStatus } from "@/lib/offline/pack";
 import { updateSettings, useSettings } from "@/lib/store/actions";
 import { readCourse, replaceCourse } from "@/lib/store/store";
-import type { CourseData } from "@/lib/store/types";
+import { emptyCourseData, type CourseData } from "@/lib/store/types";
 import { sendLoginEmail, signOut, syncNow, useSyncStatus, verifyLoginCode } from "@/lib/sync/client";
 
 function Panel({ title, children }: { title: string; children: ReactNode }) {
@@ -17,6 +18,7 @@ function Panel({ title, children }: { title: string; children: ReactNode }) {
   );
 }
 
+const WEEKDAYS = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
 const input = "rounded-xl border-2 border-border bg-card px-3 py-1.5 outline-none focus:border-accent";
 
 export function CourseSettingsPanel({ courseId }: { courseId: string }) {
@@ -52,7 +54,26 @@ export function CourseSettingsPanel({ courseId }: { courseId: string }) {
           />
         </label>
       </div>
-      <p className="mt-3 text-sm text-muted">Tự lưu. Kế hoạch học chi tiết theo ngày thi (F17) sẽ có ở GĐ 6.</p>
+      <fieldset className="mt-4">
+        <legend className="text-sm font-medium">Ngày nghỉ trong tuần (kế hoạch học sẽ bỏ qua)</legend>
+        <div className="mt-2 flex flex-wrap gap-2">
+          {WEEKDAYS.map((label, day) => {
+            const on = (s.restDays ?? []).includes(day);
+            return (
+              <label key={day} className={`cursor-pointer rounded-full border-2 px-3 py-1 text-sm font-medium ${on ? "border-accent bg-accent text-accent-foreground" : "border-border"}`}>
+                <input
+                  type="checkbox"
+                  className="sr-only"
+                  checked={on}
+                  onChange={() => updateSettings(courseId, { restDays: on ? (s.restDays ?? []).filter((x) => x !== day) : [...(s.restDays ?? []), day] })}
+                />
+                {label}
+              </label>
+            );
+          })}
+        </div>
+      </fieldset>
+      <p className="mt-3 text-sm text-muted">Tự lưu. Kế hoạch từng ngày xem ở mục &quot;Kế hoạch&quot;.</p>
     </Panel>
   );
 }
@@ -142,6 +163,107 @@ export function AccountPanel() {
           </div>
         </form>
       )}
+      {msg && <p className="mt-3 text-sm">{msg}</p>}
+    </Panel>
+  );
+}
+
+export function OfflinePanel({ pack }: { pack: Pack }) {
+  const [status, setStatus] = useState<PackStatus | null>(null);
+  const [progress, setProgress] = useState<PackProgress | null>(null);
+  const [msg, setMsg] = useState<string | null>(null);
+  const [supported, setSupported] = useState(true);
+
+  useEffect(() => {
+    // Cache Storage chỉ có ở trình duyệt → kiểm tra sau khi mount (chạy bất đồng bộ để tránh render dồn)
+    void (async () => {
+      if (!offlineSupported()) return setSupported(false);
+      setStatus(await packStatus(pack));
+    })();
+  }, [pack]);
+
+  async function download() {
+    setMsg(null);
+    setProgress({ done: 0, total: pack.pages.length + pack.audio.length, label: "" });
+    try {
+      const { failed } = await downloadPack(pack, setProgress);
+      setMsg(failed.length ? `Đã tải xong, nhưng ${failed.length} mục lỗi (thử lại khi có mạng ổn định).` : "Đã tải xong! Bạn có thể học khi không có mạng.");
+    } catch (e) {
+      setMsg(`Lỗi: ${(e as Error).message}`);
+    } finally {
+      setProgress(null);
+      setStatus(await packStatus(pack));
+    }
+  }
+
+  const complete = status && status.pagesCached === status.pagesTotal && status.audioCached === status.audioTotal;
+  return (
+    <Panel title="Học offline">
+      {!supported ? (
+        <p className="text-sm text-muted">Trình duyệt này không hỗ trợ lưu offline.</p>
+      ) : (
+        <div className="flex flex-col gap-3">
+          <p className="text-sm text-muted">
+            Tải sẵn tất cả bài học, đề luyện{pack.audio.length ? ` và ${pack.audio.length} file audio Nghe` : ""} của khóa này vào máy. Tiến độ học luôn lưu trên máy nên làm bài offline vẫn được ghi nhận; chấm bài bằng AI và đồng bộ cần có mạng.
+          </p>
+          {status && (
+            <p className="text-sm" data-testid="offline-status">
+              {complete ? "✓ Đã có đủ gói offline." : "Đã tải: "}
+              {!complete && `${status.pagesCached}/${status.pagesTotal} trang${status.audioTotal ? ` · ${status.audioCached}/${status.audioTotal} audio` : ""}`}
+            </p>
+          )}
+          {progress && (
+            <div>
+              <div className="h-3 overflow-hidden rounded-full bg-accent-soft">
+                <div className="h-full rounded-full bg-accent transition-all" style={{ width: `${Math.min(100, (progress.done / Math.max(1, progress.total)) * 100)}%` }} />
+              </div>
+              <p className="mt-1 text-xs text-muted">
+                Đang tải {progress.done}/{progress.total}…
+              </p>
+            </div>
+          )}
+          <div className="flex flex-wrap gap-2">
+            <button type="button" disabled={!!progress} onClick={() => void download()} className="inline-flex items-center gap-1 rounded-xl bg-accent px-4 py-2 font-semibold text-accent-foreground disabled:opacity-50">
+              <CloudDownload size={16} /> {complete ? "Cập nhật gói offline" : "Tải gói offline"}
+            </button>
+            <button
+              type="button"
+              disabled={!!progress}
+              onClick={async () => {
+                await clearPack();
+                setStatus(await packStatus(pack));
+                setMsg("Đã xóa dữ liệu offline (tiến độ học vẫn được giữ).");
+              }}
+              className="rounded-xl border-2 border-border px-4 py-2 font-semibold disabled:opacity-50"
+            >
+              Xóa gói offline
+            </button>
+          </div>
+          {msg && <p className="text-sm">{msg}</p>}
+        </div>
+      )}
+    </Panel>
+  );
+}
+
+export function ResetPanel({ courseId, courseName }: { courseId: string; courseName: string }) {
+  const [msg, setMsg] = useState<string | null>(null);
+  return (
+    <Panel title="Xóa dữ liệu học">
+      <p className="text-sm text-muted">
+        Xóa toàn bộ tiến độ, thẻ ghi nhớ, sổ lỗi sai, bài viết/nói của khóa <strong>{courseName}</strong> trên máy này. Nên tải file sao lưu trước. Nếu đã đăng nhập, bản đã đồng bộ trên đám mây sẽ được tải lại ở lần đồng bộ sau.
+      </p>
+      <button
+        type="button"
+        onClick={() => {
+          if (!window.confirm(`Xóa TOÀN BỘ dữ liệu học khóa ${courseName} trên máy này? Không thể hoàn tác.`)) return;
+          replaceCourse(courseId, emptyCourseData());
+          setMsg("Đã xóa dữ liệu học của khóa này trên máy.");
+        }}
+        className="mt-3 inline-flex items-center gap-1 rounded-xl border-2 border-danger px-4 py-2 font-semibold text-danger"
+      >
+        <Trash2 size={16} /> Xóa dữ liệu khóa này
+      </button>
       {msg && <p className="mt-3 text-sm">{msg}</p>}
     </Panel>
   );

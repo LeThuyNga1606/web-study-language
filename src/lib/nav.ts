@@ -4,6 +4,7 @@
  */
 export type NavKey =
   | "dashboard"
+  | "plan"
   | "learn"
   | "review"
   | "practice"
@@ -26,6 +27,7 @@ export type NavItem = {
 
 export const NAV_ITEMS: NavItem[] = [
   { key: "dashboard", segment: "", label: "Tổng quan", features: "F02", phase: "GĐ 2", description: "Đếm ngược ngày thi, việc hôm nay, kỹ năng, điểm yếu, chuỗi ngày học.", primary: true },
+  { key: "plan", segment: "plan", label: "Kế hoạch", features: "F17", phase: "GĐ 6", description: "Lịch học từng ngày từ nay đến ngày thi, tự điều chỉnh theo tiến độ." },
   { key: "learn", segment: "learn", label: "Học", features: "F04–F10", phase: "GĐ 1", description: "Lý thuyết, kiểm tra nhanh, bài tập có giải thích, áp dụng thực tế, tổng kết.", primary: true },
   { key: "review", segment: "review", label: "Ôn tập", features: "F11", phase: "GĐ 2", description: "Flashcard lặp lại ngắt quãng (FSRS): từ vựng, mẫu câu, chữ Hán, lỗi sai.", primary: true },
   { key: "practice", segment: "practice", label: "Luyện thi", features: "F13, F15", phase: "GĐ 3", description: "Luyện từng phần của đề (chế độ Học / Thi) và đề tổng hợp.", primary: true },
