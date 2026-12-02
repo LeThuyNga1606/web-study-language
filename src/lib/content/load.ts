@@ -15,6 +15,7 @@ import {
 import { ExamFormatSchema, type ExamFormat } from "../../schemas/exam";
 import { QuestionSchema, type Question } from "../../schemas/question";
 import { PartGuideSchema, type PartGuide } from "../../schemas/practice";
+import { MockDefSchema, type MockDef } from "../../schemas/mock";
 
 /**
  * Đọc & kiểm tra nội dung trong /content.
@@ -112,6 +113,120 @@ export async function loadTheoryIndex(slug: CourseSlug): Promise<Record<string, 
   for (const g of await loadGuides(slug))
     index[g.id] = { id: g.id, lessonId: "", anchor: "chien-thuat", title: g.title, summary: g.summary, kind: "strategy", href: `/practice/${g.examPart}#chien-thuat` };
   return index;
+}
+
+/* ------------------------------ Thi thử (F16, F15) & đầu vào (F03) ------------------------------ */
+
+export type MockPart = { id: string; name: string; examPart: string; type: string; questions: Question[] };
+export type MockSection = {
+  id: string;
+  name: string;
+  nameVi: string;
+  minutes: number;
+  lockOnFinish: boolean;
+  allowBack: boolean;
+  parts: MockPart[];
+};
+export type MockBundle = {
+  def: MockDef;
+  exam: ExamFormat;
+  sections: MockSection[];
+  /** Bài kiểm tra đầu vào: id câu → bài học chứa câu đó (để gợi ý bài có thể bỏ qua) */
+  lessonOf?: Record<string, string>;
+};
+
+export async function loadMockDefs(slug: CourseSlug): Promise<MockDef[]> {
+  const file = path.join(courseDir(slug), "mock-tests", "mocks.json");
+  return (await exists(file)) ? parseFile(file, z.array(MockDefSchema)) : [];
+}
+
+const SINGLE_PICK_TYPES = new Set(["letter", "essay", "short_writing", "open_speaking"]);
+
+/** Ghép một đề thi thử từ ngân hàng câu theo cấu hình đề. Phần chưa có câu → bỏ khỏi đề. */
+export async function loadMock(slug: CourseSlug, mockId: string): Promise<MockBundle | null> {
+  const def = (await loadMockDefs(slug)).find((m) => m.id === mockId);
+  if (!def) return null;
+  const exam = await loadExam(slug, def.examId);
+  const sections: MockSection[] = [];
+  for (const s of exam.sections) {
+    const parts: MockPart[] = [];
+    for (const p of s.parts) {
+      const examPart = `${def.examId}.${s.id}.${p.id}`;
+      let qs = await loadBank(slug, examPart);
+      if (!qs.length) continue;
+      if (SINGLE_PICK_TYPES.has(p.type)) qs = [qs[(def.pick[p.id] ?? 0) % qs.length]];
+      parts.push({ id: p.id, name: p.name, examPart, type: p.type, questions: qs });
+    }
+    if (parts.length)
+      sections.push({ id: s.id, name: s.name, nameVi: s.nameVi, minutes: s.minutes, lockOnFinish: s.lockOnFinish, allowBack: s.allowBack, parts });
+  }
+  return sections.length ? { def, exam, sections } : null;
+}
+
+/** Bài kiểm tra đầu vào (~20 phút): ngữ pháp & từ vựng từ các bài đã có + 1 bài đọc + vài đoạn nghe. */
+export async function loadPlacement(slug: CourseSlug): Promise<MockBundle | null> {
+  const course = await loadCourse(slug);
+  const defs = await loadMockDefs(slug);
+  const examId = defs[0]?.examId ?? course.exams[0];
+  const exam = await loadExam(slug, examId);
+  const sections: MockSection[] = [];
+
+  // 1. Ngữ pháp & từ vựng: tối đa 6 câu đơn dễ–vừa mỗi bài
+  const gv: Question[] = [];
+  const lessonOf: Record<string, string> = {};
+  for (const l of course.lessons.toSorted((a, b) => a.order - b.order)) {
+    const b = await loadLesson(slug, l.id);
+    if (!b) continue;
+    const picked = b.exercises
+      .filter(
+        (q) =>
+          (q.type === "single_choice" || q.type === "fill_blank" || q.type === "word_bank_fill") &&
+          q.difficulty <= 3 &&
+          (q.skill === "grammar" || q.skill === "vocabulary"),
+      )
+      .slice(0, 6);
+    for (const q of picked) lessonOf[q.id] = l.id;
+    gv.push(...picked);
+  }
+  if (gv.length)
+    sections.push({
+      id: "grammar",
+      name: "Grammar & Vocabulary",
+      nameVi: "Ngữ pháp & từ vựng",
+      minutes: 10,
+      lockOnFinish: false,
+      allowBack: true,
+      parts: [{ id: "GV", name: "Ngữ pháp & từ vựng", examPart: `${examId}.placement.GV`, type: "mixed", questions: gv }],
+    });
+
+  // 2. Đọc: bài đọc đầu tiên của đề
+  const reading = exam.sections.find((s) => s.id === "reading");
+  const rp = reading?.parts[0];
+  const r1 = rp ? await loadBank(slug, `${examId}.reading.${rp.id}`) : [];
+  if (rp && r1.length)
+    sections.push({
+      id: "reading",
+      name: "Reading",
+      nameVi: "Đọc",
+      minutes: 10,
+      lockOnFinish: false,
+      allowBack: true,
+      parts: [{ id: rp.id, name: rp.name, examPart: `${examId}.reading.${rp.id}`, type: "reading_passage", questions: r1.slice(0, 1) }],
+    });
+
+  // 3. Nghe: 4 thông báo ngắn + 1 hội thoại
+  const listening = exam.sections.find((s) => s.id === "listening");
+  if (listening) {
+    const [p1, p2] = listening.parts;
+    const l1 = p1 ? await loadBank(slug, `${examId}.listening.${p1.id}`) : [];
+    const l2 = p2 ? await loadBank(slug, `${examId}.listening.${p2.id}`) : [];
+    const parts: MockPart[] = [];
+    if (l1.length) parts.push({ id: p1.id, name: p1.name, examPart: `${examId}.listening.${p1.id}`, type: "listening_group", questions: l1.slice(0, 4) });
+    if (l2.length) parts.push({ id: p2.id, name: p2.name, examPart: `${examId}.listening.${p2.id}`, type: "listening_group", questions: l2.slice(0, 1) });
+    if (parts.length) sections.push({ id: "listening", name: "Listening", nameVi: "Nghe", minutes: 8, lockOnFinish: true, allowBack: false, parts });
+  }
+  if (!sections.length) return null;
+  return { def: { id: "placement", name: "Kiểm tra đầu vào", description: "Bài test ngắn để biết trình độ hiện tại.", examId, pick: {} }, exam, sections, lessonOf };
 }
 
 /* ------------------------------ Luyện thi (F13) ------------------------------ */
@@ -397,6 +512,17 @@ export async function validateAllContent(): Promise<{ errors: string[]; checked:
             }
           }
         }
+      }
+    }
+
+    // 3c. Đề thi thử
+    const mocksFile = path.join(dir, "mock-tests", "mocks.json");
+    if (await exists(mocksFile)) {
+      const mocks = await tryParse(mocksFile, z.array(MockDefSchema));
+      for (const m of mocks ?? []) {
+        if (!course.exams.includes(m.examId)) errors.push(`${m.id}: examId "${m.examId}" không có trong khóa`);
+        for (const k of Object.keys(m.pick))
+          if (![...examParts.keys()].some((p) => p.endsWith(`.${k}`))) errors.push(`${m.id}: pick "${k}" không phải phần thi của đề`);
       }
     }
 

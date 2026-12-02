@@ -1,7 +1,7 @@
 "use client";
 
 import { mutate, readCourse, todayKey, useCourseData, type Touch } from "./store";
-import { DEFAULT_SETTINGS, type CardRecord, type CourseData, type CourseSettings, type LessonProgress, type SpeakingRecord, type StepKey, type WritingRecord } from "./types";
+import { DEFAULT_SETTINGS, type CardRecord, type CourseData, type CourseSettings, type LessonProgress, type AttemptRecord, type SpeakingRecord, type StepKey, type WritingRecord } from "./types";
 import { newFsrs, review, type Grade } from "../srs";
 
 /** Một kết quả chấm nhỏ nhất (câu đơn hoặc câu con). */
@@ -204,6 +204,34 @@ export function speakingsFor(d: CourseData | null, taskId: string) {
   return Object.values(d.speakings)
     .filter((w) => w.taskId === taskId)
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+}
+
+/* -------------------------------- Thi thử / đầu vào -------------------------------- */
+
+export function saveAttempt(courseId: string, rec: AttemptRecord) {
+  mutate(courseId, (d, touch) => {
+    d.attempts[rec.id] = { ...rec, updatedAt: "" };
+    touch("attempts", rec.id);
+  });
+}
+
+export function updateAttempt(courseId: string, id: string, fn: (a: AttemptRecord) => AttemptRecord) {
+  mutate(courseId, (d, touch) => {
+    const cur = d.attempts[id];
+    if (!cur) return;
+    const { updatedAt: _u, ...rest } = cur;
+    void _u;
+    d.attempts[id] = { ...fn(rest), updatedAt: "" };
+    touch("attempts", id);
+  });
+}
+
+/** Các lần thi của một đề, mới nhất trước. */
+export function attemptsFor(d: CourseData | null, mockId: string, kind?: AttemptRecord["kind"]): AttemptRecord[] {
+  if (!d) return [];
+  return Object.values(d.attempts)
+    .filter((a) => a.mockId === mockId && (!kind || a.kind === kind))
+    .sort((a, b) => b.startedAt.localeCompare(a.startedAt));
 }
 
 /* ------------------------------ Thời gian học ------------------------------ */

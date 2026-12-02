@@ -1,6 +1,6 @@
 # KẾ HOẠCH THỰC HIỆN — WEB TỰ HỌC & LUYỆN THI VSTEP B2 / HSK 4 (HSK 3.0)
 
-> Phiên bản: 0.6 (GĐ 4: luyện Nói — ghi âm, shadowing, phòng thi nói có giám khảo giọng máy, Gemini chấm audio — xem mục 11.3) — 01/12/2026
+> Phiên bản: 0.7 (GĐ 5: thi thử mô phỏng, đề tổng hợp, kiểm tra đầu vào — xem F03/F15/F16) — 02/12/2026
 > Người dùng: 1 người (tự học), dùng trên máy tính **và** điện thoại.
 > Giao diện: **tiếng Việt**. Thi dự kiến: **tháng 6/2027**. Làm **khóa VSTEP B2 trước**, HSK 4 sau.
 
@@ -294,6 +294,14 @@ Mỗi khóa có **bộ menu riêng, đầy đủ**:
 - **Hoàn thành khi:** Mỗi khóa có ≥ 10 đề tổng hợp.
 
 ### F16. Thi thử mô phỏng
+
+> **Đã làm (GĐ 5):** bộ máy thi (`src/components/exam/`): màn hình chờ (chọn Thi thật / Đề tổng hợp, chọn phần, thông tin thí sinh, toàn màn hình) →
+> hướng dẫn từng phần → làm bài → nộp phần (khóa) → báo cáo. Mỗi lần thi lưu liên tục (nhóm dữ liệu `attempts`, đồng bộ) kèm mốc thời gian thật của
+> phần → đóng tab / mất mạng mở lại vẫn làm tiếp, đồng hồ vẫn đúng. Nghe thi thật tự chạy (đọc câu hỏi → audio 1 lần → trả lời → nhóm kế);
+> Đọc có bảng điều hướng + đánh dấu câu; Viết 2 bài có đếm từ; Nói chạy liền 3 phần như phòng thi. Đếm số lần rời tab.
+> Báo cáo: điểm 4 kỹ năng (Nghe/Đọc quy đổi tuyến tính; Viết = (Task1 + 2×Task2)/3, Nói do AI chấm — chấm ở báo cáo, có thể thử lại),
+> điểm chung + bậc + đạt B2 hay chưa, thời gian từng phần, độ chính xác từng phần thi, điểm lý thuyết hay sai, xem lời giải, so sánh các lần thi.
+> Audio của bộ đề tự tạo ngắn hơn đề thật (~20 phút so với 40 phút).
 - **Mô tả:** Mô phỏng phòng thi trên máy:
   - Màn hình chờ + hướng dẫn giống thật, nhập thông tin thí sinh (tập thói quen).
   - Đồng hồ đếm ngược từng phần; hết giờ tự nộp và **khóa phần trước**.

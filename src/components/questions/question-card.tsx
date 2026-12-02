@@ -496,7 +496,7 @@ function ListeningBody({ q, value, onChange, revealed, examMode }: BodyProps<Ext
 
 type Sub = Extract<GradableQuestion, { type: "reading_passage" }>["questions"][number];
 
-function SubQuestions({
+export function SubQuestions({
   questions,
   value,
   onChange,

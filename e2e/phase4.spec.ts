@@ -48,7 +48,9 @@ test("trang Luyện nói: có đề thi & shadowing; ghi âm (micro giả lập)
   await page.getByRole("button", { name: "Dừng" }).click();
   await expect(page.locator("audio").first()).toBeVisible();
   await page.getByRole("button", { name: /Chấm phát âm bằng AI/ }).click();
-  await expect(page.getByText("82%")).toBeVisible();
+  await expect(page.getByText("Chấm phát âm (AI)")).toBeVisible();
+  await expect(page.getByText("82%", { exact: true })).toBeVisible();
+  await expect(page.getByText(/lần trước: 82%/)).toBeVisible(); // kết quả đã được lưu
   await expect(page.getByText("bỏ sót 'up'").first()).toBeVisible();
 });
 

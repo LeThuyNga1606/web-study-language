@@ -35,6 +35,15 @@ export default async function LearnPage({ params }: PageProps<"/[course]/learn">
         title="Lộ trình học"
         subtitle="Mỗi bài 4 bước: Lý thuyết (+ kiểm tra nhanh) → Bài tập có giải thích → Áp dụng thực tế → Tổng kết. Đạt ≥70% bài tập để mở bài tiếp theo."
       />
+      <Link
+        href={`/${course}/mock/placement`}
+        className="mb-4 flex items-center justify-between gap-3 rounded-2xl border-2 border-dashed border-accent/40 bg-accent-soft/40 px-4 py-3 text-sm transition hover:border-accent"
+      >
+        <span>
+          <strong>Chưa biết bắt đầu từ đâu?</strong> Làm bài kiểm tra đầu vào (~20 phút) để biết bài nào đã vững, có thể bỏ qua.
+        </span>
+        <span className="shrink-0 font-semibold text-accent">Làm kiểm tra →</span>
+      </Link>
       <ol className="flex flex-col gap-3">
         {lessons.map((l) => {
           const inner = (

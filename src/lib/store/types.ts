@@ -89,6 +89,40 @@ export type SpeakingRecord = {
   createdAt: string;
 };
 
+/** Kết quả một lần thi thử (F16) hoặc kiểm tra đầu vào (F03). */
+export type AttemptResult = {
+  scores: Partial<Record<"listening" | "reading" | "writing" | "speaking", number>>;
+  raw: Record<string, { correct: number; total: number }>; // theo kỹ năng / phần
+  parts: Record<string, { correct: number; total: number }>; // theo phần thi (L1, R2…)
+  weakTags: [string, number][]; // [tag lý thuyết, số lỗi]
+};
+
+/**
+ * Một lần thi. Lưu liên tục (đáp án, phần đang làm, giờ bắt đầu phần) để đóng tab / mất mạng vẫn làm tiếp được.
+ * `sectionStartedAt` là mốc thời gian thật (ms) → đồng hồ tính lại đúng khi mở lại.
+ */
+export type AttemptRecord = {
+  id: string;
+  kind: "mock" | "placement";
+  mockId: string;
+  mockName: string;
+  mode: "exam" | "relaxed"; // exam = thi thật (khóa phần, tự nộp); relaxed = đề tổng hợp (luyện)
+  status: "in_progress" | "submitted";
+  startedAt: string;
+  finishedAt?: string;
+  sections: string[]; // các phần được chọn, theo thứ tự
+  sectionIndex: number;
+  sectionStartedAt?: number;
+  answers: Record<string, unknown>; // id câu → câu trả lời (Response) hoặc id đề viết → bài viết (string)
+  clipKeys: Record<string, string[]>; // phần Nói → khóa file ghi âm (IndexedDB)
+  sectionSeconds: Record<string, number>; // thời gian thực dùng cho từng phần
+  tabLeaves: number; // số lần rời tab khi đang thi
+  candidate?: { name: string; code: string };
+  result?: AttemptResult;
+  writingFeedback?: Record<string, import("../ai/schema").WritingFeedback>;
+  speakingFeedback?: import("../ai/speaking").SpeakingFeedback;
+};
+
 export type CourseSettings = {
   examDate?: string; // YYYY-MM-DD
   newCardsPerDay: number;
@@ -107,6 +141,7 @@ export type Collections = {
   settings: CourseSettings;
   writings: WritingRecord;
   speakings: SpeakingRecord;
+  attempts: AttemptRecord;
 };
 
 export type CollectionName = keyof Collections;
@@ -121,6 +156,7 @@ export const COLLECTIONS: CollectionName[] = [
   "settings",
   "writings",
   "speakings",
+  "attempts",
 ];
 
 export type CourseData = {
@@ -139,5 +175,6 @@ export function emptyCourseData(): CourseData {
     settings: {},
     writings: {},
     speakings: {},
+    attempts: {},
   };
 }
