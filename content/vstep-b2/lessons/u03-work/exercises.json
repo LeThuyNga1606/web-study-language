@@ -1,0 +1,650 @@
+[
+  {
+    "id": "u03-q01",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "prompt": "The company has advertised a ___ for a marketing assistant.",
+    "options": [
+      "vacation",
+      "vacancy",
+      "vocation",
+      "variety"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "_vacation_ = kỳ nghỉ.",
+      "2": "_vocation_ = nghề/thiên hướng, không phải vị trí đang tuyển.",
+      "3": "_variety_ = sự đa dạng."
+    },
+    "explanation": "Collocation **advertise a vacancy** = đăng tuyển một vị trí còn trống; _vacancy_ (/ˈveɪkənsi/) dễ nhầm với _vacation_ (kỳ nghỉ).",
+    "theoryTags": [
+      "EN-VO-U03"
+    ]
+  },
+  {
+    "id": "u03-q02",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "prompt": "After ten years in the same position, she is hoping for a ___ to a managerial role.",
+    "options": [
+      "promotion",
+      "recruitment",
+      "commute",
+      "reference"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_recruitment_ = việc tuyển dụng (của công ty), không phải việc nhân viên được lên chức.",
+      "2": "_commute_ = đi lại hằng ngày để đi làm.",
+      "3": "_reference_ = thư/người giới thiệu."
+    },
+    "explanation": "**promotion to** + vị trí = sự thăng chức lên vị trí nào đó; _after ten years in the same position_ gợi ý mong muốn được lên chức.",
+    "theoryTags": [
+      "EN-VO-U03"
+    ]
+  },
+  {
+    "id": "u03-q03",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "bank": [
+      "resign",
+      "lay off",
+      "take on",
+      "commute",
+      "recruit"
+    ],
+    "prompt": "Because of the economic crisis, the factory had to ___ nearly 200 workers last year.",
+    "answer": 1,
+    "explanation": "_Because of the economic crisis… had to_ cho thấy hành động tiêu cực → **lay off** (cho nghỉ việc) nhiều công nhân. _resign_ là nội động từ (không có tân ngữ _workers_), _commute_ cũng vậy; _take on_ và _recruit_ (tuyển thêm) trái với ý nghĩa của câu.",
+    "theoryTags": [
+      "EN-VO-U03"
+    ]
+  },
+  {
+    "id": "u03-q04",
+    "type": "multi_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "Which words describe types of employment or working arrangements? Choose ALL correct answers.",
+    "options": [
+      "freelance",
+      "part-time",
+      "redundant",
+      "permanent",
+      "commute"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "**freelance** (làm tự do), **part-time** (bán thời gian), **permanent** (hợp đồng chính thức) đều là hình thức làm việc/hợp đồng. _redundant_ là tình trạng mất việc do công ty cắt giảm vị trí, còn _commute_ là hoạt động đi lại để đi làm.",
+    "theoryTags": [
+      "EN-VO-U03"
+    ]
+  },
+  {
+    "id": "u03-q05",
+    "type": "true_false",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "statement": "Câu sau dùng từ đúng: “He was made redundant because he often arrived late and ignored his manager's instructions.”",
+    "answer": false,
+    "explanation": "**made redundant** = mất việc vì công ty **không còn cần vị trí đó** (không phải lỗi cá nhân). Mất việc do vi phạm kỷ luật dùng **was dismissed / was sacked**.",
+    "theoryTags": [
+      "EN-VO-U03"
+    ]
+  },
+  {
+    "id": "u03-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 1,
+    "prompt": "A new factory ___ in the industrial zone next year.",
+    "options": [
+      "will build",
+      "will be built",
+      "is building",
+      "built"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Chủ động: nhà máy không tự xây.",
+      "2": "Chủ động tiếp diễn, sai nghĩa (nhà máy không tự xây).",
+      "3": "Quá khứ đơn chủ động, không hợp _next year_."
+    },
+    "explanation": "Nhà máy **được** xây và có mốc tương lai _next year_ → tương lai đơn bị động **will be built**.",
+    "theoryTags": [
+      "EN-GR-PASSIVE-TENSES"
+    ]
+  },
+  {
+    "id": "u03-q07",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "While I was waiting, my application ___ (consider) by the committee.",
+    "accepted": [
+      "was being considered"
+    ],
+    "explanation": "Hành động đang diễn ra tại một thời điểm trong quá khứ (_while I was waiting_) và hồ sơ **được** xem xét → quá khứ tiếp diễn bị động **was being considered**.",
+    "theoryTags": [
+      "EN-GR-PASSIVE-TENSES"
+    ]
+  },
+  {
+    "id": "u03-q08",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "All the candidates ___ by the panel at the moment.",
+    "options": [
+      "interview",
+      "are interviewing",
+      "are being interviewed",
+      "have interviewed"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Thiếu động từ be; câu không có thì rõ ràng.",
+      "1": "Chủ động: ứng viên không phải người phỏng vấn.",
+      "3": "Chủ động hoàn thành, và _at the moment_ cần thì tiếp diễn."
+    },
+    "explanation": "_at the moment_ → đang diễn ra; ứng viên **được** phỏng vấn → hiện tại tiếp diễn bị động **are being interviewed**.",
+    "theoryTags": [
+      "EN-GR-PASSIVE-TENSES"
+    ]
+  },
+  {
+    "id": "u03-q09",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu sau đúng ngữ pháp: “The meeting was happened at 9 a.m. yesterday.”",
+    "answer": false,
+    "explanation": "**happen** là nội động từ, không có bị động. Đúng: _The meeting **happened / took place** at 9 a.m. yesterday._",
+    "theoryTags": [
+      "EN-GR-PASSIVE-TENSES"
+    ]
+  },
+  {
+    "id": "u03-q10",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "Applications ___ by 5 p.m. on Friday.",
+    "options": [
+      "must submit",
+      "must be submitted",
+      "must be submitting",
+      "must have submitted"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Chủ động: hồ sơ không tự nộp.",
+      "2": "_be + V-ing_ không phải bị động.",
+      "3": "Modal perfect chủ động, không hợp với mốc tương lai _by 5 p.m. on Friday_."
+    },
+    "explanation": "Hồ sơ **được** nộp, sau modal → **must be + V3**: _must be submitted_.",
+    "theoryTags": [
+      "EN-GR-PASSIVE-ADVANCED"
+    ]
+  },
+  {
+    "id": "u03-q11",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "I really dislike ___ (tell) what to do by my manager.",
+    "accepted": [
+      "being told"
+    ],
+    "explanation": "Sau _dislike_ dùng V-ing; _I_ bị bảo làm gì nên bị động → **being + V3**: _being told_.",
+    "theoryTags": [
+      "EN-GR-PASSIVE-ADVANCED"
+    ]
+  },
+  {
+    "id": "u03-q12",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "The CEO is reported ___ her post last week after a scandal.",
+    "options": [
+      "to resign",
+      "to have resigned",
+      "to be resigned",
+      "to have been resigned"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "_to resign_ chỉ cùng lúc/tương lai, mâu thuẫn với _last week_.",
+      "2": "_resign_ là nội động từ nên không có bị động.",
+      "3": "_resign_ không có bị động."
+    },
+    "explanation": "Từ chức xảy ra **trước** thời điểm đưa tin (_last week_) → **to have + V3**; _resign_ là nội động từ nên dùng dạng chủ động: _to have resigned_.",
+    "theoryTags": [
+      "EN-GR-PASSIVE-REPORTING"
+    ]
+  },
+  {
+    "id": "u03-q13",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "People believe the firm lost millions last year. → The firm ___ millions last year.",
+    "options": [
+      "is believed to lose",
+      "is believed to have lost",
+      "was believed losing",
+      "is believed having lost"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "_to lose_ chỉ cùng lúc/tương lai, không hợp _last year_.",
+      "2": "Sau _was believed_ dùng to V, không dùng V-ing.",
+      "3": "Sau _is believed_ dùng to V, không dùng V-ing."
+    },
+    "explanation": "Việc mất tiền xảy ra **trước** thời điểm người ta tin (hiện tại) → **is believed to have lost**.",
+    "theoryTags": [
+      "EN-GR-PASSIVE-REPORTING"
+    ]
+  },
+  {
+    "id": "u03-q14",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "is",
+      "The",
+      "believed",
+      "company",
+      "founded",
+      "to",
+      "have",
+      "been",
+      "in",
+      "1990."
+    ],
+    "accepted": [
+      [
+        "The",
+        "company",
+        "is",
+        "believed",
+        "to",
+        "have",
+        "been",
+        "founded",
+        "in",
+        "1990."
+      ]
+    ],
+    "explanation": "Cấu trúc **S + is believed + to have been + V3**: bị động xảy ra trước thời điểm hiện tại — _The company **is believed to have been founded** in 1990._",
+    "theoryTags": [
+      "EN-GR-PASSIVE-REPORTING"
+    ]
+  },
+  {
+    "id": "u03-q15",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "I can't use my laptop today because I ___ at the repair shop.",
+    "options": [
+      "am having it repaired",
+      "am repairing it",
+      "have it repairing",
+      "am having repaired it"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Nghĩa là tự mình sửa, mâu thuẫn với việc máy đang ở tiệm sửa.",
+      "2": "Sai cấu trúc: sau tân ngữ vật phải là V3, không phải V-ing.",
+      "3": "Sai trật tự: tân ngữ _it_ phải đứng giữa have và V3."
+    },
+    "explanation": "Nhờ người khác sửa → **have + vật + V3**; đang diễn ra → **am having it repaired**.",
+    "theoryTags": [
+      "EN-GR-CAUSATIVE"
+    ]
+  },
+  {
+    "id": "u03-q16",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "The manager is going to have the contract ___ (check) by a lawyer.",
+    "accepted": [
+      "checked"
+    ],
+    "explanation": "**have + vật (the contract) + V3** → _have the contract **checked**_ (nhờ luật sư kiểm tra).",
+    "theoryTags": [
+      "EN-GR-CAUSATIVE"
+    ]
+  },
+  {
+    "id": "u03-q17",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "My boss got me ___ the report before the meeting.",
+    "options": [
+      "redo",
+      "to redo",
+      "redid",
+      "redone"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "**get + sb** cần _to V_ (còn _have sb V_ mới dùng V bare).",
+      "2": "Sai dạng: sau _get sb_ không dùng quá khứ.",
+      "3": "_get sth done_ dùng cho vật, ở đây tân ngữ là người (_me_)."
+    },
+    "explanation": "**get + sb + to V**: _got me **to redo** the report_ (sếp nhờ/khiến tôi làm lại báo cáo).",
+    "theoryTags": [
+      "EN-GR-CAUSATIVE"
+    ]
+  },
+  {
+    "id": "u03-q18",
+    "type": "word_bank_fill",
+    "skill": "grammar",
+    "difficulty": 2,
+    "bank": [
+      "has",
+      "cuts",
+      "is cutting",
+      "had cut"
+    ],
+    "prompt": "Nam never cuts his own hair. He always ___ his hair cut at the barber's.",
+    "answer": 0,
+    "explanation": "**have + vật + V3**: thói quen nhờ thợ cắt → hiện tại đơn **has** his hair cut. _cuts / is cutting_ nghĩa là tự cắt (và thiếu cấu trúc), _had cut_ sai thì và sai nghĩa.",
+    "theoryTags": [
+      "EN-GR-CAUSATIVE"
+    ]
+  },
+  {
+    "id": "u03-q19",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "Câu sau đúng ngữ pháp: “Yesterday I had my wallet stolen on the bus.”",
+    "answer": true,
+    "explanation": "**have + vật + V3** cũng dùng cho **điều không may xảy đến với mình**: _I had my wallet stolen_ = tôi bị mất ví (không ai được nhờ). Vật _my wallet_ đứng giữa _had_ và _stolen_.",
+    "theoryTags": [
+      "EN-GR-CAUSATIVE"
+    ]
+  },
+  {
+    "id": "u03-q20",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "Which sentences are grammatically correct? Choose ALL correct answers.",
+    "options": [
+      "The new employees are being trained by an experienced manager.",
+      "The position has been filled already.",
+      "She is said to have worked for three multinational companies.",
+      "The staff were made work overtime last week.",
+      "I am having my CV checked by a career adviser.",
+      "Several jobs will be disappeared next year."
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "(1) _are being trained_ — hiện tại tiếp diễn bị động ✓. (2) _has been filled_ — hiện tại hoàn thành bị động ✓. (3) _is said to have worked_ — việc làm xảy ra trước ✓. (4) Bị động của _make_ phải có **to**: _were made to work_ ✗. (5) _have + vật + V3_ ✓. (6) _disappear_ là nội động từ, không có bị động ✗ (_will disappear_).",
+    "theoryTags": [
+      "EN-GR-PASSIVE-TENSES",
+      "EN-GR-PASSIVE-ADVANCED",
+      "EN-GR-PASSIVE-REPORTING",
+      "EN-GR-CAUSATIVE"
+    ]
+  },
+  {
+    "id": "u03-q21",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "She was delighted ___ the job after such a long search.",
+    "options": [
+      "to be offered",
+      "to offer",
+      "offering",
+      "to have offered"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Chủ động: cô ấy là người nhận lời đề nghị chứ không phải người đề nghị.",
+      "2": "Sau _delighted_ dùng to V, không dùng V-ing.",
+      "3": "_to have offered_ là chủ động (cô ấy đã đề nghị), sai nghĩa."
+    },
+    "explanation": "Cô ấy **được** mời làm việc → nguyên mẫu bị động **to be offered**.",
+    "theoryTags": [
+      "EN-GR-PASSIVE-ADVANCED"
+    ]
+  },
+  {
+    "id": "u03-q22",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "Which sentence is the most suitable in a formal report where the person who closed the factory is not important?",
+    "options": [
+      "We have closed the factory in 2019.",
+      "The factory was closed in 2019.",
+      "Someone closed the factory in 2019.",
+      "The factory closed by the company in 2019."
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Hiện tại hoàn thành không đi với mốc _in 2019_, và nêu rõ người làm (_we_) là không cần thiết.",
+      "2": "Đúng ngữ pháp nhưng _someone_ nghe thiếu trang trọng và thừa.",
+      "3": "Thiếu động từ _was_: _closed by_ là dạng bị động cần có be."
+    },
+    "explanation": "Người làm không quan trọng + văn phong trang trọng + mốc đã kết thúc → quá khứ đơn bị động **was closed**.",
+    "theoryTags": [
+      "EN-GR-PASSIVE-TENSES"
+    ]
+  },
+  {
+    "id": "u03-q23",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "By the time I arrived at the interview, all the other candidates ___.",
+    "options": [
+      "had already been seen",
+      "already had seen",
+      "have already been seen",
+      "were already seeing"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Chủ động và sai trật tự (_had already seen_), nghĩa sai: ứng viên không phải người nhìn.",
+      "2": "Hiện tại hoàn thành không đi với _by the time I arrived_ (quá khứ).",
+      "3": "Quá khứ tiếp diễn chủ động, sai nghĩa."
+    },
+    "explanation": "**By the time + quá khứ đơn** → việc đã xảy ra trước → quá khứ hoàn thành; các ứng viên **được** gặp → bị động **had already been seen**.",
+    "theoryTags": [
+      "EN-GR-PASSIVE-TENSES"
+    ]
+  },
+  {
+    "id": "u03-q24",
+    "type": "reorder",
+    "skill": "writing",
+    "difficulty": 3,
+    "tokens": [
+      "advertised",
+      "to",
+      "I",
+      "position",
+      "am",
+      "for",
+      "the",
+      "sales",
+      "writing",
+      "apply",
+      "of",
+      "assistant",
+      "on",
+      "your",
+      "website."
+    ],
+    "accepted": [
+      [
+        "I",
+        "am",
+        "writing",
+        "to",
+        "apply",
+        "for",
+        "the",
+        "position",
+        "of",
+        "sales",
+        "assistant",
+        "advertised",
+        "on",
+        "your",
+        "website."
+      ]
+    ],
+    "explanation": "Mẫu câu mở thư xin việc: **I am writing to apply for the position of + chức danh + advertised on …**. _advertised_ là phân từ bị động rút gọn (= _which was advertised_).",
+    "theoryTags": [
+      "EN-WR-T1-APPLICATION",
+      "EN-GR-PASSIVE-ADVANCED"
+    ]
+  },
+  {
+    "id": "u03-q25",
+    "type": "passage_sentence_fill",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "vstep.writing.T1",
+    "passage": "Dear Mr Harris,\n\n[1] the position of Customer Service Assistant advertised on your company's website.\n\nI graduated from the University of Economics in 2022 with a degree in business administration. [2] as a sales assistant at a local electronics store, where I [3] to team leader in my second year.\n\nMy CV is enclosed, and my references [4] on request. I would welcome the opportunity to attend an interview at any time that suits you. [5]\n\n[6]\nNguyen Thu Ha",
+    "options": [
+      "I am writing to apply for",
+      "Since then, I have been working",
+      "was promoted",
+      "can be provided",
+      "I look forward to hearing from you.",
+      "Yours sincerely,",
+      "Yours faithfully,",
+      "I am writing to enquire about"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "explanation": "[1] Mở thư xin việc: _I am writing to **apply for**_ (không phải _enquire about_ — hỏi thông tin). [2] _Since then_ + việc vẫn tiếp tục → hiện tại hoàn thành tiếp diễn _have been working_. [3] _was promoted to team leader_ (quá khứ đơn bị động, mốc _in my second year_). [4] Tài liệu **có thể được** cung cấp → _can be provided_. [5] Câu kết mong hồi âm. [6] Thư mở bằng _Dear Mr Harris_ (biết tên) → **Yours sincerely** (không phải _Yours faithfully_).",
+    "theoryTags": [
+      "EN-WR-T1-APPLICATION",
+      "EN-GR-PASSIVE-TENSES"
+    ]
+  },
+  {
+    "id": "u03-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "vstep.reading",
+    "title": "The four-day week: a working experiment",
+    "passage": "For most of the twentieth century, the five-day working week was seen as a fixed rule of modern life. Recently, however, a growing number of companies around the world have begun to question it. Last year, a software firm in Ho Chi Minh City agreed to let its 120 employees work four days a week for six months, with no reduction in pay.\n\nThe results surprised many observers. Productivity, which was measured by the number of projects completed on schedule, was found to be slightly higher than before. Staff reported lower stress levels, and the number of days lost through sickness fell by almost a third. Perhaps most importantly for the company, only two employees left during the trial, compared with eleven in the same period the previous year.\n\nNot everyone is convinced, though. Critics argue that the experiment was too short to show the long-term effects, and that a software company, where work can be organised flexibly, is hardly typical. Jobs in hospitals, restaurants or factories, they say, cannot simply be squeezed into four days. Some managers also fear that customers will expect the same level of service on the fifth day.\n\nThe company's director admits that these concerns are reasonable. “We are not saying every business should do this,” she says. “But we have learnt that people who are given more control over their time tend to work harder, not less.” The firm has now decided to make the four-day week permanent and will be reviewing the results again in a year.",
+    "questions": [
+      {
+        "id": "u03-q26-1",
+        "prompt": "What is the passage mainly about?",
+        "options": [
+          "Software companies are more productive than factories.",
+          "How employees can reduce stress at work.",
+          "A trial of a shorter working week and the doubts about whether it can work everywhere.",
+          "Why the five-day working week was introduced."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài chỉ nhắc đến công ty phần mềm như ví dụ; không so sánh năng suất với nhà máy.",
+          "1": "Giảm căng thẳng chỉ là một chi tiết kết quả của thử nghiệm.",
+          "3": "Đoạn 1 chỉ nói tuần làm việc năm ngày từng được coi là quy tắc, không giải thích nguồn gốc."
+        },
+        "explanation": "Đoạn 1 giới thiệu thử nghiệm, đoạn 2 nêu kết quả tích cực, đoạn 3 nêu nghi ngờ, đoạn 4 là phản hồi của giám đốc. Chỉ phương án 3 bao quát toàn bài.",
+        "theoryTags": [
+          "EN-SK-READ-MAIN-IDEA",
+          "EN-SK-READ-INFER"
+        ]
+      },
+      {
+        "id": "u03-q26-2",
+        "prompt": "According to paragraph 2, what happened during the trial?",
+        "options": [
+          "Productivity fell slightly, but staff were happier.",
+          "The number of sick days was halved.",
+          "Fewer employees left the company than in the previous year.",
+          "Eleven employees left the company."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài nói năng suất **cao hơn một chút**, không giảm.",
+          "1": "Bài nói giảm **gần một phần ba** (almost a third), không phải một nửa.",
+          "3": "Số 11 là số người nghỉ trong cùng kỳ năm trước; trong thử nghiệm chỉ có hai người nghỉ."
+        },
+        "explanation": "_only two employees left … compared with eleven in the same period the previous year_ ↔ **fewer employees left than in the previous year**. Các phương án khác sai số liệu hoặc đảo ngược ý.",
+        "theoryTags": [
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "u03-q26-3",
+        "prompt": "Which of the following is NOT mentioned as a criticism of the experiment?",
+        "options": [
+          "The trial may have been too short to show long-term effects.",
+          "Employees were paid less during the trial.",
+          "Software work can be organised more flexibly than many other kinds of work.",
+          "Customers might expect the same service on the fifth day."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Có trong đoạn 3: _too short to show the long-term effects_.",
+          "2": "Có trong đoạn 3: _where work can be organised flexibly, is hardly typical_.",
+          "3": "Có trong đoạn 3: _customers will expect the same level of service_."
+        },
+        "explanation": "Đoạn 1 nói rõ **no reduction in pay** (không giảm lương); và không có ai chỉ trích việc bị trả ít hơn → phương án 2 **không** được nhắc như một lời chỉ trích.",
+        "theoryTags": [
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "u03-q26-4",
+        "prompt": "What can be inferred about the director's attitude?",
+        "options": [
+          "She regrets running the trial.",
+          "She thinks the critics are wrong about everything.",
+          "She is unsure whether to continue the four-day week.",
+          "She believes the idea is useful but may not suit every business."
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Công ty còn quyết định duy trì tuần làm việc bốn ngày — không hối tiếc.",
+          "1": "Cô ấy thừa nhận mối quan ngại là hợp lý (_admits that these concerns are reasonable_).",
+          "2": "Công ty đã quyết định làm cho việc này thành chính thức (_permanent_)."
+        },
+        "explanation": "_We are not saying every business should do this_ + _people … tend to work harder_ → cô ấy ủng hộ ý tưởng nhưng thừa nhận có thể không hợp với mọi doanh nghiệp.",
+        "theoryTags": [
+          "EN-SK-READ-INFER"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,614 @@
+[
+  {
+    "id": "u06-q01",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "prompt": "Doctors warn that a ___ lifestyle, with long hours at a desk and little exercise, increases the risk of heart disease.",
+    "options": [
+      "balanced",
+      "chronic",
+      "sedentary",
+      "addictive"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "_balanced_ thường đi với _diet_ (chế độ ăn cân bằng), không mô tả lối sống ngồi nhiều.",
+      "1": "_chronic_ = mãn tính, dùng cho bệnh/cơn đau (chronic illness).",
+      "3": "_addictive_ = gây nghiện (đồ vật/chất), không mô tả lối sống."
+    },
+    "explanation": "Vế sau _long hours at a desk and little exercise_ = ngồi nhiều, ít vận động → **sedentary lifestyle**.",
+    "theoryTags": [
+      "EN-VO-U06"
+    ]
+  },
+  {
+    "id": "u06-q02",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "prompt": "The doctor gave me a ___ for antibiotics, which I took to the pharmacy.",
+    "options": [
+      "symptom",
+      "prescription",
+      "check-up",
+      "infection"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "_symptom_ = triệu chứng, không phải thứ bác sĩ đưa để mua thuốc.",
+      "2": "_check-up_ = lần khám sức khỏe tổng quát.",
+      "3": "_infection_ = sự nhiễm trùng."
+    },
+    "explanation": "Bác sĩ đưa cho bệnh nhân **prescription** (đơn thuốc) để mua thuốc kháng sinh ở hiệu thuốc.",
+    "theoryTags": [
+      "EN-VO-U06"
+    ]
+  },
+  {
+    "id": "u06-q03",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "bank": [
+      "come down with",
+      "cut down on",
+      "give up",
+      "work out",
+      "recover from"
+    ],
+    "prompt": "My dentist told me to ___ sugary snacks, but I don't have to stop eating them completely.",
+    "answer": 1,
+    "explanation": "Vế sau _I don't have to stop … completely_ cho thấy chỉ cần **giảm bớt** → **cut down on**. _give up_ nghĩa là bỏ hẳn nên trái nghĩa với vế sau; _come down with_ (mắc bệnh), _work out_ (tập thể dục) và _recover from_ (hồi phục sau) không hợp nghĩa.",
+    "theoryTags": [
+      "EN-VO-U06"
+    ]
+  },
+  {
+    "id": "u06-q04",
+    "type": "multi_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "Which phrases are natural English? Choose ALL correct answers.",
+    "options": [
+      "take regular exercise",
+      "make regular exercise",
+      "suffer from insomnia",
+      "suffer insomnia from",
+      "cope with stress",
+      "cope to stress"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Đúng: **take regular exercise** (không dùng _make exercise_), **suffer from insomnia** (giới từ _from_), **cope with stress** (giới từ _with_). Sai: _make regular exercise_ (sai động từ), _suffer insomnia from_ (sai trật tự), _cope to stress_ (sai giới từ).",
+    "theoryTags": [
+      "EN-VO-U06"
+    ]
+  },
+  {
+    "id": "u06-q05",
+    "type": "true_false",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "statement": "Câu sau dùng từ đúng: “After the operation, it took her three months to recover of her injuries.”",
+    "answer": false,
+    "explanation": "**recover from** + bệnh/chấn thương, không dùng _of_. Câu đúng: _…it took her three months to recover **from** her injuries._ Phần còn lại của câu (took … three months to…) dùng đúng.",
+    "theoryTags": [
+      "EN-VO-U06"
+    ]
+  },
+  {
+    "id": "u06-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 1,
+    "prompt": "The lights are on and I can hear music, so Lan ___ at home.",
+    "options": [
+      "needn't be",
+      "shouldn't be",
+      "must be",
+      "can't be"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "_needn't be_ = không cần ở nhà (nghĩa bắt buộc), không phải suy đoán.",
+      "1": "_shouldn't be_ = không nên ở nhà, không phù hợp với bằng chứng.",
+      "3": "_can't be_ = chắc chắn không ở nhà — trái với bằng chứng (đèn sáng, có nhạc)."
+    },
+    "explanation": "Bằng chứng (đèn sáng + nhạc) cho thấy gần như chắc chắn Lan ở nhà → **must be**.",
+    "theoryTags": [
+      "EN-GR-MODAL-DEDUCT-PRES"
+    ]
+  },
+  {
+    "id": "u06-q07",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "Mai told me she has never been to a gym, so she ___ be a member of the fitness club.",
+    "accepted": [
+      "can't",
+      "cannot",
+      "can’t"
+    ],
+    "explanation": "Chưa bao giờ đến phòng gym → **chắc chắn không** là thành viên → **can't be**. Không dùng _mustn't_ (cấm đoán) hay _might not_ (chỉ là có thể không).",
+    "theoryTags": [
+      "EN-GR-MODAL-DEDUCT-PRES"
+    ]
+  },
+  {
+    "id": "u06-q08",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "The patient's temperature is normal now, so the medicine ___ worked.",
+    "options": [
+      "must be",
+      "can't have",
+      "needn't have",
+      "must have"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "_must be worked_ sai cấu trúc (phải là modal + have + V3).",
+      "1": "_can't have worked_ = chắc chắn không có tác dụng — trái với bằng chứng (hết sốt).",
+      "2": "_needn't have worked_ vô nghĩa trong ngữ cảnh này."
+    },
+    "explanation": "Bằng chứng ở hiện tại (hết sốt) → suy ra việc đã xảy ra trong quá khứ → **must have + V3** (_must have worked_).",
+    "theoryTags": [
+      "EN-GR-MODAL-DEDUCT-PAST"
+    ]
+  },
+  {
+    "id": "u06-q09",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "Câu “You mustn't be tired after sleeping ten hours!” có thể dùng để nói “Chắc chắn bạn không thể mệt sau khi ngủ mười tiếng”.",
+    "answer": false,
+    "explanation": "Sai. **mustn't** chỉ có nghĩa **cấm đoán** (_You mustn't be late_). Muốn nói “chắc chắn không” trong suy đoán phải dùng **can't**: _You can't be tired after sleeping ten hours!_",
+    "theoryTags": [
+      "EN-GR-MODAL-DEDUCT-PRES"
+    ]
+  },
+  {
+    "id": "u06-q10",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "I can't find my keys. I ___ have left them at the office, but I'm not sure.",
+    "accepted": [
+      "may",
+      "might",
+      "could"
+    ],
+    "explanation": "_but I'm not sure_ → chỉ là **khả năng** (~50%), không chắc chắn → **may / might / could have left**. Không dùng _must_ vì bạn không chắc.",
+    "theoryTags": [
+      "EN-GR-MODAL-DEDUCT-PAST"
+    ]
+  },
+  {
+    "id": "u06-q11",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "You look exhausted. You ___ take a few days off before you get ill.",
+    "options": [
+      "had better to",
+      "would better",
+      "had better",
+      "should to"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "_had better_ + V không có to.",
+      "1": "Không có cấu trúc _would better_.",
+      "3": "_should_ + V không có to."
+    },
+    "explanation": "Khuyên mạnh, có hệ quả (_before you get ill_) → **had better + V** (_You'd better take…_).",
+    "theoryTags": [
+      "EN-GR-ADVICE-MODALS"
+    ]
+  },
+  {
+    "id": "u06-q12",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Nam was with me all evening on Tuesday, so he ___ into the shop that night.",
+    "options": [
+      "can't have broken",
+      "mustn't have broken",
+      "can't break",
+      "needn't have broken"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "_mustn't have_ không dùng cho suy đoán; phải là _can't have_.",
+      "2": "Thiếu have + V3 nên không nói về quá khứ.",
+      "3": "_needn't have broken_ = đã đột nhập thừa, vô nghĩa."
+    },
+    "explanation": "Có bằng chứng ngược lại (ở cùng tôi cả tối) → chắc chắn không làm → **can't have + V3**.",
+    "theoryTags": [
+      "EN-GR-MODAL-DEDUCT-PAST"
+    ]
+  },
+  {
+    "id": "u06-q13",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "The lights in the gym are still on, so I'm sure someone ___ been training late.",
+    "accepted": [
+      "must have",
+      "must’ve",
+      "must've"
+    ],
+    "explanation": "Bằng chứng rõ (đèn còn sáng) + _I'm sure_ → gần như chắc chắn, việc đã xảy ra và kéo dài → **must have been training**.",
+    "theoryTags": [
+      "EN-GR-MODAL-DEDUCT-PAST"
+    ]
+  },
+  {
+    "id": "u06-q14",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "must",
+      "have",
+      "He",
+      "about",
+      "the",
+      "forgotten",
+      "appointment."
+    ],
+    "accepted": [
+      [
+        "He",
+        "must",
+        "have",
+        "forgotten",
+        "about",
+        "the",
+        "appointment."
+      ]
+    ],
+    "explanation": "Suy đoán quá khứ: **S + must have + V3** → _He must have forgotten about the appointment._ (forget – forgot – **forgotten**).",
+    "theoryTags": [
+      "EN-GR-MODAL-DEDUCT-PAST"
+    ]
+  },
+  {
+    "id": "u06-q15",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "I've got a terrible backache. I ___ so much heavy furniture yesterday.",
+    "options": [
+      "needn't have carried",
+      "can't have carried",
+      "shouldn't have carried",
+      "shouldn't carry"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "_needn't have carried_ = đã mang nhưng thừa, không nói tới hậu quả đau lưng.",
+      "1": "_can't have carried_ = chắc chắn không mang — trái với ngữ cảnh.",
+      "3": "Thiếu have + V3, không nói về việc đã làm trong quá khứ."
+    },
+    "explanation": "Đã mang nhiều đồ nặng và giờ bị đau lưng → “đáng lẽ không nên” → **shouldn't have carried**.",
+    "theoryTags": [
+      "EN-GR-SHOULD-HAVE"
+    ]
+  },
+  {
+    "id": "u06-q16",
+    "type": "word_bank_fill",
+    "skill": "grammar",
+    "difficulty": 2,
+    "bank": [
+      "should have",
+      "shouldn't have",
+      "needn't have",
+      "must have",
+      "can't have"
+    ],
+    "prompt": "The doctor says my cough is serious. I ___ gone to see him earlier instead of waiting two weeks.",
+    "answer": 0,
+    "explanation": "Đáng lẽ nên đi khám sớm nhưng đã chờ hai tuần → **should have gone**. _shouldn't have gone_ trái nghĩa; _needn't have gone_ nói việc đi là thừa; _must have gone_ / _can't have gone_ là suy đoán, không hợp vế _instead of waiting_.",
+    "theoryTags": [
+      "EN-GR-SHOULD-HAVE"
+    ]
+  },
+  {
+    "id": "u06-q17",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "I took an umbrella to the park, but it didn't rain at all. I ___ it.",
+    "options": [
+      "shouldn't have to take",
+      "mustn't have taken",
+      "didn't need taking",
+      "needn't have taken"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Sai cấu trúc; không diễn đạt “đã mang thừa”.",
+      "1": "_mustn't have taken_ không dùng với nghĩa này.",
+      "2": "Sai cấu trúc (phải là _didn't need to take_)."
+    },
+    "explanation": "Đã mang ô nhưng hóa ra không cần → **needn't have taken** (làm thừa).",
+    "theoryTags": [
+      "EN-GR-SHOULD-HAVE"
+    ]
+  },
+  {
+    "id": "u06-q18",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Because the exam was postponed, the students ___ revise over the weekend, so most of them went hiking instead.",
+    "options": [
+      "needn't have",
+      "shouldn't have",
+      "didn't need to",
+      "must have"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "_needn't have revised_ nghĩa là đã ôn rồi (thừa) — trái với “went hiking instead”.",
+      "1": "_shouldn't have revised_ cũng ngụ ý đã ôn.",
+      "3": "_must have revise_ sai cấu trúc và sai nghĩa."
+    },
+    "explanation": "Câu sau cho biết họ **không ôn bài** → **didn't need to revise** (không cần ôn). _needn't have_ dùng khi việc **đã làm** rồi.",
+    "theoryTags": [
+      "EN-GR-SHOULD-HAVE"
+    ]
+  },
+  {
+    "id": "u06-q19",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "Câu “I needn't have gone to the clinic — the nurse could have just answered my questions by phone.” nghĩa là tôi đã đến phòng khám dù không cần thiết.",
+    "answer": true,
+    "explanation": "Đúng. **needn't have + V3** diễn tả việc **đã làm** (đã đến phòng khám) nhưng hóa ra **không cần thiết**. Phần _could have just answered_ chỉ ra có cách khác (gọi điện) nhưng đã không dùng.",
+    "theoryTags": [
+      "EN-GR-SHOULD-HAVE"
+    ]
+  },
+  {
+    "id": "u06-q20",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "Which sentences are grammatically correct? Choose ALL correct answers.",
+    "options": [
+      "He can't have eaten all that food — the plate is still full.",
+      "You should have went to bed earlier last night.",
+      "They needn't have hurried; the clinic was still open.",
+      "I must have lost my glasses somewhere because I can't find them.",
+      "She might has caught the flu from her brother.",
+      "You ought to have see a doctor sooner."
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "(1) _can't have eaten_ — chắc chắn đã không ăn ✓. (2) _should have went_ ✗ — phải là V3 _gone_. (3) _needn't have hurried_ — đã vội thừa ✓. (4) _must have lost_ ✓. (5) _might has caught_ ✗ — modal + have (không phải has) + V3: _might have caught_. (6) _ought to have see_ ✗ — phải là _seen_.",
+    "theoryTags": [
+      "EN-GR-MODAL-DEDUCT-PAST",
+      "EN-GR-SHOULD-HAVE"
+    ]
+  },
+  {
+    "id": "u06-q21",
+    "type": "reorder",
+    "skill": "writing",
+    "difficulty": 3,
+    "tokens": [
+      "If",
+      "I",
+      "were",
+      "you,",
+      "I",
+      "would",
+      "talk",
+      "to",
+      "your",
+      "doctor",
+      "about",
+      "it."
+    ],
+    "accepted": [
+      [
+        "If",
+        "I",
+        "were",
+        "you,",
+        "I",
+        "would",
+        "talk",
+        "to",
+        "your",
+        "doctor",
+        "about",
+        "it."
+      ]
+    ],
+    "explanation": "Mẫu khuyên lịch sự trong thư thân mật: **If I were you, I would + V** — dùng _were_ cho mọi ngôi. _talk to your doctor about it_ = nói chuyện với bác sĩ về chuyện đó.",
+    "theoryTags": [
+      "EN-GR-ADVICE-MODALS",
+      "EN-WR-T1-ADVICE-LETTER"
+    ]
+  },
+  {
+    "id": "u06-q22",
+    "type": "passage_sentence_fill",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "vstep.writing.T1",
+    "passage": "Dear Linh,\n\n[1] you have been feeling so tired lately. It sounds as though you have been working far too hard.\n\n[2] sleep at least seven hours a night — your body needs time to recover. You [3] your phone away an hour before bed, too.\n\n[4] you should also try to take a short walk every day. It doesn't have to be long, and it will clear your head.\n\n[5] see a doctor if the headaches continue.\n\nTake care of yourself, and write soon!\n\n[6]\nMai",
+    "options": [
+      "Yours faithfully,",
+      "It might be a good idea to",
+      "I was really sorry to hear that",
+      "had better put",
+      "Best wishes,",
+      "In addition, I think",
+      "First of all, I think you should",
+      "I am writing to enquire about"
+    ],
+    "answers": [
+      2,
+      6,
+      3,
+      5,
+      1,
+      4
+    ],
+    "explanation": "[1] Câu mở đầu thư thân mật, thể hiện sự đồng cảm: _I was really sorry to hear that…_. [2] Sau chỗ trống là động từ _sleep_ → cần _First of all, I think you should_ (có _you should_ + V). [3] _You had better put your phone away_ — had better + V không có to. [4] Sau chỗ trống đã có _you should also try_ nên chỉ cần _In addition, I think_ (nối ý thứ hai). [5] _It might be a good idea to_ + _see_ (gợi ý nhẹ). [6] Thư gửi bạn → _Best wishes,_ (không dùng _Yours faithfully_). _I am writing to enquire about_ là câu mở đầu thư trang trọng.",
+    "theoryTags": [
+      "EN-WR-T1-ADVICE-LETTER",
+      "EN-GR-ADVICE-MODALS"
+    ]
+  },
+  {
+    "id": "u06-q23",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "vstep.reading",
+    "title": "The hidden cost of sleeping less",
+    "passage": "Ask almost any office worker how they slept last night, and the answer is likely to be “not enough”. A recent survey of 3,000 adults in six countries found that nearly four in ten sleep fewer than six hours on weekdays, even though doctors recommend between seven and nine. Many people regard this as a small price to pay for a busy career.\n\nSleep scientists disagree. Dr Helen Marsh, who has studied sleep for twenty years, explains that a tired brain cannot store new information properly or control emotions. “People who sleep badly are not just sleepy,” she says. “They make more mistakes, catch more colds and are more likely to gain weight.” Long-term lack of sleep has also been linked to heart disease and depression, although researchers admit that the exact reasons are not yet fully understood.\n\nSurprisingly, the cause is often not work itself but evening habits. Using a phone in bed is the most common one: the bright screen may delay the release of a hormone that helps the body feel sleepy. Drinking coffee after lunch and eating a heavy meal late at night can have a similar effect. People who change these habits, Dr Marsh says, often notice an improvement within two weeks.\n\nEmployers are beginning to react. A few companies in Vietnam and Japan now offer quiet rooms where staff can take a twenty-minute nap, and some have stopped sending emails after 8 p.m. Dr Marsh welcomes these steps but warns that they are not a substitute for personal responsibility. “A nap can help you get through the afternoon,” she says, “but it cannot repay a week of late nights.”",
+    "questions": [
+      {
+        "id": "u06-q23-1",
+        "prompt": "What is the passage mainly about?",
+        "options": [
+          "Why companies should ban emails after 8 p.m.",
+          "Doctors disagree about how much sleep adults need",
+          "Lack of sleep is common and harms health, but habits can be changed",
+          "Phones are the only cause of sleep problems"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Chỉ là một chi tiết nhỏ ở đoạn 4, không phải ý chính.",
+          "1": "Sai: bài nói _doctors recommend between seven and nine_; người bất đồng là những ai coi thiếu ngủ là “cái giá nhỏ”.",
+          "3": "Quá tuyệt đối (only): bài còn nhắc tới cà phê và bữa ăn muộn."
+        },
+        "explanation": "Đoạn 1 nêu thực trạng thiếu ngủ phổ biến, đoạn 2 nêu tác hại, đoạn 3 nói thói quen buổi tối là nguyên nhân và có thể thay đổi, đoạn 4 nói giải pháp từ công ty và trách nhiệm cá nhân → phương án 3 bao quát cả bài.",
+        "theoryTags": [
+          "EN-SK-READ-HEALTH-INFER"
+        ]
+      },
+      {
+        "id": "u06-q23-2",
+        "prompt": "According to the survey, about what proportion of adults sleep fewer than six hours on weekdays?",
+        "options": [
+          "About 3,000 adults",
+          "About four in ten adults",
+          "About six in ten adults",
+          "Fewer than one in ten adults"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bẫy số liệu: 3,000 là **số người được khảo sát**, không phải số người ngủ ít.",
+          "2": "Bài nói _nearly four in ten_, không phải sáu trên mười.",
+          "3": "Ngược lại: gần bốn trên mười là con số khá lớn."
+        },
+        "explanation": "_nearly four in ten sleep fewer than six hours_ → phương án 2. Chú ý phân biệt số người khảo sát (3,000) với tỷ lệ người ngủ ít.",
+        "theoryTags": [
+          "EN-SK-READ-HEALTH-INFER"
+        ]
+      },
+      {
+        "id": "u06-q23-3",
+        "prompt": "According to Dr Marsh, people who sleep badly",
+        "options": [
+          "are less likely to catch colds",
+          "are only sleepy and nothing else",
+          "make more mistakes and are more likely to become ill",
+          "are more able to control their emotions"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Ngược lại: bài nói họ _catch more colds_.",
+          "1": "Sai: bà nói _not just sleepy_ (không chỉ buồn ngủ).",
+          "3": "Ngược lại: não mệt _cannot … control emotions_."
+        },
+        "explanation": "Dr Marsh nói: _They make more mistakes, catch more colds and are more likely to gain weight_ → phương án 3 là paraphrase (_more mistakes_, _more colds → become ill_).",
+        "theoryTags": [
+          "EN-SK-READ-HEALTH-INFER"
+        ]
+      },
+      {
+        "id": "u06-q23-4",
+        "prompt": "What does the writer say about the main cause of poor sleep in paragraph 3?",
+        "options": [
+          "Evening habits are often more responsible than work itself.",
+          "Work is always the main cause.",
+          "Drinking coffee is the only cause.",
+          "Noise from the street is the biggest problem."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Trái bài: _not work itself but evening habits_.",
+          "2": "Bẫy: bài nói cà phê và bữa ăn muộn _can have a similar effect_, không phải duy nhất.",
+          "3": "Bài không nhắc tới tiếng ồn."
+        },
+        "explanation": "Đoạn 3: _the cause is often not work itself but evening habits_ → phương án 1.",
+        "theoryTags": [
+          "EN-SK-READ-HEALTH-INFER"
+        ]
+      },
+      {
+        "id": "u06-q23-5",
+        "prompt": "The word “substitute” in paragraph 4 is closest in meaning to",
+        "options": [
+          "danger",
+          "reward",
+          "reason",
+          "replacement"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "_danger_ = mối nguy hiểm, không hợp nghĩa câu.",
+          "1": "_reward_ = phần thưởng, không đúng ngữ cảnh.",
+          "2": "_reason_ = lý do, không đúng ngữ cảnh."
+        },
+        "explanation": "_not a substitute for personal responsibility_ = không thể **thay thế** trách nhiệm cá nhân → **replacement**. Thay vào câu: _not a replacement for personal responsibility_ hợp nghĩa nhất.",
+        "theoryTags": [
+          "EN-SK-READ-HEALTH-INFER",
+          "EN-VO-U06"
+        ]
+      },
+      {
+        "id": "u06-q23-6",
+        "prompt": "What can be inferred from the last paragraph about Dr Marsh's opinion of nap rooms?",
+        "options": [
+          "She thinks they are a waste of money.",
+          "She thinks they are useful, but they cannot solve the problem by themselves.",
+          "She believes employees should stop taking naps completely.",
+          "She thinks companies are fully responsible for their staff's sleep."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bà _welcomes these steps_ (hoan nghênh) — không coi là lãng phí.",
+          "2": "Bài không nói nhân viên nên ngừng ngủ trưa.",
+          "3": "Bà nhấn mạnh _personal responsibility_ → trách nhiệm cá nhân cũng quan trọng; “hoàn toàn” là cách nói quá tuyệt đối."
+        },
+        "explanation": "Bà _welcomes these steps but warns that they are not a substitute for personal responsibility_ và _a nap … cannot repay a week of late nights_ → nap room hữu ích nhưng không giải quyết được vấn đề nếu cá nhân không thay đổi thói quen. Đây là suy luận có căn cứ.",
+        "theoryTags": [
+          "EN-SK-READ-HEALTH-INFER"
+        ]
+      }
+    ]
+  }
+]

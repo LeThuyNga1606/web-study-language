@@ -1,0 +1,420 @@
+{
+  "id": "u04-technology",
+  "objectives": [
+    "Dùng đúng mệnh đề quan hệ xác định (who, which, that, whose, where, when) và biết khi nào được bỏ đại từ quan hệ.",
+    "Dùng mệnh đề quan hệ không xác định (có dấu phẩy, which/who/whom/whose, which chỉ cả mệnh đề) để thêm thông tin phụ cho câu văn học thuật.",
+    "Rút gọn mệnh đề quan hệ bằng V-ing, V-ed, to V và cụm danh từ đồng vị để câu văn gọn và tự nhiên hơn.",
+    "Dùng chính xác khoảng 30 từ và collocation B1–B2 chủ đề công nghệ (cutting-edge, data breach, rely on, keep up with…).",
+    "Đọc hiểu ý chính, thái độ tác giả và dạng câu hỏi NOT/EXCEPT trong bài Đọc VSTEP.",
+    "Viết bài luận ưu – nhược điểm (VSTEP Writing Task 2): 4 đoạn, cân bằng hai vế, có quan điểm kết luận, dùng mệnh đề quan hệ để nâng điểm Ngữ pháp."
+  ],
+  "warmUp": "Bạn dùng công nghệ nào nhiều nhất trong ngày (điện thoại, máy tính, ứng dụng học, mạng xã hội…)? Hãy thử nói bằng tiếng Anh một câu bắt đầu với “The app that I use most is…” và một câu bắt đầu với “My phone, which…”.",
+  "vocab": [
+    {
+      "id": "u04-v01",
+      "word": "device",
+      "pos": "n",
+      "ipa": "/dɪˈvaɪs/",
+      "meaning": "thiết bị (điện tử)",
+      "example": "Most teenagers own at least one digital device.",
+      "exampleTranslation": "Hầu hết thanh thiếu niên sở hữu ít nhất một thiết bị kỹ thuật số.",
+      "collocations": ["a mobile device", "an electronic device", "a handheld device"]
+    },
+    {
+      "id": "u04-v02",
+      "word": "gadget",
+      "pos": "n",
+      "ipa": "/ˈɡædʒɪt/",
+      "meaning": "đồ công nghệ nhỏ, thiết bị tiện ích",
+      "example": "He spends half his salary on the latest gadgets.",
+      "exampleTranslation": "Anh ấy tiêu một nửa tiền lương vào những món đồ công nghệ mới nhất.",
+      "collocations": ["the latest gadget", "a useful gadget", "kitchen gadgets"]
+    },
+    {
+      "id": "u04-v03",
+      "word": "software",
+      "pos": "n",
+      "ipa": "/ˈsɒftweə(r)/",
+      "meaning": "phần mềm (không đếm được)",
+      "example": "The company has released new software to protect users from viruses.",
+      "exampleTranslation": "Công ty đã phát hành phần mềm mới để bảo vệ người dùng khỏi vi-rút.",
+      "collocations": ["install software", "update software", "free software", "a piece of software"]
+    },
+    {
+      "id": "u04-v04",
+      "word": "artificial intelligence",
+      "pos": "n",
+      "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+      "meaning": "trí tuệ nhân tạo (AI)",
+      "example": "Artificial intelligence is already used to diagnose some diseases.",
+      "exampleTranslation": "Trí tuệ nhân tạo đã được dùng để chẩn đoán một số bệnh.",
+      "collocations": ["develop artificial intelligence", "AI-powered", "advances in artificial intelligence"]
+    },
+    {
+      "id": "u04-v05",
+      "word": "automation",
+      "pos": "n",
+      "ipa": "/ˌɔːtəˈmeɪʃn/",
+      "meaning": "tự động hóa",
+      "example": "Automation has replaced many repetitive jobs in factories.",
+      "exampleTranslation": "Tự động hóa đã thay thế nhiều công việc lặp đi lặp lại trong nhà máy.",
+      "collocations": ["factory automation", "the rise of automation", "threatened by automation"]
+    },
+    {
+      "id": "u04-v06",
+      "word": "innovation",
+      "pos": "n",
+      "ipa": "/ˌɪnəˈveɪʃn/",
+      "meaning": "sự đổi mới, phát kiến mới",
+      "example": "Technological innovation drives economic growth.",
+      "exampleTranslation": "Sự đổi mới công nghệ thúc đẩy tăng trưởng kinh tế.",
+      "collocations": ["technological innovation", "encourage innovation", "a major innovation"]
+    },
+    {
+      "id": "u04-v07",
+      "word": "breakthrough",
+      "pos": "n",
+      "ipa": "/ˈbreɪkθruː/",
+      "meaning": "bước đột phá",
+      "example": "Scientists have made a breakthrough in battery technology.",
+      "exampleTranslation": "Các nhà khoa học đã đạt được bước đột phá trong công nghệ pin.",
+      "collocations": ["make a breakthrough", "a major breakthrough", "a medical breakthrough"]
+    },
+    {
+      "id": "u04-v08",
+      "word": "cutting-edge",
+      "pos": "adj",
+      "ipa": "/ˌkʌtɪŋ ˈedʒ/",
+      "meaning": "tiên tiến nhất, hiện đại bậc nhất",
+      "example": "The hospital uses cutting-edge technology for heart surgery.",
+      "exampleTranslation": "Bệnh viện sử dụng công nghệ tiên tiến nhất cho phẫu thuật tim.",
+      "collocations": ["cutting-edge technology", "cutting-edge research", "at the cutting edge of"]
+    },
+    {
+      "id": "u04-v09",
+      "word": "state-of-the-art",
+      "pos": "adj",
+      "ipa": "/ˌsteɪt əv ði ˈɑːt/",
+      "meaning": "hiện đại nhất, tối tân",
+      "example": "The new library has a state-of-the-art computer room.",
+      "exampleTranslation": "Thư viện mới có một phòng máy tính hiện đại bậc nhất.",
+      "collocations": ["state-of-the-art equipment", "a state-of-the-art system"]
+    },
+    {
+      "id": "u04-v10",
+      "word": "upgrade",
+      "pos": "v/n",
+      "ipa": "/ˌʌpˈɡreɪd/ (v), /ˈʌpɡreɪd/ (n)",
+      "meaning": "nâng cấp; bản nâng cấp",
+      "example": "I need to upgrade my laptop because it is too slow for video editing.",
+      "exampleTranslation": "Tôi cần nâng cấp laptop vì nó quá chậm để dựng video.",
+      "collocations": ["upgrade your system", "a software upgrade", "upgrade to a newer version"]
+    },
+    {
+      "id": "u04-v11",
+      "word": "download",
+      "pos": "v",
+      "ipa": "/ˌdaʊnˈləʊd/",
+      "meaning": "tải xuống",
+      "example": "You can download the lecture slides from the university website.",
+      "exampleTranslation": "Bạn có thể tải slide bài giảng từ trang web của trường.",
+      "collocations": ["download a file", "download an app", "free to download"]
+    },
+    {
+      "id": "u04-v12",
+      "word": "install",
+      "pos": "v",
+      "ipa": "/ɪnˈstɔːl/",
+      "meaning": "cài đặt, lắp đặt",
+      "example": "Please install the latest security update before you log in.",
+      "exampleTranslation": "Vui lòng cài bản cập nhật bảo mật mới nhất trước khi đăng nhập.",
+      "collocations": ["install software", "install a program", "easy to install"]
+    },
+    {
+      "id": "u04-v13",
+      "word": "privacy",
+      "pos": "n",
+      "ipa": "/ˈprɪvəsi/",
+      "meaning": "quyền riêng tư, sự riêng tư",
+      "example": "Many users worry that social media platforms invade their privacy.",
+      "exampleTranslation": "Nhiều người dùng lo rằng các nền tảng mạng xã hội xâm phạm quyền riêng tư của họ.",
+      "collocations": ["protect your privacy", "invade someone's privacy", "a privacy policy", "online privacy"]
+    },
+    {
+      "id": "u04-v14",
+      "word": "cyberbullying",
+      "pos": "n",
+      "ipa": "/ˈsaɪbəbʊliɪŋ/",
+      "meaning": "bắt nạt trên mạng",
+      "example": "Schools should teach students how to deal with cyberbullying.",
+      "exampleTranslation": "Nhà trường nên dạy học sinh cách đối phó với bắt nạt trên mạng.",
+      "collocations": ["be a victim of cyberbullying", "prevent cyberbullying", "cases of cyberbullying"]
+    },
+    {
+      "id": "u04-v15",
+      "word": "addiction",
+      "pos": "n",
+      "ipa": "/əˈdɪkʃn/",
+      "meaning": "sự nghiện",
+      "example": "Internet addiction can harm sleep and school results.",
+      "exampleTranslation": "Nghiện internet có thể làm hại giấc ngủ và kết quả học tập.",
+      "collocations": ["internet addiction", "addiction to games", "overcome an addiction"]
+    },
+    {
+      "id": "u04-v16",
+      "word": "digital literacy",
+      "pos": "n",
+      "ipa": "/ˈdɪdʒɪtl ˈlɪtərəsi/",
+      "meaning": "kỹ năng số, năng lực sử dụng công nghệ số",
+      "example": "Digital literacy is now as important as reading and writing.",
+      "exampleTranslation": "Kỹ năng số bây giờ quan trọng ngang với đọc và viết.",
+      "collocations": ["improve digital literacy", "digital skills", "digital divide"]
+    },
+    {
+      "id": "u04-v17",
+      "word": "social media",
+      "pos": "n",
+      "ipa": "/ˌsəʊʃl ˈmiːdiə/",
+      "meaning": "mạng xã hội",
+      "example": "Social media has changed the way people share news.",
+      "exampleTranslation": "Mạng xã hội đã thay đổi cách mọi người chia sẻ tin tức.",
+      "collocations": ["social media platform", "post on social media", "social media account"]
+    },
+    {
+      "id": "u04-v18",
+      "word": "data breach",
+      "pos": "n",
+      "ipa": "/ˈdeɪtə briːtʃ/",
+      "meaning": "vụ rò rỉ dữ liệu",
+      "example": "The bank apologised to customers after a serious data breach.",
+      "exampleTranslation": "Ngân hàng xin lỗi khách hàng sau một vụ rò rỉ dữ liệu nghiêm trọng.",
+      "collocations": ["suffer a data breach", "a massive data breach", "personal data"]
+    },
+    {
+      "id": "u04-v19",
+      "word": "e-commerce",
+      "pos": "n",
+      "ipa": "/ˈiːkɒmɜːs/",
+      "meaning": "thương mại điện tử",
+      "example": "E-commerce has made it easy for small businesses to reach customers abroad.",
+      "exampleTranslation": "Thương mại điện tử giúp doanh nghiệp nhỏ dễ tiếp cận khách hàng ở nước ngoài.",
+      "collocations": ["an e-commerce platform", "the growth of e-commerce", "e-commerce sales"]
+    },
+    {
+      "id": "u04-v20",
+      "word": "user-friendly",
+      "pos": "adj",
+      "ipa": "/ˌjuːzə ˈfrendli/",
+      "meaning": "dễ sử dụng, thân thiện với người dùng",
+      "example": "The app is so user-friendly that even my grandmother can use it.",
+      "exampleTranslation": "Ứng dụng này dễ dùng đến mức bà tôi cũng dùng được.",
+      "collocations": ["a user-friendly interface", "user-friendly design", "easy and user-friendly"]
+    },
+    {
+      "id": "u04-v21",
+      "word": "obsolete",
+      "pos": "adj",
+      "ipa": "/ˈɒbsəliːt/",
+      "meaning": "lỗi thời, không còn dùng nữa",
+      "example": "Within five years, this model will be obsolete.",
+      "exampleTranslation": "Trong vòng năm năm, mẫu này sẽ lỗi thời.",
+      "collocations": ["become obsolete", "obsolete technology", "make … obsolete"]
+    },
+    {
+      "id": "u04-v22",
+      "word": "rely on",
+      "pos": "phr v",
+      "ipa": "/rɪˈlaɪ ɒn/",
+      "meaning": "phụ thuộc vào, dựa vào",
+      "example": "Many people rely on their phones to navigate unfamiliar cities.",
+      "exampleTranslation": "Nhiều người dựa vào điện thoại để tìm đường ở những thành phố lạ.",
+      "collocations": ["rely heavily on", "rely on technology", "can be relied on"]
+    },
+    {
+      "id": "u04-v23",
+      "word": "keep up with",
+      "pos": "phr v",
+      "ipa": "/kiːp ʌp wɪð/",
+      "meaning": "theo kịp",
+      "example": "It is hard to keep up with the pace of technological change.",
+      "exampleTranslation": "Thật khó để theo kịp tốc độ thay đổi của công nghệ.",
+      "collocations": ["keep up with the latest trends", "keep up with technology", "struggle to keep up with"]
+    },
+    {
+      "id": "u04-v24",
+      "word": "glued to",
+      "pos": "phr",
+      "ipa": "/ɡluːd tuː/",
+      "meaning": "dán mắt vào (màn hình), không rời ra được",
+      "example": "My brother is glued to his phone from morning to night.",
+      "exampleTranslation": "Em trai tôi dán mắt vào điện thoại từ sáng đến tối.",
+      "collocations": ["be glued to a screen", "glued to the TV", "glued to your phone"]
+    },
+    {
+      "id": "u04-v25",
+      "word": "wireless",
+      "pos": "adj",
+      "ipa": "/ˈwaɪələs/",
+      "meaning": "không dây",
+      "example": "Wireless headphones are more convenient when you exercise.",
+      "exampleTranslation": "Tai nghe không dây tiện hơn khi bạn tập thể dục.",
+      "collocations": ["a wireless connection", "wireless internet", "wireless charging"]
+    },
+    {
+      "id": "u04-v26",
+      "word": "surveillance",
+      "pos": "n",
+      "ipa": "/səˈveɪləns/",
+      "meaning": "sự giám sát, theo dõi",
+      "example": "Surveillance cameras have helped police solve many crimes.",
+      "exampleTranslation": "Camera giám sát đã giúp cảnh sát phá nhiều vụ án.",
+      "collocations": ["surveillance cameras", "under surveillance", "mass surveillance"]
+    },
+    {
+      "id": "u04-v27",
+      "word": "hack",
+      "pos": "v",
+      "ipa": "/hæk/",
+      "meaning": "xâm nhập trái phép (hệ thống, tài khoản)",
+      "example": "Her email account was hacked, and the criminals sent spam to all her contacts.",
+      "exampleTranslation": "Tài khoản email của cô ấy bị xâm nhập, và kẻ gian gửi thư rác cho mọi người trong danh bạ.",
+      "collocations": ["hack into a system", "get hacked", "a hacker"]
+    },
+    {
+      "id": "u04-v28",
+      "word": "track",
+      "pos": "v",
+      "ipa": "/træk/",
+      "meaning": "theo dõi (vị trí, hoạt động), lần theo dấu",
+      "example": "Some apps track your location even when you are not using them.",
+      "exampleTranslation": "Một số ứng dụng theo dõi vị trí của bạn ngay cả khi bạn không dùng chúng.",
+      "collocations": ["track someone's location", "track progress", "track a parcel"]
+    },
+    {
+      "id": "u04-v29",
+      "word": "virtual",
+      "pos": "adj",
+      "ipa": "/ˈvɜːtʃuəl/",
+      "meaning": "ảo, trên mạng (không có thật ngoài đời)",
+      "example": "During the pandemic, many companies held virtual meetings instead of face-to-face ones.",
+      "exampleTranslation": "Trong đại dịch, nhiều công ty họp trực tuyến thay vì họp trực tiếp.",
+      "collocations": ["a virtual meeting", "virtual reality", "a virtual classroom"]
+    },
+    {
+      "id": "u04-v30",
+      "word": "convenience",
+      "pos": "n",
+      "ipa": "/kənˈviːniəns/",
+      "meaning": "sự tiện lợi",
+      "example": "Online banking offers the convenience of paying bills from home.",
+      "exampleTranslation": "Ngân hàng trực tuyến mang lại sự tiện lợi khi thanh toán hóa đơn tại nhà.",
+      "collocations": ["for convenience", "the convenience of …", "convenience store", "a great convenience"]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u04-apply-1",
+      "title": "Luận ưu – nhược điểm: trẻ em dùng điện thoại, máy tính bảng",
+      "mode": "writing",
+      "situation": "Bạn đang luyện VSTEP Writing Task 2. Đề bài hỏi về ưu và nhược điểm của một xu hướng công nghệ trong đời sống. Hãy viết bài luận 4 đoạn, cân bằng hai vế, có quan điểm ở phần kết.",
+      "prompt": "Nowadays, many children own a smartphone or a tablet before the age of ten.\n\nDiscuss the advantages and disadvantages of this trend. Give reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "register": "formal",
+      "minWords": 250,
+      "mustUse": [
+        "Ít nhất 2 mệnh đề quan hệ xác định (who / which / that)",
+        "Ít nhất 1 mệnh đề quan hệ không xác định có dấu phẩy (…, which …)",
+        "Ít nhất 1 cụm rút gọn (V-ing hoặc V-ed), ví dụ: children spending hours…, apps designed for…"
+      ],
+      "checklist": [
+        "Có đủ 4 đoạn: mở bài – ưu điểm – nhược điểm – kết luận",
+        "Mở bài diễn đạt lại đề bằng từ của mình và nêu rõ sẽ bàn cả hai mặt",
+        "Đoạn ưu điểm có ít nhất 2 ý, mỗi ý có lý do hoặc ví dụ cụ thể",
+        "Đoạn nhược điểm có ít nhất 2 ý, mỗi ý có lý do hoặc ví dụ cụ thể",
+        "Kết luận tóm tắt hai vế và nêu quan điểm cá nhân, không đưa thêm ý mới",
+        "Dùng từ nối chỉ sự đối lập/bổ sung (On the one hand, On the other hand, In addition, However…)",
+        "Mệnh đề quan hệ đúng: không thừa đại từ (✗ the app which I use it), không dùng that sau dấu phẩy",
+        "Không viết tắt; ít nhất 250 từ; dùng ít nhất 4 từ vựng của bài (addiction, privacy, cyberbullying, convenience…)"
+      ],
+      "modelAnswer": "Nowadays, it is common for children to own a smartphone or tablet before they reach the age of ten. While this trend brings some clear benefits, it also raises serious concerns.\n\nOn the one hand, devices which give children access to the internet can support their education. Pupils who have a tablet can watch video lessons, look up information instantly and use learning apps that make difficult subjects more enjoyable. In addition, a phone, which parents can use to track their child's location, gives families a sense of security, especially when children travel to school alone. Children who grow up with technology also develop digital skills that will be essential in the future job market. Moreover, educational videos and games allow children to learn at their own pace, which is particularly helpful for those who find lessons at school too fast.\n\nOn the other hand, the drawbacks should not be ignored. Firstly, children spending hours on games and social media are likely to become addicted, which may harm their sleep, their eyesight and their school results. Secondly, young users are often unaware of online dangers. Parents, who cannot monitor every message, may not notice when something goes wrong. A child sharing personal information with strangers may become a victim of cyberbullying or fraud. Finally, time spent in front of a screen replaces face-to-face activities which are vital for physical and social development, such as playing outdoors.\n\nIn conclusion, although smartphones and tablets offer valuable opportunities for learning and safety, the risks are considerable for young children. I believe that parents should set clear time limits and supervise the content their children watch, so that the benefits can be enjoyed without the harm.",
+      "modelNotes": "Bài mẫu khoảng 280 từ, dàn 4 đoạn chuẩn cho dạng **advantages – disadvantages**. **Mở bài**: diễn đạt lại đề (_own a smartphone or tablet before they reach the age of ten_) và báo trước hai mặt (_clear benefits … serious concerns_). **Thân bài 1 (ưu điểm)**: 3 ý — học tập, an toàn, kỹ năng số; mỗi ý có giải thích. **Thân bài 2 (nhược điểm)**: 3 ý — nghiện màn hình, nguy cơ trên mạng, mất hoạt động trực tiếp; dùng _Firstly / Secondly / Finally_ để mạch lạc. **Kết luận**: tóm tắt hai vế + quan điểm (_parents should set clear time limits_), không thêm ý mới. **Ngữ pháp nổi bật**: xác định — _devices which give_, _Pupils who have_, _apps that make_, _skills that will be_; không xác định — _a phone, which parents can use…_; mệnh đề chỉ cả câu — _…addicted, which may harm…_; rút gọn — _children spending hours_, _A child sharing personal information_, _time spent in front of a screen_; bỏ đại từ quan hệ — _the content their children watch_. **Từ vựng**: addicted, cyberbullying, track, digital skills, supervise.",
+      "theoryTags": [
+        "EN-WR-T2-ADV-DISADV",
+        "EN-GR-REL-DEFINING",
+        "EN-GR-REL-NONDEFINING",
+        "EN-GR-REL-REDUCED"
+      ]
+    },
+    {
+      "id": "u04-apply-2",
+      "title": "Nói về công nghệ bạn dùng (VSTEP Speaking Part 1)",
+      "mode": "speaking",
+      "situation": "Giám khảo hỏi bạn vài câu về công nghệ trong đời sống. Trả lời mỗi câu trong khoảng 20–30 giây, 2–3 câu, có lý do hoặc ví dụ và cố gắng dùng mệnh đề quan hệ.",
+      "prompt": "Let's talk about technology.\n1. What is the device that you use most every day?\n2. Is there an app that you could not live without? Why?\n3. Do you think people spend too much time on their phones?\n4. Would you like to try any new technology in the future?",
+      "mustUse": [
+        "Ít nhất 2 mệnh đề quan hệ xác định (the app that…, a friend who…)",
+        "Ít nhất 1 mệnh đề không xác định (…, which…) — khi nói, ngắt hơi ở dấu phẩy",
+        "Có dùng từ vựng của bài (rely on, addicted, convenient, privacy…)"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp ngay câu đầu, sau đó thêm lý do/ví dụ",
+        "Dùng đúng who cho người, which/that cho vật; không thừa đại từ (✗ the app that I use it)",
+        "Với mệnh đề không xác định: ngắt hơi trước và sau mệnh đề phụ, không dùng that",
+        "Câu 3 nêu quan điểm rõ ràng (agree/disagree) kèm lý do hoặc ví dụ",
+        "Dùng ít nhất 3 từ vựng của bài"
+      ],
+      "modelAnswer": "1. The device that I use most is my smartphone, which I carry everywhere. I use it for messaging, reading the news and even studying English.\n2. Yes, there is one. It's a translation app that works offline, so I can use it when I travel. I really rely on it when I meet people who don't speak English.\n3. I think many people do. I have a friend who checks her phone every few minutes, and it's affecting her sleep. Personally, I try to switch mine off an hour before bed.\n4. Yes, I'd love to try virtual reality, which people say is amazing for learning. For example, students wearing VR headsets can visit museums around the world without leaving the classroom.",
+      "modelNotes": "Khi nói được phép viết tắt (_I'd, don't_). Mỗi câu: trả lời thẳng → thêm lý do/ví dụ. Mệnh đề quan hệ trong bài mẫu: **xác định** — _The device that I use most_ (bỏ được that), _an app that works offline_, _people who don't speak English_, _a friend who checks…_; **không xác định** — _my smartphone, which I carry everywhere_, _virtual reality, which people say is amazing_; **rút gọn** — _students wearing VR headsets_. Chú ý ngắt hơi ở dấu phẩy trước _which_ để người nghe nhận ra đó là thông tin phụ.",
+      "theoryTags": [
+        "EN-GR-REL-DEFINING",
+        "EN-GR-REL-NONDEFINING",
+        "EN-GR-REL-REDUCED"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Mệnh đề xác định** (không dấu phẩy) cho biết _người/vật nào_: who/that (người), which/that (vật), whose (sở hữu + danh từ), where (nơi chốn), when (thời gian). Đại từ làm **tân ngữ** thì được **bỏ**: _the app (that) I use_; làm **chủ ngữ** thì **không** được bỏ.",
+      "Không viết lại đại từ trong mệnh đề: ✗ _the laptop which I bought it_ → ✓ _the laptop which I bought_. Không dùng _what_ làm đại từ quan hệ (✗ _everything what_ → ✓ _everything that_).",
+      "**Mệnh đề không xác định** (có dấu phẩy hai đầu) chỉ **thêm thông tin phụ**: dùng who/whom/which/whose, **không dùng that** và **không bỏ** đại từ. _, which_ còn chỉ cả mệnh đề trước: _He lost his phone, which upset him._ Mẫu trang trọng: _all of which, many of whom_.",
+      "**Rút gọn** chỉ khi đại từ là chủ ngữ: chủ động → **V-ing** (_people living in cities_); bị động → **V-ed** (_apps designed for kids_); sau _the first/last/only_ → **to V**; cụm danh từ đồng vị cho mệnh đề không xác định (_Hanoi, the capital of Vietnam,_).",
+      "Không rút gọn khi nghĩa là **một việc đã xong** (_the man who won the prize_ ≠ _the man winning the prize_) hoặc khi đại từ là tân ngữ (hãy bỏ đại từ thay vì rút gọn).",
+      "Học từ theo **collocation**: protect your privacy, suffer a data breach, rely on technology, keep up with the latest trends, be glued to a screen, make a breakthrough.",
+      "Đọc: câu **ý chính** làm cuối; ý chính bao quát cả bài chứ không phải một ví dụ; câu **NOT/EXCEPT** — tìm 3 đáp án có trong bài, chọn đáp án còn lại; chú ý từ chỉ thái độ của tác giả (however, unfortunately, surprisingly).",
+      "Luận ưu – nhược điểm: 4 đoạn (mở – ưu – nhược – kết), **cân bằng** hai vế, mỗi ý có lý do/ví dụ, kết luận nêu quan điểm; dùng mệnh đề quan hệ và cụm rút gọn để câu văn đa dạng và gọn hơn."
+    ],
+    "phrases": [
+      {
+        "text": "Devices which give children access to the internet can support their education.",
+        "translation": "Những thiết bị giúp trẻ em truy cập internet có thể hỗ trợ việc học của các em."
+      },
+      {
+        "text": "Children who grow up with technology develop digital skills that employers value.",
+        "translation": "Trẻ lớn lên cùng công nghệ phát triển các kỹ năng số mà nhà tuyển dụng coi trọng."
+      },
+      {
+        "text": "Social media, which millions of people use every day, has changed the way we communicate.",
+        "translation": "Mạng xã hội, thứ mà hàng triệu người dùng mỗi ngày, đã thay đổi cách chúng ta giao tiếp."
+      },
+      {
+        "text": "Children spending hours on games are likely to become addicted, which may harm their health.",
+        "translation": "Trẻ dành hàng giờ chơi game dễ bị nghiện, điều này có thể gây hại cho sức khỏe."
+      },
+      {
+        "text": "Apps designed for young users should protect their privacy.",
+        "translation": "Các ứng dụng thiết kế cho người dùng nhỏ tuổi nên bảo vệ quyền riêng tư của họ."
+      },
+      {
+        "text": "On the one hand, technology offers great convenience; on the other hand, it raises serious privacy concerns.",
+        "translation": "Một mặt, công nghệ mang lại sự tiện lợi lớn; mặt khác, nó làm dấy lên những lo ngại nghiêm trọng về quyền riêng tư."
+      },
+      {
+        "text": "Many people rely heavily on their phones to keep up with the latest news.",
+        "translation": "Nhiều người phụ thuộc nhiều vào điện thoại để cập nhật tin tức mới nhất."
+      },
+      {
+        "text": "In conclusion, the benefits of technology outweigh its drawbacks, provided that it is used sensibly.",
+        "translation": "Tóm lại, lợi ích của công nghệ nhiều hơn mặt hại, miễn là nó được sử dụng hợp lý."
+      }
+    ]
+  }
+}

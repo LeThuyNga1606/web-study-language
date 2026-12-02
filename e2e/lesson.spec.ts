@@ -4,6 +4,10 @@ import { answerCorrectly, loadExercises, markLessonsDone } from "./helpers";
 const LESSONS = [
   { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u01-relationships", previous: [] as string[] },
   { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u02-education", previous: ["u01-relationships"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u03-work", previous: ["u01-relationships", "u02-education"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u04-technology", previous: ["u01-relationships", "u02-education", "u03-work"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u05-environment", previous: ["u01-relationships", "u02-education", "u03-work", "u04-technology"] },
+  { course: "vstep", courseId: "vstep-b2", dir: "vstep-b2", lesson: "u06-health", previous: ["u01-relationships", "u02-education", "u03-work", "u04-technology", "u05-environment"] },
   { course: "hsk4", courseId: "hsk4", dir: "hsk4", lesson: "l01-family", previous: [] as string[] },
 ];
 
@@ -80,7 +84,7 @@ test("khóa bài: unit 2 khóa khi unit 1 chưa xong, mở khi unit 1 hoàn thà
   await expect(page.getByText("Bài này chưa mở")).toBeVisible();
 
   await page.goto("/vstep/learn");
-  await expect(page.getByText("Đang khóa")).toBeVisible();
+  await expect(page.getByText("Đang khóa").first()).toBeVisible();
 
   await markLessonsDone(page, "vstep-b2", ["u01-relationships"]);
   await page.goto("/vstep/learn/u02-education");

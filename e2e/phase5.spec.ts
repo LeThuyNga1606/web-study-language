@@ -112,7 +112,7 @@ test("kiểm tra đầu vào: làm đúng hết → báo cáo, gợi ý bài đ�
   await page.getByRole("button", { name: /Bắt đầu kiểm tra/ }).click();
 
   // Ngữ pháp & từ vựng — đọc đáp án từ nội dung (cùng cách chọn câu với máy chủ)
-  const picked = ["u01-relationships", "u02-education"].flatMap((id) => {
+  const picked = ["u01-relationships", "u02-education", "u03-work", "u04-technology", "u05-environment", "u06-health"].flatMap((id) => {
     const qs: Question[] = JSON.parse(readFileSync(path.join(process.cwd(), "content/vstep-b2/lessons", id, "exercises.json"), "utf8"));
     return qs
       .filter((q) => (q.type === "single_choice" || q.type === "fill_blank" || q.type === "word_bank_fill") && q.difficulty <= 3 && (q.skill === "grammar" || q.skill === "vocabulary"))

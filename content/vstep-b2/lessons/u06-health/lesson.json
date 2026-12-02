@@ -1,0 +1,532 @@
+{
+  "id": "u06-health",
+  "objectives": [
+    "Dùng đúng must / may / might / could / can't + động từ nguyên mẫu để suy đoán về hiện tại, dựa trên bằng chứng có sẵn.",
+    "Dùng must have / might have / could have / can't have + V3 để suy đoán về quá khứ, và phân biệt mức độ chắc chắn của từng mẫu.",
+    "Phân biệt should have / shouldn't have (tiếc nuối, trách nhẹ) và needn't have vs didn't need to (việc làm thừa vs việc không cần làm).",
+    "Dùng chính xác khoảng 30 từ và collocation B1–B2 chủ đề sức khỏe & lối sống (balanced diet, suffer from insomnia, cut down on sugar…).",
+    "Đọc hiểu bài báo sức khỏe: nắm ý chính, nhận ra thông tin suy luận (inference) và tránh bẫy số liệu / phương án quá tuyệt đối.",
+    "Viết thư thân mật khuyên nhủ bạn (VSTEP Writing Task 1): thể hiện sự đồng cảm, đưa 2–3 lời khuyên có lý do, đúng giọng văn và đủ ý."
+  ],
+  "warmUp": "Gần đây bạn có thói quen nào tốt cho sức khỏe (ngủ sớm, tập thể thao, ăn nhiều rau…) và thói quen nào bạn biết là chưa tốt nhưng khó bỏ? Hãy thử nói bằng tiếng Anh với mẫu: “I know I should … more often, but I …”.",
+  "vocab": [
+    {
+      "id": "u06-v01",
+      "word": "balanced diet",
+      "pos": "n",
+      "ipa": "/ˌbælənst ˈdaɪət/",
+      "meaning": "chế độ ăn cân bằng",
+      "example": "A balanced diet should include plenty of vegetables and protein.",
+      "exampleTranslation": "Một chế độ ăn cân bằng cần có nhiều rau và chất đạm.",
+      "collocations": [
+        "follow / eat a balanced diet",
+        "a healthy diet",
+        "go on a diet"
+      ]
+    },
+    {
+      "id": "u06-v02",
+      "word": "nutrition",
+      "pos": "n",
+      "ipa": "/njuˈtrɪʃn/",
+      "meaning": "dinh dưỡng",
+      "example": "Good nutrition is especially important for growing children.",
+      "exampleTranslation": "Dinh dưỡng tốt đặc biệt quan trọng với trẻ đang lớn.",
+      "collocations": [
+        "poor / good nutrition",
+        "a nutrition expert",
+        "nutrition label"
+      ]
+    },
+    {
+      "id": "u06-v03",
+      "word": "obesity",
+      "pos": "n",
+      "ipa": "/əʊˈbiːsəti/",
+      "meaning": "bệnh béo phì",
+      "example": "Childhood obesity has risen sharply in many cities.",
+      "exampleTranslation": "Béo phì ở trẻ em đã tăng mạnh tại nhiều thành phố.",
+      "collocations": [
+        "childhood obesity",
+        "tackle / fight obesity",
+        "obesity rates"
+      ]
+    },
+    {
+      "id": "u06-v04",
+      "word": "sedentary",
+      "pos": "adj",
+      "ipa": "/ˈsedntri/",
+      "meaning": "ít vận động, ngồi nhiều",
+      "example": "A sedentary lifestyle can lead to back pain and weight gain.",
+      "exampleTranslation": "Lối sống ít vận động có thể gây đau lưng và tăng cân.",
+      "collocations": [
+        "a sedentary lifestyle",
+        "a sedentary job"
+      ]
+    },
+    {
+      "id": "u06-v05",
+      "word": "workout",
+      "pos": "n",
+      "ipa": "/ˈwɜːkaʊt/",
+      "meaning": "buổi tập luyện thể dục",
+      "example": "I do a thirty-minute workout before breakfast every day.",
+      "exampleTranslation": "Tôi tập thể dục ba mươi phút trước bữa sáng mỗi ngày.",
+      "collocations": [
+        "do a workout",
+        "a gym / home workout",
+        "a tough workout"
+      ]
+    },
+    {
+      "id": "u06-v06",
+      "word": "stamina",
+      "pos": "n",
+      "ipa": "/ˈstæmɪnə/",
+      "meaning": "sức bền, sức chịu đựng",
+      "example": "Swimming regularly has improved my stamina a lot.",
+      "exampleTranslation": "Bơi đều đặn đã cải thiện sức bền của tôi rất nhiều.",
+      "collocations": [
+        "build up stamina",
+        "physical / mental stamina"
+      ]
+    },
+    {
+      "id": "u06-v07",
+      "word": "immune system",
+      "pos": "n",
+      "ipa": "/ɪˈmjuːn ˈsɪstəm/",
+      "meaning": "hệ miễn dịch",
+      "example": "Lack of sleep can weaken your immune system.",
+      "exampleTranslation": "Thiếu ngủ có thể làm yếu hệ miễn dịch của bạn.",
+      "collocations": [
+        "boost / weaken the immune system",
+        "a strong immune system"
+      ]
+    },
+    {
+      "id": "u06-v08",
+      "word": "symptom",
+      "pos": "n",
+      "ipa": "/ˈsɪmptəm/",
+      "meaning": "triệu chứng",
+      "example": "A high temperature is a common symptom of the flu.",
+      "exampleTranslation": "Sốt cao là triệu chứng thường gặp của bệnh cúm.",
+      "collocations": [
+        "show / develop symptoms",
+        "mild / severe symptoms",
+        "a symptom of (stress)"
+      ]
+    },
+    {
+      "id": "u06-v09",
+      "word": "diagnose",
+      "pos": "v",
+      "ipa": "/ˈdaɪəɡnəʊz/",
+      "meaning": "chẩn đoán",
+      "example": "She was diagnosed with asthma when she was six.",
+      "exampleTranslation": "Cô ấy được chẩn đoán mắc hen suyễn khi lên sáu.",
+      "collocations": [
+        "be diagnosed with (a disease)",
+        "diagnose a problem",
+        "an early diagnosis"
+      ]
+    },
+    {
+      "id": "u06-v10",
+      "word": "prescription",
+      "pos": "n",
+      "ipa": "/prɪˈskrɪpʃn/",
+      "meaning": "đơn thuốc",
+      "example": "You need a prescription to buy this medicine.",
+      "exampleTranslation": "Bạn cần có đơn thuốc để mua loại thuốc này.",
+      "collocations": [
+        "write / fill a prescription",
+        "on prescription",
+        "prescription drugs"
+      ]
+    },
+    {
+      "id": "u06-v11",
+      "word": "recover",
+      "pos": "v",
+      "ipa": "/rɪˈkʌvə/",
+      "meaning": "hồi phục, khỏi bệnh",
+      "example": "It took him two months to recover from the operation.",
+      "exampleTranslation": "Anh ấy mất hai tháng để hồi phục sau ca phẫu thuật.",
+      "collocations": [
+        "recover from (an illness)",
+        "make a full recovery",
+        "recover quickly"
+      ]
+    },
+    {
+      "id": "u06-v12",
+      "word": "chronic",
+      "pos": "adj",
+      "ipa": "/ˈkrɒnɪk/",
+      "meaning": "mãn tính, kéo dài",
+      "example": "Millions of people live with chronic pain.",
+      "exampleTranslation": "Hàng triệu người sống chung với cơn đau mãn tính.",
+      "collocations": [
+        "a chronic illness / condition",
+        "chronic pain",
+        "chronic stress"
+      ]
+    },
+    {
+      "id": "u06-v13",
+      "word": "infection",
+      "pos": "n",
+      "ipa": "/ɪnˈfekʃn/",
+      "meaning": "sự nhiễm trùng",
+      "example": "Wash your hands regularly to prevent the spread of infection.",
+      "exampleTranslation": "Hãy rửa tay thường xuyên để ngăn nhiễm trùng lây lan.",
+      "collocations": [
+        "catch / get an infection",
+        "a bacterial / viral infection",
+        "prevent infection"
+      ]
+    },
+    {
+      "id": "u06-v14",
+      "word": "vaccination",
+      "pos": "n",
+      "ipa": "/ˌvæksɪˈneɪʃn/",
+      "meaning": "việc tiêm chủng",
+      "example": "Vaccination has almost wiped out some serious diseases.",
+      "exampleTranslation": "Tiêm chủng đã gần như xóa sổ một số bệnh nghiêm trọng.",
+      "collocations": [
+        "get a vaccination",
+        "a vaccination programme",
+        "vaccinate sb against (a disease)"
+      ]
+    },
+    {
+      "id": "u06-v15",
+      "word": "check-up",
+      "pos": "n",
+      "ipa": "/ˈtʃek ʌp/",
+      "meaning": "đợt khám sức khỏe tổng quát",
+      "example": "I have a medical check-up once a year.",
+      "exampleTranslation": "Tôi đi khám sức khỏe tổng quát mỗi năm một lần.",
+      "collocations": [
+        "have / go for a check-up",
+        "a regular / annual check-up"
+      ]
+    },
+    {
+      "id": "u06-v16",
+      "word": "side effect",
+      "pos": "n",
+      "ipa": "/ˈsaɪd ɪˌfekt/",
+      "meaning": "tác dụng phụ",
+      "example": "The tablets may cause side effects such as headaches.",
+      "exampleTranslation": "Thuốc viên có thể gây tác dụng phụ như đau đầu.",
+      "collocations": [
+        "have / suffer side effects",
+        "harmful side effects",
+        "a common side effect"
+      ]
+    },
+    {
+      "id": "u06-v17",
+      "word": "burnout",
+      "pos": "n",
+      "ipa": "/ˈbɜːnaʊt/",
+      "meaning": "kiệt sức (do làm việc quá sức)",
+      "example": "Many nurses suffered burnout during the pandemic.",
+      "exampleTranslation": "Nhiều y tá bị kiệt sức trong thời kỳ đại dịch.",
+      "collocations": [
+        "suffer from / experience burnout",
+        "avoid burnout",
+        "job burnout"
+      ]
+    },
+    {
+      "id": "u06-v18",
+      "word": "under pressure",
+      "pos": "phr",
+      "ipa": "/ˈʌndə ˈpreʃə/",
+      "meaning": "chịu áp lực",
+      "example": "Students often feel under pressure during exam season.",
+      "exampleTranslation": "Học sinh thường cảm thấy áp lực vào mùa thi.",
+      "collocations": [
+        "feel / be under pressure",
+        "put pressure on sb",
+        "work well under pressure"
+      ]
+    },
+    {
+      "id": "u06-v19",
+      "word": "anxiety",
+      "pos": "n",
+      "ipa": "/æŋˈzaɪəti/",
+      "meaning": "chứng lo âu, sự lo lắng",
+      "example": "Public speaking causes great anxiety for many people.",
+      "exampleTranslation": "Nói trước đám đông khiến nhiều người rất lo lắng.",
+      "collocations": [
+        "suffer from anxiety",
+        "anxiety about (the future)",
+        "an anxiety disorder"
+      ]
+    },
+    {
+      "id": "u06-v20",
+      "word": "insomnia",
+      "pos": "n",
+      "ipa": "/ɪnˈsɒmniə/",
+      "meaning": "chứng mất ngủ",
+      "example": "He has suffered from insomnia since he changed jobs.",
+      "exampleTranslation": "Anh ấy bị mất ngủ từ khi đổi việc.",
+      "collocations": [
+        "suffer from insomnia",
+        "chronic insomnia"
+      ]
+    },
+    {
+      "id": "u06-v21",
+      "word": "mental health",
+      "pos": "n",
+      "ipa": "/ˌmentl ˈhelθ/",
+      "meaning": "sức khỏe tinh thần",
+      "example": "Talking to friends can help protect your mental health.",
+      "exampleTranslation": "Trò chuyện với bạn bè có thể giúp bảo vệ sức khỏe tinh thần.",
+      "collocations": [
+        "mental health problems",
+        "look after your mental health",
+        "a mental health day"
+      ]
+    },
+    {
+      "id": "u06-v22",
+      "word": "well-being",
+      "pos": "n",
+      "ipa": "/ˈwel biːɪŋ/",
+      "meaning": "trạng thái khỏe mạnh, hạnh phúc",
+      "example": "Regular walks improve both physical and emotional well-being.",
+      "exampleTranslation": "Đi bộ đều đặn cải thiện cả sức khỏe thể chất lẫn tinh thần.",
+      "collocations": [
+        "physical / emotional well-being",
+        "promote / improve well-being",
+        "a sense of well-being"
+      ]
+    },
+    {
+      "id": "u06-v23",
+      "word": "lifestyle",
+      "pos": "n",
+      "ipa": "/ˈlaɪfstaɪl/",
+      "meaning": "lối sống",
+      "example": "Changing your lifestyle is often better than taking pills.",
+      "exampleTranslation": "Thay đổi lối sống thường tốt hơn là uống thuốc.",
+      "collocations": [
+        "a healthy / sedentary lifestyle",
+        "lifestyle changes",
+        "an active lifestyle"
+      ]
+    },
+    {
+      "id": "u06-v24",
+      "word": "junk food",
+      "pos": "n",
+      "ipa": "/ˈdʒʌŋk fuːd/",
+      "meaning": "đồ ăn vặt kém dinh dưỡng, đồ ăn nhanh",
+      "example": "Eating too much junk food is bad for your teeth and your weight.",
+      "exampleTranslation": "Ăn quá nhiều đồ ăn nhanh có hại cho răng và cân nặng.",
+      "collocations": [
+        "eat / avoid junk food",
+        "junk food advertising"
+      ]
+    },
+    {
+      "id": "u06-v25",
+      "word": "addictive",
+      "pos": "adj",
+      "ipa": "/əˈdɪktɪv/",
+      "meaning": "gây nghiện",
+      "example": "Some video games are so addictive that players cannot stop.",
+      "exampleTranslation": "Một số trò chơi điện tử gây nghiện đến mức người chơi không thể dừng.",
+      "collocations": [
+        "highly addictive",
+        "an addictive substance",
+        "be addicted to (sth)"
+      ]
+    },
+    {
+      "id": "u06-v26",
+      "word": "give up",
+      "pos": "phr v",
+      "ipa": "/ɡɪv ʌp/",
+      "meaning": "bỏ (thói quen), từ bỏ",
+      "example": "He gave up smoking two years ago.",
+      "exampleTranslation": "Anh ấy đã bỏ thuốc lá cách đây hai năm.",
+      "collocations": [
+        "give up smoking / sugar",
+        "give up on (a goal)"
+      ]
+    },
+    {
+      "id": "u06-v27",
+      "word": "cut down on",
+      "pos": "phr v",
+      "ipa": "/kʌt daʊn ɒn/",
+      "meaning": "giảm bớt (lượng)",
+      "example": "You should cut down on salt if you have high blood pressure.",
+      "exampleTranslation": "Bạn nên giảm muối nếu bị cao huyết áp.",
+      "collocations": [
+        "cut down on sugar / caffeine",
+        "cut down on (eating) out"
+      ]
+    },
+    {
+      "id": "u06-v28",
+      "word": "work out",
+      "pos": "phr v",
+      "ipa": "/wɜːk aʊt/",
+      "meaning": "tập thể dục (ở phòng tập)",
+      "example": "She works out at the gym three times a week.",
+      "exampleTranslation": "Cô ấy tập thể dục ở phòng gym ba lần một tuần.",
+      "collocations": [
+        "work out regularly",
+        "work out at home"
+      ]
+    },
+    {
+      "id": "u06-v29",
+      "word": "come down with",
+      "pos": "phr v",
+      "ipa": "/kʌm daʊn wɪð/",
+      "meaning": "mắc phải (bệnh nhẹ như cảm, cúm)",
+      "example": "I think I'm coming down with a cold — my throat is sore.",
+      "exampleTranslation": "Tôi nghĩ mình sắp bị cảm — cổ họng tôi đau.",
+      "collocations": [
+        "come down with the flu / a cold",
+        "come down with something"
+      ]
+    },
+    {
+      "id": "u06-v30",
+      "word": "fitness",
+      "pos": "n",
+      "ipa": "/ˈfɪtnəs/",
+      "meaning": "thể lực, sự khỏe mạnh",
+      "example": "Cycling to work is an easy way to improve your fitness.",
+      "exampleTranslation": "Đạp xe đi làm là cách dễ để cải thiện thể lực.",
+      "collocations": [
+        "improve / maintain fitness",
+        "a fitness class / app",
+        "physical fitness"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u06-apply-1",
+      "title": "Thư khuyên bạn đang mệt mỏi vì công việc mới",
+      "mode": "writing",
+      "situation": "Một người bạn thân vừa đi làm và than rằng lúc nào cũng mệt, hay đau đầu. Bạn muốn viết thư vừa thông cảm vừa đưa ra những lời khuyên cụ thể và thiết thực.",
+      "prompt": "Your friend Hung has written to tell you that he has been feeling tired all the time and getting headaches since he started a new job. He often works late, skips breakfast and rarely does any exercise. Write a letter to Hung.\n\nIn your letter, you should:\n• show that you understand how he feels and say what you think may be causing the problem\n• give him some advice about his daily habits\n• suggest what he should do if he does not feel better\n\nWrite at least 120 words. You do not need to include any addresses.",
+      "register": "informal",
+      "minWords": 120,
+      "mustUse": [
+        "Ít nhất 1 câu suy đoán nguyên nhân bằng must / might / may / could (you must be…, it might be…)",
+        "Ít nhất 2 cấu trúc lời khuyên khác nhau (should / ought to / had better / If I were you, I would… / Why don't you…?)",
+        "1 câu với should have hoặc shouldn't have (ví dụ: You should have told me earlier.)"
+      ],
+      "checklist": [
+        "Mở bằng Dear + tên riêng (Dear Hung,) và kết bằng Best wishes, / Take care, + tên mình — KHÔNG dùng Yours faithfully",
+        "Câu đầu cảm ơn thư của bạn hoặc nói bạn rất tiếc khi nghe tin (I was sorry to hear that…)",
+        "Có đoạn thể hiện sự đồng cảm VÀ nêu nguyên nhân bạn đoán (dùng must / might / could)",
+        "Có ít nhất 2–3 lời khuyên về thói quen hằng ngày (ngủ, ăn sáng, vận động), mỗi lời khuyên có lý do ngắn",
+        "Có đoạn nói rõ nên làm gì nếu vẫn không đỡ (đi khám bác sĩ…)",
+        "Dùng đúng form: should + V, ought to + V, had better + V (không thêm to), should have + V3",
+        "Giọng thân mật (được viết tắt I'd, don't), có câu động viên cuối thư và đủ ít nhất 120 từ"
+      ],
+      "modelAnswer": "Dear Hung,\n\nThanks for your letter. I was really sorry to hear that you have been feeling so tired and getting headaches. Starting a new job is always stressful, so you must be under a lot of pressure at the moment. I think the long hours and skipping breakfast might be the main causes — your body probably isn't getting the energy and rest it needs.\n\nFirst of all, you should try to leave the office at a reasonable time and get at least seven hours of sleep. You ought to eat a proper breakfast, too, even if it's just fruit and yoghurt. If I were you, I'd also go for a short walk every evening; it really helps me to relax.\n\nIf you still don't feel better after a couple of weeks, you had better see a doctor. You should have told me earlier, but it isn't too late to act. Whatever you do, don't wait until you are really ill!\n\nTake care of yourself, and write soon.\n\nBest wishes,\nLan",
+      "modelNotes": "Bài mẫu khoảng 170 từ, 4 đoạn gọn gàng. **Hoàn thành nhiệm vụ**: đủ 3 gạch đầu dòng — đoạn 1 đồng cảm + nguyên nhân (_you must be under a lot of pressure_, _might be the main causes_), đoạn 2 lời khuyên về thói quen (ngủ, ăn sáng, đi bộ), đoạn 3 nên làm gì nếu không đỡ (_you had better see a doctor_). **Giọng văn thân mật**: Dear Hung → Best wishes; dùng viết tắt (_it's, I'd, isn't, don't_) và câu cảm thán động viên (_Whatever you do, don't wait…_). **Ngữ pháp**: suy đoán hiện tại với _must be_ và _might be_; ba cấu trúc lời khuyên khác nhau (_should, ought to, If I were you, I'd…, had better_); _You should have told me earlier_ (trách nhẹ, thân mật). **Mạch văn**: _First of all_, _too_, _If you still…_ giúp bài liền mạch.",
+      "theoryTags": [
+        "EN-WR-T1-ADVICE-LETTER",
+        "EN-GR-ADVICE-MODALS",
+        "EN-GR-MODAL-DEDUCT-PRES"
+      ]
+    },
+    {
+      "id": "u06-apply-2",
+      "title": "Nói về sức khỏe và thói quen (VSTEP Speaking Part 1)",
+      "mode": "speaking",
+      "situation": "Giám khảo hỏi bạn vài câu về thói quen sinh hoạt và sức khỏe. Trả lời mỗi câu 2–3 câu, có lý do hoặc ví dụ, khoảng 20–30 giây.",
+      "prompt": "Let's talk about health.\n1. What do you usually do to stay healthy?\n2. Do you think you get enough sleep? Why or why not?\n3. Think about a time you were ill. What do you think you should have done differently?\n4. A friend has a very sedentary job. What advice would you give?",
+      "mustUse": [
+        "Câu 2: một lần suy đoán/giải thích bằng might / may / must (I might be…, My sleep must be…)",
+        "Câu 3: should have / shouldn't have + V3",
+        "Câu 4: ít nhất hai cấu trúc lời khuyên (If I were you…, You'd better…, Why don't you…?)"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp ngay câu đầu, sau đó thêm lý do/ví dụ",
+        "Câu 2 nêu rõ có đủ ngủ hay không + một lý do cụ thể",
+        "Câu 3 kể ngắn một lần bị ốm rồi dùng should have / shouldn't have + V3 đúng",
+        "Câu 4 dùng hai cấu trúc lời khuyên khác nhau và nêu lợi ích của từng lời khuyên",
+        "Dùng ít nhất 3 từ vựng của bài (balanced diet, work out, cut down on, stamina, insomnia…)"
+      ],
+      "modelAnswer": "1. I try to eat a balanced diet and work out at the gym three times a week. I've also cut down on sugary drinks, so I feel much more energetic.\n2. Not really. I usually go to bed after midnight, so I only get about six hours. I think that might be why I often feel tired in the afternoon.\n3. Last winter I came down with the flu and I still went to work for three days. I should have stayed at home, because I made my colleagues ill and I took much longer to recover. I shouldn't have ignored the symptoms.\n4. If I were my friend, I'd stand up and walk around for five minutes every hour. You'd better also take the stairs instead of the lift. Why don't you join a yoga class? It's a good way to improve your stamina.",
+      "modelNotes": "Câu trả lời nói nên **được phép viết tắt** (I've, I'd, It's). Mỗi câu: trả lời thẳng → lý do/ví dụ. Câu 2 dùng _might be why_ để suy đoán nguyên nhân (không chắc chắn). Câu 3 dùng _should have stayed_ (đáng lẽ nên) và _shouldn't have ignored_ (đáng lẽ không nên) — nhớ luôn là **V3** sau have. Câu 4 đưa lời khuyên bằng ba cấu trúc khác nhau (_If I were…, I'd; You'd better; Why don't you…?_) — đa dạng cấu trúc giúp điểm Ngữ pháp & Từ vựng cao hơn.",
+      "theoryTags": [
+        "EN-GR-SHOULD-HAVE",
+        "EN-GR-ADVICE-MODALS",
+        "EN-GR-MODAL-DEDUCT-PRES"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "Suy đoán hiện tại: **must + V** (chắc chắn đúng), **may/might/could + V** (có thể, ~50%), **can't/couldn't + V** (chắc chắn không). Dùng **can't**, KHÔNG dùng _mustn't_ để nói “chắc chắn không phải”. Đang xảy ra → **must be + V-ing**.",
+      "Suy đoán quá khứ: **modal + have + V3** — _must have_ (chắc hẳn đã), _might/may/could have_ (có lẽ đã), _can't/couldn't have_ (chắc chắn đã không). Luôn cần bằng chứng/ngữ cảnh.",
+      "**should have + V3** = đáng lẽ nên làm (nhưng đã không làm); **shouldn't have + V3** = đáng lẽ không nên làm (nhưng đã làm). Tương tự _ought to have_.",
+      "**needn't have + V3** = đã làm rồi nhưng hóa ra không cần; **didn't need to + V** = không cần làm (có thể đã làm hoặc không). Không viết _needn't to have_.",
+      "Cấu trúc khuyên: _should / ought to / had better + V (bare)_, _If I were you, I would…_, _Why don't you…?_, _It might be a good idea to…_ Sau modal luôn là động từ nguyên mẫu không to (trừ _ought to_).",
+      "Từ vựng theo cụm: suffer from insomnia/stress, follow a balanced diet, take regular exercise, cut down on sugar, give up smoking, recover from an illness, make a full recovery.",
+      "Đọc: câu hỏi suy luận (inference) phải có căn cứ trong bài; tránh phương án quá tuyệt đối (only, always) và bẫy số liệu (số người khảo sát ≠ tỷ lệ).",
+      "Thư khuyên bạn (thân mật): Dear + tên → đồng cảm + nguyên nhân → 2–3 lời khuyên có lý do → khi nào cần gặp bác sĩ → động viên → Best wishes. Được viết tắt, nhưng vẫn phải đủ ý và ≥120 từ."
+    ],
+    "phrases": [
+      {
+        "text": "You must be exhausted after such a long journey.",
+        "translation": "Chắc bạn mệt lắm sau chuyến đi dài như vậy."
+      },
+      {
+        "text": "He can't be ill — I saw him playing football an hour ago.",
+        "translation": "Anh ấy không thể bị ốm được — tôi vừa thấy anh ấy đá bóng một tiếng trước."
+      },
+      {
+        "text": "She might have caught the virus on the plane.",
+        "translation": "Có lẽ cô ấy đã bị lây virus trên máy bay."
+      },
+      {
+        "text": "I should have gone to bed earlier last night.",
+        "translation": "Đêm qua đáng lẽ tôi nên đi ngủ sớm hơn."
+      },
+      {
+        "text": "You needn't have worried — the test results are fine.",
+        "translation": "Bạn đâu cần phải lo — kết quả xét nghiệm bình thường."
+      },
+      {
+        "text": "If I were you, I would cut down on coffee.",
+        "translation": "Nếu tôi là bạn, tôi sẽ giảm cà phê."
+      },
+      {
+        "text": "You had better see a doctor if the pain doesn't go away.",
+        "translation": "Bạn nên đi khám bác sĩ nếu cơn đau không hết."
+      },
+      {
+        "text": "I was really sorry to hear that you haven't been feeling well.",
+        "translation": "Mình rất tiếc khi nghe tin dạo này bạn không khỏe."
+      },
+      {
+        "text": "Take care of yourself, and write soon!",
+        "translation": "Giữ gìn sức khỏe nhé, và nhớ viết thư sớm!"
+      }
+    ]
+  }
+}

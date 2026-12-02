@@ -1,6 +1,6 @@
 # KẾ HOẠCH THỰC HIỆN — WEB TỰ HỌC & LUYỆN THI VSTEP B2 / HSK 4 (HSK 3.0)
 
-> Phiên bản: 0.8 (GĐ 6: kế hoạch học theo ngày thi, gói offline, tối ưu tốc độ — xem F17/F19/F20) — 02/12/2026
+> Phiên bản: 0.9 (GĐ 7 đợt 1: VSTEP bài 3–6; GĐ 6: kế hoạch học, gói offline, tối ưu tốc độ) — 02/12/2026
 > Người dùng: 1 người (tự học), dùng trên máy tính **và** điện thoại.
 > Giao diện: **tiếng Việt**. Thi dự kiến: **tháng 6/2027**. Làm **khóa VSTEP B2 trước**, HSK 4 sau.
 
@@ -983,6 +983,8 @@ Ghi âm → (Azure) transcript + điểm phát âm/thanh điệu/độ trôi ch�
 | **5** | Thi thử | F16 exam runner (state machine, đồng hồ, khóa phần, khôi phục khi mất kết nối), quy đổi điểm, báo cáo; F15 đề tổng hợp; F03 kiểm tra đầu vào | Thi thử trọn bộ cả 2 khóa, báo cáo đúng | 2 tuần |
 | **6** | Kế hoạch & hoàn thiện | F17 kế hoạch học, F19 sao lưu, offline đầy đủ, tối ưu tốc độ, test Playwright | Dùng ổn định hằng ngày | 1–2 tuần |
 | **7** | Nội dung hàng loạt | Pipeline sinh–duyệt nội dung; đạt mục tiêu số lượng mục 12 | Đủ nội dung toàn khóa | Liên tục, song song từ GĐ 2 |
+
+> **Tiến độ GĐ 7:** đợt 1 (02/12/2026) — VSTEP bài 3–6 (Công việc, Công nghệ, Môi trường, Sức khỏe): mỗi bài 6–7 điểm lý thuyết, ~25 câu bài tập, 30 từ vựng, 2 bài áp dụng; đều ở trạng thái `draft` chờ bạn duyệt. Còn lại: VSTEP bài 7–16 + 4 bài chiến thuật + thêm đề thi thử/ngân hàng câu; HSK bài 2–20 (từ 02/2027).
 
 **Thứ tự ưu tiên nếu thời gian gấp:** HSK/VSTEP Nghe–Đọc (chấm tự động, nhiều điểm) → Viết → Thi thử → Nói.
 

@@ -1,0 +1,535 @@
+{
+  "id": "u03-work",
+  "objectives": [
+    "Dùng chính xác câu bị động ở các thì (kể cả is being / has been / will have been) và nhận ra khi nào nên dùng bị động trong văn viết trang trọng.",
+    "Dùng bị động nâng cao: sau động từ khuyết thiếu (must be done, should have been done), dạng to be done / being done / to have been done, và make/see/hear + to V ở bị động.",
+    "Dùng bị động tường thuật (It is said that…, He is said to…, is believed to have…) và cấu trúc have/get something done.",
+    "Dùng chính xác khoảng 30 từ và collocation B1–B2 chủ đề công việc (apply for a position, meet a target, be made redundant…).",
+    "Đọc hiểu suy luận và thái độ của tác giả: nhận ra từ đánh giá, từ nối đối lập, tránh bẫy lặp từ.",
+    "Viết thư xin việc trang trọng (VSTEP Writing Task 1) đủ ý, đúng giọng văn, có bị động tự nhiên."
+  ],
+  "warmUp": "Bạn đang làm công việc gì (hoặc muốn làm công việc gì sau khi học xong), và điều gì quan trọng nhất đối với bạn trong một công việc (lương, thời gian linh hoạt, cơ hội thăng tiến…)? Hãy thử trả lời bằng tiếng Anh, ví dụ: “I am working as… and I was promoted…”.",
+  "vocab": [
+    {
+      "id": "u03-v01",
+      "word": "applicant",
+      "pos": "n",
+      "ipa": "/ˈæplɪkənt/",
+      "meaning": "người nộp đơn, ứng viên (đã nộp hồ sơ)",
+      "example": "More than 200 applicants applied for the job.",
+      "exampleTranslation": "Hơn 200 ứng viên đã nộp đơn xin việc này.",
+      "collocations": [
+        "a job applicant",
+        "a successful applicant",
+        "apply (v)"
+      ]
+    },
+    {
+      "id": "u03-v02",
+      "word": "vacancy",
+      "pos": "n",
+      "ipa": "/ˈveɪkənsi/",
+      "meaning": "vị trí đang tuyển, chỗ trống",
+      "example": "There is a vacancy for a sales assistant in our Hanoi branch.",
+      "exampleTranslation": "Chi nhánh Hà Nội của chúng tôi đang có một vị trí trợ lý bán hàng còn trống.",
+      "collocations": [
+        "fill a vacancy",
+        "advertise a vacancy",
+        "a job vacancy"
+      ]
+    },
+    {
+      "id": "u03-v03",
+      "word": "recruit",
+      "pos": "v",
+      "ipa": "/rɪˈkruːt/",
+      "meaning": "tuyển dụng",
+      "example": "The company plans to recruit fifty new engineers this year.",
+      "exampleTranslation": "Công ty dự định tuyển năm mươi kỹ sư mới trong năm nay.",
+      "collocations": [
+        "recruit staff / graduates",
+        "recruitment (n)",
+        "a recruitment agency"
+      ]
+    },
+    {
+      "id": "u03-v04",
+      "word": "CV",
+      "pos": "n",
+      "ipa": "/ˌsiː ˈviː/",
+      "meaning": "sơ yếu lý lịch (AmE: résumé)",
+      "example": "Please send your CV and a covering letter to the HR department.",
+      "exampleTranslation": "Vui lòng gửi CV và thư xin việc cho phòng nhân sự.",
+      "collocations": [
+        "update / attach a CV",
+        "a covering letter",
+        "a résumé (AmE)"
+      ]
+    },
+    {
+      "id": "u03-v05",
+      "word": "reference",
+      "pos": "n",
+      "ipa": "/ˈrefrəns/",
+      "meaning": "thư giới thiệu; người giới thiệu (từ nơi làm việc cũ)",
+      "example": "My former manager has agreed to give me a reference.",
+      "exampleTranslation": "Quản lý cũ của tôi đã đồng ý viết thư giới thiệu cho tôi.",
+      "collocations": [
+        "give / provide a reference",
+        "a reference letter",
+        "references available on request"
+      ]
+    },
+    {
+      "id": "u03-v06",
+      "word": "candidate",
+      "pos": "n",
+      "ipa": "/ˈkændɪdət/",
+      "meaning": "ứng viên (được xem xét/vào vòng phỏng vấn)",
+      "example": "Only three candidates were invited to the final interview.",
+      "exampleTranslation": "Chỉ có ba ứng viên được mời vào vòng phỏng vấn cuối.",
+      "collocations": [
+        "a strong / suitable candidate",
+        "shortlist candidates",
+        "a candidate for the post"
+      ]
+    },
+    {
+      "id": "u03-v07",
+      "word": "salary",
+      "pos": "n",
+      "ipa": "/ˈsæləri/",
+      "meaning": "lương tháng, lương cố định",
+      "example": "She was offered a starting salary of 20 million dong a month.",
+      "exampleTranslation": "Cô ấy được đề nghị mức lương khởi điểm 20 triệu đồng một tháng.",
+      "collocations": [
+        "earn / receive a salary",
+        "a high / low salary",
+        "a salary increase"
+      ]
+    },
+    {
+      "id": "u03-v08",
+      "word": "wage",
+      "pos": "n",
+      "ipa": "/weɪdʒ/",
+      "meaning": "tiền công (theo giờ/ngày/tuần)",
+      "example": "Workers in the factory are paid a daily wage.",
+      "exampleTranslation": "Công nhân trong nhà máy được trả công theo ngày.",
+      "collocations": [
+        "a minimum wage",
+        "weekly wages",
+        "wage rise"
+      ]
+    },
+    {
+      "id": "u03-v09",
+      "word": "promotion",
+      "pos": "n",
+      "ipa": "/prəˈməʊʃn/",
+      "meaning": "sự thăng chức",
+      "example": "After three years of hard work, he finally got a promotion.",
+      "exampleTranslation": "Sau ba năm làm việc chăm chỉ, cuối cùng anh ấy được thăng chức.",
+      "collocations": [
+        "get / win a promotion",
+        "promotion prospects",
+        "promote sb to + chức danh"
+      ]
+    },
+    {
+      "id": "u03-v10",
+      "word": "resign",
+      "pos": "v",
+      "ipa": "/rɪˈzaɪn/",
+      "meaning": "từ chức, xin nghỉ việc",
+      "example": "He resigned from his post as sales director last month.",
+      "exampleTranslation": "Anh ấy đã từ chức giám đốc kinh doanh vào tháng trước.",
+      "collocations": [
+        "resign from a post / position",
+        "a letter of resignation",
+        "hand in your resignation"
+      ]
+    },
+    {
+      "id": "u03-v11",
+      "word": "redundant",
+      "pos": "adj",
+      "ipa": "/rɪˈdʌndənt/",
+      "meaning": "bị cho thôi việc vì thừa người (không phải lỗi cá nhân)",
+      "example": "Over 300 workers were made redundant when the factory closed.",
+      "exampleTranslation": "Hơn 300 công nhân bị cho nghỉ việc khi nhà máy đóng cửa.",
+      "collocations": [
+        "be made redundant",
+        "redundancy (n)",
+        "redundancy pay"
+      ]
+    },
+    {
+      "id": "u03-v12",
+      "word": "colleague",
+      "pos": "n",
+      "ipa": "/ˈkɒliːɡ/",
+      "meaning": "đồng nghiệp",
+      "example": "I get on well with all my colleagues.",
+      "exampleTranslation": "Tôi hòa hợp với tất cả đồng nghiệp.",
+      "collocations": [
+        "a former / close colleague",
+        "get on with colleagues",
+        "colleagues and clients"
+      ]
+    },
+    {
+      "id": "u03-v13",
+      "word": "employer",
+      "pos": "n",
+      "ipa": "/ɪmˈplɔɪə(r)/",
+      "meaning": "người/nơi tuyển dụng, chủ doanh nghiệp (employee = người lao động)",
+      "example": "Employers increasingly look for candidates with good communication skills.",
+      "exampleTranslation": "Các nhà tuyển dụng ngày càng tìm kiếm ứng viên có kỹ năng giao tiếp tốt.",
+      "collocations": [
+        "a potential / current employer",
+        "an employee (n)",
+        "employ (v)"
+      ]
+    },
+    {
+      "id": "u03-v14",
+      "word": "workload",
+      "pos": "n",
+      "ipa": "/ˈwɜːkləʊd/",
+      "meaning": "khối lượng công việc",
+      "example": "A heavy workload can lead to stress and poor performance.",
+      "exampleTranslation": "Khối lượng công việc nặng có thể dẫn tới căng thẳng và hiệu quả kém.",
+      "collocations": [
+        "a heavy / light workload",
+        "reduce / manage a workload"
+      ]
+    },
+    {
+      "id": "u03-v15",
+      "word": "overtime",
+      "pos": "n",
+      "ipa": "/ˈəʊvətaɪm/",
+      "meaning": "giờ làm thêm, tăng ca",
+      "example": "We often have to work overtime at the end of the month.",
+      "exampleTranslation": "Chúng tôi thường phải tăng ca vào cuối tháng.",
+      "collocations": [
+        "work overtime",
+        "overtime pay",
+        "unpaid overtime"
+      ]
+    },
+    {
+      "id": "u03-v16",
+      "word": "full-time",
+      "pos": "adj, adv",
+      "ipa": "/ˌfʊl ˈtaɪm/",
+      "meaning": "toàn thời gian (part-time: bán thời gian)",
+      "example": "She works full-time, so she can only attend classes in the evening.",
+      "exampleTranslation": "Cô ấy làm toàn thời gian nên chỉ học được buổi tối.",
+      "collocations": [
+        "a full-time job",
+        "work full-time",
+        "part-time (trái nghĩa)"
+      ]
+    },
+    {
+      "id": "u03-v17",
+      "word": "freelance",
+      "pos": "adj, adv",
+      "ipa": "/ˈfriːlɑːns/",
+      "meaning": "làm tự do, không thuộc biên chế",
+      "example": "He works freelance as a graphic designer for several companies.",
+      "exampleTranslation": "Anh ấy làm thiết kế đồ họa tự do cho nhiều công ty.",
+      "collocations": [
+        "a freelance translator",
+        "work freelance",
+        "a freelancer (n)"
+      ]
+    },
+    {
+      "id": "u03-v18",
+      "word": "permanent",
+      "pos": "adj",
+      "ipa": "/ˈpɜːmənənt/",
+      "meaning": "dài hạn, chính thức (hợp đồng)",
+      "example": "After a six-month trial, she was offered a permanent contract.",
+      "exampleTranslation": "Sau sáu tháng thử việc, cô ấy được đề nghị hợp đồng chính thức.",
+      "collocations": [
+        "a permanent contract / post",
+        "temporary (trái nghĩa)",
+        "fixed-term contract"
+      ]
+    },
+    {
+      "id": "u03-v19",
+      "word": "work-life balance",
+      "pos": "n",
+      "ipa": "/ˌwɜːk ˈlaɪf ˌbæləns/",
+      "meaning": "sự cân bằng giữa công việc và cuộc sống",
+      "example": "Flexible hours help employees maintain a good work-life balance.",
+      "exampleTranslation": "Giờ làm linh hoạt giúp nhân viên giữ cân bằng giữa công việc và cuộc sống.",
+      "collocations": [
+        "maintain / achieve a work-life balance",
+        "a healthy work-life balance"
+      ]
+    },
+    {
+      "id": "u03-v20",
+      "word": "career prospects",
+      "pos": "n",
+      "ipa": "/kəˈrɪə ˈprɒspekts/",
+      "meaning": "triển vọng nghề nghiệp, cơ hội thăng tiến",
+      "example": "The company offers excellent career prospects for young graduates.",
+      "exampleTranslation": "Công ty có triển vọng nghề nghiệp rất tốt cho sinh viên mới ra trường.",
+      "collocations": [
+        "good / poor career prospects",
+        "improve your career prospects",
+        "a career path"
+      ]
+    },
+    {
+      "id": "u03-v21",
+      "word": "transferable skills",
+      "pos": "n",
+      "ipa": "/trænsˈfɜːrəbl skɪlz/",
+      "meaning": "kỹ năng chuyển đổi được (dùng được ở nhiều công việc)",
+      "example": "Teamwork and communication are transferable skills that every employer values.",
+      "exampleTranslation": "Làm việc nhóm và giao tiếp là những kỹ năng chuyển đổi mà nhà tuyển dụng nào cũng coi trọng.",
+      "collocations": [
+        "develop transferable skills",
+        "highlight transferable skills in your CV"
+      ]
+    },
+    {
+      "id": "u03-v22",
+      "word": "internship",
+      "pos": "n",
+      "ipa": "/ˈɪntɜːnʃɪp/",
+      "meaning": "kỳ thực tập",
+      "example": "She did a three-month internship at a law firm before graduating.",
+      "exampleTranslation": "Cô ấy thực tập ba tháng tại một công ty luật trước khi tốt nghiệp.",
+      "collocations": [
+        "do / complete an internship",
+        "a paid / unpaid internship",
+        "an intern (n)"
+      ]
+    },
+    {
+      "id": "u03-v23",
+      "word": "target",
+      "pos": "n",
+      "ipa": "/ˈtɑːɡɪt/",
+      "meaning": "chỉ tiêu, mục tiêu",
+      "example": "The sales team has met its monthly target for the third time in a row.",
+      "exampleTranslation": "Nhóm bán hàng đã đạt chỉ tiêu tháng lần thứ ba liên tiếp.",
+      "collocations": [
+        "meet / hit / miss a target",
+        "set a target",
+        "sales targets"
+      ]
+    },
+    {
+      "id": "u03-v24",
+      "word": "team player",
+      "pos": "n",
+      "ipa": "/ˌtiːm ˈpleɪə(r)/",
+      "meaning": "người biết làm việc nhóm",
+      "example": "We are looking for a hard-working team player with good IT skills.",
+      "exampleTranslation": "Chúng tôi đang tìm một người chăm chỉ, biết làm việc nhóm và có kỹ năng tin học tốt.",
+      "collocations": [
+        "be a good team player",
+        "work well in a team",
+        "teamwork (n)"
+      ]
+    },
+    {
+      "id": "u03-v25",
+      "word": "lay off",
+      "pos": "phr v",
+      "ipa": "/leɪ ˈɒf/",
+      "meaning": "cho nghỉ việc (do kinh tế khó khăn)",
+      "example": "The firm was forced to lay off 100 employees last year.",
+      "exampleTranslation": "Năm ngoái công ty buộc phải cho 100 nhân viên nghỉ việc.",
+      "collocations": [
+        "lay off workers / staff",
+        "a lay-off (n)",
+        "be laid off"
+      ]
+    },
+    {
+      "id": "u03-v26",
+      "word": "take on",
+      "pos": "phr v",
+      "ipa": "/teɪk ˈɒn/",
+      "meaning": "nhận (việc/trách nhiệm); tuyển thêm",
+      "example": "The restaurant is taking on extra staff for the summer.",
+      "exampleTranslation": "Nhà hàng đang tuyển thêm nhân viên cho mùa hè.",
+      "collocations": [
+        "take on staff / more responsibility",
+        "take on a new project"
+      ]
+    },
+    {
+      "id": "u03-v27",
+      "word": "commute",
+      "pos": "v, n",
+      "ipa": "/kəˈmjuːt/",
+      "meaning": "đi làm bằng việc đi lại hằng ngày; quãng đường đi làm",
+      "example": "I commute to work by bus, which takes about an hour each way.",
+      "exampleTranslation": "Tôi đi làm bằng xe buýt, mỗi chiều mất khoảng một giờ.",
+      "collocations": [
+        "a long / short commute",
+        "commute to work",
+        "a commuter (n)"
+      ]
+    },
+    {
+      "id": "u03-v28",
+      "word": "remote working",
+      "pos": "n",
+      "ipa": "/rɪˌməʊt ˈwɜːkɪŋ/",
+      "meaning": "làm việc từ xa",
+      "example": "Remote working has become common since the pandemic.",
+      "exampleTranslation": "Làm việc từ xa đã trở nên phổ biến từ sau đại dịch.",
+      "collocations": [
+        "work remotely",
+        "work from home",
+        "a remote job"
+      ]
+    },
+    {
+      "id": "u03-v29",
+      "word": "job satisfaction",
+      "pos": "n",
+      "ipa": "/ˌdʒɒb ˌsætɪsˈfækʃn/",
+      "meaning": "sự hài lòng với công việc",
+      "example": "High salaries do not always lead to job satisfaction.",
+      "exampleTranslation": "Lương cao không phải lúc nào cũng mang lại sự hài lòng với công việc.",
+      "collocations": [
+        "increase / improve job satisfaction",
+        "a lack of job satisfaction"
+      ]
+    },
+    {
+      "id": "u03-v30",
+      "word": "interview",
+      "pos": "n, v",
+      "ipa": "/ˈɪntəvjuː/",
+      "meaning": "buổi phỏng vấn; phỏng vấn",
+      "example": "I have been invited to an interview for the post of office manager.",
+      "exampleTranslation": "Tôi đã được mời phỏng vấn cho vị trí quản lý văn phòng.",
+      "collocations": [
+        "attend / have / go for an interview",
+        "a job interview",
+        "interviewer / interviewee (n)"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u03-apply-1",
+      "title": "Thư xin việc: trợ lý chăm sóc khách hàng",
+      "mode": "writing",
+      "situation": "Bạn thấy một công ty du lịch đăng tuyển nhân viên chăm sóc khách hàng và muốn gửi thư xin việc kèm CV. Bạn cần giới thiệu bản thân, nêu học vấn và kinh nghiệm, và giải thích vì sao mình phù hợp.",
+      "prompt": "You have seen an advertisement for the position of Customer Service Assistant at Sunrise Travel. Write a letter of application to the manager, Mr Carter.\n\nIn your letter, you should:\n• introduce yourself and say which position you are applying for\n• describe your education and work experience\n• explain why you would be suitable for the job and say when you are available for an interview\n\nWrite at least 120 words. You do not need to include any addresses.",
+      "register": "formal",
+      "minWords": 120,
+      "mustUse": [
+        "Ít nhất 2 câu bị động đúng (was promoted, are widely used, can be provided, is enclosed…)",
+        "Ít nhất 1 câu hiện tại hoàn thành hoặc hoàn thành tiếp diễn khi nói về kinh nghiệm (I have been working…)"
+      ],
+      "checklist": [
+        "Mở bằng Dear Mr Carter, và kết bằng Yours sincerely, + họ tên đầy đủ (vì biết tên người nhận)",
+        "Câu mở đầu nói rõ ứng tuyển vị trí nào (I am writing to apply for the position of…)",
+        "Có đủ học vấn VÀ kinh nghiệm làm việc",
+        "Nêu ít nhất 2 lý do phù hợp kèm bằng chứng cụ thể (không chỉ tính từ chung chung)",
+        "Nói rõ thời gian sẵn sàng phỏng vấn (available for an interview…)",
+        "Không có dạng viết tắt (I'm, don't, I've…); không dùng I want… hay I need…",
+        "Có câu kết cảm ơn + mong hồi âm (look forward to hearing…) và đủ ít nhất 120 từ"
+      ],
+      "modelAnswer": "Dear Mr Carter,\n\nI am writing to apply for the position of Customer Service Assistant advertised on your company's website.\n\nI graduated from Hanoi University in 2022 with a degree in English, and I have been working as a receptionist at a three-star hotel for the past two years. In this role I deal with guests' enquiries every day, and last year I was promoted to head receptionist because I received consistently positive feedback from customers. I am also familiar with online booking systems, which are widely used in the travel industry.\n\nI believe I would be a suitable candidate for several reasons. Firstly, I am a patient team player who stays calm under pressure. Secondly, I speak fluent English and basic Japanese, which would help me to communicate with your international clients.\n\nI am available for an interview at any time, and my references can be provided on request. Thank you for considering my application. I look forward to hearing from you.\n\nYours sincerely,\nPham Thanh Huong",
+      "modelNotes": "Bài mẫu khoảng 190 từ, đi đúng dàn 5 phần. **Hoàn thành nhiệm vụ**: đủ 3 gạch đầu dòng — đoạn mở đầu nêu vị trí, đoạn 2 học vấn + kinh nghiệm, đoạn 3 lý do phù hợp (_Firstly, Secondly_), đoạn 4 phỏng vấn + kết thư. **Giọng văn**: không viết tắt, _Dear Mr Carter → Yours sincerely_ (biết tên). **Ngữ pháp**: bị động đúng chỗ (_was promoted_, _are widely used_, _can be provided_), hiện tại hoàn thành tiếp diễn (_have been working_), quá khứ đơn cho mốc xong (_graduated in 2022_, _was promoted last year_). Mỗi lý do đều có **bằng chứng** (phản hồi tích cực, nói được hai ngoại ngữ) thay vì chỉ nêu tính từ.",
+      "theoryTags": [
+        "EN-WR-T1-APPLICATION",
+        "EN-GR-PASSIVE-TENSES",
+        "EN-GR-PASSIVE-ADVANCED"
+      ]
+    },
+    {
+      "id": "u03-apply-2",
+      "title": "Nói về công việc (VSTEP Speaking Part 1)",
+      "mode": "speaking",
+      "situation": "Giám khảo hỏi bạn một số câu về công việc. Trả lời mỗi câu trong khoảng 20–30 giây, 2–3 câu, có lý do hoặc ví dụ.",
+      "prompt": "Let's talk about work.\n1. What do you do? Or what would you like to do in the future?\n2. Have you ever had a part-time job or an internship? What was it like?\n3. What is the most important thing for you in a job?\n4. Some people say that robots will replace many human workers. What do you think?",
+      "mustUse": [
+        "Ít nhất 1 câu bị động ở câu 2 (I was taught…, I was given…, I was paid…)",
+        "Bị động tường thuật hoặc modal bị động ở câu 4 (It is said that…, Many jobs will be replaced…, People should be retrained…)"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp câu hỏi ngay câu đầu, sau đó thêm lý do/ví dụ",
+        "Câu 2 dùng hiện tại hoàn thành cho kinh nghiệm (Yes, I have), rồi chuyển sang quá khứ đơn (I worked… I was given…)",
+        "Câu 3 nêu rõ 1 tiêu chí và giải thích vì sao",
+        "Câu 4 nêu quan điểm rõ ràng và dùng ít nhất 1 cấu trúc bị động",
+        "Dùng ít nhất 3 từ vựng của bài (salary, workload, career prospects, work-life balance…)"
+      ],
+      "modelAnswer": "1. I work as a marketing assistant for a small company in Hanoi. In the future, I would like to be promoted to team leader, because I enjoy managing projects.\n2. Yes, I have. Two years ago I did a three-month internship at an advertising agency. I was given real tasks from the first week, so I learnt a lot, although the workload was quite heavy.\n3. For me, the most important thing is career prospects. I want to be trained regularly and to have the chance to be promoted if I work hard.\n4. I think many routine jobs will be replaced by robots, and it is said that millions of workers will lose their jobs. However, new jobs will also be created, so workers should be retrained and given the chance to learn new skills.",
+      "modelNotes": "Mỗi câu: trả lời thẳng → thêm lý do/chi tiết. Câu 2 minh họa quy tắc: _Yes, I have_ (kinh nghiệm) → _Two years ago I did… I was given…_ (quá khứ đơn vì có mốc thời gian). Câu 3 dùng _to be trained_, _to be promoted_ (nguyên mẫu bị động). Câu 4 dùng _will be replaced_, _it is said that_, _will be created_, _should be retrained_ — một loạt cấu trúc bị động tự nhiên cho ý kiến khách quan. Nói được phép dùng dạng viết tắt, nhưng nên tránh lạm dụng.",
+      "theoryTags": [
+        "EN-GR-PASSIVE-TENSES",
+        "EN-GR-PASSIVE-ADVANCED",
+        "EN-GR-PASSIVE-REPORTING"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Bị động = be + V3**, chia **be** theo thì: is/are done, was/were done, is being done, has been done, will be done, will have been done. Chỉ **ngoại động từ** mới có bị động (không nói _was happened_, _was arrived_).",
+      "Dùng bị động khi **người làm không biết/không quan trọng/quá rõ**, hoặc muốn **nhấn vào kết quả** và giọng văn trang trọng; chỉ thêm **by + agent** khi thông tin đó quan trọng.",
+      "**Modal bị động**: must / should / can be done; quá khứ: should have been done. **Nguyên mẫu & V-ing**: to be done, to have been done, being done. **make/see/hear** ở bị động phải có **to**; **let** → be allowed to.",
+      "**Bị động tường thuật**: It is said that + clause hoặc S + is said + **to V / to be V-ing / to have V3** (chọn theo thời điểm: cùng lúc / đang diễn ra / xảy ra trước). **be supposed to** = theo quy định/kỳ vọng.",
+      "**have/get + vật + V3** = nhờ người khác làm (have my CV checked) hoặc gặp điều không may (had my wallet stolen). **have sb V**, **get sb to V**.",
+      "Học từ theo **collocation**: apply for a position, attend an interview, meet a target, work overtime, be made redundant (≠ dismissed), maintain a work-life balance. _work_ không đếm được.",
+      "Đọc suy luận: dựa vào **căn cứ trong bài**, chú ý từ đánh giá (surprisingly, admittedly…) và từ nối đối lập; loại phương án cực đoan hoặc ngoài bài.",
+      "Thư xin việc: 5 phần, không viết tắt, nêu **bằng chứng** thay vì tính từ chung, dùng bị động (was promoted, can be provided); Dear Sir or Madam → Yours faithfully, Dear Mr + họ → Yours sincerely; I look forward to hearing from you."
+    ],
+    "phrases": [
+      {
+        "text": "Candidates are being interviewed at the moment.",
+        "translation": "Hiện các ứng viên đang được phỏng vấn."
+      },
+      {
+        "text": "Applications must be submitted online by Friday.",
+        "translation": "Hồ sơ phải được nộp trực tuyến trước thứ Sáu."
+      },
+      {
+        "text": "I was promoted to team leader after one year.",
+        "translation": "Tôi được thăng chức lên trưởng nhóm sau một năm."
+      },
+      {
+        "text": "It is said that the company will create 500 new jobs.",
+        "translation": "Nghe nói công ty sẽ tạo thêm 500 việc làm mới."
+      },
+      {
+        "text": "She is believed to have resigned last month.",
+        "translation": "Người ta cho rằng cô ấy đã từ chức hồi tháng trước."
+      },
+      {
+        "text": "I am having my CV checked by a professional.",
+        "translation": "Tôi đang nhờ người chuyên nghiệp xem lại CV."
+      },
+      {
+        "text": "I am writing to apply for the position of sales assistant advertised on your website.",
+        "translation": "Tôi viết thư này để ứng tuyển vị trí trợ lý bán hàng đăng trên trang web của quý công ty."
+      },
+      {
+        "text": "My references can be provided on request.",
+        "translation": "Tôi có thể cung cấp thư giới thiệu khi được yêu cầu."
+      },
+      {
+        "text": "I look forward to hearing from you.",
+        "translation": "Tôi mong sớm nhận được hồi âm của quý vị."
+      }
+    ]
+  }
+}

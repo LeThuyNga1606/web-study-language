@@ -1,0 +1,1133 @@
+[
+  {
+    "id": "EN-GR-PASSIVE-TENSES",
+    "lessonId": "u03-work",
+    "kind": "grammar",
+    "group": "Câu bị động",
+    "title": "Bị động ở các thì & khi nào nên dùng bị động",
+    "anchor": "bi-dong-cac-thi",
+    "summary": "**Bị động** = **be + V3**, chia **be** theo thì của câu. Dùng khi người/vật thực hiện hành động **không biết, không quan trọng hoặc quá rõ ràng**, hoặc khi muốn nhấn vào **kết quả/đối tượng chịu tác động** (rất hay gặp trong thư công việc và văn bản trang trọng). Chỉ **ngoại động từ** mới có bị động.",
+    "source": "English Grammar Profile: Passive (B1–B2)",
+    "intro": "Tiếng Việt có _được_ (điều tốt) và _bị_ (điều xấu), còn tiếng Anh dùng **một** cấu trúc chung **be + V3** cho cả hai. Hai khó khăn của người Việt: (1) quên chia **be** theo thì (nhất là **is being / has been**), (2) dùng bị động cho **nội động từ** (happen, arrive, appear…) vì tiếng Việt dịch “sự việc được xảy ra”. Cách làm: xác định thì của câu chủ động → đổi tân ngữ thành chủ ngữ → chia **be** theo thì đó → thêm **V3**; chỉ thêm **by + người làm** khi thông tin đó thật sự quan trọng.",
+    "forms": [
+      {
+        "label": "Hiện tại đơn",
+        "pattern": "am/is/are + V3 — Applications are checked by the HR team."
+      },
+      {
+        "label": "Quá khứ đơn",
+        "pattern": "was/were + V3 — The vacancy was advertised last week."
+      },
+      {
+        "label": "Hiện tại tiếp diễn",
+        "pattern": "am/is/are + being + V3 — Candidates are being interviewed now."
+      },
+      {
+        "label": "Quá khứ tiếp diễn",
+        "pattern": "was/were + being + V3 — My CV was being reviewed when you called."
+      },
+      {
+        "label": "Hiện tại hoàn thành",
+        "pattern": "have/has + been + V3 — The post has been filled."
+      },
+      {
+        "label": "Quá khứ hoàn thành",
+        "pattern": "had + been + V3 — The offer had been withdrawn before I replied."
+      },
+      {
+        "label": "Tương lai đơn / be going to",
+        "pattern": "will be + V3 / is going to be + V3 — You will be told the result by email."
+      },
+      {
+        "label": "Tương lai hoàn thành",
+        "pattern": "will have + been + V3 — The project will have been completed by June."
+      },
+      {
+        "label": "Thêm người làm",
+        "pattern": "… be + V3 + by + agent (chỉ khi cần thiết) — The report was written by our director."
+      }
+    ],
+    "usage": [
+      "**Người làm không biết / không quan trọng**: _My bike was stolen._ — _The office is cleaned every evening._",
+      "**Người làm quá rõ ràng**: _He was arrested_ (bởi cảnh sát, không cần nói). _The new manager was appointed in May._",
+      "**Nhấn vào kết quả hay đối tượng** và văn phong **trang trọng/khách quan** (thông báo, báo cáo, thư công việc): _Applications must be submitted online._ / _I was promoted to team leader last year._",
+      "**Động từ có hai tân ngữ** (give, offer, send, tell, show, pay): thường lấy **người** làm chủ ngữ: _She was offered the job_ (tự nhiên hơn _The job was offered to her_ khi nhấn vào người). Cả hai đều đúng.",
+      "**Cụm động từ** giữ nguyên tiểu từ: _The meeting was called off._ / _The new staff are being looked after by a mentor._",
+      "**Nội động từ không có bị động**: happen, occur, arrive, appear, seem, die, fall, rise, exist, belong, consist… (không có tân ngữ để đổi làm chủ ngữ).",
+      "**by + agent** chỉ dùng khi người làm là thông tin mới hoặc quan trọng: _The speech was given by the CEO._ Không viết _by people / by someone_."
+    ],
+    "examples": [
+      {
+        "text": "Candidates are being interviewed at the moment, and the results will be announced next Friday.",
+        "translation": "Hiện các ứng viên đang được phỏng vấn, và kết quả sẽ được công bố vào thứ Sáu tuần sau.",
+        "note": "are being interviewed (hiện tại tiếp diễn bị động) + will be announced (tương lai bị động)."
+      },
+      {
+        "text": "The post has already been filled, but your CV will be kept on file.",
+        "translation": "Vị trí này đã có người nhận rồi, nhưng CV của bạn sẽ được lưu lại."
+      },
+      {
+        "text": "I was offered a job in Da Nang, but I had been promised a promotion in Hanoi.",
+        "translation": "Tôi được mời làm việc ở Đà Nẵng, nhưng trước đó tôi đã được hứa sẽ thăng chức ở Hà Nội.",
+        "note": "was offered (quá khứ đơn) và had been promised (quá khứ hoàn thành, xảy ra trước)."
+      },
+      {
+        "text": "By the end of this year, around 200 new employees will have been recruited.",
+        "translation": "Đến cuối năm nay, khoảng 200 nhân viên mới sẽ được tuyển."
+      },
+      {
+        "text": "Many factory workers were laid off when the production line was automated.",
+        "translation": "Nhiều công nhân nhà máy bị cho nghỉ việc khi dây chuyền sản xuất được tự động hóa."
+      },
+      {
+        "text": "My report was handed in late, so the manager was not pleased.",
+        "translation": "Báo cáo của tôi bị nộp trễ nên quản lý không hài lòng."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "is + V3 và is being + V3",
+        "text": "_The office **is closed**_ = văn phòng đang trong trạng thái đóng (kết quả). _The office **is being closed**_ = người ta **đang** đóng nó (hành động đang diễn ra). Tương tự: _The staff are trained_ (nói chung) vs _The staff are being trained_ (ngay lúc này)."
+      },
+      {
+        "title": "be + V3 và get + V3",
+        "text": "**get + V3** thân mật, hay dùng cho biến cố bất ngờ hoặc thay đổi: _get promoted, get fired, get paid, get stuck in traffic_. Trong thư trang trọng và bài Viết nên ưu tiên **be + V3**: _I was promoted_ thay vì _I got promoted_."
+      },
+      {
+        "title": "Chủ động và bị động — chọn theo trọng tâm",
+        "text": "_The company has recruited 50 graduates._ (nhấn vào công ty) vs _50 graduates have been recruited._ (nhấn vào kết quả). Câu bị động giúp câu sau nối mạch hơn: _… 50 graduates have been recruited. **They** will be trained for six months._"
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "The interview was happened last Monday.",
+        "right": "The interview took place / happened last Monday.",
+        "explain": "**happen** là nội động từ, không có bị động. Người Việt dịch “cuộc phỏng vấn được diễn ra” nên hay thêm _was_."
+      },
+      {
+        "wrong": "Many new jobs will create by the government.",
+        "right": "Many new jobs will be created by the government.",
+        "explain": "Bị động luôn cần **be** sau modal/will: _will **be** created_. Thiếu be là lỗi rất hay mắc khi nói và viết nhanh."
+      },
+      {
+        "wrong": "The candidates are interviewing now.",
+        "right": "The candidates are being interviewed now.",
+        "explain": "Ứng viên **chịu** hành động phỏng vấn (không tự phỏng vấn) và hành động đang diễn ra → **are being interviewed**."
+      },
+      {
+        "wrong": "The vacancy has been advertised in 2024.",
+        "right": "The vacancy was advertised in 2024.",
+        "explain": "Mốc **đã kết thúc** _in 2024_ → quá khứ đơn bị động (_was advertised_), giống quy tắc của quá khứ đơn/hiện tại hoàn thành ở bài trước."
+      }
+    ],
+    "examTip": "VSTEP không có phần thi ngữ pháp riêng; bị động được chấm ở tiêu chí **Ngữ pháp** của **Viết** và **Nói**. Bị động đúng, đa dạng thì cho thấy bạn dùng cấu trúc phức. **Task 1 (thư xin việc/hỏi thông tin)**: _I was promoted…_, _My CV is enclosed_, _my references can be provided on request_ rất tự nhiên. **Task 2**: _It is often argued that…_, _Many jobs will be replaced by machines_. Đừng lạm dụng — mỗi bài 2–4 câu bị động chính xác là đủ; nếu người làm quan trọng thì giữ câu chủ động. Ở bài **Đọc/Nghe**, bị động thường nằm trong phần **paraphrase**: _The company hired 50 people_ ↔ _50 people were recruited_.",
+    "scoringPhrases": [
+      "Applicants will be notified of the result within two weeks.",
+      "I was promoted to team leader after only one year.",
+      "My CV is enclosed, and my references can be provided on request.",
+      "Many routine jobs are being replaced by machines.",
+      "This problem should be tackled as soon as possible."
+    ],
+    "quiz": [
+      {
+        "id": "u03-tq01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "The vacancy ___ online two days ago.",
+        "options": [
+          "advertised",
+          "was advertised",
+          "has advertised",
+          "was advertising"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Thiếu be: vị trí tuyển dụng không tự quảng cáo mà được ai đó quảng cáo.",
+          "2": "Sai nghĩa (chủ động) và không đi với _two days ago_.",
+          "3": "Chủ động tiếp diễn, vacancy không thể tự làm hành động _advertise_."
+        },
+        "explanation": "Chủ ngữ _the vacancy_ **chịu** hành động, mốc _two days ago_ đã kết thúc → quá khứ đơn bị động **was advertised**.",
+        "theoryTags": [
+          "EN-GR-PASSIVE-TENSES"
+        ]
+      },
+      {
+        "id": "u03-tq02",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Over 300 applications ___ (receive) since the post was advertised.",
+        "accepted": [
+          "have been received"
+        ],
+        "explanation": "**since** + khoảng thời gian chưa kết thúc → hiện tại hoàn thành; chủ ngữ số nhiều _applications_ chịu hành động → **have been received**.",
+        "theoryTags": [
+          "EN-GR-PASSIVE-TENSES"
+        ]
+      },
+      {
+        "id": "u03-tq03",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "The office is painting at the moment.",
+          "The office is being painted at the moment.",
+          "The office is been painted at the moment.",
+          "The office paints at the moment."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Văn phòng không tự sơn; cần bị động _is being painted_.",
+          "2": "_is been_ là lỗi trộn lẫn: tiếp diễn bị động là **is being**.",
+          "3": "Hiện tại đơn chủ động; sai nghĩa và không hợp _at the moment_."
+        },
+        "explanation": "_at the moment_ → đang diễn ra; văn phòng **được** sơn → hiện tại tiếp diễn bị động **is being painted**.",
+        "theoryTags": [
+          "EN-GR-PASSIVE-TENSES"
+        ]
+      },
+      {
+        "id": "u03-tq04",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu sau đúng ngữ pháp: “The manager was arrived late, so the meeting started at ten.”",
+        "answer": false,
+        "explanation": "**arrive** là nội động từ (không có tân ngữ) nên **không có bị động**. Đúng: _The manager **arrived** late…_.",
+        "theoryTags": [
+          "EN-GR-PASSIVE-TENSES"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-PASSIVE-ADVANCED",
+    "lessonId": "u03-work",
+    "kind": "grammar",
+    "group": "Câu bị động",
+    "title": "Bị động nâng cao: modal, to V / V-ing, make · see · hear",
+    "anchor": "bi-dong-nang-cao",
+    "summary": "Bị động còn xuất hiện sau **động từ khuyết thiếu** (_must be done_, _should have been done_), ở dạng **nguyên mẫu** (_to be done_, _to have been done_) và **V-ing** (_being done_, _having been done_). Với **make / see / hear** ở bị động, động từ sau phải thêm **to** (_was made to work_).",
+    "source": "English Grammar Profile: Passive with modals & non-finite forms (B2)",
+    "intro": "Ở B2, giám khảo mong đợi bạn dùng bị động **không chỉ ở các thì**: sau modal (_Applications must be submitted…_), sau động từ cần to V / V-ing (_I hope to be offered…_, _I enjoy being given responsibility_) và trong báo cáo trang trọng. Mẹo chung: **bị động = be (ở dạng cần thiết) + V3**. Hãy tự hỏi: sau động từ trước nó phải là dạng nào (nguyên mẫu bare, to V, hay V-ing)? Rồi biến **be** về dạng đó: **be / to be / being / been**.",
+    "forms": [
+      {
+        "label": "Modal (hiện tại/tương lai)",
+        "pattern": "modal + be + V3 — Forms must be signed. / The decision may be changed."
+      },
+      {
+        "label": "Modal (quá khứ)",
+        "pattern": "modal + have been + V3 — You should have been told earlier. / He can't have been informed."
+      },
+      {
+        "label": "Nguyên mẫu bị động",
+        "pattern": "to be + V3 — I hope to be offered the job. / She wants to be treated fairly."
+      },
+      {
+        "label": "Nguyên mẫu hoàn thành bị động",
+        "pattern": "to have been + V3 — He is believed to have been dismissed. / I'm glad to have been chosen."
+      },
+      {
+        "label": "V-ing bị động",
+        "pattern": "being + V3 — I dislike being interrupted. / She avoids being seen."
+      },
+      {
+        "label": "V-ing hoàn thành bị động",
+        "pattern": "having been + V3 — Having been rejected twice, he tried again."
+      },
+      {
+        "label": "make / see / hear",
+        "pattern": "be made / seen / heard + to V — They were made to work overtime. / He was seen to leave early."
+      },
+      {
+        "label": "need",
+        "pattern": "need + V-ing = need + to be + V3 — The contract needs checking = needs to be checked."
+      }
+    ],
+    "usage": [
+      "Sau **modal** dùng **be + V3** (hiện tại/tương lai) hoặc **have been + V3** (nói về quá khứ): _must / should / can / may / might / could / will + be + V3_.",
+      "Sau **động từ + to V** (want, hope, expect, deserve, need, would like, be likely): _to be + V3_; nói về **việc đã xảy ra trước**: _to have been + V3_ (_He is likely to have been delayed_).",
+      "Sau **giới từ** và động từ + V-ing (enjoy, avoid, dislike, deny, remember, be afraid of): _being + V3_ / _having been + V3_ (_She denied having been warned_).",
+      "**make / see / hear** ở bị động phải có **to**: _He made us work → We were made to work._ **let** không có bị động trực tiếp → dùng **be allowed to**: _We were allowed to leave early._",
+      "**suggest / recommend / propose** không đổi thành _S + be suggested to V_; dùng **It + be + V3 + that + S (should) + V**: _It was recommended that she (should) apply._",
+      "**need + V-ing** mang nghĩa bị động: _The software needs updating._ = _needs to be updated._",
+      "Cụm động từ bị động: _The problem should be dealt with immediately._ / _Staff will be taken on in the spring._"
+    ],
+    "examples": [
+      {
+        "text": "All applications must be submitted online no later than 5 p.m. on Friday.",
+        "translation": "Mọi hồ sơ phải được nộp trực tuyến chậm nhất lúc 5 giờ chiều thứ Sáu."
+      },
+      {
+        "text": "You should have been informed about the change in working hours.",
+        "translation": "Lẽ ra bạn phải được thông báo về việc thay đổi giờ làm.",
+        "note": "should have been + V3: đáng lẽ đã phải được… (thực tế thì không)."
+      },
+      {
+        "text": "She hopes to be promoted within two years, but she dislikes being told what to do.",
+        "translation": "Cô ấy hy vọng được thăng chức trong hai năm tới, nhưng không thích bị bảo phải làm gì."
+      },
+      {
+        "text": "The employee denied having been warned about the new rules.",
+        "translation": "Nhân viên đó phủ nhận việc đã được cảnh báo về quy định mới."
+      },
+      {
+        "text": "The staff were made to work overtime without extra pay.",
+        "translation": "Nhân viên bị bắt tăng ca mà không được trả thêm."
+      },
+      {
+        "text": "The old computer system needs replacing, and the work ought to be done this month.",
+        "translation": "Hệ thống máy tính cũ cần được thay, và công việc này nên được làm trong tháng này."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "to be done / being done / to have been done",
+        "text": "_He expects **to be promoted**_ (mong sẽ được thăng chức — chưa xảy ra). _He remembers **being promoted**_ (nhớ việc mình đã được thăng chức). _He is believed **to have been promoted**_ (người ta tin rằng anh ấy đã được thăng chức trước đó)."
+      },
+      {
+        "title": "make → be made to V  vs  let → be allowed to V",
+        "text": "_My boss made me redo the report → I **was made to redo** the report._ Nhưng _My boss let me leave early → I **was allowed to leave** early_ (không nói _was let to leave_)."
+      },
+      {
+        "title": "Modal chủ động và bị động",
+        "text": "_We must finish the report today._ (ta làm) vs _The report must be finished today._ (nhấn vào bản báo cáo, người làm không quan trọng). Đổi sang bị động giúp văn phong khách quan hơn trong thông báo và thư công việc."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "The staff were made work overtime last week.",
+        "right": "The staff were made to work overtime last week.",
+        "explain": "Chủ động: _made them **work**_ (không có to), nhưng ở **bị động** phải thêm **to**: _were made **to work**_."
+      },
+      {
+        "wrong": "The documents must send to the manager by Friday.",
+        "right": "The documents must be sent to the manager by Friday.",
+        "explain": "Sau modal bị động là **be + V3**: _must **be sent**_; thiếu _be_ và dùng sai dạng động từ."
+      },
+      {
+        "wrong": "She was suggested to apply for the post.",
+        "right": "It was suggested that she (should) apply for the post. / Someone suggested that she apply for the post.",
+        "explain": "**suggest** không đi với cấu trúc người + to V. Dùng mệnh đề _that_ (và có thể bỏ _should_)."
+      },
+      {
+        "wrong": "The job needs to finish by Monday.",
+        "right": "The job needs to be finished by Monday. / The job needs finishing by Monday.",
+        "explain": "Công việc **được** hoàn thành → cần bị động (_to be finished_) hoặc _need + V-ing_ mang nghĩa bị động."
+      }
+    ],
+    "examTip": "Bị động với **modal** gần như bắt buộc trong **thư công việc** (_Applications must be submitted…_, _my CV is enclosed… references can be provided_) và rất hữu ích trong **Task 2** (_More jobs should be created in rural areas._). Trong **Speaking Part 3**, câu như _I would like to be given more responsibility_ hoặc _I don't enjoy being supervised all the time_ cho thấy bạn dùng cấu trúc linh hoạt. Ở bài thi, nếu không chắc dạng bị động nâng cao thì chọn **modal + be + V3** — đơn giản và an toàn nhất.",
+    "scoringPhrases": [
+      "More vocational courses should be offered to young people.",
+      "Employees ought to be given regular feedback on their performance.",
+      "I would like to be given more responsibility in the future.",
+      "This issue must be dealt with as a matter of urgency.",
+      "Having been trained abroad, she was quickly promoted."
+    ],
+    "quiz": [
+      {
+        "id": "u03-tq05",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "All staff ___ about the new safety rules before they start work.",
+        "options": [
+          "must inform",
+          "must be informed",
+          "must be informing",
+          "must have informed"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Chủ động: staff không phải người thông báo mà là người **được** thông báo.",
+          "2": "_be + V-ing_ không phải bị động.",
+          "3": "Modal perfect chủ động, không hợp nghĩa (và không hợp _before they start_)."
+        },
+        "explanation": "Nhân viên **được** thông báo → modal + be + V3: **must be informed**.",
+        "theoryTags": [
+          "EN-GR-PASSIVE-ADVANCED"
+        ]
+      },
+      {
+        "id": "u03-tq06",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "The manager was angry because she hadn't ___ (tell) about the delay.",
+        "accepted": [
+          "been told"
+        ],
+        "explanation": "Quá khứ hoàn thành bị động: **had + been + V3** → _hadn't **been told**_.",
+        "theoryTags": [
+          "EN-GR-PASSIVE-ADVANCED",
+          "EN-GR-PASSIVE-TENSES"
+        ]
+      },
+      {
+        "id": "u03-tq07",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 3,
+        "statement": "Câu sau đúng ngữ pháp: “The employees were let to leave early on Friday.”",
+        "answer": false,
+        "explanation": "**let** không có bị động trực tiếp. Dùng **be allowed to**: _The employees **were allowed to leave** early on Friday._",
+        "theoryTags": [
+          "EN-GR-PASSIVE-ADVANCED"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-PASSIVE-REPORTING",
+    "lessonId": "u03-work",
+    "kind": "grammar",
+    "group": "Câu bị động",
+    "title": "Bị động tường thuật: It is said that… / He is said to…",
+    "anchor": "bi-dong-tuong-thuat",
+    "summary": "Để nói **“người ta nói/tin/cho rằng…”** một cách khách quan, dùng **It + be + V3 + that + mệnh đề** hoặc **S + be + V3 + to V**. Chọn **to V** (cùng lúc/tương lai), **to be V-ing** (đang diễn ra) hay **to have V3** (xảy ra trước) tùy **thời điểm của sự việc so với động từ tường thuật**.",
+    "source": "English Grammar Profile: Passive reporting structures (B2)",
+    "intro": "Tiếng Việt nói “người ta nói rằng…, ai cũng tin là…”; tiếng Anh chuộng cấu trúc bị động trong **báo chí, báo cáo, bài luận** vì khách quan và trang trọng. Đây là cấu trúc **ăn điểm** ở B2. Chỉ cần nhớ hai khuôn: (1) **It is said that + câu đầy đủ** (giữ nguyên thì của mệnh đề); (2) **Chủ ngữ của mệnh đề that + is said + to V…** (đổi động từ về dạng nguyên mẫu theo thời điểm).",
+    "forms": [
+      {
+        "label": "Khuôn 1",
+        "pattern": "It + be + V3 (said, believed, thought, reported, expected, known, estimated, considered, claimed, understood) + that + S + V …"
+      },
+      {
+        "label": "Khuôn 2 — cùng lúc / tương lai",
+        "pattern": "S + be + V3 + to V — He is said to work 70 hours a week. / The firm is expected to hire 200 people."
+      },
+      {
+        "label": "Khuôn 2 — đang diễn ra",
+        "pattern": "S + be + V3 + to be + V-ing — She is believed to be working abroad."
+      },
+      {
+        "label": "Khuôn 2 — xảy ra trước",
+        "pattern": "S + be + V3 + to have + V3 — The company is reported to have lost millions last year."
+      },
+      {
+        "label": "Khuôn 2 — bị động xảy ra trước",
+        "pattern": "S + be + V3 + to have been + V3 — The factory is said to have been built in 1980."
+      },
+      {
+        "label": "be supposed to",
+        "pattern": "S + be + supposed to + V — You are supposed to arrive by 8 a.m. (quy định, kỳ vọng)"
+      }
+    ],
+    "usage": [
+      "**Chọn dạng nguyên mẫu theo thời điểm**: sự việc **cùng lúc hoặc sau** động từ tường thuật → **to V**; **đang diễn ra** → **to be V-ing**; **xảy ra trước** → **to have V3**.",
+      "_People say that he **works** hard._ → _He is said **to work** hard._ — _People say that he **worked** hard in 2015._ → _He is said **to have worked** hard in 2015._",
+      "Với tường thuật ở **quá khứ**: _People believed that he had left._ → _He was believed **to have left**._ (rời đi trước thời điểm người ta tin).",
+      "**Khuôn 1** luôn dùng được; **khuôn 2** gọn hơn nhưng phải kiểm tra dạng động từ. Nếu không chắc → dùng **It is said that + câu đầy đủ**.",
+      "Động từ thường gặp: **say, think, believe, know, report, expect, estimate, consider, claim, understand, suppose, allege**.",
+      "**be supposed to** = được kỳ vọng/theo quy định phải…; phủ định _be not supposed to_ = không được phép: _You are not supposed to use your phone at work._"
+    ],
+    "examples": [
+      {
+        "text": "It is estimated that 40 per cent of workers will be working remotely by 2030.",
+        "translation": "Người ta ước tính đến năm 2030, 40% người lao động sẽ làm việc từ xa.",
+        "note": "Khuôn 1: giữ nguyên thì (will be working)."
+      },
+      {
+        "text": "The new director is thought to be very strict with deadlines.",
+        "translation": "Giám đốc mới được cho là rất nghiêm khắc về thời hạn."
+      },
+      {
+        "text": "The firm is reported to have lost almost 10 million dollars last year.",
+        "translation": "Nghe nói công ty đã lỗ gần 10 triệu đô la năm ngoái.",
+        "note": "to have lost: sự việc xảy ra trước thời điểm đưa tin."
+      },
+      {
+        "text": "Her brother is believed to be working in Singapore at the moment.",
+        "translation": "Anh trai cô ấy được cho là đang làm việc ở Singapore."
+      },
+      {
+        "text": "The company is expected to announce 300 new jobs next month.",
+        "translation": "Công ty được kỳ vọng sẽ công bố 300 việc làm mới vào tháng tới."
+      },
+      {
+        "text": "Employees are supposed to wear ID cards at all times.",
+        "translation": "Nhân viên có nghĩa vụ phải đeo thẻ tên mọi lúc."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "to V  /  to be V-ing  /  to have V3",
+        "text": "_He is said **to earn** a lot_ (hiện nay kiếm nhiều). _He is said **to be earning** a lot_ (đang kiếm nhiều lúc này). _He is said **to have earned** a lot_ (trước đây từng kiếm nhiều)."
+      },
+      {
+        "title": "be supposed to  vs  should",
+        "text": "**should** = lời khuyên/ý kiến của người nói. **be supposed to** = theo quy định, kế hoạch hoặc kỳ vọng của người khác: _The meeting is supposed to start at nine_ (lịch đã định) — _You should arrive early_ (khuyên)."
+      },
+      {
+        "title": "Khuôn 1 và khuôn 2",
+        "text": "Khuôn 1 (_It is said that…_) dài hơn nhưng ít lỗi. Khuôn 2 gọn, tự nhiên trong báo chí. Đổi qua lại: _It is believed that she **has left**._ = _She is believed **to have left**._"
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "The firm is said to be lost 100 jobs last year.",
+        "right": "The firm is said to have lost 100 jobs last year.",
+        "explain": "Việc xảy ra **trước** (last year) → **to have + V3**. _to be lost_ là dạng bị động hiện tại, sai nghĩa."
+      },
+      {
+        "wrong": "He is said that he is a good manager.",
+        "right": "It is said that he is a good manager. / He is said to be a good manager.",
+        "explain": "Sau _is said_ có chủ ngữ người thì phải dùng **to V**; còn _that_ chỉ đi với chủ ngữ **it**."
+      },
+      {
+        "wrong": "It is expected the economy to grow next year.",
+        "right": "It is expected that the economy will grow next year. / The economy is expected to grow next year.",
+        "explain": "Không trộn hai khuôn: **It … that + clause** hoặc **S … to V**."
+      },
+      {
+        "wrong": "She is believed to has left the company.",
+        "right": "She is believed to have left the company.",
+        "explain": "Sau **to** luôn là **nguyên mẫu**: _to **have** left_ (không phải _to has_)."
+      }
+    ],
+    "examTip": "Cấu trúc này là “vũ khí” của **Task 2**: câu mở đề _It is widely believed that…_, _Many people are thought to…_, _Computers are expected to replace…_ thể hiện ngữ pháp B2 và giọng văn khách quan. Trong **Reading**, những câu như _The firm is said to have…_ thường được paraphrase thành _According to rumours, the firm…_ — đừng nhầm _is said_ (tin đồn/nhận định) với _is proved_ (chắc chắn). **Tránh** dùng liên tục; 1–2 câu mỗi bài luận là đủ.",
+    "scoringPhrases": [
+      "It is widely believed that technology will create more jobs than it destroys.",
+      "Working from home is said to improve productivity.",
+      "It is estimated that millions of jobs will be lost to automation.",
+      "Graduates are generally expected to have at least basic computer skills.",
+      "It has been reported that stress is one of the main causes of absence from work."
+    ],
+    "quiz": [
+      {
+        "id": "u03-tq08",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Many people think the new CEO is very strict. → The new CEO ___ very strict.",
+        "options": [
+          "is thought to be",
+          "is thought being",
+          "thinks to be",
+          "is thought that is"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Sau _is thought_ dùng **to V**, không dùng V-ing.",
+          "2": "_thinks_ là chủ động; chủ ngữ _CEO_ ở đây là người **bị** cho là.",
+          "3": "_that_ chỉ đi với _It is thought that…_."
+        },
+        "explanation": "Khuôn 2, sự việc **cùng lúc** với hiện tại → **is thought to be**.",
+        "theoryTags": [
+          "EN-GR-PASSIVE-REPORTING"
+        ]
+      },
+      {
+        "id": "u03-tq09",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "People believe the company went bankrupt in 2015. → The company is believed ___ (go) bankrupt in 2015.",
+        "accepted": [
+          "to have gone"
+        ],
+        "explanation": "Việc xảy ra **trước** thời điểm hiện tại → **to have + V3**: _to have gone_.",
+        "theoryTags": [
+          "EN-GR-PASSIVE-REPORTING"
+        ]
+      },
+      {
+        "id": "u03-tq10",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 3,
+        "statement": "Câu sau đúng ngữ pháp: “It is expected the economy to grow next year.”",
+        "answer": false,
+        "explanation": "Không trộn hai khuôn. Đúng: _It is expected **that** the economy will grow next year_ hoặc _The economy is expected **to grow** next year._",
+        "theoryTags": [
+          "EN-GR-PASSIVE-REPORTING"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-GR-CAUSATIVE",
+    "lessonId": "u03-work",
+    "kind": "grammar",
+    "group": "Câu bị động",
+    "title": "have / get something done (thể truyền khiến)",
+    "anchor": "have-something-done",
+    "summary": "**have / get + vật + V3** diễn tả việc **nhờ người khác làm cho mình** (_have my hair cut_) hoặc một **điều không may xảy đến với mình** (_had my wallet stolen_). Muốn nói **sai/nhờ một người cụ thể**: _have sb + V (không to)_, _get sb + to V_.",
+    "source": "English Grammar Profile: Causative have/get (B2)",
+    "intro": "Tiếng Việt nói “tôi cắt tóc” cho cả việc tự cắt và việc đi hiệu cắt, còn tiếng Anh phân biệt rõ: **I cut my hair** (tự làm) ≠ **I had my hair cut** (nhờ thợ). Cấu trúc này xuất hiện nhiều khi nói về **dịch vụ** (sửa xe, làm CV, chụp ảnh, dịch giấy tờ) — rất hợp với chủ đề công việc. Điểm cốt lõi: vật là **tân ngữ** đứng giữa **have** và **V3**, và **have** được chia theo thì của câu.",
+    "forms": [
+      {
+        "label": "Nhờ người khác làm (vật)",
+        "pattern": "have / get + object + V3 — I had my CV checked. / I'm having my car repaired."
+      },
+      {
+        "label": "Điều không may",
+        "pattern": "have + object + V3 — She had her bag stolen on the train."
+      },
+      {
+        "label": "Nhờ một người cụ thể",
+        "pattern": "have + sb + V (bare) — I had the technician check my laptop. / get + sb + to V — I got my friend to proofread it."
+      },
+      {
+        "label": "Các thì",
+        "pattern": "I am having… / I had… / I have had… / I will have… / I need to have… / Did you have… ?"
+      },
+      {
+        "label": "Phủ định & nghi vấn",
+        "pattern": "I didn't have my report checked. / Where do you have your hair cut?"
+      },
+      {
+        "label": "get (thân mật)",
+        "pattern": "get + object + V3 — I must get my passport renewed."
+      }
+    ],
+    "usage": [
+      "**Dịch vụ**: người khác làm giúp bạn, thường trả tiền: _have a suit made, have a document translated, have the computers upgraded_.",
+      "**Trải nghiệm không may** (không ai nhờ): _have your wallet stolen, have your application rejected, have your car broken into_.",
+      "Dùng **have** nhiều hơn trong văn viết trang trọng; **get** thân mật và hay dùng khi nói.",
+      "Thêm **by + người** chỉ khi cần: _I had my CV checked **by a career adviser**._",
+      "**have sb + V** (không to) trang trọng hơn: _The manager had the assistant book the flights._; **get sb + to V** thường dùng trong hội thoại.",
+      "Phân biệt **have + V3 (đã hoàn thành)** và **have + O + V3 (nhờ làm)**: _I have repaired my laptop_ (tôi tự sửa xong) vs _I have had my laptop repaired_ (tôi đã đem đi sửa)."
+    ],
+    "examples": [
+      {
+        "text": "I'm having my CV checked by a career adviser before I send it out.",
+        "translation": "Tôi đang nhờ một cố vấn nghề nghiệp xem CV trước khi gửi đi."
+      },
+      {
+        "text": "The company had all its computers upgraded last month.",
+        "translation": "Công ty đã cho nâng cấp toàn bộ máy tính vào tháng trước."
+      },
+      {
+        "text": "He had his application rejected twice before he finally got the job.",
+        "translation": "Anh ấy bị từ chối hồ sơ hai lần trước khi cuối cùng có được việc.",
+        "note": "Điều không may: không ai ‘nhờ’ bị từ chối."
+      },
+      {
+        "text": "She got her friend to proofread her cover letter.",
+        "translation": "Cô ấy nhờ bạn đọc soát lại thư xin việc."
+      },
+      {
+        "text": "You should have your qualifications translated into English.",
+        "translation": "Bạn nên nhờ dịch bằng cấp sang tiếng Anh."
+      },
+      {
+        "text": "I need to get my passport renewed before I go on the business trip.",
+        "translation": "Tôi cần làm lại hộ chiếu trước chuyến công tác."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Tự làm  vs  nhờ người khác",
+        "text": "_I repaired my laptop_ (tự sửa). _I **had** my laptop **repaired**_ (đem đi sửa)."
+      },
+      {
+        "title": "have sb V  /  get sb to V  /  have sth done",
+        "text": "_I had the technician **check** my laptop_ — _I got the technician **to check** my laptop_ — _I had my laptop **checked**_ (không cần nhắc người làm)."
+      },
+      {
+        "title": "have O V3 (nhờ/không may)  vs  have V3 (hoàn thành)",
+        "text": "_She has had her office painted._ (nhờ người sơn) khác _She has painted her office._ (tự sơn xong). Chú ý có **tân ngữ** giữa have và V3 hay không."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "I cut my hair at the barber's yesterday.",
+        "right": "I had my hair cut at the barber's yesterday.",
+        "explain": "_I cut my hair_ nghĩa là tự cắt. Khi đi hiệu cắt, phải dùng **had + tân ngữ + V3**."
+      },
+      {
+        "wrong": "I had my hair to cut.",
+        "right": "I had my hair cut.",
+        "explain": "Sau tân ngữ vật là **V3** (không to V, không V nguyên mẫu)."
+      },
+      {
+        "wrong": "I had my friend to help me with the application.",
+        "right": "I had my friend help me / I got my friend to help me with the application.",
+        "explain": "**have + sb + V** (bare); còn **to** chỉ đi với **get**."
+      },
+      {
+        "wrong": "Last week I had stolen my wallet.",
+        "right": "Last week I had my wallet stolen.",
+        "explain": "Tân ngữ _my wallet_ phải đứng **giữa** have và V3."
+      }
+    ],
+    "examTip": "Trong **Speaking**, cấu trúc này giúp trả lời tự nhiên về dịch vụ và kế hoạch: _I'm going to have my CV checked before I apply._ Trong **Writing Task 1** (thư xin việc), _I have had my qualifications translated into English_ cho thấy bạn chuẩn bị chu đáo. Hãy nhớ: nếu tự làm thì dùng chủ động, nhờ làm → **have + vật + V3** — giám khảo chú ý phân biệt này vì rất nhiều thí sinh mắc lỗi.",
+    "scoringPhrases": [
+      "I am having my CV checked by a professional.",
+      "I had my qualifications translated into English.",
+      "Companies often have their employees trained abroad.",
+      "I need to get my work permit renewed.",
+      "She had her proposal rejected twice before it was finally accepted."
+    ],
+    "quiz": [
+      {
+        "id": "u03-tq11",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "I'm going to ___ my CV checked by a professional.",
+        "options": [
+          "have",
+          "make",
+          "do",
+          "let"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_make_ + object + V (bare), không đi với V3 theo nghĩa ‘nhờ làm’.",
+          "2": "_do_ không dùng trong cấu trúc truyền khiến.",
+          "3": "_let_ + object + V (bare) mang nghĩa cho phép."
+        },
+        "explanation": "Cấu trúc nhờ người khác: **have + vật + V3** → _have my CV checked_.",
+        "theoryTags": [
+          "EN-GR-CAUSATIVE"
+        ]
+      },
+      {
+        "id": "u03-tq12",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Last week the firm ___ (have) all its computers upgraded.",
+        "accepted": [
+          "had"
+        ],
+        "explanation": "**Last week** → quá khứ đơn: **had** all its computers upgraded (công ty nhờ người nâng cấp).",
+        "theoryTags": [
+          "EN-GR-CAUSATIVE"
+        ]
+      },
+      {
+        "id": "u03-tq13",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 3,
+        "statement": "Câu sau đúng ngữ pháp: “I had my colleague to check my report.”",
+        "answer": false,
+        "explanation": "**have + sb** đi với V **không to**: _I had my colleague **check** my report_; hoặc dùng **get**: _I got my colleague **to check** my report._",
+        "theoryTags": [
+          "EN-GR-CAUSATIVE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-VO-U03",
+    "lessonId": "u03-work",
+    "kind": "vocabulary",
+    "title": "Từ vựng & collocation chủ đề Công việc",
+    "anchor": "tu-vung-cong-viec",
+    "summary": "Khoảng 30 từ/cụm B1–B2 về tuyển dụng, hợp đồng, lương – thăng chức, môi trường làm việc. Học theo **collocation** để viết thư xin việc và nói về nghề nghiệp tự nhiên — xem danh sách đầy đủ ở phần Từ vựng của bài.",
+    "intro": "Chủ đề công việc xuất hiện ở cả **Writing Task 1** (thư xin việc, thư gửi đồng nghiệp), **Speaking Part 1–2** (công việc của bạn, công việc mơ ước) và **Reading/Listening** (thông báo tuyển dụng, hội thoại với quản lý). Người Việt hay dịch từng chữ (_do an interview, make a job_), nên hãy học thành cụm. Danh sách đầy đủ kèm phiên âm và ví dụ nằm ở mục **Từ vựng** của bài này.",
+    "usage": [
+      "**Tuyển dụng**: _apply for a job/position_; _submit / send an application_; _attend / have / go for an interview_; _shortlist candidates_; _recruit / take on staff_; _fill a vacancy_.",
+      "**Hợp đồng**: _a permanent / temporary / fixed-term contract_; _full-time / part-time / freelance_; _work remotely_; _work overtime_.",
+      "**Lương & thăng tiến**: _earn a salary / earn a living_; _get a pay rise_; _get / be given a promotion_; _good career prospects_; _climb the career ladder_.",
+      "**Nghỉ việc**: _resign (from a post)_, _be made redundant_ (do công ty cắt giảm vị trí), _be dismissed / sacked_ (do vi phạm), _retire_, _lay off staff_.",
+      "**Môi trường làm việc**: _a heavy workload_, _meet targets / deadlines_, _work-life balance_, _job satisfaction_, _a team player_, _transferable skills_.",
+      "**Cụm động từ**: _take on_ (nhận việc/tuyển), _lay off_ (cho nghỉ việc), _step down_ (từ chức), _get on with colleagues_ (hòa hợp với đồng nghiệp)."
+    ],
+    "examples": [
+      {
+        "text": "Applicants should send a CV and a covering letter by the end of the month.",
+        "translation": "Ứng viên nên gửi CV và thư xin việc trước cuối tháng."
+      },
+      {
+        "text": "She resigned from her post because the workload had become unmanageable.",
+        "translation": "Cô ấy từ chức vì khối lượng công việc đã quá sức."
+      },
+      {
+        "text": "Many young people value work-life balance more than a high salary.",
+        "translation": "Nhiều người trẻ coi trọng sự cân bằng công việc – cuộc sống hơn lương cao."
+      },
+      {
+        "text": "Working remotely saves time because you do not have to commute.",
+        "translation": "Làm việc từ xa tiết kiệm thời gian vì bạn không phải đi lại."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "I want to apply the position.",
+        "right": "I want to apply for the position.",
+        "explain": "**apply for** + vị trí; **apply to** + công ty (_apply to a company_)."
+      },
+      {
+        "wrong": "I did an interview yesterday.",
+        "right": "I had an interview yesterday. / I attended an interview yesterday.",
+        "explain": "Người đi phỏng vấn dùng **have / attend / go for**; **conduct** dành cho người phỏng vấn."
+      },
+      {
+        "wrong": "I have a lot of works to finish.",
+        "right": "I have a lot of work to finish.",
+        "explain": "**work** (công việc) là danh từ **không đếm được**; đếm bằng _tasks, jobs_ hoặc _pieces of work_."
+      },
+      {
+        "wrong": "He was made redundant because he often arrived late.",
+        "right": "He was dismissed because he often arrived late.",
+        "explain": "**made redundant** = mất việc vì công ty không còn cần vị trí; vi phạm kỷ luật dùng **dismissed / sacked**."
+      }
+    ],
+    "examTip": "Khi viết thư xin việc, dùng động từ chính xác: _hold a degree, be responsible for, deal with customers, meet targets, work as a team_. Với tiêu chí **Từ vựng** của Viết/Nói, **một collocation chính xác** (_attend an interview_) ghi điểm hơn vài từ khó dùng sai. Phân biệt cặp dễ nhầm: **job** (đếm được) / **work** (không đếm được), **salary** (lương tháng cố định, nhân viên văn phòng) / **wage** (lương theo giờ/ngày), **career** (con đường sự nghiệp).",
+    "scoringPhrases": [
+      "I am responsible for dealing with customer enquiries.",
+      "I would welcome the opportunity to attend an interview.",
+      "This job offers excellent career prospects.",
+      "Maintaining a good work-life balance is essential for job satisfaction.",
+      "Many companies have laid off staff because of the economic downturn."
+    ],
+    "quiz": [
+      {
+        "id": "u03-tq14",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 1,
+        "prompt": "I would like to ___ for the position of sales assistant advertised in your newspaper.",
+        "options": [
+          "apply",
+          "attend",
+          "enrol",
+          "demand"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_attend_ đi với _interview / meeting_, không đi với _for_.",
+          "2": "_enrol on_ một khóa học, không dùng cho vị trí tuyển dụng.",
+          "3": "_demand_ = đòi hỏi, quá mạnh và không đi với _for_."
+        },
+        "explanation": "Collocation **apply for a position/job**.",
+        "theoryTags": [
+          "EN-VO-U03"
+        ]
+      },
+      {
+        "id": "u03-tq15",
+        "type": "true_false",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "statement": "Câu sau dùng từ đúng: “I have a lot of works to finish before Friday.”",
+        "answer": false,
+        "explanation": "**work** (công việc) là danh từ **không đếm được**: _a lot of **work**_.",
+        "theoryTags": [
+          "EN-VO-U03"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-SK-READ-HEALTH-INFER",
+    "lessonId": "u03-work",
+    "kind": "skill",
+    "group": "Đọc",
+    "title": "Đọc: suy luận & thái độ của tác giả (inference, attitude)",
+    "anchor": "doc-suy-luan",
+    "summary": "Câu hỏi **suy luận** (_can be inferred_, _suggests_, _implies_) yêu cầu hiểu ý **không nói thẳng** nhưng suy ra được từ chi tiết trong bài; câu hỏi **thái độ** (_the writer's attitude_) cần chú ý **từ đánh giá** và từ nối đối lập. Đáp án luôn **có căn cứ** trong bài — không dựa vào hiểu biết bên ngoài.",
+    "intro": "Ở bài Đọc VSTEP bậc 3–5, ngoài câu hỏi chi tiết còn có câu hỏi **ý chính, suy luận, từ vựng trong ngữ cảnh và thái độ tác giả**. Bí quyết: đáp án đúng là điều **bài chắc chắn gợi ý nhưng diễn đạt khác đi**; đáp án sai thường là điều **bài không nhắc**, **cực đoan hơn** bài nói, hoặc **đảo ngược** quan hệ. Ở bài này, bạn luyện trên các đoạn văn về công việc để kết hợp với bị động (rất hay xuất hiện trong văn bản báo chí).",
+    "forms": [
+      {
+        "label": "Bước 1",
+        "pattern": "Gạch từ khóa của câu hỏi (inferred / suggests / implies / attitude / purpose) và xác định đoạn liên quan."
+      },
+      {
+        "label": "Bước 2",
+        "pattern": "Đọc kỹ 2–3 câu quanh đó; tìm từ đánh giá (surprisingly, unfortunately, impressive, unrealistic) và từ nối (however, although, admittedly, but)."
+      },
+      {
+        "label": "Bước 3",
+        "pattern": "Tự diễn đạt ý bằng tiếng Việt trước khi nhìn phương án."
+      },
+      {
+        "label": "Bước 4",
+        "pattern": "Loại phương án: không có trong bài / cực đoan (all, never, always) / đảo ngược / chỉ đúng một phần."
+      }
+    ],
+    "usage": [
+      "**Suy luận**: thông tin không viết thẳng nhưng bắt buộc đúng nếu các chi tiết trong bài đúng: _Only two staff left, compared with eleven the year before._ → _Fewer people resigned than before._",
+      "**Từ báo hiệu thái độ**: _surprisingly / unexpectedly_ (không ngờ), _unfortunately_ (tiếc), _admittedly_ (thừa nhận… nhưng), _hardly / barely_ (gần như không), _claim_ (cho rằng – có phần nghi ngờ) so với _prove_ (chứng minh).",
+      "**Từ vựng đánh giá**: tích cực — _impressive, valuable, encouraging_; tiêu cực — _unrealistic, disappointing, worrying_; trung tính — _state, report, mention_.",
+      "**Cẩn thận** với từ tuyệt đối _all, always, never, only, completely_ — hiếm khi đúng trong câu suy luận.",
+      "Câu hỏi **purpose** (_Why does the writer mention…?_) → tìm chức năng của chi tiết: ví dụ, so sánh, phản bác, hay thêm bằng chứng.",
+      "Nếu một phương án đúng nhưng **chỉ là chi tiết nhỏ**, còn câu hỏi hỏi ý chính → chọn phương án bao quát toàn bài."
+    ],
+    "examples": [
+      {
+        "text": "Although the course was expensive, Linh says it was worth every dong.",
+        "translation": "Dù khóa học đắt, Linh nói nó xứng đáng với từng đồng bỏ ra.",
+        "note": "Suy luận: Linh hài lòng với giá trị của khóa học."
+      },
+      {
+        "text": "Rather unexpectedly, the firm announced record profits despite losing its two biggest clients.",
+        "translation": "Khá bất ngờ, công ty công bố lợi nhuận kỷ lục dù mất hai khách hàng lớn nhất.",
+        "note": "unexpectedly → người viết không ngờ kết quả tốt."
+      },
+      {
+        "text": "Critics claim the plan is unrealistic, but the first results are encouraging.",
+        "translation": "Những người chỉ trích cho rằng kế hoạch không thực tế, nhưng kết quả đầu tiên khá đáng khích lệ.",
+        "note": "but + encouraging → quan điểm người viết nghiêng về tích cực."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Suy luận hợp lý vs suy đoán quá đà",
+        "text": "Bài: _The firm lost its two biggest clients._ → Suy luận hợp lý: _Doanh thu có thể bị ảnh hưởng._ Suy đoán quá đà: _The firm will go bankrupt._ (bài không nói)."
+      },
+      {
+        "title": "Thông tin trong bài vs suy luận",
+        "text": "Câu hỏi chi tiết: đáp án gần như **diễn đạt lại** câu trong bài (paraphrase). Câu hỏi suy luận: đáp án là **kết luận** rút ra từ chi tiết, không có trong bài dưới dạng một câu nguyên văn."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Chọn phương án lặp lại nhiều từ trong bài nhất.",
+        "right": "Chọn phương án diễn đạt lại đúng ý.",
+        "explain": "Bẫy phổ biến: lặp từ nhưng sai ý (đổi con số, đảo quan hệ nguyên nhân – kết quả)."
+      },
+      {
+        "wrong": "Dùng kiến thức bên ngoài để chọn đáp án.",
+        "right": "Chỉ dựa vào căn cứ trong bài.",
+        "explain": "Bài kiểm tra kỹ năng đọc hiểu, không kiểm tra kiến thức nền."
+      }
+    ],
+    "examTip": "Với câu suy luận, đừng mất quá 1 phút: tìm căn cứ → loại 2 phương án chắc chắn sai → chọn phương án còn lại **ít cực đoan nhất**. Nếu hai phương án tương tự, hãy xem phương án nào **được căn cứ trực tiếp bằng một chi tiết trong bài**. Thời gian Đọc VSTEP rất eo hẹp nên đừng sa vào suy diễn dài dòng.",
+    "quiz": [
+      {
+        "id": "u03-tq16",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Text: “Although the course was expensive, Linh says it was worth every dong.” What does Linh think about the course?",
+        "options": [
+          "It was good value for money.",
+          "It was too expensive for her.",
+          "It cost less than she expected.",
+          "She would not recommend it."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đảo ngược: _worth every dong_ nghĩa là xứng đáng.",
+          "2": "Bài chỉ nói đắt, không so với dự đoán.",
+          "3": "Trái với thái độ tích cực của Linh."
+        },
+        "explanation": "_worth every dong_ = xứng đáng từng đồng → **good value for money**.",
+        "theoryTags": [
+          "EN-SK-READ-HEALTH-INFER"
+        ]
+      },
+      {
+        "id": "u03-tq17",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 3,
+        "prompt": "Text: “Rather unexpectedly, the firm announced record profits despite losing its two biggest clients.” What can be inferred?",
+        "options": [
+          "The writer did not expect such good results.",
+          "The firm will soon find new clients.",
+          "The firm's biggest clients were not important.",
+          "The firm's profits fell last year."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài không nói về tương lai.",
+          "2": "Bài không nói khách hàng không quan trọng — ngược lại, họ là hai khách lớn nhất.",
+          "3": "Trái với _record profits_."
+        },
+        "explanation": "**Rather unexpectedly** bộc lộ thái độ: người viết không ngờ kết quả tốt.",
+        "theoryTags": [
+          "EN-SK-READ-HEALTH-INFER"
+        ]
+      },
+      {
+        "id": "u03-tq18",
+        "type": "true_false",
+        "skill": "reading",
+        "difficulty": 3,
+        "statement": "Trong câu “Admittedly, the salary is low, but the training is excellent”, người viết có đánh giá chung tích cực về công việc.",
+        "answer": true,
+        "explanation": "**Admittedly… but…**: người viết thừa nhận điểm yếu rồi nhấn vào điểm mạnh sau _but_ → đánh giá chung nghiêng về tích cực.",
+        "theoryTags": [
+          "EN-SK-READ-HEALTH-INFER"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EN-WR-T1-APPLICATION",
+    "lessonId": "u03-work",
+    "kind": "skill",
+    "group": "Viết",
+    "title": "Viết Task 1: Thư xin việc",
+    "anchor": "thu-xin-viec",
+    "summary": "Thư xin việc theo dàn 5 phần: lời chào → mở đầu nêu vị trí đang ứng tuyển → thân bài (**học vấn/kinh nghiệm** → **lý do phù hợp** → **thời gian phỏng vấn**) → kết thư → chào cuối đúng cặp (_Dear Sir or Madam_ → _Yours faithfully_; _Dear Mr/Ms + họ_ → _Yours sincerely_). Trang trọng, không viết tắt, ≥120 từ.",
+    "intro": "Thư xin việc (_letter of application_) là dạng **trang trọng** điển hình ở Task 1. Điểm **Hoàn thành nhiệm vụ** phụ thuộc vào việc bạn đáp ứng **mọi gạch đầu dòng**; còn điểm **Ngữ pháp & Từ vựng** nhờ các câu bị động chính xác (_was promoted_, _can be provided_) và cụm từ nghề nghiệp. Tránh liệt kê thông tin như CV — hãy **chọn 2–3 điểm mạnh liên quan** và nêu ví dụ cụ thể. Thư tập trung vào **bạn có thể mang lại gì cho công ty**, không phải bạn cần gì.",
+    "forms": [
+      {
+        "label": "1. Lời chào",
+        "pattern": "Dear Sir or Madam, (không biết tên) / Dear Mr Carter, / Dear Ms Nguyen, (biết tên — chỉ dùng HỌ)"
+      },
+      {
+        "label": "2. Mở đầu (1 câu)",
+        "pattern": "I am writing to apply for the position of + chức danh + advertised on your website / in yesterday's newspaper."
+      },
+      {
+        "label": "3a. Học vấn & kinh nghiệm",
+        "pattern": "I graduated from … with a degree in … / I have been working as … for … years, where I am responsible for …"
+      },
+      {
+        "label": "3b. Lý do phù hợp",
+        "pattern": "I believe I would be a suitable candidate because … / My strong communication skills would be an asset to your team."
+      },
+      {
+        "label": "3c. Phỏng vấn & tài liệu",
+        "pattern": "I am available for an interview at any time. / My CV is enclosed, and my references can be provided on request."
+      },
+      {
+        "label": "4. Kết thư",
+        "pattern": "Thank you for considering my application. I look forward to hearing from you."
+      },
+      {
+        "label": "5. Chào cuối + tên",
+        "pattern": "Yours faithfully, (sau Dear Sir or Madam) / Yours sincerely, (sau Dear + tên) + Họ tên đầy đủ"
+      }
+    ],
+    "usage": [
+      "**Không viết tắt** (I am, do not, I would) và dùng từ vựng trang trọng (_apply for, be responsible for, hold a degree_).",
+      "**Mỗi gạch đầu dòng của đề → ít nhất 1–2 câu riêng**, mở đoạn bằng _Firstly / In addition / Finally_.",
+      "**Nêu bằng chứng**, không chỉ nêu tính từ: _I am a good team player_ → _I worked in a team of six and we were praised for meeting every deadline._",
+      "**Dùng bị động đúng chỗ**: _I was promoted to…_, _I was selected as…_, _My CV is enclosed_, _my references can be provided_.",
+      "**Hiện tại hoàn thành** cho kinh nghiệm đến nay (_have worked for three years_); **quá khứ đơn** cho mốc đã xong (_graduated in 2022_).",
+      "Không viết _I want…_ hay _I need the job because…_; thay bằng _I would welcome the opportunity to…_, _I am keen to…_.",
+      "Với 120 từ tối thiểu, nên viết 150–180 từ: 4 đoạn ngắn (mở – kinh nghiệm – lý do/phù hợp – kết)."
+    ],
+    "examples": [
+      {
+        "text": "I am writing to apply for the position of Customer Service Assistant advertised on your company's website.",
+        "translation": "Tôi viết thư này để ứng tuyển vị trí Trợ lý Chăm sóc khách hàng được đăng trên trang web của quý công ty."
+      },
+      {
+        "text": "I graduated from Hanoi University in 2022 with a degree in English, and I have been working as a receptionist for the past two years.",
+        "translation": "Tôi tốt nghiệp Đại học Hà Nội năm 2022 ngành tiếng Anh và đã làm lễ tân hai năm qua."
+      },
+      {
+        "text": "Last year I was promoted to head receptionist because I consistently received positive feedback from guests.",
+        "translation": "Năm ngoái tôi được thăng chức lên lễ tân trưởng vì liên tục nhận phản hồi tích cực từ khách."
+      },
+      {
+        "text": "I believe my communication skills and experience of dealing with customers would be an asset to your team.",
+        "translation": "Tôi tin kỹ năng giao tiếp và kinh nghiệm làm việc với khách hàng sẽ là tài sản cho đội ngũ của quý công ty."
+      },
+      {
+        "text": "I am available for an interview at any time, and my references can be provided on request.",
+        "translation": "Tôi sẵn sàng phỏng vấn bất cứ lúc nào, và có thể cung cấp thư giới thiệu khi được yêu cầu."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Thư xin việc vs CV",
+        "text": "**CV** liệt kê gạch đầu dòng ngắn gọn. **Thư xin việc** là văn bản mạch lạc, **chọn lọc** vài điểm mạnh và giải thích vì sao bạn **phù hợp**. Đừng chép lại CV."
+      },
+      {
+        "title": "Thư xin việc vs thư hỏi thông tin",
+        "text": "Thư hỏi thông tin: **hỏi** (câu hỏi gián tiếp). Thư xin việc: **giới thiệu và thuyết phục** (nêu kinh nghiệm, kỹ năng, sự sẵn sàng). Cả hai đều trang trọng, không viết tắt và cùng cặp chào đầu/cuối."
+      },
+      {
+        "title": "Mở thư: apply vs enquire",
+        "text": "_I am writing to **apply for** the position of…_ (ứng tuyển) khác _I am writing to **enquire about** the position…_ (hỏi xem còn tuyển không). Nhầm hai cụm là lạc mục đích thư."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "I am writing to apply the position of sales assistant.",
+        "right": "I am writing to apply for the position of sales assistant.",
+        "explain": "**apply for** + vị trí."
+      },
+      {
+        "wrong": "I look forward to hear from you.",
+        "right": "I look forward to hearing from you.",
+        "explain": "Trong _look forward to_, **to** là giới từ nên theo sau là **V-ing**."
+      },
+      {
+        "wrong": "Please give me the job because I need money.",
+        "right": "I believe my experience would be an asset to your team.",
+        "explain": "Nhà tuyển dụng quan tâm bạn mang lại gì, không phải bạn cần gì; giọng văn cũng quá thẳng thừng."
+      },
+      {
+        "wrong": "I'm very hard-working and I've worked at ABC for 2 years.",
+        "right": "I am very hardworking, and I have worked at ABC for two years.",
+        "explain": "Thư trang trọng **không viết tắt** và số nhỏ nên viết thành chữ (two)."
+      }
+    ],
+    "examTip": "Phân bổ thời gian: Task 1 khoảng **20 phút** — 3 phút lập ý theo gạch đầu dòng, 14 phút viết, 3 phút kiểm tra (đủ ý? đúng cặp Dear/Yours? có viết tắt không? đủ 120 từ?). Mỗi gạch đầu dòng = một đoạn. Dùng 2–3 câu bị động chính xác (_was promoted_, _can be provided_, _is enclosed_) để ghi điểm ngữ pháp mà không làm thư gượng ép.",
+    "scoringPhrases": [
+      "I am writing to apply for the position of … advertised on …",
+      "I have been working as … for … years, where I am responsible for …",
+      "I would be an asset to your team because …",
+      "I would welcome the opportunity to discuss my application further.",
+      "Thank you for considering my application. I look forward to hearing from you."
+    ],
+    "quiz": [
+      {
+        "id": "u03-tq19",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 1,
+        "prompt": "You begin your letter with “Dear Mr Carter,”. How should you end it?",
+        "options": [
+          "Yours faithfully,",
+          "Yours sincerely,",
+          "Best wishes,",
+          "See you soon,"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "_Yours faithfully_ dùng sau _Dear Sir or Madam_ (không biết tên).",
+          "2": "_Best wishes_ thân mật, không hợp thư xin việc.",
+          "3": "Quá thân mật, không dùng trong thư trang trọng."
+        },
+        "explanation": "Biết tên người nhận (_Dear Mr Carter_) → **Yours sincerely**.",
+        "theoryTags": [
+          "EN-WR-T1-APPLICATION"
+        ]
+      },
+      {
+        "id": "u03-tq20",
+        "type": "fill_blank",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "I look forward to ___ (hear) from you.",
+        "accepted": [
+          "hearing"
+        ],
+        "explanation": "**look forward to** + V-ing, vì _to_ là giới từ: _look forward to **hearing** from you_.",
+        "theoryTags": [
+          "EN-WR-T1-APPLICATION"
+        ]
+      },
+      {
+        "id": "u03-tq21",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Which sentence would NOT be appropriate in a formal letter of application?",
+        "options": [
+          "I would welcome the opportunity to discuss my application further.",
+          "I'm super keen on this job, so pick me!",
+          "I am confident that my experience would be an asset to your team.",
+          "I have enclosed a copy of my CV."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Mẫu câu trang trọng, lịch sự.",
+          "2": "Thể hiện tự tin nhưng vẫn lịch sự.",
+          "3": "Câu thông tin cần thiết, đúng giọng văn."
+        },
+        "explanation": "**I'm super keen… pick me!** dùng viết tắt và giọng thân mật/ra lệnh, không phù hợp thư trang trọng.",
+        "theoryTags": [
+          "EN-WR-T1-APPLICATION"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,385 @@
+{
+  "id": "u05-environment",
+  "objectives": [
+    "Dùng đúng câu điều kiện loại 0, 1, 2, 3 và câu điều kiện hỗn hợp khi nói về nguyên nhân, hậu quả và giải pháp môi trường.",
+    "Phân biệt và dùng chính xác unless, provided (that), as long as, in case, otherwise thay cho if.",
+    "Dùng chính xác khoảng 30 từ và collocation B1–B2 chủ đề môi trường (carbon footprint, renewable energy, tackle climate change…).",
+    "Đọc hiểu ý chính, suy luận và từ tham chiếu (this, they, which…) trong bài đọc VSTEP về môi trường.",
+    "Viết bài luận nguyên nhân – giải pháp (VSTEP Writing Task 2) đủ 4 đoạn, ít nhất 250 từ, có câu điều kiện để đề xuất giải pháp."
+  ],
+  "warmUp": "Ở nơi bạn sống có vấn đề môi trường nào đáng lo nhất (rác thải nhựa, khói bụi, ngập lụt…)? Hãy thử nói bằng tiếng Anh một câu bắt đầu với “If nothing is done, …” và một câu bắt đầu với “If I were the mayor, I would …”.",
+  "vocab": [
+    {
+      "id": "u05-v01",
+      "word": "climate change",
+      "pos": "n",
+      "ipa": "/ˈklaɪmət tʃeɪndʒ/",
+      "meaning": "biến đổi khí hậu",
+      "example": "Climate change is making extreme weather more frequent.",
+      "exampleTranslation": "Biến đổi khí hậu đang khiến thời tiết cực đoan xảy ra thường xuyên hơn.",
+      "collocations": ["tackle / combat climate change", "contribute to climate change", "the effects of climate change"]
+    },
+    {
+      "id": "u05-v02",
+      "word": "global warming",
+      "pos": "n",
+      "ipa": "/ˌɡləʊbl ˈwɔːmɪŋ/",
+      "meaning": "hiện tượng nóng lên toàn cầu",
+      "example": "Global warming is causing glaciers to melt at an alarming rate.",
+      "exampleTranslation": "Nóng lên toàn cầu đang làm sông băng tan với tốc độ đáng báo động.",
+      "collocations": ["cause / reduce global warming", "the threat of global warming"]
+    },
+    {
+      "id": "u05-v03",
+      "word": "greenhouse gas",
+      "pos": "n",
+      "ipa": "/ˈɡriːnhaʊs ɡæs/",
+      "meaning": "khí nhà kính",
+      "example": "Carbon dioxide is the best-known greenhouse gas.",
+      "exampleTranslation": "Khí CO2 là loại khí nhà kính được biết đến nhiều nhất.",
+      "collocations": ["greenhouse gas emissions", "release / cut greenhouse gases"]
+    },
+    {
+      "id": "u05-v04",
+      "word": "carbon footprint",
+      "pos": "n",
+      "ipa": "/ˌkɑːbən ˈfʊtprɪnt/",
+      "meaning": "lượng khí thải carbon do một người/tổ chức tạo ra",
+      "example": "Cycling to work is one easy way to reduce your carbon footprint.",
+      "exampleTranslation": "Đạp xe đi làm là một cách dễ để giảm lượng khí thải carbon của bạn.",
+      "collocations": ["reduce / cut your carbon footprint", "a large / small carbon footprint"]
+    },
+    {
+      "id": "u05-v05",
+      "word": "fossil fuels",
+      "pos": "n",
+      "ipa": "/ˈfɒsl ˈfjuːəlz/",
+      "meaning": "nhiên liệu hóa thạch (than, dầu, khí đốt)",
+      "example": "Burning fossil fuels is the main source of air pollution in many cities.",
+      "exampleTranslation": "Đốt nhiên liệu hóa thạch là nguồn gây ô nhiễm không khí chính ở nhiều thành phố.",
+      "collocations": ["burn fossil fuels", "depend on / rely on fossil fuels", "reduce our use of fossil fuels"]
+    },
+    {
+      "id": "u05-v06",
+      "word": "renewable energy",
+      "pos": "n",
+      "ipa": "/rɪˌnjuːəbl ˈenədʒi/",
+      "meaning": "năng lượng tái tạo",
+      "example": "The country plans to generate half of its electricity from renewable energy by 2035.",
+      "exampleTranslation": "Quốc gia này dự định sản xuất một nửa lượng điện từ năng lượng tái tạo vào năm 2035.",
+      "collocations": ["invest in renewable energy", "renewable energy sources", "solar / wind power"]
+    },
+    {
+      "id": "u05-v07",
+      "word": "deforestation",
+      "pos": "n",
+      "ipa": "/diːˌfɒrɪˈsteɪʃn/",
+      "meaning": "nạn phá rừng",
+      "example": "Deforestation destroys the habitats of many rare animals.",
+      "exampleTranslation": "Nạn phá rừng hủy hoại môi trường sống của nhiều loài vật quý hiếm.",
+      "collocations": ["halt / prevent deforestation", "large-scale deforestation", "deforest (v)"]
+    },
+    {
+      "id": "u05-v08",
+      "word": "endangered species",
+      "pos": "n",
+      "ipa": "/ɪnˌdeɪndʒəd ˈspiːʃiːz/",
+      "meaning": "loài có nguy cơ tuyệt chủng",
+      "example": "The tiger is one of the world's most endangered species.",
+      "exampleTranslation": "Hổ là một trong những loài bị đe dọa tuyệt chủng nhất thế giới.",
+      "collocations": ["protect endangered species", "an endangered species of …", "become extinct (tuyệt chủng)"]
+    },
+    {
+      "id": "u05-v09",
+      "word": "biodiversity",
+      "pos": "n",
+      "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+      "meaning": "đa dạng sinh học",
+      "example": "Coral reefs support an enormous amount of marine biodiversity.",
+      "exampleTranslation": "Rạn san hô nuôi dưỡng sự đa dạng sinh học biển khổng lồ.",
+      "collocations": ["protect / preserve biodiversity", "a loss of biodiversity"]
+    },
+    {
+      "id": "u05-v10",
+      "word": "pollution",
+      "pos": "n",
+      "ipa": "/pəˈluːʃn/",
+      "meaning": "sự ô nhiễm",
+      "example": "Noise pollution can seriously affect people's sleep.",
+      "exampleTranslation": "Ô nhiễm tiếng ồn có thể ảnh hưởng nghiêm trọng đến giấc ngủ của con người.",
+      "collocations": ["air / water / noise pollution", "reduce / control pollution", "pollute (v), pollutant (n)"]
+    },
+    {
+      "id": "u05-v11",
+      "word": "emissions",
+      "pos": "n",
+      "ipa": "/ɪˈmɪʃnz/",
+      "meaning": "khí thải (thải ra không khí)",
+      "example": "The new law forces factories to cut their emissions.",
+      "exampleTranslation": "Luật mới buộc các nhà máy phải giảm khí thải.",
+      "collocations": ["cut / reduce emissions", "carbon emissions", "vehicle emissions"]
+    },
+    {
+      "id": "u05-v12",
+      "word": "sustainable",
+      "pos": "adj",
+      "ipa": "/səˈsteɪnəbl/",
+      "meaning": "bền vững (không làm cạn kiệt tài nguyên)",
+      "example": "Sustainable farming protects the soil for future generations.",
+      "exampleTranslation": "Canh tác bền vững bảo vệ đất cho các thế hệ sau.",
+      "collocations": ["sustainable development / energy / tourism", "sustainability (n)"]
+    },
+    {
+      "id": "u05-v13",
+      "word": "recycle",
+      "pos": "v",
+      "ipa": "/ˌriːˈsaɪkl/",
+      "meaning": "tái chế",
+      "example": "In our school, students recycle paper, glass and plastic bottles.",
+      "exampleTranslation": "Ở trường chúng tôi, học sinh tái chế giấy, thủy tinh và chai nhựa.",
+      "collocations": ["recycle plastic / paper", "a recycling bin", "recycling rate"]
+    },
+    {
+      "id": "u05-v14",
+      "word": "landfill",
+      "pos": "n",
+      "ipa": "/ˈlændfɪl/",
+      "meaning": "bãi chôn lấp rác",
+      "example": "Most of the city's rubbish ends up in landfill sites outside the centre.",
+      "exampleTranslation": "Phần lớn rác của thành phố được đưa tới các bãi chôn lấp bên ngoài trung tâm.",
+      "collocations": ["a landfill site", "end up in landfill", "send waste to landfill"]
+    },
+    {
+      "id": "u05-v15",
+      "word": "single-use plastic",
+      "pos": "n",
+      "ipa": "/ˌsɪŋɡl juːs ˈplæstɪk/",
+      "meaning": "nhựa dùng một lần",
+      "example": "Many supermarkets have stopped selling single-use plastic straws.",
+      "exampleTranslation": "Nhiều siêu thị đã ngừng bán ống hút nhựa dùng một lần.",
+      "collocations": ["ban / cut down on single-use plastic", "single-use bags / bottles"]
+    },
+    {
+      "id": "u05-v16",
+      "word": "drought",
+      "pos": "n",
+      "ipa": "/draʊt/",
+      "meaning": "hạn hán",
+      "example": "A long drought has destroyed much of the rice harvest.",
+      "exampleTranslation": "Đợt hạn hán kéo dài đã làm hỏng phần lớn vụ lúa.",
+      "collocations": ["suffer from / be hit by a drought", "a severe drought"]
+    },
+    {
+      "id": "u05-v17",
+      "word": "flood",
+      "pos": "n, v",
+      "ipa": "/flʌd/",
+      "meaning": "lũ lụt; làm ngập",
+      "example": "Heavy rain caused severe flooding in the central provinces.",
+      "exampleTranslation": "Mưa lớn gây ngập lụt nghiêm trọng ở các tỉnh miền Trung.",
+      "collocations": ["flood warning", "flash floods", "a flood-prone area", "flooding (n)"]
+    },
+    {
+      "id": "u05-v18",
+      "word": "habitat",
+      "pos": "n",
+      "ipa": "/ˈhæbɪtæt/",
+      "meaning": "môi trường sống (của động, thực vật)",
+      "example": "Building the road will destroy the natural habitat of the local birds.",
+      "exampleTranslation": "Việc xây con đường sẽ phá hủy môi trường sống tự nhiên của các loài chim địa phương.",
+      "collocations": ["a natural habitat", "destroy / protect a habitat", "habitat loss"]
+    },
+    {
+      "id": "u05-v19",
+      "word": "conservation",
+      "pos": "n",
+      "ipa": "/ˌkɒnsəˈveɪʃn/",
+      "meaning": "sự bảo tồn, bảo vệ thiên nhiên",
+      "example": "Several conservation groups are working to protect the wetlands.",
+      "exampleTranslation": "Một số tổ chức bảo tồn đang nỗ lực bảo vệ vùng đất ngập nước.",
+      "collocations": ["wildlife / energy conservation", "a conservation area", "conserve (v)"]
+    },
+    {
+      "id": "u05-v20",
+      "word": "ecosystem",
+      "pos": "n",
+      "ipa": "/ˈiːkəʊsɪstəm/",
+      "meaning": "hệ sinh thái",
+      "example": "Removing one species can damage the whole ecosystem.",
+      "exampleTranslation": "Loại bỏ một loài có thể làm tổn hại cả hệ sinh thái.",
+      "collocations": ["a fragile ecosystem", "marine ecosystems", "damage / disturb an ecosystem"]
+    },
+    {
+      "id": "u05-v21",
+      "word": "natural resources",
+      "pos": "n",
+      "ipa": "/ˌnætʃrəl rɪˈzɔːsɪz/",
+      "meaning": "tài nguyên thiên nhiên",
+      "example": "Countries rich in natural resources must manage them carefully.",
+      "exampleTranslation": "Các nước giàu tài nguyên thiên nhiên phải quản lý chúng cẩn thận.",
+      "collocations": ["use up / exploit natural resources", "protect natural resources", "run out of resources"]
+    },
+    {
+      "id": "u05-v22",
+      "word": "wildlife",
+      "pos": "n",
+      "ipa": "/ˈwaɪldlaɪf/",
+      "meaning": "động vật hoang dã",
+      "example": "The national park is home to a wide range of wildlife.",
+      "exampleTranslation": "Vườn quốc gia là nơi sinh sống của nhiều loài động vật hoang dã.",
+      "collocations": ["protect wildlife", "a wildlife reserve", "wildlife conservation"]
+    },
+    {
+      "id": "u05-v23",
+      "word": "eco-friendly",
+      "pos": "adj",
+      "ipa": "/ˌiːkəʊ ˈfrendli/",
+      "meaning": "thân thiện với môi trường",
+      "example": "More shops are offering eco-friendly alternatives to plastic packaging.",
+      "exampleTranslation": "Ngày càng nhiều cửa hàng cung cấp lựa chọn thân thiện với môi trường thay cho bao bì nhựa.",
+      "collocations": ["eco-friendly products / packaging", "environmentally friendly"]
+    },
+    {
+      "id": "u05-v24",
+      "word": "ozone layer",
+      "pos": "n",
+      "ipa": "/ˈəʊzəʊn ˌleɪə(r)/",
+      "meaning": "tầng ô-dôn",
+      "example": "The ozone layer protects us from harmful ultraviolet rays.",
+      "exampleTranslation": "Tầng ô-dôn bảo vệ chúng ta khỏi tia cực tím có hại.",
+      "collocations": ["damage / deplete the ozone layer", "a hole in the ozone layer"]
+    },
+    {
+      "id": "u05-v25",
+      "word": "raise awareness (of)",
+      "pos": "phr",
+      "ipa": "/reɪz əˈweənəs/",
+      "meaning": "nâng cao nhận thức (về)",
+      "example": "Social media campaigns can raise awareness of plastic pollution.",
+      "exampleTranslation": "Các chiến dịch trên mạng xã hội có thể nâng cao nhận thức về ô nhiễm nhựa.",
+      "collocations": ["raise awareness of / about sth", "public awareness", "an awareness campaign"]
+    },
+    {
+      "id": "u05-v26",
+      "word": "take measures",
+      "pos": "phr",
+      "ipa": "/teɪk ˈmeʒəz/",
+      "meaning": "thi hành các biện pháp",
+      "example": "The government must take urgent measures to reduce traffic fumes.",
+      "exampleTranslation": "Chính phủ phải thi hành các biện pháp khẩn cấp để giảm khí thải giao thông.",
+      "collocations": ["take action / steps / measures", "strict / effective measures"]
+    },
+    {
+      "id": "u05-v27",
+      "word": "contaminate",
+      "pos": "v",
+      "ipa": "/kənˈtæmɪneɪt/",
+      "meaning": "làm nhiễm bẩn, làm ô nhiễm (nguồn nước, đất)",
+      "example": "Chemicals from the factory contaminated the local water supply.",
+      "exampleTranslation": "Hóa chất từ nhà máy đã làm nhiễm bẩn nguồn nước địa phương.",
+      "collocations": ["contaminate water / soil / food", "contamination (n)"]
+    },
+    {
+      "id": "u05-v28",
+      "word": "run out (of)",
+      "pos": "phr v",
+      "ipa": "/rʌn ˈaʊt/",
+      "meaning": "cạn kiệt, hết",
+      "example": "If we keep wasting water, we will run out of it in some regions.",
+      "exampleTranslation": "Nếu cứ lãng phí nước, một số vùng sẽ cạn kiệt nguồn nước.",
+      "collocations": ["run out of time / oil / water", "be running out"]
+    },
+    {
+      "id": "u05-v29",
+      "word": "cut down on",
+      "pos": "phr v",
+      "ipa": "/kʌt ˈdaʊn ɒn/",
+      "meaning": "cắt giảm (lượng dùng)",
+      "example": "We should cut down on the amount of plastic we throw away.",
+      "exampleTranslation": "Chúng ta nên cắt giảm lượng nhựa vứt đi.",
+      "collocations": ["cut down on waste / meat / energy use", "cut down trees (chặt cây)"]
+    },
+    {
+      "id": "u05-v30",
+      "word": "harmful",
+      "pos": "adj",
+      "ipa": "/ˈhɑːmfl/",
+      "meaning": "có hại",
+      "example": "Some pesticides are harmful to bees and other insects.",
+      "exampleTranslation": "Một số loại thuốc trừ sâu có hại cho ong và các côn trùng khác.",
+      "collocations": ["harmful to sb/sth", "harmful effects / chemicals", "harmless (trái nghĩa)"]
+    }
+  ],
+  "apply": [
+    {
+      "id": "u05-apply-1",
+      "title": "Bài luận: nguyên nhân và giải pháp cho ô nhiễm không khí",
+      "mode": "writing",
+      "situation": "Bạn đang luyện VSTEP Writing Task 2. Đề yêu cầu bạn phân tích nguyên nhân của ô nhiễm không khí ở thành phố lớn và đề xuất giải pháp — đúng dạng bài luận nguyên nhân – giải pháp.",
+      "prompt": "Air pollution is becoming a serious problem in many large cities.\n\nWhat are the main causes of this problem, and what can be done to solve it?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "register": "formal",
+      "minWords": 250,
+      "mustUse": [
+        "Ít nhất 2 câu điều kiện loại 1 hoặc loại 2 để đề xuất giải pháp (If + hiện tại đơn, will… / If + quá khứ đơn, would…)",
+        "Ít nhất 1 trong các từ: unless, provided that, as long as"
+      ],
+      "checklist": [
+        "Mở bài 2 câu: nêu bối cảnh (paraphrase đề) + câu luận đề nói rõ sẽ bàn về nguyên nhân và giải pháp",
+        "Thân bài 1 nêu ít nhất 2 nguyên nhân, mỗi nguyên nhân có giải thích hoặc ví dụ",
+        "Thân bài 2 nêu ít nhất 2 giải pháp, mỗi giải pháp gắn với một nguyên nhân ở thân bài 1",
+        "Mỗi đoạn có câu chủ đề rõ ràng; dùng từ nối (Firstly, As a result, In addition, Finally…)",
+        "Có câu điều kiện đúng ngữ pháp (không dùng will sau if/unless; không dùng unless + phủ định)",
+        "Kết bài tóm tắt nguyên nhân và giải pháp, không thêm ý mới",
+        "Văn phong trang trọng, không viết tắt, không dùng “I think” lặp đi lặp lại; đủ ít nhất 250 từ"
+      ],
+      "modelAnswer": "In recent decades, air pollution has become one of the most urgent problems in large cities around the world. This essay will examine the main causes of the problem and suggest several practical solutions.\n\nThe first cause is the rapid growth in private vehicles. In many cities, public transport is crowded or unreliable, so people prefer to travel by motorbike or car. As a result, exhaust fumes build up in the streets, especially during rush hour. A second cause is industry. Factories that burn coal or oil release large amounts of smoke and harmful gases, and some of them ignore emission rules because the penalties are too light. Finally, construction work and the burning of rubbish add dust and toxic particles to the air, which is especially harmful to children and elderly people.\n\nFortunately, there are measures that could improve the situation. Firstly, governments should invest in clean, affordable public transport. If a metro or bus system is fast and cheap, many commuters will leave their vehicles at home. Secondly, factories must be monitored strictly, and companies that break the rules should pay heavy fines. Unless the penalties are serious, businesses will have little reason to change. In addition, schools and the media can raise public awareness, so that citizens understand how their daily choices affect the air they breathe.\n\nIn conclusion, air pollution is mainly caused by traffic, industry and careless waste disposal. However, provided that authorities improve public transport and enforce the law, and as long as ordinary people are willing to change their habits, the air in our cities can become cleaner.",
+      "modelNotes": "Bài mẫu khoảng 270 từ, đúng dàn 4 đoạn. **Mở bài**: câu 1 paraphrase đề (_serious problem_ → _one of the most urgent problems_), câu 2 là luận đề nêu cả _causes_ và _solutions_. **Thân bài 1 (nguyên nhân)**: 3 nguyên nhân (xe cá nhân, công nghiệp, xây dựng/đốt rác), mỗi ý có giải thích ngắn, dùng _As a result_ để nối nguyên nhân – hậu quả. **Thân bài 2 (giải pháp)**: mỗi giải pháp đối ứng một nguyên nhân (giao thông công cộng ↔ xe cá nhân; phạt nặng ↔ nhà máy; truyền thông ↔ ý thức). **Ngữ pháp**: câu điều kiện loại 1 (_If a metro … is fast and cheap, many commuters will leave…_), _Unless the penalties are serious, businesses will have little reason to change_ (unless + khẳng định), _provided that_ và _as long as_ ở kết bài. **Kết bài** tóm tắt, không thêm ý mới.",
+      "theoryTags": ["EN-WR-T2-CAUSE-SOLUTION", "EN-GR-COND-0-1", "EN-GR-COND-UNLESS"]
+    },
+    {
+      "id": "u05-apply-2",
+      "title": "Nói về môi trường (VSTEP Speaking Part 1)",
+      "mode": "speaking",
+      "situation": "Giám khảo hỏi bạn một số câu về môi trường nơi bạn sống. Trả lời mỗi câu trong khoảng 20–30 giây, 2–3 câu, có lý do hoặc ví dụ.",
+      "prompt": "Let's talk about the environment.\n1. What is the biggest environmental problem in your area?\n2. What do you do in your daily life to protect the environment?\n3. If you could change one thing about your city to make it greener, what would you change?\n4. Is there something you could have done to help the environment but did not? What would have been different?",
+      "mustUse": [
+        "Câu điều kiện loại 2 cho câu 3 (If I could…, I would…)",
+        "Câu điều kiện loại 3 cho câu 4 (If I had…, I would have…)",
+        "Ít nhất 1 trong các từ unless / as long as / provided that"
+      ],
+      "checklist": [
+        "Trả lời trực tiếp câu hỏi ngay câu đầu, sau đó thêm lý do/ví dụ",
+        "Câu 3 dùng đúng If + quá khứ đơn, would + V (không dùng would trong mệnh đề if)",
+        "Câu 4 dùng đúng If + had V3, would have V3 và nói rõ kết quả khác đi thế nào",
+        "Dùng ít nhất 3 từ vựng của bài (single-use plastic, carbon footprint, recycle, pollution…)",
+        "Nói tự nhiên bằng dạng viết tắt (I'd, I'd have) nhưng vẫn đúng ngữ pháp"
+      ],
+      "modelAnswer": "1. I'd say it's air pollution. In Hanoi, the traffic is so heavy that on some winter days the air is really harmful to breathe.\n2. I try to cut down on single-use plastic, so I always take a reusable bag and a water bottle with me. I also recycle paper and bottles at home, and I cycle to work as long as the weather is good.\n3. If I could change one thing, I'd add many more trees and green spaces. If the city had more parks, people would have cooler streets and cleaner air, and they'd probably walk more.\n4. Yes. Last year my family replaced our old air conditioner. If we had chosen an energy-saving model, we would have saved a lot of electricity, and our carbon footprint would have been smaller.",
+      "modelNotes": "Đây là câu trả lời nói nên **được phép viết tắt** (I'd, it's). Mỗi câu: trả lời thẳng → thêm lý do/ví dụ. Câu 3 là điều kiện **loại 2** hoàn chỉnh (_If I could change… I'd add…_; _If the city had more parks, people would have…_) — không có _would_ trong mệnh đề if. Câu 4 là điều kiện **loại 3** (_If we had chosen… we would have saved…_) nói về điều đã không xảy ra trong quá khứ. _as long as the weather is good_ dùng hiện tại đơn (không dùng will) sau as long as.",
+      "theoryTags": ["EN-GR-COND-0-1", "EN-GR-COND-2-3", "EN-GR-COND-UNLESS"]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Loại 0** (chân lý, quy luật): If + hiện tại đơn, hiện tại đơn. **Loại 1** (có thể xảy ra ở tương lai): If + hiện tại đơn, will/can/may + V. **Không** dùng will trong mệnh đề if.",
+      "**Loại 2** (không có thật ở hiện tại, giả định): If + quá khứ đơn, would/could/might + V; dùng **were** cho mọi ngôi trong văn viết (If I were…). **Loại 3** (không có thật ở quá khứ, tiếc nuối): If + had V3, would have V3.",
+      "**Hỗn hợp**: nguyên nhân quá khứ → kết quả hiện tại: If + had V3, would + V (If we had acted earlier, we would have cleaner air now). Hiện tại → quá khứ: If + quá khứ đơn, would have V3.",
+      "**Đảo ngữ** thay if (trang trọng): Were I to…, Had we known…, Should you need… — bỏ if, đảo trợ động từ lên trước chủ ngữ.",
+      "**unless** = if … not, mệnh đề sau unless ở dạng **khẳng định**: Unless we act, … (không viết Unless we don't act). **provided (that)** / **as long as** = chỉ khi, với điều kiện. **in case** = phòng khi (không phải if). **otherwise** = nếu không thì.",
+      "Học từ môi trường theo **collocation**: tackle climate change, cut emissions, reduce your carbon footprint, protect endangered species, raise awareness of.",
+      "Đọc hiểu: phân biệt **ý chính** (cả bài/cả đoạn) với **chi tiết**; câu suy luận chọn ý bài **ngụ ý** chứ không chọn ý “nghe có vẻ đúng”; từ tham chiếu (this, it, they, which) luôn quay về điều đã nói ngay trước đó.",
+      "Bài luận **nguyên nhân – giải pháp**: mở bài (bối cảnh + luận đề) → thân bài nguyên nhân → thân bài giải pháp (mỗi giải pháp đối ứng một nguyên nhân) → kết bài tóm tắt; tối thiểu 250 từ."
+    ],
+    "phrases": [
+      { "text": "If the ice melts, sea levels rise.", "translation": "Nếu băng tan, mực nước biển dâng lên." },
+      { "text": "If governments do not act soon, the damage will become irreversible.", "translation": "Nếu chính phủ không hành động sớm, thiệt hại sẽ không thể đảo ngược." },
+      { "text": "If I were the mayor, I would ban cars from the city centre.", "translation": "Nếu tôi là thị trưởng, tôi sẽ cấm ô tô vào trung tâm thành phố." },
+      { "text": "If we had protected the forests, the floods would not have been so severe.", "translation": "Nếu chúng ta đã bảo vệ rừng, lũ đã không nghiêm trọng đến thế." },
+      { "text": "If we had acted earlier, we would not be facing this crisis today.", "translation": "Nếu chúng ta hành động sớm hơn, hôm nay chúng ta đã không phải đối mặt với cuộc khủng hoảng này." },
+      { "text": "Unless we reduce our emissions, global temperatures will keep rising.", "translation": "Nếu chúng ta không giảm khí thải, nhiệt độ toàn cầu sẽ tiếp tục tăng." },
+      { "text": "Renewable energy is a realistic option provided that it is affordable.", "translation": "Năng lượng tái tạo là lựa chọn khả thi với điều kiện giá cả phải chăng." },
+      { "text": "One of the main causes of this problem is the overuse of private vehicles.", "translation": "Một trong những nguyên nhân chính của vấn đề này là việc lạm dụng phương tiện cá nhân." },
+      { "text": "One effective way to tackle this problem is to invest in public transport.", "translation": "Một cách hiệu quả để giải quyết vấn đề này là đầu tư vào giao thông công cộng." }
+    ]
+  }
+}
