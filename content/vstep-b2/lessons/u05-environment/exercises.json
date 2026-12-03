@@ -5,15 +5,22 @@
     "skill": "vocabulary",
     "difficulty": 1,
     "prompt": "Burning coal, oil and gas — known as ___ — releases carbon dioxide into the atmosphere.",
-    "options": ["fossil fuels", "renewable energy", "wildlife", "landfill"],
-    "answer": 0,
+    "options": [
+      "renewable energy",
+      "fossil fuels",
+      "landfill",
+      "wildlife"
+    ],
+    "answer": 1,
     "optionNotes": {
-      "1": "_renewable energy_ = năng lượng tái tạo (mặt trời, gió) — không phải than, dầu, khí.",
-      "2": "_wildlife_ = động vật hoang dã.",
-      "3": "_landfill_ = bãi chôn lấp rác."
+      "0": "_renewable energy_ = năng lượng tái tạo (mặt trời, gió) — không phải than, dầu, khí.",
+      "2": "_landfill_ = bãi chôn lấp rác.",
+      "3": "_wildlife_ = động vật hoang dã."
     },
     "explanation": "Than, dầu và khí đốt được gọi chung là **fossil fuels** (nhiên liệu hóa thạch); đốt chúng thải ra CO2.",
-    "theoryTags": ["EN-VO-U05"]
+    "theoryTags": [
+      "EN-VO-U05"
+    ]
   },
   {
     "id": "u05-q02",
@@ -21,26 +28,41 @@
     "skill": "vocabulary",
     "difficulty": 2,
     "prompt": "Scientists warn that many ___ species, such as the Sumatran rhino, may disappear within decades.",
-    "options": ["endangered", "dangerous", "endanger", "endangering"],
+    "options": [
+      "endangered",
+      "dangerous",
+      "endangering",
+      "endanger"
+    ],
     "answer": 0,
     "optionNotes": {
       "1": "_dangerous_ = nguy hiểm (đối với người khác), không có nghĩa “bị đe dọa tuyệt chủng”.",
-      "2": "_endanger_ là động từ; trước danh từ cần tính từ.",
-      "3": "_endangering_ mang nghĩa chủ động “gây nguy hiểm cho”, không hợp nghĩa."
+      "2": "_endangering_ mang nghĩa chủ động “gây nguy hiểm cho”, không hợp nghĩa.",
+      "3": "_endanger_ là động từ; trước danh từ cần tính từ."
     },
     "explanation": "Cụm cố định **endangered species** = loài có nguy cơ tuyệt chủng (tính từ _endangered_ ở dạng bị động: bị đe dọa).",
-    "theoryTags": ["EN-VO-U05"]
+    "theoryTags": [
+      "EN-VO-U05"
+    ]
   },
   {
     "id": "u05-q03",
     "type": "word_bank_fill",
     "skill": "vocabulary",
     "difficulty": 2,
-    "bank": ["deforestation", "landfill", "drought", "emissions", "habitat"],
+    "bank": [
+      "drought",
+      "landfill",
+      "deforestation",
+      "emissions",
+      "habitat"
+    ],
     "prompt": "Cutting down huge areas of forest, known as ___, destroys the homes of countless animals.",
-    "answer": 0,
+    "answer": 2,
     "explanation": "Nạn phá rừng = **deforestation**. Các từ còn lại không hợp nghĩa “chặt cây trên diện rộng”: _landfill_ (bãi rác), _drought_ (hạn hán), _emissions_ (khí thải), _habitat_ (môi trường sống — thứ bị phá hủy chứ không phải hành động phá rừng).",
-    "theoryTags": ["EN-VO-U05"]
+    "theoryTags": [
+      "EN-VO-U05"
+    ]
   },
   {
     "id": "u05-q04",
@@ -48,10 +70,22 @@
     "skill": "vocabulary",
     "difficulty": 2,
     "prompt": "Which expressions are natural English? Choose ALL correct answers.",
-    "options": ["tackle climate change", "combat climate change", "make climate change", "contribute to climate change", "do climate change"],
-    "answers": [0, 1, 3],
+    "options": [
+      "make climate change",
+      "contribute to climate change",
+      "do climate change",
+      "tackle climate change",
+      "combat climate change"
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
     "explanation": "Collocation đúng: **tackle / combat** (giải quyết, chống) và **contribute to** (góp phần gây ra) climate change. _make climate change_ và _do climate change_ là lỗi dịch từ “làm/gây ra biến đổi khí hậu”.",
-    "theoryTags": ["EN-VO-U05"]
+    "theoryTags": [
+      "EN-VO-U05"
+    ]
   },
   {
     "id": "u05-q05",
@@ -61,7 +95,9 @@
     "statement": "“Eco-friendly products” are products that are harmful to the environment.",
     "answer": false,
     "explanation": "Sai: **eco-friendly** = **thân thiện với môi trường** (không gây hại), ví dụ bao bì giấy tái chế.",
-    "theoryTags": ["EN-VO-U05"]
+    "theoryTags": [
+      "EN-VO-U05"
+    ]
   },
   {
     "id": "u05-q06",
@@ -69,15 +105,22 @@
     "skill": "grammar",
     "difficulty": 1,
     "prompt": "If every household ___ its waste, the city will need fewer landfills.",
-    "options": ["recycles", "will recycle", "recycled", "would recycle"],
+    "options": [
+      "recycles",
+      "would recycle",
+      "recycled",
+      "will recycle"
+    ],
     "answer": 0,
     "optionNotes": {
-      "1": "Không dùng _will_ trong mệnh đề if.",
+      "1": "_would_ không đứng sau if.",
       "2": "Quá khứ đơn dùng cho loại 2, nhưng vế chính là _will need_ (loại 1).",
-      "3": "_would_ không đứng sau if."
+      "3": "Không dùng _will_ trong mệnh đề if."
     },
     "explanation": "Vế chính _will need_ → câu điều kiện loại 1 → mệnh đề if ở **hiện tại đơn**: _If every household recycles…_ (chủ ngữ _every household_ số ít → _recycles_).",
-    "theoryTags": ["EN-GR-COND-0-1"]
+    "theoryTags": [
+      "EN-GR-COND-0-1"
+    ]
   },
   {
     "id": "u05-q07",
@@ -85,9 +128,13 @@
     "skill": "grammar",
     "difficulty": 2,
     "prompt": "If the weather ___ (be) bad tomorrow, the tree-planting event will be postponed.",
-    "accepted": ["is"],
+    "accepted": [
+      "is"
+    ],
     "explanation": "Câu điều kiện loại 1: mệnh đề if dùng **hiện tại đơn** cho tương lai → _If the weather **is** bad tomorrow_ (không phải _will be_).",
-    "theoryTags": ["EN-GR-COND-0-1"]
+    "theoryTags": [
+      "EN-GR-COND-0-1"
+    ]
   },
   {
     "id": "u05-q08",
@@ -97,7 +144,9 @@
     "statement": "Để nói về quy luật khoa học luôn đúng, dạng chuẩn là câu điều kiện loại 1: “If you heat ice, it will turn into water.”",
     "answer": false,
     "explanation": "Sai: quy luật luôn đúng dùng câu điều kiện **loại 0**: _If you heat ice, it turns into water_ (hiện tại đơn ở cả hai vế). Dạng có _will_ là loại 1 (dự đoán một tình huống cụ thể).",
-    "theoryTags": ["EN-GR-COND-0-1"]
+    "theoryTags": [
+      "EN-GR-COND-0-1"
+    ]
   },
   {
     "id": "u05-q09",
@@ -105,15 +154,22 @@
     "skill": "grammar",
     "difficulty": 2,
     "prompt": "If I ___ the mayor, I would ban private cars from the city centre.",
-    "options": ["were", "am", "would be", "had been"],
-    "answer": 0,
+    "options": [
+      "am",
+      "were",
+      "had been",
+      "would be"
+    ],
+    "answer": 1,
     "optionNotes": {
-      "1": "_am_ dành cho khả năng thực tế (loại 1); vế chính có _would ban_.",
-      "2": "Không dùng _would_ trong mệnh đề if.",
-      "3": "_had been_ là loại 3; vế chính loại 3 phải là _would have banned_."
+      "0": "_am_ dành cho khả năng thực tế (loại 1); vế chính có _would ban_.",
+      "2": "_had been_ là loại 3; vế chính loại 3 phải là _would have banned_.",
+      "3": "Không dùng _would_ trong mệnh đề if."
     },
     "explanation": "Giả định không có thật ở hiện tại (tôi không phải thị trưởng) → loại 2: **If + quá khứ đơn (were), would + V**.",
-    "theoryTags": ["EN-GR-COND-2-3"]
+    "theoryTags": [
+      "EN-GR-COND-2-3"
+    ]
   },
   {
     "id": "u05-q10",
@@ -121,15 +177,22 @@
     "skill": "grammar",
     "difficulty": 3,
     "prompt": "What would you do if the government ___ a tax on plastic bags?",
-    "options": ["introduced", "introduces", "would introduce", "had introduced"],
-    "answer": 0,
+    "options": [
+      "introduces",
+      "would introduce",
+      "introduced",
+      "had introduced"
+    ],
+    "answer": 2,
     "optionNotes": {
-      "1": "Vế chính _would you do_ là loại 2 nên mệnh đề if phải ở quá khứ đơn, không dùng hiện tại đơn.",
-      "2": "Không dùng _would_ trong mệnh đề if.",
+      "0": "Vế chính _would you do_ là loại 2 nên mệnh đề if phải ở quá khứ đơn, không dùng hiện tại đơn.",
+      "1": "Không dùng _would_ trong mệnh đề if.",
       "3": "_had introduced_ là loại 3, không hợp với _would you do_ (hiện tại/tương lai)."
     },
     "explanation": "Câu hỏi giả định: **What would you do if + quá khứ đơn?** → _if the government introduced…_",
-    "theoryTags": ["EN-GR-COND-2-3"]
+    "theoryTags": [
+      "EN-GR-COND-2-3"
+    ]
   },
   {
     "id": "u05-q11",
@@ -137,15 +200,22 @@
     "skill": "grammar",
     "difficulty": 3,
     "prompt": "If the company ___ the pollution earlier, the river would not have been so badly damaged.",
-    "options": ["had controlled", "controlled", "would control", "has controlled"],
-    "answer": 0,
+    "options": [
+      "would control",
+      "controlled",
+      "has controlled",
+      "had controlled"
+    ],
+    "answer": 3,
     "optionNotes": {
+      "0": "Không dùng _would_ trong mệnh đề if.",
       "1": "Quá khứ đơn là loại 2 (hiện tại); vế chính _would not have been_ là loại 3.",
-      "2": "Không dùng _would_ trong mệnh đề if.",
-      "3": "Hiện tại hoàn thành không dùng trong câu điều kiện loại 3."
+      "2": "Hiện tại hoàn thành không dùng trong câu điều kiện loại 3."
     },
     "explanation": "Vế chính _would not have been damaged_ là loại 3 → mệnh đề if: **had + V3** (_had controlled_).",
-    "theoryTags": ["EN-GR-COND-2-3"]
+    "theoryTags": [
+      "EN-GR-COND-2-3"
+    ]
   },
   {
     "id": "u05-q12",
@@ -153,9 +223,14 @@
     "skill": "grammar",
     "difficulty": 3,
     "prompt": "If farmers ___ (not / cut) down so many trees, the flood would not have been so severe.",
-    "accepted": ["had not cut", "hadn't cut"],
+    "accepted": [
+      "had not cut",
+      "hadn't cut"
+    ],
     "explanation": "Vế chính _would not have been_ là loại 3 → mệnh đề if: **had not + V3**. Động từ _cut_ có quá khứ phân từ là _cut_ → _had not cut_.",
-    "theoryTags": ["EN-GR-COND-2-3"]
+    "theoryTags": [
+      "EN-GR-COND-2-3"
+    ]
   },
   {
     "id": "u05-q13",
@@ -163,15 +238,22 @@
     "skill": "grammar",
     "difficulty": 4,
     "prompt": "If we had invested in public transport twenty years ago, traffic in the city ___ so bad today.",
-    "options": ["would not be", "would not have been", "will not be", "had not been"],
-    "answer": 0,
+    "options": [
+      "will not be",
+      "had not been",
+      "would not have been",
+      "would not be"
+    ],
+    "answer": 3,
     "optionNotes": {
-      "1": "_would not have been_ chỉ quá khứ, nhưng có _today_ → hiện tại.",
-      "2": "_will_ không dùng với mệnh đề if quá khứ hoàn thành.",
-      "3": "_had not been_ là dạng của mệnh đề if, không phải vế chính."
+      "0": "_will_ không dùng với mệnh đề if quá khứ hoàn thành.",
+      "1": "_had not been_ là dạng của mệnh đề if, không phải vế chính.",
+      "2": "_would not have been_ chỉ quá khứ, nhưng có _today_ → hiện tại."
     },
     "explanation": "Hỗn hợp: vế if ở quá khứ (_had invested … twenty years ago_) + vế chính ở hiện tại (_today_) → **would not be**.",
-    "theoryTags": ["EN-GR-COND-MIXED"]
+    "theoryTags": [
+      "EN-GR-COND-MIXED"
+    ]
   },
   {
     "id": "u05-q14",
@@ -179,15 +261,22 @@
     "skill": "grammar",
     "difficulty": 4,
     "prompt": "If he ___ more about wildlife, he would have joined the conservation trip last weekend.",
-    "options": ["cared", "had cared", "would care", "cares"],
+    "options": [
+      "cared",
+      "cares",
+      "has cared",
+      "would care"
+    ],
     "answer": 0,
     "optionNotes": {
-      "1": "_had cared_ nói về quá khứ, nhưng ý ở đây là tính cách hiện tại của anh ấy (_he does not care much_).",
-      "2": "Không dùng _would_ trong mệnh đề if.",
-      "3": "_cares_ dùng cho loại 1, không hợp với vế chính _would have joined_."
+      "1": "_cares_ dùng cho loại 1, không hợp với vế chính _would have joined_.",
+      "2": "_has cared_ (hiện tại hoàn thành) không dùng trong mệnh đề if giả định; ở đây cần quá khứ đơn để nói về đặc điểm hiện tại trái thực tế.",
+      "3": "Không dùng _would_ trong mệnh đề if."
     },
     "explanation": "Hỗn hợp: đặc điểm ở **hiện tại** (anh ấy không quan tâm) → kết quả ở **quá khứ** (đã không đi): **If + quá khứ đơn, would have + V3**.",
-    "theoryTags": ["EN-GR-COND-MIXED"]
+    "theoryTags": [
+      "EN-GR-COND-MIXED"
+    ]
   },
   {
     "id": "u05-q15",
@@ -195,15 +284,22 @@
     "skill": "grammar",
     "difficulty": 3,
     "prompt": "You will not be allowed into the national park ___ you buy a ticket.",
-    "options": ["unless", "if", "as long as", "in case"],
-    "answer": 0,
+    "options": [
+      "in case",
+      "if",
+      "unless",
+      "as long as"
+    ],
+    "answer": 2,
     "optionNotes": {
+      "0": "_in case_ = phòng khi — không hợp nghĩa.",
       "1": "_if you buy a ticket_ đảo ngược nghĩa (mua vé thì không được vào).",
-      "2": "_as long as_ cũng đảo ngược nghĩa.",
-      "3": "_in case_ = phòng khi — không hợp nghĩa."
+      "3": "_as long as_ cũng đảo ngược nghĩa."
     },
     "explanation": "Chỉ vào được khi có vé = “không được vào **trừ khi** mua vé” → **unless** (= if you do not buy a ticket).",
-    "theoryTags": ["EN-GR-COND-UNLESS"]
+    "theoryTags": [
+      "EN-GR-COND-UNLESS"
+    ]
   },
   {
     "id": "u05-q16",
@@ -211,15 +307,22 @@
     "skill": "grammar",
     "difficulty": 3,
     "prompt": "The factory may stay open ___ it reduces its emissions by 20 per cent.",
-    "options": ["provided that", "unless", "in case", "otherwise"],
+    "options": [
+      "provided that",
+      "unless",
+      "otherwise",
+      "in case"
+    ],
     "answer": 0,
     "optionNotes": {
       "1": "_unless it reduces_ nghĩa là “trừ khi nó giảm khí thải” → ngược với ý câu.",
-      "2": "_in case_ = phòng khi, không phải điều kiện.",
-      "3": "_otherwise_ không dùng như từ nối mệnh đề điều kiện."
+      "2": "_otherwise_ không dùng như từ nối mệnh đề điều kiện.",
+      "3": "_in case_ = phòng khi, không phải điều kiện."
     },
     "explanation": "Điều kiện bắt buộc để nhà máy tiếp tục hoạt động = **provided that** (với điều kiện là).",
-    "theoryTags": ["EN-GR-COND-UNLESS"]
+    "theoryTags": [
+      "EN-GR-COND-UNLESS"
+    ]
   },
   {
     "id": "u05-q17",
@@ -228,61 +331,135 @@
     "difficulty": 3,
     "prompt": "Which sentence is correct?",
     "options": [
-      "Unless you don't reduce waste, the landfill will be full.",
-      "Unless we reduce waste, the landfill will be full.",
       "Unless we had reduced waste, the landfill would be full.",
-      "If we won't reduce waste, the landfill will be full."
+      "If we won't reduce waste, the landfill will be full.",
+      "Unless you don't reduce waste, the landfill will be full.",
+      "Unless we reduce waste, the landfill will be full."
     ],
-    "answer": 1,
+    "answer": 3,
     "optionNotes": {
-      "0": "Hai phủ định: _unless_ đã mang nghĩa “if … not”.",
-      "2": "_unless_ không dùng cho loại 3 / giả định quá khứ.",
-      "3": "Không dùng _won't_ sau if để chỉ tương lai (dùng _don't_)."
+      "0": "_unless_ không dùng cho loại 3 / giả định quá khứ.",
+      "1": "Không dùng _won't_ sau if để chỉ tương lai (dùng _don't_).",
+      "2": "Hai phủ định: _unless_ đã mang nghĩa “if … not”."
     },
     "explanation": "**Unless + mệnh đề khẳng định + will** → câu loại 1 đúng: _Unless we reduce waste, the landfill will be full._",
-    "theoryTags": ["EN-GR-COND-UNLESS"]
+    "theoryTags": [
+      "EN-GR-COND-UNLESS"
+    ]
   },
   {
     "id": "u05-q18",
     "type": "word_bank_fill",
     "skill": "grammar",
     "difficulty": 3,
-    "bank": ["unless", "as long as", "in case", "otherwise", "provided that"],
+    "bank": [
+      "as long as",
+      "in case",
+      "otherwise",
+      "provided that",
+      "unless"
+    ],
     "prompt": "Take a reusable bag ___ the shop doesn't have any paper ones.",
-    "answer": 2,
+    "answer": 1,
     "explanation": "Mang túi từ trước để **phòng khi** cửa hàng không có → **in case**. _unless_ và _provided that_ (chỉ điều kiện) hay _as long as_ đều không đúng nghĩa; _otherwise_ không dùng làm từ nối mệnh đề trong vị trí này.",
-    "theoryTags": ["EN-GR-COND-UNLESS"]
+    "theoryTags": [
+      "EN-GR-COND-UNLESS"
+    ]
   },
   {
     "id": "u05-q19",
     "type": "word_bank_fill",
     "skill": "grammar",
     "difficulty": 3,
-    "bank": ["unless", "as long as", "in case", "otherwise", "provided that"],
+    "bank": [
+      "otherwise",
+      "unless",
+      "in case",
+      "as long as",
+      "provided that"
+    ],
     "prompt": "You should recycle your old batteries; ___, they could pollute the soil.",
-    "answer": 3,
+    "answer": 0,
     "explanation": "Sau dấu chấm phẩy cần từ nối nghĩa “nếu không thì” → **otherwise**. Các từ còn lại (_unless, as long as, in case, provided that_) là liên từ mở đầu mệnh đề phụ, không đi sau dấu chấm phẩy theo cấu trúc này.",
-    "theoryTags": ["EN-GR-COND-UNLESS"]
+    "theoryTags": [
+      "EN-GR-COND-UNLESS"
+    ]
   },
   {
     "id": "u05-q20",
     "type": "reorder",
     "skill": "grammar",
     "difficulty": 2,
-    "tokens": ["If", "the", "ice", "caps", "melt,", "sea", "levels", "will", "rise", "dramatically."],
-    "accepted": [["If", "the", "ice", "caps", "melt,", "sea", "levels", "will", "rise", "dramatically."]],
+    "tokens": [
+      "caps",
+      "ice",
+      "levels",
+      "melt,",
+      "If",
+      "will",
+      "sea",
+      "dramatically.",
+      "rise",
+      "the"
+    ],
+    "accepted": [
+      [
+        "If",
+        "the",
+        "ice",
+        "caps",
+        "melt,",
+        "sea",
+        "levels",
+        "will",
+        "rise",
+        "dramatically."
+      ]
+    ],
     "explanation": "Câu loại 1: **If + hiện tại đơn (melt), S + will + V (rise)**. Mệnh đề if đứng đầu câu nên có dấu phẩy.",
-    "theoryTags": ["EN-GR-COND-0-1"]
+    "theoryTags": [
+      "EN-GR-COND-0-1"
+    ]
   },
   {
     "id": "u05-q21",
     "type": "reorder",
     "skill": "grammar",
     "difficulty": 4,
-    "tokens": ["Had", "we", "planted", "more", "trees,", "the", "flooding", "would", "have", "been", "less", "serious."],
-    "accepted": [["Had", "we", "planted", "more", "trees,", "the", "flooding", "would", "have", "been", "less", "serious."]],
+    "tokens": [
+      "planted",
+      "have",
+      "trees,",
+      "flooding",
+      "we",
+      "the",
+      "less",
+      "serious.",
+      "more",
+      "would",
+      "been",
+      "Had"
+    ],
+    "accepted": [
+      [
+        "Had",
+        "we",
+        "planted",
+        "more",
+        "trees,",
+        "the",
+        "flooding",
+        "would",
+        "have",
+        "been",
+        "less",
+        "serious."
+      ]
+    ],
     "explanation": "Đảo ngữ loại 3: **Had + S + V3, S + would have + V3** (= _If we had planted more trees, …_).",
-    "theoryTags": ["EN-GR-COND-MIXED"]
+    "theoryTags": [
+      "EN-GR-COND-MIXED"
+    ]
   },
   {
     "id": "u05-q22",
@@ -292,59 +469,89 @@
     "prompt": "Which sentences are grammatically correct? Choose ALL correct answers.",
     "options": [
       "If I had more time, I would volunteer for the clean-up campaign.",
-      "If it will rain, the event will be cancelled.",
-      "Unless the air quality improves, more people will fall ill.",
+      "As long as everyone cooperates, the project will succeed.",
       "If we had known about the risks, we would stop the project earlier.",
-      "As long as everyone cooperates, the project will succeed."
+      "If it will rain, the event will be cancelled.",
+      "Unless the air quality improves, more people will fall ill."
     ],
-    "answers": [0, 2, 4],
-    "explanation": "Đúng: (1) loại 2 chuẩn; (3) _unless_ + khẳng định + will; (5) _as long as_ + hiện tại đơn. Sai: (2) dùng _will_ trong mệnh đề if; (4) mệnh đề if loại 3 (_had known_) phải đi với _would have stopped_, không phải _would stop … earlier_.",
-    "theoryTags": ["EN-GR-COND-0-1", "EN-GR-COND-2-3", "EN-GR-COND-UNLESS"]
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "Đúng: (A) loại 2 chuẩn; (E) _unless_ + khẳng định + will; (B) _as long as_ + hiện tại đơn. Sai: (D) dùng _will_ trong mệnh đề if; (C) mệnh đề if loại 3 (_had known_) phải đi với _would have stopped_, không phải _would stop … earlier_.",
+    "theoryTags": [
+      "EN-GR-COND-0-1",
+      "EN-GR-COND-2-3",
+      "EN-GR-COND-UNLESS"
+    ]
   },
   {
     "id": "u05-q23",
     "type": "passage_sentence_fill",
     "skill": "writing",
     "difficulty": 4,
-    "examPart": "vstep.writing.T2",
+    "examPart": "vstep.writing.W2",
     "passage": "One major cause of air pollution in big cities is the growing number of private vehicles. [1] more people switch to public transport, congestion and pollution will only get worse. [2] the government built more metro lines, many commuters would leave their cars at home. [3] it is not enough to improve transport alone: factories must also be controlled; [4] pollution will simply move from the roads to the industrial zones.",
-    "options": ["Unless", "If", "However,", "otherwise,", "Therefore,", "In case", "Although", "Even if"],
-    "answers": [0, 1, 2, 3],
+    "options": [
+      "otherwise,",
+      "If",
+      "Unless",
+      "Even if",
+      "In case",
+      "However,",
+      "Therefore,",
+      "Although"
+    ],
+    "answers": [
+      2,
+      1,
+      5,
+      0
+    ],
     "explanation": "[1] _Unless_ + khẳng định, vế chính phủ định ý (_will only get worse_) = “nếu người dân không chuyển sang giao thông công cộng thì…”. [2] _If_ + quá khứ đơn (_built_) + _would leave_ → loại 2. [3] _However,_ nối ý đối lập với câu trước (chỉ cải thiện giao thông là chưa đủ). [4] _otherwise,_ = nếu không thì, đứng sau dấu chấm phẩy. _Therefore_ sai logic (không phải kết quả), _in case_ sai nghĩa.",
-    "theoryTags": ["EN-WR-T2-CAUSE-SOLUTION", "EN-GR-COND-UNLESS", "EN-GR-COND-2-3"]
+    "theoryTags": [
+      "EN-WR-T2-CAUSE-SOLUTION",
+      "EN-GR-COND-UNLESS",
+      "EN-GR-COND-2-3"
+    ]
   },
   {
     "id": "u05-q24",
     "type": "single_choice",
     "skill": "writing",
     "difficulty": 3,
-    "examPart": "vstep.writing.T2",
+    "examPart": "vstep.writing.W2",
     "prompt": "Which sentence is the best thesis statement for an essay on “What are the causes of plastic pollution, and what can be done about it?”",
     "options": [
-      "This essay will discuss the main causes of plastic pollution and suggest some effective solutions.",
       "Plastic is bad and everyone should stop using it.",
-      "I will write about my personal experience with plastic bags.",
-      "Many people use plastic, and I'm going to tell you why it's a problem."
+      "This essay will discuss the main causes of plastic pollution and suggest some effective solutions.",
+      "Many people use plastic, and I'm going to tell you why it's a problem.",
+      "I will write about my personal experience with plastic bags."
     ],
-    "answer": 0,
+    "answer": 1,
     "optionNotes": {
-      "1": "Quá đơn giản, mang tính cảm xúc, không nêu rõ sẽ bàn về nguyên nhân và giải pháp.",
-      "2": "Không trả lời đúng yêu cầu của đề (nguyên nhân và giải pháp).",
-      "3": "Dùng viết tắt (I'm) và giọng điệu không học thuật; chưa nêu rõ cấu trúc bài."
+      "0": "Quá đơn giản, mang tính cảm xúc, không nêu rõ sẽ bàn về nguyên nhân và giải pháp.",
+      "2": "Dùng viết tắt (I'm) và giọng điệu không học thuật; chưa nêu rõ cấu trúc bài.",
+      "3": "Không trả lời đúng yêu cầu của đề (nguyên nhân và giải pháp)."
     },
     "explanation": "Luận đề tốt nêu rõ **hai phần** của đề (causes + solutions) bằng văn phong trang trọng, đúng như đề yêu cầu.",
-    "theoryTags": ["EN-WR-T2-CAUSE-SOLUTION"]
+    "theoryTags": [
+      "EN-WR-T2-CAUSE-SOLUTION"
+    ]
   },
   {
     "id": "u05-q25",
     "type": "true_false",
     "skill": "writing",
     "difficulty": 2,
-    "examPart": "vstep.writing.T2",
+    "examPart": "vstep.writing.W2",
     "statement": "Trong bài luận nguyên nhân – giải pháp, mỗi giải pháp nên đối ứng với một nguyên nhân đã nêu ở đoạn trước để bài mạch lạc.",
     "answer": true,
     "explanation": "Đúng: việc ghép giải pháp với nguyên nhân (ví dụ xe cá nhân → giao thông công cộng) giúp lập luận chặt chẽ, giám khảo dễ thấy bạn trả lời đủ cả hai phần của đề.",
-    "theoryTags": ["EN-WR-T2-CAUSE-SOLUTION"]
+    "theoryTags": [
+      "EN-WR-T2-CAUSE-SOLUTION"
+    ]
   },
   {
     "id": "u05-q26",
@@ -353,79 +560,87 @@
     "difficulty": 4,
     "examPart": "vstep.reading",
     "title": "A city without plastic bags",
-    "passage": "Three years ago, the coastal city of Marlow was struggling with a familiar problem. Every week, thousands of plastic bags blocked its drains, and after heavy rain the streets flooded. Fishermen also complained that their nets came up full of plastic rather than fish.\n\nThe council's response was simple but bold. It banned free plastic bags in all shops and charged customers a small fee for paper ones, with the money going to beach clean-ups. At first, many shop owners were angry. They feared that customers would go elsewhere unless bags stayed free.\n\nTheir fears proved unfounded. Within a year, plastic bag use fell by 85 per cent, and volunteers reported far less litter on the beaches. Local schools helped by teaching children to bring reusable bags, and the children soon reminded their parents at the supermarket checkout.\n\nNot everything went smoothly, however. Some shops simply switched to thicker “reusable” plastic bags that were used only once, which created even more waste. The council had to close this loophole by setting a minimum number of times a bag must be reusable. Officials now say that a ban works only as long as the rules are clear and strictly enforced.",
+    "passage": "Three years ago, the coastal city of Port Averly was struggling with a familiar problem. Every week, thousands of plastic bags blocked its drains, and after heavy rain the streets flooded. Fishermen also complained that their nets came up full of plastic rather than fish.\n\nThe council's response was simple but bold. It banned free plastic bags in all shops and charged customers a small fee for paper ones, with the money going to beach clean-ups. At first, many shop owners were angry. They feared that customers would go elsewhere unless bags stayed free.\n\nTheir fears proved unfounded. Within a year, plastic bag use fell by 85 per cent, and volunteers reported far less litter on the beaches. Local schools helped by teaching children to bring reusable bags, and the children soon reminded their parents at the supermarket checkout.\n\nNot everything went smoothly, however. Some shops simply switched to thicker “reusable” plastic bags that were used only once, which created even more waste. The council had to close this loophole by setting a minimum number of times a bag must be reusable. Officials now say that a ban works only as long as the rules are clear and strictly enforced.",
     "questions": [
       {
         "id": "u05-q26-1",
         "prompt": "What is the main idea of the passage?",
         "options": [
           "A ban on free plastic bags greatly reduced waste in one city, although it needed some adjustments.",
+          "Children are the best teachers of environmental habits.",
           "Plastic bags are the only cause of flooding in coastal cities.",
-          "Shop owners should decide whether customers pay for bags.",
-          "Children are the best teachers of environmental habits."
+          "Shop owners should decide whether customers pay for bags."
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "Bài chỉ nói túi nhựa làm tắc cống ở Marlow, không nói chúng là nguyên nhân duy nhất ở mọi nơi.",
-          "2": "Bài không bàn về việc chủ cửa hàng có nên được quyết định hay không.",
-          "3": "Chi tiết ở đoạn 3, không bao quát cả bài."
+          "1": "Chi tiết ở đoạn 3, không bao quát cả bài.",
+          "2": "Bài chỉ nói túi nhựa làm tắc cống ở Port Averly, không nói chúng là nguyên nhân duy nhất ở mọi nơi.",
+          "3": "Bài không bàn về việc chủ cửa hàng có nên được quyết định hay không."
         },
-        "explanation": "Bài kể về chính sách cấm túi nhựa miễn phí: ban đầu bị phản đối, sau đó giảm 85% lượng túi, nhưng phải chỉnh sửa vì một kẽ hở → phương án 0 bao quát cả bài.",
-        "theoryTags": ["EN-SK-READ-INFER-U05"]
+        "explanation": "Bài kể về chính sách cấm túi nhựa miễn phí: ban đầu bị phản đối, sau đó giảm 85% lượng túi, nhưng phải chỉnh sửa vì một kẽ hở → phương án A bao quát cả bài.",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U05"
+        ]
       },
       {
         "id": "u05-q26-2",
         "prompt": "According to paragraph 2, what happens to the money from the paper bag fee?",
         "options": [
-          "It pays for beach clean-ups.",
-          "It is given to shop owners.",
+          "It compensates the fishermen.",
           "It buys reusable bags for schools.",
-          "It compensates the fishermen."
+          "It is given to shop owners.",
+          "It pays for beach clean-ups."
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "Bài không nói tiền được đưa cho chủ cửa hàng — họ còn lo mất khách.",
-          "2": "Bài chỉ nói trường học dạy trẻ mang túi dùng lại, không nhắc tới mua túi.",
-          "3": "Ngư dân chỉ được nhắc ở đoạn 1 vì phàn nàn lưới đầy nhựa."
+          "0": "Ngư dân chỉ được nhắc ở đoạn 1 vì phàn nàn lưới đầy nhựa.",
+          "1": "Bài chỉ nói trường học dạy trẻ mang túi dùng lại, không nhắc tới mua túi.",
+          "2": "Bài không nói tiền được đưa cho chủ cửa hàng — họ còn lo mất khách."
         },
         "explanation": "Bài viết: _with the money going to beach clean-ups_ → **It pays for beach clean-ups**.",
-        "theoryTags": ["EN-SK-READ-INFER-U05"]
+        "theoryTags": [
+          "EN-SK-READ-INFER-U05"
+        ]
       },
       {
         "id": "u05-q26-3",
         "prompt": "The phrase “this loophole” in paragraph 4 refers to",
         "options": [
+          "the ban on free plastic bags",
           "shops selling thicker plastic bags that were used only once",
           "the fee charged for paper bags",
-          "the ban on free plastic bags",
           "the fishermen's complaints"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Phí túi giấy là một phần của chính sách, không phải kẽ hở.",
-          "2": "Lệnh cấm là chính sách; kẽ hở là cách lách luật.",
+          "0": "Lệnh cấm là chính sách; kẽ hở là cách lách luật.",
+          "2": "Phí túi giấy là một phần của chính sách, không phải kẽ hở.",
           "3": "Lời phàn nàn của ngư dân ở đoạn 1, không liên quan tới “loophole”."
         },
         "explanation": "Câu ngay trước: _Some shops simply switched to thicker “reusable” plastic bags that were used only once_ → _this loophole_ = việc các cửa hàng lách luật bằng túi nhựa dày dùng một lần.",
-        "theoryTags": ["EN-SK-READ-INFER-U05"]
+        "theoryTags": [
+          "EN-SK-READ-INFER-U05"
+        ]
       },
       {
         "id": "u05-q26-4",
         "prompt": "Which statement would the writer most likely agree with?",
         "options": [
-          "A new environmental rule may need to be adjusted after it has been introduced.",
-          "Environmental rules should never be changed once they are made.",
           "Reusable plastic bags are always better than paper bags.",
-          "Fees are unnecessary if children are well educated."
+          "A new environmental rule may need to be adjusted after it has been introduced.",
+          "Fees are unnecessary if children are well educated.",
+          "Environmental rules should never be changed once they are made."
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Từ _never_ quá tuyệt đối và trái với việc hội đồng đã phải chỉnh sửa quy định.",
-          "2": "Bài cho thấy túi “reusable” dày dùng một lần còn gây thêm rác; không có ý _always better_.",
-          "3": "Bài không khẳng định phí là không cần thiết; giáo dục chỉ là một yếu tố hỗ trợ."
+          "0": "Bài cho thấy túi “reusable” dày dùng một lần còn gây thêm rác; không có ý _always better_.",
+          "2": "Bài không khẳng định phí là không cần thiết; giáo dục chỉ là một yếu tố hỗ trợ.",
+          "3": "Từ _never_ quá tuyệt đối và trái với việc hội đồng đã phải chỉnh sửa quy định."
         },
         "explanation": "Suy luận từ đoạn 4: hội đồng phải **đóng kẽ hở** bằng cách đặt thêm quy định → quy định mới có thể cần điều chỉnh. Các phương án khác dùng từ quá tuyệt đối hoặc không có căn cứ trong bài.",
-        "theoryTags": ["EN-SK-READ-INFER-U05"]
+        "theoryTags": [
+          "EN-SK-READ-INFER-U05"
+        ]
       }
     ]
   }

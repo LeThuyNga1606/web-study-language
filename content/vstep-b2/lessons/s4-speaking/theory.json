@@ -6,8 +6,8 @@
     "group": "Chiến thuật Nói",
     "title": "Cấu trúc câu trả lời cho từng Part (S1, S2, S3)",
     "anchor": "cau-truc-tung-part",
-    "summary": "**S1**: trả lời thẳng + lý do + ví dụ, 3–4 câu/câu hỏi. **S2**: chọn 1 phương án, 2 lý do, loại 2 phương án còn lại, kết luận. **S3**: mở bài, 3 ý theo sơ đồ + ý riêng, kết luận, rồi trả lời câu hỏi mở rộng.",
-    "source": "Tiêu chí chấm Nói VSTEP và định dạng 3 phần của đề",
+    "summary": "S1: trả lời thẳng + lý do + ví dụ, 3–4 câu/câu hỏi. S2: chọn 1 phương án, 2 lý do, loại 2 phương án còn lại, kết luận, rồi trả lời câu hỏi phản biện. S3: mở bài, 3 ý theo sơ đồ + ý riêng, kết luận, rồi trả lời câu hỏi mở rộng.",
+    "source": "Định dạng 3 phần của đề Nói VSTEP; mẹo, khung ý và mốc thời gian chi tiết là gợi ý luyện tập",
     "intro": "Ba phần của bài Nói VSTEP có ba “bộ khung” khác nhau. Biết trước khung giúp bạn không phải nghĩ cách tổ chức khi đang nói, chỉ cần dồn trí tuệ vào **nội dung** và **ngôn ngữ**. Mỗi phần chấm một nhiệm vụ khác nhau: S1 chấm khả năng giao tiếp tự nhiên, S2 chấm khả năng **chọn và bảo vệ** lựa chọn, S3 chấm khả năng **phát triển ý** có hệ thống.",
     "forms": [
       {
@@ -16,19 +16,19 @@
       },
       {
         "label": "Part 2 (S2)",
-        "pattern": "Nhắc tình huống + nêu lựa chọn → lý do 1 → lý do 2 → vì sao không chọn phương án B → vì sao không chọn phương án C → kết luận"
+        "pattern": "Nhắc tình huống + nêu lựa chọn → lý do 1 → lý do 2 → vì sao không chọn phương án B → vì sao không chọn phương án C → kết luận → trả lời câu hỏi phản biện của giám khảo"
       },
       {
         "label": "Part 3 (S3)",
-        "pattern": "Mở bài (chủ đề + quan điểm) → ý 1 → ý 2 → ý 3 (theo sơ đồ) → ý riêng của bạn → kết luận → trả lời câu hỏi mở rộng (20–30 giây/câu)"
+        "pattern": "Mở bài (chủ đề + quan điểm) → ý 1 → ý 2 → ý 3 (theo sơ đồ) → ý riêng của bạn → kết luận → trả lời câu hỏi mở rộng (gợi ý 20–30 giây/câu)"
       }
     ],
     "usage": [
       "**S1** không có thời gian chuẩn bị: nói ngay, không nhắc lại nguyên câu hỏi, không trả lời cụt một câu.",
-      "**S2** bắt buộc **chọn đúng một** phương án trong ba và so sánh với hai phương án còn lại; nói “cái nào cũng tốt” mà không chọn là mất điểm nhiệm vụ.",
+      "**S2** bắt buộc **chọn đúng một** phương án trong ba và so sánh với hai phương án còn lại; nói “cái nào cũng tốt” mà không chọn là mất điểm nhiệm vụ. Sau bài nói, giám khảo có thể hỏi phản biện (ví dụ vì sao không chọn phương án kia), hãy sẵn sàng bảo vệ lựa chọn.",
       "**S3** dùng các ý trong sơ đồ gợi ý nhưng phải có **ít nhất một ý riêng** (kinh nghiệm cá nhân, ví dụ ở Việt Nam); đừng chỉ đọc lại các gợi ý.",
-      "Câu hỏi mở rộng của S3 trả lời bằng khung nhỏ: quan điểm → lý do → ví dụ, mỗi câu 20–30 giây.",
-      "Các mốc thời gian dùng trong ứng dụng: S1 khoảng 3 phút cho 2 chủ đề; S2 và S3 có 1 phút chuẩn bị (xem điểm “Quản lý thời gian chuẩn bị”)."
+      "Câu hỏi mở rộng của S3 trả lời bằng khung nhỏ: quan điểm → lý do → ví dụ, mỗi câu khoảng 20–30 giây (gợi ý).",
+      "Thời lượng cả bài Nói khoảng 12 phút: S1 khoảng 3 phút (3–6 câu hỏi về 2 chủ đề); S2 khoảng 4 phút, trong đó 1 phút chuẩn bị; S3 khoảng 5 phút. Việc chuẩn bị cho S3 xem điểm “Quản lý thời gian chuẩn bị”."
     ],
     "examples": [
       {
@@ -94,16 +94,16 @@
         "difficulty": 1,
         "prompt": "Ở Part 2, khi đề cho ba phương án, cách làm đúng là:",
         "options": [
-          "Nói về cả ba phương án rồi nói cái nào cũng tốt",
-          "Chọn một phương án, giải thích bằng lý do, rồi nói vì sao không chọn hai phương án còn lại",
+          "Hỏi giám khảo nên chọn phương án nào",
           "Chỉ nói về phương án mà bạn thích, không nhắc đến hai phương án kia",
-          "Hỏi giám khảo nên chọn phương án nào"
+          "Chọn một phương án, giải thích bằng lý do, rồi nói vì sao không chọn hai phương án còn lại",
+          "Nói về cả ba phương án rồi nói cái nào cũng tốt"
         ],
-        "answer": 1,
+        "answer": 2,
         "optionNotes": {
-          "0": "Không chọn được thì mất điểm nhiệm vụ.",
-          "2": "Thiếu so sánh với hai phương án còn lại.",
-          "3": "Giám khảo không đưa ra ý kiến thay bạn."
+          "0": "Giám khảo không đưa ra ý kiến thay bạn.",
+          "1": "Thiếu so sánh với hai phương án còn lại.",
+          "3": "Không chọn được thì mất điểm nhiệm vụ."
         },
         "explanation": "S2 chấm khả năng **chọn và bảo vệ** lựa chọn: phải chọn một phương án và so sánh với hai phương án còn lại.",
         "theoryTags": [
@@ -117,15 +117,15 @@
         "difficulty": 2,
         "prompt": "Một câu trả lời Part 1 mạnh nên có gì?",
         "options": [
+          "Trả lời thẳng, thêm lý do, rồi ví dụ cá nhân",
           "Chỉ một câu trả lời đúng ngữ pháp",
           "Một đoạn văn học thuộc lòng dài hai phút",
-          "Trả lời thẳng, thêm lý do, rồi ví dụ cá nhân",
           "Lặp lại nguyên câu hỏi hai lần"
         ],
-        "answer": 2,
+        "answer": 0,
         "optionNotes": {
-          "0": "Quá ngắn, bị giới hạn điểm task và fluency.",
-          "1": "Học thuộc làm giọng đều và lệch câu hỏi.",
+          "1": "Quá ngắn, bị giới hạn điểm task và fluency.",
+          "2": "Học thuộc làm giọng đều và lệch câu hỏi.",
           "3": "Lặp lại câu hỏi là câu thừa."
         },
         "explanation": "Công thức S1: **trả lời thẳng → lý do → ví dụ**, khoảng 3–4 câu trong 20–30 giây.",
@@ -142,9 +142,9 @@
     "group": "Chiến thuật Nói",
     "title": "Công thức mở – ý – ví dụ – kết (PEEL / ARE)",
     "anchor": "cong-thuc-peel",
-    "summary": "Mỗi ý nên đi theo **P**oint (nêu ý) → **E**xplain (giải thích) → **E**xample (ví dụ) → **L**ink (nối lại câu hỏi); bản rút gọn **ARE**: Answer → Reason → Example.",
-    "source": "Tiêu chí chấm Nói VSTEP và định dạng 3 phần của đề",
-    "intro": "Nhiều thí sinh nêu ý rất nhanh rồi hết chuyện để nói. Công thức PEEL giúp mỗi ý “đầy đặn” trong 30–40 giây: bạn không chỉ nói _what_ mà còn nói _why_ và _for example_. Bản ngắn **ARE** dùng cho S1; bản đủ **PEEL** dùng cho từng ý lớn trong S2, S3. Công thức là khung ý, **không phải đoạn thuộc lòng**.",
+    "summary": "Mỗi ý nên đi theo Point (nêu ý) → Explain (giải thích) → Example (ví dụ) → Link (nối lại câu hỏi); bản rút gọn ARE: Answer → Reason → Example.",
+    "source": "Định dạng 3 phần của đề Nói VSTEP; mẹo, khung ý và mốc thời gian chi tiết là gợi ý luyện tập",
+    "intro": "Nhiều thí sinh nêu ý rất nhanh rồi hết chuyện để nói. Công thức PEEL giúp mỗi ý “đầy đặn” trong 30–40 giây: bạn không chỉ nói _what_ mà còn nói _why_ và _for example_. Bản ngắn **ARE** dùng cho S1; bản đủ **PEEL** dùng cho từng ý lớn trong S2, S3. Công thức là khung ý, **không phải đoạn thuộc lòng**. Lưu ý: PEEL có nhiều biến thể (nhiều tài liệu ghi _Point – Evidence – Explain – Link_); bài này dùng thứ tự Explain rồi Example.",
     "forms": [
       {
         "label": "PEEL",
@@ -219,16 +219,16 @@
         "type": "single_choice",
         "skill": "speaking",
         "difficulty": 1,
-        "prompt": "Trong công thức PEEL, chữ E thứ hai là gì?",
+        "prompt": "Trong công thức PEEL theo thứ tự dùng ở bài này, chữ E thứ hai là gì?",
         "options": [
-          "Explain",
           "Example",
+          "Explain",
           "Emphasis",
           "Ending"
         ],
-        "answer": 1,
+        "answer": 0,
         "optionNotes": {
-          "0": "Explain là chữ E thứ nhất.",
+          "1": "Explain là chữ E thứ nhất.",
           "2": "Không có thành phần Emphasis trong PEEL.",
           "3": "Không có thành phần Ending; chữ cuối là Link."
         },
@@ -244,16 +244,16 @@
         "difficulty": 2,
         "prompt": "Câu nào là ví dụ cụ thể, ghi điểm tốt hơn?",
         "options": [
+          "For example, everything is possible.",
           "For example, many people do this.",
-          "For example, last winter my aunt in Hue started jogging and her doctor said her health improved.",
           "For example, it is a good example.",
-          "For example, everything is possible."
+          "For example, last winter my aunt in Hue started jogging and her doctor said her health improved."
         ],
-        "answer": 1,
+        "answer": 3,
         "optionNotes": {
-          "0": "Chung chung, không có chi tiết.",
-          "2": "Lặp từ, không thêm thông tin.",
-          "3": "Mơ hồ, không liên quan chặt chẽ."
+          "0": "Mơ hồ, không liên quan chặt chẽ.",
+          "1": "Chung chung, không có chi tiết.",
+          "2": "Lặp từ, không thêm thông tin."
         },
         "explanation": "Ví dụ cụ thể có người, nơi, thời gian và chi tiết, nên thuyết phục và cho bạn nhiều ngôn ngữ để nói.",
         "theoryTags": [
@@ -269,8 +269,8 @@
     "group": "Chiến thuật Nói",
     "title": "Kéo dài câu trả lời và dùng câu đệm đúng cách",
     "anchor": "keo-dai-cau-dem",
-    "summary": "Khi bí ý: câu giờ bằng **câu đệm tiếng Anh** (_Well, …_, _Let me think…_), rồi dùng các “bộ mở rộng” _Why? For example? What about the opposite?_. Không dùng _ừm, à_ tiếng Việt và không lạm dụng _um, uh_.",
-    "source": "Tiêu chí chấm Nói VSTEP và định dạng 3 phần của đề",
+    "summary": "Khi bí ý: câu giờ bằng câu đệm tiếng Anh (Well, …, Let me think…), rồi dùng các “bộ mở rộng” Why? For example? What about the opposite?. Không dùng ừm, à tiếng Việt và không lạm dụng um, uh.",
+    "source": "Định dạng 3 phần của đề Nói VSTEP; mẹo, khung ý và mốc thời gian chi tiết là gợi ý luyện tập",
     "intro": "Im lặng lâu hoặc nói _um… um…_ liên tục làm điểm **fluency** giảm mạnh. Người bản ngữ cũng dùng từ đệm, nhưng là cụm có nghĩa (_Well, …_, _Actually, …_) và dùng **ít**. Mục tiêu: có 1–2 giây suy nghĩ mà người nghe vẫn thấy bạn nói tự nhiên.",
     "forms": [
       {
@@ -347,7 +347,7 @@
         "explain": "Luôn tiếp tục bằng ý khác thay vì từ bỏ."
       }
     ],
-    "examTip": "Luyện sẵn 4 câu đệm (_Well, …_, _Let me think…_, _To be honest, …_, _That's an interesting question._) cho tới khi nói ra tự động. Tiêu chí **fluency** ghi nhận sự trôi chảy, ít ngắt quãng dài và việc tự sửa lỗi; lặp từ đệm quá dày vẫn bị xem là ngập ngừng.",
+    "examTip": "Luyện sẵn 4 câu đệm (_Well, …_, _Let me think…_, _To be honest, …_, _That's an interesting question._) cho tới khi nói ra tự động. Ứng dụng chấm **fluency** theo sự trôi chảy, ít ngắt quãng dài và việc tự sửa lỗi; lặp từ đệm quá dày vẫn bị xem là ngập ngừng.",
     "scoringPhrases": [
       "Well, that's an interesting question.",
       "Let me think for a second…",
@@ -363,16 +363,16 @@
         "difficulty": 1,
         "prompt": "Khi cần vài giây suy nghĩ, bạn nên:",
         "options": [
-          "Im lặng cho đến khi nghĩ ra",
           "Nói “ừm… à…” bằng tiếng Việt",
-          "Nói “Well, let me think…” rồi trả lời",
-          "Nói “I don't know” và dừng"
+          "Im lặng cho đến khi nghĩ ra",
+          "Nói “I don't know” và dừng",
+          "Nói “Well, let me think…” rồi trả lời"
         ],
-        "answer": 2,
+        "answer": 3,
         "optionNotes": {
-          "0": "Im lặng lâu làm giảm fluency.",
-          "1": "Đệm tiếng Việt không phù hợp với bài thi tiếng Anh.",
-          "3": "Từ bỏ khiến task bị giới hạn điểm."
+          "0": "Đệm tiếng Việt không phù hợp với bài thi tiếng Anh.",
+          "1": "Im lặng lâu làm giảm fluency.",
+          "2": "Từ bỏ khiến task bị giới hạn điểm."
         },
         "explanation": "Câu đệm tiếng Anh ngắn vừa tự nhiên vừa cho bạn 1–2 giây suy nghĩ.",
         "theoryTags": [
@@ -386,16 +386,16 @@
         "difficulty": 2,
         "prompt": "Bạn quên từ “nồi cơm điện”. Cách xử lý tốt nhất là:",
         "options": [
-          "Nói tiếng Việt",
-          "Dừng lại và xin lỗi nhiều lần",
           "Diễn đạt vòng: “the machine we use to cook rice”",
-          "Bỏ ý này và nói ý khác"
+          "Bỏ ý này và nói ý khác",
+          "Nói tiếng Việt",
+          "Dừng lại và xin lỗi nhiều lần"
         ],
-        "answer": 2,
+        "answer": 0,
         "optionNotes": {
-          "0": "Dùng tiếng Việt trong bài thi không được chấp nhận.",
-          "1": "Xin lỗi nhiều làm đứt mạch nói.",
-          "3": "Bỏ ý làm câu trả lời mỏng hơn; diễn đạt vòng vẫn tốt hơn."
+          "1": "Bỏ ý làm câu trả lời mỏng hơn; diễn đạt vòng vẫn tốt hơn.",
+          "2": "Dùng tiếng Việt trong bài thi không được chấp nhận.",
+          "3": "Xin lỗi nhiều làm đứt mạch nói."
         },
         "explanation": "Diễn đạt vòng (paraphrase) giữ dòng nói và cho thấy vốn từ linh hoạt.",
         "theoryTags": [
@@ -411,8 +411,8 @@
     "group": "Chiến thuật Nói",
     "title": "Phát âm, trọng âm, ngữ điệu và lỗi người Việt hay mắc",
     "anchor": "phat-am-trong-am",
-    "summary": "Ưu tiên **độ dễ hiểu**: phát âm **âm cuối** (/s/, /t/, /d/), phân biệt **/θ/ /ð/**, nói đúng **cụm phụ âm**, nhấn **trọng âm từ** và **từ khóa** trong câu, xuống giọng cuối câu trần thuật.",
-    "source": "Tiêu chí chấm Nói VSTEP và định dạng 3 phần của đề",
+    "summary": "Ưu tiên độ dễ hiểu: phát âm âm cuối (/s/, /t/, /d/), phân biệt /θ/ /ð/, nói đúng cụm phụ âm, nhấn trọng âm từ và từ khóa trong câu, xuống giọng cuối câu trần thuật.",
+    "source": "Định dạng 3 phần của đề Nói VSTEP; mẹo, khung ý và mốc thời gian chi tiết là gợi ý luyện tập",
     "intro": "Tiếng Việt có thanh điệu, ít phụ âm cuối và không có cụm phụ âm, nên người Việt thường “nuốt” âm cuối, thay /θ ð/ bằng /t d/ hoặc /s z/, và nói mỗi âm tiết đều nhau. Phát âm không cần giống giọng bản ngữ; cần **dễ hiểu** và đúng các âm mang nghĩa (_work_ ≠ _works_ ≠ _worked_). Tiêu chí pronunciation trong ứng dụng cũng soi các lỗi này.",
     "forms": [
       {
@@ -421,7 +421,7 @@
       },
       {
         "label": "-ed",
-        "pattern": "/t/ sau âm vô thanh (worked /wɜːkt/); /d/ sau âm hữu thanh (played /pleɪd/); /ɪd/ sau t, d (wanted /ˈwɒntɪd/)"
+        "pattern": "/t/ sau âm vô thanh trừ /t/ (worked /wɜːkt/); /d/ sau âm hữu thanh trừ /d/ (played /pleɪd/); /ɪd/ sau âm /t/, /d/ (wanted /ˈwɒntɪd/)"
       },
       {
         "label": "/θ/ và /ð/",
@@ -514,16 +514,16 @@
         "difficulty": 1,
         "prompt": "Từ nào bắt đầu bằng âm /θ/ (không rung dây thanh)?",
         "options": [
-          "this",
           "think",
+          "those",
           "they",
-          "those"
+          "this"
         ],
-        "answer": 1,
+        "answer": 0,
         "optionNotes": {
-          "0": "this /ðɪs/ bắt đầu bằng /ð/.",
+          "1": "those /ðəʊz/ bắt đầu bằng /ð/.",
           "2": "they /ðeɪ/ bắt đầu bằng /ð/.",
-          "3": "those /ðəʊz/ bắt đầu bằng /ð/."
+          "3": "this /ðɪs/ bắt đầu bằng /ð/."
         },
         "explanation": "**think** /θɪŋk/ bắt đầu bằng /θ/ vô thanh; this, they, those bắt đầu bằng /ð/ hữu thanh.",
         "theoryTags": [
@@ -537,16 +537,16 @@
         "difficulty": 2,
         "prompt": "Lỗi nào dễ làm giám khảo nghĩ bạn sai thì của động từ?",
         "options": [
-          "Phát âm /s/ ở cuối “works”",
+          "Nhấn đúng trọng âm của “record” (động từ)",
           "Bỏ âm /t/ ở cuối “worked” (nghe thành “work”)",
           "Nói “think” đúng âm /θ/",
-          "Nhấn đúng trọng âm của “record” (động từ)"
+          "Phát âm /s/ ở cuối “works”"
         ],
         "answer": 1,
         "optionNotes": {
-          "0": "Phát âm /s/ rõ là đúng, không phải lỗi.",
+          "0": "Đúng trọng âm, không phải lỗi.",
           "2": "Đúng âm, không phải lỗi.",
-          "3": "Đúng trọng âm, không phải lỗi."
+          "3": "Phát âm /s/ rõ là đúng, không phải lỗi."
         },
         "explanation": "Bỏ âm /t/ của -ed làm câu quá khứ nghe như hiện tại, nên giống lỗi thì.",
         "theoryTags": [
@@ -562,8 +562,8 @@
     "group": "Chiến thuật Nói",
     "title": "Từ nối khi nói: mở ý, thêm ý, đối lập, kết quả, kết luận",
     "anchor": "tu-noi-khi-noi",
-    "summary": "Dùng **bộ từ nối nói** tự nhiên (_First of all, In addition, What's more, However, Having said that, As a result, All things considered_) để người nghe theo dõi được cấu trúc bài nói; mỗi chức năng chỉ cần học 2–3 cụm.",
-    "source": "Tiêu chí chấm Nói VSTEP và định dạng 3 phần của đề",
+    "summary": "Dùng bộ từ nối nói tự nhiên (First of all, In addition, What's more, However, Having said that, As a result, All things considered) để người nghe theo dõi được cấu trúc bài nói; mỗi chức năng chỉ cần học 2–3 cụm.",
+    "source": "Định dạng 3 phần của đề Nói VSTEP; mẹo, khung ý và mốc thời gian chi tiết là gợi ý luyện tập",
     "intro": "Từ nối cho giám khảo thấy bài nói có **mạch lạc** (coherence). Nhưng nói không giống viết: tránh nhồi các từ quá “sách vở” như _Moreover, Furthermore, Nevertheless_; ưu tiên cụm tự nhiên khi nói. Chọn **một cụm cho mỗi chức năng**, luyện đến khi nói trôi chảy.",
     "forms": [
       {
@@ -663,16 +663,16 @@
         "difficulty": 1,
         "prompt": "Từ nối nào phù hợp nhất để thêm một ý cùng chiều?",
         "options": [
-          "However",
-          "What's more",
+          "By contrast",
           "On the other hand",
-          "By contrast"
+          "What's more",
+          "However"
         ],
-        "answer": 1,
+        "answer": 2,
         "optionNotes": {
-          "0": "However chỉ sự đối lập.",
-          "2": "On the other hand chỉ sự đối lập.",
-          "3": "By contrast chỉ sự tương phản."
+          "0": "By contrast chỉ sự tương phản.",
+          "1": "On the other hand chỉ sự đối lập.",
+          "3": "However chỉ sự đối lập."
         },
         "explanation": "**What's more** thêm một ý cùng chiều; ba phương án còn lại đều là từ nối đối lập.",
         "theoryTags": [
@@ -687,15 +687,15 @@
         "prompt": "“I enjoy the course. ___, it's quite expensive.” — chọn từ nối phù hợp.",
         "options": [
           "As a result",
-          "Having said that",
+          "For instance",
           "In addition",
-          "For instance"
+          "Having said that"
         ],
-        "answer": 1,
+        "answer": 3,
         "optionNotes": {
           "0": "As a result chỉ kết quả, không hợp nghĩa.",
-          "2": "In addition thêm ý cùng chiều (tích cực), không hợp.",
-          "3": "For instance dẫn ví dụ."
+          "1": "For instance dẫn ví dụ.",
+          "2": "In addition thêm ý cùng chiều (tích cực), không hợp."
         },
         "explanation": "Câu thứ hai nêu mặt hạn chế sau khi đã khen, nên dùng **Having said that** (đối lập mềm).",
         "theoryTags": [
@@ -711,8 +711,8 @@
     "group": "Chiến thuật Nói",
     "title": "Quản lý thời gian chuẩn bị 1 phút và lập dàn ý nhanh",
     "anchor": "thoi-gian-chuan-bi",
-    "summary": "S2 và S3 có **1 phút chuẩn bị**: đọc đề → chọn → ghi **từ khóa** (không viết câu). Khi nói, nhìn từ khóa và nói theo mạch PEEL, giữ nhịp theo các mốc thời gian.",
-    "source": "Tiêu chí chấm Nói VSTEP và định dạng 3 phần của đề",
+    "summary": "S2 có 1 phút chuẩn bị: đọc đề → chọn → ghi từ khóa (không viết câu). Với S3, thời gian chuẩn bị chưa được xác nhận; hãy tập lập dàn ý thật nhanh theo cùng cách. Khi nói, nhìn từ khóa và nói theo mạch PEEL, giữ nhịp theo các mốc thời gian.",
+    "source": "Định dạng 3 phần của đề Nói VSTEP; mẹo, khung ý và mốc thời gian chi tiết là gợi ý luyện tập",
     "intro": "Một phút chuẩn bị rất ngắn: bạn không thể viết cả bài nói. Hãy dùng nó để **chọn phương án**, **chốt khung ý** và ghi các **từ khóa** làm “điểm tựa”. Ghi toàn câu vừa tốn thời gian vừa dễ biến thành đọc bài; ghi từ khóa giúp bạn vẫn nói tự nhiên.",
     "forms": [
       {
@@ -720,7 +720,7 @@
         "pattern": "10 giây đọc đề → 10 giây chọn phương án → 40 giây ghi từ khóa (2 lý do + vì sao loại 2 phương án còn lại)"
       },
       {
-        "label": "S3 (1 phút)",
+        "label": "S3 (gợi ý luyện: tối đa 1 phút)",
         "pattern": "5 giây đọc + chọn quan điểm → 35 giây ghi từ khóa cho 3 ý → 20 giây nghĩ ý riêng và thứ tự"
       },
       {
@@ -731,7 +731,7 @@
     "usage": [
       "Ghi **từ khóa, gạch đầu dòng, ký hiệu** (1, 2, +, –); không ghi nguyên câu. Có thể ghi tiếng Việt nếu nhanh hơn, nhưng **từ vựng quan trọng nên ghi tiếng Anh**.",
       "Chọn phương án **mình có nhiều ý nhất để nói**, không phải phương án “đúng nhất”. Giám khảo chấm cách bạn lập luận, không chấm đáp án.",
-      "S2: ghi sẵn **2 lý do** cho lựa chọn và **1 lý do ngắn** để loại mỗi phương án còn lại; đủ cho 2–3 phút nói.",
+      "S2: ghi sẵn **2 lý do** cho lựa chọn và **1 lý do ngắn** để loại mỗi phương án còn lại; phát triển thêm ví dụ để nói được khoảng 3 phút.",
       "S3: sắp xếp ý theo thứ tự, **thêm một ý riêng** (trải nghiệm cá nhân hoặc ví dụ ở Việt Nam), rồi kết luận.",
       "Khi nói, **nhìn từ khóa theo thứ tự**, không quay lại sửa dàn ý. Nếu hết ý, dùng bộ mở rộng _Why? For example?_.",
       "Theo dõi thời gian: kết luận khi còn khoảng 15 giây thay vì để bị cắt giữa chừng."
@@ -771,7 +771,7 @@
       },
       {
         "wrong": "Không chuẩn bị, vừa nói vừa nghĩ ý (S2/S3).",
-        "right": "Dùng 1 phút để chọn và có khung.",
+        "right": "Dùng thời gian chuẩn bị để chọn và có khung.",
         "explain": "Bỏ phí thời gian chuẩn bị làm bài nói rời rạc, dễ hết ý giữa chừng."
       },
       {
@@ -780,7 +780,7 @@
         "explain": "Đổi ý giữa bài làm mất mạch lạc và tốn thời gian."
       }
     ],
-    "examTip": "Mốc 1 phút chuẩn bị và cách chia 10 – 10 – 40 giây (S2), 5 – 35 – 20 giây (S3) lấy theo hướng dẫn từng Part trong ứng dụng; hãy luyện bằng đồng hồ. Quy định chính thức (thời lượng chuẩn bị và thời gian nói) có thể thay đổi theo kỳ thi, nên kiểm tra thông báo mới nhất của cơ sở tổ chức.",
+    "examTip": "1 phút chuẩn bị của S2 là theo định dạng đề; cách chia 10 – 10 – 40 giây (S2), 5 – 35 – 20 giây (S3) chỉ là gợi ý luyện tập, và thời gian chuẩn bị của S3 chưa được xác nhận. Hãy luyện bằng đồng hồ và kiểm tra thông báo mới nhất của cơ sở tổ chức.",
     "scoringPhrases": [
       "Prep: choose → keywords → order",
       "Two reasons + one reason to reject each other option",
@@ -795,16 +795,16 @@
         "difficulty": 1,
         "prompt": "Trong 1 phút chuẩn bị, bạn nên ghi gì?",
         "options": [
-          "Cả bài nói thành câu hoàn chỉnh",
-          "Từ khóa và khung ý",
+          "Không ghi gì, chỉ đọc đề",
           "Chỉ ghi tên phương án đã chọn",
-          "Không ghi gì, chỉ đọc đề"
+          "Từ khóa và khung ý",
+          "Cả bài nói thành câu hoàn chỉnh"
         ],
-        "answer": 1,
+        "answer": 2,
         "optionNotes": {
-          "0": "Không đủ thời gian và dẫn đến đọc bài.",
-          "2": "Quá ít, dễ hết ý giữa chừng.",
-          "3": "Phí thời gian chuẩn bị."
+          "0": "Phí thời gian chuẩn bị.",
+          "1": "Quá ít, dễ hết ý giữa chừng.",
+          "3": "Không đủ thời gian và dẫn đến đọc bài."
         },
         "explanation": "Từ khóa + khung ý đủ giúp bạn nói tự nhiên và đủ ý mà không biến bài nói thành đọc bài.",
         "theoryTags": [
@@ -843,16 +843,16 @@
     "group": "Chiến thuật Nói",
     "title": "Tự sửa lỗi khi lỡ lời và hiểu các tiêu chí chấm",
     "anchor": "sua-loi-tieu-chi",
-    "summary": "Lỡ lời thì **sửa gọn một lần rồi nói tiếp** (_I go— I went_), không xin lỗi dài. Hiểu tiêu chí chấm — **task, fluency, pronunciation, vocabulary, grammar** — để phân bổ công sức.",
-    "source": "Tiêu chí chấm Nói VSTEP và định dạng 3 phần của đề",
-    "intro": "Người nói tự nhiên **luôn** lỡ lời; điều giám khảo quan sát là bạn xử lý thế nào. Tự sửa nhanh gọn thể hiện bạn **nhận ra lỗi** và **kiểm soát ngữ pháp**, thường được xem là điểm cộng của fluency. Biết giám khảo chấm gì cũng giúp bạn không dồn thời gian vào chỗ ít ghi điểm.",
+    "summary": "Lỡ lời thì sửa gọn một lần rồi nói tiếp (I go— I went), không xin lỗi dài. Hiểu các tiêu chí mà ứng dụng dùng để chấm — task, fluency, pronunciation, vocabulary, grammar — để phân bổ công sức.",
+    "source": "Định dạng 3 phần của đề Nói VSTEP; mẹo, khung ý và mốc thời gian chi tiết là gợi ý luyện tập",
+    "intro": "Người nói tự nhiên **luôn** lỡ lời; điều giám khảo quan sát là bạn xử lý thế nào. Tự sửa nhanh gọn thể hiện bạn **nhận ra lỗi** và **kiểm soát ngữ pháp** mà không làm đứt mạch nói. Biết giám khảo chấm gì cũng giúp bạn không dồn thời gian vào chỗ ít ghi điểm.",
     "forms": [
       {
         "label": "Sửa lỗi",
         "pattern": "[nói sai] — I mean, … / Sorry, … / Let me rephrase that. → nói lại đúng → nói tiếp"
       },
       {
-        "label": "Tiêu chí (đề thi)",
+        "label": "Tiêu chí thường nêu (tham khảo, chưa xác nhận chính thức)",
         "pattern": "Độ trôi chảy & mạch lạc • Từ vựng • Ngữ pháp • Phát âm"
       },
       {
@@ -912,7 +912,7 @@
         "explain": "Im lặng lâu làm điểm fluency giảm nhiều hơn một lỗi nhỏ."
       }
     ],
-    "examTip": "Với mỗi bài tự luyện, nghe lại và đánh dấu: (1) lỗi nào bạn **tự sửa được**, (2) lỗi nào **lặp đi lặp lại**, rồi chọn một lỗi lặp lại để sửa ở buổi sau. Ứng dụng tách thêm tiêu chí **task** để phản hồi rõ hơn; đề thi chính thức công bố các tiêu chí chấm riêng của kỳ thi, hãy xem hướng dẫn mới nhất.",
+    "examTip": "Với mỗi bài tự luyện, nghe lại và đánh dấu: (1) lỗi nào bạn **tự sửa được**, (2) lỗi nào **lặp đi lặp lại**, rồi chọn một lỗi lặp lại để sửa ở buổi sau. Bộ 5 tiêu chí ở đây (gồm **task**) là cách ứng dụng phản hồi; tiêu chí chấm Nói chính thức có thể khác, hãy xem hướng dẫn mới nhất của cơ sở tổ chức.",
     "scoringPhrases": [
       "I mean, …",
       "Let me rephrase that.",
@@ -950,15 +950,15 @@
         "prompt": "Một bài nói đúng đề nhưng ngắt quãng nhiều và lặp từ đệm sẽ bị trừ chủ yếu ở:",
         "options": [
           "Task",
-          "Fluency",
           "Pronunciation",
-          "Grammar"
+          "Grammar",
+          "Fluency"
         ],
-        "answer": 1,
+        "answer": 3,
         "optionNotes": {
           "0": "Đúng đề nên task vẫn tốt.",
-          "2": "Phát âm là về âm, trọng âm, ngữ điệu.",
-          "3": "Ngữ pháp không liên quan trực tiếp đến ngắt quãng."
+          "1": "Phát âm là về âm, trọng âm, ngữ điệu.",
+          "2": "Ngữ pháp không liên quan trực tiếp đến ngắt quãng."
         },
         "explanation": "Ngắt quãng, từ đệm dày và tốc độ chậm đều thuộc **fluency**.",
         "theoryTags": [

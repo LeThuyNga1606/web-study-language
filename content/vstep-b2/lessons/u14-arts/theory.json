@@ -6,7 +6,7 @@
     "group": "Từ nối & liên kết",
     "title": "Từ nối chỉ sự tương phản: although, despite, however, whereas",
     "anchor": "tu-noi-tuong-phan",
-    "summary": "**Although / though / even though** + mệnh đề (S + V); **despite / in spite of** + danh từ hoặc V-ing; **however / nevertheless** đứng đầu một câu mới (có dấu phẩy); **whereas / while** nối hai vế đối lập giữa hai đối tượng. Không dùng although … but trong cùng một câu.",
+    "summary": "Although / though / even though + mệnh đề (S + V); despite / in spite of + danh từ hoặc V-ing; however / nevertheless đứng đầu một câu mới (có dấu phẩy); whereas / while nối hai vế đối lập giữa hai đối tượng. Không dùng although … but trong cùng một câu.",
     "source": "English Grammar Profile: Linking words – contrast and concession (B1–B2)",
     "intro": "Tiếng Việt có “mặc dù … nhưng …” và dùng hai từ trong cùng một câu, nên người học hay viết _Although … but …_ hoặc _Despite he was…_. Tiếng Anh phân biệt rất rõ **loại từ đứng sau từ nối**: mệnh đề, cụm danh từ hay câu mới. Ở trình độ B2, từ nối đúng và đa dạng là một tiêu chí quan trọng của điểm **Mạch lạc & liên kết** (Coherence and Cohesion) trong Writing và điểm **Fluency** trong Speaking. Chủ đề nghệ thuật & di sản có rất nhiều ý đối lập (truyền thống ↔ hiện đại, bảo tồn ↔ chi phí) nên rất hợp để luyện nhóm từ này.",
     "forms": [
@@ -133,16 +133,16 @@
         "difficulty": 1,
         "prompt": "___ the museum is small, it has a remarkable collection.",
         "options": [
-          "Although",
-          "Despite",
           "However",
-          "In spite"
+          "Despite",
+          "In spite",
+          "Although"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
+          "0": "_However_ mở câu mới, không đứng đầu một mệnh đề phụ như thế này.",
           "1": "_Despite_ phải đi với danh từ hoặc V-ing, không đi với mệnh đề _the museum is small_.",
-          "2": "_However_ mở câu mới, không đứng đầu một mệnh đề phụ như thế này.",
-          "3": "_In spite_ thiếu _of_."
+          "2": "_In spite_ thiếu _of_."
         },
         "explanation": "Sau chỗ trống là mệnh đề đầy đủ (_the museum is small_) → dùng **Although**.",
         "theoryTags": [
@@ -156,14 +156,14 @@
         "difficulty": 1,
         "prompt": "___ the heavy rain, thousands of people attended the festival.",
         "options": [
-          "Despite",
           "Although",
+          "Despite",
           "Whereas",
           "Nevertheless"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "_Although_ cần mệnh đề có chủ ngữ và động từ.",
+          "0": "_Although_ cần mệnh đề có chủ ngữ và động từ.",
           "2": "_Whereas_ so sánh hai đối tượng, không có nghĩa nhượng bộ.",
           "3": "_Nevertheless_ đứng đầu câu mới, không đi trước cụm danh từ."
         },
@@ -193,7 +193,7 @@
     "group": "Từ nối & liên kết",
     "title": "Từ nối bổ sung, nguyên nhân – kết quả, ví dụ, trình tự",
     "anchor": "tu-noi-bo-sung-ket-qua",
-    "summary": "**Bổ sung**: moreover, furthermore, in addition, besides. **Kết quả**: therefore, as a result, consequently, so. **Nguyên nhân**: because + mệnh đề, because of / due to / owing to + danh từ. **Ví dụ**: for example, for instance, such as. **Trình tự / kết luận**: firstly … finally, in conclusion. Chọn từ nối theo **quan hệ ý nghĩa**, không chọn theo thói quen.",
+    "summary": "Bổ sung: moreover, furthermore, in addition, besides. Kết quả: therefore, as a result, consequently, so. Nguyên nhân: because + mệnh đề, because of / due to / owing to + danh từ. Ví dụ: for example, for instance, such as. Trình tự / kết luận: firstly … finally, in conclusion. Chọn từ nối theo quan hệ ý nghĩa, không chọn theo thói quen.",
     "source": "English Grammar Profile: Linking words – addition, result, reason, sequencing (B1–B2)",
     "intro": "Một đoạn văn hay không chỉ là các câu đúng ngữ pháp mà còn là các câu **gắn với nhau**. Từ nối giúp người đọc biết câu sau là **thêm ý**, **hệ quả**, **ví dụ** hay **đối lập**. Lỗi thường gặp là dùng sai quan hệ (dùng _moreover_ để đối lập) hoặc dùng sai loại từ đứng sau (_because of + mệnh đề_). Bài này gom các nhóm từ nối còn lại để bổ sung cho nhóm tương phản đã học ở điểm trước.",
     "forms": [
@@ -333,16 +333,16 @@
         "difficulty": 1,
         "prompt": "The festival attracts many tourists. ___, it creates jobs for local people.",
         "options": [
-          "Moreover",
-          "However",
           "Instead",
-          "On the contrary"
+          "However",
+          "On the contrary",
+          "Moreover"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
+          "0": "_Instead_ = thay vào đó (thay thế).",
           "1": "_However_ chỉ ý đối lập, mà việc tạo việc làm là một lợi ích thêm vào.",
-          "2": "_Instead_ = thay vào đó (thay thế).",
-          "3": "_On the contrary_ phủ định ý trước."
+          "2": "_On the contrary_ phủ định ý trước."
         },
         "explanation": "Câu sau **thêm một lợi ích cùng chiều** với câu trước → **Moreover** (hơn nữa).",
         "theoryTags": [
@@ -356,16 +356,16 @@
         "difficulty": 2,
         "prompt": "___ a lack of funding, the theatre had to close.",
         "options": [
-          "Due to",
           "Because",
           "Even though",
-          "As a result"
+          "As a result",
+          "Due to"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "_Because_ phải đi với mệnh đề có động từ chia.",
-          "2": "_Even though_ cũng cần mệnh đề và mang nghĩa nhượng bộ.",
-          "3": "_As a result_ đứng đầu câu mới, không đi trước cụm danh từ."
+          "0": "_Because_ phải đi với mệnh đề có động từ chia.",
+          "1": "_Even though_ cũng cần mệnh đề và mang nghĩa nhượng bộ.",
+          "2": "_As a result_ đứng đầu câu mới, không đi trước cụm danh từ."
         },
         "explanation": "Sau chỗ trống là cụm danh từ (_a lack of funding_) và quan hệ nguyên nhân → **Due to**.",
         "theoryTags": [
@@ -393,7 +393,7 @@
     "group": "Mạo từ & lượng từ",
     "title": "Mạo từ: a, an, the và không mạo từ",
     "anchor": "mao-tu",
-    "summary": "**a / an** cho danh từ đếm được số ít, **chưa xác định / nhắc lần đầu** (chọn theo **âm** đầu: an hour, a university). **the** cho điều **cả hai bên đã biết / duy nhất**. **Không mạo từ** cho danh từ số nhiều hoặc không đếm được nói **chung chung** (art, museums), và đa số tên riêng (Vietnam, Ha Long Bay).",
+    "summary": "a / an cho danh từ đếm được số ít, chưa xác định / nhắc lần đầu (chọn theo âm đầu: an hour, a university). the cho điều cả hai bên đã biết / duy nhất. Không mạo từ cho danh từ số nhiều hoặc không đếm được nói chung chung (art, museums), và đa số tên riêng (Vietnam, Ha Long Bay).",
     "source": "English Grammar Profile: Articles – definite, indefinite and zero (B1–B2)",
     "intro": "Tiếng Việt không có mạo từ, nên đây là điểm người Việt thường mất điểm ngay cả ở trình độ B2: bỏ quên mạo từ (_I visited museum_), thêm thừa (_The art is important_ khi nói chung chung) hoặc dùng sai _a/an_. Cách xử lý hiệu quả là tự hỏi ba câu: (1) danh từ này **đếm được hay không**? (2) người nghe có **biết chính xác** cái nào không? (3) mình đang nói **chung chung** hay về **một cái cụ thể**?",
     "forms": [
@@ -446,8 +446,8 @@
         "note": "Ha Long Bay, Vietnam: không mạo từ; the most beautiful: so sánh nhất."
       },
       {
-        "text": "The Temple of Literature was built in 1070 and is the oldest university in the country.",
-        "translation": "Văn Miếu được xây năm 1070 và là trường đại học lâu đời nhất cả nước.",
+        "text": "The Temple of Literature, built in 1070, is home to the oldest university in the country.",
+        "translation": "Văn Miếu, xây năm 1070, là nơi có trường đại học lâu đời nhất cả nước.",
         "note": "the Temple of Literature (tên có of); the oldest, the country."
       },
       {
@@ -522,16 +522,16 @@
         "difficulty": 1,
         "prompt": "Last week I went to ___ exhibition about Vietnamese lacquer art. It was fascinating.",
         "options": [
-          "a",
           "an",
+          "(no article)",
           "the",
-          "(no article)"
+          "a"
         ],
-        "answer": 1,
+        "answer": 0,
         "optionNotes": {
-          "0": "_exhibition_ bắt đầu bằng âm nguyên âm /ɪ/ nên không dùng _a_.",
+          "1": "_exhibition_ là danh từ đếm được số ít, cần mạo từ.",
           "2": "Đây là lần nhắc đầu tiên, người nghe chưa biết triển lãm nào → không dùng _the_.",
-          "3": "_exhibition_ là danh từ đếm được số ít, cần mạo từ."
+          "3": "_exhibition_ bắt đầu bằng âm nguyên âm /ɪ/ nên không dùng _a_."
         },
         "explanation": "Lần nhắc đầu + âm đầu là nguyên âm → **an exhibition**.",
         "theoryTags": [
@@ -546,15 +546,15 @@
         "prompt": "___ music can bring people from different cultures together.",
         "options": [
           "The",
+          "(no article)",
           "A",
-          "An",
-          "(no article)"
+          "An"
         ],
-        "answer": 3,
+        "answer": 1,
         "optionNotes": {
           "0": "_The music_ nghĩa là âm nhạc cụ thể đã nhắc đến; ở đây nói chung.",
-          "1": "_music_ không đếm được, không dùng _a_.",
-          "2": "_music_ không đếm được, không dùng _an_."
+          "2": "_music_ không đếm được, không dùng _a_.",
+          "3": "_music_ không đếm được, không dùng _an_."
         },
         "explanation": "Danh từ không đếm được, nói **chung chung** → **không mạo từ**: _Music can bring…_",
         "theoryTags": [
@@ -582,7 +582,7 @@
     "group": "Mạo từ & lượng từ",
     "title": "Lượng từ: much, many, a few, few, a little, little, each, every…",
     "anchor": "luong-tu",
-    "summary": "**Đếm được số nhiều**: many, a few, few, several, a number of. **Không đếm được**: much, a little, little, a great deal of, an amount of. **Cả hai**: a lot of, plenty of, some, any, most, all. **a few / a little** = có một ít (tích cực); **few / little** = hầu như không có (tiêu cực). **each** nhấn từng cá thể; **every** nhấn cả nhóm; cả hai đi với động từ **số ít**.",
+    "summary": "Đếm được số nhiều: many, a few, few, several, a number of. Không đếm được: much, a little, little, a great deal of, an amount of. Cả hai: a lot of, plenty of, some, any, most, all. a few / a little = có một ít (tích cực); few / little = hầu như không có (tiêu cực). each nhấn từng cá thể; every nhấn cả nhóm; cả hai đi với động từ số ít.",
     "source": "English Grammar Profile: Quantifiers and determiners (B1–B2)",
     "intro": "Lượng từ cho biết **bao nhiêu**, nhưng phải khớp với **loại danh từ** (đếm được hay không) và **số** của động từ. Các lỗi phổ biến: _many money_, _a few information_, _Every students_, _The number of visitors have increased_. Lượng từ cũng quyết định **thái độ**: _a few tickets_ (còn vài vé – yên tâm) khác _few tickets_ (hầu như hết vé – lo lắng).",
     "forms": [
@@ -608,7 +608,7 @@
       }
     ],
     "usage": [
-      "**much / many** thường dùng trong câu **phủ định và nghi vấn**: _How much time do we have? There aren't many seats left._ Trong câu khẳng định, dùng **a lot of** cho tự nhiên: _There is a lot of evidence._ (**so much / too many / as many as** vẫn dùng được trong câu khẳng định).",
+      "**much** chủ yếu dùng trong câu **phủ định và nghi vấn**: _How much time do we have? There isn't much space left._ Trong câu khẳng định, thay bằng **a lot of**: _There is a lot of evidence._ **many** dùng được ở cả câu khẳng định, nhất là văn viết: _Many people enjoy folk music._ (**so much / too many / as many as** vẫn dùng được trong câu khẳng định).",
       "**a few / a little** = “một vài / một ít” (đủ dùng, tích cực): _A few artists are joining us._ **few / little** (không có a) = “rất ít, hầu như không” (tiêu cực): _Few people understand this poem._",
       "**several** = nhiều hơn hai nhưng không quá nhiều, đứng trước danh từ đếm được số nhiều: _several paintings_.",
       "**each** nhấn **từng cá thể** (thường là nhóm nhỏ): _Each painting has a title._ **every** nhấn **toàn thể** như một nhóm: _Every visitor must buy a ticket._ Chỉ **each** đi được với **each of + the/these/my + số nhiều**: _Each of the paintings has a title._ (không viết _every of_).",
@@ -664,7 +664,7 @@
       },
       {
         "title": "many vs much vs a lot of",
-        "text": "**many** (đếm được) / **much** (không đếm được) hay dùng trong **phủ định/nghi vấn**; **a lot of / plenty of** dùng được ở mọi loại danh từ và hợp với câu khẳng định."
+        "text": "**much** (không đếm được) hay dùng trong **phủ định/nghi vấn**; **many** (đếm được) dùng được cả trong câu khẳng định; **a lot of / plenty of** dùng được ở mọi loại danh từ và hợp với câu khẳng định."
       },
       {
         "title": "the number of vs a number of",
@@ -703,8 +703,8 @@
       },
       {
         "wrong": "Few people visited, so the manager was pleased with a crowded hall.",
-        "right": "A few people visited, so … / Many people visited, so …",
-        "explain": "**few** mang nghĩa tiêu cực (hầu như không ai), mâu thuẫn với “crowded”."
+        "right": "Many people visited, so the manager was pleased with a crowded hall.",
+        "explain": "**few** nghĩa là hầu như không ai (và _a few_ chỉ là vài người), đều mâu thuẫn với “crowded hall”."
       }
     ],
     "examTip": "Ở bài **điền từ / chọn đáp án** về lượng từ, hãy xác định ba thứ trong 5 giây: danh từ **đếm được hay không**, danh từ **số ít hay số nhiều**, và **động từ** chia ra sao. Trong **Writing**, thay _a lot of_ lặp lại bằng _a large number of_ (đếm được) và _a great deal of_ / _a considerable amount of_ (không đếm được) để tăng điểm **từ vựng** mà không rủi ro ngữ pháp.",
@@ -723,16 +723,16 @@
         "difficulty": 1,
         "prompt": "There are only ___ tickets left, so please book now.",
         "options": [
-          "a few",
           "a little",
-          "much",
-          "an amount of"
+          "an amount of",
+          "a few",
+          "much"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "_a little_ đi với danh từ không đếm được; _tickets_ đếm được.",
-          "2": "_much_ đi với danh từ không đếm được.",
-          "3": "_amount of_ đi với danh từ không đếm được."
+          "0": "_a little_ đi với danh từ không đếm được; _tickets_ đếm được.",
+          "1": "_amount of_ đi với danh từ không đếm được.",
+          "3": "_much_ đi với danh từ không đếm được."
         },
         "explanation": "_tickets_ là danh từ đếm được số nhiều → **a few**.",
         "theoryTags": [
@@ -746,16 +746,16 @@
         "difficulty": 1,
         "prompt": "We don't have ___ time before the show starts.",
         "options": [
-          "much",
+          "several",
           "many",
-          "a few",
-          "several"
+          "much",
+          "a few"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
+          "0": "_several_ đi với đếm được số nhiều.",
           "1": "_many_ đi với danh từ đếm được.",
-          "2": "_a few_ đi với đếm được số nhiều.",
-          "3": "_several_ đi với đếm được số nhiều."
+          "3": "_a few_ đi với đếm được số nhiều."
         },
         "explanation": "_time_ là danh từ không đếm được, câu phủ định → **much**.",
         "theoryTags": [
@@ -769,16 +769,16 @@
         "difficulty": 2,
         "prompt": "___ of the paintings in the hall has a short description.",
         "options": [
-          "Each",
-          "Every",
           "All",
-          "Many"
+          "Many",
+          "Each",
+          "Every"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "_every of_ không tồn tại; phải là _every one of_.",
-          "2": "_All of the paintings_ đi với động từ số nhiều (have), không phải _has_.",
-          "3": "_Many of the paintings_ đi với động từ số nhiều (have)."
+          "0": "_All of the paintings_ đi với động từ số nhiều (have), không phải _has_.",
+          "1": "_Many of the paintings_ đi với động từ số nhiều (have).",
+          "3": "_every of_ không tồn tại; phải là _every one of_."
         },
         "explanation": "**Each of the + số nhiều + động từ số ít** (_has_).",
         "theoryTags": [
@@ -793,7 +793,7 @@
     "kind": "vocabulary",
     "title": "Từ vựng & collocation chủ đề Nghệ thuật & di sản",
     "anchor": "tu-vung-nghe-thuat-di-san",
-    "summary": "30 từ/cụm B1–B2 về di sản văn hóa, bảo tàng – triển lãm, nghệ thuật biểu diễn, bảo tồn và du lịch văn hóa. Học theo **collocation** (preserve cultural heritage, pass down traditions, hold an exhibition, attract a large audience) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
+    "summary": "30 từ/cụm B1–B2 về di sản văn hóa, bảo tàng – triển lãm, nghệ thuật biểu diễn, bảo tồn và du lịch văn hóa. Học theo collocation (preserve cultural heritage, pass down traditions, hold an exhibition, attract a large audience) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
     "intro": "Chủ đề **nghệ thuật, văn hóa và di sản** thường xuất hiện trong bài Nghe (thông báo triển lãm, giới thiệu lễ hội), bài Đọc (giải thích về làng nghề, bảo tồn di tích), Writing Task 2 (_Should governments fund the arts / preserve old buildings?_) và Speaking Part 1–3. Tập trung vào **động từ đi với danh từ** và các **cặp từ gần nghĩa** dễ nhầm. Danh sách đầy đủ kèm phiên âm và ví dụ nằm ở mục **Từ vựng** của bài.",
     "usage": [
       "**Di sản & bản sắc**: _preserve / protect cultural heritage, a World Heritage Site, cultural identity, pass down traditions from generation to generation_.",
@@ -838,9 +838,9 @@
         "explain": "Không dùng _make_ với exhibition; dùng _hold, host, organise, put on_."
       },
       {
-        "wrong": "This is a historical building where a famous king lived.",
-        "right": "This is a historic building where a famous king lived.",
-        "explain": "**historic** = quan trọng trong lịch sử; **historical** = thuộc về lịch sử (_historical novel, historical records_)."
+        "wrong": "This is a historic novel set in the eighteenth century.",
+        "right": "This is a historical novel set in the eighteenth century.",
+        "explain": "**historical** = thuộc về lịch sử, lấy bối cảnh quá khứ (_a historical novel, historical records_); **historic** = quan trọng, đáng ghi vào lịch sử (_a historic moment_)."
       },
       {
         "wrong": "The old customs are disappeared.",
@@ -848,7 +848,7 @@
         "explain": "_disappear_ là nội động từ, không dùng bị động."
       }
     ],
-    "examTip": "Trong **Writing Task 2** về văn hóa, hãy dùng từ đồng nghĩa để paraphrase đề (_old buildings ↔ historic sites; save ↔ preserve; traditions ↔ cultural heritage_). Trong **Đọc**, câu hỏi “từ gần nghĩa nhất” thường rơi vào _authentic, ancient, restore, inspire, depict_.",
+    "examTip": "Trong **Writing Task 2** về văn hóa, hãy dùng từ đồng nghĩa để paraphrase đề (_old buildings ↔ historic sites; save ↔ preserve; traditions ↔ cultural heritage_). Trong **Đọc**, câu hỏi “từ gần nghĩa nhất” có thể rơi vào _authentic, ancient, restore, inspire, depict_.",
     "scoringPhrases": [
       "preserve our cultural heritage for future generations",
       "play a vital role in maintaining cultural identity",
@@ -865,15 +865,15 @@
         "prompt": "Many traditional customs are ___ down from one generation to the next.",
         "options": [
           "passed",
-          "made",
+          "given up",
           "taken",
-          "given up"
+          "made"
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "Không có cụm _made down_ với nghĩa truyền lại.",
+          "1": "_given up_ = từ bỏ, nghĩa ngược lại.",
           "2": "_taken down_ = gỡ xuống, không phải truyền lại.",
-          "3": "_given up_ = từ bỏ, nghĩa ngược lại."
+          "3": "Không có cụm _made down_ với nghĩa truyền lại."
         },
         "explanation": "Cụm cố định: **pass down** (truyền lại) từ thế hệ này sang thế hệ khác.",
         "theoryTags": [
@@ -887,16 +887,16 @@
         "difficulty": 2,
         "prompt": "The city plans to ___ an exhibition of ancient pottery in the spring.",
         "options": [
-          "hold",
           "do",
+          "play",
           "make",
-          "play"
+          "hold"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "Không nói _do an exhibition_.",
-          "2": "Không nói _make an exhibition_.",
-          "3": "_play_ dùng cho nhạc cụ, trò chơi, thể thao."
+          "0": "Không nói _do an exhibition_.",
+          "1": "_play_ dùng cho nhạc cụ, trò chơi, thể thao.",
+          "2": "Không nói _make an exhibition_."
         },
         "explanation": "Collocation: **hold / host / organise an exhibition**.",
         "theoryTags": [
@@ -912,8 +912,8 @@
     "group": "Đọc",
     "title": "Đọc: mạch lập luận, thái độ tác giả và từ nối trong bài đọc",
     "anchor": "doc-mach-lap-luan-thai-do",
-    "summary": "Từ nối là **dấu hiệu chỉ đường** của bài đọc: _however, but, yet_ báo hiệu **ý đảo chiều** (thường là ý quan trọng); _for example_ báo ví dụ; _as a result_ báo hệ quả. **Thái độ tác giả** nằm ở từ biểu cảm (_remarkably, unfortunately, merely_). Câu hỏi **tham chiếu** và **từ gần nghĩa** cần đọc cả câu trước và sau.",
-    "intro": "Ở các bài trước bạn đã luyện tìm chi tiết, ý chính và suy luận. Bài này thêm hai công cụ cho các câu khó hơn: (1) dùng **từ nối** để đoán nhanh cấu trúc đoạn văn và vị trí đáp án; (2) nhận ra **thái độ / quan điểm** của tác giả (ủng hộ, hoài nghi, lo lắng, trung lập). VSTEP Reading thường có 1–2 câu hỏi về thái độ hoặc mục đích của tác giả cho mỗi bài.",
+    "summary": "Từ nối là dấu hiệu chỉ đường của bài đọc: however, but, yet báo hiệu ý đảo chiều (thường là ý quan trọng); for example báo ví dụ; as a result báo hệ quả. Thái độ tác giả nằm ở từ biểu cảm (remarkably, unfortunately, merely). Câu hỏi tham chiếu và từ gần nghĩa cần đọc cả câu trước và sau.",
+    "intro": "Ở các bài trước bạn đã luyện tìm chi tiết, ý chính và suy luận. Bài này thêm hai công cụ cho các câu khó hơn: (1) dùng **từ nối** để đoán nhanh cấu trúc đoạn văn và vị trí đáp án; (2) nhận ra **thái độ / quan điểm** của tác giả (ủng hộ, hoài nghi, lo lắng, trung lập). Bài đọc VSTEP có thể có câu hỏi về thái độ hoặc mục đích của tác giả.",
     "usage": [
       "**Từ nối đảo chiều** (_however, yet, but, although, in contrast_): ý **sau** từ nối thường là ý mà tác giả **thực sự muốn nhấn mạnh**, và là nơi đặt các câu hỏi chi tiết hoặc ý chính.",
       "**Từ nối nguyên nhân – kết quả** (_because, as a result, consequently_): giúp bạn trả lời nhanh các câu hỏi “Why …?” / “What was the result of …?”.",
@@ -983,15 +983,15 @@
         "prompt": "Trong bài đọc, câu bắt đầu bằng “However,” ở đầu đoạn thường báo hiệu điều gì?",
         "options": [
           "Ý đối lập hoặc ý tác giả muốn nhấn mạnh",
-          "Một ví dụ minh họa",
+          "Phần kết luận bắt buộc",
           "Một lời cảm ơn",
-          "Phần kết luận bắt buộc"
+          "Một ví dụ minh họa"
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "Ví dụ thường đi với _for example / for instance_.",
+          "1": "Kết luận thường dùng _in conclusion, overall_.",
           "2": "_However_ không liên quan đến lời cảm ơn.",
-          "3": "Kết luận thường dùng _in conclusion, overall_."
+          "3": "Ví dụ thường đi với _for example / for instance_."
         },
         "explanation": "**However** (và but, yet, although) báo hiệu **ý đảo chiều** so với câu trước, thường là điểm quan trọng.",
         "theoryTags": [
@@ -1019,7 +1019,7 @@
     "group": "Viết",
     "title": "Viết Task 2: Luận tổng hợp (nhận diện đề, dàn bài, lập trường)",
     "anchor": "luan-tong-hop",
-    "summary": "“Luận tổng hợp” = vận dụng mọi dạng luận đã học: **opinion** (đồng ý/không), **discussion** (hai quan điểm), **advantages–disadvantages**, **cause–solution**, **two-part question**. Bước quyết định là **nhận diện dạng đề** từ từ khóa, rồi chọn **dàn 4 đoạn** phù hợp, nêu **lập trường rõ ràng** và dùng từ nối đa dạng. Tối thiểu **250 từ**.",
+    "summary": "“Luận tổng hợp” = vận dụng mọi dạng luận đã học: opinion (đồng ý/không), discussion (hai quan điểm), advantages–disadvantages, cause–solution, two-part question. Bước quyết định là nhận diện dạng đề từ từ khóa, rồi chọn dàn 4 đoạn phù hợp, nêu lập trường rõ ràng và dùng từ nối đa dạng. Tối thiểu 250 từ.",
     "intro": "Đề Writing Task 2 trong thực tế **không ghi tên dạng bài**. Bạn phải tự suy ra từ câu hỏi cuối đề. Nếu nhận diện sai (ví dụ chỉ nêu một phía trong khi đề yêu cầu “both views”), điểm **Hoàn thành nhiệm vụ** sẽ bị trừ dù ngữ pháp rất tốt. Bài này giúp bạn xây thói quen: **đọc đề 1 phút → xác định dạng → lập dàn 3 phút → viết → soát 5 phút**.",
     "forms": [
       {
@@ -1121,16 +1121,16 @@
         "difficulty": 2,
         "prompt": "Đề: “Some people think museums should be free; others think visitors should pay. Discuss both views and give your opinion.” Dàn bài phù hợp nhất là?",
         "options": [
+          "Mở bài → nguyên nhân → giải pháp → kết bài",
           "Mở bài → quan điểm 1 → quan điểm 2 → ý kiến bản thân + kết luận",
-          "Mở bài → chỉ bảo vệ ý “museums should be free” → kết bài",
           "Mở bài → liệt kê ưu điểm → liệt kê nhược điểm → kết bài",
-          "Mở bài → nguyên nhân → giải pháp → kết bài"
+          "Mở bài → chỉ bảo vệ ý “museums should be free” → kết bài"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Chỉ một phía: không đáp ứng yêu cầu “discuss both views”.",
+          "0": "Dàn nguyên nhân – giải pháp dành cho đề cause/solution.",
           "2": "Dàn ưu điểm – nhược điểm dành cho đề advantages/disadvantages.",
-          "3": "Dàn nguyên nhân – giải pháp dành cho đề cause/solution."
+          "3": "Chỉ một phía: không đáp ứng yêu cầu “discuss both views”."
         },
         "explanation": "“Discuss both views and give your opinion” cần **hai đoạn cho hai quan điểm** rồi nêu ý kiến riêng.",
         "theoryTags": [

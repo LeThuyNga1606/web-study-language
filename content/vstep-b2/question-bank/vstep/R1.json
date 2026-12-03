@@ -6,168 +6,641 @@
     "difficulty": 2,
     "examPart": "vstep.reading.R1",
     "title": "Community Gardens in the City",
-    "passage": "In many large cities around the world, people are turning empty pieces of land into community gardens. A community garden is a shared space where local residents grow vegetables, fruit and flowers together. Some gardens are very small and fit between two buildings, while others cover several thousand square metres.\nThe idea is not new. During the Second World War, many families in Britain and the United States grew vegetables in public parks because fresh food was hard to find. After the war, most of these gardens disappeared. In recent years, however, they have become popular again, especially among young people who live in small flats without a garden of their own.\nSupporters say that community gardens bring many benefits. First, they provide fresh and cheap food. A family that grows its own tomatoes, beans and lettuce can save a considerable amount of money during the summer months. Second, gardening is good exercise. Digging, carrying water and pulling up weeds keep people active, and studies suggest that spending time outdoors can reduce stress. Third, and perhaps most importantly, the gardens help neighbours get to know each other. In a busy city, many people do not even know the names of the people living next door. Working side by side in a garden gives them a reason to talk.\nRunning a community garden is not always easy, though. Land in cities is expensive, and some gardens have been closed when the owner decided to sell the land to builders. Members also need to agree on rules, such as how to share water and tools, and who is responsible for the garden during the holidays. Without good organisation, a garden can quickly become untidy and unused.\nDespite these difficulties, many local governments now see community gardens as a valuable part of city life. Some offer free land or water to new groups, and others organise courses for beginners. As one gardener put it, “We came here to grow vegetables, but we ended up growing a community.”",
+    "passage": "In many large cities around the world, people are turning empty pieces of land into community gardens. A community garden is a shared space where local residents grow vegetables, fruit and flowers together. Some gardens are very small and fit between two buildings, while others cover several thousand square metres. In some, each member looks after a separate small plot; in others, everyone works on the whole area and shares what is picked.\nThe idea is not new. During the Second World War, many families in Britain and the United States grew vegetables in public parks and other open spaces because fresh food was hard to find. After the war, food became easier to buy, and most of these gardens disappeared. In recent years, however, they have become popular again, especially among young people who live in small flats without a garden of their own.\nSupporters say that community gardens bring many benefits. First, they provide fresh and cheap food. A family that grows its own tomatoes, beans and lettuce can save a considerable amount of money during the summer months. Second, gardening is good exercise. Digging, carrying water and pulling up weeds keep people active, and studies suggest that spending time outdoors can reduce stress. Third, and perhaps most importantly, the gardens help neighbours get to know each other. In a busy city, many people do not even know the names of the people living next door. Working side by side in a garden gives them a reason to talk.\nRunning a community garden is not always easy, though. Land in cities is expensive, and some gardens have been closed when the owner decided to sell the land to builders. Members also need to agree on rules, such as how to share water and tools, and who is responsible for the plants during the holidays. New members are often enthusiastic in spring but come less often when the weather gets very hot, leaving a few people to do most of the work. Without good organisation, a garden can quickly become untidy and unused.\nDespite these difficulties, many local governments now see community gardens as a valuable part of city life. Some offer free land or water to new groups, and others organise courses for beginners. Experts advise people who want to start a garden to begin with a small area and to talk to their neighbours before planting anything. A garden that grows slowly, with support from the people around it, has a better chance of lasting. As one gardener put it, “We came here to grow vegetables, but we ended up growing a community.”",
     "questions": [
       {
         "id": "vstep-r1-01-1",
         "prompt": "What is the passage mainly about?",
         "options": [
-          "The history of food shortages during the Second World War",
-          "Shared gardens in cities, their benefits and their difficulties",
-          "How to grow vegetables in a small flat",
-          "Why land in cities is becoming more expensive"
+          "How wartime families solved the problem of food shortages",
+          "Why city land is too expensive to be used for gardening",
+          "Shared city gardens: their value and their challenges",
+          "How young people can grow vegetables inside small flats"
         ],
-        "answer": 1,
+        "answer": 2,
         "optionNotes": {
-          "0": "Chiến tranh thế giới thứ hai chỉ được nhắc trong đoạn 2 như bối cảnh lịch sử — quá hẹp.",
-          "2": "Bài nói người trẻ sống trong căn hộ nhỏ _không có vườn_ nên mới ra vườn chung — không hướng dẫn trồng rau trong căn hộ.",
-          "3": "Giá đất chỉ là một khó khăn trong đoạn 4 — chi tiết, không phải ý chính."
+          "0": "Chiến tranh chỉ được nhắc ở đoạn 2 làm bối cảnh lịch sử — quá hẹp.",
+          "1": "Nói quá và sai ý: giá đất cao chỉ là một khó khăn ở đoạn 4, bài không kết luận rằng đất đắt đến mức không làm vườn được.",
+          "3": "Dùng từ trong bài nhưng sai ý: người trẻ ở căn hộ nhỏ _không có vườn_ nên mới tìm đến vườn chung."
         },
-        "explanation": "Đoạn 1 giới thiệu vườn cộng đồng, đoạn 3 nêu lợi ích (_Supporters say that community gardens bring many benefits_), đoạn 4 nêu khó khăn (_Running a community garden is not always easy_), đoạn 5 kết luận. Chỉ phương án **Shared gardens in cities, their benefits and their difficulties** bao trùm cả bài.",
-        "theoryTags": ["EN-SK-VSTEP-R1", "EN-SK-READ-MAIN-IDEA"]
+        "explanation": "Đoạn 1–2 giới thiệu vườn cộng đồng, đoạn 3 nêu lợi ích (_community gardens bring many benefits_), đoạn 4 nêu khó khăn (_Running a community garden is not always easy_), đoạn 5 nói về sự hỗ trợ và triển vọng. Chỉ ý về giá trị và thách thức của vườn chung bao trùm cả bài.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1",
+          "EN-SK-READ-MAIN-IDEA"
+        ]
       },
       {
         "id": "vstep-r1-01-2",
-        "prompt": "According to paragraph 1, community gardens",
+        "prompt": "According to paragraph 1, what is true about the way community gardens are organised?",
         "options": [
-          "are always located in public parks",
-          "are owned by the local government",
-          "can be very different in size",
-          "are used only for growing flowers"
+          "Members may have their own plots or work on all the land together.",
+          "Every member is given a separate plot and keeps what is grown there.",
+          "Small gardens are divided into plots, while large ones are shared.",
+          "The food is shared only among members who have their own plots."
         ],
-        "answer": 2,
+        "answer": 0,
         "optionNotes": {
-          "0": "Công viên chỉ được nhắc trong đoạn 2 (thời chiến), và bài không nói 'luôn luôn'.",
-          "3": "Đoạn 1 nói trồng _vegetables, fruit and flowers_ — không chỉ hoa."
+          "1": "Đúng một nửa: cách chia ô riêng chỉ có ở một số vườn, không phải mọi vườn.",
+          "2": "Ghép sai hai ý: bài nói kích thước khác nhau nhưng không gắn kích thước với cách chia ô.",
+          "3": "Đảo ý: việc chia sẻ rau quả được nói đến ở những vườn mọi người cùng làm chung."
         },
-        "explanation": "Câu cuối đoạn 1: _Some gardens are very small and fit between two buildings, while others cover several thousand square metres._ → kích thước rất khác nhau (**can be very different in size**). Bài không hề nói ai sở hữu vườn.",
-        "theoryTags": ["EN-SK-VSTEP-R1", "EN-SK-READ-DETAIL"]
+        "explanation": "Đoạn 1: _In some, each member looks after a separate small plot; in others, everyone works on the whole area and shares what is picked._ → có hai cách tổ chức khác nhau.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1",
+          "EN-SK-READ-DETAIL"
+        ]
       },
       {
         "id": "vstep-r1-01-3",
-        "prompt": "Why did families grow vegetables in public parks during the Second World War?",
+        "prompt": "Why did most of the wartime gardens disappear after the Second World War?",
         "options": [
-          "Fresh food was difficult to get.",
-          "The government paid them to do it.",
-          "They wanted to take more exercise.",
-          "Their own gardens had been destroyed."
+          "The land was sold to people who wanted to build on it.",
+          "Young people moved into flats that had no gardens.",
+          "Families could not agree on how to share water and tools.",
+          "It was no longer so difficult to buy food."
         ],
-        "answer": 0,
-        "explanation": "Đoạn 2: _many families ... grew vegetables in public parks **because fresh food was hard to find**_. _hard to find_ = _difficult to get_ (diễn đạt lại). Ba phương án còn lại không được nhắc đến; 'exercise' là lợi ích của làm vườn ngày nay (đoạn 3), không phải lý do thời chiến.",
-        "theoryTags": ["EN-SK-VSTEP-R1", "EN-SK-READ-DETAIL"]
+        "answer": 3,
+        "optionNotes": {
+          "0": "Việc bán đất cho nhà xây dựng thuộc đoạn 4, nói về các vườn ngày nay, không phải sau chiến tranh.",
+          "1": "Đảo ý: người trẻ sống trong căn hộ không có vườn là lý do vườn chung phổ biến trở lại.",
+          "2": "Chuyện thỏa thuận chia nước và dụng cụ là khó khăn của vườn hiện nay (đoạn 4)."
+        },
+        "explanation": "Đoạn 2: _After the war, food became easier to buy, and most of these gardens disappeared._ → _easier to buy_ nghĩa là không còn khó mua nữa.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1",
+          "EN-SK-READ-DETAIL"
+        ]
       },
       {
         "id": "vstep-r1-01-4",
-        "prompt": "According to paragraph 2, community gardens have recently become especially popular with",
-        "options": [
-          "families who lived through the war",
-          "people who own large houses",
-          "builders and land owners",
-          "young people without their own garden"
-        ],
-        "answer": 3,
-        "optionNotes": {
-          "1": "Ngược lại: bài nói người sống trong _small flats_ (căn hộ nhỏ)."
-        },
-        "explanation": "Câu cuối đoạn 2: _they have become popular again, **especially among young people who live in small flats without a garden of their own**_. Từ khóa _especially_ trong câu hỏi khớp với _especially among_ trong bài.",
-        "theoryTags": ["EN-SK-VSTEP-R1", "EN-SK-READ-DETAIL"]
-      },
-      {
-        "id": "vstep-r1-01-5",
         "prompt": "The word “considerable” in paragraph 3 is closest in meaning to",
         "options": [
-          "large",
           "small",
-          "fixed",
+          "large",
+          "regular",
           "surprising"
-        ],
-        "answer": 0,
-        "optionNotes": {
-          "1": "Trái nghĩa — nếu chỉ tiết kiệm ít tiền thì không được nêu là một lợi ích lớn.",
-          "3": "Có thể đúng về cảm xúc nhưng 'considerable' nói về độ lớn, không phải sự ngạc nhiên."
-        },
-        "explanation": "_considerable_ = đáng kể, lớn. Ngữ cảnh: tự trồng cà chua, đậu, rau diếp thì _can save a considerable amount of money_ → tiết kiệm được **một khoản lớn** — đây là lợi ích nên phải mang nghĩa tích cực, nhiều.",
-        "theoryTags": ["EN-SK-VSTEP-R1"]
-      },
-      {
-        "id": "vstep-r1-01-6",
-        "prompt": "Which of the following is NOT mentioned as a benefit of community gardens?",
-        "options": [
-          "They provide fresh, cheap food.",
-          "They keep people physically active.",
-          "They help neighbours to meet each other.",
-          "They allow members to sell food for profit."
-        ],
-        "answer": 3,
-        "explanation": "Đoạn 3 nêu đúng ba lợi ích: _First, they provide fresh and cheap food_ (phương án 1), _Second, gardening is good exercise_ (phương án 2), _Third ... the gardens help neighbours get to know each other_ (phương án 3). Việc **bán rau kiếm lời** không hề được nhắc → đáp án.",
-        "theoryTags": ["EN-SK-VSTEP-R1", "EN-SK-READ-DETAIL"]
-      },
-      {
-        "id": "vstep-r1-01-7",
-        "prompt": "According to the writer, which benefit may be the most important?",
-        "options": [
-          "Saving money on food",
-          "Reducing stress",
-          "Building relationships between neighbours",
-          "Getting regular exercise"
-        ],
-        "answer": 2,
-        "optionNotes": {
-          "1": "Giảm căng thẳng thuộc lợi ích thứ hai (_studies suggest ..._), không được gọi là quan trọng nhất."
-        },
-        "explanation": "Đoạn 3: _Third, and **perhaps most importantly**, the gardens help neighbours get to know each other._ Cụm _perhaps most importantly_ chính là tín hiệu tác giả đánh giá đây là lợi ích quan trọng nhất.",
-        "theoryTags": ["EN-SK-VSTEP-R1", "EN-SK-READ-DETAIL"]
-      },
-      {
-        "id": "vstep-r1-01-8",
-        "prompt": "The word “them” in paragraph 3 refers to",
-        "options": [
-          "the gardens",
-          "people living next to each other in the city",
-          "the names",
-          "tomatoes, beans and lettuce"
         ],
         "answer": 1,
         "optionNotes": {
-          "0": "Khu vườn không thể 'có lý do để nói chuyện'.",
-          "2": "'the names' đứng gần nhưng không hợp nghĩa với 'a reason to talk'."
+          "0": "Trái nghĩa: nếu chỉ tiết kiệm được ít tiền thì khó được nêu là một lợi ích.",
+          "2": "_regular_ nói về tần suất, không nói về độ lớn của khoản tiền.",
+          "3": "_considerable_ chỉ độ lớn, không diễn tả sự bất ngờ."
         },
-        "explanation": "_In a busy city, **many people** do not even know the names of the people living next door. Working side by side in a garden gives **them** a reason to talk._ → 'them' là những người hàng xóm sống trong thành phố. Mẹo: thay đáp án vào chỗ 'them' — chỉ có con người mới 'nói chuyện' được.",
-        "theoryTags": ["EN-SK-VSTEP-R1"]
+        "explanation": "_considerable_ = đáng kể, lớn. Ngữ cảnh: gia đình tự trồng rau _can save a considerable amount of money_ → tiết kiệm được một khoản lớn.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
       },
       {
-        "id": "vstep-r1-01-9",
-        "prompt": "Which of the following best expresses the meaning of the sentence “Without good organisation, a garden can quickly become untidy and unused.” in paragraph 4?",
+        "id": "vstep-r1-01-5",
+        "prompt": "The word “them” in the sentence “Working side by side in a garden gives them a reason to talk” refers to",
         "options": [
-          "If a garden is not well managed, people may soon stop using it.",
-          "An untidy garden needs more members to organise it.",
-          "Gardens should be organised by the government, not by members.",
-          "Organising a garden takes so long that it is often unused."
-        ],
-        "answer": 0,
-        "optionNotes": {
-          "1": "Đảo quan hệ nhân quả: câu gốc nói thiếu tổ chức → bừa bộn, không nói bừa bộn → cần thêm thành viên.",
-          "2": "Câu gốc không so sánh chính quyền với thành viên.",
-          "3": "Câu gốc không nói việc tổ chức tốn thời gian."
-        },
-        "explanation": "_Without good organisation_ = _If a garden is not well managed_; _quickly become ... unused_ = _people may soon stop using it_. Phương án 1 giữ đúng quan hệ điều kiện – kết quả của câu gốc.",
-        "theoryTags": ["EN-SK-VSTEP-R1"]
-      },
-      {
-        "id": "vstep-r1-01-10",
-        "prompt": "What does the gardener's comment at the end of the passage suggest?",
-        "options": [
-          "The garden failed to produce enough vegetables.",
-          "Growing vegetables was harder than people expected.",
-          "The social side of the garden became as valuable as the food.",
-          "Local governments should take control of community gardens."
+          "the community gardens",
+          "the names of the neighbours",
+          "many people in a busy city",
+          "supporters of the gardens"
         ],
         "answer": 2,
         "optionNotes": {
-          "0": "Câu nói không chê sản lượng rau; 'ended up growing a community' là ý tích cực."
+          "0": "Khu vườn không thể có lý do để trò chuyện.",
+          "1": "_names_ đứng gần đại từ nhưng tên gọi không thể trò chuyện.",
+          "3": "_Supporters_ ở đầu đoạn, quá xa và không phải đối tượng câu đang nói tới."
         },
-        "explanation": "_“We came here to grow vegetables, but we ended up growing a community.”_ → đến để trồng rau nhưng kết quả lại 'trồng' được một cộng đồng: giá trị gắn kết con người hóa ra cũng quan trọng như (thậm chí hơn) rau. Ý này khớp với lợi ích 'most importantly' ở đoạn 3.",
-        "theoryTags": ["EN-SK-VSTEP-R1"]
+        "explanation": "_In a busy city, many people do not even know the names of the people living next door. Working side by side in a garden gives them a reason to talk._ → _them_ là những người dân thành phố chưa quen hàng xóm.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-01-6",
+        "prompt": "Which of the following is NOT mentioned in paragraph 4 as a problem for community gardens?",
+        "options": [
+          "Vegetables being stolen by people outside the group",
+          "The loss of land when an owner decides to sell it",
+          "The need to decide who cares for plants at holiday times",
+          "Some members coming less often during hot weather"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Có nhắc: _some gardens have been closed when the owner decided to sell the land_.",
+          "2": "Có nhắc: _who is responsible for the plants during the holidays_.",
+          "3": "Có nhắc: _come less often when the weather gets very hot_."
+        },
+        "explanation": "Đoạn 4 nêu việc chủ đất bán đất, việc phải thống nhất quy định (nước, dụng cụ, chăm cây ngày nghỉ) và thành viên ít đến khi trời nóng. Chuyện bị người ngoài lấy trộm rau không hề được nhắc.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r1-01-7",
+        "prompt": "It can be inferred from paragraph 4 that a community garden is more likely to succeed if",
+        "options": [
+          "it accepts only people who already know how to garden",
+          "the work is fairly shared and clearly planned",
+          "most of the work is done by a few experienced members",
+          "new members join in spring and leave before summer"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bài không đặt yêu cầu kinh nghiệm; đoạn 5 còn nói có khóa học cho người mới.",
+          "2": "Ngược ý: việc dồn cho vài người được nêu như một vấn đề.",
+          "3": "Dùng chi tiết mùa xuân, trời nóng nhưng đảo ý: thành viên đến thưa khi trời nóng là khó khăn."
+        },
+        "explanation": "Đoạn 4 cho thấy việc dồn cho _a few people_ là vấn đề, và _Without good organisation_ thì vườn dễ bị bỏ hoang. Suy ra vườn dễ thành công hơn khi công việc được chia đều và tổ chức rõ ràng.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-01-8",
+        "prompt": "The word “lasting” in paragraph 5 is closest in meaning to",
+        "options": [
+          "spreading",
+          "finishing",
+          "improving",
+          "continuing"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "_spreading_ là lan rộng; câu nói về việc vườn tồn tại được lâu hay không.",
+          "1": "Bẫy từ _last_ (cuối cùng): _lasting_ là kéo dài, không phải kết thúc.",
+          "2": "Vườn có thể tồn tại lâu mà không nhất thiết trở nên tốt hơn."
+        },
+        "explanation": "_A garden that grows slowly, with support from the people around it, has a better chance of lasting._ → có cơ hội tồn tại, tiếp tục lâu dài.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-01-9",
+        "prompt": "Why do experts probably advise talking to neighbours before planting anything?",
+        "options": [
+          "To win local support that helps the garden survive",
+          "To ask neighbours to pay for the land and the water",
+          "To find out which vegetables can be sold to them",
+          "To get official permission to organise courses"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài nói chính quyền có thể cấp đất, nước miễn phí; không nói hàng xóm trả tiền.",
+          "2": "Bài không nói đến việc bán rau.",
+          "3": "Khóa học do chính quyền tổ chức (đoạn 5); hàng xóm không cấp phép."
+        },
+        "explanation": "Ngay sau lời khuyên là câu _A garden that grows slowly, with support from the people around it, has a better chance of lasting._ → nói chuyện trước với hàng xóm để được ủng hộ, nhờ đó vườn bền hơn.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-01-10",
+        "prompt": "Why does the writer end the passage with the gardener’s words?",
+        "options": [
+          "To show that the gardens often fail to produce enough food",
+          "To warn that new members may lose interest in vegetables",
+          "To stress that human connection is a key result of such gardens",
+          "To suggest that local governments should run every garden"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Câu trích không chê sản lượng; _ended up growing a community_ mang nghĩa tích cực.",
+          "1": "Nói về việc thành viên bớt đến là ở đoạn 4, không phải ý của câu trích.",
+          "3": "Bài chỉ nói chính quyền hỗ trợ, không đề nghị họ điều hành mọi vườn."
+        },
+        "explanation": "_We came here to grow vegetables, but we ended up growing a community._ Câu này nhấn mạnh sự gắn kết giữa người với người, khớp với lợi ích được gọi là _perhaps most importantly_ ở đoạn 3.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-r1-02",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 2,
+    "examPart": "vstep.reading.R1",
+    "title": "Mending Things Together: The Repair Café",
+    "passage": "Picture a typical scene. On the first Saturday of the month, the hall behind a small library fills with broken things. People arrive carrying kettles that will not boil, chairs with loose legs, jackets with torn pockets and radios that have been silent for years. They have come to a repair café, a free event where volunteers help visitors to mend their belongings instead of throwing them away.\nThe first repair café was held in Amsterdam in 2009. Its organiser, Martine Postma, felt that many useful objects were ending up in the rubbish simply because their owners did not know how to fix them. At the same time, there were people with exactly those skills, often retired, who were rarely asked to use them. Her idea was to bring the two groups together. It spread quickly, and there are now repair cafés in many countries.\nA visit usually works like this. Guests write their name and the problem on a card at the entrance and then wait for a free volunteer. While they wait, they can have a cup of tea and chat with other people in the queue. When their turn comes, they do not simply hand over the object and leave. Instead, they sit beside the repairer, watch what is happening and, if possible, do part of the work themselves. There is no charge, although many visitors put a few coins in a box to help pay for glue, thread and other materials.\nNot everything can be saved. Some modern products are sealed so tightly that they cannot be opened without damaging them, and spare parts for older machines may be impossible to find. Volunteers are also careful to say that they offer no guarantee. If a repair fails a week later, the owner cannot ask for money back. For safety reasons, some cafés also refuse certain items, such as large machines that use gas.\nEven so, regular visitors say the events are worth attending. The most obvious reason is that mending something is cheaper than buying a new one and creates less waste. However, organisers often mention another effect. A teenager who learns to sew on a button, or a man who discovers that he can replace an electric plug, may feel more confident about trying again at home. Older volunteers, for their part, enjoy being needed and having somewhere to go. One volunteer in our library hall, a former electrician of seventy-four, might explain that he spent two years after retiring with very little to do. “Here,” he might say, “people are pleased to see me, and I go home tired in a good way.”",
+    "questions": [
+      {
+        "id": "vstep-r1-02-1",
+        "prompt": "Which of the following is the best title for the passage?",
+        "options": [
+          "How to Repair Electrical Goods at Home",
+          "Events Where People Learn to Fix What They Own",
+          "Why Modern Products Are So Hard to Mend",
+          "Finding New Paid Jobs for Retired Workers"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bài không hướng dẫn cách sửa đồ điện; việc thay phích cắm chỉ là một ví dụ ở đoạn cuối.",
+          "2": "Đồ hiện đại khó mở chỉ là một hạn chế nêu ở đoạn 4, không phải nội dung cả bài.",
+          "3": "Người về hưu làm tình nguyện (không phải việc làm mới được trả lương) và chỉ là một phần của câu chuyện."
+        },
+        "explanation": "Cả bài xoay quanh _a free event where volunteers help visitors to mend their belongings_: nguồn gốc, cách tổ chức, hạn chế và lợi ích. Chỉ tiêu đề **Events Where People Learn to Fix What They Own** bao quát đủ các ý này.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1",
+          "EN-SK-READ-MAIN-IDEA"
+        ]
+      },
+      {
+        "id": "vstep-r1-02-2",
+        "prompt": "According to paragraph 2, why did Martine Postma start the first repair café?",
+        "options": [
+          "Retired people wanted to earn some extra money from their skills.",
+          "New products in Amsterdam had become too expensive for most people.",
+          "She had many broken objects that she did not know how to repair.",
+          "Things were being thrown away because owners could not fix them."
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài nói người về hưu hiếm khi được nhờ dùng tay nghề, không nhắc đến chuyện kiếm tiền; sự kiện còn miễn phí.",
+          "1": "Giá đồ mới ở Amsterdam không được nhắc đến.",
+          "2": "Dùng đúng ý không biết sửa nhưng gán cho chính bà; bài nói về chủ của nhiều đồ vật nói chung."
+        },
+        "explanation": "Đoạn 2: _many useful objects were ending up in the rubbish simply because their owners did not know how to fix them_. Đây chính là lý do bà nảy ra ý tưởng.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r1-02-3",
+        "prompt": "The word “mend” in paragraph 1 is closest in meaning to",
+        "options": [
+          "repair",
+          "sell",
+          "replace",
+          "collect"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Người đến không mang đồ đi bán; sự kiện giúp họ giữ lại đồ.",
+          "2": "Thay bằng đồ mới trái với mục đích tránh vứt đồ đi.",
+          "3": "Thu gom đồ hỏng không giúp chúng khỏi bị vứt bỏ."
+        },
+        "explanation": "_mend_ = sửa chữa. Manh mối: _help visitors to mend their belongings instead of throwing them away_, và đồ mang đến đều đang hỏng (_kettles that will not boil_). Nghĩa phù hợp là **repair**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-02-4",
+        "prompt": "Which of the following is NOT mentioned as something visitors do at a repair café?",
+        "options": [
+          "Write down what is wrong with their object",
+          "Have a drink and talk while they are waiting",
+          "Buy spare parts from the volunteers",
+          "Carry out some of the repair work themselves"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Có nhắc: _write their name and the problem on a card_.",
+          "1": "Có nhắc: _they can have a cup of tea and chat_.",
+          "3": "Có nhắc: _if possible, do part of the work themselves_."
+        },
+        "explanation": "Đoạn 3 liệt kê: ghi thẻ, chờ và uống trà, ngồi cạnh thợ, tự làm một phần, có thể bỏ tiền vào hộp. Việc **mua linh kiện từ tình nguyện viên** không hề xuất hiện; tiền trong hộp là đóng góp tự nguyện cho vật liệu.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r1-02-5",
+        "prompt": "According to paragraph 3, the money that visitors put in the box is used to",
+        "options": [
+          "pay the volunteers for their time",
+          "help cover the cost of materials",
+          "pay a compulsory fee for each repair",
+          "give refunds when a repair goes wrong"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bài không nói tình nguyện viên được trả công; tiền dùng cho vật liệu.",
+          "2": "Không có phí bắt buộc: _There is no charge_; việc bỏ tiền là tự nguyện.",
+          "3": "Đoạn 4 nói chủ đồ không thể đòi lại tiền; không có quỹ hoàn tiền."
+        },
+        "explanation": "Đoạn 3: _many visitors put a few coins in a box to help pay for glue, thread and other materials_, tức là **giúp trang trải vật liệu sửa chữa**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r1-02-6",
+        "prompt": "The word “It” in the sentence “It spread quickly” in paragraph 2 refers to",
+        "options": [
+          "the idea of bringing the two groups together",
+          "the rubbish that was being produced in Amsterdam",
+          "the skill of mending broken household objects",
+          "the group of people who had already retired"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Vế sau nói nhiều nước có repair café, nên thứ lan rộng không thể là rác.",
+          "2": "Câu liền trước nói về ý tưởng, không phải kỹ năng; kết quả được nêu là có nhiều repair café.",
+          "3": "Một nhóm người không được thay bằng _It_ trong ngữ cảnh này."
+        },
+        "explanation": "Hai câu: _Her idea was to bring the two groups together. It spread quickly_. _It_ thay cho _Her idea_, và vế sau (_there are now repair cafés in many countries_) xác nhận **ý tưởng** đã lan rộng.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-02-7",
+        "prompt": "The word “sealed” in paragraph 4 is closest in meaning to",
+        "options": [
+          "wrapped as a gift",
+          "sold cheaply",
+          "badly damaged",
+          "closed up"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đồ được nói là khó mở do cách chế tạo, không phải do gói quà.",
+          "1": "Giá bán không liên quan đến việc không mở được.",
+          "2": "Đảo ý: hư hại là hậu quả khi cố mở, không phải trạng thái ban đầu."
+        },
+        "explanation": "_sealed_ = được gắn kín. Manh mối ngay sau đó: _sealed so tightly that they cannot be opened without damaging them_. Vậy nghĩa là **closed up**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-02-8",
+        "prompt": "It can be inferred from the passage that a visitor to a repair café",
+        "options": [
+          "is promised a working object by the end of the day",
+          "needs to have some experience of repairing things",
+          "may go home with an object that is still broken",
+          "can leave the object and collect it a week later"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Trái với _Not everything can be saved_ và _they offer no guarantee_.",
+          "1": "Sự kiện dành cho cả người không biết sửa; thiếu niên đến đây mới học đính cúc.",
+          "3": "Trái với _they do not simply hand over the object and leave_; mốc một tuần là nói về việc sửa xong lại hỏng."
+        },
+        "explanation": "Đoạn 4: _Not everything can be saved_, có đồ không mở được, có linh kiện không tìm ra. Suy ra khách **có thể mang về một món đồ vẫn hỏng**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-02-9",
+        "prompt": "What does the former electrician's comment suggest?",
+        "options": [
+          "Volunteering has given him a sense of purpose.",
+          "He finds the repair work too tiring at his age.",
+          "He would like to return to his old paid job.",
+          "He mainly comes to the café to learn new skills."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Hiểu sai _tired in a good way_: đó là cái mệt dễ chịu, không phải lời than.",
+          "2": "Ông kể lúc về hưu ít việc để làm, không nói muốn đi làm lương trở lại.",
+          "3": "Ông là cựu thợ điện đến giúp người khác; điều ông nhắc đến là được mọi người chào đón."
+        },
+        "explanation": "Ông từng có hai năm _with very little to do_, còn ở đây _people are pleased to see me_. Câu trước đó cũng nói _Older volunteers, for their part, enjoy being needed_. Suy ra việc tình nguyện **đem lại cho ông cảm giác sống có ích**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-02-10",
+        "prompt": "Why does the writer mention a teenager and a man replacing a plug in the last paragraph?",
+        "options": [
+          "To prove that young people repair things better than adults",
+          "To warn readers that repairing things at home can be risky",
+          "To show that mending is much cheaper than buying new things",
+          "To show that the events can make people more confident"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài không so sánh tay nghề giữa người trẻ và người lớn.",
+          "1": "Đoạn này mang giọng tích cực, không cảnh báo nguy hiểm.",
+          "2": "Chuyện rẻ hơn là lý do được nêu ở câu trước; hai ví dụ này minh họa tác động khác (_another effect_)."
+        },
+        "explanation": "Hai ví dụ minh họa cho _another effect_: họ _may feel more confident about trying again at home_. Mục đích là cho thấy sự kiện **giúp người ta tự tin hơn**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-r1-03",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 2,
+    "examPart": "vstep.reading.R1",
+    "title": "A Night in Na Suong",
+    "passage": "Na Suong is a small village in the northern mountains, about five hours by bus from the nearest big city. Ten years ago, very few visitors came here. Most families grew rice and corn, and many young people left to find jobs in factories. Today, the village receives several thousand guests a year, and some of those young people have come back. The reason is not a new theme park or a famous monument. It is simply that people are willing to pay to share a few days in the life of a local family.\nThe change began when a local teacher, Mrs Lan, invited two lost cyclists to spend the night in her wooden house. They shared her family's dinner and slept upstairs on thick mats. Before leaving, they asked if they could send their friends. Mrs Lan realised that the things she considered ordinary, such as cooking over a fire or weaving cloth, were interesting to people from outside.\nNow eighteen households offer rooms to travellers. This kind of accommodation is called a homestay. Guests do not simply sleep in the village; they are encouraged to take part in its daily life. In the morning, they may help to pick vegetables or feed the ducks. In the afternoon, an older woman might show them how to colour cloth with leaves from the forest. Evenings are usually spent around the table, where hosts and guests try to understand each other with a few words, a lot of gestures and sometimes a translation app. Many visitors say that these slow, noisy dinners are the part of their trip that they remember best.\nThe village has made some rules to protect its way of life. Each house may take no more than eight guests at a time, so that visitors never outnumber residents. Loud music is not allowed after nine o'clock, and visitors must ask before photographing anyone. A small part of the money from every booking goes into a shared fund, which has already paid for street lights and repairs to the school roof.\nNot everyone is completely happy. Some people complain that rubbish has increased, and a few worry that traditional songs are now performed mainly for tourists rather than at family celebrations. Mrs Lan admits that these concerns are reasonable. However, she points out that before the visitors arrived, many children were not interested in learning the songs at all.\nFor travellers who expect hot showers at any hour and fast internet, Na Suong may be disappointing. For those who are curious and willing to join in, it offers something that large hotels cannot: the feeling of being, for a short time, part of someone else's home.",
+    "questions": [
+      {
+        "id": "vstep-r1-03-1",
+        "prompt": "What is the passage mainly about?",
+        "options": [
+          "Why young people in mountain areas prefer to work in city factories",
+          "How a local teacher built a successful hotel business in her home town",
+          "How welcoming overnight guests has affected life in a mountain village",
+          "The serious problems that tourism always causes for traditional cultures"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Việc người trẻ đi làm nhà máy chỉ là bối cảnh ở đoạn 1, không được phân tích.",
+          "1": "Cô Lan khởi đầu mô hình homestay, nhưng không hề xây khách sạn; bài nói về cả làng.",
+          "3": "Vấn đề chỉ nằm ở đoạn 5 và bài không nói du lịch luôn gây hại."
+        },
+        "explanation": "Bài đi từ việc làng đổi thay (_Today, the village receives several thousand guests a year_), cách homestay hoạt động, quy định, đến những lo ngại. Ý bao trùm là việc đón khách ở qua đêm đã tác động thế nào đến làng.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1",
+          "EN-SK-READ-MAIN-IDEA"
+        ]
+      },
+      {
+        "id": "vstep-r1-03-2",
+        "prompt": "According to paragraph 2, what did Mrs Lan come to understand?",
+        "options": [
+          "Visitors could find her everyday activities attractive.",
+          "Cyclists often lost their way on roads near her village.",
+          "Her wooden house was too small to receive more guests.",
+          "Local families should stop cooking their meals over a fire."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chỉ có hai người đi xe đạp bị lạc; bài không nói chuyện này xảy ra thường xuyên.",
+          "2": "Bài không đề cập nhà cô quá nhỏ.",
+          "3": "Ngược lại, nấu ăn bằng bếp lửa là điều khách thấy thú vị."
+        },
+        "explanation": "_Mrs Lan realised that the things she considered ordinary, such as cooking over a fire or weaving cloth, were interesting to people from outside._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r1-03-3",
+        "prompt": "The word “ordinary” in paragraph 2 is closest in meaning to",
+        "options": [
+          "important",
+          "difficult",
+          "ancient",
+          "normal"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "_important_ là quan trọng, không phải nghĩa của từ này; ý câu là việc quen thuộc lại thành thú vị.",
+          "1": "Dệt vải có thể khó, nhưng _ordinary_ không mang nghĩa đó.",
+          "2": "_ancient_ là cổ xưa, không phải nghĩa của _ordinary_."
+        },
+        "explanation": "_the things she considered ordinary ... were interesting to people from outside_: những việc cô coi là bình thường hằng ngày lại hấp dẫn người ngoài, nên _ordinary_ nghĩa là \"bình thường\".",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-03-4",
+        "prompt": "Which of the following is NOT mentioned as something guests may do in Na Suong?",
+        "options": [
+          "Help to collect vegetables",
+          "Plant rice with local farmers",
+          "Give food to farm birds",
+          "Learn a way of dyeing cloth"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Có nhắc: _they may help to pick vegetables_.",
+          "2": "Có nhắc: _feed the ducks_.",
+          "3": "Có nhắc: _show them how to colour cloth with leaves from the forest_."
+        },
+        "explanation": "Đoạn 3 nêu _pick vegetables_, _feed the ducks_ và _colour cloth with leaves from the forest_. Cấy lúa không được nhắc đến là hoạt động của khách (lúa chỉ xuất hiện ở đoạn 1 về nghề của dân làng).",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r1-03-5",
+        "prompt": "Why does the village limit the number of guests in each house?",
+        "options": [
+          "To make sure that every guest has a private room",
+          "To keep the price of an overnight stay fairly high",
+          "To reduce the noise that visitors make late at night",
+          "To stop tourists from outnumbering local people"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài không nói gì về phòng riêng.",
+          "1": "Bài không đề cập đến giá phòng.",
+          "2": "Tiếng ồn được xử lý bằng một quy định khác: cấm nhạc lớn sau chín giờ."
+        },
+        "explanation": "_Each house may take no more than eight guests at a time, so that visitors never outnumber residents._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r1-03-6",
+        "prompt": "The word “which” in paragraph 4 refers to",
+        "options": [
+          "the small part",
+          "the shared fund",
+          "every booking",
+          "the village"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Mệnh đề quan hệ đứng ngay sau _a shared fund_ và nói về nơi đã chi trả công trình.",
+          "2": "Một lượt đặt phòng không thể tự trả tiền đèn đường và mái trường.",
+          "3": "_village_ không nằm trong câu chứa _which_."
+        },
+        "explanation": "_A small part of the money from every booking goes into a shared fund, which has already paid for street lights and repairs to the school roof._ Đại từ _which_ thay cho quỹ chung vừa nhắc ngay trước nó.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-03-7",
+        "prompt": "The word “concerns” in paragraph 5 is closest in meaning to",
+        "options": [
+          "businesses",
+          "interests",
+          "worries",
+          "rules"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "_concerns_ có thể nghĩa là doanh nghiệp, nhưng ở đây chỉ các lời phàn nàn, lo lắng.",
+          "1": "Đây không phải sự quan tâm thích thú mà là điều khiến người ta lo.",
+          "3": "Quy định được nói ở đoạn 4, còn _these concerns_ trỏ về lời phàn nàn và lo ngại."
+        },
+        "explanation": "_these concerns_ nhắc lại hai ý trước đó: _Some people complain that rubbish has increased, and a few worry that traditional songs are now performed mainly for tourists_. Vậy từ này nghĩa là \"mối lo\".",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-03-8",
+        "prompt": "What can be inferred from Mrs Lan's comment about traditional songs?",
+        "options": [
+          "Tourism may have given children a reason to learn them.",
+          "Children used to enjoy the songs more than they do now.",
+          "Visitors should not be allowed to listen to the songs.",
+          "Families no longer hold any celebrations in the village."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Cô nói trước khi có khách, nhiều trẻ em hoàn toàn không muốn học.",
+          "2": "Cô không đề nghị cấm khách nghe.",
+          "3": "Bài chỉ nói bài hát giờ chủ yếu diễn cho khách, không nói lễ gia đình đã mất."
+        },
+        "explanation": "_before the visitors arrived, many children were not interested in learning the songs at all_ → cô ngầm cho rằng du khách đến đã giúp trẻ em quan tâm hơn.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-03-9",
+        "prompt": "Which of the following travellers would probably enjoy Na Suong the most?",
+        "options": [
+          "A manager who needs fast internet for online meetings",
+          "A couple who want to relax without meeting anyone",
+          "A student keen to try new tasks with a local family",
+          "A group of friends who enjoy loud music until midnight"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn cuối cảnh báo người cần internet nhanh có thể thất vọng.",
+          "1": "Làng khuyến khích khách tham gia sinh hoạt chung, không phải nghỉ biệt lập.",
+          "3": "Làng cấm nhạc lớn sau chín giờ tối."
+        },
+        "explanation": "_For those who are curious and willing to join in, it offers something that large hotels cannot_ → người tò mò và sẵn sàng tham gia sẽ hợp nhất.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
+      },
+      {
+        "id": "vstep-r1-03-10",
+        "prompt": "How does the writer present homestay tourism in Na Suong?",
+        "options": [
+          "As broadly positive, though not without drawbacks",
+          "As a failure that the village ought to bring to an end",
+          "As a perfect model with no problems worth mentioning",
+          "As mainly a way for a few families to become rich"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài nêu nhiều lợi ích và không hề đề nghị chấm dứt.",
+          "2": "Đoạn 5 nêu rõ rác tăng và lo ngại về văn hóa.",
+          "3": "Quỹ chung phục vụ cả làng; bài không nói vài gia đình làm giàu."
+        },
+        "explanation": "Tác giả nêu lợi ích (_some of those young people have come back_) và cả mặt trái (_Not everyone is completely happy_), rồi kết luận tích cực: _it offers something that large hotels cannot_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R1"
+        ]
       }
     ]
   }

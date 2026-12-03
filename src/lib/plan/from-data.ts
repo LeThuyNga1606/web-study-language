@@ -8,7 +8,7 @@ export type PlanLessonMeta = { id: string; title: string; kind: "foundation" | "
 const STEPS = ["theory", "exercises", "apply", "summary"] as const;
 
 /** Lập kế hoạch từ dữ liệu học hiện tại. Trả về null nếu chưa đặt ngày thi. */
-export function planFromData(data: CourseData, lessons: PlanLessonMeta[], mockId: string | undefined, now = new Date()): { plan: Plan; today: string } | null {
+export function planFromData(data: CourseData, lessons: PlanLessonMeta[], mockIds: string[], now = new Date()): { plan: Plan; today: string } | null {
   const s = getSettings(data);
   if (!s.examDate) return null;
   const today = todayKey(now);
@@ -19,6 +19,6 @@ export function planFromData(data: CourseData, lessons: PlanLessonMeta[], mockId
   });
   return {
     today,
-    plan: buildPlan({ today, examDate: s.examDate, minutesPerDay: s.minutesPerDay, restDays: s.restDays, lessons: items, hasMock: !!mockId, mockId }),
+    plan: buildPlan({ today, examDate: s.examDate, minutesPerDay: s.minutesPerDay, restDays: s.restDays, lessons: items, hasMock: mockIds.length > 0, mockIds }),
   };
 }

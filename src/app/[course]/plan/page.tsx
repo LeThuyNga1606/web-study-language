@@ -29,7 +29,7 @@ async function PlanPageContent({ params }: PageProps<"/[course]/plan">) {
   return (
     <>
       <PageHeader title="Kế hoạch học" subtitle="Lịch từng ngày từ nay đến ngày thi. Tự tính lại theo tiến độ thật của bạn." />
-      <PlanView course={course} courseId={COURSES[course].id} lessons={lessons} mockId={mocks[0]?.id} />
+      <PlanView course={course} courseId={COURSES[course].id} lessons={lessons} mockIds={mocks.map((m) => m.id)} />
     </>
   );
 }

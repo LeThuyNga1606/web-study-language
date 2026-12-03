@@ -6,6 +6,7 @@ import { ChevronLeft } from "lucide-react";
 import { COURSES, isCourseSlug } from "@/lib/courses";
 import { getAvailableLessons, getCourse, getLesson, getTheoryIndex } from "@/lib/content";
 import { LessonProvider } from "@/components/lesson-context";
+import { prerequisites } from "@/lib/lesson-lock";
 import { LessonGate, LessonStepper } from "@/components/lesson-progress";
 import { PinyinToggle } from "@/components/pinyin-toggle";
 
@@ -35,7 +36,7 @@ async function LessonLayoutContent({ children, params }: LayoutProps<"/[course]/
 
   const { ref, lesson } = bundle;
   const ordered = info.lessons.toSorted((a, b) => a.order - b.order).filter((l) => available.includes(l.id));
-  const previous = ordered.slice(0, ordered.findIndex((l) => l.id === ref.id)).map((l) => ({ id: l.id, title: l.title }));
+  const previous = prerequisites(ordered, ref.id).map((l) => ({ id: l.id, title: l.title }));
   const lang = info.language;
 
   return (

@@ -5,7 +5,12 @@
     "skill": "vocabulary",
     "difficulty": 1,
     "prompt": "Thanks to a recent ___ in medical technology, doctors can now detect the disease much earlier.",
-    "options": ["breakthrough", "gadget", "upgrade", "surveillance"],
+    "options": [
+      "breakthrough",
+      "gadget",
+      "upgrade",
+      "surveillance"
+    ],
     "answer": 0,
     "optionNotes": {
       "1": "_gadget_ = đồ công nghệ nhỏ, không dùng để chỉ một tiến bộ khoa học.",
@@ -13,7 +18,9 @@
       "3": "_surveillance_ = sự giám sát, sai nghĩa."
     },
     "explanation": "Collocation **a breakthrough in + lĩnh vực** = bước đột phá trong lĩnh vực nào đó; hợp với ý “giúp phát hiện bệnh sớm hơn”.",
-    "theoryTags": ["EN-VO-U04"]
+    "theoryTags": [
+      "EN-VO-U04"
+    ]
   },
   {
     "id": "u04-q02",
@@ -21,26 +28,41 @@
     "skill": "vocabulary",
     "difficulty": 1,
     "prompt": "Floppy disks are now ___; hardly anyone uses them any more.",
-    "options": ["obsolete", "wireless", "user-friendly", "cutting-edge"],
-    "answer": 0,
+    "options": [
+      "user-friendly",
+      "wireless",
+      "cutting-edge",
+      "obsolete"
+    ],
+    "answer": 3,
     "optionNotes": {
+      "0": "_user-friendly_ = dễ dùng; trái với ý “không ai dùng nữa”.",
       "1": "_wireless_ = không dây — không liên quan tới việc ít người còn dùng.",
-      "2": "_user-friendly_ = dễ dùng; trái với ý “không ai dùng nữa”.",
-      "3": "_cutting-edge_ = tiên tiến nhất — trái nghĩa với đĩa mềm."
+      "2": "_cutting-edge_ = tiên tiến nhất — trái nghĩa với đĩa mềm."
     },
     "explanation": "Vế sau _hardly anyone uses them any more_ cho thấy công nghệ này đã **lỗi thời** → **obsolete**.",
-    "theoryTags": ["EN-VO-U04"]
+    "theoryTags": [
+      "EN-VO-U04"
+    ]
   },
   {
     "id": "u04-q03",
     "type": "word_bank_fill",
     "skill": "vocabulary",
     "difficulty": 2,
-    "bank": ["rely on", "keep up with", "hack into", "glued to", "download"],
+    "bank": [
+      "hack into",
+      "glued to",
+      "rely on",
+      "keep up with",
+      "download"
+    ],
     "prompt": "Many teenagers are ___ their screens and hardly notice what is happening around them.",
-    "answer": 3,
-    "explanation": "**be glued to + màn hình** = dán mắt vào màn hình, không rời ra được. Các cụm khác không đi với _their screens_ theo cách này: _rely on_ (phụ thuộc, cần chủ thể phụ thuộc), _keep up with_ (theo kịp), _hack into_ (xâm nhập — không hợp “notice what is happening”), và _download_ là động từ thường, không đi sau _are_ như vậy.",
-    "theoryTags": ["EN-VO-U04"]
+    "answer": 1,
+    "explanation": "**be glued to + màn hình** = dán mắt vào màn hình, không rời ra được. Các lựa chọn khác (_rely on, keep up with, hack into, download_) đều ở dạng nguyên mẫu nên không đứng sau _are_ được, và nghĩa cũng không khớp với _hardly notice what is happening_.",
+    "theoryTags": [
+      "EN-VO-U04"
+    ]
   },
   {
     "id": "u04-q04",
@@ -49,15 +71,21 @@
     "difficulty": 2,
     "prompt": "Which collocations are used correctly? Choose ALL correct answers.",
     "options": [
-      "suffer a data breach",
-      "rely technology",
       "make a breakthrough",
       "be addicted with online games",
-      "install some software"
+      "rely technology",
+      "install some software",
+      "suffer a data breach"
     ],
-    "answers": [0, 2, 4],
+    "answers": [
+      0,
+      3,
+      4
+    ],
     "explanation": "**suffer a data breach**, **make a breakthrough** và **install some software** đều đúng. _rely technology_ thiếu giới từ → **rely on** technology; _addicted with_ sai giới từ → **addicted to**.",
-    "theoryTags": ["EN-VO-U04"]
+    "theoryTags": [
+      "EN-VO-U04"
+    ]
   },
   {
     "id": "u04-q05",
@@ -67,7 +95,9 @@
     "statement": "Câu sau dùng từ đúng: “I bought a new software yesterday, so I need to install it.”",
     "answer": false,
     "explanation": "**software** là danh từ **không đếm được**, không đi với _a_. Câu đúng: _I bought some new software yesterday_ hoặc _a new piece of software_.",
-    "theoryTags": ["EN-VO-U04"]
+    "theoryTags": [
+      "EN-VO-U04"
+    ]
   },
   {
     "id": "u04-q06",
@@ -75,9 +105,13 @@
     "skill": "vocabulary",
     "difficulty": 2,
     "prompt": "He is addicted ___ online games and often plays until 3 a.m.",
-    "accepted": ["to"],
+    "accepted": [
+      "to"
+    ],
     "explanation": "**addicted to** + danh từ/V-ing (nghiện cái gì). Lỗi phổ biến là dùng _with_ hoặc _in_ do dịch từ tiếng Việt.",
-    "theoryTags": ["EN-VO-U04"]
+    "theoryTags": [
+      "EN-VO-U04"
+    ]
   },
   {
     "id": "u04-q07",
@@ -85,15 +119,22 @@
     "skill": "grammar",
     "difficulty": 1,
     "prompt": "The engineer ___ designed this app has won an international award.",
-    "options": ["who", "whose", "whom", "where"],
-    "answer": 0,
+    "options": [
+      "where",
+      "who",
+      "whose",
+      "whom"
+    ],
+    "answer": 1,
     "optionNotes": {
-      "1": "_whose_ phải có danh từ theo sau (whose app…); ở đây theo sau là động từ _designed_.",
-      "2": "_whom_ chỉ làm tân ngữ; ở đây đại từ là chủ ngữ của _designed_.",
-      "3": "_where_ chỉ nơi chốn, không thay cho người."
+      "0": "_where_ chỉ nơi chốn, không thay cho người.",
+      "2": "_whose_ phải có danh từ theo sau (whose app…); ở đây theo sau là động từ _designed_.",
+      "3": "_whom_ chỉ làm tân ngữ; ở đây đại từ là chủ ngữ của _designed_."
     },
     "explanation": "_The engineer_ là người và làm **chủ ngữ** của _designed_ → **who** (có thể dùng that).",
-    "theoryTags": ["EN-GR-REL-DEFINING"]
+    "theoryTags": [
+      "EN-GR-REL-DEFINING"
+    ]
   },
   {
     "id": "u04-q08",
@@ -101,15 +142,22 @@
     "skill": "grammar",
     "difficulty": 2,
     "prompt": "A company ___ website crashes every day will quickly lose its customers.",
-    "options": ["whose", "who", "which", "that"],
+    "options": [
+      "whose",
+      "who",
+      "that",
+      "which"
+    ],
     "answer": 0,
     "optionNotes": {
       "1": "_who_ chỉ người, và sau nó phải là động từ, không phải danh từ _website_.",
-      "2": "_which website crashes_ sai: thiếu ý sở hữu “website của công ty”.",
-      "3": "_that_ không đi trước danh từ _website_ để chỉ sở hữu."
+      "2": "_that_ không đi trước danh từ _website_ để chỉ sở hữu.",
+      "3": "_which website crashes_ sai: thiếu ý sở hữu “website của công ty”."
     },
     "explanation": "“Website **của** công ty” là quan hệ **sở hữu** và theo sau chỗ trống là **danh từ** (_website_) → **whose**.",
-    "theoryTags": ["EN-GR-REL-DEFINING"]
+    "theoryTags": [
+      "EN-GR-REL-DEFINING"
+    ]
   },
   {
     "id": "u04-q09",
@@ -117,15 +165,22 @@
     "skill": "grammar",
     "difficulty": 2,
     "prompt": "I still remember the day ___ I got my first smartphone.",
-    "options": ["when", "where", "who", "whose"],
-    "answer": 0,
+    "options": [
+      "whose",
+      "who",
+      "where",
+      "when"
+    ],
+    "answer": 3,
     "optionNotes": {
-      "1": "_where_ chỉ nơi chốn; _the day_ là thời gian.",
-      "2": "_who_ chỉ người.",
-      "3": "_whose_ chỉ sở hữu và cần danh từ theo sau."
+      "0": "_whose_ chỉ sở hữu và cần danh từ theo sau.",
+      "1": "_who_ chỉ người.",
+      "2": "_where_ chỉ nơi chốn; _the day_ là thời gian."
     },
     "explanation": "Danh từ chỉ **thời gian** (_the day_) → **when** (cũng có thể dùng that hoặc bỏ hẳn).",
-    "theoryTags": ["EN-GR-REL-DEFINING"]
+    "theoryTags": [
+      "EN-GR-REL-DEFINING"
+    ]
   },
   {
     "id": "u04-q10",
@@ -135,7 +190,9 @@
     "statement": "Câu sau đúng ngữ pháp: “The laptop that I bought it last week is already broken.”",
     "answer": false,
     "explanation": "Sai: _that_ đã là tân ngữ của _bought_ nên **không nhắc lại _it_**. Câu đúng: _The laptop (that) I bought last week is already broken._",
-    "theoryTags": ["EN-GR-REL-DEFINING"]
+    "theoryTags": [
+      "EN-GR-REL-DEFINING"
+    ]
   },
   {
     "id": "u04-q11",
@@ -143,9 +200,13 @@
     "skill": "grammar",
     "difficulty": 2,
     "prompt": "My smartphone, ___ I bought only a year ago, is already very slow.",
-    "accepted": ["which"],
+    "accepted": [
+      "which"
+    ],
     "explanation": "_My smartphone_ đã xác định (có _my_) và mệnh đề nằm giữa **hai dấu phẩy** → mệnh đề không xác định, chỉ dùng **which** (không dùng that, không bỏ đại từ).",
-    "theoryTags": ["EN-GR-REL-NONDEFINING"]
+    "theoryTags": [
+      "EN-GR-REL-NONDEFINING"
+    ]
   },
   {
     "id": "u04-q12",
@@ -153,15 +214,22 @@
     "skill": "grammar",
     "difficulty": 2,
     "prompt": "Our school, ___ was founded in 1990, has just opened a new computer lab.",
-    "options": ["which", "that", "what", "who"],
-    "answer": 0,
+    "options": [
+      "what",
+      "which",
+      "that",
+      "who"
+    ],
+    "answer": 1,
     "optionNotes": {
-      "1": "_that_ không được dùng sau dấu phẩy trong mệnh đề không xác định.",
-      "2": "_what_ không phải đại từ quan hệ ở vị trí này.",
+      "0": "_what_ không phải đại từ quan hệ ở vị trí này.",
+      "2": "_that_ không được dùng sau dấu phẩy trong mệnh đề không xác định.",
       "3": "_who_ chỉ người; _school_ ở đây là vật/tổ chức."
     },
     "explanation": "Mệnh đề có **dấu phẩy** và nói về vật (_our school_) → **which**.",
-    "theoryTags": ["EN-GR-REL-NONDEFINING"]
+    "theoryTags": [
+      "EN-GR-REL-NONDEFINING"
+    ]
   },
   {
     "id": "u04-q13",
@@ -169,15 +237,22 @@
     "skill": "grammar",
     "difficulty": 3,
     "prompt": "Find the INCORRECT part: “**(A) My brother,** **(B) that works as a programmer,** **(C) has designed** **(D) a new game.**”",
-    "options": ["(A) My brother,", "(B) that works as a programmer,", "(C) has designed", "(D) a new game."],
-    "answer": 1,
+    "options": [
+      "(A) My brother,",
+      "(D) a new game.",
+      "(B) that works as a programmer,",
+      "(C) has designed"
+    ],
+    "answer": 2,
     "optionNotes": {
       "0": "_My brother_ là danh từ đã xác định nên đứng trước mệnh đề không xác định là đúng.",
-      "2": "_has designed_ là động từ chính của câu, chia đúng với chủ ngữ số ít _My brother_.",
-      "3": "_a new game_ là tân ngữ, đúng."
+      "1": "_a new game_ là tân ngữ, đúng.",
+      "3": "_has designed_ là động từ chính của câu, chia đúng với chủ ngữ số ít _My brother_."
     },
     "explanation": "Mệnh đề không xác định (có dấu phẩy) **không dùng that**: phải là _My brother, **who** works as a programmer, has designed a new game._",
-    "theoryTags": ["EN-GR-REL-NONDEFINING"]
+    "theoryTags": [
+      "EN-GR-REL-NONDEFINING"
+    ]
   },
   {
     "id": "u04-q14",
@@ -185,15 +260,22 @@
     "skill": "grammar",
     "difficulty": 2,
     "prompt": "The man ___ the new software is my uncle.",
-    "options": ["developing", "developed", "to develop", "was developing"],
+    "options": [
+      "developing",
+      "develops",
+      "developed",
+      "was developing"
+    ],
     "answer": 0,
     "optionNotes": {
-      "1": "_developed_ là bị động — người đàn ông không “bị phát triển”.",
-      "2": "_to develop_ chỉ dùng sau the first/last/only…; ở đây không có, và còn làm đổi nghĩa.",
+      "1": "_develops_ là động từ đã chia; muốn dùng phải có đại từ quan hệ: _the man who develops…_",
+      "2": "_developed_ là bị động — người đàn ông không “bị phát triển”.",
       "3": "_was developing_ tạo hai động từ chia liền nhau (_The man was developing … is my uncle_), sai cấu trúc."
     },
     "explanation": "Rút gọn từ _The man **who is developing** the new software_: chủ động, đang diễn ra → **V-ing (developing)**.",
-    "theoryTags": ["EN-GR-REL-REDUCED"]
+    "theoryTags": [
+      "EN-GR-REL-REDUCED"
+    ]
   },
   {
     "id": "u04-q15",
@@ -201,28 +283,67 @@
     "skill": "grammar",
     "difficulty": 2,
     "prompt": "Apps ___ for young children must protect their personal data.",
-    "options": ["designed", "designing", "design", "to design"],
-    "answer": 0,
+    "options": [
+      "design",
+      "designed",
+      "designing",
+      "to design"
+    ],
+    "answer": 1,
     "optionNotes": {
-      "1": "_designing_ là chủ động — ứng dụng không tự “thiết kế”, nó **được thiết kế**.",
-      "2": "Động từ nguyên mẫu không đứng sau danh từ ở vị trí này.",
+      "0": "Động từ nguyên mẫu không đứng sau danh từ ở vị trí này.",
+      "2": "_designing_ là chủ động — ứng dụng không tự “thiết kế”, nó **được thiết kế**.",
       "3": "_to design_ không phù hợp: không có the first/the only… và làm đổi nghĩa."
     },
     "explanation": "Rút gọn từ _Apps **which are designed** for young children_: bị động → **V-ed (designed)**.",
-    "theoryTags": ["EN-GR-REL-REDUCED"]
+    "theoryTags": [
+      "EN-GR-REL-REDUCED"
+    ]
   },
   {
     "id": "u04-q16",
     "type": "reorder",
     "skill": "grammar",
     "difficulty": 3,
-    "tokens": ["The", "robot", "cleaning", "our", "house", "was", "made", "in", "Japan"],
+    "tokens": [
+      "in",
+      "Japan",
+      "made",
+      "The",
+      "house",
+      "cleaning",
+      "was",
+      "robot",
+      "our"
+    ],
     "accepted": [
-      ["The", "robot", "cleaning", "our", "house", "was", "made", "in", "Japan"],
-      ["The", "robot", "made", "in", "Japan", "was", "cleaning", "our", "house"]
+      [
+        "The",
+        "robot",
+        "cleaning",
+        "our",
+        "house",
+        "was",
+        "made",
+        "in",
+        "Japan"
+      ],
+      [
+        "The",
+        "robot",
+        "made",
+        "in",
+        "Japan",
+        "was",
+        "cleaning",
+        "our",
+        "house"
+      ]
     ],
     "explanation": "Hai cách đều đúng: _The robot **cleaning** our house was made in Japan_ (V-ing chủ động rút gọn từ _which is cleaning_) hoặc _The robot **made** in Japan was cleaning our house_ (V-ed bị động rút gọn từ _which was made_). Ở cả hai câu, cụm rút gọn đứng ngay sau danh từ _robot_.",
-    "theoryTags": ["EN-GR-REL-REDUCED"]
+    "theoryTags": [
+      "EN-GR-REL-REDUCED"
+    ]
   },
   {
     "id": "u04-q17",
@@ -230,9 +351,13 @@
     "skill": "grammar",
     "difficulty": 2,
     "prompt": "Many people ___ (live) in big cities rely on delivery apps. (Reduce the relative clause: write ONE word.)",
-    "accepted": ["living"],
+    "accepted": [
+      "living"
+    ],
     "explanation": "Từ _people **who live** in big cities_ → chủ động, trạng thái/thói quen → **V-ing**: _living_.",
-    "theoryTags": ["EN-GR-REL-REDUCED"]
+    "theoryTags": [
+      "EN-GR-REL-REDUCED"
+    ]
   },
   {
     "id": "u04-q18",
@@ -241,16 +366,23 @@
     "difficulty": 4,
     "prompt": "Which sentences are grammatically correct? Choose ALL correct answers.",
     "options": [
-      "The woman who she invented the device won a prize.",
-      "The tablet, which my sister gave me, has a cracked screen.",
       "Students whose phones ring in class will be asked to leave.",
+      "The tablet, which my sister gave me, has a cracked screen.",
+      "The new laptop is the one I told you about.",
+      "The woman who she invented the device won a prize.",
       "The software that we installed it yesterday is faulty.",
-      "Social media, that millions of people use daily, has changed communication.",
-      "The new laptop is the one I told you about."
+      "Social media, that millions of people use daily, has changed communication."
     ],
-    "answers": [1, 2, 5],
-    "explanation": "(1) thừa _she_ ✗ (_who_ đã là chủ ngữ). (2) mệnh đề không xác định, phẩy hai đầu, which ✓. (3) _whose phones_ chỉ sở hữu ✓. (4) thừa _it_ ✗. (5) sau dấu phẩy không dùng _that_ ✗ (phải là _which_). (6) _the one (that) I told you about_ — đại từ tân ngữ được bỏ, giới từ _about_ ở cuối ✓.",
-    "theoryTags": ["EN-GR-REL-DEFINING", "EN-GR-REL-NONDEFINING"]
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "(D) thừa _she_ ✗ (_who_ đã là chủ ngữ). (B) mệnh đề không xác định, phẩy hai đầu, which ✓. (A) _whose phones_ chỉ sở hữu ✓. (E) thừa _it_ ✗. (F) sau dấu phẩy không dùng _that_ ✗ (phải là _which_). (C) _the one (that) I told you about_ — đại từ tân ngữ được bỏ, giới từ _about_ ở cuối ✓.",
+    "theoryTags": [
+      "EN-GR-REL-DEFINING",
+      "EN-GR-REL-NONDEFINING"
+    ]
   },
   {
     "id": "u04-q19",
@@ -258,15 +390,22 @@
     "skill": "grammar",
     "difficulty": 3,
     "prompt": "He failed his driving test for the third time, ___ surprised nobody.",
-    "options": ["which", "that", "what", "who"],
-    "answer": 0,
+    "options": [
+      "that",
+      "what",
+      "who",
+      "which"
+    ],
+    "answer": 3,
     "optionNotes": {
-      "1": "_that_ không dùng sau dấu phẩy và không thay cho cả mệnh đề.",
-      "2": "_what_ không dùng làm đại từ quan hệ chỉ cả mệnh đề.",
-      "3": "_who_ chỉ người, mà ở đây nói về cả sự việc."
+      "0": "_that_ không dùng sau dấu phẩy và không thay cho cả mệnh đề.",
+      "1": "_what_ không dùng làm đại từ quan hệ chỉ cả mệnh đề.",
+      "2": "_who_ chỉ người, mà ở đây nói về cả sự việc."
     },
     "explanation": "Đại từ chỉ **cả mệnh đề trước** (việc anh ấy trượt lần thứ ba) → **, which** + động từ số ít.",
-    "theoryTags": ["EN-GR-REL-NONDEFINING"]
+    "theoryTags": [
+      "EN-GR-REL-NONDEFINING"
+    ]
   },
   {
     "id": "u04-q20",
@@ -275,19 +414,21 @@
     "difficulty": 3,
     "prompt": "In which sentence can the relative pronoun in brackets be omitted?",
     "options": [
-      "The man (who) lives next door is a hacker.",
-      "The game (that) I downloaded yesterday is great.",
       "The device (which) controls the heating is wireless.",
-      "My phone, (which) I bought in 2022, is slow."
+      "My phone, (which) I bought in 2022, is slow.",
+      "The game (that) I downloaded yesterday is great.",
+      "The man (who) lives next door is a hacker."
     ],
-    "answer": 1,
+    "answer": 2,
     "optionNotes": {
-      "0": "_who_ là chủ ngữ của _lives_ → không được bỏ.",
-      "2": "_which_ là chủ ngữ của _controls_ → không được bỏ.",
-      "3": "Mệnh đề không xác định (có dấu phẩy) → không được bỏ đại từ."
+      "0": "_which_ là chủ ngữ của _controls_ → không được bỏ.",
+      "1": "Mệnh đề không xác định (có dấu phẩy) → không được bỏ đại từ.",
+      "3": "_who_ là chủ ngữ của _lives_ → không được bỏ."
     },
-    "explanation": "Chỉ bỏ được đại từ khi nó là **tân ngữ** trong mệnh đề **xác định**. Ở câu 2, _that_ là tân ngữ của _downloaded_ (sau nó là chủ ngữ _I_).",
-    "theoryTags": ["EN-GR-REL-DEFINING"]
+    "explanation": "Chỉ bỏ được đại từ khi nó là **tân ngữ** trong mệnh đề **xác định**. Ở câu C, _that_ là tân ngữ của _downloaded_ (sau nó là chủ ngữ _I_).",
+    "theoryTags": [
+      "EN-GR-REL-DEFINING"
+    ]
   },
   {
     "id": "u04-q21",
@@ -297,39 +438,58 @@
     "statement": "Hai câu có nghĩa giống nhau: “The report written by the experts was published online.” = “The report which was written by the experts was published online.”",
     "answer": true,
     "explanation": "Đúng. _which was written_ là mệnh đề quan hệ bị động; bỏ **which + was** còn lại **V-ed (written)** — cách rút gọn chuẩn.",
-    "theoryTags": ["EN-GR-REL-REDUCED"]
+    "theoryTags": [
+      "EN-GR-REL-REDUCED"
+    ]
   },
   {
     "id": "u04-q22",
     "type": "word_bank_fill",
     "skill": "grammar",
     "difficulty": 2,
-    "bank": ["where", "who", "whose", "whom"],
+    "bank": [
+      "who",
+      "where",
+      "whom",
+      "whose"
+    ],
     "prompt": "Silicon Valley is the region ___ many global tech companies have their headquarters.",
-    "answer": 0,
+    "answer": 1,
     "explanation": "_the region_ chỉ nơi chốn và mệnh đề sau có đủ chủ ngữ + động từ (_companies have_) → **where** (= in which). _who/whom_ chỉ người; _whose_ cần danh từ theo sau.",
-    "theoryTags": ["EN-GR-REL-DEFINING"]
+    "theoryTags": [
+      "EN-GR-REL-DEFINING"
+    ]
   },
   {
     "id": "u04-q23",
     "type": "passage_sentence_fill",
     "skill": "writing",
     "difficulty": 4,
-    "examPart": "vstep.writing.T2",
+    "examPart": "vstep.writing.W2",
     "passage": "Online shopping has changed the way we buy things. [1] it saves time and money, since customers can compare prices without leaving home. [2], it offers a wider choice, including products that are not sold in local shops. [3], there are some drawbacks. Shoppers cannot touch or try on items, [4] often leads to disappointment. Moreover, people [5] personal data to online stores risk having it stolen.",
     "options": [
-      "One clear advantage of online shopping is that",
-      "In addition",
-      "On the other hand",
-      "which",
       "giving",
       "Therefore",
+      "One clear advantage of online shopping is that",
       "that",
-      "who giving"
+      "who giving",
+      "which",
+      "In addition",
+      "On the other hand"
     ],
-    "answers": [0, 1, 2, 3, 4],
+    "answers": [
+      2,
+      6,
+      7,
+      5,
+      0
+    ],
     "explanation": "[1] Câu mở đầu thân bài nêu ưu điểm, có _it saves…_ làm mệnh đề sau _is that_. [2] Thêm một ưu điểm nữa → _In addition_ (bổ sung); _Therefore_ chỉ kết quả nên không hợp. [3] Chuyển sang mặt tiêu cực → _On the other hand_. [4] Sau dấu phẩy, nói về cả sự việc “không thể sờ/thử đồ” → _, which often leads to…_ (không dùng _that_ sau dấu phẩy). [5] _people giving personal data_ là cụm V-ing rút gọn từ _people who give…_; _who giving_ sai cấu trúc.",
-    "theoryTags": ["EN-WR-T2-ADV-DISADV", "EN-GR-REL-NONDEFINING", "EN-GR-REL-REDUCED"]
+    "theoryTags": [
+      "EN-WR-T2-ADV-DISADV",
+      "EN-GR-REL-NONDEFINING",
+      "EN-GR-REL-REDUCED"
+    ]
   },
   {
     "id": "u04-q24",
@@ -345,36 +505,40 @@
         "prompt": "What is the passage mainly about?",
         "options": [
           "The benefits and risks of smart-home technology and how to use it sensibly",
-          "How to install a smart thermostat in an ordinary apartment",
           "Why elderly people should live alone with smart sensors",
-          "The reasons why smart devices should be banned"
+          "The reasons why smart devices should be banned",
+          "How to install a smart thermostat in an ordinary apartment"
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "Máy điều nhiệt chỉ là một ví dụ; bài không hướng dẫn cài đặt.",
-          "2": "Cảm biến cho người già chỉ là một lợi ích được nhắc ở đoạn 2.",
-          "3": "Đoạn cuối nói rõ chuyên gia _do not suggest rejecting_ công nghệ — trái với việc cấm."
+          "1": "Cảm biến cho người già chỉ là một lợi ích được nhắc ở đoạn 2.",
+          "2": "Đoạn cuối nói rõ chuyên gia _do not suggest rejecting_ công nghệ — trái với việc cấm.",
+          "3": "Máy điều nhiệt chỉ là một ví dụ; bài không hướng dẫn cài đặt."
         },
-        "explanation": "Đoạn 1 giới thiệu xu hướng, đoạn 2 **lợi ích**, đoạn 3–4 **rủi ro** (riêng tư, an ninh, phụ thuộc), đoạn 5 **lời khuyên dùng hợp lý**. Phương án 1 bao quát cả bài; các phương án khác chỉ là một chi tiết hoặc ngược với bài.",
-        "theoryTags": ["EN-SK-READ-MAIN-INFER"]
+        "explanation": "Đoạn 1 giới thiệu xu hướng, đoạn 2 **lợi ích**, đoạn 3–4 **rủi ro** (riêng tư, an ninh, phụ thuộc), đoạn 5 **lời khuyên dùng hợp lý**. Phương án A bao quát cả bài; các phương án khác chỉ là một chi tiết hoặc ngược với bài.",
+        "theoryTags": [
+          "EN-SK-READ-MAIN-INFER"
+        ]
       },
       {
         "id": "u04-q24-2",
         "prompt": "According to paragraph 2, how can sensors help elderly people who live alone?",
         "options": [
           "They can warn family members if the person falls.",
+          "They can open the front door automatically.",
           "They can reduce the person's heating bills.",
-          "They can order groceries for the person.",
-          "They can open the front door automatically."
+          "They can order groceries for the person."
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "Giảm tiền sưởi là lợi ích của máy điều nhiệt, không phải của cảm biến cho người già.",
-          "2": "Đặt hàng thực phẩm được nhắc ở đoạn 1 như ví dụ về nhà thông minh, không phải chức năng của cảm biến này.",
-          "3": "Bài không nói cảm biến tự mở cửa."
+          "1": "Bài không nói cảm biến tự mở cửa.",
+          "2": "Giảm tiền sưởi là lợi ích của máy điều nhiệt, không phải của cảm biến cho người già.",
+          "3": "Đặt hàng thực phẩm được nhắc ở đoạn 1 như ví dụ về nhà thông minh, không phải chức năng của cảm biến này."
         },
         "explanation": "Bài viết _sensors installed around the house can alert relatives if someone falls_ → paraphrase: _warn family members if the person falls_ (_alert → warn_, _relatives → family members_).",
-        "theoryTags": ["EN-SK-READ-MAIN-INFER"]
+        "theoryTags": [
+          "EN-SK-READ-MAIN-INFER"
+        ]
       },
       {
         "id": "u04-q24-3",
@@ -382,84 +546,100 @@
         "options": [
           "Their software is rarely updated.",
           "They are stored on servers in other countries.",
-          "They listen to commands all the time.",
-          "Their owners never use them."
+          "Their owners never use them.",
+          "They listen to commands all the time."
         ],
         "answer": 0,
         "optionNotes": {
           "1": "Máy chủ ở nước ngoài là nơi lưu dữ liệu thói quen, không phải lý do dễ bị hack.",
-          "2": "Việc liên tục lắng nghe liên quan tới thu thập thông tin riêng tư, không phải lý do bị tấn công.",
-          "3": "Bài không nói chủ sở hữu không dùng thiết bị."
+          "2": "Bài không nói chủ sở hữu không dùng thiết bị.",
+          "3": "Việc liên tục lắng nghe liên quan tới thu thập thông tin riêng tư, không phải lý do bị tấn công."
         },
         "explanation": "Câu gốc: _cheap devices, whose software is rarely updated, are easy targets for hackers_ → lý do là phần mềm **ít được cập nhật**. Mệnh đề quan hệ _whose…_ chính là phần giải thích.",
-        "theoryTags": ["EN-SK-READ-MAIN-INFER", "EN-GR-REL-NONDEFINING"]
+        "theoryTags": [
+          "EN-SK-READ-MAIN-INFER",
+          "EN-GR-REL-NONDEFINING"
+        ]
       },
       {
         "id": "u04-q24-4",
         "prompt": "What did the researchers' survey in paragraph 4 find?",
         "options": [
+          "Nearly a third of users stopped using smart devices.",
           "Almost one in three users felt helpless when the internet stopped working.",
           "Most users could not open their front door.",
-          "500 users lost their heating at the same time.",
-          "Nearly a third of users stopped using smart devices."
+          "500 users lost their heating at the same time."
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Sai mức độ: bài nói _nearly a third_ (gần một phần ba), không phải _most_.",
-          "2": "Bẫy con số: 500 là số người được phỏng vấn, không phải số người mất hệ thống sưởi.",
-          "3": "Bài không nói họ ngừng dùng thiết bị, chỉ nói họ cảm thấy _lost_."
+          "0": "Bài không nói họ ngừng dùng thiết bị, chỉ nói họ cảm thấy _lost_.",
+          "2": "Sai mức độ: bài nói _nearly a third_ (gần một phần ba), không phải _most_.",
+          "3": "Bẫy con số: 500 là số người được phỏng vấn, không phải số người mất hệ thống sưởi."
         },
         "explanation": "_nearly a third felt “lost” when the internet connection failed_ → paraphrase: _almost one in three … felt helpless … internet stopped working_.",
-        "theoryTags": ["EN-SK-READ-MAIN-INFER"]
+        "theoryTags": [
+          "EN-SK-READ-MAIN-INFER"
+        ]
       },
       {
         "id": "u04-q24-5",
         "prompt": "The word “altogether” in paragraph 5 is closest in meaning to",
-        "options": ["completely", "sometimes", "quickly", "gradually"],
+        "options": [
+          "completely",
+          "sometimes",
+          "gradually",
+          "quickly"
+        ],
         "answer": 0,
         "optionNotes": {
           "1": "_sometimes_ = đôi khi, làm sai nghĩa của _rejecting … altogether_.",
-          "2": "_quickly_ chỉ tốc độ; ngữ cảnh không nói về nhanh hay chậm.",
-          "3": "_gradually_ = dần dần, không hợp nghĩa."
+          "2": "_gradually_ = dần dần, không hợp nghĩa.",
+          "3": "_quickly_ chỉ tốc độ; ngữ cảnh không nói về nhanh hay chậm."
         },
         "explanation": "_do not suggest rejecting the technology altogether_ = không khuyên từ bỏ công nghệ **hoàn toàn** → **completely**. Thay vào câu gốc để kiểm tra: _rejecting the technology completely_.",
-        "theoryTags": ["EN-SK-READ-MAIN-INFER"]
+        "theoryTags": [
+          "EN-SK-READ-MAIN-INFER"
+        ]
       },
       {
         "id": "u04-q24-6",
         "prompt": "Which of the following is NOT advice given in paragraph 5?",
         "options": [
-          "Choose products from companies with clear privacy policies.",
-          "Change the default passwords of devices.",
           "Keep a manual way of operating essential things like door locks.",
-          "Stop using all smart devices at home."
+          "Change the default passwords of devices.",
+          "Stop using all smart devices at home.",
+          "Choose products from companies with clear privacy policies."
         ],
-        "answer": 3,
+        "answer": 2,
         "optionNotes": {
-          "0": "Có trong bài: _choose products from companies which publish clear privacy policies_.",
+          "0": "Có trong bài: _keep a manual alternative for essential functions such as door locks_.",
           "1": "Có trong bài: _change default passwords_.",
-          "2": "Có trong bài: _keep a manual alternative for essential functions such as door locks_."
+          "3": "Có trong bài: _choose products from companies which publish clear privacy policies_."
         },
-        "explanation": "Câu **NOT**: ba phương án 1–3 đều có trong đoạn 5. Phương án 4 trái với câu đầu đoạn: _Most experts do not suggest rejecting the technology altogether_.",
-        "theoryTags": ["EN-SK-READ-MAIN-INFER"]
+        "explanation": "Câu **NOT**: ba phương án còn lại đều có trong đoạn 5. Phương án C trái với câu đầu đoạn: _Most experts do not suggest rejecting the technology altogether_.",
+        "theoryTags": [
+          "EN-SK-READ-MAIN-INFER"
+        ]
       },
       {
         "id": "u04-q24-7",
         "prompt": "What is the writer's attitude towards smart-home technology?",
         "options": [
-          "Balanced: it recognises the advantages but warns about the risks",
-          "Strongly opposed to it",
           "Enthusiastic without any reservations",
-          "Not interested in the topic"
+          "Strongly opposed to it",
+          "Not interested in the topic",
+          "Balanced: it recognises the advantages but warns about the risks"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
+          "0": "Đoạn 3–4 nêu rõ rủi ro nên không thể là “không có điều kiện”.",
           "1": "Tác giả nêu cả lợi ích (đoạn 2) và đưa lời khuyên dùng hợp lý (đoạn 5), không phản đối hoàn toàn.",
-          "2": "Đoạn 3–4 nêu rõ rủi ro nên không thể là “không có điều kiện”.",
-          "3": "Bài phân tích kỹ, có dẫn chứng; không thể là thờ ơ."
+          "2": "Bài phân tích kỹ, có dẫn chứng; không thể là thờ ơ."
         },
         "explanation": "Bài cho thấy hai phía (_Supporters argue… Critics, however, point out…_) và kết bằng lời khuyên thực tế → thái độ **cân bằng**.",
-        "theoryTags": ["EN-SK-READ-MAIN-INFER"]
+        "theoryTags": [
+          "EN-SK-READ-MAIN-INFER"
+        ]
       }
     ]
   }

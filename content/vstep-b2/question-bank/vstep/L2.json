@@ -12,7 +12,12 @@
       {
         "id": "vstep-l2-01-1",
         "prompt": "When will the students give their presentation?",
-        "options": ["On the twenty-third", "On the nineteenth", "On Saturday morning", "In two weeks' time"],
+        "options": [
+          "On the twenty-third",
+          "On the nineteenth",
+          "On Saturday morning",
+          "In two weeks' time"
+        ],
         "answer": 1,
         "explanation": "Tom nói ngày 23 nhưng người nữ sửa ngay: “**Actually, it's been moved forward to the nineteenth.**” Từ _Actually_ thường báo hiệu một thông tin bị đính chính — đáp án là thông tin sau _Actually_.",
         "optionNotes": {
@@ -20,7 +25,9 @@
           "2": "Sáng thứ Bảy là thời gian **dự định phỏng vấn** chủ tiệm, không phải ngày thuyết trình.",
           "3": "Tom nói _less than two weeks_ (chưa đến hai tuần) để than thời gian gấp — không phải mốc thuyết trình."
         },
-        "theoryTags": ["EN-SK-VSTEP-L2"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
       },
       {
         "id": "vstep-l2-01-2",
@@ -38,7 +45,9 @@
           "1": "Nhận xét “lúc nào cũng bận” là Tom nói về **chủ tiệm sửa xe đạp**, không phải tiệm bánh — bẫy gán thông tin cho sai đối tượng.",
           "3": "Họ chưa hề liên hệ tiệm bánh."
         },
-        "theoryTags": ["EN-SK-VSTEP-L2"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
       },
       {
         "id": "vstep-l2-01-3",
@@ -56,7 +65,9 @@
           "2": "Ngược lại, người nữ nói chủ tiệm _friendly_.",
           "3": "Tom nói ngược lại: _There's more room for improvement there._"
         },
-        "theoryTags": ["EN-SK-VSTEP-L2"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
       },
       {
         "id": "vstep-l2-01-4",
@@ -74,7 +85,9 @@
           "2": "Đây là phần việc đề xuất giao cho **Minh**.",
           "3": "Người nữ sẽ hỏi chủ tiệm; bài không nói Tom phỏng vấn một mình."
         },
-        "theoryTags": ["EN-SK-VSTEP-L2"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
       }
     ]
   },
@@ -104,7 +117,9 @@
           "2": "David không hề nói muốn tránh khách hàng; anh đồng ý ngay khi Linda nêu chuyện họp khách.",
           "3": "Cập nhật hợp đồng là **thủ tục** sau khi được đồng ý, không phải lý do ban đầu."
         },
-        "theoryTags": ["EN-SK-VSTEP-L2"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
       },
       {
         "id": "vstep-l2-02-2",
@@ -122,7 +137,9 @@
           "2": "Ngược lại: năng suất _hasn't dropped at all_.",
           "3": "HR chỉ cần để **cập nhật hợp đồng**; Linda tự quyết định đồng ý."
         },
-        "theoryTags": ["EN-SK-VSTEP-L2"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
       },
       {
         "id": "vstep-l2-02-3",
@@ -140,7 +157,9 @@
           "1": "Thứ Hai, thứ Ba là ngày họp khách hàng — lý do Linda **không** muốn anh vắng mặt.",
           "3": "Thứ Năm đã bị thay bằng thứ Tư."
         },
-        "theoryTags": ["EN-SK-VSTEP-L2"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
       },
       {
         "id": "vstep-l2-02-4",
@@ -158,7 +177,9 @@
           "2": "Kết quả sau ba tháng chưa được quyết định — chỉ nói sẽ xem xét lại.",
           "3": "Nhóm tài chính chỉ được nhắc làm ví dụ."
         },
-        "theoryTags": ["EN-SK-VSTEP-L2"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
       }
     ]
   },
@@ -187,7 +208,9 @@
           "2": "Nghe hợp lý nhưng không có trong bài — đừng chọn theo hiểu biết chung.",
           "3": "Sam **chưa** gặp bác sĩ; anh chỉ định đi khám nếu một tháng sau vẫn mất ngủ."
         },
-        "theoryTags": ["EN-SK-VSTEP-L2"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
       },
       {
         "id": "vstep-l2-03-2",
@@ -205,7 +228,9 @@
           "1": "Ứng dụng là thứ **Sam** đã thử và thấy không hiệu quả.",
           "3": "Đồng hồ báo thức chỉ là mẹo phụ để không cần điện thoại trong phòng ngủ."
         },
-        "theoryTags": ["EN-SK-VSTEP-L2"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
       },
       {
         "id": "vstep-l2-03-3",
@@ -223,7 +248,9 @@
           "1": "Ngược lại: cô **ngừng** uống sau bữa trưa.",
           "3": "Cô đã giảm, không phải tăng."
         },
-        "theoryTags": ["EN-SK-VSTEP-L2"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
       },
       {
         "id": "vstep-l2-03-4",
@@ -241,7 +268,561 @@
           "2": "Anh trả lời email **trên giường**; bài không nói gì về việc ngừng trả lời email ở văn phòng.",
           "3": "Đọc sách giấy là việc **người nữ** đã làm; Sam không nói sẽ làm theo."
         },
-        "theoryTags": ["EN-SK-VSTEP-L2"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l2-04",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L2",
+    "audio": "audio/vstep/vstep-l2-04.mp3",
+    "plays": 1,
+    "transcript": "W: Hello, come in. You must be Alex. How can I help you?\nM: Hi. I'm in my second year of business studies, and I'd like to find an internship for next summer. I'm not really sure where to start.\nW: Well, you've come at a good time, because most companies don't start advertising until January. Have you got a curriculum vitae?\nM: I have, but it's rather short. I've only had one part-time job, in a phone shop, and I didn't think it was worth mentioning.\nW: Oh, it certainly is. Employers like to see that you've dealt with customers. What did you do when someone came in to complain, for example?\nM: Quite a lot, actually. In the end, my manager asked me to handle most of the complaints.\nW: That's exactly the sort of thing you should include. At the moment your document probably just lists duties. Try to show what you achieved.\nM: I see. Should I also send it to as many companies as possible? A friend of mine applied to about sixty last year.\nW: And how many replied? In my experience, five applications written specifically for the employer will do better than sixty identical ones.\nM: That makes sense. He only heard back from two. Is there anything else I can do before January?\nW: There are a few things. We run interview practice sessions on Wednesdays, but those are really for students who already have an interview. What I'd suggest first is the employer fair on the twelfth of November. You can talk to company staff informally and find out what they're looking for.\nM: I've got a lecture that morning.\nW: It goes on until five, so you could go afterwards. Take a few copies of your revised curriculum vitae, but don't just hand them out. Ask questions first.\nM: All right. Could you check it before the fair?\nW: Of course. Email it to me by the first of November, and we'll meet the following week to go through it together.\nM: Brilliant. I'll start rewriting it this weekend.",
+    "questions": [
+      {
+        "id": "vstep-l2-04-1",
+        "prompt": "Why does the woman say Alex has come at a good time?",
+        "options": [
+          "The employer fair is taking place that day.",
+          "Interview practice sessions have just started.",
+          "Most companies have not started advertising yet.",
+          "Many companies are advertising places at the moment."
+        ],
+        "answer": 2,
+        "explanation": "Người tư vấn giải thích ngay: “you've come at a good time, because **most companies don't start advertising until January**.” Tức là hiện các công ty chưa đăng tuyển, còn thời gian chuẩn bị.",
+        "optionNotes": {
+          "0": "Hội chợ việc làm diễn ra **ngày mười hai tháng Mười Một**, không phải hôm nay.",
+          "1": "Các buổi luyện phỏng vấn được nhắc ở phần sau và dành cho sinh viên **đã có lịch phỏng vấn**.",
+          "3": "Ngược lại, phải đến **tháng Một** các công ty mới bắt đầu đăng tuyển."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-04-2",
+        "prompt": "What does the woman think about Alex's job in the phone shop?",
+        "options": [
+          "It is useful because it shows experience with customers.",
+          "It is too short to be worth including.",
+          "It should be described as a list of duties.",
+          "It is less important than the subject he is studying."
+        ],
+        "answer": 0,
+        "explanation": "Khi Alex cho rằng công việc đó không đáng ghi, cô phản bác: “**Oh, it certainly is. Employers like to see that you've dealt with customers.**”",
+        "optionNotes": {
+          "1": "Đây là suy nghĩ ban đầu của **Alex**, người tư vấn không đồng ý.",
+          "2": "Cô khuyên **không chỉ liệt kê nhiệm vụ** mà phải nêu thành tích (_show what you achieved_).",
+          "3": "Không ai so sánh công việc này với ngành học."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-04-3",
+        "prompt": "What advice does the woman give about applications?",
+        "options": [
+          "Apply to as many companies as possible.",
+          "Wait for companies to reply before applying elsewhere.",
+          "Use the same document for every company in one industry.",
+          "Send a small number that are adapted to each employer."
+        ],
+        "answer": 3,
+        "explanation": "“**five applications written specifically for the employer** will do better than sixty identical ones.” _written specifically for_ = viết riêng cho từng nơi (_adapted to each employer_).",
+        "optionNotes": {
+          "0": "Đây là ý Alex hỏi và cách bạn anh làm; cô tư vấn không ủng hộ.",
+          "1": "Việc phản hồi chỉ được nhắc để cho thấy nộp hàng loạt ít hiệu quả.",
+          "2": "Cô cho rằng các đơn **giống hệt nhau** kém hiệu quả (_sixty identical ones_)."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-04-4",
+        "prompt": "What does the woman suggest Alex should do first?",
+        "options": [
+          "Join the interview practice sessions on Wednesdays",
+          "Attend the employer fair and ask staff questions",
+          "Hand out copies of his document to every company",
+          "Miss his lecture so that he can go to the fair early"
+        ],
+        "answer": 1,
+        "explanation": "“**What I'd suggest first is the employer fair** on the twelfth of November” và dặn thêm “**Ask questions first**.” Alex bận buổi sáng nhưng hội chợ kéo dài đến năm giờ.",
+        "optionNotes": {
+          "0": "Các buổi này dành cho người **đã có lịch phỏng vấn** (_for students who already have an interview_).",
+          "2": "Cô dặn **đừng chỉ phát** hồ sơ (_but don't just hand them out_).",
+          "3": "Không cần bỏ học vì hội chợ mở **đến năm giờ**, có thể đi sau giờ học."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l2-05",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "vstep.listening.L2",
+    "audio": "audio/vstep/vstep-l2-05.mp3",
+    "plays": 1,
+    "transcript": "M: So, Priya, you were on that time management course last week as well. What did you make of it? I've got to tell Helen whether it's worth sending the rest of the team.\nW: I've been thinking about that. I went in expecting very little, to be honest, because I've done two similar courses and forgot both of them within a month.\nM: And was this one any different?\nW: In some ways. The morning was mostly theory, which I could have read for myself. But in the afternoon we had to bring in our actual diaries from the previous week and analyse them. That was uncomfortable.\nM: Uncomfortable? I found it the most interesting part.\nW: Oh, it was interesting. I just didn't enjoy discovering that I check my email about forty times a day.\nM: Mine was nearly as bad. What about the trainer's suggestion that we only read messages at ten and three o'clock?\nW: I tried it on Monday. For people in research it's probably fine, but I deal with clients. By half past eleven I had two of them phoning to ask why I hadn't replied.\nM: So you've given up?\nW: Not completely. I've changed it to once an hour, which still feels like a big improvement.\nM: I liked the part about planning tomorrow before leaving the office. I've done it every day this week, and I'm sleeping better, because I'm not going over lists in my head at night.\nW: That's a good sign. Though it's only been a week.\nM: True. So what shall I tell Helen? That everyone should go?\nW: I'd be careful. The thing that made the difference was the follow-up. The trainer's coming back in six weeks to see what we've actually kept doing. Why don't we wait until after that session before she spends any more money?\nM: She was hoping to book places by Friday, because there's a discount.\nW: The discount's only ten per cent. It's not much if half the team has gone back to their old habits by spring.\nM: Fair enough. I'll suggest waiting, and I'll mention that you and I are willing to report back.",
+    "questions": [
+      {
+        "id": "vstep-l2-05-1",
+        "prompt": "How did the woman feel before the course?",
+        "options": [
+          "Worried that other people would see her diary",
+          "Doubtful that it would have a lasting effect",
+          "Hopeful that it would improve on earlier courses",
+          "Annoyed that she had been made to attend again"
+        ],
+        "answer": 1,
+        "explanation": "Cô nói: “**I went in expecting very little**… I've done two similar courses and **forgot both of them within a month**.” → hoài nghi về hiệu quả lâu dài.",
+        "optionNotes": {
+          "0": "Nhật ký công việc chỉ được nhắc sau, khi nói về buổi chiều của khóa học.",
+          "2": "Cô **kỳ vọng rất ít**, không phải hy vọng.",
+          "3": "Cô nhắc đã học hai khóa tương tự nhưng không phàn nàn bị ép đi."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-05-2",
+        "prompt": "Why did the woman change the trainer's suggestion about email?",
+        "options": [
+          "Her colleagues in research complained about it.",
+          "She found she was still checking email forty times a day.",
+          "Her work requires her to respond to clients more quickly.",
+          "Her manager asked her to read messages every hour."
+        ],
+        "answer": 2,
+        "explanation": "“For people in research it's probably fine, **but I deal with clients**. By half past eleven I had two of them phoning…” nên cô đổi sang đọc thư mỗi giờ một lần.",
+        "optionNotes": {
+          "0": "Người làm nghiên cứu được nêu là nhóm mà cách này **có lẽ phù hợp**, họ không phàn nàn.",
+          "1": "Con số bốn mươi lần là từ nhật ký **trước khi** thử phương pháp mới.",
+          "3": "Tần suất mỗi giờ là do **cô tự điều chỉnh**."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-05-3",
+        "prompt": "What benefit has the man noticed from planning the next day in advance?",
+        "options": [
+          "He thinks less about work tasks at night.",
+          "He is able to leave the office earlier.",
+          "He receives fewer phone calls from clients.",
+          "He checks his messages less often."
+        ],
+        "answer": 0,
+        "explanation": "Anh nói: “I'm sleeping better, **because I'm not going over lists in my head at night**.” _going over lists_ = cứ nghĩ đi nghĩ lại về việc phải làm.",
+        "optionNotes": {
+          "1": "Anh lập kế hoạch **trước khi rời văn phòng**, nhưng không nói được về sớm hơn.",
+          "2": "Điện thoại của khách hàng là chuyện của **người phụ nữ** khi thử cách đọc thư.",
+          "3": "Việc đọc thư được bàn riêng, không phải lợi ích anh nêu từ việc lập kế hoạch."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-05-4",
+        "prompt": "What does the woman recommend telling their manager?",
+        "options": [
+          "To book places by Friday to get the discount",
+          "To send only the staff who work with clients",
+          "To ask the trainer to leave out the theory",
+          "To wait before booking any more places"
+        ],
+        "answer": 3,
+        "explanation": "“**Why don't we wait until after that session** before she spends any more money?” Buổi theo dõi sau sáu tuần sẽ cho thấy mọi người còn duy trì hay không.",
+        "optionNotes": {
+          "0": "Giảm giá là lý do quản lý muốn đặt sớm; cô cho rằng mười phần trăm **không đáng**.",
+          "1": "Không ai đề nghị chọn người đi học theo công việc.",
+          "2": "Cô có nhận xét phần lý thuyết buổi sáng tự đọc được, nhưng không đề nghị bỏ."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l2-06",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "vstep.listening.L2",
+    "audio": "audio/vstep/vstep-l2-06.mp3",
+    "plays": 1,
+    "transcript": "W: Come in, Daniel. I've read your research proposal on second-hand clothing. Shall we talk it through?\nM: Yes, please.\nW: The topic is timely, and your introduction is clearly written. My concern is the research question. You ask why young people buy second-hand clothes. What do you expect them to say?\nM: Mostly that it's cheaper, and that it's better for the environment.\nW: Exactly. And if you can predict the answers so easily, the study isn't likely to tell us much. Was there anything in your reading that surprised you?\nM: There was, in fact. One article suggested that some people who buy a lot of second-hand clothing also buy more new items than average. It's as if doing something green makes them feel free to shop.\nW: That is worth investigating. It challenges the assumption that the one replaces the other.\nM: But I couldn't prove that buying second-hand causes people to buy more, could I?\nW: Not with a survey carried out at a single point in time, no. You could only say whether the two habits tend to go together. That's acceptable, if you say so honestly.\nM: I was planning to put an online questionnaire on my social media pages. I should get plenty of replies that way.\nW: You may get plenty, but who from? Your friends are likely to share your interests. If most of them already care about sustainable fashion, your results will be skewed.\nM: Could I stand outside a charity shop instead?\nW: That has the opposite problem, because you'd only meet people who are already buying second-hand. I'd recommend asking students in compulsory first-year classes from several different departments. That's far more mixed.\nM: And should I do interviews as well? I thought they'd make the project more impressive.\nW: They'd certainly make it bigger. You have ten weeks. I'd prefer you to do one method properly. You can mention interviews in your final chapter as something a later study might do.\nM: That's a relief. So the next step is to rewrite the question?\nW: Yes, and send me a draft questionnaire with it. Don't distribute anything until the ethics form has been approved.",
+    "questions": [
+      {
+        "id": "vstep-l2-06-1",
+        "prompt": "What is the tutor's criticism of the original research question?",
+        "options": [
+          "It deals with a topic that is out of date.",
+          "It is not clearly explained in the introduction.",
+          "It concentrates too much on the environment.",
+          "Its answers are too predictable to reveal much."
+        ],
+        "answer": 3,
+        "explanation": "Giảng viên nói: “**if you can predict the answers so easily, the study isn't likely to tell us much**.”",
+        "optionNotes": {
+          "0": "Cô khen đề tài **hợp thời** (_The topic is timely_).",
+          "1": "Phần mở đầu được khen là **viết rõ ràng**.",
+          "2": "Môi trường chỉ là một câu trả lời Daniel dự đoán, không phải điểm bị phê bình."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-06-2",
+        "prompt": "What finding in his reading surprised Daniel?",
+        "options": [
+          "Second-hand shopping usually replaces the buying of new clothes.",
+          "Some heavy second-hand buyers also buy more new items.",
+          "Many young people buy used clothes mainly to save money.",
+          "People who care about the environment tend to stop shopping."
+        ],
+        "answer": 1,
+        "explanation": "“some people who buy a lot of second-hand clothing **also buy more new items than average**.” Điều này trái với giả định đồ cũ thay thế đồ mới.",
+        "optionNotes": {
+          "0": "Đây chính là **giả định bị phản bác** bởi phát hiện này.",
+          "2": "Giá rẻ là câu trả lời Daniel **dự đoán trước**, không gây ngạc nhiên.",
+          "3": "Bài viết gợi ý ngược lại: làm một việc “xanh” dường như khiến họ **thoải mái mua sắm hơn**."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-06-3",
+        "prompt": "Why does the tutor reject the idea of a questionnaire on social media?",
+        "options": [
+          "The replies might not represent students generally.",
+          "He would probably receive too few replies.",
+          "He would only reach people who shop in charity shops.",
+          "Online surveys cannot show what causes a habit."
+        ],
+        "answer": 0,
+        "explanation": "“who from? **Your friends are likely to share your interests**… your results will be **skewed**.” Mẫu trả lời bị lệch, không đại diện.",
+        "optionNotes": {
+          "1": "Cô thừa nhận anh **có thể nhận nhiều** phản hồi; vấn đề là ai trả lời.",
+          "2": "Đây là hạn chế của việc đứng trước **cửa hàng từ thiện**, không phải mạng xã hội.",
+          "3": "Giới hạn về nhân quả là do khảo sát **tại một thời điểm**, được bàn trước đó, không phải lý do này."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-06-4",
+        "prompt": "What does the tutor say about adding interviews?",
+        "options": [
+          "They would make the project much more impressive.",
+          "He should carry them out after the ethics form is approved.",
+          "He should drop them and focus on one method.",
+          "They should be reported in the final chapter of his study."
+        ],
+        "answer": 2,
+        "explanation": "“**I'd prefer you to do one method properly**” và gợi ý chỉ nhắc phỏng vấn ở chương cuối như hướng nghiên cứu sau.",
+        "optionNotes": {
+          "0": "Đây là suy nghĩ của **Daniel**; cô chỉ nói chúng làm dự án **to hơn**.",
+          "1": "Phiếu đạo đức được nhắc liên quan đến việc **phát bảng hỏi**, không phải phỏng vấn.",
+          "3": "Chương cuối chỉ **đề xuất** phỏng vấn cho nghiên cứu sau, không báo cáo kết quả phỏng vấn."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l2-07",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L2",
+    "audio": "audio/vstep/vstep-l2-07.mp3",
+    "plays": 1,
+    "transcript": "W: Ben, have you got a few minutes? We really need to sort out the move. It's only three weeks away.\nM: Sure. I was going to book the van tonight. I thought Saturday the sixteenth, like we said.\nW: That's what I wanted to talk about. The landlord of the new house rang this morning. The people living there now can't leave until the sixteenth, and then he wants to have the place cleaned.\nM: So when can we get in?\nW: Sunday the seventeenth, any time after midday.\nM: All right, I'll book it for then. It'll probably cost more on a Sunday, though.\nW: Maybe we don't need such a big van. We could get rid of a few things first. What about the sofa?\nM: I was going to suggest selling it. It's looking pretty old.\nW: It does look old, but that's not really the problem. I measured the new front door, and the sofa's nearly ten centimetres wider. We'd never get it inside.\nM: Oh. In that case it has to go. My cousin might want it.\nW: Good. Now, what about packing? I could take a couple of days off work.\nM: I don't think you need to. Let's just do one room each weekday evening. The thing I'm dreading is the books. Last time I put them all in those huge boxes and nobody could lift them.\nW: And one split open on the stairs, I remember. This time we'll use small boxes. The supermarket on the corner gives them away.\nM: Great. I'll pick some up. Is there anything else?\nW: The internet. I've got to work from home on the Monday after we move.\nM: I phoned the company yesterday. They can't send an engineer until Wednesday.\nW: Wednesday? I can't miss two days of online meetings.\nM: You could go into your office.\nW: It's an hour and a half each way from the new house. No, I'll ask Priya if I can use her spare room. She only lives five minutes from there, and she's offered to help us before.\nM: Good idea. Ring her tonight, and I'll get on to the van people.",
+    "questions": [
+      {
+        "id": "vstep-l2-07-1",
+        "prompt": "When will the couple move into the new house?",
+        "options": [
+          "On Saturday the sixteenth",
+          "On Sunday the seventeenth",
+          "On Monday the eighteenth",
+          "On Wednesday the twentieth"
+        ],
+        "answer": 1,
+        "explanation": "Người nữ báo thay đổi: người đang ở không thể đi trước ngày mười sáu, rồi còn phải dọn vệ sinh. Họ được vào nhà “**Sunday the seventeenth, any time after midday**”, và người nam đồng ý đặt xe cho hôm đó.",
+        "optionNotes": {
+          "0": "Đó là ngày **dự định ban đầu**; hôm ấy người thuê cũ mới dọn đi.",
+          "2": "Thứ Hai sau khi chuyển là ngày người nữ phải **làm việc ở nhà**, không phải ngày chuyển.",
+          "3": "Thứ Tư là ngày sớm nhất **kỹ thuật viên internet** đến được."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-07-2",
+        "prompt": "Why does the woman think they cannot take the sofa with them?",
+        "options": [
+          "It looks too old for the new house.",
+          "It would mean paying for a bigger van.",
+          "The man's cousin has already asked for it.",
+          "It is too wide to go through the front door."
+        ],
+        "answer": 3,
+        "explanation": "“I measured the new front door, and **the sofa's nearly ten centimetres wider**. We'd never get it inside.” Cụm _that's not really the problem_ bác lý do người nam nêu trước khi đưa lý do thật.",
+        "optionNotes": {
+          "0": "Cô đồng ý là sofa cũ nhưng nói _that's not really the problem_.",
+          "1": "Họ có bàn bớt đồ để dùng xe nhỏ hơn, nhưng lý do bỏ sofa cô đưa ra là kích thước cửa.",
+          "2": "Người anh họ chỉ **có thể** muốn lấy (_might want it_), chưa hề hỏi xin."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-07-3",
+        "prompt": "What went wrong with the man's packing last time?",
+        "options": [
+          "He packed the books in boxes that were too big.",
+          "He took too many days off work to pack.",
+          "He left all the packing until the last evening.",
+          "He did not collect enough boxes from the supermarket."
+        ],
+        "answer": 0,
+        "explanation": "“Last time **I put them all in those huge boxes and nobody could lift them**.” Người nữ chốt giải pháp ngược lại: _This time we'll use small boxes_.",
+        "optionNotes": {
+          "1": "Nghỉ làm là đề xuất **lần này** của người nữ, và người nam cho là không cần.",
+          "2": "Đóng mỗi tối một phòng là kế hoạch lần này; bài không nói lần trước để đến phút chót.",
+          "3": "Siêu thị là nơi họ sẽ xin hộp **lần này**."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-07-4",
+        "prompt": "How does the woman plan to deal with the lack of internet?",
+        "options": [
+          "By travelling to her office",
+          "By moving her meetings to later in the week",
+          "By working at a friend's home nearby",
+          "By asking the company to send an engineer sooner"
+        ],
+        "answer": 2,
+        "explanation": "“**I'll ask Priya if I can use her spare room.** She only lives five minutes from there.” Dùng phòng trống của một người quen sống gần đó tức là làm việc nhờ nhà bạn.",
+        "optionNotes": {
+          "0": "Người nam gợi ý nhưng cô từ chối vì đi mất một tiếng rưỡi mỗi chiều.",
+          "1": "Cô không dời họp; thứ Tư là ngày kỹ thuật viên đến.",
+          "3": "Người nam đã gọi công ty hôm qua và họ không đến sớm hơn được; cô không định hỏi lại."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l2-08",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "vstep.listening.L2",
+    "audio": "audio/vstep/vstep-l2-08.mp3",
+    "plays": 1,
+    "transcript": "M: Dr Moreno, I wanted your advice on the family room we're planning at the museum.\nW: How far have you got?\nM: The director's given us the old map gallery. Our visitor numbers are actually quite healthy, so it isn't about getting more people through the door. The trouble is that families walk round in about twenty minutes and leave. Children don't seem to find anything to hold their attention.\nW: And what are you thinking of putting in there?\nM: Large touch screens, with games about the Romans.\nW: I'd be careful. They're not a bad idea in themselves, but at my last museum children queued up for the screens, and when they finally got one they played the game without looking at a single object. It could have been anywhere.\nM: So no screens at all?\nW: Maybe one or two, if they send people back to the display cases. But I'd start with things children can handle. Copies of tools and coins, a helmet they can try on.\nM: We've got a box of real Roman pottery fragments that aren't good enough to display. Could they touch those?\nW: I don't see why not, provided there's someone in the room to keep an eye on them.\nM: That's the difficulty. We can't afford another member of staff.\nW: Have you thought about volunteers?\nM: We have some, but most of them are only free on weekday mornings, and families come at weekends.\nW: Then try the university. History and education students often need practical experience for their courses, and many would prefer Saturdays.\nM: That hadn't occurred to me. I'll contact them. The other thing is that the director wants everything ready for the school holidays in July.\nW: That's under four months. Could you open part of it as a trial?\nM: She was very firm about the date.\nW: I'm sure she was. But if you build the whole room and then discover families don't use it as you expected, the money's gone. Two or three tables in July, with someone watching what people actually do, would still give her something to announce.\nM: That sounds less like a delay. I'll write her a short proposal.",
+    "questions": [
+      {
+        "id": "vstep-l2-08-1",
+        "prompt": "What problem does the man want the new family room to solve?",
+        "options": [
+          "The museum is attracting too few visitors.",
+          "The old map gallery is rarely visited.",
+          "Children keep touching the objects on display.",
+          "Families do not stay in the museum for long."
+        ],
+        "answer": 3,
+        "explanation": "“The trouble is that **families walk round in about twenty minutes and leave**.” Người nam loại trước khả năng thiếu khách rồi mới nêu vấn đề thật.",
+        "optionNotes": {
+          "0": "Anh nói rõ lượng khách vẫn tốt: _it isn't about getting more people through the door_.",
+          "1": "Phòng trưng bày bản đồ cũ chỉ là **địa điểm** được giao để làm phòng gia đình.",
+          "2": "Không có chỗ nào phàn nàn trẻ sờ vào hiện vật; chạm vào đồ là điều được **khuyến khích** trong phòng mới."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-08-2",
+        "prompt": "What is the woman's concern about touch screens?",
+        "options": [
+          "They may take children's attention away from the objects.",
+          "They are too expensive for a small museum.",
+          "They are likely to break if many children use them.",
+          "Children quickly lose interest in the games on them."
+        ],
+        "answer": 0,
+        "explanation": "Cô kể kinh nghiệm: trẻ “**played the game without looking at a single object**”, tới mức trò chơi ấy đặt ở đâu cũng được. Lo ngại là màn hình lấy mất sự chú ý dành cho hiện vật.",
+        "optionNotes": {
+          "1": "Chuyện không đủ tiền được nói về việc thuê nhân viên, không phải mua màn hình.",
+          "2": "Cô kể trẻ xếp hàng chờ chơi, không nói màn hình bị hỏng.",
+          "3": "Ngược lại: trẻ còn **xếp hàng** để được chơi."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-08-3",
+        "prompt": "Who does the woman suggest could supervise the room at weekends?",
+        "options": [
+          "A new paid member of staff",
+          "The museum's present volunteers",
+          "Students from the university",
+          "Parents visiting with their children"
+        ],
+        "answer": 2,
+        "explanation": "“**Then try the university.** History and education students often need practical experience for their courses, and many would prefer Saturdays.”",
+        "optionNotes": {
+          "0": "Bảo tàng **không đủ tiền** thuê thêm người.",
+          "1": "Tình nguyện viên hiện tại chủ yếu chỉ rảnh **sáng ngày thường**.",
+          "3": "Phương án này không được nhắc trong hội thoại."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-08-4",
+        "prompt": "Why does the woman recommend opening only part of the room in July?",
+        "options": [
+          "To persuade the director to choose a later opening date",
+          "To see how families use it before all the money is spent",
+          "To give the students time to finish their courses",
+          "To avoid large crowds during the school holidays"
+        ],
+        "answer": 1,
+        "explanation": "“if you build the whole room and then discover families don't use it as you expected, **the money's gone**.” Cô đề nghị chỉ bày vài bàn và quan sát khách thực sự làm gì trước khi đầu tư toàn bộ.",
+        "optionNotes": {
+          "0": "Cô đề xuất cách vẫn **giữ** mốc tháng Bảy, không phải xin lùi ngày.",
+          "2": "Sinh viên được nhắc để trông phòng, không liên quan đến việc mở thử.",
+          "3": "Kỳ nghỉ hè là thời hạn giám đốc muốn khai trương, không phải điều cần tránh."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l2-09",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "vstep.listening.L2",
+    "audio": "audio/vstep/vstep-l2-09.mp3",
+    "plays": 1,
+    "transcript": "W: So, Omar, you've had a week since the entrepreneurship workshop. Are you still keen on the lunch delivery idea?\nM: More than ever. Healthy lunches, delivered to offices on the business park. I've had a really encouraging response.\nW: Encouraging in what way?\nM: I did a survey. Eighty-four people answered, and nearly all of them said they'd buy it.\nW: Who were these eighty-four people?\nM: Friends, family, a few old classmates. And some people from an online group for new business owners.\nW: And how many of them work on the business park?\nM: Three. Possibly four.\nW: You see what I'm getting at. People who like you want to be kind. And saying you'd buy something costs nothing.\nM: So the survey's worthless?\nW: I wouldn't go that far. It's told you which dishes sound appealing. It just hasn't told you whether anyone will pay.\nM: Well, I was planning to find that out when the app's ready. I've had a price from a developer.\nW: How much?\nM: Six thousand pounds. It's most of my savings, but customers expect an app, don't they?\nW: Some might, eventually. But before you spend a penny on that, could you take orders by text message?\nM: It'd look a bit amateur.\nW: Perhaps. But suppose you cook twenty lunches, take them over there every week for a month, and charge the full price. If people order a second and third time, you've learned something no survey could tell you.\nM: Why the full price? I was going to offer them half price to get started.\nW: Then you'd only discover that people like cheap food.\nM: Fair point. The thing is, I'd have to do all this while I'm still at the bank.\nW: Is that a problem?\nM: I'd been thinking of handing in my notice next month, so I could give this everything.\nW: I admire the commitment. But what would you live on if the first version of the idea needed changing? Most of them do.\nM: I suppose I could ask to work four days a week instead, and use Fridays for the trial.\nW: Very sensible. Come and see me when your month's up, and bring the figures, including the bad weeks.",
+    "questions": [
+      {
+        "id": "vstep-l2-09-1",
+        "prompt": "What is the woman's opinion of the man's survey?",
+        "options": [
+          "It is completely useless and should be ignored.",
+          "It proves that there is a strong demand on the business park.",
+          "It shows what food appeals to people but not whether they will pay.",
+          "It would be reliable if more people had answered it."
+        ],
+        "answer": 2,
+        "explanation": "“**It's told you which dishes sound appealing. It just hasn't told you whether anyone will pay.**” Ý kiến có hai mặt: có ích một phần, nhưng chưa chứng minh được khách sẽ trả tiền.",
+        "optionNotes": {
+          "0": "Cô không đi xa đến thế: _I wouldn't go that far_.",
+          "1": "Chỉ ba hoặc bốn người trả lời làm việc ở khu đó, nên không chứng minh được nhu cầu.",
+          "3": "Cô chỉ ra vấn đề ở **đối tượng** được hỏi và việc nói suông, không chê số lượng."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-09-2",
+        "prompt": "What does the woman advise the man to do about the app?",
+        "options": [
+          "Look for a developer who will charge him less",
+          "Hold back from paying for it and take orders more simply",
+          "Have it built before he starts selling any lunches",
+          "Give up the idea of ever having one"
+        ],
+        "answer": 1,
+        "explanation": "“**before you spend a penny on that, could you take orders by text message?**” Cô khuyên hoãn chi tiền cho ứng dụng và nhận đơn bằng tin nhắn.",
+        "optionNotes": {
+          "0": "Cô không bàn đến việc tìm báo giá rẻ hơn.",
+          "2": "Đó là kế hoạch của **người nam**; cô khuyên làm ngược lại.",
+          "3": "Cô thừa nhận _Some might, eventually_, tức sau này vẫn có thể cần."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-09-3",
+        "prompt": "Why does the woman want him to charge the full price during the trial?",
+        "options": [
+          "To earn back the money that the app is going to cost him",
+          "To make the business look less amateur to office workers",
+          "To save enough money so that he can leave the bank sooner",
+          "To find out whether people will pay what the lunches really cost"
+        ],
+        "answer": 3,
+        "explanation": "Khi anh định bán nửa giá, cô đáp: “**Then you'd only discover that people like cheap food.**” Suy ra phải bán đúng giá mới biết khách có chịu trả giá thật cho bữa trưa không.",
+        "optionNotes": {
+          "0": "Sáu nghìn bảng là báo giá làm ứng dụng, nhưng cô khuyên chưa chi khoản đó và không hề nói giá bán phải bù lại nó.",
+          "1": "_amateur_ là lo ngại của người nam về việc nhận đơn bằng tin nhắn.",
+          "2": "Cô còn khuyên anh cân nhắc, **đừng vội** nghỉ việc."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
+      },
+      {
+        "id": "vstep-l2-09-4",
+        "prompt": "What does the man suggest doing about his job?",
+        "options": [
+          "Asking to reduce his working week",
+          "Resigning next month to concentrate on the business",
+          "Working five days and running the trial at weekends",
+          "Taking a month's holiday to run the trial"
+        ],
+        "answer": 0,
+        "explanation": "“**I could ask to work four days a week instead, and use Fridays for the trial.**” Người nữ tán thành đây là giải pháp dung hòa.",
+        "optionNotes": {
+          "1": "Đó là ý định **trước đó** (_I'd been thinking of_); sau câu hỏi của cô anh đổi ý.",
+          "2": "Anh nói sẽ dùng **thứ Sáu** cho đợt thử, không nói cuối tuần.",
+          "3": "_a month_ là độ dài đợt thử, không phải kỳ nghỉ phép."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L2"
+        ]
       }
     ]
   }

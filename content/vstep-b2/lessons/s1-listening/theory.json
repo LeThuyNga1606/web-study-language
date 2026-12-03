@@ -6,7 +6,7 @@
     "group": "Chiến thuật Nghe",
     "title": "Đọc trước và dự đoán từ câu hỏi",
     "anchor": "doc-truoc-du-doan",
-    "summary": "Trong thời gian đọc trước, gạch **từ hỏi** và **từ khóa**, rồi đoán loại thông tin (giờ, nơi chốn, lý do, thái độ) để tai chỉ “bắt” đúng thứ cần nghe.",
+    "summary": "Trong thời gian đọc trước, gạch từ hỏi và từ khóa, rồi đoán loại thông tin (giờ, nơi chốn, lý do, thái độ) để tai chỉ “bắt” đúng thứ cần nghe.",
     "source": "Kỹ năng nghe có chiến lược (listening strategies) — VSTEP B2",
     "intro": "Người Việt thường **chờ nghe xong rồi mới đọc câu hỏi** nên tai phải xử lý toàn bộ thông tin với tốc độ cao. Người nghe giỏi làm ngược lại: **dùng câu hỏi như bản đồ**. Chỉ cần 5–10 giây đọc trước, bạn đã biết cần nghe một con số, một lý do hay một thái độ, và biết bài sẽ đi theo thứ tự nào. Đề VSTEP chỉ phát audio một lần, nên khâu chuẩn bị quyết định phần lớn kết quả.",
     "forms": [
@@ -28,7 +28,7 @@
       "Khoanh **danh từ/động từ chính** làm “mốc” — khi nghe thấy mốc hoặc từ đồng nghĩa của nó, đáp án thường nằm ngay trước hoặc sau đó.",
       "Nhìn **4 phương án để đoán chủ đề**: nếu cả bốn là giờ giấc thì trong bài sẽ có nhiều giờ gây nhiễu; nếu là bốn hành động thì chú ý _should / need to / please_.",
       "Các câu hỏi **đi theo thứ tự bài nghe** (đặc biệt Part 2 và 3): nghe xong mốc của câu n thì chuyển sang đọc mốc câu n+1.",
-      "Phương án **dài và chi tiết** hay là đáp án vì phải trùng với một ý đã paraphrase; nhưng chỉ chọn sau khi nghe, đừng chọn theo cảm tính."
+      "**Đừng đoán đáp án theo độ dài** của phương án: dài hay ngắn không cho biết đúng hay sai. Chỉ chọn sau khi đã nghe, dựa trên ý khớp với câu hỏi."
     ],
     "examples": [
       {
@@ -84,15 +84,15 @@
         "difficulty": 1,
         "prompt": "You read: “What should passengers do if their train is cancelled?” What kind of information should you listen for?",
         "options": [
-          "An action or instruction (should, need to, please)",
-          "A price",
           "A past event",
+          "A price",
+          "An action or instruction (should, need to, please)",
           "A person’s name"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
+          "0": "Câu hỏi nói về việc hành khách nên làm, không phải sự kiện đã xảy ra.",
           "1": "Không có từ hỏi về giá tiền.",
-          "2": "Câu hỏi nói về việc hành khách nên làm, không phải sự kiện đã xảy ra.",
           "3": "Câu hỏi không hỏi “who”."
         },
         "explanation": "**What should … do** hỏi lời khuyên/hành động, nên chú ý động từ khuyên bảo như _should, need to, please_.",
@@ -107,18 +107,18 @@
         "difficulty": 2,
         "prompt": "The four answer options are: “9:00”, “9:30”, “10:00”, “10:30”. What can you predict?",
         "options": [
-          "The recording will mention several times and one may be corrected",
-          "The recording will mention no times",
+          "The answer is always the first time you hear",
           "All four times will be said in the same sentence without change",
-          "The answer is always the first time you hear"
+          "The recording will mention several times and one may be corrected",
+          "The recording will mention no times"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "Phương án toàn là giờ nên bài chắc chắn nhắc đến giờ.",
-          "2": "Các giờ thường xuất hiện ở nhiều chỗ và đôi khi bị đổi.",
-          "3": "Giờ nghe đầu tiên thường là thông tin cũ bị đính chính."
+          "0": "Giờ nghe đầu tiên thường là thông tin cũ bị đính chính.",
+          "1": "Các giờ thường xuất hiện ở nhiều chỗ và đôi khi bị đổi.",
+          "3": "Phương án toàn là giờ nên bài chắc chắn nhắc đến giờ."
         },
-        "explanation": "Khi cả bốn phương án là giờ, bài nghe thường chứa nhiều con số gây nhiễu và có thể có đính chính; phải nghe kỹ giờ **cuối cùng**.",
+        "explanation": "Khi cả bốn phương án là giờ, bài nghe thường chứa nhiều con số gây nhiễu và có thể có đính chính; phải nghe kỹ giờ nào được **chốt** sau cùng và đúng với điều câu hỏi hỏi.",
         "theoryTags": [
           "EN-ST-LISTEN-PREDICT-S1"
         ]
@@ -132,9 +132,9 @@
     "group": "Chiến thuật Nghe",
     "title": "Ghi chú tốc độ cao",
     "anchor": "ghi-chu-toc-do-cao",
-    "summary": "Ghi **từ khóa + ký hiệu viết tắt**, không chép câu; mỗi con số ghi kèm nhãn ngắn để khỏi lẫn chức năng.",
+    "summary": "Ghi từ khóa + ký hiệu viết tắt, không chép câu; mỗi con số ghi kèm nhãn ngắn để khỏi lẫn chức năng.",
     "source": "Kỹ thuật ghi chú nhanh (note-taking) trong luyện thi nghe",
-    "intro": "Giọng nói tự nhiên khoảng 150 từ/phút, nhanh hơn nhiều so với tốc độ viết tay. Nếu cố chép nguyên câu, bạn sẽ **mất luôn câu tiếp theo**. Giải pháp là ghi chú theo kiểu “điện tín”: chỉ giữ từ mang nghĩa (danh từ, động từ, con số, từ phủ định), bỏ hết mạo từ, trợ động từ, giới từ, và dùng **ký hiệu** tự đặt. Bài thi VSTEP cho trả lời trên đề nên ghi chú phải rất ngắn, vài ký tự cạnh câu hỏi.",
+    "intro": "Giọng nói tự nhiên khoảng 150 từ/phút, nhanh hơn nhiều so với tốc độ viết tay. Nếu cố chép nguyên câu, bạn sẽ **mất luôn câu tiếp theo**. Giải pháp là ghi chú theo kiểu “điện tín”: chỉ giữ từ mang nghĩa (danh từ, động từ, con số, từ phủ định), bỏ hết mạo từ, trợ động từ, giới từ, và dùng **ký hiệu** tự đặt. Thời gian giữa các câu rất ít nên ghi chú phải thật ngắn, chỉ vài ký tự cho mỗi câu (trên giấy nháp hoặc nơi được phép ghi).",
     "forms": [
       {
         "label": "Cấu trúc ghi chú",
@@ -208,16 +208,16 @@
         "difficulty": 1,
         "prompt": "Which note is the best for: “The tour leaves at nine from the north gate, not the south gate.”?",
         "options": [
-          "tour 9 / N gate (S X)",
-          "The tour leaves at nine from the north gate",
+          "nine south",
           "tour gate",
-          "nine south"
+          "The tour leaves at nine from the north gate",
+          "tour 9 / N gate (S X)"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "Chép nguyên câu — quá chậm.",
-          "2": "Thiếu giờ và thiếu thông tin đính chính.",
-          "3": "Chọn sai cổng (south đã bị loại)."
+          "0": "Chọn sai cổng (south đã bị loại).",
+          "1": "Thiếu giờ và thiếu thông tin đính chính.",
+          "2": "Chép nguyên câu — quá chậm."
         },
         "explanation": "Ghi nhãn + giá trị và đánh dấu X cho thông tin bị loại: **tour 9 / N gate (S X)**.",
         "theoryTags": [
@@ -245,7 +245,7 @@
     "group": "Chiến thuật Nghe",
     "title": "Nhận diện bẫy: paraphrase, đính chính, con số, phủ định",
     "anchor": "bay-paraphrase-dinh-chinh",
-    "summary": "Đáp án đúng hiếm khi lặp nguyên văn; **từ lặp lại đúng trong bài thường là bẫy**. Chú ý từ báo đổi ý (_actually, instead, not … but_) và từ giới hạn (_only, except_).",
+    "summary": "Đáp án đúng hiếm khi lặp nguyên văn; từ lặp lại đúng trong bài thường là bẫy. Chú ý từ báo đổi ý (actually, instead, not … but) và từ giới hạn (only, except).",
     "source": "Phân tích bẫy thường gặp trong đề nghe trắc nghiệm",
     "intro": "Người ra đề muốn kiểm tra **hiểu**, không phải nhận chữ. Vì vậy phương án sai thường chứa **đúng những từ bạn vừa nghe** (nhưng gắn sai ý), còn phương án đúng là bản **diễn đạt lại** (paraphrase). Ngoài ra, người nói hay tự sửa (“ten — sorry, ten thirty”), dùng phủ định hoặc giới hạn (“not … but”, “only”), khiến thông tin đầu tiên nghe được không phải là đáp án.",
     "forms": [
@@ -259,7 +259,7 @@
       },
       {
         "label": "Cặp paraphrase hay gặp",
-        "pattern": "free of charge = no cost | postpone = put off | cheap = affordable | begin = kick off | in advance = beforehand | a few = not many"
+        "pattern": "free of charge = no cost | postpone = put off | cheap = affordable | begin = kick off | in advance = beforehand | few = not many (a few = một vài)"
       }
     ],
     "usage": [
@@ -324,16 +324,16 @@
         "difficulty": 2,
         "prompt": "Recording: “The deadline is Monday — no, sorry, Wednesday.” What is the deadline?",
         "options": [
+          "Friday",
           "Wednesday",
           "Monday",
-          "Tuesday",
-          "Friday"
+          "Tuesday"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Monday là thông tin cũ bị đính chính.",
-          "2": "Tuesday không được nhắc đến.",
-          "3": "Friday không được nhắc đến."
+          "0": "Friday không được nhắc đến.",
+          "2": "Monday là thông tin cũ bị đính chính.",
+          "3": "Tuesday không được nhắc đến."
         },
         "explanation": "**no, sorry** báo hiệu đính chính; đáp án là thông tin cuối cùng: **Wednesday**.",
         "theoryTags": [
@@ -372,13 +372,13 @@
     "group": "Chiến thuật Nghe",
     "title": "Kỹ năng riêng cho từng Part L1, L2, L3",
     "anchor": "ky-nang-tung-part",
-    "summary": "**L1**: bắt một chi tiết then chốt. **L2**: theo dõi hai người nói và thái độ của từng người. **L3**: theo dàn ý của bài nói và nghe ý chính từng đoạn.",
+    "summary": "L1: bắt một chi tiết then chốt. L2: theo dõi hai người nói và thái độ của từng người. L3: theo dàn ý của bài nói và nghe ý chính từng đoạn.",
     "source": "Cấu trúc đề nghe VSTEP (Part 1 thông báo, Part 2 hội thoại, Part 3 bài nói)",
     "intro": "Ba phần của đề nghe khác nhau về **độ dài, số người nói và kiểu câu hỏi**, nên cần ba cách xử lý khác nhau. Phần này bổ sung cho hướng dẫn chi tiết từng Part trong mục Luyện thi: ở đây tập trung vào **tư duy chung** và cách phân bổ thời gian giữa các phần.",
     "forms": [
       {
         "label": "L1 — thông báo ngắn",
-        "pattern": "1 người nói, 30–45 giây, 1 câu hỏi → nghe để bắt 1 chi tiết (giờ, nơi, việc phải làm)"
+        "pattern": "8 đoạn ngắn, mỗi đoạn 1 câu hỏi → nghe để bắt 1 chi tiết (giờ, nơi, việc phải làm)"
       },
       {
         "label": "L2 — hội thoại",
@@ -450,15 +450,15 @@
         "difficulty": 2,
         "prompt": "In a long talk (Part 3), what usually helps you know when to move to the next question?",
         "options": [
-          "Signpost words such as “Another reason is…” or “Let me turn to…”",
-          "The speaker’s volume",
           "The length of the pauses only",
+          "The speaker’s volume",
+          "Signpost words such as “Another reason is…” or “Let me turn to…”",
           "The first word of each paragraph"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
+          "0": "Quãng nghỉ chỉ là phụ.",
           "1": "Âm lượng không phải dấu hiệu đáng tin.",
-          "2": "Quãng nghỉ chỉ là phụ.",
           "3": "Bài nghe không có “đoạn văn” như bài đọc."
         },
         "explanation": "Từ nối/signpost báo hiệu bài đang chuyển ý, thường tương ứng câu hỏi tiếp theo.",
@@ -474,15 +474,15 @@
         "prompt": "In a two-speaker conversation (Part 2), why should you write M or W next to your notes?",
         "options": [
           "Because wrong options often use an idea said by the other speaker",
-          "Because the answers are always the man’s",
+          "Because it saves time reading the questions",
           "Because it is a rule of the exam",
-          "Because it saves time reading the questions"
+          "Because the answers are always the man’s"
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "Đáp án có thể của cả hai người.",
+          "1": "Việc ghi M/W không giúp đọc câu hỏi nhanh hơn.",
           "2": "Không có quy định như vậy; đó chỉ là mẹo.",
-          "3": "Việc ghi M/W không giúp đọc câu hỏi nhanh hơn."
+          "3": "Đáp án có thể của cả hai người."
         },
         "explanation": "Phương án sai hay lấy ý có thật nhưng của **người kia**. Ghi M/W giúp bạn gán đúng người.",
         "theoryTags": [
@@ -498,7 +498,7 @@
     "group": "Chiến thuật Nghe",
     "title": "Nghe số, giờ, ngày, giá tiền",
     "anchor": "nghe-so-gio-ngay",
-    "summary": "Phân biệt **-teen / -ty** nhờ trọng âm, quen cách nói giờ (_quarter past, half past_) và ngày tháng; ghi số bằng chữ số kèm nhãn.",
+    "summary": "Phân biệt -teen / -ty nhờ trọng âm, quen cách nói giờ (quarter past, half past) và ngày tháng; ghi số bằng chữ số kèm nhãn.",
     "source": "Kỹ năng nghe số (numbers) — luyện thi VSTEP",
     "intro": "Số liệu là loại thông tin dễ ra đề và dễ nhầm nhất. Người Việt nghe lẫn **thirteen/thirty** vì âm cuối yếu, và thường quên rằng giờ tiếng Anh có nhiều cách nói (_quarter to nine_ = 8:45). Thêm vào đó người nói hay đọc số theo nhóm (_two-five-oh-three_) hoặc dùng _double/triple_.",
     "forms": [
@@ -512,7 +512,7 @@
       },
       {
         "label": "Ngày, năm, tiền",
-        "pattern": "the third of May / May the third = 3/5 | 2005 = twenty oh five | 1999 = nineteen ninety-nine | $4.50 = four fifty / four dollars fifty"
+        "pattern": "the third of May / May the third = 3/5 | 2005 = two thousand and five / twenty oh five | 1999 = nineteen ninety-nine | $4.50 = four fifty / four dollars fifty"
       },
       {
         "label": "Số điện thoại, mã",
@@ -523,7 +523,7 @@
       "Nghe **trọng âm**: _thirTEEN_ (nhấn cuối) → 13; _THIRty_ (nhấn đầu) → 30. Nếu số đứng trước danh từ (_thirteen people_), trọng âm có thể chuyển về đầu → dựa vào **âm cuối dài**.",
       "Giờ tiếng Anh dùng **past/to**: sau 30 phút dùng _to_ (_ten to seven_ = 6:50).",
       "Ngày dùng **số thứ tự** (_the fifth_, _the twenty-first_); ghi ngắn bằng chữ số: 5th, 21st.",
-      "Phân biệt **năm và số lượng**: _nineteen ninety_ (1990) khác _nineteen ninety people_ (không tồn tại).",
+      "Phân biệt **năm và số lượng**: năm 1990 đọc là _nineteen ninety_, còn số lượng 1.990 đọc là _one thousand nine hundred and ninety_.",
       "Số tiền: _fifteen pounds fifty_ có thể ghi £15.50; chú ý đơn vị (_dollars, cents, percent, kilometres_).",
       "Ghi bằng **chữ số**, kèm nhãn, và gạch phần bị đính chính."
     ],
@@ -563,7 +563,7 @@
         "explain": "Âm /iːn/ kéo dài và nhấn ở cuối từ."
       }
     ],
-    "examTip": "Nếu hai con số nghe gần giống, hãy xem **bối cảnh**: phí học 15 đô hợp lý hơn 50? Số hợp lý với câu hỏi mới là đáp án.",
+    "examTip": "Nếu hai con số nghe gần giống, hãy ưu tiên **trọng âm và âm cuối**; bối cảnh (mức giá hợp lý) chỉ là căn cứ phụ khi bạn không nghe rõ.",
     "scoringPhrases": [
       "a quarter past …",
       "half past …",
@@ -580,16 +580,16 @@
         "difficulty": 1,
         "prompt": "You hear: “The film starts at a quarter to eight.” What time is it?",
         "options": [
+          "8:45",
           "7:45",
           "8:15",
-          "7:15",
-          "8:45"
+          "7:15"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "8:15 là quarter past eight.",
-          "2": "7:15 là quarter past seven.",
-          "3": "8:45 là quarter to nine."
+          "0": "8:45 là quarter to nine.",
+          "2": "8:15 là quarter past eight.",
+          "3": "7:15 là quarter past seven."
         },
         "explanation": "_A quarter to eight_ = 15 phút trước 8 giờ → **7:45**.",
         "theoryTags": [
@@ -603,16 +603,16 @@
         "difficulty": 2,
         "prompt": "You hear the stressed ending “…TEEN” in “The tickets cost four-TEEN dollars.” What is the price?",
         "options": [
-          "$14",
-          "$40",
+          "$44",
           "$4",
-          "$44"
+          "$40",
+          "$14"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "$40 sẽ là FOR-ty (nhấn đầu).",
-          "2": "$4 chỉ có một âm tiết.",
-          "3": "$44 là forty-four."
+          "0": "$44 là forty-four.",
+          "1": "$4 chỉ có một âm tiết.",
+          "2": "$40 sẽ là FOR-ty (nhấn đầu)."
         },
         "explanation": "Nhấn cuối **-TEEN** → số mười mấy: **14**.",
         "theoryTags": [
@@ -628,7 +628,7 @@
     "group": "Chiến thuật Nghe",
     "title": "Nối âm, trọng âm và âm yếu khiến người Việt nghe sai",
     "anchor": "noi-am-trong-am",
-    "summary": "Tiếng Anh tự nhiên **nối âm, nuốt âm cuối và làm yếu từ chức năng**; nhận ra các hiện tượng này giúp bạn nghe được “từ” thay vì “âm”.",
+    "summary": "Tiếng Anh tự nhiên nối âm, nuốt âm cuối và làm yếu từ chức năng; nhận ra các hiện tượng này giúp bạn nghe được “từ” thay vì “âm”.",
     "source": "Connected speech & weak forms (ngữ âm học tiếng Anh)",
     "intro": "Tiếng Việt là ngôn ngữ **đơn âm tiết**, mỗi âm tiết rõ ràng và có thanh điệu. Tiếng Anh nói tự nhiên thì **nối các từ liền nhau**, nén từ chức năng (_to, of, and, can_) thành âm yếu /ə/, và nuốt âm cuối (_t, d_). Vì vậy bạn dễ “không nghe ra” những từ mình biết rất rõ khi đọc.",
     "forms": [
@@ -652,7 +652,7 @@
     "usage": [
       "Từ **nội dung** (danh từ, động từ chính, tính từ, phủ định) được nhấn mạnh; từ **chức năng** thường yếu — nên nghe được nội dung là hiểu ý.",
       "**can vs can’t**: _can_ ở dạng yếu /kən/ và không nhấn; _can’t_ nhấn mạnh và nguyên âm dài /kɑːnt/. Đây là cặp dễ nhầm nhất.",
-      "**Nuốt âm cuối**: _first class_ nghe như “fir-class”; hãy nhìn vào ngữ cảnh.",
+      "**Nuốt âm cuối**: _first class_ thường nghe như “firs-class” (âm /t/ bị lược); hãy nhìn vào ngữ cảnh.",
       "**Nối âm**: _an apple_ → “a-napple”; _put it on_ → “pu-ti-ton”.",
       "**Giọng khác nhau** (Anh, Mỹ, Úc, Ấn): t giữa hai nguyên âm trong Anh–Mỹ nghe như d (_water_ → “wader”).",
       "Luyện nghe bằng **dictation**: nghe câu ngắn rồi viết, so với transcript để xem mình nghe sai ở đâu."
@@ -675,7 +675,7 @@
     "contrasts": [
       {
         "title": "can ≠ can’t",
-        "text": "Khi người nói không nhấn mạnh, _can_ chỉ còn /kən/. Khi muốn phủ định, người nói nhấn mạnh và kéo dài /kɑːnt/ — nghe thấy nguyên âm dài + nhấn = phủ định."
+        "text": "Khi người nói không nhấn mạnh, _can_ chỉ còn /kən/. Khi muốn phủ định, người nói nhấn mạnh và kéo dài /kɑːnt/ — nghe thấy nguyên âm dài + nhấn = phủ định. Lưu ý: giọng Mỹ đọc _can’t_ là /kænt/, nên hãy dựa vào **độ nhấn** (_can’t_ được nhấn, _can_ thường yếu /kən/)."
       },
       {
         "title": "Trọng âm đổi nghĩa",
@@ -710,16 +710,16 @@
         "difficulty": 2,
         "prompt": "A speaker says “I can’t come on Monday” with a long, stressed vowel. What does the speaker mean?",
         "options": [
-          "The speaker will not come on Monday",
-          "The speaker will come on Monday",
           "The speaker may come on Monday",
-          "The speaker has already come"
+          "The speaker will come on Monday",
+          "The speaker has already come",
+          "The speaker will not come on Monday"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
+          "0": "May không có trong câu.",
           "1": "Đó là nghĩa của can, không phải can’t.",
-          "2": "May không có trong câu.",
-          "3": "Câu nói về tương lai, không phải đã xảy ra."
+          "2": "Câu nói về tương lai, không phải đã xảy ra."
         },
         "explanation": "Nguyên âm dài + nhấn mạnh = **can’t** → người nói **không đến** vào thứ Hai.",
         "theoryTags": [
@@ -733,16 +733,16 @@
         "difficulty": 2,
         "prompt": "Why can the phrase “check out” sound like “che-kout”?",
         "options": [
-          "Because the final consonant of the first word links to the next vowel",
           "Because the speaker pronounces it wrongly",
+          "Because both words are weak forms",
           "Because the letter k is silent",
-          "Because both words are weak forms"
+          "Because the final consonant of the first word links to the next vowel"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "Đó là cách nói tự nhiên của người bản ngữ.",
-          "2": "Chữ k vẫn được phát âm, chỉ nối sang từ sau.",
-          "3": "Check và out đều là từ nội dung, không phải dạng yếu."
+          "0": "Đó là cách nói tự nhiên của người bản ngữ.",
+          "1": "Check và out đều là từ nội dung, không phải dạng yếu.",
+          "2": "Chữ k vẫn được phát âm, chỉ nối sang từ sau."
         },
         "explanation": "Phụ âm cuối của từ đầu **nối** với nguyên âm của từ sau: check + out → “che-kout”.",
         "theoryTags": [
@@ -758,7 +758,7 @@
     "group": "Chiến thuật Nghe",
     "title": "Xử lý khi lỡ câu và quản lý thời gian",
     "anchor": "lo-cau-quan-ly-thoi-gian",
-    "summary": "Lỡ một câu thì **đoán ngay, đánh dấu, chuyển sang câu sau** — đừng để một câu kéo theo hai câu mất.",
+    "summary": "Lỡ một câu thì đoán ngay, đánh dấu, chuyển sang câu sau — đừng để một câu kéo theo hai câu mất.",
     "source": "Chiến lược xử lý khi mất thông tin (recovery strategies)",
     "intro": "Trong bài nghe một lần, **mọi người đều có lúc lỡ**. Sự khác biệt giữa người đạt điểm cao và người thất bại nằm ở **phản ứng sau khi lỡ**: người giỏi đoán ngay rồi nghe tiếp; người lo lắng ngồi nghĩ về câu cũ và lỡ luôn các câu sau. Phần này dạy cách lấy lại nhịp và dùng thời gian hiệu quả.",
     "forms": [
@@ -772,7 +772,7 @@
       },
       {
         "label": "Quy tắc điền",
-        "pattern": "Không bỏ trống: sai và bỏ trống đều 0 điểm, nhưng đoán còn có cơ hội đúng"
+        "pattern": "Không bỏ trống: đoán còn có cơ hội đúng. (Thông tin “không trừ điểm câu sai” chưa được xác nhận ở nguồn chính thức — hãy đọc quy chế của đơn vị tổ chức thi.)"
       }
     ],
     "usage": [
@@ -789,8 +789,8 @@
         "translation": "Hậu quả: mất cả câu 3 và 4. Cách đúng: đoán câu 3, chuyển sang đọc câu 4 ngay."
       },
       {
-        "text": "Hai phương án còn lại: “She will contact the manager.” / “She will cancel the meeting.” Bạn nghe nhắc “manager” rất rõ.",
-        "translation": "Chọn phương án có từ khóa nghe được và hợp ngữ cảnh: contact the manager."
+        "text": "Hai phương án còn lại: “She will contact the manager.” / “She will cancel the meeting.” Bạn chỉ kịp nghe loáng thoáng “…get in touch with my boss…”.",
+        "translation": "Chọn contact the manager vì get in touch with my boss là cách diễn đạt lại. Đừng chọn chỉ vì phương án trùng một từ đã nghe — đó thường là bẫy."
       }
     ],
     "contrasts": [
@@ -819,7 +819,7 @@
     "scoringPhrases": [
       "Moving on …",
       "Let me think about that later",
-      "I’ll skip this one"
+      "Guess and move on"
     ],
     "quiz": [
       {
@@ -830,14 +830,14 @@
         "prompt": "You missed the answer to question 5 while the recording moves on. What should you do first?",
         "options": [
           "Mark a guess for question 5 and immediately read question 6",
-          "Keep thinking until you remember the answer",
           "Stop writing and wait for the next recording",
+          "Keep thinking until you remember the answer",
           "Change your answer to question 4"
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "Nghĩ lâu sẽ làm bạn lỡ cả câu 6.",
-          "2": "Bạn sẽ mất điểm cả những câu sau.",
+          "1": "Bạn sẽ mất điểm cả những câu sau.",
+          "2": "Nghĩ lâu sẽ làm bạn lỡ cả câu 6.",
           "3": "Không có lý do đổi câu 4."
         },
         "explanation": "Đoán nhanh, đánh dấu ?, rồi **đọc ngay câu 6** để không mất thêm câu nào.",

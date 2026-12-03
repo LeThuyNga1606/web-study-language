@@ -8,14 +8,14 @@
     "options": [
       "was",
       "is",
-      "has been",
-      "would be"
+      "would be",
+      "has been"
     ],
     "answer": 0,
     "optionNotes": {
       "1": "Động từ tường thuật _said_ ở quá khứ nên phải lùi thì; _is_ là chưa lùi.",
-      "2": "_has been_ là hiện tại hoàn thành, không phải kết quả lùi của hiện tại đơn.",
-      "3": "_would be_ là lùi của _will be_."
+      "2": "_would be_ là lùi của _will be_.",
+      "3": "_has been_ là hiện tại hoàn thành, không phải kết quả lùi của hiện tại đơn."
     },
     "explanation": "Hiện tại đơn → quá khứ đơn: **am/is → was**.",
     "theoryTags": [
@@ -29,16 +29,16 @@
     "difficulty": 2,
     "prompt": "“We will arrive tomorrow,” the guide said. → The guide said that they ___.",
     "options": [
-      "would arrive the next day",
-      "will arrive tomorrow",
       "arrived the day before",
-      "would arrive tomorrow"
+      "would arrive the next day",
+      "would arrive tomorrow",
+      "will arrive tomorrow"
     ],
-    "answer": 0,
+    "answer": 1,
     "optionNotes": {
-      "1": "Chưa lùi thì và chưa đổi trạng từ.",
-      "2": "Sai thì (quá khứ) và sai trạng từ (the day before là hôm trước, không phải hôm sau).",
-      "3": "_will_ → _would_ đúng, nhưng _tomorrow_ phải đổi thành _the next day_."
+      "0": "Sai thì (quá khứ) và sai trạng từ (the day before là hôm trước, không phải hôm sau).",
+      "2": "_will_ → _would_ đúng, nhưng _tomorrow_ phải đổi thành _the next day_.",
+      "3": "Chưa lùi thì và chưa đổi trạng từ."
     },
     "explanation": "**will → would**, **we → they**, **tomorrow → the next day**.",
     "theoryTags": [
@@ -67,14 +67,14 @@
     "difficulty": 2,
     "prompt": "“I visited this museum yesterday,” said Lan. → Lan said she had visited ___.",
     "options": [
-      "that museum the day before",
       "this museum yesterday",
+      "that museum the day before",
       "that museum the next day",
       "the museum tomorrow"
     ],
-    "answer": 0,
+    "answer": 1,
     "optionNotes": {
-      "1": "Chưa đổi this → that và yesterday → the day before.",
+      "0": "Chưa đổi this → that và yesterday → the day before.",
       "2": "_the next day_ chỉ hôm sau, sai nghĩa.",
       "3": "_tomorrow_ chỉ tương lai, sai nghĩa."
     },
@@ -101,17 +101,17 @@
     "skill": "grammar",
     "difficulty": 2,
     "tokens": [
+      "by",
       "The",
       "receptionist",
-      "said",
-      "that",
       "the",
-      "room",
-      "would",
-      "be",
       "ready",
-      "by",
-      "noon."
+      "said",
+      "be",
+      "noon.",
+      "room",
+      "that",
+      "would"
     ],
     "accepted": [
       [
@@ -140,16 +140,16 @@
     "difficulty": 3,
     "prompt": "“I can't find my luggage,” he said. Which reported versions are correct? Choose ALL correct answers.",
     "options": [
-      "He said he couldn't find his luggage.",
-      "He said he could not find his luggage.",
       "He said he didn't find his luggage.",
-      "He said I couldn't find my luggage."
+      "He said I couldn't find my luggage.",
+      "He said he couldn't find his luggage.",
+      "He said he could not find his luggage."
     ],
     "answers": [
-      0,
-      1
+      2,
+      3
     ],
-    "explanation": "**can't → couldn't** (lùi thì), **my → his**. Phương án 2 đổi nghĩa (không tìm được ≠ không tìm thấy trong quá khứ); phương án 3 giữ nguyên đại từ _I/my_ — sai.",
+    "explanation": "**can't → couldn't** (lùi thì), **my → his**. _He said he didn't find his luggage_ đổi nghĩa (_can't find_ = hiện không tìm được ≠ _didn't find_ = đã không tìm thấy); _He said I couldn't find my luggage_ không đổi đại từ _I/my_ theo người nói — sai.",
     "theoryTags": [
       "EN-GR-REPORTED-STATEMENTS-U07"
     ]
@@ -161,16 +161,16 @@
     "difficulty": 2,
     "prompt": "“Where did you stay?” the officer asked me. → The officer asked me where ___.",
     "options": [
-      "I had stayed",
-      "had I stayed",
+      "I stay",
       "did I stay",
-      "I stay"
+      "had I stayed",
+      "I had stayed"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionNotes": {
-      "1": "Không đảo trợ động từ trong câu hỏi tường thuật.",
-      "2": "Không dùng did trong câu tường thuật.",
-      "3": "Chưa lùi thì; quá khứ đơn phải thành quá khứ hoàn thành."
+      "0": "Chưa lùi thì; quá khứ đơn phải thành quá khứ hoàn thành.",
+      "1": "Không dùng did trong câu tường thuật.",
+      "2": "Không đảo trợ động từ trong câu hỏi tường thuật."
     },
     "explanation": "Câu hỏi tường thuật: **wh-word + S + V** (lùi thì): _where I had stayed_.",
     "theoryTags": [
@@ -198,15 +198,15 @@
     "skill": "grammar",
     "difficulty": 2,
     "tokens": [
-      "She",
-      "asked",
-      "me",
-      "how",
       "long",
+      "me",
+      "asked",
+      "how",
+      "waiting.",
       "I",
       "had",
       "been",
-      "waiting."
+      "She"
     ],
     "accepted": [
       [
@@ -234,15 +234,15 @@
     "prompt": "“Don't leave your bags unattended,” the officer said. → The officer told us ___ our bags unattended.",
     "options": [
       "not to leave",
-      "don't leave",
       "not leaving",
-      "that not leave"
+      "that not leave",
+      "don't leave"
     ],
     "answer": 0,
     "optionNotes": {
-      "1": "Không giữ nguyên dạng mệnh lệnh khi tường thuật.",
-      "2": "Sau _tell + O_ dùng to V, không dùng V-ing.",
-      "3": "Không dùng that + V nguyên mẫu cho lệnh."
+      "1": "Sau _tell + O_ dùng to V, không dùng V-ing.",
+      "2": "Không dùng that + V nguyên mẫu cho lệnh.",
+      "3": "Không giữ nguyên dạng mệnh lệnh khi tường thuật."
     },
     "explanation": "Mệnh lệnh phủ định tường thuật: **tell + O + not to V**.",
     "theoryTags": [
@@ -256,16 +256,16 @@
     "difficulty": 3,
     "prompt": "He ___ the taxi driver of overcharging him.",
     "options": [
-      "accused",
       "blamed",
+      "suggested",
       "complained",
-      "suggested"
+      "accused"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionNotes": {
-      "1": "_blame sb for + V-ing_ (giới từ for), không đi với of.",
-      "2": "_complain about_ / _complain to sb_, không có cấu trúc _of V-ing_.",
-      "3": "_suggested_ không đi với tân ngữ + of."
+      "0": "_blame sb for + V-ing_ (giới từ for), không đi với of.",
+      "1": "_suggested_ không đi với tân ngữ + of.",
+      "2": "_complain about_ / _complain to sb_, không có cấu trúc _of V-ing_."
     },
     "explanation": "**accuse sb of + V-ing** = buộc tội ai làm gì: _accused the taxi driver of overcharging him_.",
     "theoryTags": [
@@ -279,15 +279,15 @@
     "difficulty": 2,
     "prompt": "The receptionist apologised ___ the noise from the building site.",
     "options": [
-      "for",
       "of",
       "to",
+      "for",
       "about that"
     ],
-    "answer": 0,
+    "answer": 2,
     "optionNotes": {
-      "1": "Không dùng _apologise of_.",
-      "2": "_apologise to sb_ (đối tượng người), nhưng ở đây là lý do (the noise) nên dùng for.",
+      "0": "Không dùng _apologise of_.",
+      "1": "_apologise to sb_ (đối tượng người), nhưng ở đây là lý do (the noise) nên dùng for.",
       "3": "_about that_ không phải cấu trúc đúng sau apologise."
     },
     "explanation": "**apologise for + danh từ / V-ing** (lý do xin lỗi).",
@@ -302,9 +302,9 @@
     "difficulty": 3,
     "prompt": "Which sentences are correct? Choose ALL correct answers.",
     "options": [
-      "He suggested going by train.",
-      "He suggested us to go by train.",
       "He suggested that we take the train.",
+      "He suggested us to go by train.",
+      "He suggested going by train.",
       "He suggested that we should take the train."
     ],
     "answers": [
@@ -312,7 +312,7 @@
       2,
       3
     ],
-    "explanation": "**suggest + V-ing** hoặc **suggest (that) S (should) V**. _suggest + O + to V_ không tồn tại → phương án 1 sai.",
+    "explanation": "**suggest + V-ing** hoặc **suggest (that) S (should) V**. _suggest + O + to V_ không tồn tại → _He suggested us to go by train_ sai.",
     "theoryTags": [
       "EN-GR-REPORTING-VERBS-U07"
     ]
@@ -324,16 +324,16 @@
     "difficulty": 2,
     "prompt": "The hotel manager ___ to give us a refund, so we contacted the head office.",
     "options": [
-      "refused",
-      "denied",
       "apologised",
-      "admitted"
+      "admitted",
+      "denied",
+      "refused"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionNotes": {
-      "1": "_deny_ + V-ing / that, không + to V; nghĩa “phủ nhận” cũng không hợp.",
-      "2": "_apologise_ + for, không + to V.",
-      "3": "_admit_ + V-ing / that, không + to V."
+      "0": "_apologise_ + for, không + to V.",
+      "1": "_admit_ + V-ing / that, không + to V.",
+      "2": "_deny_ + V-ing / that, không + to V; nghĩa “phủ nhận” cũng không hợp."
     },
     "explanation": "**refuse + to V** = từ chối làm gì.",
     "theoryTags": [
@@ -373,14 +373,14 @@
     "skill": "grammar",
     "difficulty": 3,
     "bank": [
-      "said",
-      "told",
-      "explained",
       "suggested",
-      "admitted"
+      "explained",
+      "admitted",
+      "said",
+      "told"
     ],
     "prompt": "The agent ___ us that the tour had been cancelled.",
-    "answer": 1,
+    "answer": 4,
     "explanation": "Chỉ **told** có tân ngữ _us_ trực tiếp rồi đến that-clause. _said us_ / _explained us_ / _suggested us_ / _admitted us_ đều sai cấu trúc (said/explained cần _to us_).",
     "theoryTags": [
       "EN-GR-REPORTED-STATEMENTS-U07",
@@ -394,12 +394,12 @@
     "difficulty": 3,
     "bank": [
       "complained",
-      "apologised",
-      "refused",
       "denied",
-      "accused"
+      "refused",
+      "accused",
+      "apologised"
     ],
-    "prompt": "The passenger ___ about the wrong seat to the cabin crew.",
+    "prompt": "The passenger ___ about the wrong seat to the cabin crew and demanded to be moved.",
     "answer": 0,
     "explanation": "**complain about + danh từ (to sb)**. _apologised about_, _refused about_, _denied about_, _accused about_ đều sai giới từ/cấu trúc.",
     "theoryTags": [
@@ -413,20 +413,20 @@
     "difficulty": 4,
     "passage": "When we arrived at the hotel, the receptionist told us [1] our room was not ready. She asked us [2] for an hour, and she promised [3] a free drink to our table. After two hours, she admitted [4] our booking by mistake.",
     "options": [
-      "that",
-      "to wait",
-      "to send",
-      "losing",
-      "if",
       "waiting",
+      "send",
+      "to send",
       "lost",
-      "send"
+      "losing",
+      "to wait",
+      "if",
+      "that"
     ],
     "answers": [
-      0,
-      1,
+      7,
+      5,
       2,
-      3
+      4
     ],
     "explanation": "[1] _told us **that**_ + mệnh đề. [2] _asked us **to wait**_ (ask + O + to V). [3] _promised **to send**_ (promise + to V). [4] _admitted **losing**_ (admit + V-ing). Các phương án còn lại sai cấu trúc: _if_ (chỉ dùng cho câu hỏi yes/no), _waiting_ (sau ask + O phải là to V), _lost_ (sau admit cần V-ing hoặc that + mệnh đề đầy đủ), _send_ (thiếu to).",
     "theoryTags": [
@@ -447,18 +447,18 @@
         "id": "u07-q21-1",
         "prompt": "What is the main idea of the passage?",
         "options": [
-          "Eating with a host family taught Maria to pay attention to other people, and this changed her habits at home.",
           "Maria found Vietnamese tones harder than Vietnamese food.",
-          "Host families should teach foreign guests how to use chopsticks.",
-          "Eating alone at a desk is common in Maria's country."
+          "Eating alone at a desk is common in Maria's country.",
+          "Eating with a host family taught Maria to pay attention to other people, and this changed her habits at home.",
+          "Host families should teach foreign guests how to use chopsticks."
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "Đoạn 1 nói thử thách lớn nhất là bữa trưa, không phải thanh điệu; và đây không phải ý chính.",
-          "2": "Bài không đưa ra khuyến nghị cho các gia đình chủ nhà.",
-          "3": "Chỉ là một chi tiết cá nhân của Maria, không bao quát cả bài."
+          "0": "Đoạn 1 nói thử thách lớn nhất là bữa trưa, không phải thanh điệu; và đây không phải ý chính.",
+          "1": "Chỉ là một chi tiết cá nhân của Maria, không bao quát cả bài.",
+          "3": "Bài không đưa ra khuyến nghị cho các gia đình chủ nhà."
         },
-        "explanation": "Cả bài kể: bữa ăn với gia đình chủ nhà → Maria học cách chú ý đến người khác → hiện nay cô áp dụng ở nhà. Phương án 0 bao quát cả ba đoạn.",
+        "explanation": "Cả bài kể: bữa ăn với gia đình chủ nhà → Maria học cách chú ý đến người khác → hiện nay cô áp dụng ở nhà. Chỉ đáp án đúng bao quát cả ba đoạn.",
         "theoryTags": [
           "EN-SK-READ-ATTITUDE-U07"
         ]
@@ -467,18 +467,18 @@
         "id": "u07-q21-2",
         "prompt": "According to Maria's host mother, what was expected of guests?",
         "options": [
-          "They were not expected to know every custom.",
+          "They needed to learn some phrases before arriving.",
           "They had to wait until they were invited to sit.",
           "They should eat alone at a separate table.",
-          "They needed to learn some phrases before arriving."
+          "They were not expected to know every custom."
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
+          "0": "Không có thông tin về việc học cụm từ trước khi đến.",
           "1": "Bài nói mọi người chờ người lớn tuổi nhất bắt đầu, không nói khách phải chờ lời mời.",
-          "2": "Gia đình cùng ăn tại một bàn; không có chuyện ăn riêng.",
-          "3": "Không có thông tin về việc học cụm từ trước khi đến."
+          "2": "Gia đình cùng ăn tại một bàn; không có chuyện ăn riêng."
         },
-        "explanation": "Câu trong bài: _guests were never expected to know every custom_ → phương án 0.",
+        "explanation": "Câu trong bài: _guests were never expected to know every custom_ → _They were not expected to know every custom_.",
         "theoryTags": [
           "EN-SK-READ-ATTITUDE-U07"
         ]
@@ -487,16 +487,16 @@
         "id": "u07-q21-3",
         "prompt": "In the last paragraph, “the point” refers to",
         "options": [
-          "slowing the meal down so that people notice one another",
-          "inviting neighbours every Sunday",
           "cooking Vietnamese dishes at home",
-          "waiting for the oldest person to begin"
+          "waiting for the oldest person to begin",
+          "inviting neighbours every Sunday",
+          "slowing the meal down so that people notice one another"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "Đó chỉ là thói quen, không phải “điểm mấu chốt” của việc ăn chậm.",
-          "2": "Nấu món Việt là hành động, không phải mục đích được nhắc đến.",
-          "3": "Là phong tục ở Huế; câu cuối nói về cách Maria tổ chức bữa ăn ở nhà."
+          "0": "Nấu món Việt là hành động, không phải mục đích được nhắc đến.",
+          "1": "Là phong tục ở Huế; câu cuối nói về cách Maria tổ chức bữa ăn ở nhà.",
+          "2": "Đó chỉ là thói quen, không phải “điểm mấu chốt” của việc ăn chậm."
         },
         "explanation": "Câu ngay trước: _It slows the meal down_ + đoạn 2 nói về sự chú ý của mọi người dành cho nhau → _the point_ = làm chậm bữa ăn để mọi người quan tâm nhau.",
         "theoryTags": [
@@ -507,16 +507,16 @@
         "id": "u07-q21-4",
         "prompt": "What can be inferred about Maria's first meal with the family?",
         "options": [
-          "She was not used to eating in this way and was unsure about the rules.",
           "She disliked the food and left the table.",
-          "Her host family laughed at her mistake.",
-          "She already knew all the local customs."
+          "She was not used to eating in this way and was unsure about the rules.",
+          "She already knew all the local customs.",
+          "Her host family laughed at her mistake."
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Bài nói đồ ăn tuyệt vời, không nói cô bỏ đi.",
-          "2": "Bài nói rõ _Nobody laughed_.",
-          "3": "Trái với _she was embarrassed_ và việc cần quan sát người khác."
+          "0": "Bài nói đồ ăn tuyệt vời, không nói cô bỏ đi.",
+          "2": "Trái với _she was embarrassed_ và việc cần quan sát người khác.",
+          "3": "Bài nói rõ _Nobody laughed_."
         },
         "explanation": "Maria quen ăn một mình ở bàn làm việc, thấy xấu hổ khi cầm đũa trước ông của chủ nhà, và được khuyên quan sát → cô chưa quen và chưa rõ quy tắc.",
         "theoryTags": [
@@ -530,19 +530,19 @@
     "type": "single_choice",
     "skill": "writing",
     "difficulty": 2,
-    "examPart": "vstep.writing.T1",
+    "examPart": "vstep.writing.W1",
     "prompt": "Which sentence is the most suitable for a formal complaint letter?",
     "options": [
       "I would be grateful if you could refund the cost of the tour within 14 days.",
+      "Your staff are idiots and I want compensation.",
       "Give me my money back now!",
-      "I'm so fed up with your awful tour.",
-      "Your staff are idiots and I want compensation."
+      "I'm so fed up with your awful tour."
     ],
     "answer": 0,
     "optionNotes": {
-      "1": "Mệnh lệnh thô lỗ, dấu chấm than — không trang trọng.",
-      "2": "Có viết tắt và từ ngữ suồng sã.",
-      "3": "Xúc phạm nhân viên — không phù hợp thư phàn nàn lịch sự."
+      "1": "Xúc phạm nhân viên — không phù hợp thư phàn nàn lịch sự.",
+      "2": "Mệnh lệnh thô lỗ, dấu chấm than — không trang trọng.",
+      "3": "Có viết tắt và từ ngữ suồng sã."
     },
     "explanation": "Yêu cầu lịch sự: **I would be grateful if you could…** + thời hạn cụ thể.",
     "theoryTags": [
@@ -557,15 +557,15 @@
     "prompt": "Which expressions are appropriate in a formal complaint letter? Choose ALL correct answers.",
     "options": [
       "I am writing to complain about the standard of service.",
-      "I would like to request a full refund.",
       "Your hotel was rubbish!",
       "I look forward to your prompt reply.",
-      "Send me the money right now."
+      "Send me the money right now.",
+      "I would like to request a full refund."
     ],
     "answers": [
       0,
-      1,
-      3
+      2,
+      4
     ],
     "explanation": "Ba cụm trang trọng, lịch sự và đúng chức năng (mục đích – yêu cầu – kết thư). _rubbish!_ và _Send me the money right now_ quá suồng sã/thô lỗ.",
     "theoryTags": [
@@ -579,16 +579,16 @@
     "difficulty": 2,
     "prompt": "The airline cancelled our flight, so we asked for ___ for the extra hotel night.",
     "options": [
-      "compensation",
-      "itinerary",
       "souvenir",
-      "heritage"
+      "heritage",
+      "itinerary",
+      "compensation"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionNotes": {
-      "1": "_itinerary_ = lịch trình.",
-      "2": "_souvenir_ = quà lưu niệm.",
-      "3": "_heritage_ = di sản."
+      "0": "_souvenir_ = quà lưu niệm.",
+      "1": "_heritage_ = di sản.",
+      "2": "_itinerary_ = lịch trình."
     },
     "explanation": "**compensation** = khoản bồi thường; collocation _ask for / claim compensation_.",
     "theoryTags": [
@@ -601,14 +601,14 @@
     "skill": "vocabulary",
     "difficulty": 2,
     "bank": [
-      "customs",
       "fare",
       "luggage",
-      "refund",
-      "itinerary"
+      "customs",
+      "itinerary",
+      "refund"
     ],
     "prompt": "Staying with a local family helped me understand the ___ of the region, such as how guests are welcomed.",
-    "answer": 0,
+    "answer": 2,
     "explanation": "**customs** (phong tục) hợp nghĩa. _fare_ = tiền vé, _luggage_ = hành lý, _refund_ = tiền hoàn lại, _itinerary_ = lịch trình.",
     "theoryTags": [
       "EN-VO-U07"

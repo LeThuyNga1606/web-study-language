@@ -6,7 +6,7 @@
     "group": "Mệnh đề danh ngữ",
     "title": "Mệnh đề danh ngữ với that",
     "anchor": "menh-de-danh-ngu-that",
-    "summary": "**Mệnh đề danh ngữ** (noun clause) là một mệnh đề đóng vai trò **danh từ** trong câu. Mệnh đề **that + S + V** diễn đạt một **sự việc/ý kiến**: sau động từ tường thuật/tư duy (say, believe, show, find, suggest…), sau tính từ (It is clear that…) và sau danh từ trừu tượng (the fact that…, the idea that…).",
+    "summary": "Mệnh đề danh ngữ (noun clause) là một mệnh đề đóng vai trò danh từ trong câu. Mệnh đề that + S + V diễn đạt một sự việc/ý kiến: sau động từ tường thuật/tư duy (say, believe, show, find, suggest…), sau tính từ (It is clear that…) và sau danh từ trừu tượng (the fact that…, the idea that…).",
     "source": "English Grammar Profile: Noun clauses – that-clauses (B1–B2)",
     "intro": "Trong bài đọc khoa học và bài luận, câu hay có dạng “Các nhà nghiên cứu **phát hiện rằng**…”, “Người ta **tin rằng**…”. Tiếng Anh dùng mệnh đề **that** cho phần “rằng…”. Người Việt thường quên that, hoặc nhầm that với what. Nhớ: **that không giữ vai trò gì trong mệnh đề của nó** (chỉ là từ nối), nên sau that phải có **đủ chủ ngữ + động từ**.",
     "forms": [
@@ -124,16 +124,16 @@
         "difficulty": 1,
         "prompt": "Researchers have found ___ the new drug reduces pain.",
         "options": [
-          "that",
-          "what",
+          "which",
           "whether",
-          "which"
+          "what",
+          "that"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "_what_ phải đóng vai trò trong mệnh đề; ở đây _the new drug reduces pain_ đã đủ S + V.",
-          "2": "_whether_ chỉ sự có/không; _found_ nêu một kết quả chắc chắn.",
-          "3": "_which_ không dùng làm từ nối của mệnh đề danh ngữ ở đây."
+          "0": "_which_ không dùng làm từ nối của mệnh đề danh ngữ ở đây.",
+          "1": "_whether_ chỉ sự có/không; _found_ nêu một kết quả chắc chắn.",
+          "2": "_what_ phải đóng vai trò trong mệnh đề; ở đây _the new drug reduces pain_ đã đủ S + V."
         },
         "explanation": "Sau _found_ là một sự việc đã có kết quả, mệnh đề đầy đủ → dùng **that**.",
         "theoryTags": [
@@ -175,7 +175,7 @@
     "group": "Mệnh đề danh ngữ",
     "title": "Mệnh đề danh ngữ với whether / if và wh- (câu hỏi gián tiếp)",
     "anchor": "menh-de-danh-ngu-wh-whether",
-    "summary": "**Whether / if** (có… hay không) và các từ **what, who, which, where, when, why, how** mở đầu mệnh đề danh ngữ. Trật tự từ **như câu khẳng định (S + V)**, không đảo trợ động từ, không dùng trợ động từ do/does/did: _Could you tell me **where the laboratory is**?_",
+    "summary": "Whether / if (có… hay không) và các từ what, who, which, where, when, why, how mở đầu mệnh đề danh ngữ. Trật tự từ như câu khẳng định (S + V), không đảo trợ động từ, không dùng trợ động từ do/does/did: Could you tell me where the laboratory is?",
     "source": "English Grammar Profile: Noun clauses – wh-clauses, indirect questions (B1–B2)",
     "intro": "Câu hỏi trực tiếp có đảo ngữ (_Where **is** the laboratory?_). Khi câu hỏi **nằm trong** một câu khác (_Could you tell me …_, _I wonder …_, _Nobody knows …_), nó trở thành **mệnh đề danh ngữ** và quay về **trật tự khẳng định**. Đây là lỗi người Việt rất hay mắc (_Do you know where is he?_). Dạng này còn dùng để diễn đạt sự **không chắc chắn** trong văn khoa học: _It remains unclear whether…_",
     "forms": [
@@ -207,7 +207,7 @@
       "**Dấu câu**: nếu câu ngoài là câu hỏi (_Do you know…?_) thì kết thúc bằng **?**; nếu câu ngoài là câu khẳng định (_I wonder …_) thì dùng dấu chấm.",
       "**wh- làm chủ ngữ của mệnh đề**: giữ nguyên, không đảo: _Do you know **who invented** the telephone?_",
       "**Câu tường thuật**: câu hỏi trực tiếp → mệnh đề danh ngữ + lùi thì khi động từ tường thuật ở quá khứ: _“Where is the lab?” → She asked where the lab was._",
-      "**Wh-ever**: _whatever, whoever, however_ mở mệnh đề danh ngữ với nghĩa “bất cứ điều gì/ai”: _Scientists should publish **whatever** they discover._"
+      "**Wh-ever**: _whatever, whoever, whichever_ mở mệnh đề danh ngữ với nghĩa “bất cứ điều gì/ai”: _Scientists should publish **whatever** they discover._"
     ],
     "examples": [
       {
@@ -244,7 +244,7 @@
     "contrasts": [
       {
         "title": "whether vs if",
-        "text": "Nghĩa gần nhau, nhưng **if** chỉ dùng sau động từ như ask, wonder, know, see… Với chủ ngữ đứng đầu câu, sau giới từ, trước **to V** hoặc **or not** thì bắt buộc **whether**: _The question is **whether** to continue_; _It depends on **whether** it rains._"
+        "text": "Nghĩa gần nhau, nhưng **if** chỉ dùng sau động từ/tính từ như ask, wonder, know, see, not sure… Với chủ ngữ đứng đầu câu, sau giới từ, trước **to V** hoặc **or not** thì bắt buộc **whether**: _The question is **whether** to continue_; _It depends on **whether** it rains._"
       },
       {
         "title": "Câu hỏi trực tiếp vs gián tiếp",
@@ -300,14 +300,14 @@
         "options": [
           "the lecture starts",
           "does the lecture start",
-          "the lecture does start",
-          "starts the lecture"
+          "starts the lecture",
+          "the lecture does start"
         ],
         "answer": 0,
         "optionNotes": {
           "1": "Câu hỏi gián tiếp không dùng trợ động từ does.",
-          "2": "Không dùng does sau từ để hỏi trong mệnh đề danh ngữ.",
-          "3": "Không đảo động từ lên trước chủ ngữ."
+          "2": "Không đảo động từ lên trước chủ ngữ.",
+          "3": "Không dùng does sau từ để hỏi trong mệnh đề danh ngữ."
         },
         "explanation": "Trật tự khẳng định S + V: _what time **the lecture starts**_.",
         "theoryTags": [
@@ -321,16 +321,16 @@
         "difficulty": 2,
         "prompt": "The debate is about ___ we should spend more money on space exploration.",
         "options": [
-          "whether",
           "that",
+          "which",
           "what",
-          "which"
+          "whether"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "that không đứng sau giới từ.",
-          "2": "what cần đóng vai trò trong mệnh đề; ở đây _we should spend…_ đã đủ.",
-          "3": "which không hợp nghĩa."
+          "0": "that không đứng sau giới từ.",
+          "1": "which không hợp nghĩa.",
+          "2": "what cần đóng vai trò trong mệnh đề; ở đây _we should spend…_ đã đủ."
         },
         "explanation": "Sau giới từ **about** và nghĩa “có nên… hay không” → **whether**.",
         "theoryTags": [
@@ -358,7 +358,7 @@
     "group": "Mệnh đề danh ngữ",
     "title": "Vai trò của mệnh đề danh ngữ: chủ ngữ, tân ngữ, bổ ngữ, sau giới từ",
     "anchor": "menh-de-danh-ngu-vai-tro",
-    "summary": "Mệnh đề danh ngữ có thể là **chủ ngữ** (What he said was…), **tân ngữ** (I know what he said), **bổ ngữ** (The problem is that…), **bổ nghĩa cho danh từ/tính từ** (the fact that…, I'm sure that…) hoặc đứng **sau giới từ** (depends on whether…). Mệnh đề làm chủ ngữ dùng **động từ số ít**.",
+    "summary": "Mệnh đề danh ngữ có thể là chủ ngữ (What he said was…), tân ngữ (I know what he said), bổ ngữ (The problem is that…), bổ nghĩa cho danh từ/tính từ (the fact that…, I'm sure that…) hoặc đứng sau giới từ (depends on whether…). Mệnh đề làm chủ ngữ dùng động từ số ít.",
     "source": "English Grammar Profile: Noun clauses – functions (B2)",
     "intro": "Muốn dùng mệnh đề danh ngữ linh hoạt, hãy nhớ nguyên tắc **thay bằng một danh từ**: nếu thay cả mệnh đề bằng _it_, _this_ hoặc _the answer_ mà câu vẫn đúng, đó là mệnh đề danh ngữ. Bài này giúp bạn dùng chúng ở **mọi vị trí** trong câu và biết khi nào dùng **it** làm chủ ngữ giả, rất hữu ích trong bài luận và bài nói B2.",
     "forms": [
@@ -388,7 +388,7 @@
       }
     ],
     "usage": [
-      "**Chủ ngữ**: mệnh đề danh ngữ làm chủ ngữ luôn đi với **động từ số ít**: _What scientists discover **is** often unexpected._",
+      "**Chủ ngữ**: mệnh đề danh ngữ làm chủ ngữ thường đi với **động từ số ít** (khi thi hãy dùng số ít): _What scientists discover **is** often unexpected._",
       "**Bổ ngữ** sau **be**: _The main problem **is that** …; The question **is whether** …; The result **was what** we expected._ Cấu trúc _The problem is that…_ rất tự nhiên trong bài luận vấn đề – giải pháp.",
       "**Sau giới từ**: chỉ dùng **whether / wh-** (không dùng that và thường tránh if): _They argued **about what** to do next; She is interested **in how** the brain stores memories._ Ngoại lệ hiếm: _except that, in that, given that_.",
       "**Sau tính từ**: _I'm not sure **whether** the result is reliable; We are aware **that** funding is limited._ Có thể dùng that hoặc wh- tùy nghĩa.",
@@ -481,15 +481,15 @@
         "prompt": "What the researchers discovered ___ important for future medicine.",
         "options": [
           "is",
-          "are",
+          "be",
           "were",
-          "be"
+          "are"
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "Mệnh đề làm chủ ngữ cần động từ số ít, không phải _are_.",
+          "1": "_be_ không chia.",
           "2": "_were_ số nhiều và quá khứ — không hợp với mệnh đề chủ ngữ số ít.",
-          "3": "_be_ không chia."
+          "3": "Mệnh đề làm chủ ngữ cần động từ số ít, không phải _are_."
         },
         "explanation": "Mệnh đề danh ngữ làm chủ ngữ → động từ **số ít**: _What the researchers discovered **is** important…_",
         "theoryTags": [
@@ -505,14 +505,14 @@
         "options": [
           "that",
           "because",
-          "what",
-          "whether"
+          "whether",
+          "what"
         ],
         "answer": 0,
         "optionNotes": {
           "1": "Không dùng _because_ sau _The problem is_ (lỗi dịch “vì”).",
-          "2": "_what_ cần đóng vai trò trong mệnh đề.",
-          "3": "_whether_ nói về sự không chắc chắn, không hợp nghĩa."
+          "2": "_whether_ nói về sự không chắc chắn, không hợp nghĩa.",
+          "3": "_what_ cần đóng vai trò trong mệnh đề."
         },
         "explanation": "Bổ ngữ sau **be** nêu một sự thật → **that**.",
         "theoryTags": [
@@ -527,7 +527,7 @@
     "kind": "vocabulary",
     "title": "Từ vựng & collocation chủ đề Khoa học & khám phá",
     "anchor": "tu-vung-khoa-hoc",
-    "summary": "Khoảng 30 từ/cụm B1–B2 về nghiên cứu, thí nghiệm, phát minh, y học và công nghệ. Học theo **collocation** (carry out research, make a breakthrough, put forward a theory) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
+    "summary": "Khoảng 30 từ/cụm B1–B2 về nghiên cứu, thí nghiệm, phát minh, y học và công nghệ. Học theo collocation (carry out research, make a breakthrough, put forward a theory) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
     "intro": "Chủ đề **khoa học** thường xuất hiện trong bài Đọc (báo khoa học thường thức), bài Nghe (thông báo, bài giảng ngắn), đề luận Task 2 và Speaking Part 3. Nhiều từ có **dạng đồng gốc** (discover – discovery; invent – invention – inventor), nên học theo họ từ để vừa tăng vốn từ, vừa dùng trong mệnh đề danh ngữ (_discover that…, evidence that…_). Danh sách đầy đủ kèm phiên âm và ví dụ nằm ở mục **Từ vựng** của bài này.",
     "usage": [
       "**Nghiên cứu**: _carry out / conduct research, do an experiment, collect and analyse data, draw a conclusion, reach a conclusion_.",
@@ -573,9 +573,9 @@
         "explain": "**Discover** (tìm ra cái đã có sẵn) ≠ **invent** (tạo ra cái chưa từng có)."
       },
       {
-        "wrong": "The scientist proved that the hypothesis can be wrong.",
-        "right": "The scientist showed that the hypothesis can be wrong.",
-        "explain": "**prove** nghĩa là chứng minh là đúng; với ý “có thể sai” nên dùng show / suggest."
+        "wrong": "The scientists made an experiment.",
+        "right": "The scientists did / carried out an experiment.",
+        "explain": "Với _experiment_ dùng **do / carry out / conduct**, không dùng _make_."
       }
     ],
     "examTip": "Khi viết về khoa học, đổi từ để tránh lặp: _scientists → researchers / experts; show → reveal / demonstrate / indicate; study → investigation / research project_. Dùng **collocation** (make a breakthrough, shed light on) cho bài viết giàu từ vựng hơn nhiều so với từ đơn lẻ.",
@@ -594,16 +594,16 @@
         "difficulty": 2,
         "prompt": "Scientists have ___ a major breakthrough in cancer treatment.",
         "options": [
-          "made",
           "done",
+          "got",
           "taken",
-          "got"
+          "made"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "Không nói _do a breakthrough_.",
-          "2": "Không nói _take a breakthrough_.",
-          "3": "_got_ không tự nhiên trong văn viết với breakthrough."
+          "0": "Không nói _do a breakthrough_.",
+          "1": "_got_ không tự nhiên trong văn viết với breakthrough.",
+          "2": "Không nói _take a breakthrough_."
         },
         "explanation": "Collocation: **make a breakthrough**.",
         "theoryTags": [
@@ -633,7 +633,7 @@
     "group": "Đọc",
     "title": "Đọc: từ vựng theo ngữ cảnh, mục đích tác giả, thái độ",
     "anchor": "doc-muc-dich-thai-do",
-    "summary": "Ba dạng câu hỏi khó của VSTEP Reading: **từ vựng theo ngữ cảnh** (nghĩa gần nhất của từ), **mục đích tác giả** (author's purpose: inform, persuade, warn, compare…), **thái độ/quan điểm** (attitude: supportive, doubtful, critical, neutral). Đều cần hiểu mạch văn, không dịch từng chữ.",
+    "summary": "Ba dạng câu hỏi khó của VSTEP Reading: từ vựng theo ngữ cảnh (nghĩa gần nhất của từ), mục đích tác giả (author's purpose: inform, persuade, warn, compare…), thái độ/quan điểm (attitude: supportive, doubtful, critical, neutral). Đều cần hiểu mạch văn, không dịch từng chữ.",
     "intro": "Sau kỹ năng ý chính và suy luận ở các bài trước, bạn sẽ gặp thêm câu hỏi về **cách tác giả nhìn vấn đề**. Bài đọc khoa học thường chứa nhiều từ lạ, nhưng câu hỏi chỉ kiểm tra bạn có đoán được nghĩa từ **manh mối trong câu** (từ đồng nghĩa, ví dụ, từ nối tương phản) và có nhận ra **giọng điệu** tác giả hay không.",
     "usage": [
       "**Từ vựng theo ngữ cảnh**: đọc cả câu và câu trước/sau, đoán từ loại và nghĩa, rồi **thay thử** từng đáp án vào câu gốc. Manh mối: dấu phẩy giải thích, _that is, such as, which means_, từ trái nghĩa sau _but/however_.",
@@ -733,7 +733,7 @@
     "group": "Viết",
     "title": "Viết Task 2: Luận vấn đề – giải pháp",
     "anchor": "luan-van-de-giai-phap",
-    "summary": "Dàn 4 đoạn: **Mở bài** (bối cảnh + luận đề) → **Thân bài 1: các vấn đề/hậu quả** (2 ý, có giải thích + ví dụ) → **Thân bài 2: giải pháp** (mỗi giải pháp trả lời một vấn đề) → **Kết bài**. Khác dạng nguyên nhân – giải pháp: trọng tâm là **vấn đề (hậu quả)** nó gây ra. Tối thiểu **250 từ**.",
+    "summary": "Dàn 4 đoạn: Mở bài (bối cảnh + luận đề) → Thân bài 1: các vấn đề/hậu quả (2 ý, có giải thích + ví dụ) → Thân bài 2: giải pháp (mỗi giải pháp trả lời một vấn đề) → Kết bài. Khác dạng nguyên nhân – giải pháp: trọng tâm là vấn đề (hậu quả) nó gây ra. Tối thiểu 250 từ.",
     "intro": "Đề **problem – solution** thường hỏi: _What problems does this cause? What can be done?_ Khác với đề nguyên nhân – giải pháp, bạn không phân tích **vì sao** vấn đề xảy ra mà nêu **vấn đề/hậu quả** nó gây ra rồi đề xuất **giải pháp thiết thực**. Mệnh đề danh ngữ (_It is widely believed that…, What worries experts is that…, The main problem is that…_) giúp câu văn của bạn vừa trang trọng vừa mạch lạc.",
     "forms": [
       {
@@ -838,18 +838,18 @@
         "difficulty": 2,
         "prompt": "Which sentence is the best topic sentence for the “problems” paragraph?",
         "options": [
-          "The most serious problem is that fewer graduates are choosing careers in research.",
-          "I will talk about problem.",
+          "There are many things.",
           "Science is very big topic.",
-          "There are many things."
+          "The most serious problem is that fewer graduates are choosing careers in research.",
+          "I will talk about problem."
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "Sai ngữ pháp, không nêu ý chính.",
-          "2": "Thiếu mạo từ, không nêu ý chính.",
-          "3": "Không rõ ràng, không dùng từ vựng học thuật."
+          "0": "Không rõ ràng, không dùng từ vựng học thuật.",
+          "1": "Thiếu mạo từ, không nêu ý chính.",
+          "3": "Sai ngữ pháp, không nêu ý chính."
         },
-        "explanation": "Câu A nêu ý chính bằng mệnh đề danh ngữ **The most serious problem is that…**.",
+        "explanation": "Phương án đúng nêu ý chính bằng mệnh đề danh ngữ **The most serious problem is that…**.",
         "theoryTags": [
           "EN-WR-T2-PROBLEM-SOLUTION-U11"
         ]
@@ -875,7 +875,7 @@
     "group": "Nói",
     "title": "Nói Part 1: trả lời ngắn, tự nhiên về bản thân và thế giới quanh bạn",
     "anchor": "noi-part-1",
-    "summary": "Part 1 gồm các câu hỏi quen thuộc (đời sống, học tập, sở thích). Mỗi câu trả lời khoảng **2–3 câu, 15–25 giây**: **trả lời thẳng → lý do → ví dụ ngắn**. Dùng mệnh đề danh ngữ (_I think that…, What I like most is…_) để nói tự nhiên và dài hơn một câu đơn.",
+    "summary": "Part 1 gồm các câu hỏi quen thuộc (đời sống, học tập, sở thích). Mỗi câu trả lời khoảng 2–3 câu, 15–25 giây: trả lời thẳng → lý do → ví dụ ngắn. Dùng mệnh đề danh ngữ (I think that…, What I like most is…) để nói tự nhiên và dài hơn một câu đơn.",
     "intro": "Nhiều thí sinh trả lời Part 1 chỉ bằng một cụm từ (_Yes, I like._) khiến giám khảo không đủ ngôn ngữ để chấm. Mục tiêu của bạn là **mở rộng vừa đủ**: không đọc thuộc lòng, không kéo quá dài. Công thức **ARE**: **A**nswer (trả lời) → **R**eason (lý do) → **E**xample (ví dụ). Mệnh đề danh ngữ giúp bạn nối ý mà không cần nghĩ nhiều cấu trúc mới.",
     "forms": [
       {
@@ -924,7 +924,7 @@
     "contrasts": [
       {
         "title": "Part 1 vs Part 2–3",
-        "text": "**Part 1**: câu hỏi quen thuộc, trả lời ngắn (2–3 câu). **Part 2**: thảo luận một tình huống với 3 lựa chọn. **Part 3**: nói dài về một chủ đề, có ý chính và ví dụ. Part 1 đánh giá phát âm, độ trôi chảy và ngữ pháp cơ bản."
+        "text": "**Part 1**: câu hỏi quen thuộc, trả lời ngắn (2–3 câu). **Part 2**: thảo luận một tình huống với 3 lựa chọn. **Part 3**: nói dài về một chủ đề, có ý chính và ví dụ."
       }
     ],
     "commonErrors": [
@@ -959,18 +959,18 @@
         "difficulty": 2,
         "prompt": "Which answer to “Do you think science is important?” is best for Part 1?",
         "options": [
+          "I do not know about this at all.",
           "Yes, I do, because it improves our health and daily life. For example, vaccines have saved millions of lives.",
-          "Yes.",
           "Science is a subject.",
-          "I do not know about this at all."
+          "Yes."
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Quá ngắn, không có lý do.",
+          "0": "Không thử trả lời, mất điểm phát triển ý.",
           "2": "Không trả lời câu hỏi.",
-          "3": "Không thử trả lời, mất điểm phát triển ý."
+          "3": "Quá ngắn, không có lý do."
         },
-        "explanation": "Câu A có **trả lời + lý do + ví dụ**, đúng công thức ARE.",
+        "explanation": "Phương án đúng có **trả lời + lý do + ví dụ**, đúng công thức ARE.",
         "theoryTags": [
           "EN-SK-SPEAK-P1-U11"
         ]

@@ -5,7 +5,7 @@
     "Skim để nắm khung bài và scan theo từ khóa/từ đồng nghĩa để tìm đáp án nhanh, đúng đoạn.",
     "Phân biệt ý chính – ý phụ, chọn đúng đáp án main idea / best title và tránh phương án quá hẹp, quá rộng, lạc đề.",
     "Đoán nghĩa từ trong ngữ cảnh và xác định từ tham chiếu (it, they, this, which) bằng cách thay thử.",
-    "Làm đúng câu suy luận, thái độ tác giả, NOT/EXCEPT và đúng – sai – không có thông tin; nhận diện 6 loại bẫy phổ biến.",
+    "Làm đúng câu suy luận, thái độ tác giả, NOT/EXCEPT và NOT TRUE bằng cách loại trừ; nhận diện 6 loại bẫy phổ biến.",
     "Dùng khoảng 30 từ/cụm học thuật hay gặp trong bài đọc và tóm tắt/thuật lại ý chính của một đoạn bằng lời của mình."
   ],
   "warmUp": "Hãy mở một bài báo tiếng Anh ngắn (hoặc đoạn đọc bạn đã làm). Trong 60 giây, chỉ đọc tiêu đề và câu đầu của mỗi đoạn, rồi nói bằng tiếng Việt hoặc tiếng Anh: bài này nói về điều gì, mỗi đoạn làm nhiệm vụ gì? Sau đó đọc kỹ cả bài và kiểm tra xem dự đoán của bạn đúng bao nhiêu phần.",
@@ -107,7 +107,7 @@
     {
       "id": "s2-v08",
       "word": "tend to",
-      "pos": "phr v",
+      "pos": "v",
       "ipa": "/tend tuː/",
       "meaning": "có xu hướng",
       "example": "Young people tend to prefer online shopping.",
@@ -410,7 +410,7 @@
       "title": "Tóm tắt đoạn văn bằng lời của mình",
       "mode": "writing",
       "situation": "Giáo viên yêu cầu bạn tóm tắt một đoạn đọc cho bạn cùng lớp, không chép lại nguyên câu. Đây cũng là cách luyện hiểu ý chính và paraphrase, hai kỹ năng quyết định điểm Đọc.",
-      "prompt": "Read the passage and write a summary in 40–60 words, using your own words.\n\nMany people assume that learning a language is mostly a matter of memorising vocabulary. However, researchers who followed 300 adult learners for two years found that vocabulary lists were the least effective tool in the study. Learners who read short texts every day and then summarised them aloud improved twice as fast. The researchers argue that this approach forces learners to use new words in context, which helps the words stay in memory. They also acknowledge that the study has limits: all of the participants were highly motivated, so the results may not apply to everyone.\n\nYour summary should: (1) state the main idea; (2) mention ONE key finding; (3) mention ONE limitation.",
+      "prompt": "Read the passage and write a summary in 40–60 words, using your own words.\n\nMany people assume that learning a language is mostly a matter of memorising vocabulary. However, researchers who followed 300 adult learners for two years found that vocabulary lists were the least effective tool in the study. Learners who read short texts every day and then summarised them aloud improved twice as fast as those who relied on such lists. The researchers argue that this approach forces learners to use new words in context, which helps the words stay in memory. They also acknowledge that the study has limits: all of the participants were highly motivated, so the results may not apply to everyone.\n\nYour summary should: (1) state the main idea; (2) mention ONE key finding; (3) mention ONE limitation.",
       "register": "formal",
       "minWords": 40,
       "mustUse": [
@@ -437,7 +437,7 @@
       "title": "Nói thuật lại ý chính của bài đọc",
       "mode": "speaking",
       "situation": "Bạn vừa đọc xong một bài và bạn của bạn hỏi: “Bài nói gì vậy?”. Hãy thuật lại ngắn gọn trong khoảng 45–60 giây, không đọc lại từng câu.",
-      "prompt": "Read the passage again (or use your own short text). Then tell a friend about it in 45–60 seconds.\n\nMany people assume that learning a language is mostly a matter of memorising vocabulary. However, researchers who followed 300 adult learners for two years found that vocabulary lists were the least effective tool in the study. Learners who read short texts every day and then summarised them aloud improved twice as fast. The researchers argue that this approach forces learners to use new words in context, which helps the words stay in memory. They also acknowledge that the study has limits: all of the participants were highly motivated, so the results may not apply to everyone.\n\nSay: (1) what the text is about; (2) what the researchers found; (3) why the results might not apply to everyone; (4) whether you agree and why.",
+      "prompt": "Read the passage again (or use your own short text). Then tell a friend about it in 45–60 seconds.\n\nMany people assume that learning a language is mostly a matter of memorising vocabulary. However, researchers who followed 300 adult learners for two years found that vocabulary lists were the least effective tool in the study. Learners who read short texts every day and then summarised them aloud improved twice as fast as those who relied on such lists. The researchers argue that this approach forces learners to use new words in context, which helps the words stay in memory. They also acknowledge that the study has limits: all of the participants were highly motivated, so the results may not apply to everyone.\n\nSay: (1) what the text is about; (2) what the researchers found; (3) why the results might not apply to everyone; (4) whether you agree and why.",
       "mustUse": [
         "The text is about … / According to the text, …",
         "Ít nhất 1 từ rào đón (tend to, may, might, probably)",
@@ -451,7 +451,7 @@
         "Nói 45–60 giây, không ngắt quãng bằng “ừm… à…” quá nhiều"
       ],
       "modelAnswer": "The text is about the best way for adults to learn a language. According to a study that followed 300 learners for two years, memorising word lists was the least effective method. People who read short texts every day and then summarised them aloud improved twice as fast, probably because they had to use the new words in context. However, the researchers acknowledge that everyone in the study was highly motivated, so the results may not apply to all learners. Personally, I agree with the approach. When I summarise an article aloud, I remember the words much better than when I just copy them into a notebook. I think this kind of active practice is crucial.",
-      "modelNotes": "Câu trả lời dài khoảng 100 từ, nói trong ~50 giây. Cấu trúc: **chủ đề → phát hiện → hạn chế → ý kiến**. Dùng từ rào đón (_probably, may not apply_) và từ nối _However_ như hướng dẫn ở điểm **Thái độ tác giả** và **Từ nối**. Ý kiến cá nhân có ví dụ thật (tự tóm tắt bằng lời nói) nên thuyết phục.",
+      "modelNotes": "Câu trả lời dài khoảng 115 từ, nói trong khoảng 50–60 giây. Cấu trúc: **chủ đề → phát hiện → hạn chế → ý kiến**. Dùng từ rào đón (_probably, may not apply_) và từ nối _However_ như hướng dẫn ở điểm **Thái độ tác giả** và **Từ nối**. Ý kiến cá nhân có ví dụ thật (tự tóm tắt bằng lời nói) nên thuyết phục.",
       "theoryTags": [
         "EN-ST-READ-MAIN-S2",
         "EN-ST-READ-ATTITUDE-S2"
@@ -460,7 +460,7 @@
   ],
   "summary": {
     "keyPoints": [
-      "**Thời gian**: 40 câu / 60 phút. Mốc cộng dồn **10 – 23 – 39 – 59**; mỗi bài có ngân sách phút. Quá ~90 giây chưa chắc → **chọn tạm, đánh dấu, đi tiếp**; còn 60 giây thì **điền hết**, không bỏ trống (không trừ điểm câu sai).",
+      "**Thời gian**: 40 câu / 60 phút. Mốc cộng dồn **10 – 23 – 39 – 59**; mỗi bài có ngân sách phút. Quá ~90 giây chưa chắc → **chọn tạm, đánh dấu, đi tiếp**; còn 60 giây thì **điền hết**, không bỏ trống (việc có trừ điểm câu sai hay không chưa được xác nhận ở nguồn chính thức; hãy xem quy chế nơi thi).",
       "**Skim rồi scan**: skim tiêu đề + câu đầu mỗi đoạn (1–3 phút) để biết khung bài; scan từ khóa và **từ đồng nghĩa** (số, tên riêng, từ viết hoa) cho từng câu hỏi theo thứ tự bài.",
       "**Ý chính** = chủ đề + điều tác giả nói về nó; thường ở câu đầu, câu cuối hoặc sau _However/Yet_. Phương án sai điển hình: **quá hẹp, quá rộng, lạc đề**. Làm câu ý chính **sau cùng**.",
       "**Từ vựng ngữ cảnh**: đọc cả câu → tích cực/tiêu cực → manh mối (đối lập, định nghĩa, ví dụ, nhắc lại) → **thay thử** phương án. Cẩn thận nghĩa quen thuộc làm bẫy (reserved, address, run).",

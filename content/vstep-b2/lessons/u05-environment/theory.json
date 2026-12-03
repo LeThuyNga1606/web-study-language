@@ -6,14 +6,26 @@
     "group": "Câu điều kiện",
     "title": "Câu điều kiện loại 0 và loại 1",
     "anchor": "cau-dieu-kien-0-1",
-    "summary": "**Loại 0**: sự thật hiển nhiên, quy luật — If + hiện tại đơn, hiện tại đơn. **Loại 1**: tình huống **có thể xảy ra** ở hiện tại/tương lai — If + hiện tại đơn, will/can/may + V. **Không** dùng _will_ trong mệnh đề if.",
+    "summary": "Loại 0: sự thật hiển nhiên, quy luật — If + hiện tại đơn, hiện tại đơn. Loại 1: tình huống có thể xảy ra ở hiện tại/tương lai — If + hiện tại đơn, will/can/may + V. Không dùng will trong mệnh đề if.",
     "source": "English Grammar Profile: Conditionals – zero and first (A2–B1)",
     "intro": "Tiếng Việt chỉ cần “nếu… thì…” cho mọi trường hợp, nên người Việt thường dùng _will_ ở cả hai vế (“nếu trời sẽ mưa…”). Tiếng Anh phân biệt mức độ **có thật/có khả năng**: loại 0 nói về điều **luôn đúng**, loại 1 nói về điều **có thể xảy ra** và kết quả của nó. Khi viết về môi trường, loại 0 dùng để nêu quy luật tự nhiên (băng tan thì mực nước biển dâng) và loại 1 dùng để cảnh báo hậu quả hoặc đề xuất giải pháp.",
     "forms": [
-      { "label": "Loại 0", "pattern": "If + S + hiện tại đơn, S + hiện tại đơn" },
-      { "label": "Loại 1", "pattern": "If + S + hiện tại đơn, S + will / can / may / must + V (nguyên mẫu)" },
-      { "label": "Loại 1 (mệnh lệnh)", "pattern": "If + S + hiện tại đơn, + V (mệnh lệnh): If you see litter, pick it up." },
-      { "label": "Đảo vị trí vế", "pattern": "Mệnh đề chính + if + mệnh đề if (không có dấu phẩy): The river will flood if it rains heavily." }
+      {
+        "label": "Loại 0",
+        "pattern": "If + S + hiện tại đơn, S + hiện tại đơn"
+      },
+      {
+        "label": "Loại 1",
+        "pattern": "If + S + hiện tại đơn, S + will / can / may / must + V (nguyên mẫu)"
+      },
+      {
+        "label": "Loại 1 (mệnh lệnh)",
+        "pattern": "If + S + hiện tại đơn, + V (mệnh lệnh): If you see litter, pick it up."
+      },
+      {
+        "label": "Đảo vị trí vế",
+        "pattern": "Mệnh đề chính + if + mệnh đề if (không có dấu phẩy): The river will flood if it rains heavily."
+      }
     ],
     "usage": [
       "**Loại 0** — quy luật khoa học, sự thật chung: _If you heat ice, it melts._ Có thể thay **if** bằng **when/whenever** mà nghĩa gần như không đổi.",
@@ -24,23 +36,65 @@
       "Dùng dấu phẩy khi mệnh đề if đứng **đầu** câu; không dùng dấu phẩy khi mệnh đề if đứng **cuối** câu."
     ],
     "examples": [
-      { "text": "If the ice in the Arctic melts, sea levels rise.", "translation": "Nếu băng ở Bắc Cực tan, mực nước biển dâng lên.", "note": "Loại 0: quy luật tự nhiên." },
-      { "text": "If you leave plastic bottles in the sun, they release harmful chemicals.", "translation": "Nếu để chai nhựa dưới nắng, chúng thải ra hóa chất có hại.", "note": "Loại 0." },
-      { "text": "If governments do not act soon, global temperatures will rise by more than two degrees.", "translation": "Nếu chính phủ không sớm hành động, nhiệt độ toàn cầu sẽ tăng hơn hai độ.", "note": "Loại 1: cảnh báo hậu quả. Mệnh đề if ở hiện tại đơn." },
-      { "text": "If every household recycles its waste, the city will need fewer landfills.", "translation": "Nếu mỗi hộ gia đình đều tái chế rác, thành phố sẽ cần ít bãi chôn lấp hơn.", "note": "Loại 1: đề xuất giải pháp." },
-      { "text": "We may run out of clean water if we continue to waste it.", "translation": "Chúng ta có thể cạn nguồn nước sạch nếu cứ tiếp tục lãng phí.", "note": "Mệnh đề if ở cuối — không có dấu phẩy; vế chính dùng may." },
-      { "text": "If you see an injured animal, call the wildlife rescue centre.", "translation": "Nếu bạn thấy một con vật bị thương, hãy gọi trung tâm cứu hộ động vật hoang dã.", "note": "Vế chính là mệnh lệnh." }
+      {
+        "text": "If the ice in the Arctic melts, sea levels rise.",
+        "translation": "Nếu băng ở Bắc Cực tan, mực nước biển dâng lên.",
+        "note": "Loại 0: quy luật tự nhiên."
+      },
+      {
+        "text": "If you burn plastic, it releases harmful chemicals.",
+        "translation": "Nếu đốt nhựa, nó thải ra hóa chất có hại.",
+        "note": "Loại 0."
+      },
+      {
+        "text": "If governments do not act soon, global temperatures will rise by more than two degrees.",
+        "translation": "Nếu chính phủ không sớm hành động, nhiệt độ toàn cầu sẽ tăng hơn hai độ.",
+        "note": "Loại 1: cảnh báo hậu quả. Mệnh đề if ở hiện tại đơn."
+      },
+      {
+        "text": "If every household recycles its waste, the city will need fewer landfills.",
+        "translation": "Nếu mỗi hộ gia đình đều tái chế rác, thành phố sẽ cần ít bãi chôn lấp hơn.",
+        "note": "Loại 1: đề xuất giải pháp."
+      },
+      {
+        "text": "We may run out of clean water if we continue to waste it.",
+        "translation": "Chúng ta có thể cạn nguồn nước sạch nếu cứ tiếp tục lãng phí.",
+        "note": "Mệnh đề if ở cuối — không có dấu phẩy; vế chính dùng may."
+      },
+      {
+        "text": "If you see an injured animal, call the wildlife rescue centre.",
+        "translation": "Nếu bạn thấy một con vật bị thương, hãy gọi trung tâm cứu hộ động vật hoang dã.",
+        "note": "Vế chính là mệnh lệnh."
+      }
     ],
     "contrasts": [
-      { "title": "if vs when", "text": "**if** = có thể xảy ra, có thể không; **when** = chắc chắn sẽ xảy ra. _If it rains, …_ (chưa biết mưa không) ≠ _When it rains, …_ (mưa là chuyện mà ai cũng biết sẽ tới)." },
-      { "title": "Loại 0 vs loại 1", "text": "Loại 0 vế chính ở **hiện tại đơn** (kết quả luôn xảy ra). Loại 1 vế chính có **will/can/may** (kết quả là dự đoán, có thể chưa xảy ra). _If you mix oil and water, they separate_ (quy luật) ≠ _If you pour oil into the river, the fish will die_ (dự đoán)." }
+      {
+        "title": "if vs when",
+        "text": "**if** = có thể xảy ra, có thể không; **when** = chắc chắn sẽ xảy ra. _If it rains, …_ (chưa biết mưa không) ≠ _When it rains, …_ (mưa là chuyện mà ai cũng biết sẽ tới)."
+      },
+      {
+        "title": "Loại 0 vs loại 1",
+        "text": "Loại 0 vế chính ở **hiện tại đơn** (kết quả luôn xảy ra). Loại 1 vế chính có **will/can/may** (kết quả là dự đoán, có thể chưa xảy ra). _If you mix oil and water, they separate_ (quy luật) ≠ _If you pour oil into the river, the fish will die_ (dự đoán)."
+      }
     ],
     "commonErrors": [
-      { "wrong": "If it will rain tomorrow, the beach clean-up will be cancelled.", "right": "If it rains tomorrow, the beach clean-up will be cancelled.", "explain": "Mệnh đề **if** dùng hiện tại đơn cho tương lai, không dùng will." },
-      { "wrong": "If people will use public transport, the air will be cleaner.", "right": "If people use public transport, the air will be cleaner.", "explain": "Cùng lỗi: người Việt dịch “nếu người ta sẽ dùng…”. Chỉ vế **chính** mới có will." },
-      { "wrong": "If you will heat water to 100°C, it boils.", "right": "If you heat water to 100°C, it boils.", "explain": "Loại 0 dùng hiện tại đơn ở cả hai vế." }
+      {
+        "wrong": "If it will rain tomorrow, the beach clean-up will be cancelled.",
+        "right": "If it rains tomorrow, the beach clean-up will be cancelled.",
+        "explain": "Mệnh đề **if** dùng hiện tại đơn cho tương lai, không dùng will."
+      },
+      {
+        "wrong": "If people will use public transport, the air will be cleaner.",
+        "right": "If people use public transport, the air will be cleaner.",
+        "explain": "Cùng lỗi: người Việt dịch “nếu người ta sẽ dùng…”. Chỉ vế **chính** mới có will."
+      },
+      {
+        "wrong": "If you will heat water to 100°C, it boils.",
+        "right": "If you heat water to 100°C, it boils.",
+        "explain": "Loại 0 dùng hiện tại đơn ở cả hai vế."
+      }
     ],
-    "examTip": "Trong **Writing Task 2**, mỗi đề xuất giải pháp có thể viết thành một câu loại 1 (_If the government invests in public transport, fewer people will use private cars._) — vừa thể hiện ngữ pháp, vừa lập luận nguyên nhân – hậu quả. Trong **Grammar/Reading** điền từ, hãy nhìn vế còn lại: vế if là hiện tại đơn thì vế chính hầu như luôn có will.",
+    "examTip": "Trong **Writing Task 2**, mỗi đề xuất giải pháp có thể viết thành một câu loại 1 (_If the government invests in public transport, fewer people will use private cars._) — vừa thể hiện ngữ pháp, vừa lập luận nguyên nhân – hậu quả. VSTEP không có phần thi ngữ pháp riêng; câu điều kiện được đánh giá ở tiêu chí **Ngữ pháp** khi Viết và Nói.",
     "scoringPhrases": [
       "If + hiện tại đơn, + will + V — dùng để nêu hậu quả hoặc giải pháp",
       "If governments do not take action, …",
@@ -54,15 +108,22 @@
         "skill": "grammar",
         "difficulty": 1,
         "prompt": "If you ___ ice, it turns into water.",
-        "options": ["heat", "will heat", "heated", "would heat"],
-        "answer": 0,
+        "options": [
+          "heated",
+          "will heat",
+          "heat",
+          "would heat"
+        ],
+        "answer": 2,
         "optionNotes": {
+          "0": "Quá khứ đơn dùng cho loại 2, không dùng cho quy luật chung.",
           "1": "Không dùng _will_ trong mệnh đề if.",
-          "2": "Quá khứ đơn dùng cho loại 2, không dùng cho quy luật chung.",
           "3": "_would_ không đứng sau if."
         },
         "explanation": "Đây là quy luật tự nhiên (loại 0): **If + hiện tại đơn, hiện tại đơn** → _If you heat ice, it turns into water_.",
-        "theoryTags": ["EN-GR-COND-0-1"]
+        "theoryTags": [
+          "EN-GR-COND-0-1"
+        ]
       },
       {
         "id": "u05-tq-c01-2",
@@ -70,15 +131,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "If governments don't act soon, global temperatures ___ rise further.",
-        "options": ["will", "would", "would have", "are"],
+        "options": [
+          "will",
+          "would",
+          "are",
+          "would have"
+        ],
         "answer": 0,
         "optionNotes": {
           "1": "_would_ đi với mệnh đề if ở quá khứ đơn (loại 2), nhưng đây là _don't act_ (hiện tại đơn).",
-          "2": "_would have_ dành cho loại 3.",
-          "3": "_are rise_ sai cấu trúc."
+          "2": "_are rise_ sai cấu trúc.",
+          "3": "_would have_ dành cho loại 3."
         },
         "explanation": "Mệnh đề if ở hiện tại đơn (_don't act_) và nói về khả năng thực tế → vế chính dùng **will + V**.",
-        "theoryTags": ["EN-GR-COND-0-1"]
+        "theoryTags": [
+          "EN-GR-COND-0-1"
+        ]
       },
       {
         "id": "u05-tq-c01-3",
@@ -88,7 +156,9 @@
         "statement": "Câu sau đúng ngữ pháp: “If it will be sunny at the weekend, we will clean the beach.”",
         "answer": false,
         "explanation": "Sai: sau **if** phải dùng hiện tại đơn → _If it is sunny at the weekend, we will clean the beach._",
-        "theoryTags": ["EN-GR-COND-0-1"]
+        "theoryTags": [
+          "EN-GR-COND-0-1"
+        ]
       }
     ]
   },
@@ -99,14 +169,26 @@
     "group": "Câu điều kiện",
     "title": "Câu điều kiện loại 2 và loại 3",
     "anchor": "cau-dieu-kien-2-3",
-    "summary": "**Loại 2** (giả định **không có thật ở hiện tại**): If + quá khứ đơn, would/could/might + V; dùng **were** cho mọi ngôi. **Loại 3** (**không có thật ở quá khứ**, tiếc nuối, phê phán): If + had V3, would/could/might have V3.",
+    "summary": "Loại 2 (giả định không có thật ở hiện tại): If + quá khứ đơn, would/could/might + V; dùng were cho mọi ngôi. Loại 3 (không có thật ở quá khứ, tiếc nuối, phê phán): If + had V3, would/could/might have V3.",
     "source": "English Grammar Profile: Conditionals – second and third (B1–B2)",
     "intro": "Loại 2 và loại 3 nói về những điều **trái với thực tế**. Điểm khó là **lùi thì**: quá khứ đơn dùng để nói về hiện tại/tương lai không có thật, quá khứ hoàn thành dùng để nói về quá khứ không có thật. Nhờ đó người viết có thể đưa ra giả định (_If I were the mayor…_) và phân tích nguyên nhân – hậu quả của những sai lầm trong quá khứ (_If the forest had been protected…_).",
     "forms": [
-      { "label": "Loại 2", "pattern": "If + S + quá khứ đơn (were), S + would / could / might + V" },
-      { "label": "Loại 3", "pattern": "If + S + had + V3, S + would / could / might + have + V3" },
-      { "label": "Phủ định", "pattern": "If + S + had not (hadn't) + V3, S + would not (wouldn't) have + V3" },
-      { "label": "Loại 2 với to be", "pattern": "If I / he / she / it + were … (trang trọng; was cũng gặp trong văn nói)" }
+      {
+        "label": "Loại 2",
+        "pattern": "If + S + quá khứ đơn (were), S + would / could / might + V"
+      },
+      {
+        "label": "Loại 3",
+        "pattern": "If + S + had + V3, S + would / could / might + have + V3"
+      },
+      {
+        "label": "Phủ định",
+        "pattern": "If + S + had not (hadn't) + V3, S + would not (wouldn't) have + V3"
+      },
+      {
+        "label": "Loại 2 với to be",
+        "pattern": "If I / he / she / it + were … (trang trọng; was cũng gặp trong văn nói)"
+      }
     ],
     "usage": [
       "**Loại 2 — hiện tại/tương lai không có thật hoặc khó xảy ra**: _If I were the mayor, I would ban private cars from the city centre._ (tôi không phải thị trưởng)",
@@ -118,22 +200,67 @@
       "Không dùng **would / would have** trong mệnh đề **if** (người Việt rất hay mắc): _If I would have time, …_ ✗."
     ],
     "examples": [
-      { "text": "If cars were banned from the city centre, the air would be much cleaner.", "translation": "Nếu ô tô bị cấm vào trung tâm thành phố, không khí sẽ sạch hơn nhiều.", "note": "Loại 2: giả định hiện tại; dạng bị động _were banned_." },
-      { "text": "If I were you, I would stop buying bottled water.", "translation": "Nếu tôi là bạn, tôi sẽ ngừng mua nước đóng chai.", "note": "Loại 2 — lời khuyên." },
-      { "text": "If more people could afford solar panels, our carbon emissions might fall quickly.", "translation": "Nếu nhiều người đủ tiền lắp pin mặt trời, lượng khí thải carbon của chúng ta có thể giảm nhanh.", "note": "Vế chính dùng might." },
-      { "text": "If the factory had not dumped waste into the river, the fish would not have died.", "translation": "Nếu nhà máy không xả chất thải xuống sông thì cá đã không chết.", "note": "Loại 3: quá khứ không có thật." },
-      { "text": "If we had protected the forests, the floods would not have been so severe.", "translation": "Nếu chúng ta đã bảo vệ rừng, lũ lụt đã không nghiêm trọng đến vậy.", "note": "Phê phán điều đã xảy ra." },
-      { "text": "What would you do if you found a hole in the ozone layer? — If I had the power, I would act at once.", "translation": "Bạn sẽ làm gì nếu phát hiện lỗ hổng tầng ô-dôn? — Nếu có quyền, tôi sẽ hành động ngay.", "note": "Mệnh đề if ở quá khứ đơn (found, had), vế chính dùng would." }
+      {
+        "text": "If cars were banned from the city centre, the air would be much cleaner.",
+        "translation": "Nếu ô tô bị cấm vào trung tâm thành phố, không khí sẽ sạch hơn nhiều.",
+        "note": "Loại 2: giả định hiện tại; dạng bị động _were banned_."
+      },
+      {
+        "text": "If I were you, I would stop buying bottled water.",
+        "translation": "Nếu tôi là bạn, tôi sẽ ngừng mua nước đóng chai.",
+        "note": "Loại 2 — lời khuyên."
+      },
+      {
+        "text": "If more people could afford solar panels, our carbon emissions might fall quickly.",
+        "translation": "Nếu nhiều người đủ tiền lắp pin mặt trời, lượng khí thải carbon của chúng ta có thể giảm nhanh.",
+        "note": "Vế chính dùng might."
+      },
+      {
+        "text": "If the factory had not dumped waste into the river, the fish would not have died.",
+        "translation": "Nếu nhà máy không xả chất thải xuống sông thì cá đã không chết.",
+        "note": "Loại 3: quá khứ không có thật."
+      },
+      {
+        "text": "If we had protected the forests, the floods would not have been so severe.",
+        "translation": "Nếu chúng ta đã bảo vệ rừng, lũ lụt đã không nghiêm trọng đến vậy.",
+        "note": "Phê phán điều đã xảy ra."
+      },
+      {
+        "text": "What would you do if you saw someone dumping waste into a river? — If I had my phone with me, I would report it at once.",
+        "translation": "Bạn sẽ làm gì nếu thấy ai đó đổ chất thải xuống sông? — Nếu mang theo điện thoại, tôi sẽ báo ngay.",
+        "note": "Mệnh đề if ở quá khứ đơn (saw, had), vế chính dùng would."
+      }
     ],
     "contrasts": [
-      { "title": "Loại 1 vs loại 2", "text": "Loại 1 = khả năng **thực tế**: _If we plant more trees, the air will improve._ (có thể làm). Loại 2 = **giả định / khó xảy ra**: _If we planted a billion trees, the air would improve dramatically._ (rất khó thực hiện, hoặc người nói chưa/không làm). Chọn loại nào phụ thuộc vào cách người nói nhìn nhận khả năng." },
-      { "title": "Loại 2 vs loại 3", "text": "Loại 2 nói về **hiện tại** (_If I were rich, I would donate…_ — tôi không giàu bây giờ). Loại 3 nói về **quá khứ** đã xong (_If I had been rich, I would have donated…_ — lúc đó tôi không giàu). Thấy mốc quá khứ (_last year, in 1990, yesterday_) → nghĩ tới loại 3." },
-      { "title": "could / might thay cho would", "text": "_would_ = kết quả chắc chắn; _could_ = có khả năng/khả năng làm; _might_ = có thể. _If they had more funding, the scientists could develop a better filter._" }
+      {
+        "title": "Loại 1 vs loại 2",
+        "text": "Loại 1 = khả năng **thực tế**: _If we plant more trees, the air will improve._ (có thể làm). Loại 2 = **giả định / khó xảy ra**: _If we planted a billion trees, the air would improve dramatically._ (rất khó thực hiện, hoặc người nói chưa/không làm). Chọn loại nào phụ thuộc vào cách người nói nhìn nhận khả năng."
+      },
+      {
+        "title": "Loại 2 vs loại 3",
+        "text": "Loại 2 nói về **hiện tại** (_If I were rich, I would donate…_ — tôi không giàu bây giờ). Loại 3 nói về **quá khứ** đã xong (_If I had been rich, I would have donated…_ — lúc đó tôi không giàu). Thấy mốc quá khứ (_last year, in 1990, yesterday_) → nghĩ tới loại 3."
+      },
+      {
+        "title": "could / might thay cho would",
+        "text": "_would_ = kết quả chắc chắn; _could_ = có khả năng/khả năng làm; _might_ = có thể. _If they had more funding, the scientists could develop a better filter._"
+      }
     ],
     "commonErrors": [
-      { "wrong": "If I would be the mayor, I would plant more trees.", "right": "If I were the mayor, I would plant more trees.", "explain": "Không dùng **would** trong mệnh đề if. Dùng quá khứ đơn (were) cho loại 2." },
-      { "wrong": "If the company didn't pollute the river, the fish wouldn't have died.", "right": "If the company hadn't polluted the river, the fish wouldn't have died.", "explain": "Vế chính là loại 3 (_wouldn't have died_) nên mệnh đề if phải là **had + V3**." },
-      { "wrong": "If I was a scientist, I will find a cure for pollution.", "right": "If I were a scientist, I would find a way to reduce pollution.", "explain": "Loại 2 phải đi cùng **would**, không dùng will; và nên dùng **were** trong bài thi." }
+      {
+        "wrong": "If I would be the mayor, I would plant more trees.",
+        "right": "If I were the mayor, I would plant more trees.",
+        "explain": "Không dùng **would** trong mệnh đề if. Dùng quá khứ đơn (were) cho loại 2."
+      },
+      {
+        "wrong": "If the company didn't pollute the river, the fish wouldn't have died.",
+        "right": "If the company hadn't polluted the river, the fish wouldn't have died.",
+        "explain": "Vế chính là loại 3 (_wouldn't have died_) nên mệnh đề if phải là **had + V3**."
+      },
+      {
+        "wrong": "If I was a scientist, I will find a cure for pollution.",
+        "right": "If I were a scientist, I would find a way to reduce pollution.",
+        "explain": "Loại 2 phải đi cùng **would**, không dùng will; và nên dùng **were** trong bài thi."
+      }
     ],
     "examTip": "Ở **Writing Task 2** nên dùng ít nhất **một câu loại 2** (đề xuất giả định, ví dụ _If governments were to tax plastic packaging, manufacturers would look for alternatives_) và nếu cần, **một câu loại 3** để nêu bài học (_If the forests had been protected, …_). Trong **Speaking Part 3**, câu hỏi “What would you do if…?” gợi ý trả lời bằng loại 2: _If I had more money, I would…_",
     "scoringPhrases": [
@@ -149,15 +276,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "If cars ___ banned from the city centre, the air would be cleaner.",
-        "options": ["were", "are", "would be", "had been"],
-        "answer": 0,
+        "options": [
+          "would be",
+          "are",
+          "were",
+          "had been"
+        ],
+        "answer": 2,
         "optionNotes": {
+          "0": "Không dùng _would_ trong mệnh đề if.",
           "1": "_are_ dùng cho loại 1; vế chính có _would be_ nên mệnh đề if phải ở quá khứ đơn.",
-          "2": "Không dùng _would_ trong mệnh đề if.",
           "3": "_had been_ dành cho loại 3; vế chính loại 3 là _would have been_."
         },
         "explanation": "Vế chính _would be cleaner_ là loại 2 → mệnh đề if ở quá khứ đơn: _If cars were banned…_ (dạng bị động của _ban_).",
-        "theoryTags": ["EN-GR-COND-2-3"]
+        "theoryTags": [
+          "EN-GR-COND-2-3"
+        ]
       },
       {
         "id": "u05-tq-c23-2",
@@ -165,9 +299,14 @@
         "skill": "grammar",
         "difficulty": 3,
         "prompt": "If the factory ___ (not / dump) waste into the river, the fish would not have died.",
-        "accepted": ["had not dumped", "hadn't dumped"],
+        "accepted": [
+          "had not dumped",
+          "hadn't dumped"
+        ],
         "explanation": "Vế chính _would not have died_ là loại 3 → mệnh đề if: **had not + V3** (_had not dumped_).",
-        "theoryTags": ["EN-GR-COND-2-3"]
+        "theoryTags": [
+          "EN-GR-COND-2-3"
+        ]
       },
       {
         "id": "u05-tq-c23-3",
@@ -177,7 +316,9 @@
         "statement": "Câu sau đúng ngữ pháp: “If I would have more time, I would join the beach clean-up.”",
         "answer": false,
         "explanation": "Sai: không dùng **would** trong mệnh đề if. Câu đúng: _If I had more time, I would join the beach clean-up._",
-        "theoryTags": ["EN-GR-COND-2-3"]
+        "theoryTags": [
+          "EN-GR-COND-2-3"
+        ]
       }
     ]
   },
@@ -188,15 +329,30 @@
     "group": "Câu điều kiện",
     "title": "Câu điều kiện hỗn hợp và đảo ngữ",
     "anchor": "cau-dieu-kien-hon-hop",
-    "summary": "**Hỗn hợp** trộn hai thời: _If + had V3, would + V_ (nguyên nhân quá khứ → kết quả hiện tại) và _If + quá khứ đơn, would have V3_ (tình trạng hiện tại → kết quả quá khứ). **Đảo ngữ** (_Were / Had / Should_) thay if, dùng trong văn trang trọng.",
+    "summary": "Hỗn hợp trộn hai thời: If + had V3, would + V (nguyên nhân quá khứ → kết quả hiện tại) và If + quá khứ đơn, would have V3 (tình trạng hiện tại → kết quả quá khứ). Đảo ngữ (Were / Had / Should) thay if, dùng trong văn trang trọng.",
     "source": "English Grammar Profile: Mixed conditionals; inversion in conditionals (B2)",
     "intro": "Không phải lúc nào mệnh đề if và mệnh đề chính cũng cùng một mốc thời gian. Ví dụ, một việc **đã không làm trong quá khứ** (loại 3) có thể gây ra tình trạng **ở hiện tại** (loại 2). Khi hai vế khác mốc thời gian, ta trộn hai loại — gọi là câu điều kiện hỗn hợp. Cách chọn đơn giản: **hỏi mỗi vế nói về thời nào**, rồi dùng cấu trúc của thời đó.",
     "forms": [
-      { "label": "Loại 3 → hiện tại", "pattern": "If + S + had + V3 (quá khứ), S + would / could + V (hiện tại)" },
-      { "label": "Hiện tại → loại 3", "pattern": "If + S + quá khứ đơn (hiện tại/luôn đúng), S + would have + V3 (quá khứ)" },
-      { "label": "Đảo ngữ loại 2", "pattern": "Were + S + (to V) …, S + would + V" },
-      { "label": "Đảo ngữ loại 3", "pattern": "Had + S + V3 …, S + would have + V3" },
-      { "label": "Đảo ngữ loại 1", "pattern": "Should + S + V …, S + will / can / imperative" }
+      {
+        "label": "Loại 3 → hiện tại",
+        "pattern": "If + S + had + V3 (quá khứ), S + would / could + V (hiện tại)"
+      },
+      {
+        "label": "Hiện tại → loại 3",
+        "pattern": "If + S + quá khứ đơn (hiện tại/luôn đúng), S + would have + V3 (quá khứ)"
+      },
+      {
+        "label": "Đảo ngữ loại 2",
+        "pattern": "Were + S + (to V) …, S + would + V"
+      },
+      {
+        "label": "Đảo ngữ loại 3",
+        "pattern": "Had + S + V3 …, S + would have + V3"
+      },
+      {
+        "label": "Đảo ngữ loại 1",
+        "pattern": "Should + S + V …, S + will / can / imperative"
+      }
     ],
     "usage": [
       "**Nguyên nhân quá khứ → kết quả hiện tại**: _If we had invested in renewable energy decades ago, we would have cleaner air today._ (Quá khứ: đã không đầu tư; hiện tại: không khí chưa sạch.)",
@@ -207,23 +363,65 @@
       "Chỉ nên dùng 1–2 câu đảo ngữ trong bài viết; dùng đúng và tự nhiên còn quan trọng hơn dùng nhiều."
     ],
     "examples": [
-      { "text": "If we had acted on climate change thirty years ago, we would not be facing such extreme weather today.", "translation": "Nếu ba mươi năm trước chúng ta hành động về biến đổi khí hậu, hôm nay chúng ta đã không phải đối mặt với thời tiết cực đoan như vậy.", "note": "Had acted (quá khứ) + would not be facing (hiện tại)." },
-      { "text": "If the river weren't so polluted, children could swim in it now.", "translation": "Nếu dòng sông không bị ô nhiễm nặng như vậy, bây giờ trẻ em có thể bơi ở đó.", "note": "Loại 2 thuần (hiện tại) để so sánh." },
-      { "text": "If he were more concerned about wildlife, he would have made a donation last week.", "translation": "Nếu anh ấy quan tâm đến động vật hoang dã hơn, tuần trước anh ấy đã quyên góp rồi.", "note": "Hiện tại (were) + quá khứ (would have made)." },
-      { "text": "Were the government to ban plastic bags, shops would have to find alternatives.", "translation": "Nếu chính phủ cấm túi nhựa, các cửa hàng sẽ phải tìm giải pháp thay thế.", "note": "Đảo ngữ loại 2." },
-      { "text": "Had the council listened to the experts, the flood would not have caused so much damage.", "translation": "Nếu hội đồng nghe theo các chuyên gia, trận lũ đã không gây thiệt hại lớn như vậy.", "note": "Đảo ngữ loại 3." },
-      { "text": "Should you notice any illegal dumping, please report it to the local authorities.", "translation": "Nếu bạn phát hiện việc đổ rác trái phép, vui lòng báo cho chính quyền địa phương.", "note": "Đảo ngữ loại 1 (trang trọng, thường gặp trong thông báo)." }
+      {
+        "text": "If we had acted on climate change thirty years ago, we would not be facing such extreme weather today.",
+        "translation": "Nếu ba mươi năm trước chúng ta hành động về biến đổi khí hậu, hôm nay chúng ta đã không phải đối mặt với thời tiết cực đoan như vậy.",
+        "note": "Had acted (quá khứ) + would not be facing (hiện tại)."
+      },
+      {
+        "text": "If the river weren't so polluted, children could swim in it now.",
+        "translation": "Nếu dòng sông không bị ô nhiễm nặng như vậy, bây giờ trẻ em có thể bơi ở đó.",
+        "note": "Loại 2 thuần (hiện tại) để so sánh."
+      },
+      {
+        "text": "If he were more concerned about wildlife, he would have made a donation last week.",
+        "translation": "Nếu anh ấy quan tâm đến động vật hoang dã hơn, tuần trước anh ấy đã quyên góp rồi.",
+        "note": "Hiện tại (were) + quá khứ (would have made)."
+      },
+      {
+        "text": "Were the government to ban plastic bags, shops would have to find alternatives.",
+        "translation": "Nếu chính phủ cấm túi nhựa, các cửa hàng sẽ phải tìm giải pháp thay thế.",
+        "note": "Đảo ngữ loại 2."
+      },
+      {
+        "text": "Had the council listened to the experts, the flood would not have caused so much damage.",
+        "translation": "Nếu hội đồng nghe theo các chuyên gia, trận lũ đã không gây thiệt hại lớn như vậy.",
+        "note": "Đảo ngữ loại 3."
+      },
+      {
+        "text": "Should you notice any illegal dumping, please report it to the local authorities.",
+        "translation": "Nếu bạn phát hiện việc đổ rác trái phép, vui lòng báo cho chính quyền địa phương.",
+        "note": "Đảo ngữ loại 1 (trang trọng, thường gặp trong thông báo)."
+      }
     ],
     "contrasts": [
-      { "title": "Loại 3 thuần vs hỗn hợp", "text": "_If we had planted trees, the floods would **have been** less serious._ (cả hai vế đều ở quá khứ) ≠ _If we had planted trees, the floods **would be** less serious now._ (vế chính ở hiện tại: có từ **now/today**)." },
-      { "title": "Dạng đầy đủ vs đảo ngữ", "text": "_If I were you, I would recycle more._ = _Were I you, I would recycle more._ Đảo ngữ nghe trang trọng hơn, thường dùng trong văn viết học thuật." }
+      {
+        "title": "Loại 3 thuần vs hỗn hợp",
+        "text": "_If we had planted trees, the floods would **have been** less serious._ (cả hai vế đều ở quá khứ) ≠ _If we had planted trees, the floods **would be** less serious now._ (vế chính ở hiện tại: có từ **now/today**)."
+      },
+      {
+        "title": "Dạng đầy đủ vs đảo ngữ",
+        "text": "_If I were you, I would recycle more._ = _Were I you, I would recycle more._ Đảo ngữ nghe trang trọng hơn, thường dùng trong văn viết học thuật."
+      }
     ],
     "commonErrors": [
-      { "wrong": "If we had invested in public transport earlier, the traffic would have been better now.", "right": "If we had invested in public transport earlier, the traffic would be better now.", "explain": "Có **now** ở vế chính nên dùng **would + V** (hiện tại), không dùng would have V3." },
-      { "wrong": "Had we not acted, the species would be extinct. (nói về chuyện đã xảy ra trong quá khứ)", "right": "Had we not acted, the species would have become extinct.", "explain": "Nếu kết quả cũng thuộc quá khứ, dùng loại 3 thuần: **would have + V3**." },
-      { "wrong": "Hadn't we protected the forest, …", "right": "Had we not protected the forest, …", "explain": "Trong đảo ngữ, **not** đứng sau chủ ngữ; không rút gọn _hadn't_ ở đầu câu." }
+      {
+        "wrong": "If we had invested in public transport earlier, the traffic would have been better now.",
+        "right": "If we had invested in public transport earlier, the traffic would be better now.",
+        "explain": "Có **now** ở vế chính nên dùng **would + V** (hiện tại), không dùng would have V3."
+      },
+      {
+        "wrong": "Had we not acted, the species would die out last year.",
+        "right": "Had we not acted, the species would have died out last year.",
+        "explain": "Kết quả cũng thuộc quá khứ (_last year_), nên dùng loại 3 thuần: **would have + V3**."
+      },
+      {
+        "wrong": "Hadn't we protected the forest, …",
+        "right": "Had we not protected the forest, …",
+        "explain": "Trong đảo ngữ, **not** đứng sau chủ ngữ; không rút gọn _hadn't_ ở đầu câu."
+      }
     ],
-    "examTip": "Hỗn hợp xuất hiện nhiều trong câu **viết lại câu / chọn đáp án** của đề VSTEP B2. Cách xử lý nhanh: gạch chân dấu thời gian ở **từng vế** (_ago, last year_ → quá khứ; _now, today, still_ → hiện tại), rồi chọn dạng động từ tương ứng cho **từng vế riêng**.",
+    "examTip": "VSTEP không có phần thi ngữ pháp riêng; câu hỗn hợp và đảo ngữ giúp bạn đa dạng cấu trúc khi **Viết** và **Nói**. Cách chọn dạng đúng: gạch chân dấu thời gian ở **từng vế** (_ago, last year_ → quá khứ; _now, today, still_ → hiện tại), rồi chọn dạng động từ tương ứng cho **từng vế riêng**.",
     "scoringPhrases": [
       "If we had acted earlier, we would not be facing this problem today.",
       "Had governments taken stronger measures, …",
@@ -237,15 +435,22 @@
         "skill": "grammar",
         "difficulty": 3,
         "prompt": "If we had acted on climate change thirty years ago, we ___ such extreme weather today.",
-        "options": ["would not be facing", "would not have faced", "will not face", "did not face"],
-        "answer": 0,
+        "options": [
+          "would not have faced",
+          "did not face",
+          "would not be facing",
+          "will not face"
+        ],
+        "answer": 2,
         "optionNotes": {
-          "1": "_would not have faced_ nói về quá khứ, nhưng có _today_ → hiện tại.",
-          "2": "_will not face_ không đi với mệnh đề if ở quá khứ hoàn thành.",
-          "3": "Thì quá khứ đơn không phải dạng vế chính của câu điều kiện."
+          "0": "_would not have faced_ nói về quá khứ, nhưng có _today_ → hiện tại.",
+          "1": "Thì quá khứ đơn không phải dạng vế chính của câu điều kiện.",
+          "3": "_will not face_ không đi với mệnh đề if ở quá khứ hoàn thành."
         },
         "explanation": "Vế if (_had acted … thirty years ago_) → quá khứ; vế chính có **today** → hiện tại → hỗn hợp: **would not be facing**.",
-        "theoryTags": ["EN-GR-COND-MIXED"]
+        "theoryTags": [
+          "EN-GR-COND-MIXED"
+        ]
       },
       {
         "id": "u05-tq-cm-2",
@@ -253,9 +458,14 @@
         "skill": "grammar",
         "difficulty": 3,
         "prompt": "___ the council listened to the experts, the flood would not have caused so much damage. (đảo ngữ của If … had listened)",
-        "accepted": ["Had"],
+        "accepted": [
+          "Had"
+        ],
         "explanation": "Đảo ngữ loại 3: **Had + S + V3, …** — bỏ _if_ và đưa _had_ lên trước chủ ngữ.",
-        "theoryTags": ["EN-GR-COND-MIXED", "EN-GR-COND-2-3"]
+        "theoryTags": [
+          "EN-GR-COND-MIXED",
+          "EN-GR-COND-2-3"
+        ]
       }
     ]
   },
@@ -266,19 +476,34 @@
     "group": "Câu điều kiện",
     "title": "unless, provided that, as long as, in case, otherwise",
     "anchor": "unless-provided-that-as-long-as",
-    "summary": "**unless** = if … not (mệnh đề sau unless ở dạng **khẳng định**); **provided/providing (that)**, **as long as**, **so long as** = chỉ khi, với điều kiện; **in case** = phòng khi (không phải if); **otherwise** = nếu không thì. Các từ này đi với thì giống loại 0/1 (và loại 2 trong vài trường hợp).",
+    "summary": "unless = if … not (mệnh đề sau unless ở dạng khẳng định); provided/providing (that), as long as, so long as = chỉ khi, với điều kiện; in case = phòng khi (không phải if); otherwise = nếu không thì. Các từ này đi với thì giống loại 0/1 (và loại 2 trong vài trường hợp).",
     "source": "English Grammar Profile: Conditional conjunctions (B1–B2)",
     "intro": "Ngoài **if**, tiếng Anh còn nhiều từ nối điều kiện với sắc thái khác nhau. Người Việt thường nhầm vì dịch cùng một chữ “nếu”/“trừ khi”: _unless_ không phải _if_ + phủ định về hình thức (không cần not), _in case_ không phải _if_ (nó nói về chuẩn bị trước), _as long as_ nhấn mạnh **điều kiện cần**. Chọn đúng từ giúp bài viết chính xác và tăng điểm Ngữ pháp & Từ nối.",
     "forms": [
-      { "label": "unless", "pattern": "Unless + S + V (khẳng định), S + will + V (= If + S + do not + V, …)" },
-      { "label": "provided that", "pattern": "S + will + V + provided / providing (that) + S + V (hiện tại đơn)" },
-      { "label": "as long as", "pattern": "As long as + S + V (hiện tại đơn), S + will / can + V" },
-      { "label": "in case", "pattern": "S + V (hành động chuẩn bị) + in case + S + V (hiện tại đơn / quá khứ đơn)" },
-      { "label": "otherwise", "pattern": "Mệnh đề 1. Otherwise, + S + will / would + V. (= nếu không thì)" }
+      {
+        "label": "unless",
+        "pattern": "Unless + S + V (khẳng định), S + will + V (= If + S + do not + V, …)"
+      },
+      {
+        "label": "provided that",
+        "pattern": "S + will + V + provided / providing (that) + S + V (hiện tại đơn)"
+      },
+      {
+        "label": "as long as",
+        "pattern": "As long as + S + V (hiện tại đơn), S + will / can + V"
+      },
+      {
+        "label": "in case",
+        "pattern": "S + V (hành động chuẩn bị) + in case + S + V (hiện tại đơn / quá khứ đơn)"
+      },
+      {
+        "label": "otherwise",
+        "pattern": "Mệnh đề 1. Otherwise, + S + will / would + V. (= nếu không thì)"
+      }
     ],
     "usage": [
       "**unless** = **if … not**: _Unless we act now, the species will die out_ = _If we do not act now, the species will die out._ Mệnh đề sau unless ở **khẳng định**.",
-      "**unless** chỉ dùng được cho điều kiện **“trừ khi”** (loại 0, 1, đôi khi 2). **Không** dùng cho loại 3 hoặc khi nói về điều tiếc nuối: _If I had known, …_ (✗ _Unless I had known_).",
+      "**unless** chủ yếu dùng cho điều kiện **“trừ khi”** có thể xảy ra (loại 0, 1, đôi khi 2). **Tránh** dùng cho loại 3 hoặc khi nói về điều tiếc nuối: _If I had known, …_ (✗ _Unless I had known_).",
       "**provided (that) / providing (that)** = chỉ khi, với điều kiện là; trang trọng hơn **if** và nhấn mạnh điều kiện **bắt buộc**: _The plan will work provided that local people support it._",
       "**as long as / so long as** = miễn là: _You can use the old bags as long as they are clean._ Có thể chỉ thời gian khi đi với _as long as + khoảng thời gian_ — nhưng ở đây dùng để chỉ điều kiện.",
       "**in case** = **phòng khi**; hành động chuẩn bị xảy ra **trước**: _Take a raincoat in case it rains._ (đem áo để phòng mưa; không phải “nếu mưa thì mang áo”).",
@@ -286,26 +511,78 @@
       "Sau **unless / provided that / as long as / in case**, dùng **hiện tại đơn** cho tương lai — không dùng will."
     ],
     "examples": [
-      { "text": "Unless we reduce waste, the landfill will be full within five years.", "translation": "Nếu chúng ta không giảm rác thải, bãi chôn lấp sẽ đầy trong vòng năm năm.", "note": "Unless + khẳng định (reduce)." },
-      { "text": "The factory may stay open provided that it reduces its emissions by 20 per cent.", "translation": "Nhà máy có thể tiếp tục hoạt động với điều kiện giảm 20% khí thải.", "note": "provided that = chỉ khi." },
-      { "text": "Solar panels are worth the investment as long as they are installed in a sunny area.", "translation": "Pin mặt trời đáng đầu tư miễn là được lắp ở nơi nhiều nắng.", "note": "as long as + hiện tại đơn." },
-      { "text": "Take a reusable bag in case the shop doesn't provide plastic ones.", "translation": "Hãy mang theo túi dùng lại phòng khi cửa hàng không có túi nhựa.", "note": "in case = phòng khi (chuẩn bị trước)." },
-      { "text": "We must recycle batteries properly; otherwise, they could pollute the soil.", "translation": "Chúng ta phải tái chế pin đúng cách; nếu không, chúng có thể gây ô nhiễm đất.", "note": "otherwise = nếu không thì." },
-      { "text": "Unless the penalties are serious, companies will have little reason to change.", "translation": "Nếu mức phạt không nghiêm khắc, các công ty sẽ có ít lý do để thay đổi.", "note": "Câu có thể dùng trong bài Task 2." }
+      {
+        "text": "Unless we reduce waste, the landfill will be full within five years.",
+        "translation": "Nếu chúng ta không giảm rác thải, bãi chôn lấp sẽ đầy trong vòng năm năm.",
+        "note": "Unless + khẳng định (reduce)."
+      },
+      {
+        "text": "The factory may stay open provided that it reduces its emissions by 20 per cent.",
+        "translation": "Nhà máy có thể tiếp tục hoạt động với điều kiện giảm 20% khí thải.",
+        "note": "provided that = chỉ khi."
+      },
+      {
+        "text": "Solar panels are worth the investment as long as they are installed in a sunny area.",
+        "translation": "Pin mặt trời đáng đầu tư miễn là được lắp ở nơi nhiều nắng.",
+        "note": "as long as + hiện tại đơn."
+      },
+      {
+        "text": "Take a reusable bag in case the shop doesn't provide plastic ones.",
+        "translation": "Hãy mang theo túi dùng lại phòng khi cửa hàng không có túi nhựa.",
+        "note": "in case = phòng khi (chuẩn bị trước)."
+      },
+      {
+        "text": "We must recycle batteries properly; otherwise, they could pollute the soil.",
+        "translation": "Chúng ta phải tái chế pin đúng cách; nếu không, chúng có thể gây ô nhiễm đất.",
+        "note": "otherwise = nếu không thì."
+      },
+      {
+        "text": "Unless the penalties are serious, companies will have little reason to change.",
+        "translation": "Nếu mức phạt không nghiêm khắc, các công ty sẽ có ít lý do để thay đổi.",
+        "note": "Câu có thể dùng trong bài Task 2."
+      }
     ],
     "contrasts": [
-      { "title": "unless vs if … not", "text": "_Unless you recycle, the bins will overflow_ = _If you do not recycle, the bins will overflow._ Hai câu cùng nghĩa, nhưng **unless** mạnh hơn (“trừ khi”). Không dùng unless khi muốn nói “nếu không… thì có vẻ buồn/lạ”: _I'll be sad if you don't come_ (✗ _unless you come_)." },
-      { "title": "in case vs if", "text": "_Take an umbrella **if** it rains_ (chỉ mang khi đã mưa) ≠ _Take an umbrella **in case** it rains_ (mang sẵn từ trước, đề phòng). _in case_ nói về **sự chuẩn bị**." },
-      { "title": "as long as vs provided that vs if", "text": "_if_ trung tính; **as long as / provided that** nhấn mạnh đó là điều kiện **cần** (chỉ khi điều kiện này đúng thì kết quả mới xảy ra). _provided that_ trang trọng hơn _as long as_." },
-      { "title": "otherwise vs or else vs unless", "text": "_otherwise_ / _or else_ đứng đầu mệnh đề mới và nghĩa là “nếu không thì”: _Hurry up, or else we'll miss the bus._ _unless_ đi trước mệnh đề điều kiện." }
+      {
+        "title": "unless vs if … not",
+        "text": "_Unless you recycle, the bins will overflow_ = _If you do not recycle, the bins will overflow._ Hai câu cùng nghĩa, nhưng **unless** mạnh hơn (“trừ khi”). Không dùng unless khi muốn nói “nếu không… thì có vẻ buồn/lạ”: _I'll be sad if you don't come_ (✗ _unless you come_)."
+      },
+      {
+        "title": "in case vs if",
+        "text": "_Take an umbrella **if** it rains_ (chỉ mang khi đã mưa) ≠ _Take an umbrella **in case** it rains_ (mang sẵn từ trước, đề phòng). _in case_ nói về **sự chuẩn bị**."
+      },
+      {
+        "title": "as long as vs provided that vs if",
+        "text": "_if_ trung tính; **as long as / provided that** nhấn mạnh đó là điều kiện **cần** (chỉ khi điều kiện này đúng thì kết quả mới xảy ra). _provided that_ trang trọng hơn _as long as_."
+      },
+      {
+        "title": "otherwise vs or else vs unless",
+        "text": "_otherwise_ / _or else_ đứng đầu mệnh đề mới và nghĩa là “nếu không thì”: _Hurry up, or else we'll miss the bus._ _unless_ đi trước mệnh đề điều kiện."
+      }
     ],
     "commonErrors": [
-      { "wrong": "Unless you don't reduce waste, the landfill will be full.", "right": "Unless you reduce waste, the landfill will be full.", "explain": "**unless** đã mang nghĩa phủ định (= if … not) nên mệnh đề sau nó ở dạng **khẳng định**." },
-      { "wrong": "Unless we had known about the danger, we would have acted.", "right": "If we had not known about the danger, we would not have acted. / If we had known …", "explain": "**unless** không dùng cho loại 3; với điều kiện không có thật ở quá khứ, hãy dùng if / if … not." },
-      { "wrong": "As long as people will cooperate, the project will succeed.", "right": "As long as people cooperate, the project will succeed.", "explain": "Sau as long as / provided that / unless cũng dùng hiện tại đơn cho tương lai." },
-      { "wrong": "Bring a map if you get lost. (nghĩa: mang sẵn bản đồ phòng khi bị lạc)", "right": "Bring a map in case you get lost.", "explain": "Nếu hành động chuẩn bị xảy ra **trước**, dùng **in case**, không dùng if." }
+      {
+        "wrong": "Unless you don't reduce waste, the landfill will be full.",
+        "right": "Unless you reduce waste, the landfill will be full.",
+        "explain": "**unless** đã mang nghĩa phủ định (= if … not) nên mệnh đề sau nó ở dạng **khẳng định**."
+      },
+      {
+        "wrong": "Unless we had known about the danger, we would have acted.",
+        "right": "If we had known about the danger, we would have acted.",
+        "explain": "Không dùng **unless** để nói tiếc nuối/giả định trái thực tế ở quá khứ như câu này; hãy dùng **if** (hoặc if … not)."
+      },
+      {
+        "wrong": "As long as people will cooperate, the project will succeed.",
+        "right": "As long as people cooperate, the project will succeed.",
+        "explain": "Sau as long as / provided that / unless cũng dùng hiện tại đơn cho tương lai."
+      },
+      {
+        "wrong": "Bring a map if you get lost. (nghĩa: mang sẵn bản đồ phòng khi bị lạc)",
+        "right": "Bring a map in case you get lost.",
+        "explain": "Nếu hành động chuẩn bị xảy ra **trước**, dùng **in case**, không dùng if."
+      }
     ],
-    "examTip": "Đề VSTEP hay hỏi **thay if bằng từ khác giữ nguyên nghĩa**: _If you don't hurry, you'll miss the bus_ → _Unless you hurry, …_. Cẩn thận bẫy **hai phủ định** (_Unless you don't …_ ✗). Ở bài viết, **unless / provided that / as long as** thể hiện ngữ pháp B2, nhưng chỉ dùng khi nghĩa thật sự khớp — dùng sai sẽ bị trừ điểm nặng hơn dùng if.",
+    "examTip": "Hãy luyện **thay if bằng từ nối khác mà giữ nguyên nghĩa** (hữu ích khi diễn đạt đa dạng): _If you don't hurry, you'll miss the bus_ → _Unless you hurry, …_. Cẩn thận bẫy **hai phủ định** (_Unless you don't …_ ✗). Ở bài viết, **unless / provided that / as long as** thể hiện ngữ pháp B2, nhưng chỉ dùng khi nghĩa thật sự khớp — dùng sai sẽ bị trừ điểm nặng hơn dùng if.",
     "scoringPhrases": [
       "Unless urgent action is taken, …",
       "Renewable energy will become mainstream provided that it is affordable.",
@@ -319,15 +596,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "You will not be allowed into the national park ___ you buy a ticket.",
-        "options": ["unless", "if", "as long as", "in case"],
-        "answer": 0,
+        "options": [
+          "in case",
+          "if",
+          "unless",
+          "as long as"
+        ],
+        "answer": 2,
         "optionNotes": {
+          "0": "_in case_ = phòng khi, không hợp nghĩa.",
           "1": "_if you buy a ticket_ đảo ngược nghĩa: “nếu bạn mua vé thì không được vào”.",
-          "2": "_as long as you buy a ticket_ cũng đảo ngược nghĩa.",
-          "3": "_in case_ = phòng khi, không hợp nghĩa."
+          "3": "_as long as you buy a ticket_ cũng đảo ngược nghĩa."
         },
         "explanation": "Ý nghĩa: chỉ được vào **khi có vé** = “không được vào **trừ khi** mua vé” → **unless** (= if you do not buy a ticket).",
-        "theoryTags": ["EN-GR-COND-UNLESS"]
+        "theoryTags": [
+          "EN-GR-COND-UNLESS"
+        ]
       },
       {
         "id": "u05-tq-un-2",
@@ -336,19 +620,21 @@
         "difficulty": 3,
         "prompt": "Which sentence is correct?",
         "options": [
-          "Unless you don't recycle, the bins will overflow.",
           "Unless you recycle, the bins will overflow.",
+          "Unless you don't recycle, the bins will overflow.",
           "Unless you had recycled, the bins would overflow.",
           "If you won't recycle, the bins will overflow."
         ],
-        "answer": 1,
+        "answer": 0,
         "optionNotes": {
-          "0": "Hai phủ định: _Unless_ + _don't_ sai.",
+          "1": "Hai phủ định: _Unless_ + _don't_ sai.",
           "2": "_unless_ không dùng cho loại 3.",
           "3": "Không dùng _won't_ sau if (trừ khi _won't_ = không chịu)."
         },
         "explanation": "**Unless + khẳng định** (_Unless you recycle_) + vế chính will → câu loại 1 đúng.",
-        "theoryTags": ["EN-GR-COND-UNLESS"]
+        "theoryTags": [
+          "EN-GR-COND-UNLESS"
+        ]
       }
     ]
   },
@@ -358,7 +644,7 @@
     "kind": "vocabulary",
     "title": "Từ vựng & collocation chủ đề Môi trường",
     "anchor": "tu-vung-moi-truong",
-    "summary": "Khoảng 30 từ/cụm B1–B2 về biến đổi khí hậu, ô nhiễm, năng lượng, bảo tồn thiên nhiên. Học theo **collocation** (tackle climate change, cut emissions, reduce your carbon footprint) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
+    "summary": "Khoảng 30 từ/cụm B1–B2 về biến đổi khí hậu, ô nhiễm, năng lượng, bảo tồn thiên nhiên. Học theo collocation (tackle climate change, cut emissions, reduce your carbon footprint) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
     "intro": "Chủ đề **môi trường** xuất hiện rất nhiều trong cả 4 kỹ năng của VSTEP B2 (bài Nghe về thời tiết/ô nhiễm, bài Đọc khoa học, đề luận Task 2, Speaking Part 2–3). Nhiều từ đi theo cụm cố định, nên hãy học cả cụm thay vì từng từ. Danh sách đầy đủ kèm phiên âm và ví dụ nằm ở mục **Từ vựng** của bài này.",
     "usage": [
       "**Nguyên nhân & hậu quả**: _burn fossil fuels, release greenhouse gases, cause air pollution, lead to deforestation, contribute to climate change_.",
@@ -369,18 +655,46 @@
       "**Từ loại**: _pollute (v) – pollution (n) – pollutant (n); sustain – sustainable (adj) – sustainability (n); conserve – conservation; endanger – endangered_."
     ],
     "examples": [
-      { "text": "Burning fossil fuels releases greenhouse gases that contribute to global warming.", "translation": "Đốt nhiên liệu hóa thạch thải ra khí nhà kính góp phần gây nóng lên toàn cầu." },
-      { "text": "Individuals can reduce their carbon footprint by cycling to work and recycling household waste.", "translation": "Mỗi cá nhân có thể giảm lượng khí thải carbon bằng cách đạp xe đi làm và tái chế rác sinh hoạt." },
-      { "text": "Many endangered species are losing their natural habitat because of deforestation.", "translation": "Nhiều loài có nguy cơ tuyệt chủng đang mất môi trường sống tự nhiên do nạn phá rừng." },
-      { "text": "Governments should take urgent measures to tackle climate change.", "translation": "Chính phủ nên thi hành các biện pháp khẩn cấp để giải quyết biến đổi khí hậu." }
+      {
+        "text": "Burning fossil fuels releases greenhouse gases that contribute to global warming.",
+        "translation": "Đốt nhiên liệu hóa thạch thải ra khí nhà kính góp phần gây nóng lên toàn cầu."
+      },
+      {
+        "text": "Individuals can reduce their carbon footprint by cycling to work and recycling household waste.",
+        "translation": "Mỗi cá nhân có thể giảm lượng khí thải carbon bằng cách đạp xe đi làm và tái chế rác sinh hoạt."
+      },
+      {
+        "text": "Many endangered species are losing their natural habitat because of deforestation.",
+        "translation": "Nhiều loài có nguy cơ tuyệt chủng đang mất môi trường sống tự nhiên do nạn phá rừng."
+      },
+      {
+        "text": "Governments should take urgent measures to tackle climate change.",
+        "translation": "Chính phủ nên thi hành các biện pháp khẩn cấp để giải quyết biến đổi khí hậu."
+      }
     ],
     "commonErrors": [
-      { "wrong": "Factories pollute the environment by throwing out smokes.", "right": "Factories pollute the environment by releasing smoke / emissions.", "explain": "_smoke_ là danh từ không đếm được; và collocation tự nhiên là _release / emit emissions_." },
-      { "wrong": "We should protect the environment from pollute.", "right": "We should protect the environment from pollution.", "explain": "Sau giới từ (from) cần danh từ **pollution**, không dùng động từ." },
-      { "wrong": "do climate change", "right": "tackle / combat / contribute to climate change", "explain": "Không có collocation _do climate change_; dịch từ “gây ra/giải quyết” cần chọn động từ cụ thể." },
-      { "wrong": "The weather is very pollution.", "right": "The air is very polluted.", "explain": "Dùng tính từ **polluted**, không dùng danh từ pollution làm vị ngữ." }
+      {
+        "wrong": "Factories pollute the environment by throwing out smokes.",
+        "right": "Factories pollute the environment by releasing smoke / emissions.",
+        "explain": "_smoke_ là danh từ không đếm được; và collocation tự nhiên là _release / emit emissions_."
+      },
+      {
+        "wrong": "We should protect the environment from pollute.",
+        "right": "We should protect the environment from pollution.",
+        "explain": "Sau giới từ (from) cần danh từ **pollution**, không dùng động từ."
+      },
+      {
+        "wrong": "do climate change",
+        "right": "tackle / combat / contribute to climate change",
+        "explain": "Không có collocation _do climate change_; dịch từ “gây ra/giải quyết” cần chọn động từ cụ thể."
+      },
+      {
+        "wrong": "The weather is very pollution.",
+        "right": "The air is very polluted.",
+        "explain": "Dùng tính từ **polluted**, không dùng danh từ pollution làm vị ngữ."
+      }
     ],
-    "examTip": "Ở **Writing Task 2** về môi trường, hãy dùng từ đồng nghĩa với từ có trong đề (_air pollution ↔ poor air quality; reduce ↔ cut down / tackle_) và chính xác collocation: _tackle the problem, cut emissions, raise public awareness_. Ở **Đọc**, các câu hỏi “từ gần nghĩa nhất” hay rơi vào từ như _sustainable, contaminate, deplete_.",
+    "examTip": "Ở **Writing Task 2** về môi trường, hãy dùng từ đồng nghĩa với từ có trong đề (_air pollution ↔ poor air quality; reduce ↔ cut down / tackle_) và chính xác collocation: _tackle the problem, cut emissions, raise public awareness_. Ở **Đọc**, câu hỏi “từ gần nghĩa nhất” có thể rơi vào từ như _sustainable, contaminate, deplete_.",
     "scoringPhrases": [
       "tackle / address the problem of …",
       "have a devastating effect on …",
@@ -394,15 +708,22 @@
         "skill": "vocabulary",
         "difficulty": 2,
         "prompt": "Cycling to work is a simple way to reduce your carbon ___.",
-        "options": ["footprint", "fingerprint", "emission", "habitat"],
-        "answer": 0,
+        "options": [
+          "fingerprint",
+          "footprint",
+          "emission",
+          "habitat"
+        ],
+        "answer": 1,
         "optionNotes": {
-          "1": "_fingerprint_ = dấu vân tay.",
+          "0": "_fingerprint_ = dấu vân tay.",
           "2": "_carbon emissions_ là cụm đúng nhưng ở đây cụm cố định cần điền là _carbon footprint_; _your carbon emission_ (số ít) không tự nhiên.",
           "3": "_habitat_ = môi trường sống, không đi với carbon."
         },
         "explanation": "Collocation cố định: **reduce your carbon footprint** (giảm lượng khí thải carbon của bạn).",
-        "theoryTags": ["EN-VO-U05"]
+        "theoryTags": [
+          "EN-VO-U05"
+        ]
       },
       {
         "id": "u05-tq-vo-2",
@@ -410,15 +731,22 @@
         "skill": "vocabulary",
         "difficulty": 2,
         "prompt": "We should protect the environment from ___.",
-        "options": ["pollution", "pollute", "polluted", "pollutes"],
-        "answer": 0,
+        "options": [
+          "polluted",
+          "pollute",
+          "pollutes",
+          "pollution"
+        ],
+        "answer": 3,
         "optionNotes": {
+          "0": "_polluted_ là tính từ — cần danh từ sau _from_.",
           "1": "Sau giới từ _from_ không dùng động từ nguyên mẫu.",
-          "2": "_polluted_ là tính từ — cần danh từ sau _from_.",
-          "3": "Động từ chia số ít, không đứng sau giới từ."
+          "2": "Động từ chia số ít, không đứng sau giới từ."
         },
         "explanation": "Sau giới từ **from** cần danh từ: **pollution** (sự ô nhiễm).",
-        "theoryTags": ["EN-VO-U05"]
+        "theoryTags": [
+          "EN-VO-U05"
+        ]
       }
     ]
   },
@@ -429,8 +757,8 @@
     "group": "Đọc",
     "title": "Đọc: ý chính, suy luận và từ tham chiếu",
     "anchor": "doc-y-chinh-suy-luan",
-    "summary": "Câu **ý chính** hỏi cả bài/cả đoạn nói về gì (đáp án bao quát, không phải một chi tiết). Câu **suy luận** hỏi điều bài **ngụ ý** (không nói thẳng). Câu **tham chiếu** hỏi từ như this/they/which quay về cái gì (luôn là danh từ/ý đã nhắc ngay trước đó).",
-    "intro": "Sau kỹ năng tìm chi tiết (bài u02), bài này luyện nhóm câu hỏi **khó hơn**: không thể tìm một từ khóa để trả lời. Bạn cần hiểu **mạch** của bài. Với VSTEP Reading, mỗi bài đọc thường có 10 câu hỏi và nhóm câu này chiếm khoảng 30–40%.",
+    "summary": "Câu ý chính hỏi cả bài/cả đoạn nói về gì (đáp án bao quát, không phải một chi tiết). Câu suy luận hỏi điều bài ngụ ý (không nói thẳng). Câu tham chiếu hỏi từ như this/they/which quay về cái gì (thường là danh từ/ý đã nhắc ngay trước đó).",
+    "intro": "Sau kỹ năng tìm chi tiết (bài u02), bài này luyện nhóm câu hỏi **khó hơn**: không thể tìm một từ khóa để trả lời. Bạn cần hiểu **mạch** của bài. VSTEP Reading có 40 câu cho 4 bài đọc (trung bình 10 câu/bài); tỉ lệ từng dạng câu hỏi không được công bố.",
     "usage": [
       "**Ý chính (main idea / best title)**: đọc **câu đầu và câu cuối** của mỗi đoạn, rồi tìm đáp án **bao quát** toàn bộ bài. Loại đáp án quá hẹp (chỉ một ví dụ) hoặc quá rộng (bài không nói tới).",
       "**Chi tiết (detail)**: tìm từ khóa/paraphrase trong bài. Đáp án đúng là cách nói khác của câu trong bài; đáp án lặp nguyên từ nhưng sai ý thường là bẫy.",
@@ -440,17 +768,43 @@
       "Quy trình 3 bước: (1) đọc câu hỏi trước, đoán dạng câu; (2) khoanh vùng đoạn liên quan; (3) loại 2 đáp án sai rõ ràng, kiểm tra kỹ 2 đáp án còn lại."
     ],
     "examples": [
-      { "text": "“Officials now say that a ban works only as long as the rules are clear.” → Suy luận: a ban without clear rules may fail.", "translation": "“Các quan chức nói lệnh cấm chỉ hiệu quả chừng nào quy định còn rõ ràng.” → Suy luận: lệnh cấm không có quy định rõ ràng có thể thất bại.", "note": "Điều kiện **as long as** gợi ý hậu quả nếu điều kiện không có." },
-      { "text": "“Some shops switched to thicker plastic bags. This created even more waste.” — “This” = shops switching to thicker bags.", "translation": "“Một số cửa hàng chuyển sang túi nhựa dày hơn. Điều này tạo ra thêm nhiều rác.” — “This” = việc các cửa hàng chuyển sang túi dày hơn.", "note": "Tham chiếu: ý ngay phía trước." }
+      {
+        "text": "“Officials now say that a ban works only as long as the rules are clear.” → Suy luận: a ban without clear rules may fail.",
+        "translation": "“Các quan chức nói lệnh cấm chỉ hiệu quả chừng nào quy định còn rõ ràng.” → Suy luận: lệnh cấm không có quy định rõ ràng có thể thất bại.",
+        "note": "Điều kiện **as long as** gợi ý hậu quả nếu điều kiện không có."
+      },
+      {
+        "text": "“Some shops switched to thicker plastic bags. This created even more waste.” — “This” = shops switching to thicker bags.",
+        "translation": "“Một số cửa hàng chuyển sang túi nhựa dày hơn. Điều này tạo ra thêm nhiều rác.” — “This” = việc các cửa hàng chuyển sang túi dày hơn.",
+        "note": "Tham chiếu: ý ngay phía trước."
+      }
     ],
     "contrasts": [
-      { "title": "Ý chính vs chi tiết", "text": "**Ý chính** đúng với **cả bài**; **chi tiết** chỉ đúng với **một câu**. Một đáp án nói đúng sự thật trong bài nhưng chỉ ở một đoạn thường là đáp án nhiễu của câu ý chính." },
-      { "title": "Suy luận vs chi tiết", "text": "Nếu đáp án có thể tìm thấy **nguyên văn** trong bài → đó là chi tiết. Câu suy luận cần bạn **nối hai ý** hoặc hiểu hàm ý (thường gặp động từ imply, suggest, can be inferred)." }
+      {
+        "title": "Ý chính vs chi tiết",
+        "text": "**Ý chính** đúng với **cả bài**; **chi tiết** chỉ đúng với **một câu**. Một đáp án nói đúng sự thật trong bài nhưng chỉ ở một đoạn thường là đáp án nhiễu của câu ý chính."
+      },
+      {
+        "title": "Suy luận vs chi tiết",
+        "text": "Nếu đáp án có thể tìm thấy **nguyên văn** trong bài → đó là chi tiết. Câu suy luận cần bạn **nối hai ý** hoặc hiểu hàm ý (thường gặp động từ imply, suggest, can be inferred)."
+      }
     ],
     "commonErrors": [
-      { "wrong": "Chọn đáp án có nhiều từ giống bài nhất.", "right": "Chọn đáp án **paraphrase** đúng ý, kiểm tra nghĩa.", "explain": "Đáp án lặp nhiều từ nhưng sai ý là bẫy phổ biến nhất; đáp án đúng thường dùng từ khác." },
-      { "wrong": "Chọn đáp án nghe “có lý” theo kiến thức riêng dù bài không nhắc.", "right": "Chỉ dùng thông tin **trong bài**.", "explain": "Bài thi kiểm tra khả năng đọc hiểu chứ không kiểm tra kiến thức nền; kiến thức bên ngoài dễ đưa bạn tới đáp án sai." },
-      { "wrong": "Chọn danh từ ở xa làm từ được tham chiếu.", "right": "Danh từ/ý **gần nhất** phía trước, hợp về số ít/số nhiều.", "explain": "_they_ → danh từ số nhiều; _it/this_ → danh từ số ít hoặc cả ý phía trước." }
+      {
+        "wrong": "Chọn đáp án có nhiều từ giống bài nhất.",
+        "right": "Chọn đáp án **paraphrase** đúng ý, kiểm tra nghĩa.",
+        "explain": "Đáp án lặp nhiều từ nhưng sai ý là bẫy phổ biến nhất; đáp án đúng thường dùng từ khác."
+      },
+      {
+        "wrong": "Chọn đáp án nghe “có lý” theo kiến thức riêng dù bài không nhắc.",
+        "right": "Chỉ dùng thông tin **trong bài**.",
+        "explain": "Bài thi kiểm tra khả năng đọc hiểu chứ không kiểm tra kiến thức nền; kiến thức bên ngoài dễ đưa bạn tới đáp án sai."
+      },
+      {
+        "wrong": "Chọn danh từ ở xa làm từ được tham chiếu.",
+        "right": "Thường là danh từ/ý **gần nhất** phía trước, hợp về số ít/số nhiều và hợp nghĩa.",
+        "explain": "_they_ → danh từ số nhiều; _it/this_ → danh từ số ít hoặc cả ý phía trước."
+      }
     ],
     "examTip": "Với câu ý chính, hãy **đọc câu hỏi trước, trả lời sau cùng**: làm các câu chi tiết trước sẽ giúp bạn nắm nội dung và dễ chọn đáp án bao quát hơn. Với câu suy luận, loại các đáp án có từ tuyệt đối (_always, all, never_) trước.",
     "scoringPhrases": [],
@@ -462,19 +816,21 @@
         "difficulty": 2,
         "prompt": "In a main-idea question, the best answer is usually",
         "options": [
-          "a general statement that covers the whole text",
           "a detail from the first paragraph only",
+          "a general statement that covers the whole text",
           "a sentence copied word for word from the text",
           "an opinion that the reader already knows"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Chi tiết một đoạn chỉ là thông tin phụ.",
+          "0": "Chi tiết một đoạn chỉ là thông tin phụ.",
           "2": "Đáp án copy nguyên văn thường là bẫy lặp từ.",
           "3": "Kiến thức riêng không phải căn cứ chọn đáp án."
         },
         "explanation": "Ý chính phải **bao quát** cả bài; các phương án còn lại quá hẹp, lặp từ, hoặc ngoài bài.",
-        "theoryTags": ["EN-SK-READ-INFER-U05"]
+        "theoryTags": [
+          "EN-SK-READ-INFER-U05"
+        ]
       },
       {
         "id": "u05-tq-rd-2",
@@ -484,7 +840,9 @@
         "statement": "Trong câu hỏi suy luận, đáp án đúng thường là câu được chép nguyên văn từ bài đọc.",
         "answer": false,
         "explanation": "Sai: đáp án suy luận **không được viết sẵn**; bạn phải suy ra từ nhiều ý hoặc hàm ý. Đáp án chép nguyên văn thường thuộc câu hỏi chi tiết (hoặc là bẫy).",
-        "theoryTags": ["EN-SK-READ-INFER-U05"]
+        "theoryTags": [
+          "EN-SK-READ-INFER-U05"
+        ]
       }
     ]
   },
@@ -495,13 +853,25 @@
     "group": "Viết",
     "title": "Viết Task 2: Luận nguyên nhân – giải pháp",
     "anchor": "luan-nguyen-nhan-giai-phap",
-    "summary": "Dàn 4 đoạn: **Mở bài** (bối cảnh + luận đề) → **Thân bài 1: nguyên nhân** (2–3 ý có giải thích/ví dụ) → **Thân bài 2: giải pháp** (mỗi giải pháp đối ứng 1 nguyên nhân) → **Kết bài** (tóm tắt, không ý mới). Tối thiểu **250 từ**, trang trọng.",
+    "summary": "Dàn 4 đoạn: Mở bài (bối cảnh + luận đề) → Thân bài 1: nguyên nhân (2–3 ý có giải thích/ví dụ) → Thân bài 2: giải pháp (mỗi giải pháp đối ứng 1 nguyên nhân) → Kết bài (tóm tắt, không ý mới). Tối thiểu 250 từ, trang trọng.",
     "intro": "Task 2 chiếm **2/3 điểm Viết**, gợi ý làm khoảng 40 phút, **tối thiểu 250 từ** (nên viết 270–320 từ). Dạng **nguyên nhân – giải pháp** (_causes and solutions_) hỏi hai việc: _What are the causes of …? What can be done to solve it?_ Điểm **Hoàn thành nhiệm vụ** chủ yếu nằm ở chỗ bạn trả lời **cả hai phần** một cách cân bằng. Câu điều kiện (**If governments invest…, …will…**) là công cụ lý tưởng để nối giải pháp với hậu quả.",
     "forms": [
-      { "label": "Đoạn 1 — Mở bài (2–3 câu)", "pattern": "Câu 1: paraphrase đề (bối cảnh). Câu 2: luận đề: This essay will discuss the main causes of … and suggest some solutions." },
-      { "label": "Đoạn 2 — Nguyên nhân (5–7 câu)", "pattern": "Topic sentence: One major cause is … → giải thích (because / so / As a result) → ví dụ (For instance, …) → nguyên nhân 2 (Another factor is …)." },
-      { "label": "Đoạn 3 — Giải pháp (5–7 câu)", "pattern": "Topic sentence: Several measures could help. → Firstly, … If …, … will … → Secondly, … → In addition, …" },
-      { "label": "Đoạn 4 — Kết bài (2–3 câu)", "pattern": "In conclusion, … is mainly caused by …. However, provided that …, the problem can be solved." }
+      {
+        "label": "Đoạn 1 — Mở bài (2–3 câu)",
+        "pattern": "Câu 1: paraphrase đề (bối cảnh). Câu 2: luận đề: This essay will discuss the main causes of … and suggest some solutions."
+      },
+      {
+        "label": "Đoạn 2 — Nguyên nhân (5–7 câu)",
+        "pattern": "Topic sentence: One major cause is … → giải thích (because / so / As a result) → ví dụ (For instance, …) → nguyên nhân 2 (Another factor is …)."
+      },
+      {
+        "label": "Đoạn 3 — Giải pháp (5–7 câu)",
+        "pattern": "Topic sentence: Several measures could help. → Firstly, … If …, … will … → Secondly, … → In addition, …"
+      },
+      {
+        "label": "Đoạn 4 — Kết bài (2–3 câu)",
+        "pattern": "In conclusion, … is mainly caused by …. However, provided that …, the problem can be solved."
+      }
     ],
     "usage": [
       "**Phân bổ độ dài**: mở bài ~40 từ, thân bài mỗi đoạn ~100–120 từ, kết bài ~50 từ → tổng ≥ 250.",
@@ -513,21 +883,63 @@
       "**Kết bài**: tóm tắt nguyên nhân + giải pháp chính; **không** đưa ý mới hoặc ví dụ mới."
     ],
     "examples": [
-      { "text": "In recent decades, air pollution has become one of the most urgent problems in large cities.", "translation": "Trong những thập kỷ gần đây, ô nhiễm không khí đã trở thành một trong những vấn đề cấp bách nhất ở các thành phố lớn.", "note": "Câu mở bài paraphrase đề." },
-      { "text": "This essay will examine the main causes of the problem and suggest several practical solutions.", "translation": "Bài luận này sẽ xem xét các nguyên nhân chính của vấn đề và đề xuất một số giải pháp thiết thực.", "note": "Luận đề nêu rõ hai phần." },
-      { "text": "A second cause is industry, as factories burning coal release large amounts of harmful gases.", "translation": "Nguyên nhân thứ hai là công nghiệp, vì các nhà máy đốt than thải ra lượng lớn khí độc.", "note": "Topic sentence + giải thích." },
-      { "text": "If a metro system is fast and cheap, many commuters will leave their vehicles at home.", "translation": "Nếu hệ thống tàu điện ngầm nhanh và rẻ, nhiều người đi làm sẽ để xe ở nhà.", "note": "Giải pháp bằng câu điều kiện loại 1." },
-      { "text": "In conclusion, provided that authorities act and citizens cooperate, the air in our cities can become cleaner.", "translation": "Tóm lại, với điều kiện chính quyền hành động và người dân hợp tác, không khí ở các thành phố có thể sạch hơn.", "note": "Kết bài dùng provided that." }
+      {
+        "text": "In recent decades, air pollution has become one of the most urgent problems in large cities.",
+        "translation": "Trong những thập kỷ gần đây, ô nhiễm không khí đã trở thành một trong những vấn đề cấp bách nhất ở các thành phố lớn.",
+        "note": "Câu mở bài paraphrase đề."
+      },
+      {
+        "text": "This essay will examine the main causes of the problem and suggest several practical solutions.",
+        "translation": "Bài luận này sẽ xem xét các nguyên nhân chính của vấn đề và đề xuất một số giải pháp thiết thực.",
+        "note": "Luận đề nêu rõ hai phần."
+      },
+      {
+        "text": "A second cause is industry, as factories burning coal release large amounts of harmful gases.",
+        "translation": "Nguyên nhân thứ hai là công nghiệp, vì các nhà máy đốt than thải ra lượng lớn khí độc.",
+        "note": "Topic sentence + giải thích."
+      },
+      {
+        "text": "If a metro system is fast and cheap, many commuters will leave their vehicles at home.",
+        "translation": "Nếu hệ thống tàu điện ngầm nhanh và rẻ, nhiều người đi làm sẽ để xe ở nhà.",
+        "note": "Giải pháp bằng câu điều kiện loại 1."
+      },
+      {
+        "text": "In conclusion, provided that authorities act and citizens cooperate, the air in our cities can become cleaner.",
+        "translation": "Tóm lại, với điều kiện chính quyền hành động và người dân hợp tác, không khí ở các thành phố có thể sạch hơn.",
+        "note": "Kết bài dùng provided that."
+      }
     ],
     "contrasts": [
-      { "title": "Nguyên nhân – giải pháp vs vấn đề – giải pháp", "text": "Đề **cause – solution** hỏi rõ “causes” và “solutions” — cả hai phải có đoạn riêng. Đề **problem – solution** tập trung vào các vấn đề (hậu quả) và cách giải quyết; có thể không yêu cầu nêu nguyên nhân. Luôn đọc kỹ từ khóa của đề." },
-      { "title": "Nguyên nhân vs hậu quả", "text": "**Cause** trả lời “Tại sao có vấn đề?” (_because of heavy traffic_); **effect** trả lời “Vấn đề gây ra gì?” (_leads to respiratory diseases_). Đề nguyên nhân – giải pháp không bắt buộc nêu hậu quả; chỉ nêu khi giúp giải thích." }
+      {
+        "title": "Nguyên nhân – giải pháp vs vấn đề – giải pháp",
+        "text": "Đề **cause – solution** hỏi rõ “causes” và “solutions” — cả hai phải có đoạn riêng. Đề **problem – solution** tập trung vào các vấn đề (hậu quả) và cách giải quyết; có thể không yêu cầu nêu nguyên nhân. Luôn đọc kỹ từ khóa của đề."
+      },
+      {
+        "title": "Nguyên nhân vs hậu quả",
+        "text": "**Cause** trả lời “Tại sao có vấn đề?” (_because of heavy traffic_); **effect** trả lời “Vấn đề gây ra gì?” (_leads to respiratory diseases_). Đề nguyên nhân – giải pháp không bắt buộc nêu hậu quả; chỉ nêu khi giúp giải thích."
+      }
     ],
     "commonErrors": [
-      { "wrong": "Chỉ viết nguyên nhân (4 đoạn) hoặc chỉ viết giải pháp.", "right": "Mỗi phần có ít nhất 1 đoạn riêng, độ dài cân bằng.", "explain": "Thiếu một phần = mất điểm Hoàn thành nhiệm vụ nặng nhất." },
-      { "wrong": "Giải pháp không liên quan tới nguyên nhân đã nêu.", "right": "Mỗi giải pháp đối ứng một nguyên nhân.", "explain": "Bài mạch lạc và thuyết phục hơn nếu có sự liên kết rõ ràng." },
-      { "wrong": "In conclusion, another reason is that people should also…", "right": "In conclusion, … (tóm tắt ý đã nêu).", "explain": "Kết bài không thêm ý mới." },
-      { "wrong": "I think air pollution is bad. It's very bad. Many people don't like it.", "right": "Air pollution has serious effects on public health and the economy.", "explain": "Tránh viết tắt, câu đơn giản lặp ý; dùng cụm từ học thuật." }
+      {
+        "wrong": "Chỉ viết nguyên nhân (4 đoạn) hoặc chỉ viết giải pháp.",
+        "right": "Mỗi phần có ít nhất 1 đoạn riêng, độ dài cân bằng.",
+        "explain": "Thiếu một phần = mất điểm Hoàn thành nhiệm vụ nặng nhất."
+      },
+      {
+        "wrong": "Giải pháp không liên quan tới nguyên nhân đã nêu.",
+        "right": "Mỗi giải pháp đối ứng một nguyên nhân.",
+        "explain": "Bài mạch lạc và thuyết phục hơn nếu có sự liên kết rõ ràng."
+      },
+      {
+        "wrong": "In conclusion, another reason is that people should also…",
+        "right": "In conclusion, … (tóm tắt ý đã nêu).",
+        "explain": "Kết bài không thêm ý mới."
+      },
+      {
+        "wrong": "I think air pollution is bad. It's very bad. Many people don't like it.",
+        "right": "Air pollution has serious effects on public health and the economy.",
+        "explain": "Tránh viết tắt, câu đơn giản lặp ý; dùng cụm từ học thuật."
+      }
     ],
     "examTip": "Lập dàn ý **3–5 phút** trước khi viết: ghi 2–3 nguyên nhân, 2–3 giải pháp tương ứng, 1 ví dụ cho mỗi ý. Viết xong, dành **3–5 phút soát lỗi**: (1) đủ 250 từ; (2) có will/would đúng chỗ trong câu điều kiện; (3) không còn viết tắt; (4) mỗi đoạn có câu chủ đề.",
     "scoringPhrases": [
@@ -546,19 +958,21 @@
         "difficulty": 2,
         "prompt": "In a cause–solution essay, which paragraph plan is the best?",
         "options": [
+          "Causes – solutions – new ideas – conclusion without introduction",
           "Introduction – causes – solutions – conclusion",
           "Introduction – solutions only – conclusion",
-          "Introduction – personal story – conclusion",
-          "Causes – solutions – new ideas – conclusion without introduction"
+          "Introduction – personal story – conclusion"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Thiếu phần nguyên nhân.",
-          "2": "Không trả lời yêu cầu của đề.",
-          "3": "Thiếu mở bài và chứa ý mới ở kết bài."
+          "0": "Thiếu mở bài và chứa ý mới ở kết bài.",
+          "2": "Thiếu phần nguyên nhân.",
+          "3": "Không trả lời yêu cầu của đề."
         },
         "explanation": "Dàn chuẩn: **mở bài → nguyên nhân → giải pháp → kết bài**, cân bằng hai phần chính.",
-        "theoryTags": ["EN-WR-T2-CAUSE-SOLUTION"]
+        "theoryTags": [
+          "EN-WR-T2-CAUSE-SOLUTION"
+        ]
       },
       {
         "id": "u05-tq-wr-2",
@@ -568,7 +982,9 @@
         "statement": "Kết bài của bài luận nguyên nhân – giải pháp nên đưa thêm một giải pháp hoàn toàn mới để bài phong phú hơn.",
         "answer": false,
         "explanation": "Sai: kết bài chỉ **tóm tắt** ý đã nêu; ý mới nên đặt ở thân bài.",
-        "theoryTags": ["EN-WR-T2-CAUSE-SOLUTION"]
+        "theoryTags": [
+          "EN-WR-T2-CAUSE-SOLUTION"
+        ]
       }
     ]
   }

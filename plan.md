@@ -1,6 +1,6 @@
 # KẾ HOẠCH THỰC HIỆN — WEB TỰ HỌC & LUYỆN THI VSTEP B2 / HSK 4 (HSK 3.0)
 
-> Phiên bản: 0.9 (GĐ 7 đợt 1: VSTEP bài 3–6; GĐ 6: kế hoạch học, gói offline, tối ưu tốc độ) — 02/12/2026
+> Phiên bản: 1.0 (soát độc lập 20 bài VSTEP, đối chiếu định dạng đề ULIS, 3 đề thi thử) — 03/12/2026
 > Người dùng: 1 người (tự học), dùng trên máy tính **và** điện thoại.
 > Giao diện: **tiếng Việt**. Thi dự kiến: **tháng 6/2027**. Làm **khóa VSTEP B2 trước**, HSK 4 sau.
 
@@ -985,6 +985,8 @@ Ghi âm → (Azure) transcript + điểm phát âm/thanh điệu/độ trôi ch�
 | **7** | Nội dung hàng loạt | Pipeline sinh–duyệt nội dung; đạt mục tiêu số lượng mục 12 | Đủ nội dung toàn khóa | Liên tục, song song từ GĐ 2 |
 
 > **Tiến độ GĐ 7:** đợt 1 (02/12/2026) — VSTEP bài 3–6 (Công việc, Công nghệ, Môi trường, Sức khỏe): mỗi bài 6–7 điểm lý thuyết, ~25 câu bài tập, 30 từ vựng, 2 bài áp dụng; đều ở trạng thái `draft` chờ bạn duyệt. Còn lại: VSTEP bài 7–16 + 4 bài chiến thuật + thêm đề thi thử/ngân hàng câu; HSK bài 2–20 (từ 02/2027).
+>
+> **Đợt soát (03/12/2026):** giải giấu đáp án toàn bộ câu hỏi bài học (944/945 khớp, không câu nào đánh dấu sai đáp án), sửa câu mơ hồ và lỗi lý thuyết; xáo lại vị trí đáp án (trước đó phần lớn là A) và token câu sắp xếp. Bài chiến thuật luôn mở. Định dạng đề đối chiếu tài liệu ULIS (`content/vstep-b2/SOURCES.md`). Thi thử: 3 đề, mỗi đề Nghe 35 + Đọc 40 (≈1.980–2.000 từ). Chưa có người chuyên môn duyệt; độ khó chưa được hiệu chỉnh bằng đề thật.
 
 **Thứ tự ưu tiên nếu thời gian gấp:** HSK/VSTEP Nghe–Đọc (chấm tự động, nhiều điểm) → Viết → Thi thử → Nói.
 

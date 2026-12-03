@@ -6,165 +6,639 @@
     "difficulty": 3,
     "examPart": "vstep.reading.R2",
     "title": "Is the Four-Day Week the Future?",
-    "passage": "For more than a century, the five-day working week has been seen as normal in most industrialised countries. Recently, however, a growing number of companies have begun to experiment with a different model: a four-day week in which employees work around 32 hours but receive the same salary as before. The idea sounds almost too good to be true, so it is worth asking whether it can really work.\nSupporters of the four-day week argue that long hours do not necessarily lead to higher productivity. When people are tired, they make more mistakes and take longer to complete simple tasks. In one six-month trial involving several dozen businesses, most managers reported that the amount of work completed stayed the same, even though staff spent one day less in the office. Many employees said they felt less stressed and slept better, and the number of sick days fell noticeably.\nThere are benefits for employers, too. Companies that offer a shorter week often find it easier to attract talented workers, particularly younger ones who value free time as much as money. Staff are also less likely to leave, which saves the company the high cost of recruiting and training replacements.\nNevertheless, critics point out that the model does not suit every type of business. A factory can simply close for an extra day, but hospitals, schools and shops must remain open, which means that managers have to organise complicated timetables so that someone is always available. In addition, some workers in the trials admitted that they felt under more pressure, because they had to squeeze five days of tasks into four. For them, the extra day off was spent recovering rather than relaxing.\nAnother concern is that the results of the trials may be misleading. The companies that took part chose to do so, which suggests they were already enthusiastic about the idea and willing to make it succeed. Whether the same results would be achieved in organisations that are forced to change is far less certain.\nFor now, it seems unlikely that the four-day week will replace the traditional model everywhere. Yet the experiments have encouraged employers to question an old assumption: that the number of hours people spend at work is the best measure of what they achieve.",
+    "passage": "For more than half a century, the five-day working week has been seen as normal in most industrialised countries. Recently, however, a growing number of companies have begun to experiment with a different model: a four-day week in which employees work around 32 hours but receive the same salary as before. The idea sounds almost too good to be true, so it is worth asking whether it can really work.\nSupporters of the four-day week argue that long hours do not necessarily lead to higher productivity. When people are tired, they make more mistakes and take longer to complete simple tasks. In one six-month trial involving several dozen businesses, most managers reported that the amount of work completed stayed the same, even though staff spent one day less at work. Many employees said they felt less stressed and slept better, and the number of sick days fell noticeably. To achieve this, several firms had shortened meetings, reduced unnecessary emails and set aside quiet periods when nobody could be interrupted.\nThere are benefits for employers, too. Companies that offer a shorter week often find it easier to attract talented workers, particularly younger ones who value free time as much as money. Staff are also less likely to leave, which saves the company the high cost of recruiting and training replacements. Some supporters add that the wider community may gain as well, since people with an extra free day have more time to care for relatives or to volunteer, and fewer journeys to work could mean less traffic.\nNevertheless, critics point out that the model does not suit every type of business. A factory may be able to close for an extra day, but hospitals and many shops must remain open, which means that managers have to organise complicated timetables so that someone is always available. They may even need to hire more people, an expense that small organisations can hardly afford. In addition, some workers in the trials admitted that they felt under more pressure because they had to squeeze five days of tasks into four. For them, the extra day off was spent recovering rather than relaxing.\nAnother concern is that the results of the trials may be misleading. The companies that took part chose to do so, which suggests they were already enthusiastic about the idea and determined to make it succeed. Most were also fairly small and office-based. Whether the same results would be achieved in organisations that are forced to change is far less certain. Moreover, six months is a short time: the excitement of a new arrangement might gradually wear off.\nFor now, it seems unlikely that the four-day week will replace the traditional model everywhere. Yet the experiments have encouraged employers to question an old assumption: that the number of hours people spend at work is the best measure of what they achieve.",
     "questions": [
       {
         "id": "vstep-r2-01-1",
         "prompt": "Which of the following is the best title for the passage?",
         "options": [
-          "Rethinking the Working Week: Promise and Problems",
-          "Why Factories Prefer a Shorter Week",
-          "How to Find a Job with Better Pay",
-          "The History of the Five-Day Week"
+          "Proof That Working Less Means Producing More",
+          "A Shorter Week: Real Promise, Open Questions",
+          "Why the Four-Day Week Fails in Most Businesses",
+          "How to Cut Stress by Holding Shorter Meetings"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Nhà máy chỉ được nhắc một lần ở đoạn 4 làm ví dụ — quá hẹp.",
-          "3": "Tuần làm 5 ngày chỉ được nhắc ở câu đầu làm bối cảnh; bài không kể lịch sử."
+          "0": "Nói quá: thử nghiệm cho thấy khối lượng việc _stayed the same_, và đoạn 5 còn nghi ngờ kết quả.",
+          "2": "Đúng một nửa: bài nêu hạn chế nhưng không kết luận mô hình thất bại ở đa số doanh nghiệp.",
+          "3": "Rút ngắn họp chỉ là một biện pháp ở cuối đoạn 2."
         },
-        "explanation": "Bài trình bày mô hình tuần làm 4 ngày: lợi ích (đoạn 2–3: _Supporters ... argue_, _benefits for employers_), hạn chế (đoạn 4–5: _critics point out_, _Another concern_) và kết luận (đoạn 6). Tiêu đề **Promise and Problems** (hứa hẹn và vấn đề) bao trùm đúng cả hai mặt.",
-        "theoryTags": ["EN-SK-VSTEP-R2", "EN-SK-READ-MAIN-IDEA"]
+        "explanation": "Bài nêu lợi ích (đoạn 2–3), hạn chế và nghi ngờ (đoạn 4–5), rồi kết luận thận trọng (đoạn 6). Tiêu đề phải gồm cả triển vọng lẫn những câu hỏi còn bỏ ngỏ.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2",
+          "EN-SK-READ-MAIN-IDEA"
+        ]
       },
       {
         "id": "vstep-r2-01-2",
-        "prompt": "In the four-day week described in paragraph 1, employees",
+        "prompt": "According to paragraph 2, how did several firms manage to protect their level of output?",
         "options": [
-          "work longer hours on each of the four days",
-          "earn less money than before",
-          "work fewer hours without losing any pay",
-          "can choose which day they take off"
+          "By asking staff to work longer on each remaining day",
+          "By hiring extra employees to cover the missing day",
+          "By checking more often how tired their employees were",
+          "By cutting down on activities that wasted working time"
         ],
-        "answer": 2,
+        "answer": 3,
         "optionNotes": {
-          "0": "Bài nói khoảng 32 giờ/tuần, tức khoảng 8 giờ/ngày — không phải làm dài hơn mỗi ngày.",
-          "1": "Trái với _receive the same salary as before_."
+          "0": "Đoạn này không nhắc việc kéo dài giờ mỗi ngày.",
+          "1": "Việc tuyển thêm người thuộc đoạn 4, nói về bệnh viện và cửa hàng.",
+          "2": "Mệt mỏi được nhắc như lý do làm giảm năng suất, không phải thứ được các công ty theo dõi."
         },
-        "explanation": "Đoạn 1: _a four-day week in which employees work around 32 hours **but receive the same salary as before**_ → làm ít giờ hơn mà lương giữ nguyên.",
-        "theoryTags": ["EN-SK-VSTEP-R2", "EN-SK-READ-DETAIL"]
+        "explanation": "Cuối đoạn 2: _several firms had shortened meetings, reduced unnecessary emails and set aside quiet periods_ → cắt bớt những thứ làm lãng phí thời gian làm việc.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2",
+          "EN-SK-READ-DETAIL"
+        ]
       },
       {
         "id": "vstep-r2-01-3",
         "prompt": "The word “noticeably” in paragraph 2 is closest in meaning to",
         "options": [
-          "slightly",
           "clearly",
+          "slightly",
           "suddenly",
-          "secretly"
-        ],
-        "answer": 1,
-        "optionNotes": {
-          "0": "slightly = một chút — gần trái nghĩa; 'noticeably' là giảm đến mức nhìn thấy rõ.",
-          "2": "suddenly nói về tốc độ thay đổi, không phải mức độ."
-        },
-        "explanation": "_noticeably_ = một cách đáng chú ý, rõ rệt (có thể nhận thấy được). _the number of sick days fell noticeably_ = số ngày nghỉ ốm giảm **rõ rệt** → gần nghĩa nhất là **clearly**.",
-        "theoryTags": ["EN-SK-VSTEP-R2"]
-      },
-      {
-        "id": "vstep-r2-01-4",
-        "prompt": "Which of the following is NOT mentioned as a result of the six-month trial?",
-        "options": [
-          "The amount of work completed did not fall.",
-          "Employees felt less stressed.",
-          "Fewer sick days were taken.",
-          "Employees received extra bonuses."
-        ],
-        "answer": 3,
-        "explanation": "Đoạn 2 nêu: _the amount of work completed stayed the same_ (phương án 1), _felt less stressed_ (phương án 2), _the number of sick days fell_ (phương án 3). Tiền thưởng (**bonuses**) không được nhắc → đáp án. Lưu ý: bài chỉ nói lương giữ nguyên, không nói có thưởng thêm.",
-        "theoryTags": ["EN-SK-VSTEP-R2", "EN-SK-READ-DETAIL"]
-      },
-      {
-        "id": "vstep-r2-01-5",
-        "prompt": "According to paragraph 3, how can a shorter week save companies money?",
-        "options": [
-          "Companies can reduce workers' salaries.",
-          "Fewer employees leave, so less is spent on hiring and training new staff.",
-          "Offices use less electricity when they are closed.",
-          "Younger workers are willing to accept lower pay."
-        ],
-        "answer": 1,
-        "optionNotes": {
-          "2": "Nghe hợp lý ngoài đời nhưng bài KHÔNG nhắc tiền điện — không chọn kiến thức bên ngoài.",
-          "3": "Bài nói người trẻ coi trọng thời gian rảnh _as much as money_, không nói họ chấp nhận lương thấp."
-        },
-        "explanation": "Đoạn 3: _Staff are also less likely to leave, which **saves the company the high cost of recruiting and training replacements**._ → ít người nghỉ việc nên đỡ chi phí tuyển và đào tạo người thay thế.",
-        "theoryTags": ["EN-SK-VSTEP-R2", "EN-SK-READ-DETAIL"]
-      },
-      {
-        "id": "vstep-r2-01-6",
-        "prompt": "Why, according to paragraph 4, is the four-day week difficult for hospitals and shops?",
-        "options": [
-          "They must stay open, so staff timetables become complicated.",
-          "Their workers do not want an extra day off.",
-          "They cannot afford to pay the same salaries.",
-          "They have to close for an extra day each week."
+          "temporarily"
         ],
         "answer": 0,
         "optionNotes": {
-          "3": "Đây là điều nhà máy (factory) làm được; bệnh viện, cửa hàng thì ngược lại — _must remain open_."
+          "1": "_slightly_ là một chút, gần như trái nghĩa với mức giảm dễ thấy.",
+          "2": "_suddenly_ nói về tốc độ thay đổi, không phải mức độ.",
+          "3": "Bài không nói mức giảm chỉ là tạm thời."
         },
-        "explanation": "Đoạn 4: _hospitals, schools and shops **must remain open**, which means that managers have to organise **complicated timetables** so that someone is always available._",
-        "theoryTags": ["EN-SK-VSTEP-R2", "EN-SK-READ-DETAIL"]
+        "explanation": "_the number of sick days fell noticeably_ = giảm đến mức nhận thấy rõ, gần nghĩa với _clearly_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
       },
       {
-        "id": "vstep-r2-01-7",
-        "prompt": "The word “squeeze” in paragraph 4 is closest in meaning to",
+        "id": "vstep-r2-01-4",
+        "prompt": "Which of the following is NOT mentioned in paragraph 3 as a possible benefit of a shorter week?",
         "options": [
-          "remove completely",
-          "share equally",
-          "postpone",
-          "fit with difficulty"
+          "More success in attracting skilled applicants",
+          "More time for people to look after family members",
+          "A possible fall in the amount of road traffic",
+          "Lower spending on office rent and electricity"
         ],
         "answer": 3,
-        "explanation": "_squeeze five days of tasks into four_ = nhồi/ép khối lượng việc của 5 ngày **vào** 4 ngày → **fit with difficulty** (nhét vừa một cách khó khăn). Ngữ cảnh _felt under more pressure_ (thấy áp lực hơn) xác nhận nghĩa này. Việc không bị bỏ (remove), không được chia (share) hay hoãn (postpone).",
-        "theoryTags": ["EN-SK-VSTEP-R2"]
+        "optionNotes": {
+          "0": "Có nhắc: _find it easier to attract talented workers_.",
+          "1": "Có nhắc: _more time to care for relatives_.",
+          "2": "Có nhắc: _fewer journeys to work could mean less traffic_."
+        },
+        "explanation": "Đoạn 3 nêu thu hút nhân tài, giữ chân nhân viên, thời gian chăm sóc người thân hoặc làm tình nguyện và giảm giao thông. Tiền thuê văn phòng và tiền điện không được nhắc.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2",
+          "EN-SK-READ-DETAIL"
+        ]
       },
       {
-        "id": "vstep-r2-01-8",
-        "prompt": "The word “them” in paragraph 4 refers to",
+        "id": "vstep-r2-01-5",
+        "prompt": "The word “They” in the sentence “They may even need to hire more people” in paragraph 4 refers to",
         "options": [
+          "critics",
           "managers",
-          "hospitals, schools and shops",
-          "workers who felt under more pressure",
-          "five days of tasks"
-        ],
-        "answer": 2,
-        "explanation": "_some workers in the trials admitted that they felt under more pressure ... **For them**, the extra day off was spent recovering rather than relaxing._ → 'them' là những người lao động cảm thấy áp lực hơn; chỉ con người mới 'hồi sức' (recovering) trong ngày nghỉ.",
-        "theoryTags": ["EN-SK-VSTEP-R2"]
-      },
-      {
-        "id": "vstep-r2-01-9",
-        "prompt": "It can be inferred from paragraph 5 that the results of the trials",
-        "options": [
-          "were invented by the companies involved",
-          "might be better than what a typical company would achieve",
-          "prove that the model works in every organisation",
-          "were collected over too short a period"
+          "timetables",
+          "small organisations"
         ],
         "answer": 1,
         "optionNotes": {
-          "0": "'misleading' (dễ gây hiểu lầm) không có nghĩa là bịa đặt số liệu.",
-          "2": "Ngược với _far less certain_.",
-          "3": "Thời gian thử nghiệm (6 tháng) không bị phê phán ở đoạn 5."
+          "0": "_critics_ là người nêu ý kiến, không phải người tuyển dụng.",
+          "2": "Lịch làm việc không thể tuyển người.",
+          "3": "Cụm này xuất hiện phía sau, trong phần giải thích về chi phí; đại từ quy chiếu về danh từ đã nêu trước đó."
         },
-        "explanation": "Đoạn 5: các công ty tham gia _chose to do so_, tức là _already enthusiastic about the idea and willing to make it succeed_; còn ở tổ chức _forced to change_ thì kết quả _far less certain_. → Suy ra kết quả thử nghiệm có thể **tốt hơn** mức một công ty bình thường đạt được.",
-        "theoryTags": ["EN-SK-VSTEP-R2"]
+        "explanation": "_managers have to organise complicated timetables so that someone is always available. They may even need to hire more people_ → người phải xếp lịch và có thể phải tuyển thêm là các nhà quản lý.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
       },
       {
-        "id": "vstep-r2-01-10",
-        "prompt": "Which of the following best describes the writer's conclusion in the last paragraph?",
+        "id": "vstep-r2-01-6",
+        "prompt": "The phrase “squeeze five days of tasks into four” in paragraph 4 means that workers had to",
         "options": [
-          "The four-day week will soon replace the five-day week everywhere.",
-          "The trials were a waste of time and money.",
-          "The four-day week may not spread everywhere, but it has made employers rethink how work is measured.",
-          "Employers should measure workers' success by the hours they work."
+          "drop some tasks to finish earlier",
+          "spread their tasks over more days",
+          "fit the same load into less time",
+          "pass part of their work to others"
         ],
         "answer": 2,
         "optionNotes": {
-          "0": "Trái với _it seems unlikely that the four-day week will replace the traditional model everywhere_.",
-          "3": "Đây chính là _old assumption_ mà tác giả nói các thử nghiệm khiến người ta đặt câu hỏi."
+          "0": "Trái ý: công việc không được bỏ bớt, vẫn là khối lượng của năm ngày.",
+          "1": "Đảo ý: số ngày ít đi chứ không nhiều lên.",
+          "3": "Bài không nói đến việc chuyển việc cho người khác."
         },
-        "explanation": "Đoạn 6 có hai vế: _it seems unlikely that the four-day week will replace the traditional model everywhere_ + _Yet the experiments have encouraged employers to question an old assumption_ (rằng số giờ làm là thước đo tốt nhất). Phương án 3 diễn đạt đủ cả hai vế.",
-        "theoryTags": ["EN-SK-VSTEP-R2", "EN-SK-READ-MAIN-IDEA"]
+        "explanation": "_squeeze ... into_ = nhồi, ép vào. Ngữ cảnh _felt under more pressure_ cho thấy họ phải dồn khối lượng cũ vào thời gian ít hơn.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-01-7",
+        "prompt": "What can be inferred about the workers who “felt under more pressure”?",
+        "options": [
+          "Their extra free day did less for them than might be hoped.",
+          "They used their day off to do paid work for another company.",
+          "They were mostly employed by hospitals and large shops.",
+          "Their salaries had been reduced when their hours were cut."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài chỉ nói họ dùng ngày nghỉ để hồi sức.",
+          "2": "Ghép sai hai ý trong cùng đoạn: bài không nói những người này làm ở đâu.",
+          "3": "Trái đoạn 1: mô hình giữ nguyên lương."
+        },
+        "explanation": "_For them, the extra day off was spent recovering rather than relaxing._ → ngày nghỉ thêm chủ yếu để lấy lại sức, nên lợi ích với họ ít hơn mong đợi.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-01-8",
+        "prompt": "It can be inferred from paragraph 5 that a company which was forced to adopt a four-day week",
+        "options": [
+          "would certainly see its productivity fall sharply",
+          "would need over six months to become enthusiastic",
+          "might do less well than the firms in the trials did",
+          "would succeed if it was small and office-based"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Nói quá: bài chỉ nói kết quả _far less certain_, không khẳng định năng suất giảm mạnh.",
+          "1": "Bài không nói về thời gian để một công ty trở nên hào hứng.",
+          "3": "Đảo quan hệ: quy mô nhỏ, làm văn phòng là hạn chế của mẫu thử, không bảo đảm thành công."
+        },
+        "explanation": "Các công ty thử nghiệm tự nguyện tham gia, _enthusiastic about the idea and determined to make it succeed_, còn với tổ chức _forced to change_ thì kết quả _far less certain_ → có thể kém hơn.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-01-9",
+        "prompt": "Why does the writer mention that six months is a short time?",
+        "options": [
+          "To argue that managers ended the trials too soon",
+          "To explain why mainly small firms agreed to join",
+          "To show that the trials taught employers nothing",
+          "To suggest that the early gains may not last"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài không nói thử nghiệm bị dừng sớm hay do ai quyết định.",
+          "1": "Không có quan hệ nhân quả giữa thời gian thử nghiệm và quy mô công ty.",
+          "2": "Nói quá: tác giả chỉ thận trọng, không phủ nhận toàn bộ kết quả."
+        },
+        "explanation": "_six months is a short time: the excitement of a new arrangement might gradually wear off._ → lợi ích ban đầu có thể phai dần.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-01-10",
+        "prompt": "Which of the following best describes the writer’s attitude towards the four-day week?",
+        "options": [
+          "Strongly in favour of adopting it everywhere",
+          "Interested in it but cautious about its results",
+          "Firmly opposed to it because it adds pressure",
+          "Sure that it will change nothing of importance"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Trái với _it seems unlikely that the four-day week will replace the traditional model everywhere_.",
+          "2": "Đúng một nửa: áp lực chỉ xảy ra với _some workers_; tác giả vẫn ghi nhận giá trị của thử nghiệm.",
+          "3": "Trái với ý các thử nghiệm đã khiến giới chủ xem lại một giả định cũ."
+        },
+        "explanation": "Tác giả trình bày cả hai mặt, cho rằng mô hình khó thay thế ở mọi nơi, _Yet the experiments have encouraged employers to question an old assumption_ → quan tâm nhưng thận trọng.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-r2-02",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "vstep.reading.R2",
+    "title": "Green Prescriptions: Treatment Beyond the Pharmacy",
+    "passage": "When patients visit a doctor, they often expect to leave with a prescription for medicine. In a growing number of clinics, however, some are handed something rather different: a recommendation to join a walking group, help in a community vegetable garden or spend two hours a week in a local park. This approach, often called a green prescription, is based on the view that contact with nature and with other people can improve health in ways that tablets alone cannot.\nThe scheme is not simply a matter of a doctor telling someone to get some fresh air. In the better-organised programmes, the patient is referred to a link worker, who spends time finding out what the person enjoys, what worries them and how far they are able to travel. This first conversation may take an hour. The link worker then suggests a suitable activity and may even accompany a nervous newcomer to the first session. This personal support matters, because many of those referred are lonely or have low confidence and would be unlikely to attend by themselves.\nEarly results are encouraging. In one small project involving 120 adults with mild anxiety, most participants reported sleeping better and feeling calmer after twelve weeks of outdoor activity. Some also became more physically active without really intending to, since digging or walking did not feel like exercise to them. Family doctors have noticed that a few patients who used to book frequent appointments now come less often, which could ease the pressure on busy clinics.\nNevertheless, researchers urge caution. Many studies are small, last only a few months and have no comparison group, so it is difficult to know whether the improvement was caused by nature, by company, by regular routine or merely by the passing of time. People who agree to take part may also be more motivated than those who refuse. Furthermore, access is unequal. A patient who lives near a large park and has a flexible job will find it far easier to follow the advice than someone who works night shifts in a district with few trees.\nThere is also a danger that green prescriptions will be presented as a cheap substitute for other treatment. Most supporters reject this idea firmly. A person with severe depression may still need medication or professional therapy, and sending them to a gardening club instead could be harmful. The activities are meant to sit alongside medical care, not to replace it. Nor are they free: link workers must be paid, and the charities that run the groups often struggle to find stable funding.\nUsed sensibly, then, a green prescription is a promising tool rather than a miracle cure. Its value is likely to depend less on the doctor's signature than on whether there is something worthwhile, affordable and welcoming waiting at the other end.",
+    "questions": [
+      {
+        "id": "vstep-r2-02-1",
+        "prompt": "What is the passage mainly about?",
+        "options": [
+          "The reasons why parks are better for health than modern medicines",
+          "The daily work of link workers in clinics that have too many patients",
+          "The promise and limits of prescribing outdoor and social activities",
+          "The unequal access to green spaces in different districts of a city"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Nói quá: bài khẳng định các hoạt động đi kèm chứ không hơn hay thay thế thuốc.",
+          "1": "Link worker chỉ là một khâu được mô tả ở đoạn 2.",
+          "3": "Chênh lệch tiếp cận chỉ là một trong các lưu ý ở đoạn 4."
+        },
+        "explanation": "Đoạn 1–3 giới thiệu cách làm và kết quả khả quan, đoạn 4–5 nêu hạn chế, đoạn 6 kết luận _a promising tool rather than a miracle cure_. Ý chính là **triển vọng và giới hạn** của việc kê đơn hoạt động ngoài trời và giao lưu.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2",
+          "EN-SK-READ-MAIN-IDEA"
+        ]
+      },
+      {
+        "id": "vstep-r2-02-2",
+        "prompt": "According to paragraph 2, a link worker",
+        "options": [
+          "suggests an activity after learning about the patient",
+          "decides which medicines the patient should stop taking",
+          "attends every session with the patient for twelve weeks",
+          "refers the patient to a doctor who specialises in anxiety"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Link worker không quyết định về thuốc; bài không nhắc ngừng thuốc.",
+          "2": "Nói quá: chỉ _may even accompany a nervous newcomer to the first session_; mười hai tuần là thời gian của dự án ở đoạn 3.",
+          "3": "Đảo chiều: bệnh nhân được chuyển đến link worker, không phải link worker chuyển đến bác sĩ."
+        },
+        "explanation": "Đoạn 2: link worker _spends time finding out what the person enjoys, what worries them and how far they are able to travel_, rồi _then suggests a suitable activity_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r2-02-3",
+        "prompt": "The word “accompany” in paragraph 2 is closest in meaning to",
+        "options": [
+          "give directions to",
+          "check up on",
+          "sign up for",
+          "go along with"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Chỉ đường không phải nghĩa của _accompany_.",
+          "1": "Kiểm tra, giám sát không phải nghĩa của _accompany_.",
+          "2": "Đăng ký thay không phải nghĩa của từ này."
+        },
+        "explanation": "_accompany_ = đi cùng. Ngữ cảnh: _may even accompany a nervous newcomer to the first session_, một người mới còn ngại ngần nên cần có người **đi cùng** đến buổi đầu.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-02-4",
+        "prompt": "Which of the following is NOT mentioned in paragraph 3 as an early result?",
+        "options": [
+          "Improvements in the quality of sleep",
+          "Reductions in the amount of medicine taken",
+          "Increases in the level of physical activity",
+          "Fewer visits to the doctor by some patients"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Có nhắc: _reported sleeping better_.",
+          "2": "Có nhắc: _became more physically active without really intending to_.",
+          "3": "Có nhắc: _now come less often_."
+        },
+        "explanation": "Đoạn 3 nêu ngủ ngon hơn, bình tĩnh hơn, vận động nhiều hơn và một số người ít đặt lịch khám hơn. Việc **giảm lượng thuốc** không được nhắc đến.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r2-02-5",
+        "prompt": "The word “them” in paragraph 3 (“did not feel like exercise to them”) refers to",
+        "options": [
+          "the family doctors",
+          "digging and walking",
+          "some of the participants",
+          "the busy clinics"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bác sĩ gia đình chỉ xuất hiện ở câu sau, và không phải người đào đất hay đi bộ trong dự án.",
+          "1": "Đây là chủ ngữ của mệnh đề; hoạt động không thể tự cảm thấy về chính nó.",
+          "3": "Phòng khám được nhắc ở cuối đoạn, không liên quan đến cảm giác khi vận động."
+        },
+        "explanation": "Câu: _Some also became more physically active without really intending to, since digging or walking did not feel like exercise to them._ _them_ chỉ **một số người tham gia** (_Some_).",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-02-6",
+        "prompt": "Why does the writer mention people who work night shifts in paragraph 4?",
+        "options": [
+          "To suggest that working at night is the main cause of anxiety",
+          "To argue that only office workers should receive green prescriptions",
+          "To explain why many of the studies last only a few months",
+          "To show that not everyone can easily follow such advice"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài không nói ca đêm gây lo âu.",
+          "1": "Nói quá và sai: tác giả chỉ ra bất bình đẳng, không đề nghị giới hạn đối tượng.",
+          "2": "Thời gian nghiên cứu ngắn là ý khác trong cùng đoạn, không liên quan đến ca đêm."
+        },
+        "explanation": "Ví dụ này đứng sau _Furthermore, access is unequal_: người làm ca đêm ở khu ít cây xanh khó làm theo hơn. Mục đích là cho thấy **không phải ai cũng dễ thực hiện lời khuyên**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-02-7",
+        "prompt": "It can be inferred from paragraph 4 that a study with a comparison group would",
+        "options": [
+          "prove that nature is more important than company",
+          "help to show what actually caused any improvement",
+          "make the people taking part feel more motivated",
+          "give all patients equal access to large parks"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Nhóm đối chứng giúp xác định nguyên nhân, nhưng không bảo đảm trước kết quả là thiên nhiên quan trọng hơn.",
+          "2": "Động lực của người tham gia là vấn đề khác, không do nhóm đối chứng tạo ra.",
+          "3": "Thiết kế nghiên cứu không thay đổi điều kiện sống của bệnh nhân."
+        },
+        "explanation": "Đoạn 4: các nghiên cứu _have no comparison group, so it is difficult to know whether the improvement was caused by nature, by company, by regular routine or merely by the passing of time_. Vậy có nhóm đối chứng sẽ **giúp xác định cái gì thực sự tạo ra cải thiện**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-02-8",
+        "prompt": "The word “substitute” in paragraph 5 is closest in meaning to",
+        "options": [
+          "replacement",
+          "addition",
+          "reward",
+          "interruption"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Trái nghĩa: phần bổ sung chính là điều người ủng hộ mong muốn, còn ý bị bác bỏ là thay thế.",
+          "2": "Không có ý thưởng cho bệnh nhân.",
+          "3": "Bài không nói đến việc làm gián đoạn quá trình điều trị."
+        },
+        "explanation": "_substitute_ = thứ thay thế. Manh mối: _sending them to a gardening club instead could be harmful_ và _meant to sit alongside medical care, not to replace it_. Nghĩa là **replacement**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-02-9",
+        "prompt": "What is the writer's attitude towards green prescriptions?",
+        "options": [
+          "Strongly enthusiastic",
+          "Deeply doubtful",
+          "Hopeful but careful",
+          "Completely neutral"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Nói quá: tác giả khẳng định đây không phải thuốc tiên (_rather than a miracle cure_).",
+          "1": "Tác giả có nêu hạn chế nhưng vẫn gọi đây là công cụ đầy hứa hẹn.",
+          "3": "Tác giả có đưa ra đánh giá rõ ràng ở đoạn cuối."
+        },
+        "explanation": "Đoạn cuối: _Used sensibly, then, a green prescription is a promising tool rather than a miracle cure._ _promising_ thể hiện hy vọng, còn _Used sensibly_ và _rather than a miracle cure_ thể hiện sự thận trọng.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-02-10",
+        "prompt": "What does the writer suggest in the final sentence?",
+        "options": [
+          "Doctors should no longer have to sign green prescriptions.",
+          "Success depends largely on the quality of what is on offer.",
+          "Patients improve mainly because they trust their doctor's advice.",
+          "Activities will be welcoming only if patients pay to join them."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Hiểu sai: tác giả nói chữ ký ít quyết định hơn, không đề nghị bỏ chữ ký.",
+          "2": "Ngược ý: giá trị _depend less on the doctor's signature_.",
+          "3": "Câu cuối nói đến hoạt động có chi phí phải chăng (_affordable_), không phải bắt bệnh nhân trả tiền."
+        },
+        "explanation": "Câu cuối: giá trị phụ thuộc vào _whether there is something worthwhile, affordable and welcoming waiting at the other end_, tức là **chất lượng của những hoạt động sẵn có**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-r2-03",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "vstep.reading.R2",
+    "title": "Lost Without the Blue Dot",
+    "passage": "Not so long ago, finding an unfamiliar address required some preparation. Travellers studied a paper map, wrote down the names of streets and, when all else failed, stopped a stranger to ask for help. Today most of us simply type the destination into a phone and follow a small blue dot. Navigation apps are among the most successful pieces of everyday technology, and it is easy to see why. They save time, warn us about traffic jams and allow people to explore places they might otherwise have been too nervous to visit.\nYet some researchers have begun to ask what happens to our own sense of direction when a machine does the work. Finding a route without help is a demanding mental task. We have to notice landmarks, estimate distances and gradually build what psychologists call a “mental map”, a picture in the mind of how different places are connected. Turn-by-turn instructions remove most of this effort. The driver only needs to know what to do at the next corner, not where that corner is in relation to anything else.\nSeveral experiments point in the same direction. Typically, volunteers are asked to walk through an unfamiliar neighbourhood, some using a phone and others a paper map. The phone users usually have no trouble reaching their destination. When they are later asked to draw the route or to point back towards the starting place, however, they tend to perform worse. They have travelled through the area without really learning it.\nThis does not prove that navigation apps damage the brain. Most studies are small and last only a few hours or days, so they cannot show whether the effect builds up over many years. It is also possible that people who already have a poor sense of direction rely on their phones more heavily, rather than the other way round. Furthermore, humans have always handed certain tasks to tools. Few people regret that they no longer need to calculate large sums in their heads.\nThe more useful question may be when the skill matters. A delivery driver working to a tight schedule has good reason to follow the quickest suggested route. Someone who has just moved to a new town, by contrast, might benefit from switching the voice off now and then. Simple changes can help: looking at the whole route before setting out, keeping the map fixed with north at the top instead of letting it rotate, or trying to get home from memory.\nNone of this requires us to throw away our phones. Technology that tells us where to go is extremely valuable, especially in an emergency. But batteries run out and signals disappear, and there is a quiet satisfaction in knowing where you are because you have worked it out yourself. Like a language or a musical instrument, the ability to find our way is likely to stay strong only if we use it.",
+    "questions": [
+      {
+        "id": "vstep-r2-03-1",
+        "prompt": "Which of the following is the best title for the passage?",
+        "options": [
+          "How Navigation Apps Damage the Human Brain",
+          "Navigation Apps and Our Sense of Direction",
+          "The History of Maps from Paper to Phones",
+          "Why Drivers Should Stop Using Their Phones"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đoạn 4 nói rõ điều này chưa được chứng minh.",
+          "2": "Bản đồ giấy chỉ là phần mở đầu và dùng trong thí nghiệm, bài không kể lịch sử.",
+          "3": "Tác giả khẳng định không cần bỏ điện thoại."
+        },
+        "explanation": "Bài xoay quanh câu hỏi _what happens to our own sense of direction when a machine does the work_ và cách giữ khả năng đó.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2",
+          "EN-SK-READ-MAIN-IDEA"
+        ]
+      },
+      {
+        "id": "vstep-r2-03-2",
+        "prompt": "According to paragraph 1, one advantage of navigation apps is that they",
+        "options": [
+          "teach users the names of the streets in a new area",
+          "remove most traffic jams from busy city centres",
+          "encourage travellers to talk to the local residents",
+          "make people more willing to visit unfamiliar places"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Ghi tên đường là cách làm ngày trước, không phải lợi ích của ứng dụng.",
+          "1": "Ứng dụng chỉ cảnh báo kẹt xe, không làm hết kẹt xe.",
+          "2": "Hỏi người lạ là việc người ta từng làm khi chưa có ứng dụng."
+        },
+        "explanation": "_They save time, warn us about traffic jams and allow people to explore places they might otherwise have been too nervous to visit._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r2-03-3",
+        "prompt": "The word “demanding” in paragraph 2 is closest in meaning to",
+        "options": [
+          "requiring a lot of effort",
+          "asking for something firmly",
+          "taking very little time",
+          "causing great anxiety"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đây là nghĩa của động từ _demand_ (đòi hỏi ai điều gì), không hợp khi tả một nhiệm vụ.",
+          "2": "Bài không nói về thời gian; câu sau liệt kê nhiều thao tác trí óc.",
+          "3": "Việc khó không đồng nghĩa với gây lo âu."
+        },
+        "explanation": "_Finding a route without help is a demanding mental task_, sau đó liệt kê nhiều việc phải làm và đoạn nói tiếp _Turn-by-turn instructions remove most of this effort_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-03-4",
+        "prompt": "In the experiments described in paragraph 3, people using phones generally",
+        "options": [
+          "took longer to arrive than the people with paper maps",
+          "drew the route accurately but struggled to follow it",
+          "reached the destination but learned less about the area",
+          "got lost more often while walking to the destination"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn 3 nói người dùng điện thoại đến đích không gặp khó khăn, không hề nói họ mất nhiều thời gian hơn.",
+          "1": "Ngược lại: đi theo được nhưng vẽ lại kém hơn.",
+          "3": "Bài nói họ _usually have no trouble reaching their destination_."
+        },
+        "explanation": "_The phone users usually have no trouble reaching their destination_ nhưng khi vẽ lại đường hoặc chỉ hướng xuất phát thì _they tend to perform worse_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r2-03-5",
+        "prompt": "Which of the following is NOT given in paragraph 4 as a reason for caution about the research?",
+        "options": [
+          "Many of the studies are carried out on a fairly small scale.",
+          "The experiments cover only a very short period of time.",
+          "Weak navigators may simply choose to use phones more.",
+          "The volunteers were not used to handling smartphones."
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Có nêu: _Most studies are small_.",
+          "1": "Có nêu: _last only a few hours or days_.",
+          "2": "Có nêu: _people who already have a poor sense of direction rely on their phones more heavily_."
+        },
+        "explanation": "Đoạn 4 nêu nghiên cứu nhỏ, ngắn hạn và khả năng quan hệ nhân quả đảo ngược. Không có câu nào nói người tham gia không quen dùng điện thoại thông minh.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r2-03-6",
+        "prompt": "The phrase “the other way round” in paragraph 4 suggests that",
+        "options": [
+          "people may walk the same route in the opposite direction",
+          "weak navigation may cause phone use, not result from it",
+          "paper maps may be harder to use than maps on a phone",
+          "heavy phone users may later decide to give up their devices"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đây là hiểu theo nghĩa đen về đường đi; ở đây nói về chiều nhân quả.",
+          "2": "Câu này không so sánh độ khó của hai loại bản đồ.",
+          "3": "Bài không nói ai bỏ điện thoại."
+        },
+        "explanation": "_It is also possible that people who already have a poor sense of direction rely on their phones more heavily, rather than the other way round_ → có thể kém định hướng là nguyên nhân, không phải hậu quả của việc dùng điện thoại.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-03-7",
+        "prompt": "Why does the writer mention calculating large sums in paragraph 4?",
+        "options": [
+          "To show that relying on a tool is not necessarily a loss",
+          "To prove that phones have weakened our ability in mathematics",
+          "To suggest that reading a map is as difficult as doing sums",
+          "To argue that schools should spend more time on arithmetic"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Tác giả nói ít người tiếc nuối, không hề chứng minh năng lực toán giảm.",
+          "2": "Không có so sánh về độ khó.",
+          "3": "Bài không bàn về trường học."
+        },
+        "explanation": "_humans have always handed certain tasks to tools. Few people regret that they no longer need to calculate large sums in their heads._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-03-8",
+        "prompt": "In the phrase “only if we use it” in the last paragraph, “it” refers to",
+        "options": [
+          "a musical instrument",
+          "a foreign language",
+          "our ability to find our way",
+          "our navigation technology"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Nhạc cụ chỉ là hình ảnh so sánh đứng sau _Like_.",
+          "1": "Ngôn ngữ cũng chỉ là hình ảnh so sánh.",
+          "3": "Ý của câu trái lại: có tự định hướng thì khả năng mới bền."
+        },
+        "explanation": "_Like a language or a musical instrument, the ability to find our way is likely to stay strong only if we use it._ Đại từ _it_ thay cho chủ ngữ _the ability to find our way_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-03-9",
+        "prompt": "It can be inferred from paragraph 5 that a map which rotates as the user moves",
+        "options": [
+          "is the quickest choice for people who are new to a town",
+          "may make it harder to learn the layout of an area",
+          "uses more battery power than a map that stays fixed",
+          "cannot show the whole route before a journey begins"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bài khuyên người mới chuyển đến nên tự rèn luyện, không nói bản đồ xoay nhanh nhất.",
+          "2": "Bài không liên hệ bản đồ xoay với pin.",
+          "3": "Xem toàn tuyến trước khi đi là một mẹo riêng, không liên quan đến việc xoay."
+        },
+        "explanation": "_keeping the map fixed with north at the top instead of letting it rotate_ được nêu là cách giúp ích → để bản đồ xoay có thể cản trở việc ghi nhớ khu vực.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
+      },
+      {
+        "id": "vstep-r2-03-10",
+        "prompt": "What is the writer's attitude towards navigation apps?",
+        "options": [
+          "They are harmful and ought to be avoided whenever possible.",
+          "They have no real effect on how people learn about places.",
+          "They are worthwhile only for people whose job is driving.",
+          "They are useful but should not wholly replace our own skill."
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Tác giả viết _None of this requires us to throw away our phones_.",
+          "1": "Đoạn 3 nêu thí nghiệm cho thấy người dùng điện thoại nhớ khu vực kém hơn.",
+          "2": "Tài xế giao hàng chỉ là một ví dụ; tác giả còn nhấn mạnh giá trị khi khẩn cấp."
+        },
+        "explanation": "_Technology that tells us where to go is extremely valuable_, nhưng khả năng tìm đường _is likely to stay strong only if we use it_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R2"
+        ]
       }
     ]
   }

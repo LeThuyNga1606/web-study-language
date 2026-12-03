@@ -29,16 +29,16 @@
     "difficulty": 2,
     "prompt": "Scientists need strong ___ to show that their theory is correct.",
     "options": [
-      "evidence",
-      "evidences",
+      "evidenced",
       "an evidence",
-      "evidenced"
+      "evidences",
+      "evidence"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionNotes": {
-      "1": "_evidence_ là danh từ không đếm được, không có dạng số nhiều _evidences_.",
-      "2": "Không dùng mạo từ _an_ trước danh từ không đếm được.",
-      "3": "_evidenced_ là động từ quá khứ, không phải danh từ sau tính từ strong."
+      "0": "_evidenced_ là động từ quá khứ, không phải danh từ sau tính từ strong.",
+      "1": "Không dùng mạo từ _an_ trước danh từ không đếm được.",
+      "2": "_evidence_ là danh từ không đếm được, không có dạng số nhiều _evidences_."
     },
     "explanation": "**evidence** là danh từ không đếm được: _strong evidence_, _a piece of evidence_ (không phải _an evidence_).",
     "theoryTags": [
@@ -51,14 +51,14 @@
     "skill": "vocabulary",
     "difficulty": 2,
     "bank": [
-      "laboratory",
-      "vaccine",
+      "sample",
       "funding",
-      "hypothesis",
-      "sample"
+      "vaccine",
+      "laboratory",
+      "hypothesis"
     ],
     "prompt": "Many research projects stop because the teams cannot secure enough ___ to pay their scientists.",
-    "answer": 2,
+    "answer": 1,
     "explanation": "**secure funding** = có được nguồn kinh phí; chỉ _funding_ hợp nghĩa “đủ … để trả lương cho nhà khoa học”. _laboratory_ (phòng thí nghiệm), _vaccine_ (vaccine), _hypothesis_ (giả thuyết), _sample_ (mẫu vật) đều không dùng để trả lương.",
     "theoryTags": [
       "EN-VO-U11"
@@ -71,16 +71,16 @@
     "difficulty": 3,
     "prompt": "Which expressions are natural English? Choose ALL correct answers.",
     "options": [
-      "carry out research",
+      "make an experiment",
       "do a discovery",
       "conduct an experiment",
-      "put forward a theory",
-      "make an experiment"
+      "carry out research",
+      "put forward a theory"
     ],
     "answers": [
-      0,
       2,
-      3
+      3,
+      4
     ],
     "explanation": "Collocation đúng: **carry out research**, **conduct an experiment**, **put forward a theory**. _do a discovery_ sai (phải là _make a discovery_); _make an experiment_ sai (dùng _do/conduct/carry out an experiment_).",
     "theoryTags": [
@@ -106,16 +106,16 @@
     "difficulty": 1,
     "prompt": "The study shows ___ regular exercise improves memory.",
     "options": [
-      "that",
-      "what",
       "whether",
-      "which"
+      "which",
+      "that",
+      "what"
     ],
-    "answer": 0,
+    "answer": 2,
     "optionNotes": {
-      "1": "_what_ cần vai trò trong mệnh đề; _regular exercise improves memory_ đã đủ S + V + O.",
-      "2": "_whether_ = có… hay không, không hợp với _shows_ (nêu kết quả chắc chắn).",
-      "3": "_which_ không dùng làm từ nối ở đây."
+      "0": "_whether_ = có… hay không, không hợp với _shows_ (nêu kết quả chắc chắn).",
+      "1": "_which_ không dùng làm từ nối ở đây.",
+      "3": "_what_ cần vai trò trong mệnh đề; _regular exercise improves memory_ đã đủ S + V + O."
     },
     "explanation": "Mệnh đề sau _shows_ đã đủ chủ ngữ + động từ + tân ngữ và nêu một sự việc → dùng **that**.",
     "theoryTags": [
@@ -129,16 +129,16 @@
     "difficulty": 2,
     "prompt": "The committee is still discussing ___ it should fund the project.",
     "options": [
-      "that",
-      "whether",
       "what",
-      "which"
+      "which",
+      "that",
+      "whether"
     ],
-    "answer": 1,
+    "answer": 3,
     "optionNotes": {
-      "0": "_that_ không đi với _discuss_ nghĩa “bàn xem có nên…”; hơn nữa nghĩa cần là có/không.",
-      "2": "_what it should fund the project_ sai: _fund the project_ đã có tân ngữ nên không thể có _what_.",
-      "3": "_which_ không có danh từ đi kèm nên không hợp."
+      "0": "_what it should fund the project_ sai: _fund the project_ đã có tân ngữ nên không thể có _what_.",
+      "1": "_which_ không có danh từ đi kèm nên không hợp.",
+      "2": "_that_ không đi với _discuss_ nghĩa “bàn xem có nên…”; hơn nữa nghĩa cần là có/không."
     },
     "explanation": "Nghĩa “bàn xem có nên tài trợ hay không” → **whether** + S + V.",
     "theoryTags": [
@@ -166,13 +166,13 @@
     "skill": "grammar",
     "difficulty": 2,
     "tokens": [
-      "Nobody",
-      "knows",
       "what",
-      "the",
       "researchers",
-      "will",
+      "the",
       "discover",
+      "will",
+      "knows",
+      "Nobody",
       "next."
     ],
     "accepted": [
@@ -198,16 +198,16 @@
     "skill": "grammar",
     "difficulty": 3,
     "tokens": [
+      "costs?",
+      "equipment",
       "Could",
       "you",
-      "tell",
-      "me",
-      "how",
-      "much",
       "the",
+      "how",
+      "me",
       "new",
-      "equipment",
-      "costs?"
+      "much",
+      "tell"
     ],
     "accepted": [
       [
@@ -235,15 +235,15 @@
     "difficulty": 2,
     "prompt": "Which sentence is correct?",
     "options": [
+      "Do you know where does the laboratory is?",
       "Do you know where is the laboratory?",
       "Do you know where the laboratory is?",
-      "Do you know where does the laboratory is?",
       "Do you know where the laboratory does?"
     ],
-    "answer": 1,
+    "answer": 2,
     "optionNotes": {
-      "0": "Không đảo động từ _is_ lên trước chủ ngữ trong câu hỏi gián tiếp.",
-      "2": "Sai kép: dùng _does_ và động từ _is_ cùng lúc.",
+      "0": "Sai kép: dùng _does_ và động từ _is_ cùng lúc.",
+      "1": "Không đảo động từ _is_ lên trước chủ ngữ trong câu hỏi gián tiếp.",
       "3": "_does_ không thể thay cho _is_ (be)."
     },
     "explanation": "Câu hỏi gián tiếp dùng trật tự khẳng định: _where the laboratory is_.",
@@ -271,16 +271,16 @@
     "difficulty": 3,
     "prompt": "___ caused the dinosaurs to disappear is still debated by scientists.",
     "options": [
-      "What",
       "That",
+      "Which",
       "Whether",
-      "Which"
+      "What"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionNotes": {
-      "1": "_That_ chỉ là từ nối, cần có chủ ngữ riêng sau nó; _caused_ lại thiếu chủ ngữ.",
-      "2": "_Whether_ cũng cần chủ ngữ riêng và không hợp nghĩa.",
-      "3": "_Which_ không đứng một mình làm chủ ngữ ở đây."
+      "0": "_That_ chỉ là từ nối, cần có chủ ngữ riêng sau nó; _caused_ lại thiếu chủ ngữ.",
+      "1": "_Which_ không đứng một mình làm chủ ngữ ở đây.",
+      "2": "_Whether_ cũng cần chủ ngữ riêng và không hợp nghĩa."
     },
     "explanation": "**what** vừa nối vừa làm chủ ngữ của _caused_ (“điều đã gây ra…”); cả mệnh đề làm chủ ngữ của _is debated_.",
     "theoryTags": [
@@ -294,16 +294,16 @@
     "difficulty": 3,
     "prompt": "Researchers are worried about ___ the results can be trusted.",
     "options": [
-      "whether",
       "that",
+      "which",
       "what",
-      "which"
+      "whether"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionNotes": {
-      "1": "Không dùng _that_ ngay sau giới từ _about_.",
-      "2": "_what the results can be trusted_ thiếu nghĩa và sai cấu trúc.",
-      "3": "_which_ không hợp nghĩa."
+      "0": "Không dùng _that_ ngay sau giới từ _about_.",
+      "1": "_which_ không hợp nghĩa.",
+      "2": "_what the results can be trusted_ thiếu nghĩa và sai cấu trúc."
     },
     "explanation": "Sau giới từ, nghĩa “có… hay không” → **whether** (that không đứng sau giới từ).",
     "theoryTags": [
@@ -318,16 +318,16 @@
     "difficulty": 3,
     "prompt": "In which sentence is it NOT possible to leave out the word “that”?",
     "options": [
-      "Researchers found that the drug works.",
-      "That the drug works is surprising.",
       "We hope that the trial will succeed.",
-      "He told us that he was late."
+      "Researchers found that the drug works.",
+      "He told us that he was late.",
+      "That the drug works is surprising."
     ],
-    "answer": 1,
+    "answer": 3,
     "optionNotes": {
-      "0": "Sau động từ _found_ có thể bỏ that.",
-      "2": "Sau động từ _hope_ có thể bỏ that.",
-      "3": "Sau _told us_ có thể bỏ that."
+      "0": "Sau động từ _hope_ có thể bỏ that.",
+      "1": "Sau động từ _found_ có thể bỏ that.",
+      "2": "Sau _told us_ có thể bỏ that."
     },
     "explanation": "Khi mệnh đề that làm **chủ ngữ** ở đầu câu thì không được bỏ that; sau các động từ thông dụng (found, hope, told) thì được bỏ.",
     "theoryTags": [
@@ -340,14 +340,14 @@
     "skill": "grammar",
     "difficulty": 3,
     "bank": [
-      "that",
-      "whether",
       "what",
+      "because",
+      "that",
       "who",
-      "because"
+      "whether"
     ],
     "prompt": "The scientists could not agree on ___ the best method was.",
-    "answer": 2,
+    "answer": 0,
     "explanation": "Sau giới từ **on** cần whether/wh-; _the best method was_ thiếu bổ ngữ nên cần **what** làm bổ ngữ (“phương pháp tốt nhất là gì”). _that_ không đứng sau giới từ; _whether_ làm câu mất nghĩa; _who_ chỉ người; _because_ không phải từ nối danh ngữ.",
     "theoryTags": [
       "EN-GR-NOUN-CLAUSE-WH-U11",
@@ -360,14 +360,14 @@
     "skill": "grammar",
     "difficulty": 2,
     "bank": [
-      "that",
-      "whether",
+      "whom",
       "what",
-      "which",
-      "whom"
+      "whether",
+      "that",
+      "which"
     ],
     "prompt": "It is widely accepted ___ smoking causes cancer.",
-    "answer": 0,
+    "answer": 3,
     "explanation": "**It is + p.p. + that + S + V**; _smoking causes cancer_ đã đủ S + V + O nên dùng that. _what_ sẽ thiếu vai trò; _whether_ làm câu mất nghĩa “được chấp nhận”.",
     "theoryTags": [
       "EN-GR-NOUN-CLAUSE-THAT-U11"
@@ -380,18 +380,18 @@
     "difficulty": 3,
     "prompt": "Which sentences are grammatically correct? Choose ALL correct answers.",
     "options": [
-      "I wonder whether she will join the project.",
-      "Can you tell me what does this device do?",
-      "He asked me if I had finished the experiment.",
       "We don't know why did the signal stop.",
+      "I wonder whether she will join the project.",
+      "He asked me if I had finished the experiment.",
+      "Can you tell me what does this device do?",
       "It remains unclear how the virus spreads."
     ],
     "answers": [
-      0,
+      1,
       2,
       4
     ],
-    "explanation": "Đúng: câu 1 (whether + S + V), câu 3 (tường thuật câu hỏi Yes/No bằng if), câu 5 (how + S + V). Sai: câu 2 (_what does this device do_ → _what this device does_) và câu 4 (_why did the signal stop_ → _why the signal stopped_).",
+    "explanation": "Đúng: câu B (whether + S + V), câu C (tường thuật câu hỏi Yes/No bằng if), câu E (how + S + V). Sai: câu D (_what does this device do_ → _what this device does_) và câu A (_why did the signal stop_ → _why the signal stopped_).",
     "theoryTags": [
       "EN-GR-NOUN-CLAUSE-WH-U11"
     ]
@@ -418,15 +418,15 @@
     "difficulty": 3,
     "prompt": "“How is the machine powered?” → The visitor asked how ___.",
     "options": [
-      "the machine was powered",
       "was the machine powered",
       "does the machine powered",
+      "the machine was powered",
       "the machine did power"
     ],
-    "answer": 0,
+    "answer": 2,
     "optionNotes": {
-      "1": "Không đảo _was_ lên trước chủ ngữ trong câu tường thuật.",
-      "2": "Sai trật tự và sai dạng động từ.",
+      "0": "Không đảo _was_ lên trước chủ ngữ trong câu tường thuật.",
+      "1": "Sai trật tự và sai dạng động từ.",
       "3": "Không dùng did để lùi thì ở đây; _is powered_ phải lùi thành _was powered_."
     },
     "explanation": "Câu hỏi tường thuật: trật tự khẳng định + lùi thì (_is powered_ → _was powered_): _how the machine was powered_.",
@@ -441,18 +441,18 @@
     "difficulty": 3,
     "passage": "Dr Lan has studied sleep for ten years. She believes [1] sleep is essential for learning, but [2] happens in the brain at night is still a mystery. Her team asked 200 students [3] they had slept well the night before. Nobody can yet explain [4] many hours of sleep a teenager really needs.",
     "options": [
+      "who",
       "that",
       "what",
       "whether",
       "how",
-      "which",
-      "who"
+      "which"
     ],
     "answers": [
-      0,
       1,
       2,
-      3
+      3,
+      4
     ],
     "explanation": "[1] _believes **that** sleep is essential…_ — mệnh đề đủ S + V. [2] **What** happens… — what làm chủ ngữ của _happens_ và cả mệnh đề làm chủ ngữ của _is_. [3] _asked 200 students **whether** they had slept well_ — câu hỏi Yes/No gián tiếp. [4] _explain **how** many hours…_ — chỉ how đi với _many_.",
     "theoryTags": [
@@ -466,21 +466,21 @@
     "type": "passage_sentence_fill",
     "skill": "writing",
     "difficulty": 4,
-    "examPart": "vstep.writing.T2",
+    "examPart": "vstep.writing.W2",
     "passage": "The most serious problem [1] many students find science lessons boring. [2] schools can do is to organise more practical experiments. Experts believe [3] this would raise students' interest. [4] schools were given more funding, they could buy modern equipment.",
     "options": [
-      "is that",
-      "What",
       "that",
       "If",
+      "However,",
+      "is that",
       "Whether",
-      "However,"
+      "What"
     ],
     "answers": [
+      3,
+      5,
       0,
-      1,
-      2,
-      3
+      1
     ],
     "explanation": "[1] _The most serious problem **is that** …_ (bổ ngữ that). [2] **What** schools can do **is to** … (chủ ngữ là mệnh đề what). [3] _Experts believe **that** …_. [4] **If** schools were given… (điều kiện loại 2, vế sau _could buy_). _Whether_ và _However,_ không hợp ngữ pháp/logic.",
     "theoryTags": [
@@ -494,18 +494,18 @@
     "type": "single_choice",
     "skill": "writing",
     "difficulty": 3,
-    "examPart": "vstep.writing.T2",
+    "examPart": "vstep.writing.W2",
     "prompt": "Which sentence is the best conclusion for a problem – solution essay?",
     "options": [
-      "In conclusion, the decline of interest in science creates serious problems, but I am convinced that they can be reduced if schools and governments cooperate.",
-      "Another important solution is to build more laboratories in every town.",
       "That is all I want to say. Thank you for reading.",
+      "Another important solution is to build more laboratories in every town.",
+      "In conclusion, the decline of interest in science creates serious problems, but I am convinced that they can be reduced if schools and governments cooperate.",
       "In conclusion, science is good."
     ],
-    "answer": 0,
+    "answer": 2,
     "optionNotes": {
+      "0": "Văn phong không trang trọng, không tóm tắt vấn đề – giải pháp.",
       "1": "Thêm giải pháp mới ở kết bài là lỗi; kết bài chỉ tóm tắt.",
-      "2": "Văn phong không trang trọng, không tóm tắt vấn đề – giải pháp.",
       "3": "Quá chung chung, không tóm tắt vấn đề và giải pháp."
     },
     "explanation": "Kết bài tốt: có từ nối _In conclusion_, **tóm tắt cả vấn đề và giải pháp**, không thêm ý mới, dùng mệnh đề danh ngữ _I am convinced that…_",
@@ -526,16 +526,16 @@
         "id": "u11-q24-1",
         "prompt": "What is the main idea of the passage?",
         "options": [
-          "A project in which volunteers help collect useful data about bees has been successful, although it has some limits.",
+          "Farmers should replace scientists in studying wild bees.",
           "Bees are disappearing from city gardens all over the world.",
-          "Photographs are always better than the observations of experts.",
-          "Farmers should replace scientists in studying wild bees."
+          "A project in which volunteers help collect useful data about bees has been successful, although it has some limits.",
+          "Photographs are always better than the observations of experts."
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
+          "0": "Bài chỉ nói tổ chức mời nông dân tham gia, không bảo họ thay thế nhà khoa học.",
           "1": "Trái với bài: một số loài được cho là biến mất lại phổ biến trong vườn thành phố.",
-          "2": "Bài không so sánh ảnh với quan sát của chuyên gia; chuyên gia chỉ kiểm tra chất lượng.",
-          "3": "Bài chỉ nói tổ chức mời nông dân tham gia, không bảo họ thay thế nhà khoa học."
+          "3": "Bài không so sánh ảnh với quan sát của chuyên gia; chuyên gia chỉ kiểm tra chất lượng."
         },
         "explanation": "Bài kể về BeeWatch: ban đầu bị hoài nghi, sau đó tạo được lượng dữ liệu lớn và khá chính xác, nhưng vẫn có hạn chế. Đó là ý bao quát cả bài.",
         "theoryTags": [
@@ -546,16 +546,16 @@
         "id": "u11-q24-2",
         "prompt": "According to the passage, how accurate were the volunteers' identifications?",
         "options": [
-          "They were correct in nearly 90 per cent of cases.",
-          "They were correct in about 10 per cent of cases.",
           "They were always correct.",
-          "They were correct in about half of the cases."
+          "They were correct in about half of the cases.",
+          "They were correct in nearly 90 per cent of cases.",
+          "They were correct in about 10 per cent of cases."
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "“Nine cases out of ten” là 90%, không phải 10%.",
-          "2": "Bài nói _nearly_ nine out of ten, không phải luôn đúng.",
-          "3": "Bài nói gần 9/10, không phải một nửa."
+          "0": "Bài nói _nearly_ nine out of ten, không phải luôn đúng.",
+          "1": "Bài nói gần 9/10, không phải một nửa.",
+          "3": "“Nine cases out of ten” là 90%, không phải 10%."
         },
         "explanation": "Đoạn 2: _identified the bees correctly in nearly nine cases out of ten_ → gần 90%.",
         "theoryTags": [
@@ -566,16 +566,16 @@
         "id": "u11-q24-3",
         "prompt": "In paragraph 3, “This” in “This is why the organisers are now asking farmers…” refers to:",
         "options": [
-          "Little is known about bees in the countryside because few volunteers live there.",
           "Some bee species are common in city gardens.",
-          "Experts examined a random selection of pictures.",
-          "Volunteers identified most bees correctly."
+          "Volunteers identified most bees correctly.",
+          "Little is known about bees in the countryside because few volunteers live there.",
+          "Experts examined a random selection of pictures."
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "Đó là phát hiện trước đó, nhưng lý do mời nông dân là thiếu thông tin ở nông thôn.",
-          "2": "Đó là việc kiểm tra chất lượng ở đoạn 2, không phải lý do ngay phía trước.",
-          "3": "Đó là kết quả kiểm tra ở đoạn 2, không phải ý ngay trước _This_."
+          "0": "Đó là phát hiện trước đó, nhưng lý do mời nông dân là thiếu thông tin ở nông thôn.",
+          "1": "Đó là kết quả kiểm tra ở đoạn 2, không phải ý ngay trước _This_.",
+          "3": "Đó là việc kiểm tra chất lượng ở đoạn 2, không phải lý do ngay phía trước."
         },
         "explanation": "_This_ quay về ý ngay phía trước: chưa biết ở nông thôn có giống không vì ít tình nguyện viên sống ở đó → vì vậy cần nông dân tham gia.",
         "theoryTags": [
@@ -587,16 +587,16 @@
         "id": "u11-q24-4",
         "prompt": "What can be inferred about Dr Marsh from the last paragraph?",
         "options": [
-          "She thinks the project's weakness does not make it worthless.",
           "She plans to end the project soon.",
+          "She was surprised that nobody doubted her idea.",
           "She believes experts are not needed at all.",
-          "She was surprised that nobody doubted her idea."
+          "She thinks the project's weakness does not make it worthless."
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "Bài không đề cập kế hoạch dừng dự án; trái lại cô bảo vệ nó.",
-          "2": "Chuyên gia đã được dùng để kiểm tra ảnh; bài không nói họ không cần thiết.",
-          "3": "Đoạn 1 cho thấy nhiều đồng nghiệp hoài nghi."
+          "0": "Bài không đề cập kế hoạch dừng dự án; trái lại cô bảo vệ nó.",
+          "1": "Đoạn 1 cho thấy nhiều đồng nghiệp hoài nghi.",
+          "2": "Chuyên gia đã được dùng để kiểm tra ảnh; bài không nói họ không cần thiết."
         },
         "explanation": "Marsh thừa nhận điểm yếu nhưng vẫn nhấn mạnh không nhóm nhà khoa học nào tự thu thập được nhiều thông tin như vậy → cô thấy hạn chế không làm dự án vô giá trị.",
         "theoryTags": [
@@ -607,15 +607,15 @@
         "id": "u11-q24-5",
         "prompt": "The word “sceptical” in paragraph 1 is closest in meaning to:",
         "options": [
+          "angry",
           "doubtful",
           "enthusiastic",
-          "angry",
           "curious"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Họ phản đối bằng lý do về lỗi dữ liệu, không hào hứng.",
-          "2": "Bài không nói họ tức giận, chỉ lập luận phản đối.",
+          "0": "Bài không nói họ tức giận, chỉ lập luận phản đối.",
+          "2": "Họ phản đối bằng lý do về lỗi dữ liệu, không hào hứng.",
           "3": "_curious_ = tò mò; ở đây họ nghi ngờ tính đáng tin."
         },
         "explanation": "Họ lập luận rằng tình nguyện viên sẽ mắc nhiều lỗi → họ **nghi ngờ** (_doubtful_) ý tưởng.",

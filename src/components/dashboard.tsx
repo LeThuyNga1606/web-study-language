@@ -33,14 +33,14 @@ export function Dashboard({
   lessons,
   theory,
   planLessons,
-  mockId,
+  mockIds,
 }: {
   course: string;
   courseId: string;
   lessons: { id: string; title: string }[];
   theory: Record<string, TheoryIndexEntry>;
   planLessons: PlanLessonMeta[];
-  mockId?: string;
+  mockIds: string[];
 }) {
   const data = useCourseData(courseId);
   if (!data) return <div className="h-96 animate-pulse rounded-2xl bg-card" />;
@@ -52,7 +52,7 @@ export function Dashboard({
   const streak = streakDays(data, now);
   const days = settings.examDate ? daysUntil(settings.examDate, now) : null;
 
-  const planRes = planFromData(data, planLessons, mockId, now);
+  const planRes = planFromData(data, planLessons, mockIds, now);
   const planToday = planRes?.plan.days.find((d) => d.date === planRes.today);
 
   const cards = Object.values(data.cards);

@@ -142,6 +142,26 @@ export async function loadMockDefs(slug: CourseSlug): Promise<MockDef[]> {
 
 const SINGLE_PICK_TYPES = new Set(["letter", "essay", "short_writing", "open_speaking"]);
 
+/**
+ * Chia ngân hàng Nghe/Đọc của một phần thành các BỘ đủ `size` câu (câu con tính riêng), theo thứ tự trong file,
+ * rồi lấy bộ thứ `index` (vòng lại nếu vượt). Bộ cuối chưa đủ câu bị bỏ; nếu không đủ nổi 1 bộ thì dùng tất cả.
+ */
+export function pickSet<T extends object>(items: T[], size: number, index: number): T[] {
+  const sets: T[][] = [];
+  let current: T[] = [];
+  let n = 0;
+  for (const q of items) {
+    current.push(q);
+    n += "questions" in q ? (q.questions as unknown[]).length : 1;
+    if (n >= size) {
+      sets.push(current);
+      current = [];
+      n = 0;
+    }
+  }
+  return sets.length ? sets[index % sets.length] : items;
+}
+
 /** Ghép một đề thi thử từ ngân hàng câu theo cấu hình đề. Phần chưa có câu → bỏ khỏi đề. */
 export async function loadMock(slug: CourseSlug, mockId: string): Promise<MockBundle | null> {
   const def = (await loadMockDefs(slug)).find((m) => m.id === mockId);
@@ -155,6 +175,7 @@ export async function loadMock(slug: CourseSlug, mockId: string): Promise<MockBu
       let qs = await loadBank(slug, examPart);
       if (!qs.length) continue;
       if (SINGLE_PICK_TYPES.has(p.type)) qs = [qs[(def.pick[p.id] ?? 0) % qs.length]];
+      else qs = pickSet(qs, p.questions, def.pick[p.id] ?? 0);
       parts.push({ id: p.id, name: p.name, examPart, type: p.type, questions: qs });
     }
     if (parts.length)
@@ -163,10 +184,10 @@ export async function loadMock(slug: CourseSlug, mockId: string): Promise<MockBu
   return sections.length ? { def, exam, sections } : null;
 }
 
-/** Số câu ngữ pháp/từ vựng lấy từ mỗi bài trong bài kiểm tra đầu vào: ~30 câu tổng, 1–6 câu/bài. */
-export const placementPerLesson = (lessonCount: number) => Math.min(6, Math.max(1, Math.floor(30 / Math.max(1, lessonCount))));
+/** Số câu ngữ pháp/từ vựng mỗi bài trong kiểm tra đầu vào — báo cáo cần ≥3 câu mới kết luận "đã vững". */
+export const PLACEMENT_PER_LESSON = 3;
 
-/** Bài kiểm tra đầu vào (~20 phút): ngữ pháp & từ vựng từ các bài đã có + 1 bài đọc + vài đoạn nghe. */
+/** Bài kiểm tra đầu vào (~35 phút): ngữ pháp & từ vựng từ các bài đã có + 1 bài đọc + vài đoạn nghe. */
 export async function loadPlacement(slug: CourseSlug): Promise<MockBundle | null> {
   const course = await loadCourse(slug);
   const defs = await loadMockDefs(slug);
@@ -174,11 +195,11 @@ export async function loadPlacement(slug: CourseSlug): Promise<MockBundle | null
   const exam = await loadExam(slug, examId);
   const sections: MockSection[] = [];
 
-  // 1. Ngữ pháp & từ vựng: ~30 câu đơn dễ–vừa, chia đều cho các bài đã có (tối đa 6 câu/bài)
-  const perLesson = placementPerLesson((await loadAvailableLessons(slug)).length);
+  // 1. Ngữ pháp & từ vựng: 3 câu đơn dễ–vừa mỗi bài chính (không lấy bài chiến thuật / ôn tập)
   const gv: Question[] = [];
   const lessonOf: Record<string, string> = {};
   for (const l of course.lessons.toSorted((a, b) => a.order - b.order)) {
+    if (l.kind === "strategy" || l.id.endsWith("-review")) continue;
     const b = await loadLesson(slug, l.id);
     if (!b) continue;
     const picked = b.exercises
@@ -188,7 +209,7 @@ export async function loadPlacement(slug: CourseSlug): Promise<MockBundle | null
           q.difficulty <= 3 &&
           (q.skill === "grammar" || q.skill === "vocabulary"),
       )
-      .slice(0, perLesson);
+      .slice(0, PLACEMENT_PER_LESSON);
     for (const q of picked) lessonOf[q.id] = l.id;
     gv.push(...picked);
   }
@@ -197,7 +218,7 @@ export async function loadPlacement(slug: CourseSlug): Promise<MockBundle | null
       id: "grammar",
       name: "Grammar & Vocabulary",
       nameVi: "Ngữ pháp & từ vựng",
-      minutes: 10,
+      minutes: 25,
       lockOnFinish: false,
       allowBack: true,
       parts: [{ id: "GV", name: "Ngữ pháp & từ vựng", examPart: `${examId}.placement.GV`, type: "mixed", questions: gv }],

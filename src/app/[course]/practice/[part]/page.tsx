@@ -7,7 +7,8 @@ import { ChevronLeft } from "lucide-react";
 import { isCourseSlug } from "@/lib/courses";
 import { getBank, getPracticeParts } from "@/lib/content";
 import { CourseStudyProvider } from "@/components/course-study-provider";
-import { ExerciseRunner } from "@/components/questions/exercise-runner";
+import { PracticeSets } from "@/components/practice-sets";
+import { pickSet } from "@/lib/content/load";
 import { PartGuideView } from "@/components/part-guide";
 import { WritingPractice } from "@/components/writing-room";
 import { SpeakingPractice } from "@/components/speaking/speaking-session";
@@ -50,6 +51,13 @@ async function PracticePartPageContent({ params }: PageProps<"/[course]/practice
   const minutes = info.part.minutes ?? Math.max(3, Math.round((info.sectionMinutes * info.part.questions) / sectionQuestions));
   const writingTasks = bank.filter(isWriting);
   const speakingTasks = bank.filter(isSpeaking);
+  // Nghe/Đọc: chia ngân hàng thành các bộ đúng cỡ phần thi
+  const sets: Question[][] = [];
+  for (let i = 0; writingTasks.length === 0 && speakingTasks.length === 0 && bank.length > 0; i++) {
+    const set = pickSet(bank, info.part.questions, i);
+    if (i > 0 && set[0] === sets[0][0]) break; // đã vòng lại bộ đầu
+    sets.push(set);
+  }
 
   return (
     <CourseStudyProvider course={course}>
@@ -63,7 +71,7 @@ async function PracticePartPageContent({ params }: PageProps<"/[course]/practice
         <h1 className="text-2xl font-bold">{info.part.name}</h1>
         <p className="mt-1 text-white/90">
           {info.part.desc} ·{" "}
-          {writingTasks.length || speakingTasks.length ? `${writingTasks.length + speakingTasks.length} đề` : `${info.count} câu · chế độ Thi ${minutes} phút`}
+          {writingTasks.length || speakingTasks.length ? `${writingTasks.length + speakingTasks.length} đề` : `${info.count} câu${sets.length > 1 ? ` (${sets.length} bộ)` : ""} · chế độ Thi ${minutes} phút/bộ`}
         </p>
       </div>
       <div className="flex flex-col gap-6">
@@ -79,7 +87,7 @@ async function PracticePartPageContent({ params }: PageProps<"/[course]/practice
           ) : writingTasks.length ? (
             <WritingPractice tasks={writingTasks} guide={info.guide} examPart={examPart} />
           ) : (
-            <ExerciseRunner exercises={bank} practicePool={[]} context="practice" timeLimitMinutes={minutes} />
+            <PracticeSets sets={sets} minutes={minutes} />
           )}
         </section>
       </div>

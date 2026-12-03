@@ -5,26 +5,41 @@
     "skill": "vocabulary",
     "difficulty": 1,
     "prompt": "Thousands of ___ filled the stadium to watch the final.",
-    "options": ["referees", "spectators", "opponents", "sponsors"],
+    "options": [
+      "opponents",
+      "spectators",
+      "sponsors",
+      "referees"
+    ],
     "answer": 1,
     "optionNotes": {
-      "0": "_referees_ = trọng tài; chỉ có vài người trong mỗi trận, không phải “hàng nghìn”.",
-      "2": "_opponents_ = đối thủ thi đấu; họ không “lấp đầy sân vận động để xem”.",
-      "3": "_sponsors_ = nhà tài trợ, không phải người ngồi xem."
+      "0": "_opponents_ = đối thủ thi đấu; họ không “lấp đầy sân vận động để xem”.",
+      "2": "_sponsors_ = nhà tài trợ, không phải người ngồi xem.",
+      "3": "_referees_ = trọng tài; chỉ có vài người trong mỗi trận, không phải “hàng nghìn”."
     },
     "explanation": "Người ngồi xem trận đấu tại sân gọi là **spectators** (khán giả tại sân).",
-    "theoryTags": ["EN-VO-U13"]
+    "theoryTags": [
+      "EN-VO-U13"
+    ]
   },
   {
     "id": "u13-q02",
     "type": "word_bank_fill",
     "skill": "vocabulary",
     "difficulty": 2,
-    "bank": ["tournament", "referee", "stamina", "sponsor", "blockbuster"],
+    "bank": [
+      "sponsor",
+      "tournament",
+      "stamina",
+      "blockbuster",
+      "referee"
+    ],
     "prompt": "A marathon runner needs great ___ to keep going for several hours.",
     "answer": 2,
     "explanation": "Khả năng chạy/làm việc lâu không mệt = **stamina** (sức bền). _tournament_ = giải đấu, _referee_ = trọng tài, _sponsor_ = nhà tài trợ, _blockbuster_ = phim bom tấn — không từ nào hợp nghĩa “cần … để chạy nhiều giờ”.",
-    "theoryTags": ["EN-VO-U13"]
+    "theoryTags": [
+      "EN-VO-U13"
+    ]
   },
   {
     "id": "u13-q03",
@@ -32,10 +47,22 @@
     "skill": "vocabulary",
     "difficulty": 2,
     "prompt": "Which expressions are natural English? Choose ALL correct answers.",
-    "options": ["break a record", "do a record", "score a goal", "make a goal", "take part in a competition"],
-    "answers": [0, 2, 4],
+    "options": [
+      "make a goal",
+      "break a record",
+      "score a goal",
+      "take part in a competition",
+      "do a record"
+    ],
+    "answers": [
+      1,
+      2,
+      3
+    ],
     "explanation": "Collocation đúng: **break a record** (phá kỷ lục), **score a goal** (ghi bàn), **take part in a competition** (tham gia cuộc thi). _do a record_ và _make a goal_ là lỗi dịch từ “làm kỷ lục / làm bàn thắng”.",
-    "theoryTags": ["EN-VO-U13"]
+    "theoryTags": [
+      "EN-VO-U13"
+    ]
   },
   {
     "id": "u13-q04",
@@ -45,7 +72,9 @@
     "statement": "An “amateur” player is someone who earns a full salary from playing sport.",
     "answer": false,
     "explanation": "Sai: **amateur** = nghiệp dư, chơi vì yêu thích chứ không lấy đó làm nghề kiếm sống. Người chơi hưởng lương là **professional**.",
-    "theoryTags": ["EN-VO-U13"]
+    "theoryTags": [
+      "EN-VO-U13"
+    ]
   },
   {
     "id": "u13-q05",
@@ -53,15 +82,22 @@
     "skill": "vocabulary",
     "difficulty": 3,
     "prompt": "The final will be ___ live in more than one hundred countries.",
-    "options": ["broadcast", "competed", "sponsored", "refereed"],
-    "answer": 0,
+    "options": [
+      "competed",
+      "sponsored",
+      "broadcast",
+      "refereed"
+    ],
+    "answer": 2,
     "optionNotes": {
-      "1": "_compete_ là nội động từ (compete in/against), không dùng bị động như vậy với “the final”.",
-      "2": "_sponsored live_ không hợp nghĩa; tài trợ không có nghĩa “trực tiếp”.",
+      "0": "_compete_ là nội động từ (compete in/against), không dùng bị động như vậy với “the final”.",
+      "1": "_sponsored live_ không hợp nghĩa; tài trợ không có nghĩa “trực tiếp”.",
       "3": "_refereed_ = làm trọng tài, không nói tới việc phát sóng."
     },
     "explanation": "**broadcast live** = phát sóng trực tiếp; thể bị động _will be broadcast_ (broadcast có quá khứ phân từ là _broadcast_).",
-    "theoryTags": ["EN-VO-U13"]
+    "theoryTags": [
+      "EN-VO-U13"
+    ]
   },
   {
     "id": "u13-q06",
@@ -69,15 +105,23 @@
     "skill": "grammar",
     "difficulty": 1,
     "prompt": "She decided to ___ yoga last year, and now she practises every morning.",
-    "options": ["take in", "take off", "take up", "take over"],
-    "answer": 2,
+    "options": [
+      "take up",
+      "take over",
+      "take off",
+      "take in"
+    ],
+    "answer": 0,
     "optionNotes": {
-      "0": "_take in_ = hiểu, tiếp thu hoặc lừa ai đó, không dùng cho sở thích.",
-      "1": "_take off_ = cất cánh, cởi ra (quần áo), không hợp nghĩa.",
-      "3": "_take over_ = tiếp quản, giành quyền kiểm soát."
+      "1": "_take over_ = tiếp quản, giành quyền kiểm soát.",
+      "2": "_take off_ = cất cánh, cởi ra (quần áo), không hợp nghĩa.",
+      "3": "_take in_ = hiểu, tiếp thu hoặc lừa ai đó, không dùng cho sở thích."
     },
     "explanation": "**take up** + môn thể thao/sở thích = bắt đầu theo một hoạt động: _take up yoga_.",
-    "theoryTags": ["EN-GR-PHRASAL-U13", "EN-GR-PHRASAL-MEANING-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-U13",
+      "EN-GR-PHRASAL-MEANING-U13"
+    ]
   },
   {
     "id": "u13-q07",
@@ -85,15 +129,22 @@
     "skill": "grammar",
     "difficulty": 2,
     "prompt": "The match had to be ___ because of the heavy storm.",
-    "options": ["called up", "called off", "called on", "called out"],
+    "options": [
+      "called up",
+      "called off",
+      "called out",
+      "called on"
+    ],
     "answer": 1,
     "optionNotes": {
       "0": "_call up_ = gọi điện hoặc triệu tập (vào đội tuyển), không phải “hủy”.",
-      "2": "_call on_ = ghé thăm hoặc kêu gọi ai làm gì.",
-      "3": "_call out_ = la lên, gọi lớn tiếng hoặc chỉ trích công khai."
+      "2": "_call out_ = la lên, gọi lớn tiếng hoặc chỉ trích công khai.",
+      "3": "_call on_ = ghé thăm hoặc kêu gọi ai làm gì."
     },
     "explanation": "**call off** = hủy bỏ (sự kiện đã lên kế hoạch) → _The match had to be called off_.",
-    "theoryTags": ["EN-GR-PHRASAL-MEANING-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-MEANING-U13"
+    ]
   },
   {
     "id": "u13-q08",
@@ -101,15 +152,22 @@
     "skill": "grammar",
     "difficulty": 2,
     "prompt": "The coach offered me a place in the team, but I turned ___.",
-    "options": ["it down", "down it", "down to it", "it off"],
-    "answer": 0,
+    "options": [
+      "down to it",
+      "it off",
+      "down it",
+      "it down"
+    ],
+    "answer": 3,
     "optionNotes": {
-      "1": "Với cụm động từ **tách được**, đại từ tân ngữ không đứng sau tiểu từ: không viết _turned down it_.",
-      "2": "_turn down to it_ không tồn tại; _to_ thừa.",
-      "3": "_turn off_ = tắt (thiết bị) hoặc làm mất hứng, không phải “từ chối”."
+      "0": "_turn down to it_ không tồn tại; _to_ thừa.",
+      "1": "_turn off_ = tắt (thiết bị) hoặc làm mất hứng, không phải “từ chối”.",
+      "2": "Với cụm động từ **tách được**, đại từ tân ngữ không đứng sau tiểu từ: không viết _turned down it_."
     },
     "explanation": "**turn down** (từ chối) là cụm tách được; tân ngữ là đại từ _it_ bắt buộc đứng **giữa**: _turned it down_.",
-    "theoryTags": ["EN-GR-PHRASAL-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-U13"
+    ]
   },
   {
     "id": "u13-q09",
@@ -117,9 +175,13 @@
     "skill": "grammar",
     "difficulty": 2,
     "prompt": "We are looking forward ___ watching the final together on Sunday.",
-    "accepted": ["to"],
+    "accepted": [
+      "to"
+    ],
     "explanation": "Cụm **look forward to** có **to là giới từ**, nên sau đó dùng danh từ hoặc V-ing: _looking forward to watching_.",
-    "theoryTags": ["EN-GR-PHRASAL-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-U13"
+    ]
   },
   {
     "id": "u13-q10",
@@ -129,7 +191,9 @@
     "statement": "Câu sau đúng ngữ pháp: “She picked up it from the floor.”",
     "answer": false,
     "explanation": "Sai: _pick up_ là cụm tách được, tân ngữ là đại từ phải đứng giữa → _She picked it up from the floor._",
-    "theoryTags": ["EN-GR-PHRASAL-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-U13"
+    ]
   },
   {
     "id": "u13-q11",
@@ -138,19 +202,21 @@
     "difficulty": 3,
     "prompt": "Which sentence is grammatically correct?",
     "options": [
-      "They look the young players after carefully.",
-      "They look after the young players carefully.",
+      "They look the young players after them carefully.",
       "They look carefully after them the young players.",
-      "They look the young players after them carefully."
+      "They look after the young players carefully.",
+      "They look the young players after carefully."
     ],
-    "answer": 1,
+    "answer": 2,
     "optionNotes": {
-      "0": "_look after_ không tách được: tân ngữ phải đứng sau _after_.",
-      "2": "Câu thừa đại từ _them_ và sắp xếp từ sai.",
-      "3": "Thừa đại từ _them_, và _look after_ không tách được."
+      "0": "Thừa đại từ _them_, và _look after_ không tách được.",
+      "1": "Câu thừa đại từ _them_ và sắp xếp từ sai.",
+      "3": "_look after_ không tách được: tân ngữ phải đứng sau _after_."
     },
     "explanation": "**look after** (chăm sóc) là cụm **không tách**: _look after the young players_ (hoặc _look after them_). Trạng từ _carefully_ thường đứng cuối câu.",
-    "theoryTags": ["EN-GR-PHRASAL-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-U13"
+    ]
   },
   {
     "id": "u13-q12",
@@ -158,62 +224,155 @@
     "skill": "grammar",
     "difficulty": 3,
     "prompt": "We need to train much harder to ___ the leading teams in the league.",
-    "options": ["catch up with", "catch up", "catch with up", "catch up to with"],
-    "answer": 0,
+    "options": [
+      "catch up on",
+      "catch up to with",
+      "catch up with",
+      "catch with up"
+    ],
+    "answer": 2,
     "optionNotes": {
-      "1": "_catch up_ (không giới từ) là nội động từ, không có tân ngữ _the leading teams_ ngay sau.",
-      "2": "Thứ tự từ sai: tiểu từ _up_ phải đứng ngay sau động từ.",
-      "3": "_up to with_ thừa một giới từ."
+      "0": "_catch up on_ = làm bù, cập nhật điều đã lỡ (_catch up on work / sleep / the news_), không dùng với nghĩa đuổi kịp một đội.",
+      "1": "_up to with_ thừa một giới từ.",
+      "3": "Thứ tự từ sai: tiểu từ _up_ phải đứng ngay sau động từ."
     },
     "explanation": "**catch up with** + tân ngữ = bắt kịp, đạt ngang bằng ai: cụm ba thành phần, không tách.",
-    "theoryTags": ["EN-GR-PHRASAL-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-U13"
+    ]
   },
   {
     "id": "u13-q13",
     "type": "word_bank_fill",
     "skill": "grammar",
     "difficulty": 2,
-    "bank": ["take part in", "give up", "put off", "run out of", "break out"],
+    "bank": [
+      "put off",
+      "break out",
+      "run out of",
+      "take part in",
+      "give up"
+    ],
     "prompt": "Over two hundred runners will ___ the city marathon on Sunday.",
-    "answer": 0,
+    "answer": 3,
     "explanation": "**take part in** = tham gia. _give up_ (từ bỏ) và _put off_ (hoãn) làm câu vô lý; _run out of_ (cạn kiệt) và _break out_ (bùng phát) không hợp ngữ cảnh.",
-    "theoryTags": ["EN-GR-PHRASAL-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-U13"
+    ]
   },
   {
     "id": "u13-q14",
     "type": "word_bank_fill",
     "skill": "grammar",
     "difficulty": 3,
-    "bank": ["sold out", "turned down", "set up", "looked up"],
+    "bank": [
+      "sold out",
+      "set up",
+      "turned down",
+      "looked up"
+    ],
     "prompt": "The tickets for the final ___ within an hour, so many fans were disappointed.",
     "answer": 0,
     "explanation": "**sell out** (nội động từ) = bán hết; _The tickets sold out_. Các cụm còn lại đều cần tân ngữ hoặc không hợp nghĩa: _turn down_ (từ chối), _set up_ (thành lập), _look up_ (tra cứu).",
-    "theoryTags": ["EN-GR-PHRASAL-MEANING-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-MEANING-U13"
+    ]
   },
   {
     "id": "u13-q15",
     "type": "reorder",
     "skill": "grammar",
     "difficulty": 2,
-    "tokens": ["She", "took", "up", "tennis", "when", "she", "was", "ten."],
+    "tokens": [
+      "up",
+      "ten.",
+      "when",
+      "She",
+      "tennis",
+      "was",
+      "she",
+      "took"
+    ],
     "accepted": [
-      ["She", "took", "up", "tennis", "when", "she", "was", "ten."],
-      ["She", "took", "tennis", "up", "when", "she", "was", "ten."]
+      [
+        "She",
+        "took",
+        "up",
+        "tennis",
+        "when",
+        "she",
+        "was",
+        "ten."
+      ],
+      [
+        "She",
+        "took",
+        "tennis",
+        "up",
+        "when",
+        "she",
+        "was",
+        "ten."
+      ]
     ],
     "explanation": "_take up_ là cụm tách được; với tân ngữ danh từ ngắn (_tennis_), có thể đặt sau tiểu từ (cách phổ biến nhất) hoặc ở giữa.",
-    "theoryTags": ["EN-GR-PHRASAL-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-U13"
+    ]
   },
   {
     "id": "u13-q16",
     "type": "reorder",
     "skill": "grammar",
     "difficulty": 3,
-    "tokens": ["He", "finally", "got", "over", "his", "knee", "injury", "and", "returned", "to", "the", "team."],
+    "tokens": [
+      "team.",
+      "got",
+      "his",
+      "He",
+      "returned",
+      "finally",
+      "knee",
+      "and",
+      "over",
+      "injury",
+      "the",
+      "to"
+    ],
     "accepted": [
-      ["He", "finally", "got", "over", "his", "knee", "injury", "and", "returned", "to", "the", "team."]
+      [
+        "He",
+        "finally",
+        "got",
+        "over",
+        "his",
+        "knee",
+        "injury",
+        "and",
+        "returned",
+        "to",
+        "the",
+        "team."
+      ],
+      [
+        "He",
+        "got",
+        "over",
+        "his",
+        "knee",
+        "injury",
+        "and",
+        "finally",
+        "returned",
+        "to",
+        "the",
+        "team."
+      ]
     ],
     "explanation": "_get over_ (hồi phục sau, vượt qua) là cụm **không tách**: tân ngữ _his knee injury_ luôn đứng sau _over_.",
-    "theoryTags": ["EN-GR-PHRASAL-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-U13"
+    ]
   },
   {
     "id": "u13-q17",
@@ -222,14 +381,19 @@
     "difficulty": 3,
     "prompt": "Which sentences are correct? Choose ALL correct answers.",
     "options": [
-      "She turned the offer down.",
-      "She turned down the offer.",
       "She turned down it.",
-      "She turned the offer it down."
+      "She turned the offer down.",
+      "She turned the offer it down.",
+      "She turned down the offer."
     ],
-    "answers": [0, 1],
+    "answers": [
+      1,
+      3
+    ],
     "explanation": "_turn down_ tách được: tân ngữ **danh từ** (_the offer_) có thể đứng giữa hoặc sau tiểu từ. Nếu tân ngữ là **đại từ** thì phải là _turned it down_ — nên _turned down it_ sai; _turned the offer it down_ thừa tân ngữ.",
-    "theoryTags": ["EN-GR-PHRASAL-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-U13"
+    ]
   },
   {
     "id": "u13-q18",
@@ -237,10 +401,22 @@
     "skill": "grammar",
     "difficulty": 4,
     "prompt": "Which phrasal verbs are INSEPARABLE (the object cannot go between the verb and the particle)? Choose ALL correct answers.",
-    "options": ["look after", "put off", "come across", "take up", "run into"],
-    "answers": [0, 2, 4],
+    "options": [
+      "put off",
+      "run into",
+      "take up",
+      "look after",
+      "come across"
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
     "explanation": "**look after** (chăm sóc), **come across** (tình cờ gặp/thấy) và **run into** (tình cờ gặp) không tách: _look after them_, _come across it_, _run into him_. **put off** (hoãn) và **take up** (bắt đầu theo) tách được: _put it off_, _take it up_.",
-    "theoryTags": ["EN-GR-PHRASAL-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-U13"
+    ]
   },
   {
     "id": "u13-q19",
@@ -248,15 +424,22 @@
     "skill": "grammar",
     "difficulty": 3,
     "prompt": "His strict fitness routine really ___ — he won the national title this year.",
-    "options": ["paid back", "paid off", "paid up", "paid in"],
-    "answer": 1,
+    "options": [
+      "paid up",
+      "paid in",
+      "paid back",
+      "paid off"
+    ],
+    "answer": 3,
     "optionNotes": {
-      "0": "_pay back_ = trả lại tiền (cho ai).",
-      "2": "_pay up_ = trả đủ số tiền còn nợ.",
-      "3": "_pay in_ = gửi tiền vào tài khoản."
+      "0": "_pay up_ = trả đủ số tiền còn nợ.",
+      "1": "_pay in_ = gửi tiền vào tài khoản.",
+      "2": "_pay back_ = trả lại tiền (cho ai)."
     },
     "explanation": "**pay off** (nghĩa bóng) = mang lại kết quả tốt, nỗ lực được đền đáp.",
-    "theoryTags": ["EN-GR-PHRASAL-MEANING-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-MEANING-U13"
+    ]
   },
   {
     "id": "u13-q20",
@@ -264,15 +447,22 @@
     "skill": "grammar",
     "difficulty": 3,
     "prompt": "Two of our best players had to ___ of the tournament because of injuries.",
-    "options": ["drop in", "drop on", "drop out", "drop up"],
-    "answer": 2,
+    "options": [
+      "drop out",
+      "drop on",
+      "drop up",
+      "drop in"
+    ],
+    "answer": 0,
     "optionNotes": {
-      "0": "_drop in_ = ghé thăm bất chợt.",
       "1": "_drop on_ không phải cụm động từ phù hợp ở đây.",
-      "3": "_drop up_ không tồn tại."
+      "2": "_drop up_ không tồn tại.",
+      "3": "_drop in_ = ghé thăm bất chợt."
     },
     "explanation": "**drop out of** = rút lui, bỏ dở (giải đấu, khóa học): _drop out of the tournament_.",
-    "theoryTags": ["EN-GR-PHRASAL-MEANING-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-MEANING-U13"
+    ]
   },
   {
     "id": "u13-q21",
@@ -280,7 +470,12 @@
     "skill": "grammar",
     "difficulty": 4,
     "prompt": "In a formal essay, which verb is the best replacement for “put up with” in: “Residents are unwilling to put up with the noise from the stadium.”?",
-    "options": ["tolerate", "arrange", "postpone", "invent"],
+    "options": [
+      "tolerate",
+      "arrange",
+      "postpone",
+      "invent"
+    ],
     "answer": 0,
     "optionNotes": {
       "1": "_arrange_ = sắp xếp, tổ chức.",
@@ -288,7 +483,9 @@
       "3": "_invent_ = phát minh (tương đương _come up with_ một phần)."
     },
     "explanation": "**put up with** = chịu đựng, chấp nhận điều khó chịu → từ trang trọng tương đương là **tolerate**.",
-    "theoryTags": ["EN-GR-PHRASAL-MEANING-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-MEANING-U13"
+    ]
   },
   {
     "id": "u13-q22",
@@ -296,61 +493,77 @@
     "skill": "grammar",
     "difficulty": 3,
     "prompt": "My brother is very sporty, and I find it hard to keep up ___ him.",
-    "accepted": ["with"],
+    "accepted": [
+      "with"
+    ],
     "explanation": "**keep up with** + tân ngữ = theo kịp (tốc độ, trình độ): cụm ba thành phần, giới từ là _with_.",
-    "theoryTags": ["EN-GR-PHRASAL-U13"]
+    "theoryTags": [
+      "EN-GR-PHRASAL-U13"
+    ]
   },
   {
     "id": "u13-q23",
     "type": "passage_sentence_fill",
     "skill": "writing",
     "difficulty": 4,
-    "examPart": "vstep.writing.T2",
+    "examPart": "vstep.writing.W2",
     "passage": "Some people argue that professional footballers are paid far too much. [1] these players spend years in training and risk serious injuries that can end their careers early. [2] clubs earn enormous profits from tickets and television rights, so high salaries could be seen as a fair share. [3] many ordinary workers, such as nurses, save lives every day but earn much less. [4] I believe that salaries should be limited and the extra money invested in grassroots sport.",
     "options": [
       "On the one hand,",
+      "Otherwise,",
       "Moreover,",
-      "On the other hand,",
       "In conclusion,",
       "For example,",
-      "Therefore,"
+      "On the other hand,"
     ],
-    "answers": [0, 1, 2, 3],
-    "explanation": "[1] _On the one hand_ mở ra lập luận ủng hộ lương cao (mặt thứ nhất). [2] _Moreover_ bổ sung một lý do cùng chiều. [3] _On the other hand_ đưa ra mặt đối lập (nhân viên y tế lương thấp). [4] _In conclusion_ mở kết luận có ý kiến cá nhân. _For example_ sai vì câu [2] không phải ví dụ của câu [1]; _Therefore_ sai vì câu [4] không phải kết quả logic trực tiếp của câu [3] mà là phần kết luận toàn bài.",
-    "theoryTags": ["EN-WR-T2-OPINION-U13", "EN-WR-T2-GENERAL-U13"]
+    "answers": [
+      0,
+      2,
+      5,
+      3
+    ],
+    "explanation": "[1] _On the one hand_ mở ra lập luận ủng hộ lương cao (mặt thứ nhất). [2] _Moreover_ bổ sung một lý do cùng chiều. [3] _On the other hand_ đưa ra mặt đối lập (nhân viên y tế lương thấp). [4] _In conclusion_ mở kết luận có ý kiến cá nhân. _For example_ sai vì câu [2] không phải ví dụ của câu [1]; _Otherwise_ (nếu không thì) không nối được ý nào trong đoạn này.",
+    "theoryTags": [
+      "EN-WR-T2-OPINION-U13",
+      "EN-WR-T2-GENERAL-U13"
+    ]
   },
   {
     "id": "u13-q24",
     "type": "single_choice",
     "skill": "writing",
     "difficulty": 3,
-    "examPart": "vstep.writing.T2",
+    "examPart": "vstep.writing.W2",
     "prompt": "Essay question: “Some people think sport should be compulsory in all schools. To what extent do you agree or disagree?” Which sentence is the best thesis statement for the introduction?",
     "options": [
-      "I strongly believe that compulsory school sport brings more benefits than drawbacks, and this essay will explain why.",
-      "Sport is good. I like football and my school has a big pitch.",
       "Many students play sport at school in many countries around the world.",
-      "In conclusion, sport should be compulsory."
+      "In conclusion, sport should be compulsory.",
+      "Sport is good. I like football and my school has a big pitch.",
+      "I strongly believe that compulsory school sport brings more benefits than drawbacks, and this essay will explain why."
     ],
-    "answer": 0,
+    "answer": 3,
     "optionNotes": {
-      "1": "Câu chung chung, không nêu rõ lập trường với đề “to what extent” và dùng văn phong cá nhân.",
-      "2": "Chỉ nêu bối cảnh chung, không có quan điểm (không phải câu luận đề).",
-      "3": "Đây là câu của phần kết bài, không đặt ở mở bài."
+      "0": "Chỉ nêu bối cảnh chung, không có quan điểm (không phải câu luận đề).",
+      "1": "Đây là câu của phần kết bài, không đặt ở mở bài.",
+      "2": "Câu chung chung, không nêu rõ lập trường với đề “to what extent” và dùng văn phong cá nhân."
     },
     "explanation": "Luận đề tốt nêu **rõ lập trường** và **hé lộ cấu trúc bài**: _I strongly believe that… and this essay will explain why_. Với đề “to what extent”, bạn cần một quan điểm xuyên suốt.",
-    "theoryTags": ["EN-WR-T2-GENERAL-U13"]
+    "theoryTags": [
+      "EN-WR-T2-GENERAL-U13"
+    ]
   },
   {
     "id": "u13-q25",
     "type": "true_false",
     "skill": "writing",
     "difficulty": 3,
-    "examPart": "vstep.writing.T2",
+    "examPart": "vstep.writing.W2",
     "statement": "Với đề “Discuss both views and give your own opinion”, bài viết phải trình bày cả hai quan điểm và nêu ý kiến riêng; chỉ bảo vệ một phía mà bỏ qua phía còn lại sẽ làm mất điểm Hoàn thành nhiệm vụ.",
     "answer": true,
     "explanation": "Đúng: đề yêu cầu **ba việc** (quan điểm 1, quan điểm 2, ý kiến riêng). Thiếu một việc nghĩa là chưa trả lời đủ đề, ảnh hưởng điểm tiêu chí Hoàn thành nhiệm vụ.",
-    "theoryTags": ["EN-WR-T2-GENERAL-U13"]
+    "theoryTags": [
+      "EN-WR-T2-GENERAL-U13"
+    ]
   },
   {
     "id": "u13-q26",
@@ -365,91 +578,102 @@
         "id": "u13-q26-1",
         "prompt": "What is the main idea of the passage?",
         "options": [
-          "A small running club grew by being welcoming and managed to overcome a setback.",
           "Charity races are the best way to raise money for sports clubs.",
-          "Running is a better sport than any team game.",
-          "Local newspapers should write more about sports clubs."
+          "Local newspapers should write more about sports clubs.",
+          "A small running club grew by being welcoming and managed to overcome a setback.",
+          "Running is a better sport than any team game."
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "Bài chỉ kể một cuộc đua từ thiện của một câu lạc bộ, không so sánh với cách gây quỹ khác.",
-          "2": "Bài không so sánh chạy bộ với các môn đồng đội.",
-          "3": "Tờ báo chỉ được nhắc một lần như một yếu tố giúp câu lạc bộ tăng thành viên."
+          "0": "Bài chỉ kể một cuộc đua từ thiện của một câu lạc bộ, không so sánh với cách gây quỹ khác.",
+          "1": "Tờ báo chỉ được nhắc một lần như một yếu tố giúp câu lạc bộ tăng thành viên.",
+          "3": "Bài không so sánh chạy bộ với các môn đồng đội."
         },
-        "explanation": "Bài kể về sự lớn mạnh của câu lạc bộ nhờ tinh thần “không ai bị bỏ lại” và cách họ vượt qua việc hủy cuộc đua → phương án 0 bao quát cả bài.",
-        "theoryTags": ["EN-SK-READ-INFER-U13"]
+        "explanation": "Bài kể về sự lớn mạnh của câu lạc bộ nhờ tinh thần “không ai bị bỏ lại” và cách họ vượt qua việc hủy cuộc đua → chỉ câu nói về một câu lạc bộ nhỏ lớn mạnh và vượt qua khó khăn mới bao quát cả bài.",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U13"
+        ]
       },
       {
         "id": "u13-q26-2",
         "prompt": "The phrase “numbers took off” in paragraph 1 is closest in meaning to",
         "options": [
-          "the number of members rose quickly",
           "the members left the club",
           "the club ran out of money",
-          "the members began to run faster"
+          "the members began to run faster",
+          "the number of members rose quickly"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "Câu sau ghi “Today the club has over four hundred members”, vậy số thành viên tăng chứ không giảm.",
-          "2": "Không có thông tin về hết tiền ở đoạn này.",
-          "3": "_numbers_ ở đây là số lượng thành viên, không phải tốc độ chạy."
+          "0": "Câu sau ghi “Today the club has over four hundred members”, vậy số thành viên tăng chứ không giảm.",
+          "1": "Không có thông tin về hết tiền ở đoạn này.",
+          "2": "_numbers_ ở đây là số lượng thành viên, không phải tốc độ chạy."
         },
         "explanation": "**take off** (nghĩa bóng) = bất ngờ phát triển nhanh. Ngữ cảnh: từ 11 thành viên lên hơn 400 sau khi báo đăng bài.",
-        "theoryTags": ["EN-SK-READ-INFER-U13", "EN-GR-PHRASAL-MEANING-U13"]
+        "theoryTags": [
+          "EN-SK-READ-INFER-U13",
+          "EN-GR-PHRASAL-MEANING-U13"
+        ]
       },
       {
         "id": "u13-q26-3",
         "prompt": "According to Mai Tran, why do people often give up exercise?",
         "options": [
-          "They feel they cannot keep up with other people.",
-          "They are afraid of injuries.",
           "Exercise is too expensive.",
-          "They find training boring."
+          "They feel they cannot keep up with other people.",
+          "They find training boring.",
+          "They are afraid of injuries."
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Bài không nhắc tới nỗi sợ chấn thương.",
-          "2": "Bài không đề cập chi phí của việc tập luyện.",
-          "3": "Chị nói họ “dread” (sợ) việc tập, chứ không nói là chán."
+          "0": "Bài không đề cập chi phí của việc tập luyện.",
+          "2": "Chị nói họ “dread” (sợ) việc tập, chứ không nói là chán.",
+          "3": "Bài không nhắc tới nỗi sợ chấn thương."
         },
-        "explanation": "Chị Mai nói: _People often give up exercise because they feel they cannot keep up with others_ → phương án 0 (paraphrase gần như nguyên văn).",
-        "theoryTags": ["EN-SK-READ-INFER-U13"]
+        "explanation": "Chị Mai nói: _People often give up exercise because they feel they cannot keep up with others_ → họ cảm thấy không theo kịp người khác (paraphrase gần như nguyên văn).",
+        "theoryTags": [
+          "EN-SK-READ-INFER-U13"
+        ]
       },
       {
         "id": "u13-q26-4",
         "prompt": "What can be inferred about the new, smaller race?",
         "options": [
-          "It turned out to be a good decision by the committee.",
-          "Every member of the club wanted to end the event.",
           "The local shops paid for the whole race.",
-          "It was held in the same park as before."
+          "It was held in the same park as before.",
+          "Every member of the club wanted to end the event.",
+          "It turned out to be a good decision by the committee."
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "Bài chỉ nói “some members” (một số thành viên) muốn dừng hẳn sự kiện, không phải tất cả.",
-          "2": "Bài chỉ nói các cửa hàng là nhà tài trợ, không nói họ trả toàn bộ chi phí.",
-          "3": "Cuộc đua mới diễn ra trên các con phố yên tĩnh gần sông, vì công viên bị ngập."
+          "0": "Bài chỉ nói các cửa hàng là nhà tài trợ, không nói họ trả toàn bộ chi phí.",
+          "1": "Cuộc đua mới diễn ra trên các con phố yên tĩnh gần sông, vì công viên bị ngập.",
+          "2": "Bài chỉ nói “some members” (một số thành viên) muốn dừng hẳn sự kiện, không phải tất cả."
         },
         "explanation": "Cuộc đua nhỏ “raised more than expected” và Mai nói _our best year yet_ → quyết định của ủy ban hóa ra đúng đắn. Các phương án khác dùng từ tuyệt đối (_every member_) hoặc mâu thuẫn chi tiết trong bài.",
-        "theoryTags": ["EN-SK-READ-INFER-U13"]
+        "theoryTags": [
+          "EN-SK-READ-INFER-U13"
+        ]
       },
       {
         "id": "u13-q26-5",
         "prompt": "The writer's tone towards the club can best be described as",
         "options": [
-          "admiring",
           "critical",
-          "bored",
-          "puzzled"
+          "puzzled",
+          "admiring",
+          "bored"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "Tác giả không phê phán; các khó khăn được kể kèm cách giải quyết thành công.",
-          "2": "Giọng văn kể chuyện có chi tiết cụ thể, không thờ ơ.",
-          "3": "Tác giả không tỏ ra bối rối hay không hiểu; chỉ Mai tỏ ra ngạc nhiên về kết quả."
+          "0": "Tác giả không phê phán; các khó khăn được kể kèm cách giải quyết thành công.",
+          "1": "Tác giả không tỏ ra bối rối hay không hiểu; chỉ Mai tỏ ra ngạc nhiên về kết quả.",
+          "3": "Giọng văn kể chuyện có chi tiết cụ thể, không thờ ơ."
         },
         "explanation": "Từ ngữ kể về sự thành công (_ranging from teenagers to retired teachers_, _our best year yet_), không phê phán → giọng **admiring** (ngưỡng mộ, tích cực).",
-        "theoryTags": ["EN-SK-READ-INFER-U13"]
+        "theoryTags": [
+          "EN-SK-READ-INFER-U13"
+        ]
       }
     ]
   }

@@ -26,7 +26,9 @@ export function ExampleLine({ ex, lang }: { ex: Example; lang: Lang }) {
         </p>
         <SpeakButton text={ex.text} lang={lang} />
       </div>
-      <p className="mt-0.5 text-sm text-muted">{ex.translation}</p>
+      <p className="mt-0.5 text-sm text-muted">
+        <RichText text={ex.translation} />
+      </p>
       {ex.note && (
         <p className="mt-1 text-sm">
           <RichText text={ex.note} />

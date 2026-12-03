@@ -6,15 +6,15 @@
     "difficulty": 1,
     "prompt": "Many countries have introduced ___ on imported steel to protect their own producers.",
     "options": [
+      "refunds",
       "tariffs",
       "wages",
-      "refunds",
       "brands"
     ],
-    "answer": 0,
+    "answer": 1,
     "optionNotes": {
-      "1": "_wages_ = tiền lương, không đánh vào hàng nhập khẩu.",
-      "2": "_refunds_ = tiền hoàn lại.",
+      "0": "_refunds_ = tiền hoàn lại.",
+      "2": "_wages_ = tiền lương, không đánh vào hàng nhập khẩu.",
       "3": "_brands_ = thương hiệu; người ta không “introduce brands on imported steel”."
     },
     "explanation": "**tariffs on imports** = thuế quan đánh vào hàng nhập khẩu để bảo vệ nhà sản xuất trong nước.",
@@ -30,15 +30,15 @@
     "prompt": "Many European companies ___ customer service to call centres in Asia to save money.",
     "options": [
       "outsource",
-      "outlast",
       "outgrow",
-      "outnumber"
+      "outnumber",
+      "outlast"
     ],
     "answer": 0,
     "optionNotes": {
-      "1": "_outlast_ = tồn tại lâu hơn.",
-      "2": "_outgrow_ = lớn vượt (quần áo, thói quen).",
-      "3": "_outnumber_ = đông hơn về số lượng."
+      "1": "_outgrow_ = lớn vượt (quần áo, thói quen).",
+      "2": "_outnumber_ = đông hơn về số lượng.",
+      "3": "_outlast_ = tồn tại lâu hơn."
     },
     "explanation": "**outsource sth to …** = thuê ngoài (giao một phần công việc cho bên khác, thường ở nước ngoài).",
     "theoryTags": [
@@ -52,10 +52,10 @@
     "difficulty": 2,
     "bank": [
       "brain drain",
-      "workforce",
-      "tariff",
+      "cultural identity",
       "consumer",
-      "cultural identity"
+      "tariff",
+      "workforce"
     ],
     "prompt": "When many talented doctors and engineers leave their home country to work abroad, the country suffers from a ___.",
     "answer": 0,
@@ -71,16 +71,16 @@
     "difficulty": 2,
     "prompt": "Which expressions are natural English? Choose ALL correct answers.",
     "options": [
+      "do a profit",
+      "make business with foreign partners",
       "boost economic growth",
       "raise living standards",
-      "widen the gap between rich and poor",
-      "make business with foreign partners",
-      "do a profit"
+      "widen the gap between rich and poor"
     ],
     "answers": [
-      0,
-      1,
-      2
+      2,
+      3,
+      4
     ],
     "explanation": "Collocation đúng: **boost economic growth**, **raise living standards**, **widen the gap between … and …**. Sai: _make business with_ (phải là **do business with**) và _do a profit_ (phải là **make a profit**).",
     "theoryTags": [
@@ -108,14 +108,14 @@
     "prompt": "Globalisation has made it easier for small firms to take ___ of new overseas markets.",
     "options": [
       "advantage",
-      "benefit",
       "profit",
+      "benefit",
       "chance"
     ],
     "answer": 0,
     "optionNotes": {
-      "1": "_take benefit of_ không phải collocation (chỉ có _benefit from_).",
-      "2": "_take profit of_ không tồn tại.",
+      "1": "_take profit of_ không tồn tại.",
+      "2": "_take benefit of_ không phải collocation (chỉ có _benefit from_).",
       "3": "_take a chance_ là cụm khác (liều), không đi với “of”."
     },
     "explanation": "Cụm cố định: **take advantage of** = tận dụng.",
@@ -130,16 +130,16 @@
     "difficulty": 2,
     "prompt": "Social media has ___ a vital role in spreading ideas across borders.",
     "options": [
+      "put",
       "played",
-      "done",
       "made",
-      "got"
+      "done"
     ],
-    "answer": 0,
+    "answer": 1,
     "optionNotes": {
-      "1": "_do a role_ không phải collocation.",
+      "0": "_put a vital role_ không phải collocation.",
       "2": "_make a role_ không phải collocation.",
-      "3": "_got a vital role in spreading_ không tự nhiên và sai nghĩa ở đây."
+      "3": "_do a role_ không phải collocation."
     },
     "explanation": "Cụm cố định: **play a role in** + V-ing.",
     "theoryTags": [
@@ -176,16 +176,16 @@
     "difficulty": 2,
     "prompt": "There is ___ competition among mobile phone makers for customers in emerging markets.",
     "options": [
-      "fierce",
       "hard",
-      "rough",
-      "quick"
+      "fierce",
+      "quick",
+      "rough"
     ],
-    "answer": 0,
+    "answer": 1,
     "optionNotes": {
-      "1": "_hard competition_ không phải collocation tự nhiên.",
-      "2": "_rough competition_ không tự nhiên (rough dùng cho bề mặt, biển, cuộc sống…).",
-      "3": "_quick_ = nhanh, không đi với competition."
+      "0": "_hard competition_ không phải collocation tự nhiên.",
+      "2": "_quick_ = nhanh, không đi với competition.",
+      "3": "_rough competition_ không tự nhiên (rough dùng cho bề mặt, biển, cuộc sống…)."
     },
     "explanation": "Collocation chuẩn: **fierce competition** = cạnh tranh gay gắt.",
     "theoryTags": [
@@ -199,16 +199,16 @@
     "difficulty": 3,
     "prompt": "Rich countries often attract ___ skilled workers from developing nations.",
     "options": [
-      "highly",
       "heavily",
       "strongly",
-      "deeply"
+      "deeply",
+      "highly"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionNotes": {
-      "1": "_heavily skilled_ không phải collocation (heavily đi với _dependent, criticised, influenced_).",
-      "2": "_strongly skilled_ không tồn tại.",
-      "3": "_deeply skilled_ không tồn tại (deeply đi với _rooted, concerned, affected_)."
+      "0": "_heavily skilled_ không phải collocation (heavily đi với _dependent, criticised, influenced_).",
+      "1": "_strongly skilled_ không tồn tại.",
+      "2": "_deeply skilled_ không tồn tại (deeply đi với _rooted, concerned, affected_)."
     },
     "explanation": "Collocation chuẩn: **highly skilled** (có tay nghề cao).",
     "theoryTags": [
@@ -222,16 +222,16 @@
     "difficulty": 3,
     "prompt": "Traditional customs in rural areas are ___ rooted in local history.",
     "options": [
-      "deeply",
+      "widely",
       "highly",
-      "heavily",
-      "widely"
+      "deeply",
+      "heavily"
     ],
-    "answer": 0,
+    "answer": 2,
     "optionNotes": {
+      "0": "_widely rooted_ không phải collocation (_widely used / known_ thì đúng).",
       "1": "_highly rooted_ không tự nhiên (highly đi với _skilled, qualified, competitive_).",
-      "2": "_heavily rooted_ không phải collocation.",
-      "3": "_widely rooted_ không phải collocation (_widely used / known_ thì đúng)."
+      "3": "_heavily rooted_ không phải collocation."
     },
     "explanation": "Collocation chuẩn: **deeply rooted** = bắt rễ sâu.",
     "theoryTags": [
@@ -245,16 +245,16 @@
     "difficulty": 2,
     "prompt": "Rapid industrialisation has led ___ a sharp rise in carbon emissions.",
     "options": [
-      "to",
-      "in",
+      "with",
       "for",
-      "with"
+      "in",
+      "to"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionNotes": {
-      "1": "_lead in_ có nghĩa khác (dẫn đầu trong lĩnh vực nào).",
-      "2": "_lead for_ sai giới từ.",
-      "3": "_lead with_ không dùng với nghĩa “dẫn đến”."
+      "0": "_lead with_ không dùng với nghĩa “dẫn đến”.",
+      "1": "_lead for_ sai giới từ.",
+      "2": "_lead in_ có nghĩa khác (dẫn đầu trong lĩnh vực nào)."
     },
     "explanation": "**lead to** + danh từ = dẫn đến.",
     "theoryTags": [
@@ -268,16 +268,16 @@
     "difficulty": 3,
     "prompt": "Small farmers often find it hard to compete ___ large foreign producers.",
     "options": [
-      "with",
-      "for",
       "to",
-      "at"
+      "with",
+      "at",
+      "for"
     ],
-    "answer": 0,
+    "answer": 1,
     "optionNotes": {
-      "1": "_compete for_ + thứ đang tranh giành (compete for customers), không đứng trước đối thủ.",
-      "2": "_compete to_ + V (compete to win…).",
-      "3": "_compete at_ + nơi/mức độ."
+      "0": "_compete to_ + V (compete to win…).",
+      "2": "_compete at_ + nơi/mức độ.",
+      "3": "_compete for_ + thứ đang tranh giành (compete for customers), không đứng trước đối thủ."
     },
     "explanation": "**compete with sb** (cạnh tranh với ai); có thể thêm _for sth_.",
     "theoryTags": [
@@ -290,14 +290,14 @@
     "skill": "grammar",
     "difficulty": 2,
     "bank": [
-      "pay",
       "play",
+      "pay",
       "do",
-      "get",
-      "hold"
+      "hold",
+      "get"
     ],
     "prompt": "Companies must ___ attention to local tastes when they enter a new market.",
-    "answer": 0,
+    "answer": 1,
     "explanation": "Cụm cố định: **pay attention to** + danh từ. Các động từ còn lại không tạo được collocation tự nhiên với _attention to_ trong nghĩa này.",
     "theoryTags": [
       "EN-GR-COLLOCATIONS-U15"
@@ -309,14 +309,14 @@
     "skill": "grammar",
     "difficulty": 3,
     "bank": [
-      "meet",
-      "make",
-      "do",
       "take",
+      "meet",
+      "do",
+      "make",
       "pay"
     ],
     "prompt": "Factories in developing countries must ___ international safety standards if they want to export their goods.",
-    "answer": 0,
+    "answer": 1,
     "explanation": "Cụm cố định: **meet standards** = đạt tiêu chuẩn. _make / do / take / pay standards_ đều không phải collocation.",
     "theoryTags": [
       "EN-GR-COLLOCATIONS-U15"
@@ -356,15 +356,15 @@
     "skill": "grammar",
     "difficulty": 3,
     "tokens": [
-      "Globalisation",
       "has",
       "had",
-      "a",
-      "significant",
       "impact",
+      "a",
       "on",
-      "local",
-      "cultures."
+      "significant",
+      "Globalisation",
+      "cultures.",
+      "local"
     ],
     "accepted": [
       [
@@ -390,17 +390,17 @@
     "skill": "grammar",
     "difficulty": 3,
     "tokens": [
+      "in",
+      "play",
+      "new",
+      "jobs.",
+      "an",
       "Foreign",
+      "role",
+      "creating",
       "investment",
       "can",
-      "play",
-      "an",
-      "important",
-      "role",
-      "in",
-      "creating",
-      "new",
-      "jobs."
+      "important"
     ],
     "accepted": [
       [
@@ -430,11 +430,11 @@
     "difficulty": 4,
     "prompt": "Which sentences are correct? Choose ALL correct answers.",
     "options": [
+      "Many workers benefit from training programmes.",
+      "Increased trade has resulted to higher living standards.",
       "She is responsible for managing the overseas branch.",
       "They depend of imports for most of their food.",
-      "The government pays attention to the needs of small businesses.",
-      "Increased trade has resulted to higher living standards.",
-      "Many workers benefit from training programmes."
+      "The government pays attention to the needs of small businesses."
     ],
     "answers": [
       0,
@@ -476,21 +476,21 @@
     "type": "passage_sentence_fill",
     "skill": "writing",
     "difficulty": 4,
-    "examPart": "vstep.writing.T2",
+    "examPart": "vstep.writing.W2",
     "passage": "Globalisation has [1] a key role in changing the way people live. Cheap international travel has [2] it possible for families to live on different continents, and many young people have [3] advantage of study opportunities abroad. [4] some critics argue that local traditions are being weakened.",
     "options": [
-      "played",
       "made",
-      "taken",
       "done",
+      "taken",
       "However,",
+      "played",
       "Therefore,"
     ],
     "answers": [
+      4,
       0,
-      1,
       2,
-      4
+      3
     ],
     "explanation": "[1] **played a key role** (play a role in). [2] **made it possible** (make it possible for sb to do sth). [3] **have taken advantage of** (take advantage of). [4] **However,** nối ý đối lập (lợi ích >< phê phán). _Therefore_ sai logic; _done_ không tạo collocation với các chỗ trống.",
     "theoryTags": [
@@ -503,19 +503,19 @@
     "type": "single_choice",
     "skill": "writing",
     "difficulty": 3,
-    "examPart": "vstep.writing.T2",
-    "prompt": "Which is the best thesis statement for the essay: “Globalisation brings more benefits than drawbacks. Discuss both views and give your opinion.”?",
+    "examPart": "vstep.writing.W2",
+    "prompt": "Which is the best thesis statement for the essay: “Some people think globalisation brings more benefits than drawbacks; others disagree. Discuss both views and give your opinion.”?",
     "options": [
-      "While globalisation has some drawbacks, such as damage to local cultures, I believe its economic benefits outweigh them.",
       "This essay will discuss globalisation.",
-      "Globalisation is good.",
-      "In my opinion, I like globalisation because it is very nice."
+      "While globalisation has some drawbacks, such as damage to local cultures, I believe its economic benefits outweigh them.",
+      "In my opinion, I like globalisation because it is very nice.",
+      "Globalisation is good."
     ],
-    "answer": 0,
+    "answer": 1,
     "optionNotes": {
-      "1": "Quá chung chung, không nêu hai quan điểm và ý kiến riêng.",
-      "2": "Chỉ là một câu khẳng định, thiếu cấu trúc luận đề (không nêu mặt trái, không lập luận).",
-      "3": "Văn phong không học thuật, thiếu lý do cụ thể (“very nice”)."
+      "0": "Quá chung chung, không nêu hai quan điểm và ý kiến riêng.",
+      "2": "Văn phong không học thuật, thiếu lý do cụ thể (“very nice”).",
+      "3": "Chỉ là một câu khẳng định, thiếu cấu trúc luận đề (không nêu mặt trái, không lập luận)."
     },
     "explanation": "Luận đề tốt: nêu **cả hai phía** (drawbacks – benefits) và **ý kiến rõ ràng** (benefits outweigh them).",
     "theoryTags": [
@@ -527,18 +527,18 @@
     "type": "single_choice",
     "skill": "writing",
     "difficulty": 3,
-    "examPart": "vstep.writing.T2",
+    "examPart": "vstep.writing.W2",
     "prompt": "Choose the sentence with a correct collocation for a formal essay.",
     "options": [
       "Governments should take measures to protect local industries.",
-      "Governments should do measures to protect local industries.",
       "Governments should make measures to protect local industries.",
+      "Governments should do measures to protect local industries.",
       "Governments should have measures to protect local industries."
     ],
     "answer": 0,
     "optionNotes": {
-      "1": "_do measures_ không phải collocation.",
-      "2": "_make measures_ không phải collocation.",
+      "1": "_make measures_ không phải collocation.",
+      "2": "_do measures_ không phải collocation.",
       "3": "_have measures_ không tự nhiên trong nghĩa “thi hành biện pháp”."
     },
     "explanation": "Collocation chuẩn: **take measures / steps / action**.",
@@ -559,18 +559,18 @@
         "id": "u15-q26-1",
         "prompt": "What is the main idea of the passage?",
         "options": [
-          "A town hurt by global competition has partly recovered by selling to customers abroad.",
+          "Young people should never leave their home town.",
           "Cheap furniture is better than hand-made furniture.",
           "Globalisation always destroys small towns.",
-          "Young people should never leave their home town."
+          "A town hurt by global competition has partly recovered by selling to customers abroad."
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
+          "0": "Bài chỉ nêu tình trạng người trẻ rời đi như một khó khăn, không đưa ra lời khuyên tuyệt đối.",
           "1": "Bài không so sánh nhìn chung đồ gỗ rẻ với đồ thủ công; chỉ nói khách nước ngoài trả nhiều hơn cho sản phẩm có câu chuyện.",
-          "2": "_always_ quá tuyệt đối: bài cho thấy toàn cầu hóa cũng giúp thị trấn phục hồi.",
-          "3": "Bài chỉ nêu tình trạng người trẻ rời đi như một khó khăn, không đưa ra lời khuyên tuyệt đối."
+          "2": "_always_ quá tuyệt đối: bài cho thấy toàn cầu hóa cũng giúp thị trấn phục hồi."
         },
-        "explanation": "Bài kể: nhà máy đóng cửa do cạnh tranh quốc tế → hợp tác xã bán hàng thủ công ra nước ngoài giúp phục hồi → vẫn còn khó khăn (người trẻ rời đi). Phương án 0 bao quát cả bài.",
+        "explanation": "Bài kể: nhà máy đóng cửa do cạnh tranh quốc tế → hợp tác xã bán hàng thủ công ra nước ngoài giúp phục hồi → vẫn còn khó khăn (người trẻ rời đi). Chỉ câu nói về một thị trấn bị cạnh tranh quốc tế làm tổn hại rồi phục hồi một phần mới bao quát cả bài.",
         "theoryTags": [
           "EN-SK-READ-INFER-U15"
         ]
@@ -579,16 +579,16 @@
         "id": "u15-q26-2",
         "prompt": "According to the passage, why do customers abroad pay more for the cooperative's furniture?",
         "options": [
-          "They value hand-made products that have a story.",
           "The furniture is cheaper to ship abroad.",
-          "The cooperative sells mass-produced chairs.",
-          "The town is famous for its large factory."
+          "The town is famous for its large factory.",
+          "They value hand-made products that have a story.",
+          "The cooperative sells mass-produced chairs."
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "Bài không nói gì về chi phí vận chuyển.",
-          "2": "Hợp tác xã bán đồ **thủ công**, trái với hàng sản xuất hàng loạt.",
-          "3": "Nhà máy đã đóng cửa, và bài không nói nó nổi tiếng."
+          "0": "Bài không nói gì về chi phí vận chuyển.",
+          "1": "Nhà máy đã đóng cửa, và bài không nói nó nổi tiếng.",
+          "3": "Hợp tác xã bán đồ **thủ công**, trái với hàng sản xuất hàng loạt."
         },
         "explanation": "Bài viết: _customers abroad are prepared to pay more for products with a story_ → họ đánh giá cao sản phẩm thủ công có câu chuyện.",
         "theoryTags": [
@@ -599,16 +599,16 @@
         "id": "u15-q26-3",
         "prompt": "The phrase “set up” in paragraph 2 is closest in meaning to",
         "options": [
-          "established",
-          "repaired",
           "visited",
-          "sold"
+          "sold",
+          "repaired",
+          "established"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "_repaired_ = sửa chữa, không hợp với “a cooperative”.",
-          "2": "_visited_ = thăm, không hợp với ngữ cảnh.",
-          "3": "_sold_ = bán; hợp tác xã là thứ được lập ra, không phải bị bán."
+          "0": "_visited_ = thăm, không hợp với ngữ cảnh.",
+          "1": "_sold_ = bán; hợp tác xã là thứ được lập ra, không phải bị bán.",
+          "2": "_repaired_ = sửa chữa, không hợp với “a cooperative”."
         },
         "explanation": "Thay thử: _A group of former workers **established** a cooperative_ → nghĩa không đổi. **set up** = thành lập.",
         "theoryTags": [
@@ -620,14 +620,14 @@
         "prompt": "What is the mayor's attitude towards globalisation?",
         "options": [
           "Realistic: it cannot be controlled, so people should prepare to benefit from it.",
-          "Hostile: it should be stopped immediately.",
           "Indifferent: she does not care about it.",
+          "Hostile: it should be stopped immediately.",
           "Enthusiastic: it will solve all of the town's problems."
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "Bà thị trưởng không đòi chặn toàn cầu hóa; bà nói thị trấn không thể kiểm soát xu hướng.",
-          "2": "Bà nói rõ phải chuẩn bị cho người dân, nên không thờ ơ.",
+          "1": "Bà nói rõ phải chuẩn bị cho người dân, nên không thờ ơ.",
+          "2": "Bà thị trưởng không đòi chặn toàn cầu hóa; bà nói thị trấn không thể kiểm soát xu hướng.",
           "3": "Bà không cho rằng toàn cầu hóa giải quyết mọi vấn đề; bài còn nêu thiếu nhà thiết kế mới."
         },
         "explanation": "Bà nói: _the town cannot control global trends_ và _prepare people to take advantage of them_ → thái độ thực tế, tìm cách tận dụng.",

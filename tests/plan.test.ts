@@ -85,3 +85,11 @@ describe("buildPlan()", () => {
     expect(past.message).toContain("đã qua");
   });
 });
+
+describe("đề thi thử luân phiên", () => {
+  it("các lần thi thử dùng lần lượt mọi đề", () => {
+    const p = buildPlan({ ...base, mockIds: ["mock-01", "mock-02", "mock-03"], lessons: lessons(2) });
+    const hrefs = p.days.flatMap((d) => d.tasks).filter((t) => t.kind === "mock").map((t) => t.href);
+    expect(hrefs.slice(0, 4)).toEqual(["mock/mock-01", "mock/mock-02", "mock/mock-03", "mock/mock-01"]);
+  });
+});

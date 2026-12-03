@@ -12,7 +12,12 @@
       {
         "id": "vstep-l1-01-1",
         "prompt": "Which platform will the train to Brighton leave from?",
-        "options": ["Platform 4", "Platform 9", "Platform 15", "Platform 10"],
+        "options": [
+          "Platform 4",
+          "Platform 9",
+          "Platform 15",
+          "Platform 10"
+        ],
         "answer": 1,
         "explanation": "Thông báo nói rõ: “The ten forty-five service, which was **due to** depart from platform four, **will now leave from platform nine**.” Cấu trúc _was due to … will now …_ báo hiệu thông tin cũ bị thay bằng thông tin mới — đáp án là thông tin mới: sân ga 9. Sân ga 4 là kế hoạch cũ (đang đóng cửa sửa chữa); 15 là số phút tàu bị trễ; 10 lấy từ giờ tàu chạy _ten forty-five_.",
         "optionNotes": {
@@ -20,7 +25,9 @@
           "2": "_fifteen_ là số phút tàu chạy muộn (_about fifteen minutes late_), không phải số sân ga.",
           "3": "_ten_ nằm trong giờ tàu chạy _ten forty-five_ (10:45) — bẫy con số nghe thấy nhưng sai chức năng."
         },
-        "theoryTags": ["EN-SK-VSTEP-L1"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
       }
     ]
   },
@@ -50,7 +57,9 @@
           "2": "Bác sĩ Patel chỉ bị ốm (_is unwell_), không hề nói đã nghỉ việc.",
           "3": "_before five o'clock_ là hạn để **gọi điện lại** (_call us back_), không phải đến phòng khám."
         },
-        "theoryTags": ["EN-SK-VSTEP-L1"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
       }
     ]
   },
@@ -80,7 +89,9 @@
           "2": "_twenty-four hours_ là thời gian **đặt trước**, không phải thời hạn trả máy (được dùng tối đa 4 tiếng).",
           "3": "Máy _must not be taken out of the building_ — không được mang ra khỏi thư viện."
         },
-        "theoryTags": ["EN-SK-VSTEP-L1"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
       }
     ]
   },
@@ -110,7 +121,9 @@
           "2": "Quán cà phê chỉ là nơi nghỉ giữa giờ, không có quy định cấm chụp.",
           "3": "Bài không nhắc tầng một; phòng bị cấm nằm ở **tầng hai** (_second floor_)."
         },
-        "theoryTags": ["EN-SK-VSTEP-L1"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
       }
     ]
   },
@@ -140,7 +153,9 @@
           "2": "Xe buýt tuyến 12 chỉ được thông báo là chạy bình thường — người nói không khuyên tài xế bỏ xe đi buýt.",
           "3": "Lời khuyên là **tránh hẳn** Riverside Road (_avoid_), không phải đi vào đó."
         },
-        "theoryTags": ["EN-SK-VSTEP-L1"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
       }
     ]
   },
@@ -170,7 +185,9 @@
           "2": "Buổi diễn tập là **ngày mai** (_tomorrow_), và giờ 10 đã bị đính chính.",
           "3": "_last week_ nói về email cũ; buổi diễn tập diễn ra ngày mai."
         },
-        "theoryTags": ["EN-SK-VSTEP-L1"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
       }
     ]
   },
@@ -200,7 +217,9 @@
           "2": "Hồ bơi **đóng cửa cả ngày** thứ Bảy vì có giải thi đấu.",
           "3": "Phòng gym vẫn mở thứ Bảy, nhưng đây không phải giải pháp được đưa ra cho người không học được thứ Tư."
         },
-        "theoryTags": ["EN-SK-VSTEP-L1"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
       }
     ]
   },
@@ -230,7 +249,521 @@
           "1": "Thứ Ba là ngày thu **rác thường** — bài không bảo bỏ chai vào đó.",
           "3": "Điểm thu chai nằm **bên ngoài** siêu thị; không nói phải trả lại cho cửa hàng đã mua."
         },
-        "theoryTags": ["EN-SK-VSTEP-L1"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-09",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-09.mp3",
+    "plays": 1,
+    "transcript": "W: Good afternoon, shoppers, and thank you for visiting Parkside Supermarket.\nW: We'd like to let you know that, because of a problem with our heating system, the store will be closing at six o'clock this evening instead of the usual nine.\nW: The bakery counter will stop serving even earlier, at half past five.\nW: Our car park will stay open until seven, so there's no need to hurry away.\nW: We expect to open at the normal time tomorrow morning.",
+    "questions": [
+      {
+        "id": "vstep-l1-09-1",
+        "prompt": "What time will the supermarket close this evening?",
+        "options": [
+          "At half past five",
+          "At seven o'clock",
+          "At six o'clock",
+          "At nine o'clock"
+        ],
+        "answer": 2,
+        "explanation": "Thông báo nói: “the store will be closing **at six o'clock this evening instead of the usual nine**.” Cụm _instead of_ cho biết 9 giờ là giờ thường lệ, còn hôm nay đóng cửa lúc 6 giờ.",
+        "optionNotes": {
+          "0": "Đây là giờ **quầy bánh** ngừng phục vụ, không phải giờ cả siêu thị đóng cửa.",
+          "1": "Bảy giờ là giờ **bãi đỗ xe** còn mở đến (_Our car park will stay open until seven_).",
+          "3": "Chín giờ là giờ đóng cửa **thường lệ**, hôm nay không áp dụng (_instead of the usual nine_)."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-10",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-10.mp3",
+    "plays": 1,
+    "transcript": "M: Hi, Mrs Carter, it's Rob from Hillview Garage. I've had a look at your car.\nM: The good news is that the brakes are fine, so you don't need new ones.\nM: The strange noise was actually coming from a loose part under the engine, which we've already fixed.\nM: However, I noticed that one of your front tyres is badly worn.\nM: I'd like your permission before we replace it, so could you ring me back this afternoon? The car will be ready to collect tomorrow.",
+    "questions": [
+      {
+        "id": "vstep-l1-10-1",
+        "prompt": "Why does the man want Mrs Carter to call him back?",
+        "options": [
+          "To agree to the replacement of a tyre",
+          "To approve the fitting of new brakes",
+          "To allow him to repair a noisy engine part",
+          "To arrange a time to collect her car today"
+        ],
+        "answer": 0,
+        "explanation": "Người gọi phát hiện một lốp trước bị mòn nặng và nói: “**I'd like your permission before we replace it, so could you ring me back** this afternoon?” _permission_ = sự đồng ý → gọi lại để cho phép thay lốp.",
+        "optionNotes": {
+          "1": "Phanh vẫn tốt, không cần thay (_the brakes are fine, so you don't need new ones_).",
+          "2": "Bộ phận gây tiếng ồn **đã được sửa xong** (_which we've already fixed_), không cần xin phép nữa.",
+          "3": "Xe **ngày mai** mới sẵn sàng để lấy, và đây không phải lý do anh đề nghị gọi lại."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-11",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-11.mp3",
+    "plays": 1,
+    "transcript": "N: Welcome to Northgate Sports Hall. Before you use the climbing wall for the first time, please listen carefully.\nN: All new climbers must complete a short safety course, even if you've climbed at other centres before.\nN: You can borrow helmets and ropes from the desk free of charge.\nN: Climbing shoes are also available, but there is a small fee for hiring them.\nN: Finally, children under fourteen must be accompanied by an adult at all times.",
+    "questions": [
+      {
+        "id": "vstep-l1-11-1",
+        "prompt": "What do visitors have to pay extra for?",
+        "options": [
+          "Borrowing a helmet",
+          "Using the ropes",
+          "Taking the safety course",
+          "Hiring climbing shoes"
+        ],
+        "answer": 3,
+        "explanation": "Mũ và dây được mượn miễn phí, còn: “Climbing shoes are also available, **but there is a small fee for hiring them**.” _small fee_ = phải trả thêm một khoản.",
+        "optionNotes": {
+          "0": "Mũ được mượn **miễn phí** (_free of charge_).",
+          "1": "Dây cũng được mượn **miễn phí** cùng với mũ.",
+          "2": "Khóa an toàn là **bắt buộc**, nhưng bài không nói phải trả tiền cho khóa này."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-12",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-12.mp3",
+    "plays": 1,
+    "transcript": "W: Hi Ben, it's Julia. I'm calling about Saturday.\nW: I know we agreed to meet outside the theatre at seven, but the tickets say the show starts at seven, not half past, as I'd thought.\nW: So let's meet at six fifteen instead. That way we'll have time for a quick coffee first.\nW: Don't worry about the tickets, I've got both of them. But could you bring your student card? We might be asked to show it at the door.",
+    "questions": [
+      {
+        "id": "vstep-l1-12-1",
+        "prompt": "What does Julia ask Ben to bring on Saturday?",
+        "options": [
+          "His theatre ticket",
+          "His student card",
+          "Money for the coffee",
+          "Both of the tickets"
+        ],
+        "answer": 1,
+        "explanation": "Julia nói: “**But could you bring your student card?** We might be asked to show it at the door.” Câu đề nghị _could you bring_ chỉ rõ thứ Ben cần mang.",
+        "optionNotes": {
+          "0": "Julia đang giữ cả hai vé (_I've got both of them_) nên Ben không cần mang.",
+          "2": "Cà phê được nhắc như kế hoạch trước giờ diễn, nhưng không ai bảo Ben mang tiền.",
+          "3": "Chính **Julia** là người giữ cả hai vé, không phải Ben."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-13",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-13.mp3",
+    "plays": 1,
+    "transcript": "N: This is a message for all passengers waiting for flight two hundred and six to Madrid.\nN: We're sorry to announce that your flight will be delayed by approximately two hours.\nN: This is not due to the weather here, which is fine, but because the incoming aircraft was held up by a strike at another airport.\nN: Passengers may collect a meal voucher from the information desk next to gate eight.\nN: Please do not go to the gate until your flight appears on the screens.",
+    "questions": [
+      {
+        "id": "vstep-l1-13-1",
+        "prompt": "Why has the flight to Madrid been delayed?",
+        "options": [
+          "Bad weather has affected this airport.",
+          "Staff at this airport have gone on strike.",
+          "A strike elsewhere held up the incoming plane.",
+          "The departure gate has had to be changed."
+        ],
+        "answer": 2,
+        "explanation": "Thông báo loại trừ thời tiết trước rồi nêu nguyên nhân thật: “**because the incoming aircraft was held up by a strike at another airport**.” _incoming aircraft_ = máy bay đang bay đến.",
+        "optionNotes": {
+          "0": "Thời tiết ở đây **tốt** và không phải nguyên nhân (_This is not due to the weather here_).",
+          "1": "Cuộc đình công xảy ra ở **một sân bay khác** (_at another airport_).",
+          "3": "Cổng số tám chỉ dùng để chỉ vị trí quầy thông tin; không có việc đổi cổng."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-14",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-14.mp3",
+    "plays": 1,
+    "transcript": "M: Before you start the online placement test, let me explain how it works.\nM: There are three sections, and you can take a break between them, but not in the middle of one.\nM: Within each section, you may go back and change your answers as often as you like until the time runs out.\nM: Please don't use a dictionary. This isn't a test you can pass or fail; we simply need to put you in the right class, so an honest result helps you most.",
+    "questions": [
+      {
+        "id": "vstep-l1-14-1",
+        "prompt": "What is the speaker's main point about using a dictionary?",
+        "options": [
+          "It could put students in the wrong class.",
+          "It would cause students to fail the test.",
+          "It is only allowed during the breaks.",
+          "It would leave less time to check answers."
+        ],
+        "answer": 0,
+        "explanation": "Người nói giải thích lý do không dùng từ điển: “we simply need to **put you in the right class, so an honest result helps you most**.” Suy ra: tra từ điển làm kết quả không đúng trình độ, dễ bị xếp sai lớp.",
+        "optionNotes": {
+          "1": "Bài thi **không có đỗ hay trượt** (_This isn't a test you can pass or fail_).",
+          "2": "Giờ nghỉ được nhắc giữa các phần, nhưng không hề nói được dùng từ điển lúc đó.",
+          "3": "Việc sửa đáp án trong thời gian cho phép được nhắc riêng, không phải lý do cấm từ điển."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-15",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-15.mp3",
+    "plays": 1,
+    "transcript": "W: And before the next song, some news for anyone hoping to see the Lakeside Music Festival.\nW: The organisers say that all weekend tickets have now sold out, and they won't be releasing any more.\nW: There are still some tickets for Sunday only, but these can't be bought at the gate.\nW: You'll need to order them on the festival website. And if you've already got a weekend ticket you can't use, please don't sell it privately, as the name on it can't be changed.",
+    "questions": [
+      {
+        "id": "vstep-l1-15-1",
+        "prompt": "How can people still get into the festival?",
+        "options": [
+          "By buying a Sunday ticket at the gate",
+          "By waiting for more weekend tickets to be released",
+          "By buying a weekend ticket from another person",
+          "By ordering a Sunday ticket online"
+        ],
+        "answer": 3,
+        "explanation": "Vé cả cuối tuần đã hết; “There are still some tickets **for Sunday only**… You'll need to **order them on the festival website**.” → đặt vé Chủ nhật trên mạng.",
+        "optionNotes": {
+          "0": "Vé Chủ nhật **không bán tại cổng** (_these can't be bought at the gate_).",
+          "1": "Ban tổ chức **sẽ không phát hành thêm** vé cuối tuần.",
+          "2": "Người nói khuyên không bán lại riêng vì **không đổi được tên** trên vé."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-16",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-16.mp3",
+    "plays": 1,
+    "transcript": "M: Right, just before you go. I've had several questions about the research report that's due on Friday week.\nM: I'm not going to move the deadline, I'm afraid. However, I've noticed that many of you are still collecting data, and some are clearly hoping to get a hundred responses.\nM: Honestly, thirty carefully chosen ones will do. I'd far rather read a thoughtful analysis of a small sample than a rushed description of a large one.\nM: So decide this week when to stop.",
+    "questions": [
+      {
+        "id": "vstep-l1-16-1",
+        "prompt": "What is the lecturer advising the students to do?",
+        "options": [
+          "Collect at least a hundred responses before Friday",
+          "Collect less data and analyse it more carefully",
+          "Ask for extra time if their data is incomplete",
+          "Describe their results in as much detail as possible"
+        ],
+        "answer": 1,
+        "explanation": "Giảng viên nói: “**thirty carefully chosen ones will do**. I'd far rather read a **thoughtful analysis of a small sample** than a rushed description of a large one.” Lời khuyên ngầm: ngừng thu thập sớm, tập trung phân tích.",
+        "optionNotes": {
+          "0": "Một trăm phản hồi là mục tiêu một số sinh viên đặt ra, giảng viên cho là **không cần thiết**.",
+          "2": "Giảng viên nói rõ **không lùi hạn nộp** (_I'm not going to move the deadline_).",
+          "3": "Ông muốn **phân tích** sâu hơn là mô tả vội (_than a rushed description_)."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-17",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-17.mp3",
+    "plays": 1,
+    "transcript": "M: Good morning, this is a message for Mrs Carter from Swift Home Removals.\nM: I'm ringing about your house move on Friday.\nM: We'd originally agreed that our van would get to you at eight o'clock, but the road outside your building is being resurfaced early that morning.\nM: The council says it'll be open again by ten, so we'll arrive at half past ten instead.\nM: The job should still take about three hours, so we expect to finish well before you hand over your keys at four o'clock.\nM: Could you send us a text to confirm that's all right? Thank you.",
+    "questions": [
+      {
+        "id": "vstep-l1-17-1",
+        "prompt": "What time will the removal van now arrive?",
+        "options": [
+          "At eight o'clock",
+          "At ten o'clock",
+          "At half past ten",
+          "At four o'clock"
+        ],
+        "answer": 2,
+        "explanation": "Người gọi đính chính: giờ hẹn ban đầu là tám giờ, nhưng đường đang được rải lại mặt, “**so we'll arrive at half past ten instead**”. Từ _instead_ báo hiệu giờ mới thay cho giờ cũ.",
+        "optionNotes": {
+          "0": "_eight o'clock_ là giờ hẹn **ban đầu** (_We'd originally agreed_), nay đã đổi.",
+          "1": "_ten_ là giờ hội đồng thành phố cho biết **đường được mở lại**, chưa phải giờ xe đến.",
+          "3": "_four o'clock_ là giờ khách **bàn giao chìa khóa**."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-18",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-18.mp3",
+    "plays": 1,
+    "transcript": "W: Hello, everyone. Before you go, a quick word about next week's choir rehearsal.\nW: The church hall is being painted, so we'll be meeting in the music room at Hillside School.\nW: The time stays the same, seven o'clock.\nW: You needn't bring your song books, because I'll leave copies on the chairs, and the school has its own piano.\nW: But please do bring a bottle of water, as the drinks machine there is out of order.\nW: And remember, concert tickets go on sale the week after.",
+    "questions": [
+      {
+        "id": "vstep-l1-18-1",
+        "prompt": "What should choir members bring to next week's rehearsal?",
+        "options": [
+          "Something to drink",
+          "Their song books",
+          "Coins for the drinks machine",
+          "Money for concert tickets"
+        ],
+        "answer": 0,
+        "explanation": "Câu quyết định: “**please do bring a bottle of water**, as the drinks machine there is out of order.” Đáp án diễn đạt lại _a bottle of water_ thành _something to drink_.",
+        "optionNotes": {
+          "1": "Ngược lại: _You needn't bring your song books_ vì đã có bản in để sẵn trên ghế.",
+          "2": "Máy bán nước ở trường đang **hỏng** (_out of order_), nên mang tiền lẻ cũng vô ích.",
+          "3": "Vé hòa nhạc mãi **tuần sau nữa** (_the week after_) mới mở bán."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-19",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-19.mp3",
+    "plays": 1,
+    "transcript": "N: Good afternoon. This is an announcement for patients arriving at Parkview Health Centre.\nN: Since this morning, we've been using a new check-in system.\nN: If you have an appointment with a nurse, please continue to report to the reception desk as usual.\nN: However, if you're here to see a doctor, there's no longer any need to queue.\nN: Simply enter your date of birth on the touch screen beside the main entrance, and then take a seat.\nN: Your name will appear on the display when the doctor is ready for you.",
+    "questions": [
+      {
+        "id": "vstep-l1-19-1",
+        "prompt": "What is the main purpose of the announcement?",
+        "options": [
+          "To apologise to patients because the doctors are running late",
+          "To tell patients how to make an appointment with a nurse",
+          "To report a problem with the screen by the main entrance",
+          "To explain how patients should now report their arrival"
+        ],
+        "answer": 3,
+        "explanation": "Mở đầu nêu chủ đề: “we've been using **a new check-in system**”, sau đó hướng dẫn riêng cho người gặp y tá (_report to the reception desk_) và người gặp bác sĩ (_enter your date of birth on the touch screen_). Mục đích là giải thích cách báo đã đến.",
+        "optionNotes": {
+          "0": "Bài không hề nhắc việc bác sĩ trễ giờ hay xin lỗi.",
+          "1": "Y tá được nhắc, nhưng là cách **báo đã đến** cho lịch đã hẹn, không phải cách đặt lịch.",
+          "2": "Màn hình cảm ứng đang được dùng cho hệ thống mới, không bị hỏng."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-20",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-20.mp3",
+    "plays": 1,
+    "transcript": "M: Hi Julia, it's Marcus. I'm calling about the pottery class on Saturday.\nM: I know I said I'd pick you up, but my car's still at the garage, so I'm afraid we'll each have to get there by bus.\nM: Don't worry about my fee, by the way, I paid it online last night.\nM: The other thing is, the studio has just emailed to say we should wear old clothes or bring an apron, and I haven't got anything suitable.\nM: You've got a couple of aprons, haven't you? Could you possibly lend me one?\nM: Thanks a lot. See you there.",
+    "questions": [
+      {
+        "id": "vstep-l1-20-1",
+        "prompt": "What does Marcus want Julia to do?",
+        "options": [
+          "Give him a lift to the class",
+          "Lend him an apron",
+          "Pay the class fee for him",
+          "Email the studio about what to wear"
+        ],
+        "answer": 1,
+        "explanation": "Lời nhờ nằm ở cuối: anh không có đồ phù hợp, “You've got a couple of aprons, haven't you? **Could you possibly lend me one?**” _one_ thay cho _an apron_.",
+        "optionNotes": {
+          "0": "Marcus nói mỗi người đi **xe buýt** vì xe anh đang sửa; anh không nhờ chở.",
+          "2": "Học phí anh **đã tự trả** trực tuyến tối qua.",
+          "3": "Chính **xưởng gốm** đã gửi email báo về trang phục."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-21",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-21.mp3",
+    "plays": 1,
+    "transcript": "W: People keep asking how I'm getting on with my allotment, now that I've had it for a few months.\nW: Well, the plot's smaller than the one I'd hoped for, but that's turned out to be a blessing.\nW: The weeds, which everyone warned me about, aren't too bad if I go regularly.\nW: And the walk there, all uphill, is actually good exercise.\nW: What really gets me down is the water. There's just one tap, right at the far end,\nW: and on dry evenings I spend more time queuing and carrying cans than I do gardening.",
+    "questions": [
+      {
+        "id": "vstep-l1-21-1",
+        "prompt": "What does the speaker dislike about her allotment?",
+        "options": [
+          "The small size of her plot",
+          "The amount of weeding she has to do",
+          "The uphill walk to get there",
+          "Getting water to her plants"
+        ],
+        "answer": 3,
+        "explanation": "Cụm báo hiệu điều không hài lòng: “**What really gets me down is the water.**” Chỉ có một vòi ở tận cuối khu, cô mất thời gian xếp hàng và xách bình hơn là làm vườn. Các điểm trừ khác đều được nêu rồi gạt đi.",
+        "optionNotes": {
+          "0": "Mảnh đất nhỏ hơn mong muốn, nhưng cô lại thấy đó là **điều may** (_a blessing_).",
+          "1": "Cỏ dại là điều người khác cảnh báo, thực tế _aren't too bad_.",
+          "2": "Đường dốc được cô coi là cách **tập thể dục** tốt."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-22",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-22.mp3",
+    "plays": 1,
+    "transcript": "N: Got a toaster that won't toast, or a jacket with a broken zip?\nN: Before you throw it away, come along to the Repair Café at Greenhill Community Centre, on the first Sunday of every month.\nN: Our volunteers won't simply mend things while you go off shopping. They'll sit down with you and show you how to do it yourself.\nN: There's no charge for their time, although you will need to pay for any new parts.\nN: No booking is required, but we're sorry, we can't accept mobile phones or computers.",
+    "questions": [
+      {
+        "id": "vstep-l1-22-1",
+        "prompt": "What is said about the Repair Café?",
+        "options": [
+          "Visitors can leave items and collect them later.",
+          "Everything, including new parts, is free.",
+          "Visitors are helped to repair their own things.",
+          "Visitors need to book before they come."
+        ],
+        "answer": 2,
+        "explanation": "Quảng cáo nói: “They'll sit down with you and **show you how to do it yourself**.” Đáp án diễn đạt lại thành _helped to repair their own things_.",
+        "optionNotes": {
+          "0": "Tình nguyện viên **không** sửa hộ trong lúc khách đi mua sắm (_won't simply mend things_).",
+          "1": "Công giúp sửa miễn phí nhưng **linh kiện mới phải trả tiền**.",
+          "3": "Ngược lại: _No booking is required_."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-23",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-23.mp3",
+    "plays": 1,
+    "transcript": "M: So, was the start-up conference worth two whole days of my time? People assume I went there to meet investors, but I've no plans to raise money this year.\nM: The big-name speakers were entertaining, I'll admit, though I'd heard most of their stories on podcasts already.\nM: What I hadn't expected was how much I'd get from the small afternoon sessions, where ordinary founders talked frankly about things that had gone badly wrong.\nM: I came away with a list of mistakes I was about to make myself.\nM: For that alone, I'd go again.",
+    "questions": [
+      {
+        "id": "vstep-l1-23-1",
+        "prompt": "What did the speaker find most valuable about the conference?",
+        "options": [
+          "Hearing other business founders describe their failures",
+          "Making contact with people who might invest in his firm",
+          "Listening to the talks given by well-known speakers",
+          "Getting recommendations for useful business podcasts"
+        ],
+        "answer": 0,
+        "explanation": "“What I hadn't expected was how much I'd get from the small afternoon sessions, **where ordinary founders talked frankly about things that had gone badly wrong**.” _things that had gone wrong_ tương ứng _failures_; câu cuối _For that alone, I'd go again_ khẳng định đây là giá trị lớn nhất.",
+        "optionNotes": {
+          "1": "Đây là điều người khác **tưởng**; năm nay anh không định gọi vốn.",
+          "2": "Họ _entertaining_ nhưng phần lớn chuyện anh **đã nghe rồi** trên podcast.",
+          "3": "Podcast chỉ là nơi anh từng nghe các câu chuyện đó, không có chuyện được giới thiệu."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l1-24",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "vstep.listening.L1",
+    "audio": "audio/vstep/vstep-l1-24.mp3",
+    "plays": 1,
+    "transcript": "W: Right, before we look at this month's photographs, a word about the club's annual exhibition.\nW: Last year, you'll remember, we invited every member to send in as many pictures as they liked.\nW: It seemed generous at the time.\nW: The three of us on the committee then spent most of our evenings for a fortnight sorting through nearly nine hundred images, and I suspect some excellent work was overlooked.\nW: So this year's entry form, which I'm handing round now, has a space for your name and exactly four lines underneath for picture titles.",
+    "questions": [
+      {
+        "id": "vstep-l1-24-1",
+        "prompt": "What can be inferred about this year's exhibition?",
+        "options": [
+          "Members may send in as many pictures as they like.",
+          "Members will be limited in how many pictures they can enter.",
+          "More people will be added to the committee to judge it.",
+          "Only members whose work was overlooked can take part."
+        ],
+        "answer": 1,
+        "explanation": "Đáp án không được nói thẳng. Năm ngoái nhận không giới hạn nên ban tổ chức bị quá tải; năm nay phiếu đăng ký chỉ có “**exactly four lines underneath for picture titles**”. Suy ra mỗi người chỉ được gửi tối đa bốn ảnh.",
+        "optionNotes": {
+          "0": "Đó là quy định **năm ngoái**, và đã gây ra quá tải.",
+          "2": "Người nói nhắc ba thành viên ban tổ chức, nhưng không hề nói sẽ thêm người.",
+          "3": "_overlooked_ nói về hậu quả năm ngoái, không phải điều kiện dự thi."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L1"
+        ]
       }
     ]
   }

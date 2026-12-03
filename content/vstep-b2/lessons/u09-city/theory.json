@@ -6,7 +6,7 @@
     "group": "So sánh",
     "title": "So sánh nâng cao: as…as, bội số, từ bổ nghĩa, so sánh nhất",
     "anchor": "so-sanh-nang-cao",
-    "summary": "**as + adj + as** (bằng), **not as … as** (không bằng), bội số **twice / three times as … as**; bổ nghĩa so sánh hơn bằng **much / far / considerably / slightly** (KHÔNG dùng _very_); so sánh nhất nhấn mạnh bằng **by far the …**; so sánh giữa **hai** vật dùng _the + so sánh hơn_.",
+    "summary": "as + adj + as (bằng), not as … as (không bằng), bội số twice / three times as … as; bổ nghĩa so sánh hơn bằng much / far / considerably / slightly (KHÔNG dùng very); so sánh nhất nhấn mạnh bằng by far the …; so sánh giữa hai vật dùng the + so sánh hơn.",
     "source": "English Grammar Profile: Comparatives and superlatives, modifiers (B1–B2)",
     "intro": "Ở A2–B1 bạn đã biết _bigger than_ và _the biggest_. Ở B2, bài thi Writing/Speaking đòi hỏi **so sánh chính xác và có mức độ**: không chỉ nói “xe buýt rẻ hơn” mà là “xe buýt rẻ hơn **nhiều**” hay “tàu điện chỉ rẻ **bằng một nửa** taxi”. Chủ đề đô thị – giao thông rất hợp để luyện vì ta liên tục so sánh các phương tiện, các thành phố, chi phí và thời gian di chuyển.",
     "forms": [
@@ -141,7 +141,7 @@
         "explain": "Cần mạo từ **the** trước _same_: _the same … as_."
       }
     ],
-    "examTip": "Trong bài **điền từ/chọn đáp án**, hãy đọc kỹ từ đứng ngay trước chỗ trống: có _twice / three times / not nearly_ thì đáp án thường là **as**; có _much / far / slightly_ thì đáp án là dạng **so sánh hơn**; có _by far_ thì cần **so sánh nhất**. Trong **Writing**, một câu như _Public transport is far more efficient than private cars in densely populated cities_ ghi điểm hơn nhiều so với _Public transport is good_.",
+    "examTip": "Trong bài **điền từ/chọn đáp án**, hãy đọc kỹ từ đứng ngay trước chỗ trống: có _twice / three times / not nearly_ thì đáp án thường là **as**; có _much / far / slightly_ thì đáp án là dạng **so sánh hơn**; có _by far_ thì thường cần **so sánh nhất** (hoặc _by far the + so sánh hơn_ khi chỉ có hai đối tượng). Trong **Writing**, một câu như _Public transport is far more efficient than private cars in densely populated cities_ ghi điểm hơn nhiều so với _Public transport is good_.",
     "scoringPhrases": [
       "far more / considerably less … than",
       "not nearly as … as …",
@@ -158,16 +158,16 @@
         "type": "single_choice",
         "prompt": "The new tram is ___ more comfortable than the old bus.",
         "options": [
-          "far",
-          "very",
+          "too",
           "most",
-          "too"
+          "very",
+          "far"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "_very_ không đứng trước so sánh hơn.",
-          "2": "_most_ dùng cho so sánh nhất (the most …).",
-          "3": "_too_ mang nghĩa “quá”, không bổ nghĩa cho so sánh hơn theo cách này."
+          "0": "_too_ mang nghĩa “quá”, không bổ nghĩa cho so sánh hơn theo cách này.",
+          "1": "_most_ dùng cho so sánh nhất (the most …).",
+          "2": "_very_ không đứng trước so sánh hơn."
         },
         "explanation": "Trước **more comfortable** (so sánh hơn) dùng **far / much / a lot** để nhấn mạnh mức độ chênh lệch.",
         "theoryTags": [
@@ -183,14 +183,14 @@
         "options": [
           "as long as",
           "longer as",
-          "as longer than",
-          "more long than"
+          "more long than",
+          "as longer than"
         ],
         "answer": 0,
         "optionNotes": {
           "1": "Sau bội số dùng cấu trúc as … as, không dùng “longer as”.",
-          "2": "Giữa as … as là dạng gốc _long_, không phải _longer_; và không đi với than.",
-          "3": "_long_ là tính từ ngắn: so sánh hơn là _longer_, không phải _more long_."
+          "2": "_long_ là tính từ ngắn: so sánh hơn là _longer_, không phải _more long_.",
+          "3": "Giữa as … as là dạng gốc _long_, không phải _longer_; và không đi với than."
         },
         "explanation": "Bội số + **as + adj gốc + as**: _three times as long as_ = dài gấp ba lần.",
         "theoryTags": [
@@ -218,7 +218,7 @@
     "group": "So sánh",
     "title": "So sánh kép: the more …, the more … và so sánh lũy tiến",
     "anchor": "so-sanh-kep",
-    "summary": "**The + so sánh hơn …, the + so sánh hơn …** = càng … càng …; **more and more + adj / adj-er and adj-er** = ngày càng …; so sánh lượng với **fewer / less**. Vế đầu là điều kiện/nguyên nhân, vế sau là kết quả.",
+    "summary": "The + so sánh hơn …, the + so sánh hơn … = càng … càng …; more and more + adj / adj-er and adj-er = ngày càng …; so sánh lượng với fewer / less. Vế đầu là điều kiện/nguyên nhân, vế sau là kết quả.",
     "source": "English Grammar Profile: Comparatives – double comparatives (B2)",
     "intro": "Tiếng Việt có mẫu “càng … càng …” rất quen thuộc, nhưng khi dịch sang tiếng Anh người học thường quên **the** hoặc dùng sai dạng so sánh. Cấu trúc này là “vũ khí” tuyệt vời cho Writing Task 2 chủ đề đô thị vì nó diễn đạt quan hệ nhân – quả một cách ngắn gọn và trang trọng: _The more roads a city builds, the more traffic it attracts._",
     "forms": [
@@ -349,16 +349,16 @@
         "type": "single_choice",
         "prompt": "The ___ the traffic, the longer the journey takes.",
         "options": [
-          "heavier",
-          "heavy",
+          "heaviest",
           "more heavy",
-          "heaviest"
+          "heavier",
+          "heavy"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "Cần dạng so sánh hơn, không phải dạng gốc.",
-          "2": "_heavy_ là tính từ ngắn → _heavier_, không dùng _more heavy_.",
-          "3": "Dạng so sánh nhất không dùng trong cấu trúc càng … càng …."
+          "0": "Dạng so sánh nhất không dùng trong cấu trúc càng … càng ….",
+          "1": "_heavy_ là tính từ ngắn → _heavier_, không dùng _more heavy_.",
+          "3": "Cần dạng so sánh hơn, không phải dạng gốc."
         },
         "explanation": "Cấu trúc **The + so sánh hơn, the + so sánh hơn**: _The heavier the traffic, the longer the journey takes._",
         "theoryTags": [
@@ -373,14 +373,14 @@
         "prompt": "There is ___ traffic on Sundays than on weekdays.",
         "options": [
           "less",
-          "fewer",
           "lesser",
+          "fewer",
           "least"
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "_fewer_ dùng với danh từ đếm được số nhiều; _traffic_ không đếm được.",
-          "2": "_lesser_ là tính từ nghĩa “nhỏ hơn/thứ yếu”, không dùng trong so sánh với than.",
+          "1": "_lesser_ là tính từ nghĩa “nhỏ hơn/thứ yếu”, không dùng trong so sánh với than.",
+          "2": "_fewer_ dùng với danh từ đếm được số nhiều; _traffic_ không đếm được.",
           "3": "_least_ là so sánh nhất, không đi với than."
         },
         "explanation": "_traffic_ là danh từ không đếm được → **less traffic than**.",
@@ -411,7 +411,7 @@
     "group": "Câu chẻ",
     "title": "Câu chẻ với It: It is … that / who …",
     "anchor": "cau-che-it",
-    "summary": "**It + be + thành phần nhấn mạnh + that/who + phần còn lại.** Dùng để nhấn mạnh chủ ngữ, tân ngữ hoặc trạng ngữ (thời gian, nơi chốn, nguyên nhân). Người → **who** (hoặc that), vật/ý → **that**. Động từ sau that/who chia theo thành phần được nhấn mạnh.",
+    "summary": "It + be + thành phần nhấn mạnh + that/who + phần còn lại. Dùng để nhấn mạnh chủ ngữ, tân ngữ hoặc trạng ngữ (thời gian, nơi chốn, nguyên nhân). Người → who (hoặc that), vật/ý → that. Động từ sau that/who chia theo thành phần được nhấn mạnh.",
     "source": "English Grammar Profile: Clefts – it-clefts (B2–C1)",
     "intro": "Câu chẻ (cleft sentence) “chẻ” một câu thường làm hai phần để **đưa thông tin quan trọng lên trước**. So với câu thường _The lack of parking annoys drivers_, câu chẻ _It is the lack of parking that annoys drivers_ khiến người đọc biết ngay “chính cái này mới là điều đáng nói”. Tiếng Việt có mẫu “**chính … mới …**”, “**chính … đã …**”. Câu chẻ làm bài luận của bạn có nhịp điệu và sức thuyết phục — đúng điều giám khảo VSTEP mong chờ ở B2.",
     "forms": [
@@ -445,7 +445,7 @@
       "**Nhấn mạnh tân ngữ**: _It was a reliable timetable that the passengers wanted._",
       "**Nhấn mạnh trạng ngữ** (thời gian, nơi chốn, lý do): _It was in the 1990s that the city expanded._ / _It is because of the noise that many people move out._ Với thời gian/nơi chốn, **that** là lựa chọn chuẩn; dùng _when_ hay _where_ chỉ trong văn nói.",
       "Thành phần nhấn mạnh là **người**: dùng **who** hoặc **that**; **whom** trang trọng khi nhấn mạnh tân ngữ chỉ người (_It was the mayor whom the residents blamed._). Là **vật/ý/trạng ngữ**: chỉ dùng **that**.",
-      "Thì của **be** theo thì của mệnh đề gốc: quá khứ → **was**; hiện tại/chân lý → **is**. Sau _was_ vẫn có thể dùng _is_ nếu sự thật vẫn còn đúng ở hiện tại (hiếm gặp ở trình độ thi).",
+      "Thì của **be** theo thì của mệnh đề gốc: quá khứ → **was**; hiện tại/chân lý → **is**. Ở trình độ thi, nên giữ thì của _be_ và của động từ sau _that_ thống nhất với nhau.",
       "Dùng câu chẻ để **sửa/đối chiếu** ý: _It is not the cars themselves but the number of cars that creates the problem._",
       "Không thể nhấn mạnh **động từ** bằng it-cleft; muốn nhấn mạnh hành động hãy dùng wh-cleft (_What the council did was to ban…_) hoặc trợ động từ nhấn mạnh (_The council did ban cars_)."
     ],
@@ -507,9 +507,9 @@
         "explain": "Động từ hòa hợp với thành phần được nhấn mạnh (_cars_ số nhiều)."
       },
       {
-        "wrong": "It was in 2018 when the metro opened.",
+        "wrong": "It was in 2018 which the metro opened.",
         "right": "It was in 2018 that the metro opened.",
-        "explain": "Trong văn viết chuẩn dùng **that** sau trạng ngữ nhấn mạnh."
+        "explain": "Sau trạng ngữ được nhấn mạnh dùng **that**, không dùng _which_. (_when_ cũng gặp trong thực tế, nhưng **that** là lựa chọn an toàn khi thi.)"
       },
       {
         "wrong": "It was the fare rise that I have complained about.",
@@ -544,14 +544,14 @@
         "type": "single_choice",
         "prompt": "It was the council ___ decided to raise the fares.",
         "options": [
-          "that",
           "what",
+          "that",
           "whose",
           "whom"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "_what_ không dùng trong it-cleft.",
+          "0": "_what_ không dùng trong it-cleft.",
           "2": "_whose_ chỉ sở hữu, không hợp nghĩa.",
           "3": "_whom_ là dạng tân ngữ; ở đây phần được thay thế là chủ ngữ của _decided_."
         },
@@ -566,16 +566,16 @@
         "difficulty": 3,
         "type": "reorder",
         "tokens": [
+          "that",
           "It",
-          "was",
+          "grew",
+          "city",
           "in",
           "the",
-          "1990s",
-          "that",
+          "was",
+          "rapidly.",
           "the",
-          "city",
-          "grew",
-          "rapidly."
+          "1990s"
         ],
         "accepted": [
           [
@@ -617,7 +617,7 @@
     "group": "Câu chẻ",
     "title": "Câu chẻ với What / All / The reason: What … is …",
     "anchor": "cau-che-wh",
-    "summary": "**What + S + V + be + thành phần nhấn mạnh**: _What we need is better buses._ Cũng dùng **All (that) …**, **The reason (why) … is that …**, **The thing that …**. Có thể đảo: _Better buses are what we need._ Phần sau be có thể là danh từ, mệnh đề that, hoặc động từ nguyên mẫu (to V / V).",
+    "summary": "What + S + V + be + thành phần nhấn mạnh: What we need is better buses. Cũng dùng All (that) …, The reason (why) … is that …, The thing that …. Có thể đảo: Better buses are what we need. Phần sau be có thể là danh từ, mệnh đề that, hoặc động từ nguyên mẫu (to V / V).",
     "source": "English Grammar Profile: Clefts – wh-clefts / pseudo-clefts (B2–C1)",
     "intro": "Câu chẻ wh- (pseudo-cleft) đặt thông tin quan trọng **ở cuối** để tạo hiệu ứng “hồi hộp” rồi “vỡ lẽ”: _What bothers me most is …_ Người nói/viết đưa ra “khung” trước, rồi mới nêu điều quan trọng. Đây là cấu trúc rất tự nhiên ở **Speaking Part 1–3** (_What I like about my city is …_) và cũng dùng được trong bài viết khi nêu vấn đề chính.",
     "forms": [
@@ -698,7 +698,7 @@
       },
       {
         "title": "What vs that trong câu chẻ",
-        "text": "**What** mở đầu mệnh đề tự mang nghĩa “điều mà” (_What I like is …_). **That** trong it-cleft chỉ là từ nối (_It is X that …_). Không trộn lẫn: _It is X what_ hoặc _What it is_ đều sai."
+        "text": "**What** mở đầu mệnh đề tự mang nghĩa “điều mà” (_What I like is …_). **That** trong it-cleft chỉ là từ nối (_It is X that …_). Không trộn lẫn: _It is X what …_ hoặc _What I like it is …_ đều sai."
       }
     ],
     "commonErrors": [
@@ -723,9 +723,9 @@
         "explain": "**was** (số ít), vì chủ ngữ là cả mệnh đề What."
       },
       {
-        "wrong": "All people want are cheaper fares.",
+        "wrong": "All people want it is cheaper fares.",
         "right": "All people want is cheaper fares.",
-        "explain": "_All (that) people want_ coi là một “điều mong muốn” → is; hoặc đảo: _Cheaper fares are all people want._"
+        "explain": "Không thêm _it_: _All (that) people want_ đã là chủ ngữ. Coi đó là một “điều mong muốn” → dùng **is** (an toàn khi thi); hoặc đảo: _Cheaper fares are all people want._"
       },
       {
         "wrong": "That we need is better roads.",
@@ -752,14 +752,14 @@
         "options": [
           "What",
           "That",
-          "Which",
-          "It"
+          "It",
+          "Which"
         ],
         "answer": 0,
         "optionNotes": {
           "1": "_That_ không mở đầu mệnh đề chủ ngữ mang nghĩa “điều mà”.",
-          "2": "_Which_ cần có danh từ đứng trước làm tiền ngữ.",
-          "3": "_It_ chỉ dùng trong it-cleft (It is … that …)."
+          "2": "_It_ chỉ dùng trong it-cleft (It is … that …).",
+          "3": "_Which_ cần có danh từ đứng trước làm tiền ngữ."
         },
         "explanation": "Wh-cleft: **What + S + V + is + phần nhấn mạnh**. _What I like about living downtown is the nightlife._",
         "theoryTags": [
@@ -773,16 +773,16 @@
         "type": "single_choice",
         "prompt": "All we want ___ a safe place to cycle.",
         "options": [
-          "is",
-          "are",
           "were",
-          "be"
+          "be",
+          "is",
+          "are"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "Chủ ngữ là cả mệnh đề _All we want_ nên dùng số ít.",
-          "2": "Câu ở hiện tại, không dùng _were_.",
-          "3": "Cần động từ chia, không dùng nguyên mẫu."
+          "0": "Câu ở hiện tại, không dùng _were_.",
+          "1": "Cần động từ chia, không dùng nguyên mẫu.",
+          "3": "Chủ ngữ là cả mệnh đề _All we want_ nên dùng số ít."
         },
         "explanation": "**All (that) we want** là một “điều” → động từ số ít **is**.",
         "theoryTags": [
@@ -811,7 +811,7 @@
     "kind": "vocabulary",
     "title": "Từ vựng & collocation chủ đề Đô thị và giao thông",
     "anchor": "tu-vung-do-thi-giao-thong",
-    "summary": "Khoảng 30 từ/cụm B1–B2 về đô thị hóa, giao thông, nhà ở và chất lượng sống. Học theo **collocation** (ease congestion, commute to work, rely on public transport, affordable housing) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
+    "summary": "Khoảng 30 từ/cụm B1–B2 về đô thị hóa, giao thông, nhà ở và chất lượng sống. Học theo collocation (ease congestion, commute to work, rely on public transport, affordable housing) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
     "intro": "Chủ đề **đô thị và giao thông** thường xuyên xuất hiện ở VSTEP B2: bài Đọc về quy hoạch thành phố, bài Nghe thông báo giao thông, đề luận Task 2 (_Should cities ban private cars? Is urbanisation good or bad?_) và Speaking Part 1–3 (_Describe the place where you live_). Danh sách đầy đủ kèm phiên âm, ví dụ nằm ở mục **Từ vựng** của bài này.",
     "usage": [
       "**Giao thông**: _heavy traffic, ease / reduce congestion, rush hour, commute to work, public transport, rely on public transport, cycle lane, ring road, congestion charge, exhaust fumes_.",
@@ -871,13 +871,13 @@
         "difficulty": 2,
         "type": "word_bank_fill",
         "bank": [
-          "fare",
-          "fee",
           "fine",
-          "toll"
+          "toll",
+          "fare",
+          "fee"
         ],
         "prompt": "The bus ___ has risen from 7,000 to 9,000 dong this year.",
-        "answer": 0,
+        "answer": 2,
         "explanation": "Tiền vé xe buýt = **fare**. _fee_ là phí dịch vụ; _fine_ là tiền phạt; _toll_ là phí qua đường/cầu.",
         "theoryTags": [
           "EN-VO-U09"
@@ -890,16 +890,16 @@
         "type": "single_choice",
         "prompt": "Which phrase is the best collocation?",
         "options": [
-          "ease congestion",
+          "lower rush hour",
           "ease traffic jam",
           "decrease pavement",
-          "lower rush hour"
+          "ease congestion"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
+          "0": "_rush hour_ không đi với _lower_.",
           "1": "Collocation chuẩn là _ease congestion_ hoặc _reduce traffic jams_.",
-          "2": "_pavement_ là vỉa hè, không đi với decrease.",
-          "3": "_rush hour_ không đi với _lower_."
+          "2": "_pavement_ là vỉa hè, không đi với decrease."
         },
         "explanation": "**ease / reduce / relieve congestion** là collocation tự nhiên.",
         "theoryTags": [
@@ -927,7 +927,7 @@
     "group": "Đọc",
     "title": "Đọc: thái độ tác giả, từ trong ngữ cảnh và tín hiệu nhấn mạnh",
     "anchor": "doc-thai-do-tac-gia",
-    "summary": "Bài đọc VSTEP thường hỏi **quan điểm/thái độ** của tác giả, **từ gần nghĩa** trong ngữ cảnh và **tham chiếu**. Tín hiệu giúp bạn: so sánh (_far more … than_), câu chẻ (_What matters is …_, _It is … that_), từ tương phản (_however, yet, whereas_). Câu chẻ và so sánh đánh dấu **ý quan trọng** của người viết.",
+    "summary": "Bài đọc VSTEP thường hỏi quan điểm/thái độ của tác giả, từ gần nghĩa trong ngữ cảnh và tham chiếu. Tín hiệu giúp bạn: so sánh (far more … than), câu chẻ (What matters is …, It is … that), từ tương phản (however, yet, whereas). Câu chẻ và so sánh đánh dấu ý quan trọng của người viết.",
     "source": "VSTEP.3-5 Reading — Part 3–4 (suy luận, từ vựng trong ngữ cảnh)",
     "intro": "Nếu bài u05 dạy bạn tìm ý chính, suy luận và tham chiếu, bài này bổ sung **kỹ năng đọc “giữa các dòng”**: tác giả đồng tình, hoài nghi hay trung lập? Từ lạ trong bài có nghĩa gì? Bạn không cần biết hết từ; bạn cần biết **tín hiệu** nào cho thấy điều tác giả muốn nhấn mạnh. Các cấu trúc học trong bài này — so sánh nâng cao và câu chẻ — chính là những tín hiệu đó.",
     "usage": [
@@ -982,7 +982,7 @@
         "explain": "Động từ tường thuật cho biết thái độ của tác giả với thông tin."
       }
     ],
-    "examTip": "Mỗi bài đọc dành khoảng 15–20 phút. Gạch chân ngay các câu có **However / What … is / It is … that / far more** khi đọc lần đầu; khi gặp câu hỏi suy luận hoặc thái độ, quay lại các câu này trước tiên.",
+    "examTip": "Phần Đọc có 60 phút cho 4 bài, nên mỗi bài dành trung bình khoảng 15 phút. Gạch chân ngay các câu có **However / What … is / It is … that / far more** khi đọc lần đầu; khi gặp câu hỏi suy luận hoặc thái độ, quay lại các câu này trước tiên.",
     "scoringPhrases": [],
     "quiz": [
       {
@@ -993,15 +993,15 @@
         "prompt": "The writer says: “What worked was not the ban itself but the improvements that came with it.” What does the writer suggest?",
         "options": [
           "Banning cars is effective only when other improvements accompany it.",
+          "Cities should never ban cars.",
           "The ban itself was the main reason for success.",
-          "Improvements are unnecessary if a ban exists.",
-          "Cities should never ban cars."
+          "Improvements are unnecessary if a ban exists."
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "Ngược lại với ý _not the ban itself_.",
-          "2": "Câu nói cho thấy cải thiện đi kèm là quan trọng.",
-          "3": "Từ _never_ quá tuyệt đối, bài không nói vậy."
+          "1": "Từ _never_ quá tuyệt đối, bài không nói vậy.",
+          "2": "Ngược lại với ý _not the ban itself_.",
+          "3": "Câu nói cho thấy cải thiện đi kèm là quan trọng."
         },
         "explanation": "Cấu trúc **not X but Y** nhấn mạnh Y (cải thiện đi kèm) mới là yếu tố có hiệu quả.",
         "theoryTags": [
@@ -1029,7 +1029,7 @@
     "group": "Viết",
     "title": "Viết Task 2: Luận thảo luận hai quan điểm (Discuss both views)",
     "anchor": "luan-thao-luan-hai-quan-diem",
-    "summary": "Dàn 4 đoạn: **Mở bài** (paraphrase + nêu sẽ bàn cả hai quan điểm và ý kiến riêng) → **Thân bài 1**: quan điểm A → **Thân bài 2**: quan điểm B → **Kết bài**: tóm tắt + **ý kiến rõ ràng**. Tối thiểu **250 từ**, công bằng với cả hai phía.",
+    "summary": "Dàn 4 đoạn: Mở bài (paraphrase + nêu sẽ bàn cả hai quan điểm và ý kiến riêng) → Thân bài 1: quan điểm A → Thân bài 2: quan điểm B → Kết bài: tóm tắt + ý kiến rõ ràng. Tối thiểu 250 từ, công bằng với cả hai phía.",
     "intro": "Đề dạng _Some people think …, while others believe … Discuss both views and give your own opinion_ rất quen thuộc ở VSTEP Task 2. Giám khảo kiểm tra bạn có (1) **trình bày công bằng cả hai quan điểm**, (2) **nêu ý kiến riêng rõ ràng** và (3) **lập luận có lý do/ví dụ**. Lỗi thường gặp: chỉ bàn một phía hoặc không nói rõ mình đứng ở đâu. Chủ đề đô thị – giao thông rất phù hợp để luyện vì có nhiều quan điểm đối lập (đường xá vs giao thông công cộng, xe cá nhân vs xe đạp).",
     "forms": [
       {
@@ -1104,7 +1104,7 @@
       {
         "wrong": "Mở bài chép nguyên đề.",
         "right": "Paraphrase: Some people believe … → Opinions are divided on whether …",
-        "explain": "Chép đề không được tính vào số từ đánh giá."
+        "explain": "Chép nguyên đề không thể hiện được khả năng dùng từ của bạn và có thể không được tính khi chấm."
       }
     ],
     "examTip": "Dành 5 phút đầu ghi hai cột: **View A: lý do 1, lý do 2** / **View B: lý do 1, lý do 2** + ý kiến của bạn. Nên đặt ý kiến của mình ở phía thân bài **sau** (thân bài 2) để kết bài tự nhiên. Chèn **một** câu so sánh kép và **một** câu chẻ vào luận điểm quan trọng nhất.",
@@ -1124,16 +1124,16 @@
         "type": "single_choice",
         "prompt": "Which sentence is the best thesis statement for a “discuss both views and give your opinion” essay?",
         "options": [
-          "This essay will discuss both views before explaining why I believe public transport is the better investment.",
-          "I will write about cars and buses in this essay.",
           "Cars are bad, so nobody should ever drive.",
-          "Some people like cars and some people like buses."
+          "This essay will discuss both views before explaining why I believe public transport is the better investment.",
+          "Some people like cars and some people like buses.",
+          "I will write about cars and buses in this essay."
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Quá chung chung, không nêu rõ quan điểm của bạn.",
-          "2": "Quá cực đoan và không đề cập hai quan điểm.",
-          "3": "Chỉ mô tả, không có lập trường."
+          "0": "Quá cực đoan và không đề cập hai quan điểm.",
+          "2": "Chỉ mô tả, không có lập trường.",
+          "3": "Quá chung chung, không nêu rõ quan điểm của bạn."
         },
         "explanation": "Luận đề tốt cho biết bạn sẽ **bàn cả hai quan điểm** và có **ý kiến riêng**.",
         "theoryTags": [

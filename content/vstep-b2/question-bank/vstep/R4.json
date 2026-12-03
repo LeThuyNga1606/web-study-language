@@ -6,167 +6,639 @@
     "difficulty": 5,
     "examPart": "vstep.reading.R4",
     "title": "The Rebound Effect: When Efficiency Fails to Save Energy",
-    "passage": "It seems self-evident that making machines more efficient should reduce the amount of energy we consume. If a new car travels twice as far on a litre of fuel, its owner ought to burn half as much petrol. Yet economists have long observed that the relationship between efficiency and consumption is considerably less straightforward than this simple arithmetic suggests. The phenomenon they describe, known as the rebound effect, poses an awkward question for policymakers who rely on technological improvement as the main route to lower emissions.\nThe idea can be traced back to the nineteenth-century English economist William Stanley Jevons, who noticed that improvements in the efficiency of steam engines had not reduced Britain's demand for coal. On the contrary, because coal-powered machinery had become cheaper to run, it was adopted in a far wider range of industries, and total coal consumption rose sharply. Jevons concluded that greater efficiency, by lowering the effective cost of energy, could stimulate rather than suppress demand.\nModern researchers generally distinguish between two forms of rebound. The direct effect occurs when the user of a more efficient product simply uses it more: a household that installs energy-saving lighting may leave lamps on for longer, or the owner of a fuel-efficient car may choose to drive more often. The indirect effect is subtler. Money saved on energy bills is not destroyed; it is spent elsewhere, perhaps on a foreign holiday or new electronic devices, each of which carries its own energy cost. Taken together, these effects mean that the savings predicted by engineers are rarely achieved in full.\nHow large the rebound is remains a matter of considerable dispute. Estimates vary widely depending on the sector, the country and the method of measurement. For most household appliances in wealthy nations, studies tend to find that only a modest share of the expected savings is lost, since demand for services such as refrigeration is already close to saturation; few people will buy a second fridge merely because the first one is cheaper to run. In developing economies, by contrast, where many needs remain unmet, cheaper energy services may unlock substantial new demand.\nSome commentators have seized on the rebound effect to argue that efficiency programmes are pointless. This conclusion, however, does not follow from the evidence. Except in rare cases where the rebound exceeds one hundred per cent, the situation Jevons described and now often called backfire, efficiency improvements still produce a net reduction in energy use, even if it is smaller than anticipated. Moreover, efficiency delivers other benefits, such as lower costs for consumers and greater comfort, that are valuable in their own right.\nThe more reasonable lesson is that efficiency cannot carry the burden of climate policy alone. If governments wish to ensure that technical gains translate into real reductions in emissions, they may need to combine them with measures that prevent the price of energy from falling, such as carbon taxes, or that shift supply towards renewable sources. Seen in this light, the rebound effect is less a reason for despair than a reminder that human behaviour must be considered alongside engineering.",
+    "passage": "It seems self-evident that making machines more efficient should reduce the quantity of energy we consume. If a new car travels twice as far on a litre of fuel, its owner ought to burn half as much petrol. Yet economists have long observed that the relationship between efficiency and consumption is considerably less straightforward than this arithmetic implies. The phenomenon they describe, known as the rebound effect, poses an awkward question for policymakers who rely on technological improvement as the principal route to lower emissions.\nThe idea can be traced to the nineteenth-century English economist William Stanley Jevons, who argued in 1865 that improvements in the efficiency of steam engines would not curb Britain's appetite for coal. On the contrary, because coal-powered machinery had become cheaper to run, it was being adopted across a far wider range of industries, and total consumption was climbing steeply. Jevons concluded that greater efficiency, by lowering the effective cost of the services that energy provides, could stimulate rather than suppress demand.\nContemporary researchers generally distinguish between two forms of rebound. The direct effect arises when the user of a more efficient product simply makes more use of it: a household that installs low-energy lighting may leave lamps burning longer, or the owner of an economical car may choose to drive more often. The indirect effect is subtler. Money saved on energy bills does not vanish; it is spent elsewhere, perhaps on a foreign holiday or new electronic devices, each of which carries an energy cost of its own. Taken together, these responses mean that the savings predicted by engineers, whose calculations typically assume that behaviour stays constant, are rarely realised in full.\nHow large the rebound is remains a matter of considerable dispute. For many household appliances in wealthy nations, studies tend to find that only a modest share of the expected savings is lost, since demand for services such as refrigeration is already close to saturation; few families will acquire a second fridge merely because the first has become cheaper to run. In developing economies, by contrast, where many needs remain unmet, cheaper energy services may unlock substantial latent demand. Such growth is hardly deplorable in itself, as it may mean that a household can light a room for study or preserve food safely for the first time.\nSome commentators have seized on the rebound effect to contend that efficiency programmes are futile. This conclusion, however, does not follow from the evidence. Unless the rebound exceeds one hundred per cent, an outcome known as backfire, which Jevons believed had occurred with coal but which appears to be uncommon in the cases most often studied today, efficiency improvements still yield a net reduction in energy use, albeit a smaller one than anticipated. Moreover, they deliver other advantages, such as lower costs and greater comfort.\nThe more reasonable lesson is that efficiency cannot carry the burden of climate policy alone. If governments wish technical gains to translate into genuine cuts in emissions, they may need to pair them with measures that prevent the effective price of energy from falling, such as carbon taxes, or that shift supply towards renewable sources. Neither is painless: a tax that bears heavily on poorer households is likely to provoke resistance unless some of the revenue is returned to them. Seen in this light, the rebound effect is less a counsel of despair than a reminder that human behaviour must be considered alongside engineering.",
     "questions": [
       {
         "id": "vstep-r4-01-1",
-        "prompt": "What is the writer's main purpose in the passage?",
+        "prompt": "What is the writer’s main argument in the passage?",
         "options": [
-          "To prove that energy-efficiency programmes waste public money",
-          "To describe the history of the steam engine in Britain",
-          "To explain the rebound effect and consider what it means for energy policy",
-          "To compare energy consumption in rich and poor countries"
+          "Efficiency programmes are futile because they raise total energy demand.",
+          "Rebound matters only in developing economies with many unmet needs.",
+          "Carbon taxes should replace efficiency gains as the main climate tool.",
+          "Efficiency helps, but rebound means other measures are needed too."
         ],
-        "answer": 2,
+        "answer": 3,
         "optionNotes": {
-          "0": "Đây chính là quan điểm tác giả BÁC BỎ ở đoạn 5 (_This conclusion, however, does not follow from the evidence_).",
-          "1": "Động cơ hơi nước chỉ là ví dụ lịch sử ở đoạn 2.",
-          "3": "So sánh nước giàu – nghèo chỉ là một ý trong đoạn 4."
+          "0": "Đây là quan điểm tác giả bác bỏ ở đoạn 5.",
+          "1": "Nói quá: ở nước giàu vẫn mất một phần tiết kiệm, dù khiêm tốn.",
+          "2": "Đảo ý: tác giả đề nghị _pair them with_ (kết hợp), không phải thay thế."
         },
-        "explanation": "Bài định nghĩa hiệu ứng bật lại (đoạn 1), nguồn gốc (đoạn 2), phân loại (đoạn 3), mức độ (đoạn 4), rồi đánh giá hàm ý chính sách (đoạn 5–6: _efficiency cannot carry the burden of climate policy alone_). Phương án 3 bao trùm cả phần giải thích lẫn phần đánh giá.",
-        "theoryTags": ["EN-SK-VSTEP-R4", "EN-SK-READ-MAIN-IDEA"]
+        "explanation": "Đoạn 5 khẳng định hiệu quả năng lượng vẫn thường giảm tiêu thụ ròng, đoạn 6 nói _efficiency cannot carry the burden of climate policy alone_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4",
+          "EN-SK-READ-MAIN-IDEA"
+        ]
       },
       {
         "id": "vstep-r4-01-2",
-        "prompt": "The word “self-evident” in paragraph 1 is closest in meaning to",
+        "prompt": "The word “curb” in paragraph 2 is closest in meaning to",
         "options": [
-          "obvious without needing proof",
-          "proved by careful experiments",
-          "widely disputed",
-          "based on personal experience"
+          "satisfy",
+          "restrain",
+          "measure",
+          "stimulate"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Bẫy từ 'evident/evidence'; nhưng ý câu là điều tưởng hiển nhiên, chưa cần chứng minh — và sau đó bị _Yet_ phản bác.",
-          "2": "Trái nghĩa."
+          "0": "Thỏa mãn là liên tưởng hợp với _appetite_ nhưng trái ý: câu nói về việc kìm lại nhu cầu.",
+          "2": "Câu không bàn về việc đo lường nhu cầu.",
+          "3": "Trái nghĩa; _stimulate_ xuất hiện cuối đoạn để đối lập với _suppress_."
         },
-        "explanation": "_It **seems** self-evident that ..._ rồi đưa ví dụ số học đơn giản, sau đó _Yet economists have long observed ... less straightforward_. Cấu trúc 'tưởng là ... nhưng thực ra' cho thấy _self-evident_ = **hiển nhiên, tự nó đã rõ** (không cần chứng minh).",
-        "theoryTags": ["EN-SK-VSTEP-R4"]
+        "explanation": "_would not curb Britain’s appetite for coal. On the contrary_, mức tiêu thụ còn tăng mạnh; cuối đoạn có cặp _stimulate rather than suppress_ → _curb_ nghĩa là kìm hãm.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
       },
       {
         "id": "vstep-r4-01-3",
-        "prompt": "According to paragraph 2, what did Jevons observe?",
+        "prompt": "According to paragraph 2, why did Jevons think that efficiency could increase demand?",
         "options": [
-          "Britain was running out of coal.",
-          "Steam engines were becoming less efficient over time.",
-          "Industries were replacing coal with other fuels.",
-          "More efficient steam engines led to higher total coal consumption."
-        ],
-        "answer": 3,
-        "explanation": "_improvements in the efficiency of steam engines had not reduced Britain's demand for coal. On the contrary, ... **total coal consumption rose sharply**._ → động cơ hiệu quả hơn lại khiến tổng lượng than tiêu thụ tăng. Ba phương án còn lại không được nhắc, phương án 2 trái với _improvements in the efficiency_.",
-        "theoryTags": ["EN-SK-VSTEP-R4", "EN-SK-READ-DETAIL"]
-      },
-      {
-        "id": "vstep-r4-01-4",
-        "prompt": "The word “it” in paragraph 2 refers to",
-        "options": [
-          "coal",
-          "coal-powered machinery",
-          "Britain's demand",
-          "efficiency"
-        ],
-        "answer": 1,
-        "optionNotes": {
-          "0": "'coal' nằm trong cụm 'coal-powered machinery'; than không 'được áp dụng trong nhiều ngành' theo nghĩa của câu — máy móc chạy bằng than mới được áp dụng."
-        },
-        "explanation": "_because **coal-powered machinery** had become cheaper to run, **it** was adopted in a far wider range of industries_ — chủ ngữ của mệnh đề trước là 'coal-powered machinery'; thứ 'rẻ hơn để vận hành' và 'được nhiều ngành áp dụng' là máy móc.",
-        "theoryTags": ["EN-SK-VSTEP-R4"]
-      },
-      {
-        "id": "vstep-r4-01-5",
-        "prompt": "Which of the following best expresses the meaning of the sentence “Money saved on energy bills is not destroyed; it is spent elsewhere.” in paragraph 3?",
-        "options": [
-          "Money people save on energy is usually used to buy other goods and services, which also use energy.",
-          "People usually keep the money they save on energy in the bank.",
-          "Energy companies lose money when customers use less energy.",
-          "Consumers prefer to spend their savings on more efficient products."
-        ],
-        "answer": 0,
-        "optionNotes": {
-          "1": "Trái với _it is spent elsewhere_.",
-          "3": "Ví dụ trong bài là _a foreign holiday or new electronic devices_ — không nói chúng tiết kiệm năng lượng; ngược lại _each of which carries its own energy cost_."
-        },
-        "explanation": "Câu gốc + câu tiếp theo (_perhaps on a foreign holiday or new electronic devices, each of which carries its own energy cost_) cho thấy tiền tiết kiệm được đem đi chi cho thứ khác, và những thứ đó cũng tiêu tốn năng lượng → đây là hiệu ứng gián tiếp.",
-        "theoryTags": ["EN-SK-VSTEP-R4"]
-      },
-      {
-        "id": "vstep-r4-01-6",
-        "prompt": "Which of the following would be an example of the DIRECT rebound effect as described in paragraph 3?",
-        "options": [
-          "A family uses the money saved on heating to fly abroad on holiday.",
-          "A factory replaces its old machines because they are broken.",
-          "A man buys a more fuel-efficient car and starts driving to places he used to walk to.",
-          "A government introduces a tax on carbon emissions."
+          "It caused the market price of coal itself to rise.",
+          "It was introduced because coal use was already rising.",
+          "It made the work done by energy cheaper to obtain.",
+          "It led industries to burn more fuel in each machine."
         ],
         "answer": 2,
         "optionNotes": {
-          "0": "Đây là hiệu ứng GIÁN TIẾP (indirect): tiền tiết kiệm được tiêu vào việc khác (_a foreign holiday_).",
-          "3": "Thuế carbon là giải pháp chính sách ở đoạn 6, không phải hiệu ứng bật lại."
+          "0": "Bài không nói giá than tăng; thứ rẻ đi là chi phí hiệu dụng của dịch vụ.",
+          "1": "Đảo quan hệ nhân quả: hiệu quả cao hơn dẫn đến tiêu thụ tăng.",
+          "3": "Mỗi máy hiệu quả hơn; tổng tiêu thụ tăng vì nhiều ngành dùng máy hơn."
         },
-        "explanation": "Định nghĩa: _The direct effect occurs when the user of a more efficient product **simply uses it more**_ (ví dụ _choose to drive more often_). Người mua xe tiết kiệm xăng rồi lái xe nhiều hơn (cả những quãng trước đây đi bộ) chính là dùng chính sản phẩm đó nhiều hơn → hiệu ứng trực tiếp.",
-        "theoryTags": ["EN-SK-VSTEP-R4"]
+        "explanation": "_greater efficiency, by lowering the effective cost of the services that energy provides, could stimulate rather than suppress demand._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4",
+          "EN-SK-READ-DETAIL"
+        ]
       },
       {
-        "id": "vstep-r4-01-7",
-        "prompt": "According to paragraph 4, why is the rebound effect relatively small for household appliances in wealthy nations?",
+        "id": "vstep-r4-01-4",
+        "prompt": "Which of the following would be an example of the indirect rebound effect?",
         "options": [
-          "Appliances in wealthy nations are less efficient.",
-          "Energy is more expensive in wealthy nations.",
-          "Governments limit the number of appliances each household may own.",
-          "People there already have about as much of these services as they want."
-        ],
-        "answer": 3,
-        "optionNotes": {
-          "1": "Giá năng lượng ở nước giàu không được so sánh trong bài — kiến thức ngoài lề."
-        },
-        "explanation": "_since demand for services such as refrigeration is already **close to saturation**; few people will buy a second fridge merely because the first one is cheaper to run._ → _saturation_ (bão hòa) = nhu cầu đã gần như được đáp ứng đủ, nên năng lượng rẻ hơn cũng không làm người ta dùng nhiều hơn bao nhiêu.",
-        "theoryTags": ["EN-SK-VSTEP-R4", "EN-SK-READ-DETAIL"]
-      },
-      {
-        "id": "vstep-r4-01-8",
-        "prompt": "The word “unlock” in paragraph 4 is closest in meaning to",
-        "options": [
-          "release",
-          "prevent",
-          "measure",
-          "replace"
+          "A family spends its savings on heating bills on a flight abroad.",
+          "A family heats more rooms after fitting a more efficient boiler.",
+          "A driver makes longer trips after buying an economical car.",
+          "A firm buys efficient lamps because electricity has become dearer."
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "Trái nghĩa; câu dùng _by contrast_ để đối lập với nước giàu (nơi nhu cầu ít tăng) → ở nước đang phát triển nhu cầu tăng mạnh."
+          "1": "Đây là hiệu ứng trực tiếp: dùng chính sản phẩm hiệu quả hơn nhiều hơn.",
+          "2": "Cũng là hiệu ứng trực tiếp, tương tự ví dụ lái xe thường xuyên hơn.",
+          "3": "Đây là phản ứng trước giá tăng, không phải đem tiền tiết kiệm được chi vào việc khác."
         },
-        "explanation": "_where many needs remain unmet, cheaper energy services may **unlock** substantial new demand_ — nghĩa bóng: 'mở khóa' = **giải phóng, làm bùng lên** nhu cầu mới vốn bị kìm hãm (do trước đây quá đắt) → **release**.",
-        "theoryTags": ["EN-SK-VSTEP-R4"]
+        "explanation": "_Money saved on energy bills does not vanish; it is spent elsewhere_, và mỗi khoản chi đó _carries an energy cost of its own_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
       },
       {
-        "id": "vstep-r4-01-9",
-        "prompt": "What is the writer's attitude towards the commentators mentioned in paragraph 5?",
+        "id": "vstep-r4-01-5",
+        "prompt": "What does paragraph 3 imply about the savings forecasts made by engineers?",
         "options": [
-          "He or she fully agrees that efficiency programmes are pointless.",
-          "He or she believes their conclusion is not supported by the evidence.",
-          "He or she has no clear opinion about their argument.",
-          "He or she thinks they are right that backfire happens in most cases."
+          "They deliberately exaggerate what new products can achieve.",
+          "They tend to overlook how users react to lower running costs.",
+          "They are inaccurate because the technology often performs badly.",
+          "They allow for indirect effects but leave out the direct ones."
         ],
         "answer": 1,
         "optionNotes": {
-          "2": "Tác giả nêu quan điểm rất rõ bằng _however_ và lý lẽ phản bác.",
-          "3": "Tác giả nói backfire chỉ xảy ra _in rare cases_."
+          "0": "Bài không nói kỹ sư cố ý phóng đại; chỉ nói về giả định của họ.",
+          "2": "Sai nguyên nhân: vấn đề là hành vi con người, không phải công nghệ kém.",
+          "3": "Giả định hành vi không đổi nghĩa là bỏ qua cả hai loại hiệu ứng."
         },
-        "explanation": "_Some commentators have **seized on** the rebound effect to argue that efficiency programmes are pointless. This conclusion, however, **does not follow from the evidence**._ Động từ _seized on_ (chộp lấy) đã hàm ý phê phán; tác giả sau đó đưa lý lẽ: trừ trường hợp hiếm, hiệu quả năng lượng vẫn giúp giảm tiêu thụ ròng.",
-        "theoryTags": ["EN-SK-VSTEP-R4"]
+        "explanation": "_engineers, whose calculations typically assume that behaviour stays constant_ → dự báo bỏ qua phản ứng của người dùng nên khoản tiết kiệm hiếm khi đạt đủ.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-01-6",
+        "prompt": "The word “latent” in paragraph 4 is closest in meaning to",
+        "options": [
+          "delayed",
+          "excessive",
+          "declining",
+          "hidden"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "_delayed_ là bị hoãn lại; _latent_ là đang tiềm ẩn, chưa bộc lộ.",
+          "1": "Mang ý phê phán sự thừa mứa, trái với việc tác giả cho rằng sự tăng trưởng này không đáng chê.",
+          "2": "Trái với ý nhu cầu có thể tăng mạnh."
+        },
+        "explanation": "_where many needs remain unmet, cheaper energy services may unlock substantial latent demand_ → nhu cầu vốn tiềm ẩn do chưa được đáp ứng, nay được khơi ra.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-01-7",
+        "prompt": "Why does the writer mention lighting a room for study and preserving food?",
+        "options": [
+          "To prove that rebound in poorer countries always leads to backfire",
+          "To argue that wealthy nations have no further use for efficiency",
+          "To show that some extra consumption brings real human benefits",
+          "To explain why demand for refrigeration is close to saturation"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Nói quá: đoạn 4 không khẳng định tiêu thụ tăng vượt mức tiết kiệm.",
+          "1": "Ví dụ nói về nước đang phát triển, không nói nước giàu hết cần hiệu quả năng lượng.",
+          "3": "Ghép sai: bão hòa là đặc điểm của nước giàu, còn ví dụ này nói về lần đầu được sử dụng."
+        },
+        "explanation": "_Such growth is hardly deplorable in itself, as it may mean that a household can light a room for study or preserve food safely for the first time._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-01-8",
+        "prompt": "The word “they” in the sentence “Moreover, they deliver other advantages” in paragraph 5 refers to",
+        "options": [
+          "efficiency improvements",
+          "some commentators",
+          "the cases studied today",
+          "optimistic forecasts"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Các nhà bình luận không phải thứ mang lại chi phí thấp hay sự tiện nghi.",
+          "2": "Đây chỉ là cụm nằm trong mệnh đề chen giữa nói về _backfire_.",
+          "3": "Các dự báo không đem lại chi phí thấp hay sự tiện nghi; thứ đem lại là chính những cải tiến hiệu quả."
+        },
+        "explanation": "_efficiency improvements still yield a net reduction in energy use_, câu sau _Moreover, they deliver other advantages_ tiếp tục nói về chủ ngữ đó.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-01-9",
+        "prompt": "Which of the following is NOT stated or suggested in paragraphs 5 and 6?",
+        "options": [
+          "Efficiency can be worthwhile even if it saves less than forecast.",
+          "Backfire is now the usual result of efficiency programmes.",
+          "Returning tax revenue may reduce opposition to a carbon tax.",
+          "Cleaner sources of supply can help technical gains cut emissions."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Có nêu: _still yield a net reduction in energy use, albeit a smaller one than anticipated_.",
+          "2": "Có gợi ý: thuế dễ bị phản đối _unless some of the revenue is returned to them_.",
+          "3": "Có nêu: _shift supply towards renewable sources_."
+        },
+        "explanation": "Đoạn 5 nói backfire _appears to be uncommon in the cases most often studied today_, nên ý coi đó là kết quả thông thường trái với bài.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4",
+          "EN-SK-READ-DETAIL"
+        ]
       },
       {
         "id": "vstep-r4-01-10",
-        "prompt": "Which of the following is NOT suggested in paragraph 6 as a way to make efficiency gains lead to real reductions in emissions?",
+        "prompt": "The writer’s attitude towards using efficiency to address climate change is best described as",
         "options": [
-          "Introducing carbon taxes",
-          "Moving energy supply towards renewable sources",
-          "Keeping the price of energy from falling",
-          "Banning appliances that use a lot of energy"
+          "enthusiastic and free of reservations",
+          "deeply pessimistic about its prospects",
+          "strictly neutral about what should be done",
+          "supportive but aware of its limits"
         ],
         "answer": 3,
-        "explanation": "Đoạn 6: _measures that prevent the price of energy from falling, such as carbon taxes_ (phương án 1 và 3), _or that shift supply towards renewable sources_ (phương án 2). Việc **cấm thiết bị tốn năng lượng** không được đề cập → đáp án.",
-        "theoryTags": ["EN-SK-VSTEP-R4", "EN-SK-READ-DETAIL"]
+        "optionNotes": {
+          "0": "Bỏ qua câu _efficiency cannot carry the burden of climate policy alone_.",
+          "1": "Trái với _less a counsel of despair_.",
+          "2": "Tác giả nêu quan điểm rõ ràng và đề xuất biện pháp đi kèm."
+        },
+        "explanation": "Tác giả bảo vệ giá trị của hiệu quả năng lượng (đoạn 5) nhưng nhấn mạnh nó không thể một mình gánh chính sách khí hậu (đoạn 6).",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-r4-02",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 5,
+    "examPart": "vstep.reading.R4",
+    "title": "The Quiet Power of the Default",
+    "passage": "Most of us like to believe that our important decisions reflect what we actually want. Whether to save for old age, to register as an organ donor or to share personal data with a company are surely matters on which any reasonable adult holds a view. Research in behavioural economics suggests that this picture is, at best, incomplete. In a striking range of situations, what people end up doing depends heavily on the default: the outcome that follows if they do nothing at all.\nWorkplace pensions illustrate this. Where employees must complete a form in order to join a savings plan, many postpone the task for months or years, even when their employer offers to add money of its own. Where they are enrolled automatically and must complete a form in order to leave, the great majority remain. The options are identical in both cases, and so is the freedom to choose between them. Only the starting point has moved, yet participation changes dramatically.\nSeveral explanations have been proposed, and they are not mutually exclusive. The most obvious is inertia: filling in forms is tedious, and tomorrow always seems a better day for it. A second is that people read the default as a recommendation, reasoning that whoever designed the system must have had grounds for setting it that way. A third draws on loss aversion, the tendency to feel a loss more keenly than a gain of equal size. Once an arrangement is regarded as one's own, abandoning it feels like giving something up, so the alternative has to appear considerably better before it seems worth taking.\nGovernments have been attracted by these findings and see in the default a tool that is inexpensive and, since nobody is compelled to do anything, apparently respectful of liberty. The approach is often described as a nudge. Yet its very effectiveness is what troubles critics. If a policy works largely because people are not paying attention, can their silence be treated as consent? A default that serves most citizens well may quietly serve others badly; a low-paid worker burdened with expensive debt, for example, might be wiser to repay it than to remain in a pension plan she never consciously chose. Moreover, the same device is available to anyone who designs a form. A firm that ticks the box for marketing emails in advance is exploiting precisely the habits that a pension scheme relies on.\nNor should this power be overstated. Defaults matter less when people hold firm preferences, when the stakes are obvious to them or when they distrust whoever set the option. In organ donation, countries that presume consent usually have far more people formally counted as willing donors, but this has not always translated into a comparable rise in transplants, which also depend on staff, equipment and conversations with grieving families. A register is no substitute for the system behind it.\nAbandoning defaults is not an option, for every form must specify what happens when it is left blank, and declining to think about the matter merely means choosing carelessly. The more defensible position is that those who set defaults bear a responsibility for them: to choose what most affected people would plausibly want on reflection, to say openly what has been chosen and to make departing from it genuinely easy. Where preferences differ sharply and the consequences are serious, it may be better still to require an active choice.",
+    "questions": [
+      {
+        "id": "vstep-r4-02-1",
+        "prompt": "Which of the following would be the most suitable title for the passage?",
+        "options": [
+          "Defaults: Their Power, Their Limits and Their Responsible Use",
+          "Nudging: How Governments Secretly Take Away Our Freedom of Choice",
+          "Why So Many Employees Fail to Save Enough Money for Their Old Age",
+          "The Myth of the Default: Why Its Effects Have Been Greatly Exaggerated"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Nói quá: không ai bị ép buộc, và tác giả không kết luận rằng tự do bị tước đoạt.",
+          "2": "Lương hưu chỉ là ví dụ minh họa ở đoạn 2.",
+          "3": "Đúng một nửa: đoạn 5 cảnh báo không nên thổi phồng, nhưng bài không coi sức mạnh của mặc định là chuyện hoang đường."
+        },
+        "explanation": "Bài nêu sức ảnh hưởng của lựa chọn mặc định (đoạn 1–3), việc chính phủ sử dụng và các lo ngại (đoạn 4), giới hạn (đoạn 5), rồi trách nhiệm của người thiết kế (_those who set defaults bear a responsibility for them_). Tiêu đề phải bao quát cả **sức mạnh, giới hạn và cách dùng có trách nhiệm**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4",
+          "EN-SK-READ-MAIN-IDEA"
+        ]
+      },
+      {
+        "id": "vstep-r4-02-2",
+        "prompt": "According to paragraph 2, what distinguishes the two kinds of pension arrangement?",
+        "options": [
+          "How much money the employer is willing to add",
+          "How many options employees are able to choose from",
+          "What happens to employees who take no action",
+          "Whether employees may leave the plan after joining it"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Việc chủ góp thêm tiền được nhắc nhưng không phải điểm khác nhau giữa hai hệ thống.",
+          "1": "Trái bài: _The options are identical in both cases_.",
+          "3": "Quyền lựa chọn như nhau; ở hệ thống tự động vẫn có thể điền đơn để rút."
+        },
+        "explanation": "_The options are identical in both cases, and so is the freedom to choose between them. Only the starting point has moved_. Điểm khác duy nhất là **điều xảy ra khi nhân viên không làm gì**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r4-02-3",
+        "prompt": "The word “tedious” in paragraph 3 is closest in meaning to",
+        "options": [
+          "risky",
+          "boring",
+          "confusing",
+          "costly"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Điền đơn không được mô tả là nguy hiểm; lý do trì hoãn là sự ngại ngần.",
+          "2": "Hợp tình huống điền đơn nhưng _tedious_ nói về sự tẻ nhạt, mất công, không phải khó hiểu.",
+          "3": "Bài không nói điền đơn tốn tiền."
+        },
+        "explanation": "_tedious_ = tẻ nhạt, chán ngắt. Nó giải thích cho _inertia_: việc điền đơn chán nên _tomorrow always seems a better day for it_. Nghĩa là **boring**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-02-4",
+        "prompt": "Which of the following is NOT offered in paragraph 3 as an explanation for the effect of defaults?",
+        "options": [
+          "A reluctance to deal with dull paperwork",
+          "An assumption that the default amounts to advice",
+          "A stronger reaction to losing than to gaining",
+          "A fear of being punished for refusing it"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Có nhắc: đó là _inertia_.",
+          "1": "Có nhắc: _people read the default as a recommendation_.",
+          "2": "Có nhắc: đó là _loss aversion_."
+        },
+        "explanation": "Ba cách giải thích là sức ì, coi mặc định như lời khuyên, và ác cảm mất mát. **Sợ bị phạt** không được nêu.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r4-02-5",
+        "prompt": "The explanation based on loss aversion implies that people are likely to give up a default only if",
+        "options": [
+          "the benefit of changing clearly outweighs what they would lose",
+          "the alternative offers a gain exactly equal to what would be lost",
+          "the designer of the system openly recommends that they should change",
+          "the paperwork needed for leaving has been made much less tedious"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Vì mất mát được cảm nhận mạnh hơn, lợi ích ngang bằng là chưa đủ.",
+          "2": "Đây liên quan đến cách giải thích thứ hai (coi mặc định là lời khuyên), không phải ác cảm mất mát.",
+          "3": "Đây liên quan đến sức ì, không phải ác cảm mất mát."
+        },
+        "explanation": "_the alternative has to appear considerably better before it seems worth taking_, vì bỏ phương án đang có giống như mất đi thứ của mình. Suy ra lợi ích của việc đổi phải **lớn hơn rõ rệt**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-02-6",
+        "prompt": "The word “it” in the phrase “might be wiser to repay it” in paragraph 4 refers to",
+        "options": [
+          "the pension plan",
+          "the expensive debt",
+          "the default option",
+          "her low salary"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Câu so sánh việc trả _it_ với việc ở lại kế hoạch hưu trí, nên _it_ không thể là kế hoạch đó.",
+          "2": "Không ai hoàn trả một lựa chọn mặc định; động từ _repay_ đi với khoản nợ.",
+          "3": "Tiền lương thấp không phải thứ có thể được hoàn trả."
+        },
+        "explanation": "_a low-paid worker burdened with expensive debt, for example, might be wiser to repay it than to remain in a pension plan_. Động từ _repay_ cho thấy _it_ là **khoản nợ**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-02-7",
+        "prompt": "Why does the writer mention a firm that ticks the box for marketing emails in advance?",
+        "options": [
+          "To argue that private companies design forms better than governments",
+          "To give an example of a default that serves most customers very well",
+          "To show that defaults can also serve the interests of their designers",
+          "To prove that pension schemes deliberately mislead their own members"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài không so sánh chất lượng thiết kế giữa công ty và chính phủ.",
+          "1": "Đây là ví dụ về lợi dụng thói quen (_exploiting_), không phải phục vụ khách hàng.",
+          "3": "Nói quá: lương hưu dựa vào cùng thói quen, nhưng bài không nói các quỹ cố tình lừa dối."
+        },
+        "explanation": "_the same device is available to anyone who designs a form_ và công ty đó đang _exploiting precisely the habits that a pension scheme relies on_. Mục đích là cho thấy mặc định **cũng có thể phục vụ lợi ích của người thiết kế**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-02-8",
+        "prompt": "The word “presume” in paragraph 5 is closest in meaning to",
+        "options": [
+          "request",
+          "record",
+          "require",
+          "assume"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Nếu phải xin phép thì đã không còn là mặc nhiên coi là đồng ý.",
+          "1": "Ghi lại sự đồng ý đã được bày tỏ khác với việc coi như đã đồng ý.",
+          "2": "Bắt buộc phải đồng ý trái với việc người dân không bị ép."
+        },
+        "explanation": "_countries that presume consent_ = các nước **mặc nhiên coi** là người dân đồng ý. _presume_ = **assume**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-02-9",
+        "prompt": "What does the passage suggest about countries that presume consent to organ donation?",
+        "options": [
+          "Presumed consent has generally led to a fall in the number of transplants.",
+          "A larger donor register does not by itself ensure many more transplants.",
+          "Their hospitals are usually better equipped than hospitals in other places.",
+          "Families there are no longer consulted before any organs are removed."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bài chỉ nói không phải lúc nào cũng tăng tương xứng, không nói số ca ghép giảm.",
+          "2": "Bài nói ghép tạng phụ thuộc vào thiết bị, không so sánh trang bị giữa các nước.",
+          "3": "Bài nêu việc trò chuyện với gia đình là một yếu tố của ghép tạng, không nói đã bỏ."
+        },
+        "explanation": "_this has not always translated into a comparable rise in transplants_ và _A register is no substitute for the system behind it_. Tức là **danh sách lớn hơn tự nó chưa bảo đảm nhiều ca ghép hơn**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-02-10",
+        "prompt": "Which of the following best describes the writer's position on the use of defaults?",
+        "options": [
+          "They are basically harmless, since people remain free to reject them.",
+          "They are manipulative, so every decision should require an active choice.",
+          "They cannot be avoided, so those who set them should be accountable.",
+          "They are highly effective, so there is no need to explain how they are set."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Tác giả nêu rõ mặc định có thể gây hại cho một số người dù họ vẫn có quyền từ chối.",
+          "1": "Nói quá: yêu cầu chủ động chọn chỉ nên cân nhắc khi sở thích khác biệt lớn và hậu quả nghiêm trọng.",
+          "3": "Trái bài: một trách nhiệm là _to say openly what has been chosen_."
+        },
+        "explanation": "Đoạn cuối: bỏ mặc định là điều không thể (_Abandoning defaults is not an option_), và _those who set defaults bear a responsibility for them_. Lập trường là **không tránh được nên người đặt ra phải chịu trách nhiệm**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-r4-03",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 5,
+    "examPart": "vstep.reading.R4",
+    "title": "Why the Original Still Matters",
+    "passage": "Imagine that a much-loved painting in a national gallery has been admired by visitors for half a century. One morning, laboratory tests reveal that it is a copy, executed with such skill that no expert had ever suspected it. The colours, the composition and the expression on the sitter's face are exactly what they were the day before. Yet the queues would probably vanish, and the work might be quietly removed to a storeroom. The puzzle is why a discovery that alters nothing we can see should alter so profoundly what we feel.\nOne answer, which has an appealing toughness about it, is that it should not. On this view, the value of a painting lies entirely in the experience it offers to the eye. If two objects offer the same experience, preferring one of them is mere snobbery, or a confusion of art with the stock market. The critic who dismisses the picture after praising it has revealed that he was responding to the label rather than to the paint.\nThe argument is harder to resist than defenders of originals sometimes admit. Reputation undoubtedly colours perception. But the argument rests on an assumption that deserves scrutiny, namely that looking at a painting is like tasting a drink, where all that counts is the sensation produced. We do not ordinarily treat human achievements in this way. A recording of a pianist that has been secretly assembled from hundreds of separate attempts may sound identical to a flawless live performance, but a listener who learns the truth has not been foolish to feel let down. What he admired was something a person had apparently done.\nPaintings, similarly, are records of decisions. When we admire an original, we are not merely registering a pleasing arrangement of shapes; we are following the choices of someone who did not know in advance how the picture would turn out, who might have placed a hand elsewhere or left the background bare. A copyist, however gifted, faces a different problem: not what the picture should be, but how to reproduce what it already is. The surfaces may match while the achievements differ enormously.\nThis line of defence has limits that ought to be acknowledged. It cannot justify the extravagant prices paid for minor works by celebrated artists, which owe far more to scarcity and status than to any remarkable decisions visible in them. Nor does it imply that copies are worthless. A good reproduction can teach, console and delight. Moreover, the boundary is not always sharp: many historical workshops produced pictures in which a master's assistants did much of the painting, and insisting on a single authentic hand would misdescribe how such works were made.\nStill, these complications refine the case rather than defeat it. The disappointed visitor need not be a snob. He thought he was in the presence of one kind of act and has learned that he was in the presence of another. His eyes receive the same information as before, but seeing, where art is concerned, has never been only a matter of what reaches the eyes. It also depends on what we understand ourselves to be looking at, and there is nothing irrational in allowing that understanding to change what we find there.",
+    "questions": [
+      {
+        "id": "vstep-r4-03-1",
+        "prompt": "What is the writer's main purpose in the passage?",
+        "options": [
+          "To explain how laboratories detect forged works in galleries",
+          "To show that copies of paintings have no artistic value at all",
+          "To criticise the high prices that are charged in the art market",
+          "To argue that caring about authenticity can be reasonable"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Xét nghiệm chỉ là một chi tiết trong tình huống giả định ở đoạn 1.",
+          "1": "Đoạn 5 nói rõ _Nor does it imply that copies are worthless_.",
+          "2": "Giá cao của tác phẩm nhỏ chỉ được nêu như một giới hạn của lập luận."
+        },
+        "explanation": "Tác giả nêu câu hỏi (đoạn 1), quan điểm đối lập (đoạn 2), phản biện và thừa nhận giới hạn, rồi kết luận _there is nothing irrational in allowing that understanding to change what we find there_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4",
+          "EN-SK-READ-MAIN-IDEA"
+        ]
+      },
+      {
+        "id": "vstep-r4-03-2",
+        "prompt": "According to the view described in paragraph 2, a painting's value depends on",
+        "options": [
+          "the reputation of whoever produced it",
+          "what it offers the viewer visually",
+          "the price that buyers are prepared to pay",
+          "the judgement of experienced art critics"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Theo quan điểm này, dựa vào danh tiếng là phản ứng với _the label_, không phải giá trị thật.",
+          "2": "Quan điểm này coi đó là lẫn lộn nghệ thuật với thị trường chứng khoán.",
+          "3": "Nhà phê bình trong đoạn 2 bị chê là chỉ phản ứng với nhãn tên."
+        },
+        "explanation": "_the value of a painting lies entirely in the experience it offers to the eye._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r4-03-3",
+        "prompt": "The word “scrutiny” in paragraph 3 is closest in meaning to",
+        "options": [
+          "strong support",
+          "immediate rejection",
+          "careful examination",
+          "wider publicity"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Ngay sau đó tác giả phản bác giả định này, nên không phải ủng hộ.",
+          "1": "Tác giả đề nghị xem xét kỹ; từ này không có nghĩa là bác bỏ.",
+          "3": "Không liên quan đến việc phổ biến giả định."
+        },
+        "explanation": "_the argument rests on an assumption that deserves scrutiny_: giả định đáng được soi xét cẩn thận, rồi tác giả phân tích nó.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-03-4",
+        "prompt": "Why does the writer mention the recording of a pianist?",
+        "options": [
+          "To show that how a result was achieved can affect its worth",
+          "To suggest that recorded music is a lower form of art than painting",
+          "To prove that most listeners are unable to judge musical quality",
+          "To complain that today's pianists are less skilled than earlier ones"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không có so sánh hơn kém giữa hai loại hình.",
+          "2": "Ví dụ không nhằm chê khả năng nghe; bản ghi vốn nghe giống hệt.",
+          "3": "Bài không so sánh các thế hệ nghệ sĩ."
+        },
+        "explanation": "Bản ghi ghép _may sound identical to a flawless live performance_ nhưng người nghe thất vọng là có lý vì _What he admired was something a person had apparently done._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-03-5",
+        "prompt": "According to paragraph 4, how does a copyist's task differ from that of the original painter?",
+        "options": [
+          "The copyist needs far less technical skill in order to succeed.",
+          "The copyist is free to place the figures wherever he likes.",
+          "The copyist is unable to make the two surfaces look alike.",
+          "The copyist is not deciding what the picture ought to be."
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài nói _however gifted_ và không hề cho rằng cần ít kỹ năng hơn.",
+          "1": "Người chép phải tái tạo đúng cái đã có.",
+          "2": "Bài nói _The surfaces may match_."
+        },
+        "explanation": "_A copyist, however gifted, faces a different problem: not what the picture should be, but how to reproduce what it already is._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r4-03-6",
+        "prompt": "The word “It” in “It cannot justify the extravagant prices” (paragraph 5) refers to",
+        "options": [
+          "the line of defence",
+          "the original painting",
+          "a good reproduction",
+          "the art market"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Câu đang nói về khả năng biện minh của một lập luận, và câu trước không nhắc bức tranh nào.",
+          "2": "Bản sao tốt chỉ được nhắc ở câu sau đó.",
+          "3": "Cụm này không xuất hiện ở câu trước."
+        },
+        "explanation": "_This line of defence has limits that ought to be acknowledged. It cannot justify the extravagant prices_: đại từ thay cho _This line of defence_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-03-7",
+        "prompt": "Which of the following is NOT mentioned in paragraph 5 as a point that should be acknowledged?",
+        "options": [
+          "Certain prices reflect rarity more than artistic merit.",
+          "Reproductions can be of real benefit to viewers.",
+          "Some forgeries are better painted than the originals.",
+          "Some works were painted by more than one person."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Có nêu: _owe far more to scarcity and status_.",
+          "1": "Có nêu: _A good reproduction can teach, console and delight_.",
+          "3": "Có nêu: _a master's assistants did much of the painting_."
+        },
+        "explanation": "Đoạn 5 nêu giá do khan hiếm và địa vị, giá trị của bản sao, và tranh xưởng nhiều người vẽ. Không nói bản giả nào vẽ đẹp hơn nguyên tác.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r4-03-8",
+        "prompt": "What is the writer's attitude towards the argument presented in paragraph 2?",
+        "options": [
+          "It is obviously foolish and hardly deserves to be discussed.",
+          "It has real force but relies on a doubtful assumption.",
+          "It is entirely convincing and cannot really be answered.",
+          "It was persuasive in the past but is now out of date."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Tác giả thừa nhận nó _harder to resist than defenders of originals sometimes admit_.",
+          "2": "Tác giả phản bác bằng ví dụ bản ghi âm và hội họa như chuỗi quyết định.",
+          "3": "Bài không bàn lập luận này cũ hay mới."
+        },
+        "explanation": "_The argument is harder to resist than defenders of originals sometimes admit_ nhưng _the argument rests on an assumption that deserves scrutiny_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-03-9",
+        "prompt": "It can be inferred that the writer would regard a picture painted partly by a master's assistants as",
+        "options": [
+          "a kind of forgery that galleries ought to place in storage",
+          "less valuable than a good modern reproduction of it",
+          "proof that the idea of authenticity should be abandoned",
+          "not necessarily a fake, despite involving several hands"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Tác giả coi đó là cách làm việc thực tế của xưởng, không phải giả mạo.",
+          "1": "Bài không so sánh giá trị như vậy.",
+          "2": "Đoạn 6 nói những phức tạp này _refine the case rather than defeat it_."
+        },
+        "explanation": "_insisting on a single authentic hand would misdescribe how such works were made_ → tranh có trợ lý tham gia không vì thế mà là đồ giả.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
+      },
+      {
+        "id": "vstep-r4-03-10",
+        "prompt": "What does the final paragraph imply about the experience of looking at art?",
+        "options": [
+          "Our eyes pick up new details once a fake has been exposed.",
+          "Knowledge about a work may legitimately shape how we see it.",
+          "A trained viewer can always sense whether a work is genuine.",
+          "Feelings about art ought to be kept apart from facts about it."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bài nói mắt nhận _the same information as before_.",
+          "2": "Tình huống đoạn 1 cho thấy không chuyên gia nào từng nghi ngờ.",
+          "3": "Điều này trái ngược với kết luận của tác giả."
+        },
+        "explanation": "_It also depends on what we understand ourselves to be looking at, and there is nothing irrational in allowing that understanding to change what we find there._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R4"
+        ]
       }
     ]
   }

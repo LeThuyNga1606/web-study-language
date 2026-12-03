@@ -20,10 +20,10 @@ function taskHref(course: string, href: string) {
   return href ? `/${course}/${href}` : undefined;
 }
 
-export function PlanView({ course, courseId, lessons, mockId }: { course: string; courseId: string; lessons: PlanLessonMeta[]; mockId?: string }) {
+export function PlanView({ course, courseId, lessons, mockIds }: { course: string; courseId: string; lessons: PlanLessonMeta[]; mockIds: string[] }) {
   const data = useCourseData(courseId);
   if (!data) return <div className="h-96 animate-pulse rounded-2xl bg-card" />;
-  const res = planFromData(data, lessons, mockId);
+  const res = planFromData(data, lessons, mockIds);
   if (!res)
     return (
       <div className="rounded-2xl border-2 border-dashed border-accent/40 bg-accent-soft/40 p-6 text-center">

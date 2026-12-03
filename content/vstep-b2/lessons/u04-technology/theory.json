@@ -6,7 +6,7 @@
     "group": "Mệnh đề quan hệ",
     "title": "Mệnh đề quan hệ xác định (who, which, that, whose, where, when)",
     "anchor": "menh-de-quan-he-xac-dinh",
-    "summary": "**Mệnh đề quan hệ xác định** (không có dấu phẩy) cho biết **người/vật nào** đang được nói tới: **who/that** (người), **which/that** (vật), **whose** (sở hữu), **where** (nơi chốn), **when** (thời gian). Khi đại từ là **tân ngữ** thì có thể **bỏ**; khi là **chủ ngữ** thì phải giữ.",
+    "summary": "Mệnh đề quan hệ xác định (không có dấu phẩy) cho biết người/vật nào đang được nói tới: who/that (người), which/that (vật), whose (sở hữu), where (nơi chốn), when (thời gian). Khi đại từ là tân ngữ thì có thể bỏ; khi là chủ ngữ thì phải giữ.",
     "source": "English Grammar Profile: Relative clauses — defining (B1–B2)",
     "intro": "Tiếng Việt dùng chữ “mà” (_cái điện thoại mà tôi mua_) và đặt mệnh đề phụ sau danh từ — gần giống tiếng Anh. Điểm khác là tiếng Anh phải **chọn đại từ theo danh từ đứng trước** (người hay vật) và **theo vai trò trong mệnh đề** (chủ ngữ, tân ngữ, sở hữu). Một lỗi cực kỳ phổ biến của người Việt là **nhắc lại đại từ/tân ngữ** (_the app which I use it_) vì tiếng Việt vẫn nói được “cái ứng dụng mà tôi dùng nó”.",
     "forms": [
@@ -37,7 +37,7 @@
     ],
     "usage": [
       "**who** hoặc **that** cho người, **which** hoặc **that** cho vật. Trong văn viết trang trọng nên ưu tiên **who** (người) và **which** (vật); **that** phổ biến hơn trong nói.",
-      "Dùng **that** (không dùng which) sau **all, everything, something, nothing, the only, the first, so sánh nhất**: _Everything that you see online is not true._, _the best app that I have ever used_.",
+      "Ưu tiên **that** (thay vì which) sau **all, everything, something, nothing, the only, the first, so sánh nhất** (nếu chỉ người vẫn dùng được who): _Everything that you see online is not true._, _the best app that I have ever used_.",
       "**Bỏ được đại từ** khi nó là **tân ngữ** của động từ trong mệnh đề (sau đại từ là một chủ ngữ mới): _The tablet (that) she gave me is useless._ **Không bỏ được** khi nó là chủ ngữ (sau đại từ là động từ): _The tablet **that** broke yesterday …_",
       "**whose** + danh từ thay cho tính từ sở hữu (his/her/their/its): _a company whose website crashes often_ — luôn có **danh từ** theo ngay sau _whose_.",
       "**where** thay cho _in/at which_ (nơi chốn), **when** thay cho _on/in which_ (thời gian), **why** đứng sau _the reason_: _the day when I got my first smartphone_, _the reason why many people prefer online shopping_.",
@@ -132,15 +132,22 @@
         "skill": "grammar",
         "difficulty": 1,
         "prompt": "The students ___ got the highest marks received a free tablet.",
-        "options": ["who", "whose", "whom", "where"],
-        "answer": 0,
+        "options": [
+          "where",
+          "who",
+          "whom",
+          "whose"
+        ],
+        "answer": 1,
         "optionNotes": {
-          "1": "_whose_ phải có danh từ theo sau (whose marks…); ở đây theo sau là động từ _got_.",
+          "0": "_where_ chỉ nơi chốn, không thay cho người.",
           "2": "_whom_ chỉ làm tân ngữ; chỗ này đại từ là chủ ngữ của _got_.",
-          "3": "_where_ chỉ nơi chốn, không thay cho người."
+          "3": "_whose_ phải có danh từ theo sau (whose marks…); ở đây theo sau là động từ _got_."
         },
         "explanation": "Danh từ chỉ **người** (the students) và đại từ làm **chủ ngữ** của _got_ → **who** (hoặc that).",
-        "theoryTags": ["EN-GR-REL-DEFINING"]
+        "theoryTags": [
+          "EN-GR-REL-DEFINING"
+        ]
       },
       {
         "id": "u04-tq02",
@@ -150,7 +157,9 @@
         "statement": "Câu sau đúng ngữ pháp: “The app which I downloaded it yesterday is very useful.”",
         "answer": false,
         "explanation": "Sai: _which_ đã là tân ngữ của _downloaded_, nên **không nhắc lại _it_**. Câu đúng: _The app (which/that) I downloaded yesterday is very useful._",
-        "theoryTags": ["EN-GR-REL-DEFINING"]
+        "theoryTags": [
+          "EN-GR-REL-DEFINING"
+        ]
       },
       {
         "id": "u04-tq03",
@@ -158,15 +167,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "Everything ___ you share online can be seen by other people.",
-        "options": ["that", "what", "who", "whose"],
+        "options": [
+          "that",
+          "whose",
+          "what",
+          "who"
+        ],
         "answer": 0,
         "optionNotes": {
-          "1": "_what_ không dùng làm đại từ quan hệ sau _everything_ (_what_ đã có nghĩa “thứ mà”).",
-          "2": "_who_ chỉ người, mà _everything_ chỉ vật.",
-          "3": "_whose_ cần danh từ theo sau."
+          "1": "_whose_ cần danh từ theo sau.",
+          "2": "_what_ không dùng làm đại từ quan hệ sau _everything_ (_what_ đã có nghĩa “thứ mà”).",
+          "3": "_who_ chỉ người, mà _everything_ chỉ vật."
         },
         "explanation": "Sau **everything, all, nothing, something, the only…** đại từ quan hệ chuẩn là **that**.",
-        "theoryTags": ["EN-GR-REL-DEFINING"]
+        "theoryTags": [
+          "EN-GR-REL-DEFINING"
+        ]
       }
     ]
   },
@@ -177,7 +193,7 @@
     "group": "Mệnh đề quan hệ",
     "title": "Mệnh đề quan hệ không xác định (dấu phẩy, which chỉ cả mệnh đề)",
     "anchor": "menh-de-quan-he-khong-xac-dinh",
-    "summary": "**Mệnh đề không xác định** chỉ **thêm thông tin phụ** về danh từ đã rõ nghĩa, được ngăn bằng **dấu phẩy** hai đầu. Dùng **who, whom, which, whose, where, when** — **không dùng that**, **không được bỏ đại từ**. **, which** còn có thể nói về **cả mệnh đề đứng trước**.",
+    "summary": "Mệnh đề không xác định chỉ thêm thông tin phụ về danh từ đã rõ nghĩa, được ngăn bằng dấu phẩy hai đầu. Dùng who, whom, which, whose, where, when — không dùng that, không được bỏ đại từ. , which còn có thể nói về cả mệnh đề đứng trước.",
     "source": "English Grammar Profile: Relative clauses — non-defining (B2)",
     "intro": "Cách phân biệt: nếu bỏ mệnh đề đi mà **câu vẫn rõ nghĩa** (danh từ đã đủ xác định: tên riêng, vật duy nhất, hoặc đã có từ my/this/that) thì đó là mệnh đề **không xác định** và phải có **dấu phẩy**. Trong văn viết học thuật, kiểu mệnh đề này giúp thêm thông tin, nhận xét hoặc kết quả mà không phải tách thành câu mới — rất hợp với bài luận Task 2. Khi nói, ta **ngắt hơi** ở chỗ dấu phẩy.",
     "forms": [
@@ -234,8 +250,8 @@
         "translation": "Công ty có 3.000 nhân viên, phần lớn trong số họ làm việc từ xa."
       },
       {
-        "text": "In 2007, when the first smartphone with a touch screen was released, few people expected such a big change.",
-        "translation": "Năm 2007, khi chiếc điện thoại màn hình cảm ứng đầu tiên ra mắt, ít ai ngờ có thay đổi lớn đến vậy."
+        "text": "In 2007, when the first iPhone was released, few people expected such a big change.",
+        "translation": "Năm 2007, khi chiếc iPhone đầu tiên ra mắt, ít ai ngờ có thay đổi lớn đến vậy."
       }
     ],
     "contrasts": [
@@ -290,19 +306,21 @@
         "difficulty": 2,
         "prompt": "Which sentence is correct?",
         "options": [
+          "Hanoi, which it is the capital of Vietnam, has many tech start-ups.",
           "Hanoi, that is the capital of Vietnam, has many tech start-ups.",
-          "Hanoi, which is the capital of Vietnam, has many tech start-ups.",
           "Hanoi which is the capital of Vietnam, has many tech start-ups.",
-          "Hanoi, which it is the capital of Vietnam, has many tech start-ups."
+          "Hanoi, which is the capital of Vietnam, has many tech start-ups."
         ],
-        "answer": 1,
+        "answer": 3,
         "optionNotes": {
-          "0": "Không dùng _that_ sau dấu phẩy.",
-          "2": "Thiếu dấu phẩy trước _which_ (mệnh đề không xác định cần phẩy hai đầu).",
-          "3": "Thừa _it_: _which_ đã là chủ ngữ của _is_."
+          "0": "Thừa _it_: _which_ đã là chủ ngữ của _is_.",
+          "1": "Không dùng _that_ sau dấu phẩy.",
+          "2": "Thiếu dấu phẩy trước _which_ (mệnh đề không xác định cần phẩy hai đầu)."
         },
         "explanation": "_Hanoi_ là tên riêng → mệnh đề không xác định: **dấu phẩy hai đầu + which**, không dùng that, không thừa đại từ.",
-        "theoryTags": ["EN-GR-REL-NONDEFINING"]
+        "theoryTags": [
+          "EN-GR-REL-NONDEFINING"
+        ]
       },
       {
         "id": "u04-tq05",
@@ -312,7 +330,9 @@
         "statement": "Có thể bỏ đại từ quan hệ trong câu: “My laptop, which I bought last year, is slow.” → “My laptop, I bought last year, is slow.”",
         "answer": false,
         "explanation": "Sai. Chỉ mệnh đề **xác định** mới bỏ được đại từ làm tân ngữ. Với mệnh đề **không xác định** (có dấu phẩy) đại từ **bắt buộc giữ**.",
-        "theoryTags": ["EN-GR-REL-NONDEFINING"]
+        "theoryTags": [
+          "EN-GR-REL-NONDEFINING"
+        ]
       },
       {
         "id": "u04-tq06",
@@ -320,9 +340,13 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "She said she had never used a smartphone, ___ I found hard to believe.",
-        "accepted": ["which"],
+        "accepted": [
+          "which"
+        ],
         "explanation": "Đại từ quan hệ nói về **cả mệnh đề trước** (việc cô ấy chưa từng dùng smartphone) → **, which**. Không dùng _that_ hoặc _what_ ở vị trí này.",
-        "theoryTags": ["EN-GR-REL-NONDEFINING"]
+        "theoryTags": [
+          "EN-GR-REL-NONDEFINING"
+        ]
       }
     ]
   },
@@ -333,7 +357,7 @@
     "group": "Mệnh đề quan hệ",
     "title": "Rút gọn mệnh đề quan hệ (V-ing, V-ed, to V, cụm đồng vị)",
     "anchor": "rut-gon-menh-de-quan-he",
-    "summary": "Khi đại từ quan hệ là **chủ ngữ**, có thể **rút gọn**: bỏ đại từ + trợ động từ, giữ **V-ing** (chủ động), **V-ed/V3** (bị động); dùng **to V** sau _the first/last/only/so sánh nhất_; hoặc bỏ cả _who is/which is_ trước cụm giới từ/tính từ. Mệnh đề không xác định có thể rút thành **cụm danh từ đồng vị**.",
+    "summary": "Khi đại từ quan hệ là chủ ngữ, có thể rút gọn: bỏ đại từ + trợ động từ, giữ V-ing (chủ động), V-ed/V3 (bị động); dùng to V sau the first/last/only/so sánh nhất; hoặc bỏ cả who is/which is trước cụm giới từ/tính từ. Mệnh đề không xác định có thể rút thành cụm danh từ đồng vị.",
     "source": "English Grammar Profile: Reduced relative clauses / participle clauses (B2)",
     "intro": "Rút gọn làm câu **ngắn gọn, tự nhiên** hơn, rất hay gặp trong văn viết học thuật và đề Đọc. Điều kiện cốt lõi: **đại từ quan hệ phải là chủ ngữ** của mệnh đề. Nếu đại từ là tân ngữ (_the app which I use_) thì không rút gọn mà **bỏ đại từ**. Quy tắc nhanh: **chủ động → V-ing; bị động → V-ed**.",
     "forms": [
@@ -361,7 +385,7 @@
     "usage": [
       "**V-ing** thay mệnh đề **chủ động** có nghĩa **đang/thường xuyên** (không phải một việc đã xong): _the students using this software_ = _the students who use / are using this software_.",
       "**V-ed (V3)** thay mệnh đề **bị động**: _a message sent last night_ = _a message which was sent last night_; _products made in Vietnam_.",
-      "Với **động từ trạng thái** (live, work, have…) vẫn rút được bằng V-ing: _people living in big cities_, _employees working remotely_.",
+      "Với **động từ chỉ trạng thái hoặc thói quen** (live, work, have…) vẫn rút được bằng V-ing: _people living in big cities_, _employees working remotely_.",
       "Sau **the first, the second, the last, the only, so sánh nhất** thường rút thành **to V**: _the first company to launch a 5G phone_.",
       "Có thể **bỏ who is/which is** khi theo sau là **cụm giới từ hoặc tính từ**: _the laptop on the desk_, _students interested in technology_.",
       "Mệnh đề **không xác định** rút gọn vẫn giữ dấu phẩy: _My sister, working as a programmer, …_; _Hanoi, the capital of Vietnam, …_",
@@ -392,9 +416,9 @@
         "note": "= students who are interested in…"
       },
       {
-        "text": "Python, a programming language created in the 1990s, is popular among beginners.",
-        "translation": "Python, một ngôn ngữ lập trình ra đời vào những năm 1990, rất phổ biến với người mới học.",
-        "note": "Cụm đồng vị + rút gọn bị động (created…)."
+        "text": "Python, a programming language first released in 1991, is popular among beginners.",
+        "translation": "Python, một ngôn ngữ lập trình được phát hành lần đầu năm 1991, rất phổ biến với người mới học.",
+        "note": "Cụm đồng vị + rút gọn bị động (released…)."
       }
     ],
     "contrasts": [
@@ -433,7 +457,7 @@
         "explain": "Sau _the first/last/only_ nên dùng **to V**; ngoài ra _who build_ sai chia động từ."
       }
     ],
-    "examTip": "Đề thi VSTEP, đặc biệt phần **Đọc**, thường gài câu có cụm rút gọn để kiểm tra bạn hiểu **ai làm gì** (_the researchers conducting the study…_, _a survey carried out in 2023_). Trong **Viết**, mỗi bài nên có 2–3 cụm rút gọn để câu đa dạng, nhưng luôn kiểm tra: (1) đại từ có phải chủ ngữ không? (2) chủ động hay bị động? (3) có phải việc đã xong một lần không? Nếu không chắc thì giữ nguyên mệnh đề đầy đủ — an toàn hơn.",
+    "examTip": "Trong phần **Đọc**, bạn sẽ gặp nhiều cụm rút gọn, cần hiểu đúng **ai làm gì** (_the researchers conducting the study…_, _a survey carried out in 2023_). Trong **Viết**, mỗi bài nên có 2–3 cụm rút gọn để câu đa dạng, nhưng luôn kiểm tra: (1) đại từ có phải chủ ngữ không? (2) chủ động hay bị động? (3) có phải việc đã xong một lần không? Nếu không chắc thì giữ nguyên mệnh đề đầy đủ — an toàn hơn.",
     "scoringPhrases": [
       "Children spending hours on social media may suffer from sleep problems.",
       "Personal data collected by companies should be strictly protected.",
@@ -448,15 +472,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "The email ___ to all staff yesterday contained a virus.",
-        "options": ["sent", "sending", "to send", "was sent"],
+        "options": [
+          "sent",
+          "was sent",
+          "to send",
+          "sending"
+        ],
         "answer": 0,
         "optionNotes": {
-          "1": "_sending_ là chủ động — email không tự gửi đi; nó **được gửi**.",
+          "1": "Câu đã có động từ chính _contained_; _was sent_ sẽ tạo hai động từ chính liền nhau, sai cấu trúc (trừ khi có who/which).",
           "2": "_to send_ chỉ dùng sau the first/last/only…, không hợp ở đây.",
-          "3": "Câu đã có động từ chính _contained_; _was sent_ sẽ tạo hai động từ chính liền nhau, sai cấu trúc (trừ khi có who/which)."
+          "3": "_sending_ là chủ động — email không tự gửi đi; nó **được gửi**."
         },
         "explanation": "Rút gọn từ _the email **which was sent** to all staff yesterday_ → bị động → **V-ed (sent)**.",
-        "theoryTags": ["EN-GR-REL-REDUCED"]
+        "theoryTags": [
+          "EN-GR-REL-REDUCED"
+        ]
       },
       {
         "id": "u04-tq08",
@@ -464,15 +495,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "Who is the girl ___ to the robot over there?",
-        "options": ["talking", "talked", "talk", "is talking"],
-        "answer": 0,
+        "options": [
+          "talked",
+          "talk",
+          "talking",
+          "is talking"
+        ],
+        "answer": 2,
         "optionNotes": {
-          "1": "_talked_ là bị động/quá khứ; cô gái không “bị nói chuyện”.",
-          "2": "Động từ nguyên mẫu không đứng ở vị trí này.",
+          "0": "_talked_ là bị động/quá khứ; cô gái không “bị nói chuyện”.",
+          "1": "Động từ nguyên mẫu không đứng ở vị trí này.",
           "3": "_is talking_ làm câu có hai động từ chia (is … is talking) — chỉ đúng nếu có _who_: _the girl who is talking_."
         },
         "explanation": "Rút gọn từ _the girl who is talking_ → chủ động, đang diễn ra → **V-ing (talking)**.",
-        "theoryTags": ["EN-GR-REL-REDUCED"]
+        "theoryTags": [
+          "EN-GR-REL-REDUCED"
+        ]
       },
       {
         "id": "u04-tq09",
@@ -482,7 +520,9 @@
         "statement": "Câu “The man who won the lottery last year bought a new car.” có thể rút gọn thành “The man winning the lottery last year bought a new car.” mà nghĩa không đổi.",
         "answer": false,
         "explanation": "Sai. _who won … last year_ là **việc đã xong một lần** trong quá khứ; V-ing diễn tả việc **đang diễn ra hoặc thường xuyên** nên làm đổi nghĩa. Giữ nguyên: _The man who won the lottery last year…_",
-        "theoryTags": ["EN-GR-REL-REDUCED"]
+        "theoryTags": [
+          "EN-GR-REL-REDUCED"
+        ]
       }
     ]
   },
@@ -492,7 +532,7 @@
     "kind": "vocabulary",
     "title": "Từ vựng & collocation chủ đề Công nghệ",
     "anchor": "tu-vung-cong-nghe",
-    "summary": "Khoảng 30 từ/cụm B1–B2 về thiết bị, phần mềm, mạng xã hội, quyền riêng tư và tác động của công nghệ. Học theo **collocation** để dùng tự nhiên trong Viết & Nói — xem danh sách đầy đủ ở phần Từ vựng của bài.",
+    "summary": "Khoảng 30 từ/cụm B1–B2 về thiết bị, phần mềm, mạng xã hội, quyền riêng tư và tác động của công nghệ. Học theo collocation để dùng tự nhiên trong Viết & Nói — xem danh sách đầy đủ ở phần Từ vựng của bài.",
     "intro": "Công nghệ là chủ đề **rất hay gặp** ở Writing Task 2 và Speaking Part 3 của VSTEP. Hãy chuẩn bị bộ từ cho **hai phía** của một vấn đề: lợi ích (_convenience, innovation, breakthrough_) và rủi ro (_privacy, data breach, addiction, cyberbullying_). Danh sách đầy đủ kèm phiên âm và ví dụ nằm ở mục **Từ vựng** của bài này.",
     "usage": [
       "**Thiết bị & phần mềm**: _a digital device_, _install / update / upgrade software_, _download an app_, _a user-friendly interface_. Chú ý **software** là danh từ **không đếm được** (_a piece of software_, không phải _a software_).",
@@ -537,7 +577,7 @@
         "explain": "_rely_ luôn đi với **on** (rely on/upon)."
       }
     ],
-    "examTip": "Ở **Writing Task 2** chủ đề công nghệ, đổi từ khóa của đề để tăng điểm Từ vựng: _smartphones → mobile devices_, _social media → online platforms_, _technology → digital tools_, _harmful → detrimental_. Ở **Đọc**, câu hỏi “từ gần nghĩa nhất” hay rơi vào từ như _obsolete, surveillance, cutting-edge, breakthrough_. Học cả **cặp trái nghĩa**: _cutting-edge ↔ obsolete_, _convenience ↔ inconvenience_.",
+    "examTip": "Ở **Writing Task 2** chủ đề công nghệ, đổi từ khóa của đề để tăng điểm Từ vựng: _smartphones → mobile devices_, _social media → online platforms_, _technology → digital tools_, _harmful → detrimental_. Ở **Đọc**, câu hỏi “từ gần nghĩa nhất” có thể rơi vào từ như _obsolete, surveillance, cutting-edge, breakthrough_. Học cả **cặp trái nghĩa**: _cutting-edge ↔ obsolete_, _convenience ↔ inconvenience_.",
     "scoringPhrases": [
       "Technology has brought great convenience to our daily lives.",
       "Excessive screen time may lead to addiction and poor concentration.",
@@ -551,7 +591,12 @@
         "skill": "vocabulary",
         "difficulty": 1,
         "prompt": "Teenagers should learn how to protect their ___ when they post personal information online.",
-        "options": ["privacy", "surveillance", "innovation", "automation"],
+        "options": [
+          "privacy",
+          "surveillance",
+          "innovation",
+          "automation"
+        ],
         "answer": 0,
         "optionNotes": {
           "1": "_surveillance_ = sự giám sát — không phải thứ người dùng “bảo vệ” bằng cách chọn đăng gì.",
@@ -559,7 +604,9 @@
           "3": "_automation_ = tự động hóa, không liên quan."
         },
         "explanation": "Collocation: **protect your privacy** (bảo vệ quyền riêng tư) — hợp với ý “đăng thông tin cá nhân”.",
-        "theoryTags": ["EN-VO-U04"]
+        "theoryTags": [
+          "EN-VO-U04"
+        ]
       },
       {
         "id": "u04-tq11",
@@ -567,9 +614,14 @@
         "skill": "vocabulary",
         "difficulty": 2,
         "prompt": "Many people rely ___ their smartphones to find their way around unfamiliar cities.",
-        "accepted": ["on", "upon"],
+        "accepted": [
+          "on",
+          "upon"
+        ],
         "explanation": "**rely on/upon** = phụ thuộc vào, dựa vào. Người Việt hay bỏ giới từ do tiếng Việt nói “dựa vào điện thoại”.",
-        "theoryTags": ["EN-VO-U04"]
+        "theoryTags": [
+          "EN-VO-U04"
+        ]
       }
     ]
   },
@@ -580,7 +632,7 @@
     "group": "Đọc",
     "title": "Đọc ý chính, thái độ tác giả và câu hỏi NOT/EXCEPT",
     "anchor": "doc-y-chinh-thai-do",
-    "summary": "Câu hỏi **ý chính** hỏi điều bao quát **cả bài** (không phải một ví dụ hay một đoạn): đọc câu đầu và câu cuối mỗi đoạn rồi chọn đáp án rộng nhất mà vẫn đúng. Câu hỏi **thái độ** dựa vào từ ngữ đánh giá (however, unfortunately, surprisingly). Câu **NOT/EXCEPT**: tìm 3 đáp án có trong bài, chọn đáp án còn lại.",
+    "summary": "Câu hỏi ý chính hỏi điều bao quát cả bài (không phải một ví dụ hay một đoạn): đọc câu đầu và câu cuối mỗi đoạn rồi chọn đáp án rộng nhất mà vẫn đúng. Câu hỏi thái độ dựa vào từ ngữ đánh giá (however, unfortunately, surprisingly). Câu NOT/EXCEPT: tìm 3 đáp án có trong bài, chọn đáp án còn lại.",
     "intro": "Ngoài câu hỏi chi tiết, đề Đọc VSTEP còn có **ý chính/tiêu đề**, **suy luận**, **thái độ/mục đích của tác giả** và **NOT/EXCEPT**. Các câu này đòi hỏi bạn nhìn **toàn bài** thay vì một câu. Bài đọc về công nghệ thường có cấu trúc: **giới thiệu xu hướng → lợi ích → rủi ro/ý kiến phản đối → lời khuyên/kết luận**; nhận ra cấu trúc này giúp bạn đoán ý chính rất nhanh.",
     "forms": [
       {
@@ -658,19 +710,21 @@
         "difficulty": 2,
         "prompt": "Passage: “Online learning gives students flexibility and access to world-class teachers. However, many learners say they feel isolated and find it hard to stay motivated without classmates. Schools are therefore combining online lessons with regular face-to-face meetings.” What is the passage mainly about?",
         "options": [
-          "The advantages and problems of online learning, and a solution to them",
-          "Why students feel isolated at school",
           "How to find world-class teachers online",
-          "The reasons why face-to-face meetings are unnecessary"
+          "The reasons why face-to-face meetings are unnecessary",
+          "Why students feel isolated at school",
+          "The advantages and problems of online learning, and a solution to them"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "Quá hẹp: cảm giác cô lập chỉ là một vấn đề được nhắc tới.",
-          "2": "Chỉ là một lợi ích nhỏ trong bài, bài không hướng dẫn cách tìm giáo viên.",
-          "3": "Ngược với bài: các trường kết hợp họp trực tiếp, tức vẫn cần."
+          "0": "Chỉ là một lợi ích nhỏ trong bài, bài không hướng dẫn cách tìm giáo viên.",
+          "1": "Ngược với bài: các trường kết hợp họp trực tiếp, tức vẫn cần.",
+          "2": "Quá hẹp: cảm giác cô lập chỉ là một vấn đề được nhắc tới."
         },
-        "explanation": "Bài đưa **lợi ích** (flexibility, teachers), **vấn đề** (isolated, motivation) và **giải pháp** (combine). Phương án 1 bao quát cả ba phần.",
-        "theoryTags": ["EN-SK-READ-MAIN-INFER"]
+        "explanation": "Bài đưa **lợi ích** (flexibility, teachers), **vấn đề** (isolated, motivation) và **giải pháp** (combine). Phương án D bao quát cả ba phần.",
+        "theoryTags": [
+          "EN-SK-READ-MAIN-INFER"
+        ]
       },
       {
         "id": "u04-tq13",
@@ -680,7 +734,9 @@
         "statement": "Trong câu hỏi NOT/EXCEPT, đáp án đúng là phương án mà bài đọc có nói tới rõ ràng.",
         "answer": false,
         "explanation": "Sai. Với câu **NOT/EXCEPT**, ba phương án **có** trong bài; đáp án đúng là phương án **không có hoặc sai** so với bài.",
-        "theoryTags": ["EN-SK-READ-MAIN-INFER"]
+        "theoryTags": [
+          "EN-SK-READ-MAIN-INFER"
+        ]
       },
       {
         "id": "u04-tq14",
@@ -689,19 +745,21 @@
         "difficulty": 3,
         "prompt": "Passage: “Cheap smart cameras are very popular. Worryingly, many of them use default passwords that owners never change, so hackers can watch people in their own homes.” What is the writer's attitude to cheap smart cameras?",
         "options": [
-          "Concerned about their security",
-          "Enthusiastic about their low price",
           "Neutral and uninterested",
+          "Enthusiastic about their low price",
+          "Concerned about their security",
           "Convinced that they should be banned"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
+          "0": "Từ _Worryingly_ cho thấy tác giả có thái độ rõ ràng.",
           "1": "Giá rẻ chỉ được nhắc để nói chúng phổ biến; tác giả không hào hứng.",
-          "2": "Từ _Worryingly_ cho thấy tác giả có thái độ rõ ràng.",
           "3": "Bài không đề xuất cấm; kết luận quá mạnh so với căn cứ trong bài."
         },
         "explanation": "Từ đánh giá **Worryingly** và hậu quả (_hackers can watch people_) cho thấy tác giả **lo ngại** về an ninh. Tránh đáp án cực đoan (_banned_) khi bài không nói.",
-        "theoryTags": ["EN-SK-READ-MAIN-INFER"]
+        "theoryTags": [
+          "EN-SK-READ-MAIN-INFER"
+        ]
       }
     ]
   },
@@ -712,7 +770,7 @@
     "group": "Viết",
     "title": "Viết Task 2: Luận ưu – nhược điểm (advantages & disadvantages)",
     "anchor": "luan-uu-nhuoc-diem",
-    "summary": "Bài luận ưu – nhược điểm gồm **4 đoạn**: mở bài (diễn đạt lại đề + báo hai mặt) → thân bài 1 (ưu điểm, 2 ý) → thân bài 2 (nhược điểm, 2 ý) → kết luận (tóm tắt + quan điểm). Mỗi ý có **lý do/ví dụ**, hai vế **cân bằng**, ≥250 từ, văn phong trang trọng.",
+    "summary": "Bài luận ưu – nhược điểm gồm 4 đoạn: mở bài (diễn đạt lại đề + báo hai mặt) → thân bài 1 (ưu điểm, 2 ý) → thân bài 2 (nhược điểm, 2 ý) → kết luận (tóm tắt + quan điểm). Mỗi ý có lý do/ví dụ, hai vế cân bằng, ≥250 từ, văn phong trang trọng.",
     "intro": "Task 2 chiếm **2/3 điểm Viết**, gợi ý làm trong khoảng 40 phút, **tối thiểu 250 từ**. Với đề “Discuss the advantages and disadvantages…” giám khảo chấm 4 tiêu chí: **Hoàn thành nhiệm vụ** (bàn đủ cả hai mặt), **Mạch lạc & liên kết**, **Từ vựng**, **Ngữ pháp**. Lỗi nặng nhất là chỉ viết một mặt hoặc kể lể chung chung không có ví dụ. Mệnh đề quan hệ và cụm rút gọn giúp tăng điểm Ngữ pháp mà không cần cấu trúc quá khó.",
     "forms": [
       {
@@ -740,7 +798,7 @@
       "**Cân bằng**: mỗi vế 2 ý (3 ý nếu đủ thời gian); không để một vế quá ngắn. Nếu đề hỏi “Do the advantages outweigh the disadvantages?” thì phải **trả lời rõ** ở mở bài và kết luận.",
       "Mỗi ý theo công thức **Ý – Giải thích – Ví dụ**: _Technology saves time (ý). Customers can order goods without travelling (giải thích). For example, … (ví dụ)._",
       "**Từ nối**: bổ sung (_In addition, Moreover, Furthermore_), đối lập (_However, On the other hand, In contrast_), liệt kê (_Firstly, Secondly, Finally_), kết quả (_As a result, Consequently_).",
-      "**Văn phong trang trọng**: không viết tắt, không dùng _a lot of, kids, stuff_ → _a great deal of, children, things_. Dùng **người số nhiều/khái quát** thay cho _I/you_ trong thân bài.",
+      "**Văn phong trang trọng**: không viết tắt, không dùng _a lot of, kids, stuff_ → _many / a great deal of, children, things_. Dùng **người số nhiều/khái quát** thay cho _I/you_ trong thân bài.",
       "Dùng **mệnh đề quan hệ**: xác định (_devices which give children access…_), không xác định (_a phone, which parents can use to track…_), cụm rút gọn (_children spending hours…_).",
       "Dùng **hedging** (nói giảm) để tránh khẳng định tuyệt đối: _may, can, tend to, is likely to, in many cases_ thay vì _always, never, everyone_.",
       "Nếu còn thời gian, **đọc lại 2–3 phút**: kiểm tra mạo từ, chia động từ, dấu phẩy quanh mệnh đề không xác định."
@@ -798,7 +856,7 @@
         "explain": "Lặp từ làm giảm điểm Từ vựng. Dùng từ đồng nghĩa và các ý khác nhau."
       }
     ],
-    "examTip": "Quản lý 40 phút: **5 phút lập dàn ý** (2 ý ưu + 2 ý nhược + quan điểm), **30 phút viết**, **5 phút kiểm tra**. Viết khoảng **270–300 từ** để có biên an toàn trên 250 (thiếu từ sẽ bị trừ). Đừng viết quá 350 từ vì dễ mắc lỗi và hết giờ. Mở bài **không chép nguyên đề**: đổi từ (_children → young people_, _smartphone → mobile device_). Mỗi đoạn thân bài nên có ít nhất **1 mệnh đề quan hệ**.",
+    "examTip": "Quản lý 40 phút: **5 phút lập dàn ý** (2 ý ưu + 2 ý nhược + quan điểm), **30 phút viết**, **5 phút kiểm tra**. Viết khoảng **270–300 từ** để có biên an toàn trên 250 (thiếu từ sẽ bị trừ). Đừng viết quá 350 từ vì dễ mắc lỗi và hết giờ. Mở bài **không chép nguyên đề**: đổi từ (_children → youngsters_, _smartphone → mobile device_). Mỗi đoạn thân bài nên có ít nhất **1 mệnh đề quan hệ**.",
     "scoringPhrases": [
       "One major advantage of … is that …",
       "A further benefit of this trend is that …",
@@ -815,19 +873,21 @@
         "difficulty": 2,
         "prompt": "Which sentence is the best way to begin the paragraph about disadvantages?",
         "options": [
-          "On the other hand, the drawbacks of this trend should not be ignored.",
+          "In conclusion, there are many problems.",
           "I want to say bad things now.",
-          "It's bad, and kids hate it.",
-          "In conclusion, there are many problems."
+          "On the other hand, the drawbacks of this trend should not be ignored.",
+          "It's bad, and kids hate it."
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
+          "0": "_In conclusion_ chỉ dùng ở đoạn kết, không mở đoạn thân bài.",
           "1": "Không trang trọng và không nêu ý chính của đoạn.",
-          "2": "Có viết tắt, dùng _kids_ và tuyên bố cảm tính, không có căn cứ.",
-          "3": "_In conclusion_ chỉ dùng ở đoạn kết, không mở đoạn thân bài."
+          "3": "Có viết tắt, dùng _kids_ và tuyên bố cảm tính, không có căn cứ."
         },
         "explanation": "**On the other hand** nối với đoạn ưu điểm và câu chủ đề báo hiệu phần nhược điểm bằng văn phong trang trọng.",
-        "theoryTags": ["EN-WR-T2-ADV-DISADV"]
+        "theoryTags": [
+          "EN-WR-T2-ADV-DISADV"
+        ]
       },
       {
         "id": "u04-tq16",
@@ -837,7 +897,9 @@
         "statement": "Trong đoạn kết của bài luận ưu – nhược điểm, nên bổ sung một lý do mới chưa đề cập trước đó để bài thuyết phục hơn.",
         "answer": false,
         "explanation": "Sai. Đoạn kết chỉ **tóm tắt hai vế và nêu quan điểm**; thêm ý mới làm bài kém mạch lạc và dễ bị coi là chưa phát triển ý.",
-        "theoryTags": ["EN-WR-T2-ADV-DISADV"]
+        "theoryTags": [
+          "EN-WR-T2-ADV-DISADV"
+        ]
       },
       {
         "id": "u04-tq17",
@@ -845,15 +907,22 @@
         "skill": "writing",
         "difficulty": 3,
         "prompt": "Social media helps people stay in touch with friends abroad. ___, it can also expose users to cyberbullying.",
-        "options": ["However", "Therefore", "For instance", "Similarly"],
-        "answer": 0,
+        "options": [
+          "For instance",
+          "Similarly",
+          "However",
+          "Therefore"
+        ],
+        "answer": 2,
         "optionNotes": {
-          "1": "_Therefore_ chỉ kết quả; vế sau không phải hệ quả của vế trước.",
-          "2": "_For instance_ dùng để đưa ví dụ cho ý trước; ở đây là mặt đối lập.",
-          "3": "_Similarly_ chỉ sự giống nhau, trái với ý đối lập."
+          "0": "_For instance_ dùng để đưa ví dụ cho ý trước; ở đây là mặt đối lập.",
+          "1": "_Similarly_ chỉ sự giống nhau, trái với ý đối lập.",
+          "3": "_Therefore_ chỉ kết quả; vế sau không phải hệ quả của vế trước."
         },
         "explanation": "Hai vế nêu **lợi ích** rồi **rủi ro** → từ nối **đối lập**: **However**.",
-        "theoryTags": ["EN-WR-T2-ADV-DISADV"]
+        "theoryTags": [
+          "EN-WR-T2-ADV-DISADV"
+        ]
       }
     ]
   }

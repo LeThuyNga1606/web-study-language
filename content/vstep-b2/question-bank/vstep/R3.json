@@ -6,174 +6,640 @@
     "difficulty": 4,
     "examPart": "vstep.reading.R3",
     "title": "Teenagers, Sleep and the School Day",
-    "passage": "Parents of teenagers are familiar with the daily battle of getting their children out of bed in the morning. It is tempting to blame this on laziness or the late-night use of smartphones, and these certainly play a part. However, scientists who study sleep have found that the problem has a more fundamental cause: during adolescence, the body's internal clock actually shifts.\nEvery person has a natural cycle, known as a circadian rhythm, which tells the body when to feel sleepy and when to be alert. One of the key signals in this system is melatonin, a hormone that is released in the evening and helps us fall asleep. In teenagers, melatonin is produced roughly two hours later than in children or adults. As a result, a typical sixteen-year-old may simply not feel tired until around eleven o'clock at night or later, no matter how early he or she goes to bed.\nThis biological change would not matter much if teenagers could sleep later in the morning. Unfortunately, in many countries secondary schools start early, sometimes before eight o'clock. Since adolescents need between eight and ten hours of sleep a night, a large proportion of them arrive at school with a significant sleep debt. The consequences go well beyond yawning in class. Lack of sleep has been linked to poorer concentration, weaker memory, irritability and a higher risk of accidents among young drivers.\nIn response to such findings, some school districts have experimented with later start times. The outcomes have generally been encouraging. Students in schools that moved their timetable back by as little as forty-five minutes tended to get more sleep, were absent less often and, in some cases, achieved slightly better grades. Teachers also reported that classes in the first lesson of the day were noticeably livelier.\nYet the change is far from simple to implement. Later start times mean later finishing times, which can clash with after-school sports, part-time jobs and family schedules. School bus services, often shared between primary and secondary schools, may need to be completely reorganised, and this can be costly. Some parents also worry that if school begins later, their children will simply stay up even later, cancelling out any benefit.\nResearchers acknowledge these practical obstacles but insist that they should not be used as an excuse for doing nothing. In their view, a school day designed around the needs of adults rather than the biology of the students it serves is difficult to justify. Even small adjustments, they argue, together with education about healthy sleep habits, could make a real difference to young people's well-being and performance.",
+    "passage": "Parents of teenagers are familiar with the daily battle of getting their children out of bed in the morning. It is tempting to blame this on laziness or the late-night use of smartphones, and the latter certainly plays a part. However, scientists who study sleep have found that the problem has a more fundamental cause: during adolescence, the body's internal clock actually shifts.\nEvery person has a natural daily cycle, known as a circadian rhythm, which tells the body when to feel sleepy and when to be alert. One of the key signals in this system is melatonin, a hormone that is released in the evening and prepares us for sleep. In teenagers, this release tends to begin later than in children or adults, in some cases by as much as two hours. As a result, a typical sixteen-year-old may simply not feel tired until around eleven o'clock at night, no matter how early he or she goes to bed. Bright screens can postpone the signal even further, so technology tends to worsen a delay that biology has already created.\nThis change would not matter much if teenagers could sleep later in the morning. Unfortunately, in many countries secondary schools start early, sometimes before eight o'clock. Since adolescents are generally advised to get between eight and ten hours of sleep a night, a large proportion of them arrive at school carrying a significant sleep debt. Many try to repay it by staying in bed until midday at weekends, but this irregular pattern can push their body clocks later still. Lack of sleep has been linked to poorer concentration, weaker memory, irritability and a higher risk of road accidents among young drivers.\nIn response to such findings, some school districts have experimented with later start times. The outcomes have generally been encouraging. Students in schools that moved their timetable back by as little as forty-five minutes tended to get more sleep, were absent less often and, in some cases, achieved slightly better grades. Teachers also reported that the first lesson of the day was noticeably livelier. These findings should be read with some care, since schools that volunteer for such experiments may differ from others, but the general direction of the evidence is consistent.\nYet the change is far from simple to implement. Later start times mean later finishing times, which can clash with after-school sports, part-time jobs and family schedules. School bus services, often shared between primary and secondary schools, may need to be completely reorganised, and this can be costly. Some also worry that if lessons begin later, teenagers will simply stay up even later, cancelling out any benefit, although several studies have found that bedtimes changed very little.\nResearchers acknowledge these practical obstacles but insist that they should not be used as an excuse for doing nothing. In their view, a school day designed around the convenience of adults rather than the biology of the students it serves is difficult to justify. Even modest adjustments, they argue, could make a real difference to young people's well-being and performance.",
     "questions": [
       {
         "id": "vstep-r3-01-1",
         "prompt": "What is the main purpose of the passage?",
         "options": [
-          "To criticise teenagers for using smartphones late at night",
-          "To describe how melatonin is produced in adults",
-          "To argue that schools should finish earlier in the afternoon",
-          "To explain why teenagers find it hard to wake early and discuss later school start times"
+          "To explain a biological cause of teenage tiredness and discuss a response",
+          "To show that smartphones are the real reason teenagers cannot wake up",
+          "To prove that starting school later raises every student’s exam grades",
+          "To compare how much sleep is needed by teenagers, children and adults"
         ],
-        "answer": 3,
+        "answer": 0,
         "optionNotes": {
-          "0": "Đoạn 1 nói smartphone _certainly play a part_ nhưng ngay sau đó chuyển sang nguyên nhân sinh học — bài không nhằm phê phán.",
-          "2": "Bài bàn về giờ BẮT ĐẦU muộn hơn; giờ kết thúc muộn hơn chỉ là hệ quả (đoạn 5)."
+          "1": "Đúng một nửa: màn hình chỉ làm sự trễ nặng thêm, nguyên nhân gốc là đồng hồ sinh học.",
+          "2": "Nói quá: điểm số chỉ tăng nhẹ và _in some cases_.",
+          "3": "Bài so sánh thời điểm tiết melatonin, không lấy việc so sánh nhu cầu ngủ làm mục đích."
         },
-        "explanation": "Đoạn 1–2 giải thích nguyên nhân sinh học (đồng hồ sinh học dịch chuyển), đoạn 3 nêu hậu quả khi trường học bắt đầu sớm, đoạn 4–6 bàn về giải pháp lùi giờ học cùng lợi ích và khó khăn. Phương án 4 bao trùm cả hai phần.",
-        "theoryTags": ["EN-SK-VSTEP-R3", "EN-SK-READ-MAIN-IDEA"]
+        "explanation": "Đoạn 1–3 giải thích sự dịch chuyển đồng hồ sinh học và hậu quả, đoạn 4–6 bàn về việc lùi giờ học cùng lợi ích và khó khăn.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3",
+          "EN-SK-READ-MAIN-IDEA"
+        ]
       },
       {
         "id": "vstep-r3-01-2",
-        "prompt": "According to paragraph 1, what have sleep scientists found?",
+        "prompt": "The word “fundamental” in paragraph 1 is closest in meaning to",
         "options": [
-          "Teenagers' difficulty getting up is mainly caused by a change in their body clock.",
-          "Smartphones play no role in teenagers' sleeping problems.",
-          "Laziness is the most important reason teenagers stay in bed.",
-          "Parents should wake their children earlier in the morning."
-        ],
-        "answer": 0,
-        "optionNotes": {
-          "1": "Sai: bài nói _these certainly play a part_ — smartphone CÓ đóng vai trò, chỉ không phải nguyên nhân gốc.",
-          "2": "Lười biếng là điều mọi người _tempting to blame_ (dễ đổ lỗi), không phải phát hiện của nhà khoa học."
-        },
-        "explanation": "_However, scientists who study sleep have found that the problem has **a more fundamental cause**: during adolescence, **the body's internal clock actually shifts**._ → nguyên nhân gốc là đồng hồ sinh học thay đổi.",
-        "theoryTags": ["EN-SK-VSTEP-R3", "EN-SK-READ-DETAIL"]
-      },
-      {
-        "id": "vstep-r3-01-3",
-        "prompt": "The word “alert” in paragraph 2 is closest in meaning to",
-        "options": [
-          "worried",
-          "awake and attentive",
-          "warned of danger",
-          "calm and relaxed"
-        ],
-        "answer": 1,
-        "optionNotes": {
-          "2": "'alert' (danh từ/động từ) có thể là 'cảnh báo', nhưng ở đây là tính từ đối lập với _sleepy_.",
-          "3": "calm and relaxed gần với trạng thái buồn ngủ hơn — không phải đối lập của _sleepy_."
-        },
-        "explanation": "_tells the body when to feel **sleepy** and when to be **alert**_ — hai từ đối lập nhau trong cấu trúc song song. Đối lập với buồn ngủ là **tỉnh táo, tập trung** (awake and attentive).",
-        "theoryTags": ["EN-SK-VSTEP-R3"]
-      },
-      {
-        "id": "vstep-r3-01-4",
-        "prompt": "The phrase “this system” in paragraph 2 refers to",
-        "options": [
-          "melatonin",
-          "the evening",
-          "the circadian rhythm",
-          "the body's hormones in general"
+          "obvious",
+          "serious",
+          "basic",
+          "recent"
         ],
         "answer": 2,
         "optionNotes": {
-          "0": "Melatonin là _one of the key signals in this system_ — một bộ phận BÊN TRONG hệ thống, không phải chính hệ thống."
+          "0": "Trái ngữ cảnh: nguyên nhân này không hiển nhiên, người ta thường đổ cho lười hoặc điện thoại.",
+          "1": "_serious_ nói về mức nghiêm trọng, còn câu đang nói về nguyên nhân nằm ở gốc rễ.",
+          "3": "Không có ý nói nguyên nhân này mới xuất hiện."
         },
-        "explanation": "Câu trước: _Every person has a natural cycle, known as **a circadian rhythm**, which tells the body when to feel sleepy..._ → câu sau _One of the key signals in **this system**_ quay lại chu kỳ đó, tức nhịp sinh học (circadian rhythm).",
-        "theoryTags": ["EN-SK-VSTEP-R3"]
+        "explanation": "Sau khi nêu những lời giải thích bề mặt, câu _the problem has a more fundamental cause_ chỉ một nguyên nhân sâu xa, căn bản hơn.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      },
+      {
+        "id": "vstep-r3-01-3",
+        "prompt": "The phrase “this system” in paragraph 2 refers to",
+        "options": [
+          "the hormone melatonin",
+          "the circadian rhythm",
+          "the evening release",
+          "the school timetable"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Melatonin là một tín hiệu bên trong hệ thống, không phải chính hệ thống.",
+          "2": "Việc tiết hormone buổi tối là một hoạt động của hệ thống và được nhắc sau cụm này.",
+          "3": "Giờ học chưa được nhắc ở đoạn 2."
+        },
+        "explanation": "_Every person has a natural daily cycle, known as a circadian rhythm_, rồi câu tiếp theo _One of the key signals in this system is melatonin_ quay lại chu kỳ đó.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      },
+      {
+        "id": "vstep-r3-01-4",
+        "prompt": "According to paragraph 2, what effect can bright screens have?",
+        "options": [
+          "They are the original cause of the clock shift.",
+          "They stop the body producing melatonin at all.",
+          "They can delay the sleep signal still more.",
+          "They help students stay alert in early lessons."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đảo nhân quả: sự trễ do sinh học tạo ra trước, màn hình chỉ làm nặng thêm.",
+          "1": "Nói quá: _postpone_ là trì hoãn, không phải ngăn hẳn.",
+          "3": "Bài không nói màn hình giúp tỉnh táo trong giờ học."
+        },
+        "explanation": "_Bright screens can postpone the signal even further, so technology tends to worsen a delay that biology has already created._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3",
+          "EN-SK-READ-DETAIL"
+        ]
       },
       {
         "id": "vstep-r3-01-5",
-        "prompt": "According to paragraph 2, a typical sixteen-year-old may not feel tired until late at night because",
+        "prompt": "What can be inferred from paragraph 3 about long weekend lie-ins?",
         "options": [
-          "melatonin is released later in teenagers than in adults",
-          "teenagers go to bed too early",
-          "teenagers produce no melatonin at all",
-          "the body's clock stops working during adolescence"
-        ],
-        "answer": 0,
-        "optionNotes": {
-          "1": "Bài nói _no matter how early he or she goes to bed_ — đi ngủ sớm cũng không giúp, không phải là nguyên nhân.",
-          "2": "Melatonin vẫn được tiết ra, chỉ là muộn hơn khoảng hai giờ.",
-          "3": "Đồng hồ sinh học _shifts_ (dịch chuyển), không phải ngừng hoạt động."
-        },
-        "explanation": "_In teenagers, melatonin is produced roughly two hours later than in children or adults. **As a result**, a typical sixteen-year-old may simply not feel tired until around eleven o'clock._ Từ nối _As a result_ cho thấy quan hệ nhân quả.",
-        "theoryTags": ["EN-SK-VSTEP-R3", "EN-SK-READ-DETAIL"]
-      },
-      {
-        "id": "vstep-r3-01-6",
-        "prompt": "It can be inferred from paragraph 3 that",
-        "options": [
-          "teenagers need less sleep than adults",
-          "most road accidents are caused by young drivers",
-          "secondary schools in all countries start before eight o'clock",
-          "many teenagers do not get enough sleep on school nights"
+          "They fully repay the sleep lost during the week.",
+          "They are the main reason teenagers have sleep debt.",
+          "They lower the risk of accidents for young drivers.",
+          "They may make waking on school days even harder."
         ],
         "answer": 3,
         "optionNotes": {
-          "0": "Bài không so sánh nhu cầu ngủ với người lớn; 8–10 tiếng thậm chí là khá nhiều.",
-          "1": "Bài chỉ nói thiếu ngủ làm _higher risk of accidents among young drivers_ — không nói 'phần lớn tai nạn'.",
-          "2": "Bài nói _in many countries ... sometimes before eight_ — 'all' là khái quát hóa quá mức."
+          "0": "Bài chỉ nói học sinh cố gắng bù (_try to repay_), không nói bù được hoàn toàn.",
+          "1": "Đảo nhân quả: ngủ nướng cuối tuần là cách đối phó với nợ ngủ đã có.",
+          "2": "Bài gắn tai nạn với thiếu ngủ, không nói ngủ bù cuối tuần làm giảm rủi ro."
         },
-        "explanation": "Kết hợp các dữ kiện: teen chỉ buồn ngủ lúc ~11 giờ đêm (đoạn 2) + trường học bắt đầu sớm + cần 8–10 tiếng ngủ → _a large proportion of them arrive at school with a significant **sleep debt**_. Suy ra: nhiều học sinh không ngủ đủ vào các đêm trước ngày đi học.",
-        "theoryTags": ["EN-SK-VSTEP-R3"]
+        "explanation": "_this irregular pattern can push their body clocks later still_ → đồng hồ sinh học càng trễ thì sáng ngày đi học càng khó dậy.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      },
+      {
+        "id": "vstep-r3-01-6",
+        "prompt": "Which of the following is NOT mentioned as a finding from schools that started later?",
+        "options": [
+          "Students had fewer behaviour problems.",
+          "Students tended to sleep for longer.",
+          "Students missed school less frequently.",
+          "The first lessons became more lively."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Có nhắc: _tended to get more sleep_.",
+          "2": "Có nhắc: _were absent less often_.",
+          "3": "Có nhắc: _the first lesson of the day was noticeably livelier_."
+        },
+        "explanation": "Đoạn 4 nêu học sinh ngủ nhiều hơn, ít vắng học, điểm đôi khi tăng nhẹ và tiết đầu sôi nổi hơn; không nhắc đến vấn đề hành vi, kỷ luật.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3",
+          "EN-SK-READ-DETAIL"
+        ]
       },
       {
         "id": "vstep-r3-01-7",
-        "prompt": "Which of the following is NOT mentioned as a result of later school start times?",
+        "prompt": "Why does the writer say that the findings “should be read with some care”?",
         "options": [
-          "Students slept more.",
-          "There were fewer discipline problems.",
-          "Students were absent less often.",
-          "First-lesson classes were livelier."
+          "The results of the different experiments contradict each other.",
+          "Teachers’ reports were the only evidence that was collected.",
+          "Timetables were moved by too little to have any real effect.",
+          "The schools studied may not be typical of schools in general."
         ],
-        "answer": 1,
-        "explanation": "Đoạn 4: _tended to get more sleep_ (phương án 1), _were absent less often_ (phương án 3), _classes in the first lesson ... were noticeably livelier_ (phương án 4), ngoài ra còn _slightly better grades_. Vấn đề kỷ luật (**discipline problems**) không được nhắc → đáp án.",
-        "theoryTags": ["EN-SK-VSTEP-R3", "EN-SK-READ-DETAIL"]
+        "answer": 3,
+        "optionNotes": {
+          "0": "Trái với _the general direction of the evidence is consistent_.",
+          "1": "Còn có số liệu về giấc ngủ, chuyên cần và điểm số.",
+          "2": "Trái ý: lùi chỉ 45 phút vẫn cho kết quả tích cực."
+        },
+        "explanation": "_since schools that volunteer for such experiments may differ from others_ → mẫu tự nguyện có thể không đại diện cho mọi trường.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
       },
       {
         "id": "vstep-r3-01-8",
         "prompt": "The phrase “clash with” in paragraph 5 is closest in meaning to",
         "options": [
+          "adapt to",
           "conflict with",
-          "combine with",
           "depend on",
           "compete in"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Trái nghĩa — giờ tan học muộn gây khó, không 'kết hợp' tốt.",
-          "3": "Bẫy nghĩa đen 'đụng độ' + _sports_; 'clash with' ở đây là trùng/xung đột về lịch."
+          "0": "_adapt to_ là thích nghi, ngược với việc gây trở ngại.",
+          "2": "Câu không nói giờ tan học phụ thuộc vào các hoạt động này.",
+          "3": "Bẫy liên tưởng với _sports_; ở đây nói về trùng lịch, không phải thi đấu."
         },
-        "explanation": "_Later finishing times ... can **clash with** after-school sports, part-time jobs and family schedules_ — tan học muộn sẽ **trùng/xung đột** với lịch thể thao, việc làm thêm, lịch gia đình. Câu mở đoạn _far from simple to implement_ cho biết đây là khó khăn → **conflict with**.",
-        "theoryTags": ["EN-SK-VSTEP-R3"]
+        "explanation": "_later finishing times, which can clash with after-school sports, part-time jobs and family schedules_ → trùng, xung đột về thời gian.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
       },
       {
         "id": "vstep-r3-01-9",
-        "prompt": "According to paragraph 5, some parents are worried that later start times will",
+        "prompt": "What is suggested about the fear that teenagers will stay up even later?",
         "options": [
-          "make it harder for children to find part-time jobs",
-          "increase the cost of bus tickets for families",
-          "encourage teenagers to go to bed even later",
-          "leave less time for homework"
+          "The research mentioned gives it little support.",
+          "Several studies have shown that it is well founded.",
+          "It is the greatest barrier to changing timetables.",
+          "It has made some districts restore earlier starts."
         ],
-        "answer": 2,
+        "answer": 0,
         "optionNotes": {
-          "0": "Việc làm thêm được nhắc như một lịch bị trùng, không phải nỗi lo của phụ huynh.",
-          "1": "Bài nói tổ chức lại xe buýt _can be costly_ (tốn kém cho nhà trường/hệ thống), không nói vé tăng giá cho gia đình."
+          "1": "Trái với _bedtimes changed very little_.",
+          "2": "Bài không xếp hạng các trở ngại.",
+          "3": "Bài không nói có nơi nào quay lại giờ cũ."
         },
-        "explanation": "_Some parents also worry that if school begins later, their children will simply **stay up even later**, cancelling out any benefit._ → _stay up even later_ = đi ngủ còn muộn hơn.",
-        "theoryTags": ["EN-SK-VSTEP-R3", "EN-SK-READ-DETAIL"]
+        "explanation": "_although several studies have found that bedtimes changed very little_ → nỗi lo này không được bằng chứng ủng hộ nhiều.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
       },
       {
         "id": "vstep-r3-01-10",
-        "prompt": "Which of the following best describes the researchers' attitude towards the practical obstacles mentioned in paragraph 5?",
+        "prompt": "Which of the following best describes the researchers’ attitude towards the practical obstacles?",
         "options": [
-          "They believe the obstacles make any change impossible.",
-          "They accept that the obstacles exist but do not see them as a reason to avoid change.",
-          "They think the obstacles have been invented by parents.",
-          "They are not aware of the obstacles."
+          "They believe they make reform unrealistic for now.",
+          "They dismiss them as problems invented by parents.",
+          "They recognise them but still favour change.",
+          "They think only a complete redesign can solve them."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Trái với _should not be used as an excuse for doing nothing_.",
+          "1": "Trái với _Researchers acknowledge these practical obstacles_.",
+          "3": "Trái với _Even modest adjustments_ cũng có thể tạo khác biệt."
+        },
+        "explanation": "_Researchers acknowledge these practical obstacles but insist that they should not be used as an excuse for doing nothing._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-r3-02",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "vstep.reading.R3",
+    "title": "The Disappearing Night",
+    "passage": "For almost the whole history of life on Earth, night has meant darkness, broken only by the moon, the stars and the occasional fire. That has changed fast. Street lamps, advertising signs, sports grounds and brightly lit offices now send so much light upwards and sideways that many people can no longer see the Milky Way from home. Scientists call this excess light pollution, and they are beginning to realise that its consequences reach well beyond the disappointment of amateur astronomers.\nMany animals rely on natural light for information. Newly hatched sea turtles, for instance, find the ocean partly by moving towards the brighter horizon over the water. On a developed coast, hotel lamps can lure them inland, where they die of exhaustion or are caught by predators. Birds that migrate at night may be drawn to illuminated towers and circle them until they collide with the glass or fall from tiredness. Insects gather around street lamps in great numbers, and those that spend the night there are not feeding, mating or visiting flowers.\nThe effects on plants and food webs are less visible but potentially just as important. Some trees growing close to lamps keep their leaves later into the autumn than their neighbours, which may expose them to frost damage. If night-flying insects pollinate fewer flowers, fewer seeds will be produced, and the birds that eat those seeds could eventually be affected. Such chains of cause and effect are difficult to trace, however, and researchers acknowledge that much of the evidence still comes from short experiments at a limited number of sites.\nHumans are not exempt. Our bodies rely on the daily cycle of light and dark to regulate sleep, and bright light in the evening delays the release of melatonin, a hormone that prepares us for rest. The screens and lamps inside our homes are probably a bigger influence on most people than the glow from outside. Even so, a street lamp shining directly into a bedroom window can be enough to disturb some sleepers.\nWhat makes light pollution unusual among environmental problems is how readily it can be reversed. A chemical spilled into a river may linger for decades, whereas a lamp that is switched off stops polluting immediately. Practical measures include fitting shields so that light falls only where it is needed, dimming lamps after midnight, using motion sensors and choosing warmer, amber-coloured bulbs in place of the blue-rich white ones, whose light scatters more in the atmosphere and appears to disturb many species more strongly.\nOne obstacle is the widespread belief that more light always means more safety. Good lighting can certainly help people to find their way and to feel secure, yet a badly aimed, dazzling lamp creates deep shadows and makes it harder to see. The sensible goal, therefore, is not to plunge cities into darkness but to light them with more thought. Several towns that have redesigned their street lighting report lower electricity bills as well as clearer skies, which should please even officials with no interest in stars.",
+    "questions": [
+      {
+        "id": "vstep-r3-02-1",
+        "prompt": "What is the main purpose of the passage?",
+        "options": [
+          "To persuade city officials to switch off all street lamps at night",
+          "To describe how astronomers study the Milky Way from modern cities",
+          "To compare light pollution with the chemical pollution of rivers",
+          "To explain the harm done by excess light and how to reduce it"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Nói quá và trái với bài: _not to plunge cities into darkness_.",
+          "1": "Thiên văn chỉ được nhắc để mở đầu; bài nói hậu quả còn vượt xa chuyện đó.",
+          "2": "Sông nhiễm hóa chất chỉ là một so sánh ngắn ở đoạn 5 để làm nổi bật khả năng đảo ngược."
+        },
+        "explanation": "Đoạn 1–4 nêu hậu quả đối với động vật, thực vật, con người; đoạn 5–6 nêu giải pháp. Vì vậy mục đích là **giải thích tác hại của ánh sáng thừa và cách giảm nó**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3",
+          "EN-SK-READ-MAIN-IDEA"
+        ]
+      },
+      {
+        "id": "vstep-r3-02-2",
+        "prompt": "According to paragraph 2, artificial light on a developed coast may cause young sea turtles to",
+        "options": [
+          "hatch from their eggs at the wrong time of year",
+          "head away from the sea instead of towards it",
+          "circle hotel towers until they are too tired to move",
+          "stay on the beach because the water looks too bright"
         ],
         "answer": 1,
         "optionNotes": {
-          "0": "Ngược với _should not be used as an excuse for doing nothing_.",
-          "3": "_Researchers acknowledge these practical obstacles_ — họ biết rõ."
+          "0": "Bài không nói ánh sáng làm thay đổi thời điểm nở.",
+          "2": "Gán nhầm hành vi bay vòng quanh tháp của chim di cư cho rùa.",
+          "3": "Đảo ý: rùa tìm biển nhờ đường chân trời sáng hơn, chúng không tránh nước vì sáng."
         },
-        "explanation": "Đoạn 6: _Researchers **acknowledge** these practical obstacles **but insist that they should not be used as an excuse for doing nothing**._ → thừa nhận khó khăn nhưng vẫn cho rằng phải thay đổi; họ còn đề xuất _even small adjustments_.",
-        "theoryTags": ["EN-SK-VSTEP-R3"]
+        "explanation": "Đoạn 2: _hotel lamps can lure them inland, where they die of exhaustion or are caught by predators_. _inland_ nghĩa là vào phía đất liền, tức **đi ngược hướng biển**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r3-02-3",
+        "prompt": "The word “lure” in paragraph 2 is closest in meaning to",
+        "options": [
+          "frighten",
+          "injure",
+          "attract",
+          "follow"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Nếu sợ đèn thì rùa đã không đi về phía đèn.",
+          "1": "Đèn không trực tiếp làm rùa bị thương; cái chết đến sau đó do kiệt sức hoặc bị săn.",
+          "3": "Đèn đứng yên, không thể đi theo rùa."
+        },
+        "explanation": "_lure_ = dụ, thu hút (thường đến chỗ bất lợi). Manh mối: rùa đi về phía sáng (_moving towards the brighter horizon_) nên đèn khách sạn **thu hút** chúng vào đất liền.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      },
+      {
+        "id": "vstep-r3-02-4",
+        "prompt": "Which of the following is NOT mentioned as a possible effect of artificial light on wildlife or plants?",
+        "options": [
+          "Changes in the songs that birds use to communicate",
+          "Collisions between migrating birds and buildings",
+          "Trees holding on to their leaves for longer",
+          "Insects losing time that they need for feeding"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Có nhắc: _until they collide with the glass_.",
+          "2": "Có nhắc: _keep their leaves later into the autumn_.",
+          "3": "Có nhắc: _are not feeding, mating or visiting flowers_."
+        },
+        "explanation": "Bài đề cập chim đâm vào kính, cây rụng lá muộn, côn trùng mất thời gian kiếm ăn. **Thay đổi tiếng hót của chim** không được nói đến.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r3-02-5",
+        "prompt": "What can be inferred from paragraph 3 about the effect of light pollution on seed-eating birds?",
+        "options": [
+          "It has been confirmed by long-term studies in many different places.",
+          "It is the clearest known example of damage to a whole food web.",
+          "It has been ruled out because insects still visit enough flowers.",
+          "It is a reasonable possibility that has not been firmly proved."
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Trái bài: bằng chứng chủ yếu từ _short experiments at a limited number of sites_.",
+          "1": "Nói quá: tác giả cho biết các chuỗi nhân quả như vậy _difficult to trace_.",
+          "2": "Bài không bác bỏ; chỉ nói chưa dễ chứng minh."
+        },
+        "explanation": "Tác giả dùng _could eventually be affected_ rồi thêm _Such chains of cause and effect are difficult to trace_. Suy ra đây là **khả năng hợp lý nhưng chưa được chứng minh chắc chắn**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      },
+      {
+        "id": "vstep-r3-02-6",
+        "prompt": "The phrase “not exempt” in paragraph 4 means that humans are",
+        "options": [
+          "mainly to blame",
+          "fully protected",
+          "also affected",
+          "unusually sensitive"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Câu này nói về việc chịu tác động, không nói về trách nhiệm.",
+          "1": "Trái nghĩa: _exempt_ mới là được miễn, còn đây là _not exempt_.",
+          "3": "Nói quá: không có ý con người nhạy cảm hơn các loài khác."
+        },
+        "explanation": "_exempt_ = được miễn, không phải chịu. _Humans are not exempt_ = con người **cũng bị ảnh hưởng**; câu sau giải thích tác động lên giấc ngủ.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      },
+      {
+        "id": "vstep-r3-02-7",
+        "prompt": "Which statement about human sleep is supported by paragraph 4?",
+        "options": [
+          "Indoor light probably matters more than outdoor light for most people.",
+          "Street lamps are probably the main cause of poor sleep for city people.",
+          "Light from outside has no real effect on anyone who is trying to sleep.",
+          "Melatonin is released earlier than usual when evening light is bright."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Trái bài: đèn và màn hình trong nhà mới là _probably a bigger influence_.",
+          "2": "Nói quá theo hướng ngược: đèn đường chiếu thẳng vào cửa sổ vẫn có thể làm một số người mất ngủ.",
+          "3": "Ngược với bài: ánh sáng mạnh buổi tối _delays_ việc tiết melatonin."
+        },
+        "explanation": "Đoạn 4: _The screens and lamps inside our homes are probably a bigger influence on most people than the glow from outside._ Tức là với đa số, **ánh sáng trong nhà quan trọng hơn**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      },
+      {
+        "id": "vstep-r3-02-8",
+        "prompt": "The word “whose” in paragraph 5 refers to",
+        "options": [
+          "the amber-coloured bulbs",
+          "the blue-rich white bulbs",
+          "the motion sensors",
+          "the affected species"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đèn màu hổ phách là loại được khuyên dùng, không phải loại tán xạ nhiều hơn.",
+          "2": "Cảm biến không phát ra ánh sáng và đứng xa đại từ.",
+          "3": "Các loài là đối tượng bị làm phiền, được nhắc sau đại từ."
+        },
+        "explanation": "Cụm: _in place of the blue-rich white ones, whose light scatters more in the atmosphere_. _ones_ = bulbs, nên _whose_ chỉ **bóng đèn trắng giàu ánh sáng xanh**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      },
+      {
+        "id": "vstep-r3-02-9",
+        "prompt": "According to the writer, light pollution differs from many other environmental problems because",
+        "options": [
+          "it harms human beings more seriously than wildlife",
+          "it can be solved without any change to equipment",
+          "its effects last for decades after lamps are removed",
+          "it stops as soon as its source is turned off"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài không so sánh mức độ hại giữa người và động vật.",
+          "1": "Trái với đoạn 5: cần lắp tấm chắn, cảm biến, đổi bóng đèn.",
+          "2": "Gán nhầm đặc điểm của hóa chất trong sông; đèn tắt là ngừng gây ô nhiễm."
+        },
+        "explanation": "Đoạn 5: _how readily it can be reversed_ và _a lamp that is switched off stops polluting immediately_, tức **ngừng ngay khi tắt nguồn**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r3-02-10",
+        "prompt": "What is the writer's view of the belief that more light always means more safety?",
+        "options": [
+          "It is too simple, since badly designed lighting can reduce visibility.",
+          "It is completely false, since lighting does nothing to help people.",
+          "It is largely correct, so towns should be very slow to dim their lamps.",
+          "It is understandable, so safety should come before saving the night sky."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Nói quá: tác giả thừa nhận _Good lighting can certainly help people_.",
+          "2": "Trái với lập luận đoạn 6 ủng hộ chiếu sáng có cân nhắc.",
+          "3": "Đúng một nửa: tác giả hiểu nhu cầu an toàn nhưng không bắt phải chọn một trong hai."
+        },
+        "explanation": "Tác giả nhượng bộ _Good lighting can certainly help people_ rồi phản bác: _yet a badly aimed, dazzling lamp creates deep shadows and makes it harder to see_. Quan niệm đó **quá đơn giản**.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-r3-03",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "vstep.reading.R3",
+    "title": "The Box That Shrank the World",
+    "passage": "Few inventions look less remarkable than the shipping container. It is a large steel box with doors at one end, containing no engine, no electronics and no moving parts beyond its hinges and locks. Nevertheless, historians of trade often argue that this plain object did as much to connect the world's economies as many far more sophisticated technologies.\nTo understand why, it helps to picture a busy port in the early 1950s. Cargo arrived at the docks in sacks, barrels, crates and bundles of every shape. Each item had to be carried or lifted individually into the hold of a ship, where gangs of dockworkers fitted the pieces together like an awkward puzzle. At the other end of the voyage, the whole process was repeated in reverse. A vessel might spend as long in port as it did at sea, goods were frequently damaged or stolen, and the cost of handling could make it pointless to send cheap products over long distances.\nThe idea of putting cargo into boxes was not itself new; railways and shipping firms had experimented with containers of various kinds for decades. The contribution of Malcom McLean, an American who had built up a large trucking business, was to treat the box as one part of a complete system. Rather than asking how to load a ship more quickly, he asked how goods could travel from a factory to a customer without ever being unpacked on the way. In 1956 a converted oil tanker, the Ideal X, sailed from Newark to Houston carrying fifty-eight containers, which could be transferred directly onto waiting lorries.\nThe advantages were considerable, yet the revolution was far from immediate. Containers required special cranes, spacious yards and ships designed to hold them, all of which demanded heavy investment. Different companies used boxes of different sizes, so that one firm's equipment could not handle another's. Dockworkers' unions, understandably fearing for their members' jobs, resisted the change. Only after international standards for dimensions and fittings were agreed in the 1960s could a container move easily between ships, trains and lorries belonging to different owners.\nThe consequences reached well beyond the docks. As transport became cheaper and more predictable, manufacturers no longer needed to be located close to their customers or even to their suppliers. A single product could be assembled from parts made in several countries. Some old ports in city centres, which had no room for the new equipment, declined sharply, taking whole working communities with them, while previously modest harbours with plenty of land grew into giants.\nThe story offers a corrective to the way we often think about innovation. We tend to celebrate the brilliant device and the moment of discovery. The container involved neither. Its power came from agreement and organisation: thousands of firms and governments gradually adjusting their equipment and rules around the same simple shape. An invention, in other words, may matter less for what it is than for what everyone else is prepared to change in order to use it.",
+    "questions": [
+      {
+        "id": "vstep-r3-03-1",
+        "prompt": "What is the main idea of the passage?",
+        "options": [
+          "Malcom McLean was the first person ever to put cargo into boxes.",
+          "The modern port has done more harm than good to working people.",
+          "A simple box transformed trade once whole systems adapted to it.",
+          "Complex technologies are always less useful to trade than simple ones."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài nói rõ ý tưởng đóng hàng vào hộp không mới.",
+          "1": "Mất việc và suy tàn chỉ là một số hệ quả, bài không cân đo lợi hại như vậy.",
+          "3": "Bài chỉ nói vật đơn giản này quan trọng ngang nhiều công nghệ tinh vi, không kết luận chung như thế."
+        },
+        "explanation": "_this plain object did as much to connect the world's economies_ và _Its power came from agreement and organisation_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3",
+          "EN-SK-READ-MAIN-IDEA"
+        ]
+      },
+      {
+        "id": "vstep-r3-03-2",
+        "prompt": "According to paragraph 2, why was it sometimes not worth sending cheap goods far away?",
+        "options": [
+          "Moving them on and off ships could cost too much.",
+          "Dockworkers often refused to load items of low value.",
+          "Ships sailed too slowly to keep the goods in good condition.",
+          "Governments placed high taxes on goods of this kind."
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài không nói công nhân từ chối bốc loại hàng nào.",
+          "2": "Vấn đề được nêu là thời gian nằm cảng, hư hại và chi phí bốc dỡ.",
+          "3": "Thuế không được đề cập."
+        },
+        "explanation": "_the cost of handling could make it pointless to send cheap products over long distances._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r3-03-3",
+        "prompt": "According to paragraph 3, what was new about McLean's approach?",
+        "options": [
+          "He was the first to build a box strong enough to hold cargo.",
+          "He planned the goods' whole journey around the container.",
+          "He concentrated on getting dockworkers to load ships faster.",
+          "He replaced lorries with ships for journeys inside America."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đường sắt và hãng tàu đã thử nhiều loại container từ hàng chục năm trước.",
+          "2": "Bài viết _Rather than asking how to load a ship more quickly_.",
+          "3": "Container được chuyển thẳng lên xe tải, xe tải không bị thay thế."
+        },
+        "explanation": "McLean _was to treat the box as one part of a complete system_: hàng đi từ nhà máy đến khách hàng _without ever being unpacked on the way_.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r3-03-4",
+        "prompt": "The word “which” in the last sentence of paragraph 3 refers to",
+        "options": [
+          "the lorries",
+          "the two cities",
+          "the oil tankers",
+          "the containers"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Xe tải là nơi nhận hàng (_onto waiting lorries_), không phải thứ được chuyển lên xe.",
+          "1": "Newark và Houston là nơi đi và đến, không thể chuyển lên xe tải.",
+          "2": "Chỉ có một tàu dầu cải hoán và nó không thể được chuyển lên xe tải."
+        },
+        "explanation": "_carrying fifty-eight containers, which could be transferred directly onto waiting lorries_: thứ chuyển được lên xe tải là các container.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      },
+      {
+        "id": "vstep-r3-03-5",
+        "prompt": "Which of the following is NOT mentioned as an obstacle to the spread of containers?",
+        "options": [
+          "The large sums needed to buy equipment",
+          "Frequent accidents involving the new cranes",
+          "A lack of agreement about the size of boxes",
+          "Opposition from organisations of port workers"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Có nêu: _all of which demanded heavy investment_.",
+          "2": "Có nêu: _Different companies used boxes of different sizes_.",
+          "3": "Có nêu: _Dockworkers' unions, understandably fearing for their members' jobs, resisted the change_."
+        },
+        "explanation": "Đoạn 4 nêu chi phí đầu tư, kích thước không thống nhất và sự phản đối của công đoàn. Không có chi tiết nào về tai nạn cần cẩu.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3",
+          "EN-SK-READ-DETAIL"
+        ]
+      },
+      {
+        "id": "vstep-r3-03-6",
+        "prompt": "The word “modest” in paragraph 5 is closest in meaning to",
+        "options": [
+          "shy and quiet",
+          "old and damaged",
+          "small and unimportant",
+          "crowded and noisy"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "_modest_ khi tả người có thể là khiêm tốn, nhưng đây là tả bến cảng.",
+          "1": "Bài không nói các cảng này cũ nát.",
+          "3": "Các cảng này có _plenty of land_, không có dấu hiệu đông đúc."
+        },
+        "explanation": "_previously modest harbours with plenty of land grew into giants_: từ này đối lập với _giants_, nghĩa là trước đây nhỏ, ít quan trọng.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      },
+      {
+        "id": "vstep-r3-03-7",
+        "prompt": "The word “corrective” in paragraph 6 is closest in meaning to",
+        "options": [
+          "something that adjusts a mistaken view",
+          "a punishment for careless behaviour",
+          "an example that confirms a common belief",
+          "a method of repairing broken machines"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Từ này liên quan đến sửa lỗi, nhưng ở đây không có sự trừng phạt nào.",
+          "2": "Câu sau cho thấy container đi ngược lại niềm tin thông thường.",
+          "3": "Đoạn này nói về cách nghĩ, không phải sửa máy."
+        },
+        "explanation": "_The story offers a corrective to the way we often think about innovation. We tend to celebrate the brilliant device and the moment of discovery. The container involved neither._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      },
+      {
+        "id": "vstep-r3-03-8",
+        "prompt": "What can be inferred about the situation before international standards were agreed?",
+        "options": [
+          "No company had yet managed to carry containers by sea.",
+          "Most firms had already abandoned older ways of handling cargo.",
+          "Governments did not allow containers to be carried on trains.",
+          "Passing a box from one firm to another was often difficult."
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Tàu Ideal X đã chở container từ năm 1956, trước khi có chuẩn quốc tế.",
+          "1": "Bài nói cuộc cách mạng _far from immediate_.",
+          "2": "Không có lệnh cấm nào được nhắc tới."
+        },
+        "explanation": "_one firm's equipment could not handle another's_ và _Only after international standards for dimensions and fittings were agreed in the 1960s_ container mới đi lại dễ dàng giữa các chủ sở hữu khác nhau.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      },
+      {
+        "id": "vstep-r3-03-9",
+        "prompt": "It can be inferred from paragraph 5 that some city-centre ports declined mainly because they",
+        "options": [
+          "were situated too far away from any manufacturers",
+          "lost their workers to better jobs in newer harbours",
+          "lacked the space needed to handle containers",
+          "refused to accept ships arriving from other countries"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Việc nhà sản xuất không cần ở gần khách hàng là hệ quả khác, không giải thích sự suy tàn của cảng.",
+          "1": "Cộng đồng lao động suy giảm là kết quả của việc cảng suy tàn, không phải nguyên nhân.",
+          "3": "Bài không nói cảng nào từ chối tàu nước ngoài."
+        },
+        "explanation": "_Some old ports in city centres, which had no room for the new equipment, declined sharply_ → thiếu chỗ cho cần cẩu và bãi chứa.",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
+      },
+      {
+        "id": "vstep-r3-03-10",
+        "prompt": "What is the writer's purpose in the final paragraph?",
+        "options": [
+          "To question the idea that innovation rests on brilliant devices",
+          "To praise McLean as a greater genius than other inventors",
+          "To warn governments against changing rules for new products",
+          "To predict that containers will soon give way to better technology"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đoạn cuối không ca ngợi cá nhân mà nhấn mạnh sự đồng thuận của nhiều bên.",
+          "2": "Tác giả coi việc điều chỉnh quy định là nguồn sức mạnh của phát minh.",
+          "3": "Không có dự đoán nào về tương lai của container."
+        },
+        "explanation": "_We tend to celebrate the brilliant device and the moment of discovery. The container involved neither._",
+        "theoryTags": [
+          "EN-SK-VSTEP-R3"
+        ]
       }
     ]
   }

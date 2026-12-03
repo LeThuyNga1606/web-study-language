@@ -6,7 +6,7 @@
     "group": "Câu tường thuật",
     "title": "Câu tường thuật: lùi thì, đổi đại từ và trạng từ",
     "anchor": "cau-tuong-thuat-lui-thi",
-    "summary": "Tường thuật = kể lại lời người khác bằng lời của mình. Khi động từ tường thuật ở **quá khứ**, **lùi thì** (is → was, will → would, have done → had done), **đổi đại từ** theo người nói và **đổi trạng từ** (tomorrow → the next day). Không lùi thì khi sự việc vẫn đúng hoặc động từ tường thuật ở hiện tại.",
+    "summary": "Tường thuật = kể lại lời người khác bằng lời của mình. Khi động từ tường thuật ở quá khứ, lùi thì (is → was, will → would, have done → had done), đổi đại từ theo người nói và đổi trạng từ (tomorrow → the next day). Không lùi thì khi sự việc vẫn đúng hoặc động từ tường thuật ở hiện tại.",
     "source": "English Grammar Profile: Reported speech – statements, backshift (B1–B2)",
     "intro": "Tiếng Việt kể lại lời người khác rất đơn giản: “Cô ấy nói là cô ấy mệt” — động từ không đổi dạng. Tiếng Anh thì khác: vì lời nói đã xảy ra **trong quá khứ**, ta thường **lùi động từ về một thì** và phải đổi cả đại từ, trạng từ chỉ thời gian/nơi chốn cho khớp với thời điểm người kể. Đây là phần ngữ pháp bắt buộc khi viết thư phàn nàn (kể lại điều nhân viên đã nói) và khi nói về chuyến đi (kể lại lời khuyên của bạn bè).",
     "forms": [
@@ -71,8 +71,8 @@
         "note": "must → had to; here → there."
       },
       {
-        "text": "“Paris is the most visited city in the world,” she said. → She said that Paris is / was the most visited city in the world.",
-        "translation": "Cô ấy nói Paris là thành phố được ghé thăm nhiều nhất thế giới.",
+        "text": "“The sun rises in the east,” she said. → She said that the sun rises / rose in the east.",
+        "translation": "Cô ấy nói mặt trời mọc ở đằng đông.",
         "note": "Sự thật hiển nhiên: có thể không lùi thì."
       }
     ],
@@ -122,7 +122,7 @@
         "explain": "**must** + V (không có to); khi tường thuật nghĩa bắt buộc dùng **had to**."
       }
     ],
-    "examTip": "Trong **Grammar/Reading điền từ** và **Writing Task 1**, các đề kiểm tra tường thuật thường chỉ có **một** thay đổi cần chú ý: lùi thì hoặc đổi trạng từ. Hãy gạch dưới ba thứ theo thứ tự: (1) động từ tường thuật ở quá khứ hay hiện tại? (2) đại từ của ai? (3) có trạng từ thời gian/nơi chốn nào không? Trong thư phàn nàn, tường thuật là cách tốt nhất để **dẫn chứng** điều nhân viên đã nói hoặc hứa.",
+    "examTip": "Khi luyện chuyển câu tường thuật hoặc viết **Writing Task 1** (đề VSTEP B2 không có phần thi ngữ pháp riêng, ngữ pháp được chấm qua Viết và Nói), hãy gạch dưới ba thứ theo thứ tự: (1) động từ tường thuật ở quá khứ hay hiện tại? (2) đại từ của ai? (3) có trạng từ thời gian/nơi chốn nào không? Trong thư phàn nàn, tường thuật là cách tốt nhất để **dẫn chứng** điều nhân viên đã nói hoặc hứa.",
     "scoringPhrases": [
       "The receptionist told me that … had been …",
       "The staff assured me that … would be …",
@@ -137,16 +137,16 @@
         "difficulty": 1,
         "prompt": "“I am hungry,” said Nam. → Nam said that he ___ hungry.",
         "options": [
-          "was",
-          "is",
           "has been",
-          "would be"
+          "is",
+          "would be",
+          "was"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
+          "0": "_has been_ là hiện tại hoàn thành, không phải kết quả lùi của hiện tại đơn.",
           "1": "Động từ tường thuật _said_ ở quá khứ nên cần lùi thì; _is_ không lùi.",
-          "2": "_has been_ là hiện tại hoàn thành, không phải kết quả lùi của hiện tại đơn.",
-          "3": "_would be_ lùi của _will be_, không phải của _am_."
+          "2": "_would be_ lùi của _will be_, không phải của _am_."
         },
         "explanation": "Hiện tại đơn → quá khứ đơn: **am/is → was**. _Nam said that he was hungry._",
         "theoryTags": [
@@ -160,16 +160,16 @@
         "difficulty": 2,
         "prompt": "“We will leave tomorrow,” they said. → They said that they ___ the next day.",
         "options": [
-          "would leave",
           "will leave",
-          "left",
-          "had left"
+          "would leave",
+          "had left",
+          "left"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "_will_ phải lùi thành _would_ khi động từ tường thuật ở quá khứ.",
-          "2": "_left_ là quá khứ đơn, mất nghĩa tương lai.",
-          "3": "_had left_ là quá khứ hoàn thành, nói về điều đã xảy ra trước."
+          "0": "_will_ phải lùi thành _would_ khi động từ tường thuật ở quá khứ.",
+          "2": "_had left_ là quá khứ hoàn thành, nói về điều đã xảy ra trước.",
+          "3": "_left_ là quá khứ đơn, mất nghĩa tương lai."
         },
         "explanation": "**will → would**, và **tomorrow → the next day**. _They said that they would leave the next day._",
         "theoryTags": [
@@ -197,7 +197,7 @@
     "group": "Câu tường thuật",
     "title": "Tường thuật câu hỏi, mệnh lệnh và lời yêu cầu",
     "anchor": "tuong-thuat-cau-hoi-menh-lenh",
-    "summary": "**Câu hỏi**: dùng trật tự câu khẳng định (S + V), bỏ trợ động từ do/does/did, bỏ dấu hỏi; yes/no → **if / whether**, wh- giữ từ để hỏi. **Mệnh lệnh/yêu cầu**: ask / tell / order + O + **(not) to V**. Cũng lùi thì và đổi đại từ như câu thường.",
+    "summary": "Câu hỏi: dùng trật tự câu khẳng định (S + V), bỏ trợ động từ do/does/did, bỏ dấu hỏi; yes/no → if / whether, wh- giữ từ để hỏi. Mệnh lệnh/yêu cầu: ask / tell / order + O + (not) to V. Cũng lùi thì và đổi đại từ như câu thường.",
     "source": "English Grammar Profile: Reported speech – questions, commands and requests (B1–B2)",
     "intro": "Lỗi lớn nhất của người Việt khi tường thuật câu hỏi là **giữ nguyên trật tự câu hỏi**: _She asked me where did I stay_. Trong tiếng Anh, câu hỏi gián tiếp hoạt động như một mệnh đề danh từ nên **trật tự là chủ ngữ + động từ**, giống câu khẳng định. Mệnh lệnh và lời yêu cầu thì được tường thuật bằng động từ ask/tell + người + **to V**, không dùng that.",
     "forms": [
@@ -313,7 +313,7 @@
         "explain": "**tell** + tân ngữ trực tiếp, không có _to_ trước tân ngữ."
       }
     ],
-    "examTip": "Trong bài **sắp xếp từ** và **viết lại câu**, hãy tìm từ **if / whether / wh-word** làm điểm nối rồi đặt **chủ ngữ ngay sau**, động từ sau chủ ngữ. Nếu thấy **did / does / do** trong lựa chọn của mệnh đề gián tiếp thì hầu như chắc chắn là đáp án sai.",
+    "examTip": "Khi làm bài luyện **sắp xếp từ** và **viết lại câu**, hãy tìm từ **if / whether / wh-word** làm điểm nối rồi đặt **chủ ngữ ngay sau**, động từ sau chủ ngữ. Nếu mệnh đề gián tiếp **đảo did / does / do lên trước chủ ngữ** (_where did I stay_) thì đó là đáp án sai.",
     "scoringPhrases": [
       "I asked the receptionist whether the room could be changed.",
       "The manager asked me to fill in a complaint form.",
@@ -328,16 +328,16 @@
         "difficulty": 2,
         "prompt": "“Where do you live?” the guide asked me. → The guide asked me where ___.",
         "options": [
+          "do I live",
           "I lived",
-          "did I live",
           "I live did",
-          "do I live"
+          "did I live"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Không giữ trật tự câu hỏi (_did I live_).",
+          "0": "Không giữ trật tự câu hỏi và không lùi thì.",
           "2": "Sai cấu trúc.",
-          "3": "Không giữ trật tự câu hỏi và không lùi thì."
+          "3": "Không giữ trật tự câu hỏi (_did I live_)."
         },
         "explanation": "Câu hỏi tường thuật: **wh-word + S + V** (lùi thì): _where I lived_.",
         "theoryTags": [
@@ -380,7 +380,7 @@
     "group": "Câu tường thuật",
     "title": "Động từ tường thuật và cấu trúc đi kèm",
     "anchor": "dong-tu-tuong-thuat",
-    "summary": "Ngoài say/tell, B2 cần dùng **động từ tường thuật** để nói rõ **mục đích/thái độ** của người nói. Mỗi động từ có cấu trúc riêng: + that (explain, complain, admit), + to V (promise, refuse, offer), + O + to V (advise, warn, remind), + V-ing (admit, deny, suggest), + giới từ + V-ing (apologise for, accuse sb of, insist on).",
+    "summary": "Ngoài say/tell, B2 cần dùng động từ tường thuật để nói rõ mục đích/thái độ của người nói. Mỗi động từ có cấu trúc riêng: + that (explain, complain, admit), + to V (promise, refuse, offer), + O + to V (advise, warn, remind), + V-ing (admit, deny, suggest), + giới từ + V-ing (apologise for, accuse sb of, insist on).",
     "source": "English Grammar Profile: Reporting verbs (B2)",
     "intro": "Câu như _He said that he was sorry_ không sai nhưng rất “đơn giản”. Bạn có thể nâng cấp thành _He **apologised for** being late_ — ngắn hơn, tự nhiên hơn và cho thấy bạn nắm cấu trúc. Điểm khó là mỗi động từ đòi hỏi một cấu trúc khác nhau: _promise to V_ nhưng _suggest V-ing_, _accuse sb **of** V-ing_ nhưng _blame sb **for** V-ing_. Hãy học động từ **cùng cấu trúc**, đừng dịch từng chữ từ tiếng Việt.",
     "forms": [
@@ -411,7 +411,7 @@
     ],
     "usage": [
       "**promise, refuse, offer, agree, threaten, demand** đi với **to V**: _The airline offered to pay for our hotel._ Có thể dùng **promise + that + S + would**: _He promised that he would call._",
-      "**admit, deny** đi với **V-ing** hoặc **that**: _She admitted breaking the vase_ / _She admitted (that) she had broken the vase._ **deny** thường dùng ở phủ định: _He denied taking the money_.",
+      "**admit, deny** đi với **V-ing** hoặc **that**: _She admitted breaking the vase_ / _She admitted (that) she had broken the vase._ **deny** đã mang nghĩa phủ nhận nên không thêm _not_ sau nó: _He denied taking the money_.",
       "**advise, warn, remind, order, invite, encourage, persuade** có **tân ngữ chỉ người** rồi mới đến **to V**: _He reminded me to bring my passport._ **warn** phủ định: _warned us not to swim here_.",
       "**suggest** không đi với O + to V. Dùng **suggest + V-ing** (_suggested going_), hoặc **suggest + that + S + (should) V** (_suggested that we go_). Nếu có người, ta nói _suggested to me that…_ chứ không phải _suggested me to…_.",
       "**apologise** đi với **for + danh từ / V-ing**, và **to + người**: _She apologised to us for the delay._ Không viết _apologise that…_ hay _apologise to V_.",
@@ -469,7 +469,7 @@
     "contrasts": [
       {
         "title": "say / tell / explain / mention",
-        "text": "**say** (không O), **tell** (O bắt buộc), **explain** (_explained to me that…_ — không viết _explained me_), **mention** (nhắc đến, không bắt buộc O: _mentioned that…_). Chỉ **tell** và **assure/remind/warn** nhận người làm tân ngữ trực tiếp."
+        "text": "**say** (không O), **tell** (O bắt buộc), **explain** (_explained to me that…_ — không viết _explained me_), **mention** (nhắc đến, không bắt buộc O: _mentioned that…_). Trong bốn động từ này chỉ **tell** nhận người làm tân ngữ trực tiếp (ngoài nhóm này còn có _assure, remind, warn, advise, ask_…)."
       },
       {
         "title": "accuse vs blame",
@@ -521,7 +521,7 @@
         "explain": "**remind** cần tân ngữ chỉ người trước **to V**."
       }
     ],
-    "examTip": "Nhóm này rất hay xuất hiện trong **Grammar** (chọn động từ + cấu trúc) và **Reading** (từ đồng nghĩa với _said_). Khi làm bài, nhìn **từ ngay sau chỗ trống**: **to V** → promise/refuse/offer; **O + to V** → advise/warn/remind; **V-ing** → admit/deny/suggest; **for / of / on** → apologise / accuse / insist. Trong **Writing**, thay _said_ bằng động từ phù hợp để tăng điểm Từ vựng và Ngữ pháp.",
+    "examTip": "Nhóm này hữu ích cho **Viết, Nói** (đa dạng cấu trúc) và **Đọc** (nhận ra thái độ qua các từ thay cho _said_). Khi làm bài, nhìn **từ ngay sau chỗ trống**: **to V** → promise/refuse/offer; **O + to V** → advise/warn/remind; **V-ing** → admit/deny/suggest; **for / of / on** → apologise / accuse / insist. Trong **Writing**, thay _said_ bằng động từ phù hợp để tăng điểm Từ vựng và Ngữ pháp.",
     "scoringPhrases": [
       "The staff assured me that the problem would be resolved.",
       "The manager refused to take responsibility for …",
@@ -536,16 +536,16 @@
         "difficulty": 2,
         "prompt": "The airline ___ to pay for our hotel because of the delay.",
         "options": [
-          "offered",
-          "suggested",
           "denied",
-          "apologised"
+          "suggested",
+          "apologised",
+          "offered"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
+          "0": "_denied_ + V-ing/that, không + to V, và nghĩa “phủ nhận” không hợp.",
           "1": "_suggested_ dùng V-ing hoặc that-clause, không dùng to V.",
-          "2": "_denied_ + V-ing/that, không + to V, và nghĩa “phủ nhận” không hợp.",
-          "3": "_apologised_ dùng for + V-ing, không dùng to V."
+          "2": "_apologised_ dùng for + V-ing, không dùng to V."
         },
         "explanation": "**offer + to V** = đề nghị làm gì: _The airline offered to pay for our hotel._",
         "theoryTags": [
@@ -559,16 +559,16 @@
         "difficulty": 3,
         "prompt": "The guide ___ us not to feed the monkeys.",
         "options": [
-          "warned",
-          "suggested",
           "admitted",
-          "complained"
+          "warned",
+          "complained",
+          "suggested"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "_suggested_ không có cấu trúc O + (not) to V.",
-          "2": "_admitted_ + V-ing/that, và nghĩa không hợp.",
-          "3": "_complained_ + about/that, không có O + not to V."
+          "0": "_admitted_ + V-ing/that, và nghĩa không hợp.",
+          "2": "_complained_ + about/that, không có O + not to V.",
+          "3": "_suggested_ không có cấu trúc O + (not) to V."
         },
         "explanation": "**warn + O + (not) to V**: _warned us not to feed the monkeys._",
         "theoryTags": [
@@ -595,7 +595,7 @@
     "kind": "vocabulary",
     "title": "Từ vựng & collocation chủ đề Du lịch & Văn hóa",
     "anchor": "tu-vung-du-lich-van-hoa",
-    "summary": "Khoảng 30 từ/cụm B1–B2 về lập kế hoạch chuyến đi, chỗ ở, di sản – phong tục, và ngôn ngữ phàn nàn (refund, compensation, inconvenience). Học theo **collocation** (plan an itinerary, claim a refund, respect local customs) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
+    "summary": "Khoảng 30 từ/cụm B1–B2 về lập kế hoạch chuyến đi, chỗ ở, di sản – phong tục, và ngôn ngữ phàn nàn (refund, compensation, inconvenience). Học theo collocation (plan an itinerary, claim a refund, respect local customs) — xem danh sách đầy đủ ở phần Từ vựng của bài.",
     "intro": "Chủ đề **du lịch và văn hóa** xuất hiện đều đặn ở cả 4 kỹ năng VSTEP B2: bài Nghe (thông báo ở sân bay, hội thoại với lễ tân), bài Đọc (bài báo về điểm đến, khác biệt văn hóa), Writing Task 1 (thư phàn nàn/hỏi thông tin) và Speaking Part 1–2. Từ vựng nên học theo **nhóm tình huống**: _lên kế hoạch → di chuyển → lưu trú → trải nghiệm văn hóa → khi có vấn đề_. Danh sách đầy đủ kèm phiên âm và ví dụ nằm ở mục **Từ vựng** của bài này.",
     "usage": [
       "**Lên kế hoạch**: _plan an itinerary, choose a destination, book / make a reservation, a package holiday vs independent travel, travel off the beaten track_.",
@@ -651,7 +651,7 @@
         "explain": "Collocation đúng là **go sightseeing**."
       }
     ],
-    "examTip": "Trong **Writing Task 1** (thư phàn nàn), dùng **từ vựng trang trọng** thay cho từ thông thường: _very bad → unacceptable / disappointing_, _give money back → refund / reimburse_, _problem → inconvenience_. Trong **Reading**, câu hỏi “từ gần nghĩa nhất” thường rơi vào _heritage, hospitality, itinerary_ hoặc các cụm như _off the beaten track_.",
+    "examTip": "Trong **Writing Task 1** (thư phàn nàn), dùng **từ vựng trang trọng** thay cho từ thông thường: _very bad → unacceptable / disappointing_, _give money back → refund / reimburse_, _problem → inconvenience_. Trong **Reading**, có thể gặp câu hỏi “từ gần nghĩa nhất” với _heritage, hospitality, itinerary_ hoặc các cụm như _off the beaten track_.",
     "scoringPhrases": [
       "The standard of service was well below what I had expected.",
       "I would like to request a full refund.",
@@ -666,16 +666,16 @@
         "difficulty": 2,
         "prompt": "The airline lost my bag, so I asked for ___ for the inconvenience.",
         "options": [
-          "compensation",
-          "itinerary",
           "souvenir",
-          "landmark"
+          "itinerary",
+          "landmark",
+          "compensation"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
+          "0": "_souvenir_ = quà lưu niệm.",
           "1": "_itinerary_ = lịch trình chuyến đi.",
-          "2": "_souvenir_ = quà lưu niệm.",
-          "3": "_landmark_ = địa danh nổi tiếng."
+          "2": "_landmark_ = địa danh nổi tiếng."
         },
         "explanation": "**compensation** = khoản bồi thường, đi với _ask for / claim compensation (for sth)_.",
         "theoryTags": [
@@ -705,7 +705,7 @@
     "group": "Đọc",
     "title": "Đọc: lời dẫn, thái độ và từ trong ngữ cảnh",
     "anchor": "doc-loi-dan-thai-do",
-    "summary": "Bài báo thường **trích lời người khác** (said, claimed, admitted…). Động từ tường thuật cho biết **thái độ** của người nói; câu hỏi suy luận hay hỏi “who believes what”. Kết hợp với kỹ năng ý chính, chi tiết, tham chiếu và đoán nghĩa từ theo ngữ cảnh.",
+    "summary": "Bài báo thường trích lời người khác (said, claimed, admitted…). Động từ tường thuật cho biết thái độ của người nói; câu hỏi suy luận hay hỏi “who believes what”. Kết hợp với kỹ năng ý chính, chi tiết, tham chiếu và đoán nghĩa từ theo ngữ cảnh.",
     "intro": "Ở bài u05 bạn đã luyện ý chính và suy luận. Với bài đọc về du lịch – văn hóa, văn bản thường là **phóng sự hoặc phỏng vấn**: có lời của du khách, người địa phương, chuyên gia, được trích bằng câu tường thuật hoặc dấu ngoặc kép. Câu hỏi hay yêu cầu bạn phân biệt **ai nói gì**, **người đó đồng ý hay hoài nghi**, và nghĩa của từ trong câu trích dẫn.",
     "usage": [
       "**Ai nói gì (attribution)**: khoanh tên người trước mỗi động từ tường thuật (_said, explained, claimed_). Đáp án sai thường **gán lời của người A cho người B**.",
@@ -764,18 +764,18 @@
         "difficulty": 2,
         "prompt": "“The manager claimed that the hotel had never been overbooked.” What does “claimed” suggest?",
         "options": [
-          "The statement may not be true",
-          "The manager was lying for certain",
+          "The manager did not speak",
           "The writer is sure it is correct",
-          "The manager did not speak"
+          "The statement may not be true",
+          "The manager was lying for certain"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "_claim_ chỉ gợi nghi ngờ, không khẳng định chắc chắn là nói dối.",
-          "2": "Người viết dùng _claimed_ thường để giữ khoảng cách với lời đó.",
-          "3": "Người quản lý có nói; vấn đề là mức độ đáng tin."
+          "0": "Người quản lý có nói; vấn đề là mức độ đáng tin.",
+          "1": "Người viết dùng _claimed_ thường để giữ khoảng cách với lời đó.",
+          "3": "_claim_ chỉ gợi nghi ngờ, không khẳng định chắc chắn là nói dối."
         },
-        "explanation": "**claim** = nói rằng điều gì đúng, nhưng người viết có thể hoài nghi → phương án 0.",
+        "explanation": "**claim** = nói rằng điều gì đúng, nhưng người viết có thể hoài nghi → _The statement may not be true_.",
         "theoryTags": [
           "EN-SK-READ-ATTITUDE-U07"
         ]
@@ -801,7 +801,7 @@
     "group": "Viết",
     "title": "Viết Task 1: Thư phàn nàn",
     "anchor": "thu-phan-nan",
-    "summary": "Thư phàn nàn trang trọng: **mở thư** (Dear Sir or Madam + mục đích) → **vấn đề** (theo thứ tự, có dẫn chứng/tường thuật lời nhân viên) → **yêu cầu giải quyết + thời hạn** → **kết** (Yours faithfully). Bình tĩnh, lịch sự, không viết tắt, ≥ 120 từ.",
+    "summary": "Thư phàn nàn trang trọng: mở thư (Dear Sir or Madam + mục đích) → vấn đề (theo thứ tự, có dẫn chứng/tường thuật lời nhân viên) → yêu cầu giải quyết + thời hạn → kết (Yours faithfully). Bình tĩnh, lịch sự, không viết tắt, ≥ 120 từ.",
     "intro": "**Writing Task 1** của VSTEP là viết thư/email, gợi ý làm khoảng 20 phút, **tối thiểu 120 từ**, chiếm 1/3 điểm Viết. Với thư phàn nàn, giám khảo kiểm tra: (1) bạn đã đề cập đủ các ý trong đề chưa, (2) giọng văn có đúng **register** (trang trọng, lịch sự) không, (3) ngữ pháp và từ vựng chính xác, (4) bố cục mạch lạc. **Tường thuật** rất hữu ích: _The receptionist told me that…_ giúp bạn dẫn chứng một cách khách quan thay vì chỉ trích cảm tính.",
     "forms": [
       {
@@ -844,7 +844,7 @@
       {
         "text": "A member of your staff told me that the cruise had been cancelled because of the weather.",
         "translation": "Một nhân viên của quý công ty nói với tôi rằng chuyến du thuyền đã bị hủy vì thời tiết.",
-        "note": "Tường thuật: lùi thì (is cancelled → had been cancelled)."
+        "note": "Tường thuật: lùi thì (has been / was cancelled → had been cancelled)."
       },
       {
         "text": "The guide promised to arrange a full refund, but I have not received it.",
@@ -915,15 +915,15 @@
         "difficulty": 2,
         "prompt": "Which sentence is the most suitable opening for a formal complaint letter?",
         "options": [
-          "I am writing to complain about the tour that I booked with your company.",
           "Hi! I want to tell you that your tour was awful!",
           "I'm writing 'cause I'm so angry with you.",
+          "I am writing to complain about the tour that I booked with your company.",
           "Dear friend, can you help me with a problem?"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "Giọng suồng sã, dấu chấm than — sai register.",
-          "2": "Có viết tắt và lời lẽ cảm xúc, không trang trọng.",
+          "0": "Giọng suồng sã, dấu chấm than — sai register.",
+          "1": "Có viết tắt và lời lẽ cảm xúc, không trang trọng.",
           "3": "Sai người nhận và không nêu mục đích phàn nàn."
         },
         "explanation": "Thư phàn nàn trang trọng mở bằng **I am writing to complain about…** nêu rõ mục đích và đối tượng.",
@@ -952,7 +952,7 @@
     "group": "Nói",
     "title": "Nói Part 1: kể lại lời khuyên và sự cố khi du lịch",
     "anchor": "noi-part-1-du-lich",
-    "summary": "Part 1 là hỏi đáp ngắn về bản thân. Mỗi câu 20–30 giây: **trả lời thẳng → lý do → ví dụ**. Với chủ đề du lịch, dùng câu tường thuật (_She told me that…, He advised me to…_) để kể lại lời khuyên hoặc sự cố — vừa tự nhiên vừa ghi điểm ngữ pháp.",
+    "summary": "Part 1 là hỏi đáp ngắn về bản thân. Mỗi câu 20–30 giây: trả lời thẳng → lý do → ví dụ. Với chủ đề du lịch, dùng câu tường thuật (She told me that…, He advised me to…) để kể lại lời khuyên hoặc sự cố — vừa tự nhiên vừa ghi điểm ngữ pháp.",
     "intro": "Ở VSTEP Speaking Part 1, giám khảo hỏi 3–6 câu về chủ đề quen thuộc (travel, accommodation, food…). Thí sinh thường chỉ nói câu cụt: _Yes, I like travel._ Muốn đạt B2 bạn cần **mở rộng** bằng lý do, ví dụ và **kể lại lời người khác**. Tường thuật giúp câu trả lời có **chi tiết cụ thể** (ai nói gì, hứa gì) và thể hiện bạn kiểm soát được thì động từ.",
     "forms": [
       {
@@ -1000,7 +1000,7 @@
     "contrasts": [
       {
         "title": "Part 1 vs Part 2–3",
-        "text": "Part 1: ngắn, về bản thân, trả lời tự nhiên. Part 2: chọn một phương án và giải thích ~1–2 phút. Part 3: phát triển chủ đề, trình bày quan điểm sâu hơn — cần lập luận nhiều hơn."
+        "text": "Part 1: ngắn, về bản thân, trả lời tự nhiên. Part 2: chọn một trong ba giải pháp, giải thích và phản biện phương án còn lại (1 phút chuẩn bị, nói khoảng 3 phút). Part 3: phát triển chủ đề, trình bày quan điểm sâu hơn — cần lập luận nhiều hơn."
       }
     ],
     "commonErrors": [
@@ -1036,16 +1036,16 @@
         "difficulty": 2,
         "prompt": "Which answer is best for “Do you prefer travelling alone or with others?” in Part 1?",
         "options": [
-          "I prefer travelling with friends because we can share costs, and it's more fun to explore together.",
-          "With friends.",
           "Travelling is good and I like it very much and it is good.",
-          "I do not know."
+          "I prefer travelling with friends because we can share costs, and it's more fun to explore together.",
+          "I do not know.",
+          "With friends."
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Quá ngắn, không có lý do.",
-          "2": "Lặp từ _good_, không có lý do cụ thể.",
-          "3": "Không trả lời câu hỏi."
+          "0": "Lặp từ _good_, không có lý do cụ thể.",
+          "2": "Không trả lời câu hỏi.",
+          "3": "Quá ngắn, không có lý do."
         },
         "explanation": "Câu trả lời tốt: **trả lời thẳng + lý do + chi tiết**, 2 câu, tự nhiên.",
         "theoryTags": [

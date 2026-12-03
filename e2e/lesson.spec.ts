@@ -49,7 +49,7 @@ for (const L of LESSONS) {
 
     // Tiến độ được lưu → bước "Bài tập" có dấu tích, trang tổng kết hiện điểm.
     await page.goto(`/${L.course}/learn/${L.lesson}/summary`);
-    await expect(page.getByText("Điểm cao nhất")).toBeVisible();
+    await expect(page.getByText("Điểm cao nhất", { exact: true })).toBeVisible();
   });
 }
 

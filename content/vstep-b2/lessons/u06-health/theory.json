@@ -6,7 +6,7 @@
     "group": "Động từ khuyết thiếu",
     "title": "Suy đoán ở hiện tại: must / may / might / could / can't",
     "anchor": "suy-doan-hien-tai",
-    "summary": "Dùng động từ khuyết thiếu để nói mức độ **chắc chắn** về hiện tại: **must + V** (chắc chắn đúng), **may / might / could + V** (có thể, khoảng 50%), **can't / couldn't + V** (chắc chắn không). Đang diễn ra → **must be + V-ing**.",
+    "summary": "Dùng động từ khuyết thiếu để nói mức độ chắc chắn về hiện tại: must + V (chắc chắn đúng), may / might / could + V (có thể, khoảng 50%), can't / couldn't + V (chắc chắn không). Đang diễn ra → must be + V-ing.",
     "source": "English Grammar Profile: Modal verbs — deduction / speculation (B1–B2)",
     "intro": "Tiếng Việt diễn đạt mức độ chắc chắn bằng các từ như _chắc là, chắc hẳn, có lẽ, có thể, không thể nào_. Tiếng Anh dùng **một thang đo** các động từ khuyết thiếu: càng chắc chắn thì dùng động từ càng “mạnh”. Điều quan trọng: suy đoán luôn dựa trên **bằng chứng** bạn nhìn thấy/nghe thấy (đèn còn sáng, ai đó ho liên tục…), chứ không phải thông tin bạn đã biết chắc.",
     "forms": [
@@ -109,11 +109,11 @@
         "explain": "Sau must **không có to** (khác với _have to_)."
       }
     ],
-    "examTip": "Suy đoán bằng modal xuất hiện nhiều trong **Speaking Part 2–3** (nhìn tranh/tình huống: _He must be a doctor because…_, _They might be waiting for…_) và trong thư/luận khi nêu nguyên nhân (_Long working hours might be the main cause_). Dùng đúng mức độ chắc chắn giúp bạn tránh khẳng định quá tuyệt đối — nên viết _can lead to / may cause_ thay vì _always cause_. Trong bài **Nghe**, các từ _must / might / can't_ là manh mối quan trọng cho câu hỏi “người nói chắc chắn đến mức nào”.",
+    "examTip": "Suy đoán bằng modal rất hữu ích trong **Speaking Part 2–3** khi cân nhắc phương án hoặc nêu nguyên nhân (_That option might be too expensive_, _This must be one reason why…_) và trong thư/luận (_Long working hours might be the main cause_). Dùng đúng mức độ chắc chắn giúp bạn tránh khẳng định quá tuyệt đối — nên viết _can lead to / may cause_ thay vì _always cause_. Trong bài **Nghe**, các từ _must / might / can't_ là manh mối quan trọng cho câu hỏi “người nói chắc chắn đến mức nào”.",
     "scoringPhrases": [
       "Lack of sleep may be one of the main reasons why people feel stressed.",
       "This could be a sign that the problem is more serious than we thought.",
-      "Looking at the picture, the man must be a doctor because he is wearing a white coat.",
+      "Joining a gym must be quite expensive for students, so walking might be a better option.",
       "He might not have realised how harmful it is."
     ],
     "quiz": [
@@ -124,16 +124,16 @@
         "difficulty": 1,
         "prompt": "Mai has a high temperature and a sore throat. She ___ the flu.",
         "options": [
-          "must have",
-          "must to have",
           "mustn't have",
-          "can't have"
+          "can't have",
+          "must to have",
+          "must have"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
-          "1": "Sau must không có to.",
-          "2": "_mustn't_ là cấm đoán, không dùng để suy đoán.",
-          "3": "_can't have_ nghĩa là chắc chắn không bị — trái với các triệu chứng."
+          "0": "_mustn't_ là cấm đoán, không dùng để suy đoán.",
+          "1": "_can't have_ nghĩa là chắc chắn không bị — trái với các triệu chứng.",
+          "2": "Sau must không có to."
         },
         "explanation": "Bằng chứng rõ (sốt, đau họng) → gần như chắc chắn → **must have** (_have_ ở đây là động từ “bị, mắc”: _must have the flu_).",
         "theoryTags": [
@@ -147,15 +147,15 @@
         "difficulty": 2,
         "prompt": "He ran five kilometres this morning, so he ___ be seriously ill.",
         "options": [
-          "can't",
-          "mustn't",
           "might",
+          "mustn't",
+          "can't",
           "should"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
+          "0": "_might_ = có thể bị ốm — trái với bằng chứng anh ấy chạy 5 km.",
           "1": "_mustn't_ = bị cấm; không dùng để suy đoán “chắc chắn không”.",
-          "2": "_might_ = có thể bị ốm — trái với bằng chứng anh ấy chạy 5 km.",
           "3": "_should be ill_ nghĩa là “chắc là đang ốm” (dự đoán hợp lý) — sai nghĩa."
         },
         "explanation": "Bằng chứng ngược lại (vừa chạy 5 km) → chắc chắn không → **can't be**.",
@@ -200,7 +200,7 @@
     "group": "Động từ khuyết thiếu",
     "title": "Suy đoán ở quá khứ: must have / might have / can't have + V3",
     "anchor": "suy-doan-qua-khu",
-    "summary": "Muốn đoán về một việc **đã xảy ra**, thêm **have + V3** sau động từ khuyết thiếu: **must have V3** (chắc hẳn đã), **may / might / could have V3** (có lẽ đã), **can't / couldn't have V3** (chắc chắn đã không). Đã diễn ra kéo dài → **must have been + V-ing**.",
+    "summary": "Muốn đoán về một việc đã xảy ra, thêm have + V3 sau động từ khuyết thiếu: must have V3 (chắc hẳn đã), may / might / could have V3 (có lẽ đã), can't / couldn't have V3 (chắc chắn đã không). Đã diễn ra kéo dài → must have been + V-ing.",
     "source": "English Grammar Profile: Modal perfect — past deduction (B2)",
     "intro": "Tiếng Việt chỉ cần thêm _đã_: _chắc hẳn anh ấy **đã** quên_. Tiếng Anh phải đổi hẳn cấu trúc thành **modal + have + V3** (V3 là quá khứ phân từ: _forgotten, broken, caught, eaten_…). Giống như ở hiện tại, mức độ chắc chắn thể hiện qua động từ khuyết thiếu, và bạn cần có **bằng chứng ở hiện tại** để suy ra việc trong quá khứ (cái ly vỡ → ai đó đã làm vỡ).",
     "forms": [
@@ -295,7 +295,7 @@
         "explain": "Chắc chắn không (suy đoán) → **can't have**; _mustn't have_ gần như không dùng trong nghĩa suy đoán."
       }
     ],
-    "examTip": "Ở **Speaking Part 3** hoặc phần mô tả tranh, kể nguyên nhân của một tình huống bằng _He must have…, She might have…_ cho thấy bạn dùng ngữ pháp B2. Ở **Writing**, dùng _may have contributed to…, might have been caused by…_ để diễn đạt nguyên nhân một cách thận trọng. Trong **bài Nghe**, người nói hay đoán: _They must have missed the bus_ — hãy chú ý mức độ chắc chắn.",
+    "examTip": "Ở **Speaking Part 3**, khi giải thích nguyên nhân của một tình huống bằng _He must have…, She might have…_ cho thấy bạn dùng ngữ pháp B2. Ở **Writing**, dùng _may have contributed to…, might have been caused by…_ để diễn đạt nguyên nhân một cách thận trọng. Trong **bài Nghe**, người nói hay đoán: _They must have missed the bus_ — hãy chú ý mức độ chắc chắn.",
     "scoringPhrases": [
       "The increase in obesity may have been caused by changes in eating habits.",
       "The patient must have been under a lot of stress before the illness.",
@@ -310,15 +310,15 @@
         "difficulty": 1,
         "prompt": "The bottle is empty. Someone ___ all the juice.",
         "options": [
+          "must have drink",
           "must have drunk",
           "must drink",
-          "must have drink",
           "can't have drunk"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Việc đã xảy ra nên cần have + V3.",
-          "2": "Thiếu V3 (drink → drunk).",
+          "0": "Thiếu V3 (drink → drunk).",
+          "2": "Việc đã xảy ra nên cần have + V3.",
           "3": "_can't have drunk_ nghĩa là chắc chắn không ai uống — trái với bằng chứng chai rỗng."
         },
         "explanation": "Bằng chứng (chai rỗng) → chắc hẳn đã uống → **must have drunk** (drink – drank – **drunk**).",
@@ -333,16 +333,16 @@
         "difficulty": 2,
         "prompt": "I'm sure Lan didn't see the doctor yesterday — the clinic was closed all day. She ___ the doctor.",
         "options": [
-          "can't have seen",
+          "must have seen",
           "mustn't have seen",
           "might have seen",
-          "must have seen"
+          "can't have seen"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
+          "0": "_must have seen_ = chắc hẳn đã gặp — ngược nghĩa.",
           "1": "_mustn't have_ gần như không dùng cho suy đoán; dùng _can't have_.",
-          "2": "_might have seen_ = có thể đã gặp — trái với “chắc chắn không”.",
-          "3": "_must have seen_ = chắc hẳn đã gặp — ngược nghĩa."
+          "2": "_might have seen_ = có thể đã gặp — trái với “chắc chắn không”."
         },
         "explanation": "“Chắc chắn đã không” → **can't have + V3**: _can't have seen_.",
         "theoryTags": [
@@ -354,7 +354,7 @@
         "type": "fill_blank",
         "skill": "grammar",
         "difficulty": 2,
-        "prompt": "Her eyes are red and swollen. She ___ have been crying.",
+        "prompt": "Her eyes are red and swollen. I'm sure of it: she ___ have been crying.",
         "accepted": [
           "must"
         ],
@@ -385,9 +385,9 @@
     "group": "Động từ khuyết thiếu",
     "title": "should have / shouldn't have và needn't have",
     "anchor": "should-have-neednt-have",
-    "summary": "**should have + V3** = đáng lẽ nên làm (nhưng đã không); **shouldn't have + V3** = đáng lẽ không nên làm (nhưng đã làm). **needn't have + V3** = đã làm rồi nhưng hóa ra không cần; **didn't need to + V** = không cần làm (không nói đã làm hay chưa).",
+    "summary": "should have + V3 = đáng lẽ nên làm (nhưng đã không); shouldn't have + V3 = đáng lẽ không nên làm (nhưng đã làm). needn't have + V3 = đã làm rồi nhưng hóa ra không cần; didn't need to + V = không cần làm (không nói đã làm hay chưa).",
     "source": "English Grammar Profile: should have / ought to have / needn't have (B2)",
-    "intro": "Cả nhóm này nói về **quá khứ không thể thay đổi**: bày tỏ sự tiếc nuối, phê bình nhẹ, hoặc nhận ra mình đã làm thừa. Tiếng Việt dùng _đáng lẽ, lẽ ra, biết vậy…_. Người học thường nhầm V3 và nhầm **needn't have** với **didn't need to** — đây là điểm phân biệt rất hay xuất hiện ở bài trắc nghiệm ngữ pháp và ở phần thư, nói về trải nghiệm.",
+    "intro": "Cả nhóm này nói về **quá khứ không thể thay đổi**: bày tỏ sự tiếc nuối, phê bình nhẹ, hoặc nhận ra mình đã làm thừa. Tiếng Việt dùng _đáng lẽ, lẽ ra, biết vậy…_. Người học thường nhầm V3 và nhầm **needn't have** với **didn't need to** — đây là điểm phân biệt hay được kiểm tra khi luyện ngữ pháp và rất hữu ích khi viết thư hoặc nói về trải nghiệm.",
     "forms": [
       {
         "label": "Đáng lẽ nên (đã không làm)",
@@ -472,9 +472,9 @@
         "explain": "**needn't** là động từ khuyết thiếu nên không có _to_ sau nó (cũng không viết _didn't need have_)."
       },
       {
-        "wrong": "I didn't need to go, but I went. (khi muốn nói làm thừa)",
-        "right": "I needn't have gone. (hoặc: I didn't need to go, but I went.)",
-        "explain": "Câu thứ nhất vẫn đúng ngữ pháp, nhưng để diễn đạt gọn “đã làm thừa”, hãy dùng **needn't have V3**."
+        "wrong": "I needn't have gone, so I stayed at home.",
+        "right": "I didn't need to go, so I stayed at home.",
+        "explain": "**needn't have V3** nghĩa là đã làm rồi, nên mâu thuẫn với “ở nhà”. Không làm vì không cần → **didn't need to V**."
       },
       {
         "wrong": "He should had told us the truth.",
@@ -482,7 +482,7 @@
         "explain": "Cấu trúc cố định là **should + have + V3**; không dùng _had_."
       }
     ],
-    "examTip": "Trong **Writing Task 1** (thư thân mật), **should have** giúp bạn đưa lời nhắc nhẹ nhàng (_You should have told me earlier_) và bày tỏ sự cảm thông (_I wish you hadn't…_). Trong **Speaking Part 1–3**, kể một lần bị ốm rồi nói _I should have… / I shouldn't have…_ cho thấy bạn dùng ngữ pháp B2 chính xác. Ở bài **trắc nghiệm điền câu**, chú ý các từ gợi ý như _but it didn't rain / hóa ra không cần_ → needn't have.",
+    "examTip": "Trong **Writing Task 1** (thư thân mật), **should have** giúp bạn đưa lời nhắc nhẹ nhàng (_You should have told me earlier_) và bày tỏ sự cảm thông (_I wish you hadn't…_). Trong **Speaking Part 1–3**, kể một lần bị ốm rồi nói _I should have… / I shouldn't have…_ cho thấy bạn dùng ngữ pháp B2 chính xác. Khi làm bài **luyện ngữ pháp**, chú ý các từ gợi ý như _but it didn't rain / hóa ra không cần_ → needn't have.",
     "scoringPhrases": [
       "Looking back, I should have taken my health more seriously.",
       "You shouldn't have ignored those warning signs.",
@@ -497,16 +497,16 @@
         "difficulty": 1,
         "prompt": "I feel terrible this morning. I ___ so much coffee last night.",
         "options": [
-          "shouldn't have drunk",
-          "shouldn't drink",
           "needn't have drunk",
-          "can't have drunk"
+          "shouldn't drink",
+          "can't have drunk",
+          "shouldn't have drunk"
         ],
-        "answer": 0,
+        "answer": 3,
         "optionNotes": {
+          "0": "_needn't have drunk_ = uống thừa không cần thiết — không hợp nghĩa “cảm thấy tệ do uống quá nhiều”.",
           "1": "Chuyện đã qua cần have + V3.",
-          "2": "_needn't have drunk_ = uống thừa không cần thiết — không hợp nghĩa “cảm thấy tệ do uống quá nhiều”.",
-          "3": "_can't have drunk_ = chắc chắn đã không uống — trái ngữ cảnh."
+          "2": "_can't have drunk_ = chắc chắn đã không uống — trái ngữ cảnh."
         },
         "explanation": "Đã uống quá nhiều và giờ gặp hậu quả → “đáng lẽ không nên” → **shouldn't have drunk**.",
         "theoryTags": [
@@ -521,15 +521,15 @@
         "prompt": "I took a taxi to the clinic, but it turned out to be just five minutes' walk. I ___ a taxi.",
         "options": [
           "needn't have taken",
-          "didn't need take",
+          "mustn't have taken",
           "shouldn't take",
-          "mustn't have taken"
+          "didn't need take"
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "Thiếu to và sai cấu trúc: phải là _didn't need to take_.",
+          "1": "_mustn't have_ không dùng với nghĩa này.",
           "2": "Không có have + V3 nên không nói về quá khứ đã xảy ra.",
-          "3": "_mustn't have_ không dùng với nghĩa này."
+          "3": "Thiếu to và sai cấu trúc: phải là _didn't need to take_."
         },
         "explanation": "Đã đi taxi nhưng thực tế không cần → **needn't have taken**.",
         "theoryTags": [
@@ -572,7 +572,7 @@
     "group": "Động từ khuyết thiếu",
     "title": "Cách đưa lời khuyên: should / ought to / had better / If I were you",
     "anchor": "loi-khuyen",
-    "summary": "Lời khuyên có nhiều **mức độ**: _should / ought to + V_ (khuyên chung), _had better + V_ (khuyên mạnh, có hệ quả), _If I were you, I would + V_ (khuyên lịch sự), _Why don't you…? / It might be a good idea to…_ (gợi ý nhẹ). Sau modal là động từ **nguyên mẫu không to** (trừ _ought to_).",
+    "summary": "Lời khuyên có nhiều mức độ: should / ought to + V (khuyên chung), had better + V (khuyên mạnh, có hệ quả), If I were you, I would + V (khuyên lịch sự), Why don't you…? / It might be a good idea to… (gợi ý nhẹ). Sau modal là động từ nguyên mẫu không to (trừ ought to).",
     "source": "English Grammar Profile: should / ought to / had better — advice (B1–B2)",
     "intro": "Thư khuyên nhủ (Writing Task 1) và phần Nói đòi hỏi bạn đưa **nhiều lời khuyên** mà không lặp lại _should_ mãi. Mỗi cấu trúc có sắc thái và mức độ mạnh yếu khác nhau; biết chọn đúng sẽ giúp bài viết vừa tự nhiên vừa đa dạng — đúng tiêu chí Ngữ pháp và Từ vựng.",
     "forms": [
@@ -686,16 +686,16 @@
         "difficulty": 1,
         "prompt": "You look pale. You ___ see a doctor.",
         "options": [
-          "had better",
           "had better to",
-          "would better",
-          "should to"
+          "should to",
+          "had better",
+          "would better"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "had better + V, không có to.",
-          "2": "Không có cấu trúc _would better_ (nhầm với _would rather_ / _had better_).",
-          "3": "should + V, không có to."
+          "0": "had better + V, không có to.",
+          "1": "should + V, không có to.",
+          "3": "Không có cấu trúc _would better_ (nhầm với _would rather_ / _had better_)."
         },
         "explanation": "Khuyên mạnh, đúng cấu trúc: **had better + V** (_You'd better see a doctor._).",
         "theoryTags": [
@@ -710,15 +710,15 @@
         "prompt": "If I ___ you, I would take a day off.",
         "options": [
           "were",
-          "am",
+          "would be",
           "was being",
-          "would be"
+          "am"
         ],
         "answer": 0,
         "optionNotes": {
-          "1": "Không dùng _am_ trong câu điều kiện không có thật.",
+          "1": "Mệnh đề If không dùng would.",
           "2": "Không dùng thì tiếp diễn ở đây.",
-          "3": "Mệnh đề If không dùng would."
+          "3": "Không dùng _am_ trong câu điều kiện không có thật."
         },
         "explanation": "Lời khuyên **If I were you, I would…** — dùng _were_ cho mọi ngôi.",
         "theoryTags": [
@@ -761,7 +761,7 @@
     "kind": "vocabulary",
     "title": "Từ vựng & collocation chủ đề Sức khỏe & lối sống",
     "anchor": "tu-vung-suc-khoe",
-    "summary": "Khoảng 30 từ/cụm B1–B2 về dinh dưỡng, tập luyện, bệnh tật, sức khỏe tinh thần và thói quen sống. Học theo **collocation** để dùng tự nhiên trong Viết & Nói — xem danh sách đầy đủ ở phần Từ vựng của bài.",
+    "summary": "Khoảng 30 từ/cụm B1–B2 về dinh dưỡng, tập luyện, bệnh tật, sức khỏe tinh thần và thói quen sống. Học theo collocation để dùng tự nhiên trong Viết & Nói — xem danh sách đầy đủ ở phần Từ vựng của bài.",
     "intro": "Chủ đề **sức khỏe** xuất hiện ở cả Nghe, Đọc, Viết và Nói của VSTEP. Giám khảo chấm Từ vựng dựa trên độ rộng và **độ chính xác của collocation**: người Việt hay dịch từng chữ (“make exercise”, “catch insomnia”) nên hãy học thành cụm. Danh sách đầy đủ kèm phiên âm và ví dụ nằm ở mục **Từ vựng** của bài này.",
     "usage": [
       "**Ăn uống & thể chất**: _follow / eat a balanced diet_; _cut down on sugar / salt_; _avoid junk food_; _build up stamina_; _do a workout_; _work out at the gym_; _take regular exercise_ (không phải _make exercise_).",
@@ -798,7 +798,7 @@
       {
         "wrong": "She is suffering insomnia.",
         "right": "She is suffering from insomnia.",
-        "explain": "**suffer from + bệnh/vấn đề** (chỉ _suffer a heart attack_ — suffer trực tiếp với biến cố cụ thể)."
+        "explain": "**suffer from + bệnh/vấn đề** (còn với biến cố, tổn thương cụ thể thì dùng trực tiếp: _suffer a heart attack / an injury_)."
       },
       {
         "wrong": "I drank a medicine for my cough.",
@@ -811,7 +811,7 @@
         "explain": "Cách nói tự nhiên: **be diagnosed with + bệnh**."
       }
     ],
-    "examTip": "Ở **Writing Task 1** thư khuyên bạn, hãy dùng các cụm như _cut down on, take regular exercise, get enough sleep, see a doctor_ thay vì chỉ nói chung chung _be healthy_. Ở **Đọc**, các câu hỏi “từ gần nghĩa nhất” thường rơi vào từ như _chronic, symptom, recover, sedentary_. Ở **Nói**, nhớ phát âm đúng các từ đa âm tiết (_obesity, anxiety, nutrition, insomnia_): nhấn đúng trọng âm giúp điểm Phát âm cao hơn.",
+    "examTip": "Ở **Writing Task 1** thư khuyên bạn, hãy dùng các cụm như _cut down on, take regular exercise, get enough sleep, see a doctor_ thay vì chỉ nói chung chung _be healthy_. Ở **Đọc**, các có thể gặp câu hỏi “từ gần nghĩa nhất” với các từ như _chronic, symptom, recover, sedentary_. Ở **Nói**, nhớ phát âm đúng các từ đa âm tiết (_obesity, anxiety, nutrition, insomnia_): nhấn đúng trọng âm giúp điểm Phát âm cao hơn.",
     "scoringPhrases": [
       "A sedentary lifestyle is one of the main causes of obesity in urban areas.",
       "Regular exercise improves both physical fitness and mental well-being.",
@@ -828,14 +828,14 @@
         "options": [
           "suffers",
           "has suffered of",
-          "suffers of",
-          "makes"
+          "makes",
+          "suffers of"
         ],
         "answer": 0,
         "optionNotes": {
           "1": "suffer đi với **from**, không đi với of.",
-          "2": "_suffer of_ sai giới từ — phải là _suffer from_.",
-          "3": "make không đi với from/pain theo nghĩa này."
+          "2": "make không đi với from/pain theo nghĩa này.",
+          "3": "_suffer of_ sai giới từ — phải là _suffer from_."
         },
         "explanation": "**suffer from + bệnh/vấn đề** → _suffers from chronic back pain_.",
         "theoryTags": [
@@ -849,15 +849,15 @@
         "difficulty": 2,
         "prompt": "The doctor told him to ___ down on sugary drinks.",
         "options": [
-          "cut",
           "give",
           "break",
+          "cut",
           "take"
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "_give down_ không tồn tại; _give up_ (bỏ hẳn) không đi với down.",
-          "2": "_break down_ nghĩa là hỏng, suy sụp.",
+          "0": "_give down_ không tồn tại; _give up_ (bỏ hẳn) không đi với down.",
+          "1": "_break down_ nghĩa là hỏng, suy sụp.",
           "3": "_take down_ = gỡ xuống, ghi lại."
         },
         "explanation": "Cụm động từ **cut down on** = giảm bớt lượng.",
@@ -868,13 +868,13 @@
     ]
   },
   {
-    "id": "EN-SK-READ-INFER",
+    "id": "EN-SK-READ-HEALTH-INFER",
     "lessonId": "u06-health",
     "kind": "skill",
     "group": "Đọc",
     "title": "Đọc hiểu: ý chính và câu hỏi suy luận (inference)",
     "anchor": "doc-suy-luan",
-    "summary": "Câu hỏi **ý chính** hỏi “cả bài/đoạn nói về điều gì” — đáp án bao quát được mọi đoạn. Câu hỏi **suy luận** hỏi điều có thể **suy ra** từ thông tin trong bài: đáp án không nói thẳng nhưng **phải có căn cứ**; loại các phương án tuyệt đối hoặc bài không nhắc tới.",
+    "summary": "Câu hỏi ý chính hỏi “cả bài/đoạn nói về điều gì” — đáp án bao quát được mọi đoạn. Câu hỏi suy luận hỏi điều có thể suy ra từ thông tin trong bài: đáp án không nói thẳng nhưng phải có căn cứ; loại các phương án tuyệt đối hoặc bài không nhắc tới.",
     "intro": "Ở VSTEP Reading, ngoài câu hỏi chi tiết, bạn thường gặp **main idea**, **inference** và **vocabulary in context**. Sai lầm phổ biến là chọn đáp án “nghe có vẻ hợp lý” theo hiểu biết cá nhân nhưng **bài không đề cập**. Quy tắc: mọi đáp án đều phải có căn cứ trong văn bản (chi tiết hoặc ý suy ra trực tiếp).",
     "forms": [
       {
@@ -949,18 +949,18 @@
         "options": [
           "Many of the adults surveyed do not get as much sleep as doctors recommend.",
           "1,200 adults sleep fewer than six hours.",
-          "Most adults sleep fewer than six hours.",
-          "Doctors recommend sleeping fewer than six hours."
+          "Doctors recommend sleeping fewer than six hours.",
+          "Most adults sleep fewer than six hours."
         ],
         "answer": 0,
         "optionNotes": {
           "1": "Bẫy số liệu: 1,200 là số người được khảo sát, không phải số người ngủ ít.",
-          "2": "40% không phải “đa số” (most).",
-          "3": "Không có căn cứ; thực tế bài nói người ngủ ít hơn mức khuyến nghị."
+          "2": "Không có căn cứ; thực tế bài nói người ngủ ít hơn mức khuyến nghị.",
+          "3": "40% không phải “đa số” (most)."
         },
-        "explanation": "40% ngủ dưới 6 giờ → khá nhiều người ngủ ít hơn mức khuyến nghị 7–9 giờ → phương án 1 có căn cứ.",
+        "explanation": "40% ngủ dưới 6 giờ → khá nhiều người ngủ ít hơn mức khuyến nghị 7–9 giờ → phương án A có căn cứ.",
         "theoryTags": [
-          "EN-SK-READ-INFER"
+          "EN-SK-READ-HEALTH-INFER"
         ]
       },
       {
@@ -972,7 +972,7 @@
         "answer": false,
         "explanation": "Sai. Đáp án của VSTEP Reading phải **có căn cứ trong bài**; kiến thức ngoài bài không được tính.",
         "theoryTags": [
-          "EN-SK-READ-INFER"
+          "EN-SK-READ-HEALTH-INFER"
         ]
       }
     ]
@@ -984,7 +984,7 @@
     "group": "Viết",
     "title": "Viết Task 1: Thư thân mật khuyên nhủ bạn",
     "anchor": "thu-khuyen-nhu",
-    "summary": "Thư khuyên bạn theo dàn: **lời chào (Dear + tên)** → mở đầu thăm hỏi/đồng cảm → **nguyên nhân bạn đoán** (must / might) → **2–3 lời khuyên có lý do** → nên làm gì nếu chưa cải thiện → động viên → **Best wishes + tên**. Giọng thân mật (được viết tắt), ≥120 từ, đủ mọi gạch đầu dòng của đề.",
+    "summary": "Thư khuyên bạn theo dàn: lời chào (Dear + tên) → mở đầu thăm hỏi/đồng cảm → nguyên nhân bạn đoán (must / might) → 2–3 lời khuyên có lý do → nên làm gì nếu chưa cải thiện → động viên → Best wishes + tên. Giọng thân mật (được viết tắt), ≥120 từ, đủ mọi gạch đầu dòng của đề.",
     "intro": "Thư khuyên nhủ là dạng thư **thân mật** (informal) hay gặp ở Task 1: bạn viết cho bạn bè hoặc người thân đang gặp vấn đề (sức khỏe, học tập, công việc). Điểm **Hoàn thành nhiệm vụ** phụ thuộc vào việc bạn **thể hiện sự đồng cảm**, đưa **lời khuyên cụ thể** và trả lời **mọi gạch đầu dòng** của đề. Tối thiểu **120 từ** (nên viết 140–170), gợi ý làm trong khoảng 20 phút.",
     "forms": [
       {
@@ -1113,16 +1113,16 @@
         "difficulty": 2,
         "prompt": "Which sentence gives advice AND a reason in a natural informal style?",
         "options": [
-          "You should leave the office earlier because your body needs time to recover.",
-          "You must to leave the office earlier.",
           "You should leave earlier. The end.",
-          "Leaving office is good."
+          "Leaving office is good.",
+          "You should leave the office earlier because your body needs time to recover.",
+          "You must to leave the office earlier."
         ],
-        "answer": 0,
+        "answer": 2,
         "optionNotes": {
-          "1": "Sai ngữ pháp: must không có to, và không có lý do.",
-          "2": "Không có lý do và quá cụt ngủn.",
-          "3": "Sai cấu trúc, không tự nhiên."
+          "0": "Không có lý do và quá cụt ngủn.",
+          "1": "Sai cấu trúc, không tự nhiên.",
+          "3": "Sai ngữ pháp: must không có to, và không có lý do."
         },
         "explanation": "Một lời khuyên tốt gồm cấu trúc đúng (**should + V**) và **lý do** (_because…_).",
         "theoryTags": [

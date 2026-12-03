@@ -12,14 +12,21 @@
       {
         "id": "vstep-l3-01-1",
         "prompt": "According to the speaker, when is the urban heat island effect usually strongest?",
-        "options": ["In the early afternoon", "At night", "In the early morning", "Only during heatwaves"],
+        "options": [
+          "In the early afternoon",
+          "At night",
+          "In the early morning",
+          "Only during heatwaves"
+        ],
         "answer": 1,
         "explanation": "Diễn giả nói: “the difference is usually greatest **not during the day, as many people assume, but at night**”. Cấu trúc _not X, as many people assume, but Y_ đưa ra quan niệm sai (ban ngày) rồi bác bỏ — đáp án là Y.",
         "optionNotes": {
           "0": "_a summer afternoon_ chỉ là ví dụ mở đầu; ban ngày là điều _many people assume_ nhưng sai.",
           "3": "Đợt nắng nóng được nhắc khi nói về **người dễ bị tổn thương**, không phải về thời điểm hiệu ứng mạnh nhất."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       },
       {
         "id": "vstep-l3-01-2",
@@ -36,7 +43,9 @@
           "0": "Nhà máy (_factories_) là một nguồn nhiệt **khác** được liệt kê cùng.",
           "3": "Diễn giả so sánh **cây xanh** với _natural air conditioners_ — đây là bẫy lặp từ."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       },
       {
         "id": "vstep-l3-01-3",
@@ -52,7 +61,9 @@
         "optionNotes": {
           "3": "Ô tô chỉ được nhắc như một nguồn nhiệt thải, không phải nhóm người gặp nguy hiểm."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       },
       {
         "id": "vstep-l3-01-4",
@@ -69,7 +80,9 @@
           "0": "Mái xanh được nhắc nhưng bị nhận xét là _more expensive to install and maintain_.",
           "1": "Ngược lại, sơn mái trắng là giải pháp _surprisingly cheap_."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       },
       {
         "id": "vstep-l3-01-5",
@@ -87,7 +100,9 @@
           "2": "Không có chỗ nào nói chính quyền chi quá nhiều cho mái xanh.",
           "3": "Người cao tuổi được nhắc ở phần tác hại, không gắn với lời phê bình chính quyền."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       }
     ]
   },
@@ -117,7 +132,9 @@
           "2": "Lương giữ nguyên (_the same salary_).",
           "3": "Số giờ được cố định khoảng 32 giờ, không do nhân viên tự chọn."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       },
       {
         "id": "vstep-l3-02-2",
@@ -134,12 +151,19 @@
           "0": "Tuyển người được nhắc ở phần kết quả (_easier to recruit_), không phải việc làm khi bắt đầu.",
           "1": "Mô hình **không** kéo dài ngày làm việc."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       },
       {
         "id": "vstep-l3-02-3",
         "prompt": "How many companies returned completely to their previous working system?",
-        "options": ["Fifty-four", "Four", "Two", "Six"],
+        "options": [
+          "Fifty-four",
+          "Four",
+          "Two",
+          "Six"
+        ],
         "answer": 2,
         "explanation": "“fifty-four decided to continue … and **only two went back completely to their old system**. The other four are still undecided.” Bài có ba con số liên tiếp — phải gắn đúng số với đúng nhóm: 54 = tiếp tục, 2 = quay lại cách cũ, 4 = chưa quyết định.",
         "optionNotes": {
@@ -147,7 +171,9 @@
           "1": "4 là số công ty **chưa quyết định**.",
           "3": "6 không xuất hiện trong bài (60 − 54 = 6 gồm cả nhóm chưa quyết định) — bẫy tự tính toán."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       },
       {
         "id": "vstep-l3-02-4",
@@ -165,7 +191,9 @@
           "2": "Ngược lại, nhìn chung nhân viên báo cáo _better sleep_.",
           "3": "Bệnh viện, nhà hàng là ví dụ về **loại hình doanh nghiệp** khó áp dụng, không phải vấn đề nhân viên nêu."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       },
       {
         "id": "vstep-l3-02-5",
@@ -183,7 +211,9 @@
           "1": "Phần lớn công ty (54/60) tiếp tục — ông chỉ lưu ý nó không phù hợp _everywhere_.",
           "3": "Ngược lại: _don't simply copy what other companies have done_."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       }
     ]
   },
@@ -211,7 +241,9 @@
         "optionNotes": {
           "3": "Việc tô đậm (_highlight_) được nhắc như một thói quen phổ biến, nhưng không nói là tô sai chỗ."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       },
       {
         "id": "vstep-l3-03-2",
@@ -229,7 +261,9 @@
           "1": "Việc mắc lỗi được nhắc khi nói về **tự kiểm tra** (_you'll make mistakes_) — và đó là điều có ích.",
           "3": "_the next morning_ thuộc phần nói về **học nhồi** (cramming), không phải thí nghiệm này."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       },
       {
         "id": "vstep-l3-03-3",
@@ -247,7 +281,9 @@
           "2": "Toán học được nhắc khi nói về việc **trộn nhiều dạng bài**, không phải học nhồi.",
           "3": "Diễn giả nhấn mạnh tổng thời gian là **như nhau** (_The total time is the same_)."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       },
       {
         "id": "vstep-l3-03-4",
@@ -265,7 +301,9 @@
           "2": "Học vào đêm trước kỳ thi là **cramming** — ngược với spacing.",
           "3": "Trộn dạng bài là một ý **bổ sung** (_Another point worth knowing_), không phải hiểu lầm được sửa."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       },
       {
         "id": "vstep-l3-03-5",
@@ -283,7 +321,681 @@
           "1": "Trả lời là việc của tuần sau, và phải làm _without looking at your notes_.",
           "3": "Ngược lại, diễn giả khuyên **trộn** nhiều dạng bài (_rather than practising one type at a time_)."
         },
-        "theoryTags": ["EN-SK-VSTEP-L3"]
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l3-04",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "vstep.listening.L3",
+    "audio": "audio/vstep/vstep-l3-04.mp3",
+    "plays": 1,
+    "transcript": "N: Good evening, and welcome to our community talks. Tonight's speaker is Mrs Grace Holt, who has kept bees on the roofs of city buildings for twelve years.\nW: Thank you. When people hear what I do, they usually say how wonderful it is that I'm saving the bees. I'm always pleased by their enthusiasm, but I have to disappoint them a little. The honeybees I keep are farm animals, rather like chickens. They aren't in danger of disappearing. The insects that are really struggling are wild bees, hundreds of different kinds, most of which live alone and make no honey at all. Many nest in holes in the ground or in dead wood, and because they're small and quiet, we hardly notice them.\nW: That matters, because in recent years keeping a hive has become very fashionable. Banks, hotels and department stores have all wanted bees on their roofs. The trouble is that a city only produces a certain amount of food for insects. A single strong hive may contain fifty thousand bees in summer, and all of them need to eat. Where there are too many hives and too few flowers, honeybees compete with their wild cousins, and the wild ones tend to lose.\nW: Now, I don't want to put anyone off. Cities can actually be good places for bees. When I started, I expected my urban colonies to produce much less honey than those in the countryside. In fact, they often produce more. People assume that's because cities are warmer, and that may play a small part, but the main reason is variety. Gardens, parks and street trees flower at different times, so there is something to collect from early spring until autumn. A large field of a single crop provides a feast for three weeks and then nothing. Farmers may also spray their fields, which happens less in many gardens.\nW: If you are still keen to keep bees, please be realistic about the work. It isn't the stings that make most beginners give up. It's the time. From April to July you need to inspect each hive every week, and you can't simply skip it because you're on holiday. I always advise people to spend a full year helping an experienced beekeeper before buying any equipment.\nW: And if you haven't got a year to spare, there's still plenty you can do. Plant flowers that bloom at different seasons, even in a window box. Leave a corner of your garden untidy, with some bare soil and old stems where wild bees can nest. And mow your lawn less often. None of these is as exciting as owning a hive, but I honestly believe they would do more good.",
+    "questions": [
+      {
+        "id": "vstep-l3-04-1",
+        "prompt": "What does the speaker say about honeybees?",
+        "options": [
+          "They are disappearing faster than other insects.",
+          "They are not the bees that are under threat.",
+          "Most of them live alone and produce no honey.",
+          "Keeping them is the best way to save wild bees."
+        ],
+        "answer": 1,
+        "explanation": "“The honeybees I keep are farm animals… **They aren't in danger of disappearing**. The insects that are really struggling are **wild bees**.”",
+        "optionNotes": {
+          "0": "Ngược lại, ong mật **không** có nguy cơ biến mất.",
+          "2": "Đặc điểm này là của **ong hoang dã**, không phải ong mật.",
+          "3": "Đây là hiểu lầm người nghe thường có; diễn giả không đồng tình."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-04-2",
+        "prompt": "What problem does the speaker associate with the popularity of urban hives?",
+        "options": [
+          "Large businesses do not look after their bees properly.",
+          "Hives on roofs become too crowded in summer.",
+          "City flowers are being damaged by too many insects.",
+          "Wild bees may be left without enough food."
+        ],
+        "answer": 3,
+        "explanation": "“Where there are **too many hives and too few flowers**, honeybees compete with their wild cousins, and **the wild ones tend to lose**.”",
+        "optionNotes": {
+          "0": "Ngân hàng, khách sạn chỉ được nêu là nơi muốn nuôi ong, không bị chê chăm sóc kém.",
+          "1": "Con số năm mươi nghìn ong nói về **lượng thức ăn cần thiết**, không phải tổ quá chật.",
+          "2": "Hoa **quá ít** so với số tổ; không nói hoa bị hư hại."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-04-3",
+        "prompt": "According to the speaker, why do city hives often produce more honey?",
+        "options": [
+          "Flowers are available over a much longer period.",
+          "Cities are warmer than the countryside.",
+          "There are large areas planted with a single crop.",
+          "Urban beekeepers inspect their hives more often."
+        ],
+        "answer": 0,
+        "explanation": "“**the main reason is variety**. Gardens, parks and street trees **flower at different times**, so there is something to collect from early spring until autumn.”",
+        "optionNotes": {
+          "1": "Nhiệt độ chỉ đóng **vai trò nhỏ** (_may play a small part_), không phải nguyên nhân chính.",
+          "2": "Cánh đồng một loại cây là đặc điểm nông thôn, chỉ cho hoa trong **ba tuần**.",
+          "3": "Việc kiểm tra tổ hằng tuần nói về khối lượng công việc, không liên hệ với sản lượng."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-04-4",
+        "prompt": "What usually causes beginners to stop keeping bees?",
+        "options": [
+          "Being stung by their bees",
+          "The high price of the equipment",
+          "The amount of time that is required",
+          "Failing to find an experienced beekeeper to help"
+        ],
+        "answer": 2,
+        "explanation": "“**It isn't the stings** that make most beginners give up. **It's the time.**”",
+        "optionNotes": {
+          "0": "Diễn giả **bác bỏ** nguyên nhân này.",
+          "1": "Thiết bị chỉ được nhắc trong lời khuyên đừng mua vội, không nói về giá.",
+          "3": "Học việc một năm là **lời khuyên**, không phải lý do bỏ cuộc."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-04-5",
+        "prompt": "What is the speaker's main message at the end of the talk?",
+        "options": [
+          "Anyone with a garden should buy a hive after a year.",
+          "Helping wild bees may do more good than keeping a hive.",
+          "Gardens should be kept tidy so wild bees find flowers.",
+          "Without a spare year, people can do little for bees."
+        ],
+        "answer": 1,
+        "explanation": "Sau khi gợi ý trồng hoa, chừa góc vườn, cắt cỏ thưa hơn, bà kết: “None of these is as exciting as owning a hive, but **I honestly believe they would do more good**.”",
+        "optionNotes": {
+          "0": "Lời khuyên học việc một năm dành cho người **vẫn muốn** nuôi ong; phần cuối khuyến khích cách khác.",
+          "2": "Ngược lại, bà khuyên để **một góc vườn bừa bộn**.",
+          "3": "Bà nói vẫn còn **rất nhiều việc** có thể làm (_there's still plenty you can do_)."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l3-05",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "vstep.listening.L3",
+    "audio": "audio/vstep/vstep-l3-05.mp3",
+    "plays": 1,
+    "transcript": "N: This is the third talk in our series on everyday psychology. Today, Dr Neil Brooks looks at something most of us do every week and rarely enjoy, which is waiting in line.\nM: Thank you. I'd like to begin with an airport. Some years ago, managers at a busy airport received a stream of complaints about how long people waited for their suitcases. They took on more baggage handlers, and the average wait fell to about eight minutes, which is quite respectable by the standards of the industry. To the managers' surprise, the complaints continued just as before. So someone looked more carefully. Passengers were taking one minute to walk to the baggage area and then seven minutes standing there. The solution was to park the planes further away. People now walked for six minutes, waited for two, and the complaints almost disappeared.\nM: Notice that nothing had become faster. What changed was that time spent doing something feels shorter than time spent doing nothing. You can see the same idea in the mirrors that are often placed beside lifts. They give people something to look at.\nM: The second thing that affects us is uncertainty. A twenty-minute wait that you've been told about usually feels easier than a ten-minute wait with no information at all. This is why theme parks put up signs showing how long you'll be standing. Interestingly, the figure is often a little longer than the real one, so that visitors reach the front feeling pleasantly surprised. You may have noticed that some telephone help lines now do something similar, telling you your position in the queue.\nM: But perhaps the strongest factor is fairness. Imagine two queues. In the first, you wait fifteen minutes, but everyone is served in order of arrival. In the second, you wait only ten, but you watch someone who came after you get served first. Studies suggest that many people are more upset by the second. This explains why banks and post offices have moved to a single line that feeds several counters. It doesn't necessarily reduce the average wait. What it does is remove the awful feeling that you chose the wrong queue.\nM: Now, a word of caution. These findings can be used well or badly. Giving passengers accurate information, or arranging a line fairly, treats people with respect. But there's a risk that an organisation will spend money on screens and music instead of employing enough staff. Distraction can make a short wait more bearable. It cannot make an hour in a hospital corridor acceptable, and managers who think it can are, in my view, solving the wrong problem.",
+    "questions": [
+      {
+        "id": "vstep-l3-05-1",
+        "prompt": "What was the airport managers' first response to the complaints?",
+        "options": [
+          "They moved the planes further from the building.",
+          "They put mirrors in the baggage area.",
+          "They employed more people to deal with luggage.",
+          "They told passengers how long they would wait."
+        ],
+        "answer": 2,
+        "explanation": "“**They took on more baggage handlers**, and the average wait fell to about eight minutes.” _took on_ = tuyển thêm.",
+        "optionNotes": {
+          "0": "Đây là giải pháp **sau cùng**, khi việc tuyển thêm người không làm hết phàn nàn.",
+          "1": "Gương được nhắc là đặt cạnh **thang máy**, không phải khu hành lý.",
+          "3": "Bảng báo thời gian là ví dụ ở **công viên giải trí**."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-05-2",
+        "prompt": "Why did the final solution at the airport reduce complaints?",
+        "options": [
+          "Passengers spent less time standing with nothing to do.",
+          "Suitcases were delivered to the baggage area much faster.",
+          "The walk to the baggage area became shorter.",
+          "The total time to get their bags fell to two minutes."
+        ],
+        "answer": 0,
+        "explanation": "“People now walked for six minutes, waited for two… **time spent doing something feels shorter than time spent doing nothing**.”",
+        "optionNotes": {
+          "1": "Diễn giả nói rõ **không có gì nhanh hơn** (_Nothing had become faster_).",
+          "2": "Quãng đi bộ **dài hơn**: từ một phút thành sáu phút.",
+          "3": "Hai phút chỉ là thời gian **đứng chờ**, chưa tính sáu phút đi bộ."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-05-3",
+        "prompt": "Why do theme parks often overstate waiting times on their signs?",
+        "options": [
+          "So that fewer visitors will join the longest queues",
+          "So that visitors have something to look at while waiting",
+          "So that every visitor is served in order of arrival",
+          "So that visitors are pleased by a shorter wait"
+        ],
+        "answer": 3,
+        "explanation": "“the figure is often a little longer than the real one, **so that visitors reach the front feeling pleasantly surprised**.”",
+        "optionNotes": {
+          "0": "Bài không nói mục đích là làm giảm số người xếp hàng.",
+          "1": "Việc cho người ta thứ để nhìn là tác dụng của **gương cạnh thang máy**.",
+          "2": "Thứ tự đến trước được bàn ở phần về **sự công bằng**."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-05-4",
+        "prompt": "What is the main advantage of a single line serving several counters?",
+        "options": [
+          "It greatly reduces the average waiting time.",
+          "It removes worry about choosing the wrong queue.",
+          "It allows organisations to open fewer counters.",
+          "It lets urgent customers be served before others."
+        ],
+        "answer": 1,
+        "explanation": "“It doesn't necessarily reduce the average wait. What it does is **remove the awful feeling that you chose the wrong queue**.”",
+        "optionNotes": {
+          "0": "Diễn giả nói **không nhất thiết** giảm thời gian chờ trung bình.",
+          "2": "Số quầy hay việc cắt giảm quầy không được bàn đến.",
+          "3": "Người đến sau được phục vụ trước chính là điều gây **bức xúc**, hàng chung tránh việc đó."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-05-5",
+        "prompt": "What concern does the speaker express at the end?",
+        "options": [
+          "Giving people accurate information may make them more impatient.",
+          "Hospitals are spending too much money on employing staff.",
+          "Distractions might be used instead of hiring enough staff.",
+          "Research on queues is not reliable enough to be applied."
+        ],
+        "answer": 2,
+        "explanation": "“there's a risk that an organisation will **spend money on screens and music instead of employing enough staff**.”",
+        "optionNotes": {
+          "0": "Cung cấp thông tin chính xác được xem là **tôn trọng** khách hàng.",
+          "1": "Ông lo điều ngược lại: không đủ nhân viên; bệnh viện chỉ là ví dụ chờ quá lâu.",
+          "3": "Ông không nghi ngờ nghiên cứu, chỉ nói kết quả có thể được dùng **tốt hoặc xấu**."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l3-06",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 5,
+    "examPart": "vstep.listening.L3",
+    "audio": "audio/vstep/vstep-l3-06.mp3",
+    "plays": 1,
+    "transcript": "N: We continue our lecture series on decision making. This afternoon, Professor Elaine Marsh asks why so many plans take far longer than expected.\nW: Good afternoon. Hands up if you have ever finished a piece of work later than you intended. Yes, that's more or less everyone. Psychologists call the tendency behind this the planning fallacy. Notice that it isn't simply being bad at estimating. If it were, we'd be too optimistic about half the time and too pessimistic the other half. Instead, the errors lean overwhelmingly in one direction.\nW: In one well-known study, university students were asked to predict when they would hand in their final dissertations. They were also asked for a date assuming that everything went as badly as it possibly could. Less than a third finished by their first prediction. More striking still, fewer than half had finished by the date they'd given for the worst case.\nW: Why does this happen? The usual explanation is that when we plan, we build a story. I'll do the reading this week, write the first section next week, and so on. Each step is reasonable. What the story leaves out is everything we can't name in advance: the illness, the broken computer, the friend who needs help. Any one of these is unlikely. But the chance that none of them will occur is very small indeed.\nW: You might think that asking people to plan in greater detail would help. Sometimes it does, particularly if it reveals tasks that had been forgotten. But it can also make matters worse, because a detailed story feels more convincing, and so we trust it more. Experience is not much protection either. People remember that previous projects overran, yet they treat each delay as a special case which won't be repeated.\nW: A more promising method is to ignore, for a moment, the particular features of your project, and ask how long similar ones have actually taken. This is sometimes called the outside view. If your last three essays each took ten days, then ten days is your best estimate for the next, however confident you feel that you can do it in five. Several governments now require something like this for large construction projects.\nW: I should add two qualifications. First, the outside view depends on choosing a sensible comparison, and people who want a project approved can be remarkably creative in choosing a flattering one. Second, optimism isn't entirely a fault. Some worthwhile things would never be started if we knew exactly how hard they would be. My argument is not that you should stop hoping, but that hope and a timetable are different things, and it's wise not to confuse them.",
+    "questions": [
+      {
+        "id": "vstep-l3-06-1",
+        "prompt": "According to the lecturer, what is distinctive about the planning fallacy?",
+        "options": [
+          "People are too optimistic and too pessimistic equally often.",
+          "It affects students more than other groups.",
+          "It results from a general inability to estimate time.",
+          "The mistakes mostly go in the same direction."
+        ],
+        "answer": 3,
+        "explanation": "“it isn't simply being bad at estimating… **the errors lean overwhelmingly in one direction**.” Tức sai lệch có hệ thống về phía lạc quan.",
+        "optionNotes": {
+          "0": "Đây là điều sẽ xảy ra **nếu** chỉ đơn giản là ước lượng kém; thực tế không phải vậy.",
+          "1": "Sinh viên chỉ là đối tượng của một nghiên cứu, không có so sánh giữa các nhóm.",
+          "2": "Giảng viên bác bỏ: đây **không chỉ** là chuyện ước lượng kém."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-06-2",
+        "prompt": "What did the study of students show?",
+        "options": [
+          "Most of them missed even their worst-case date.",
+          "About a third of them never completed their dissertations.",
+          "Most of them finished by the date they first predicted.",
+          "More than half finished before their worst-case date."
+        ],
+        "answer": 0,
+        "explanation": "“**fewer than half had finished by the date they'd given for the worst case**.” Dưới một nửa kịp, nghĩa là đa số trễ cả mốc tệ nhất.",
+        "optionNotes": {
+          "1": "Một phần ba là mức trần số người **xong đúng dự đoán đầu tiên**, không phải số không hoàn thành.",
+          "2": "Chưa đến **một phần ba** làm được điều đó.",
+          "3": "Con số đúng là **ít hơn một nửa** (_fewer than half_)."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-06-3",
+        "prompt": "Why can detailed planning sometimes make the problem worse?",
+        "options": [
+          "It causes people to forget some of the necessary tasks.",
+          "It takes up time that should be spent on the project.",
+          "It increases people's confidence in an unrealistic plan.",
+          "It makes people expect too many unlikely problems."
+        ],
+        "answer": 2,
+        "explanation": "“it can also make matters worse, because **a detailed story feels more convincing, and so we trust it more**.”",
+        "optionNotes": {
+          "0": "Ngược lại, lập kế hoạch chi tiết có thể **phát hiện** việc bị quên.",
+          "1": "Thời gian dành cho việc lập kế hoạch không được nhắc đến.",
+          "3": "Câu chuyện kế hoạch thường **bỏ sót** sự cố bất ngờ, không phải dự tính quá nhiều."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-06-4",
+        "prompt": "What does the outside view involve?",
+        "options": [
+          "Asking someone not involved to examine each step of the plan",
+          "Basing an estimate on how long comparable work has taken before",
+          "Studying carefully what makes the new project special",
+          "Halving the time that previous tasks have needed"
+        ],
+        "answer": 1,
+        "explanation": "“ignore… the particular features of your project, and **ask how long similar ones have actually taken**.”",
+        "optionNotes": {
+          "0": "_outside view_ không có nghĩa là nhờ người ngoài; đó là nhìn vào các việc tương tự.",
+          "2": "Phương pháp này yêu cầu **tạm bỏ qua** đặc điểm riêng của dự án.",
+          "3": "Ví dụ năm ngày là cảm giác tự tin **không đáng tin**; ước lượng nên là mười ngày."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-06-5",
+        "prompt": "What is the lecturer's attitude towards optimism?",
+        "options": [
+          "It has some value but should not decide the schedule.",
+          "It is a weakness that people should try to remove completely.",
+          "It is the most reliable guide when starting something difficult.",
+          "It matters only to people who want a project to be approved."
+        ],
+        "answer": 0,
+        "explanation": "“**optimism isn't entirely a fault**… hope and a timetable are different things, and it's wise not to confuse them.”",
+        "optionNotes": {
+          "1": "Bà nói lạc quan **không hẳn là khuyết điểm** và không bảo ngừng hy vọng.",
+          "2": "Lạc quan giúp người ta **bắt đầu**, nhưng không phải cơ sở đáng tin để lập thời gian biểu.",
+          "3": "Người muốn dự án được duyệt được nhắc về việc **chọn dự án so sánh có lợi**, một lưu ý khác."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l3-07",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "vstep.listening.L3",
+    "audio": "audio/vstep/vstep-l3-07.mp3",
+    "plays": 1,
+    "transcript": "N: You're going to hear part of a talk to a group of shop and café owners. The speaker is a researcher who studies how music affects the way people behave.\nM: Thank you for inviting me. Most of you, I imagine, have music playing in your business right now. And if I asked why, many of you would say it creates a nice atmosphere. That's true, but it's only part of the story. What I'd like to show you this evening is that music changes what customers actually do, often without their realising it.\nM: Let's start with speed. In a well-known study carried out in an American supermarket, researchers switched between slow music and fast music on different days. When the music was slow, shoppers moved around the store more slowly, and they spent considerably more money. Nothing else had changed: the goods and the prices were exactly the same. They simply had more time to notice things and put them in their baskets. Interestingly, when shoppers in studies like this are questioned afterwards, many can't say what kind of music was playing.\nM: Now, before you all rush off to find the slowest songs you can, think about what kind of business you run. If you own a busy lunchtime café, with people waiting for tables, you may not want your customers to sit over one cup of coffee for an hour. In that situation, something livelier might suit you better.\nM: The second point is volume. Some owners turn the music up to make a place feel exciting. In bars, that may well lead people to drink faster. But in shops, loud music annoys a lot of people, and many of them don't actually complain. They just leave, and you never find out why.\nM: Third, the music needs to match what you're selling. In one experiment, a shop sold more French wine on days when French music was playing, and more German wine when the music was German. Yet most of the customers who were questioned said the music hadn't influenced their choice.\nM: Finally, please don't forget your staff. A customer hears your music once, perhaps for half an hour. The people behind the counter hear it all day, every day. I've met employees who said that hearing the same twenty songs again and again was the worst thing about their job, worse than difficult customers or low pay. And tired, irritated staff don't give good service.\nM: So my advice is this. Don't just choose the music you happen to like. Decide what you want customers to do, try something for a few weeks, check your sales figures, and ask your team how they're coping. Then adjust it. It costs very little, and it's one of the few things in your business that you can change by tomorrow morning.",
+    "questions": [
+      {
+        "id": "vstep-l3-07-1",
+        "prompt": "What is the main message of the talk?",
+        "options": [
+          "Music affects what customers do, so it should be chosen with care.",
+          "Music is mainly useful for creating a pleasant atmosphere.",
+          "Slow music is the best choice for every kind of business.",
+          "Business owners should play the music that they enjoy."
+        ],
+        "answer": 0,
+        "explanation": "Ý chính được nêu ngay đầu: “**music changes what customers actually do**, often without their realising it”, và nhắc lại ở phần khuyên cuối: _Decide what you want customers to do_.",
+        "optionNotes": {
+          "1": "Diễn giả nói điều này đúng nhưng _it's only part of the story_.",
+          "2": "Ông cảnh báo quán cà phê đông khách giờ trưa có thể cần nhạc sôi động hơn.",
+          "3": "Ngược lại: _Don't just choose the music you happen to like_."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-07-2",
+        "prompt": "According to the speaker, why did shoppers spend more when the music was slow?",
+        "options": [
+          "They visited the supermarket more often.",
+          "Prices were lower on the days with slow music.",
+          "They had more time to notice the goods around them.",
+          "They listened carefully to the words of the songs."
+        ],
+        "answer": 2,
+        "explanation": "“shoppers moved around the store more slowly … **They simply had more time to notice things and put them in their baskets.**”",
+        "optionNotes": {
+          "0": "Diễn giả không nói khách ghé thường hơn; ông giải thích bằng việc họ đi chậm và nán lại lâu hơn.",
+          "1": "Giá không hề khác: _the prices were exactly the same_.",
+          "3": "Nhiều người thậm chí **không nói được** nhạc gì đang phát."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-07-3",
+        "prompt": "What does the speaker say about loud music in shops?",
+        "options": [
+          "It encourages people to buy things more quickly.",
+          "Some people who dislike it leave without saying why.",
+          "It makes shops seem more exciting to most people.",
+          "Most people who dislike it complain to the staff."
+        ],
+        "answer": 1,
+        "explanation": "“many of them don't actually complain. **They just leave, and you never find out why.**”",
+        "optionNotes": {
+          "0": "Tác động làm nhanh hơn được nói về việc **uống ở quán bar**, không phải mua sắm.",
+          "2": "Làm không khí sôi động là **ý định** của một số chủ quán; thực tế nhiều người khó chịu.",
+          "3": "Ngược lại: _many of them don't actually complain_."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-07-4",
+        "prompt": "What did the wine experiment suggest?",
+        "options": [
+          "French music increased the sales of all kinds of wine.",
+          "Customers generally preferred German music to French music.",
+          "Customers chose wine according to their own taste in music.",
+          "Customers were influenced by the music without believing they were."
+        ],
+        "answer": 3,
+        "explanation": "Doanh số đổi theo quốc gia của nhạc, nhưng “**Yet most of the customers who were questioned said the music hadn't influenced their choice.**”",
+        "optionNotes": {
+          "0": "Nhạc Pháp làm tăng riêng **rượu vang Pháp**; nhạc Đức làm tăng rượu Đức.",
+          "1": "Thí nghiệm xét loại rượu bán ra, không đo sở thích âm nhạc.",
+          "2": "Yếu tố là nhạc **đang phát** trong cửa hàng, không phải gu nhạc của khách."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-07-5",
+        "prompt": "Why does the speaker mention employees who hear the same twenty songs?",
+        "options": [
+          "To suggest that people who work in shops should be paid more",
+          "To argue that staff cause more problems than difficult customers",
+          "To show that repeated music can harm staff and so affect service",
+          "To explain why most customers stay for only about half an hour"
+        ],
+        "answer": 2,
+        "explanation": "Ví dụ dẫn tới kết luận: “**And tired, irritated staff don't give good service.**” Với câu hỏi mục đích, hãy nghe câu chốt sau ví dụ.",
+        "optionNotes": {
+          "0": "Lương thấp chỉ được nhắc để **so sánh** mức độ khó chịu.",
+          "1": "_difficult customers_ cũng chỉ là vế so sánh; ông không đổ lỗi cho nhân viên.",
+          "3": "Nửa tiếng được dùng để đối lập thời gian nghe của khách với của nhân viên."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l3-08",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "vstep.listening.L3",
+    "audio": "audio/vstep/vstep-l3-08.mp3",
+    "plays": 1,
+    "transcript": "N: You're going to hear part of a lecture to first-year students of archaeology. The lecturer is talking about what can be learned from rubbish.\nW: When people imagine an archaeologist, they usually picture someone opening a royal tomb and finding gold. I'm sorry to disappoint you, but most of us spend far more time with broken pots, animal bones and what is, frankly, other people's rubbish. And today I want to persuade you that this isn't the poor relation of archaeology. In many ways, it's the most honest evidence we have.\nW: Think about a grand tomb. It's arranged deliberately. Someone has decided what should go in and what should be left out, so it tells us how a family wished the dead person to be remembered. A monument or an official inscription is much the same. A rubbish pit is different. Nobody throws away a fish bone hoping to impress future generations.\nW: Let me give you an example from much closer to our own time. In the nineteen seventies, researchers in Arizona were collecting and sorting household rubbish. They also had information from interviews about what people ate and drank. The two sets of results didn't agree. In particular, people reported drinking far less alcohol than the cans and bottles in their bins suggested. I don't think most of them were telling deliberate lies. We're all inclined to describe the person we'd like to be. But it's a warning to anyone who relies entirely on what people say about themselves, including what they wrote down centuries ago.\nW: The same research project later dug into modern rubbish dumps, and found something that surprised many people. It had been widely assumed that paper and food would rot away fairly quickly once they were buried. Instead, the team found newspapers, decades old, that could still be read. Without enough air and water, decay slows down dramatically.\nW: For those of us working on ancient sites, this matters. What survives depends enormously on the conditions in the ground. Pottery and stone last almost anywhere. Cloth, wood and leather usually disappear, except in places that are very dry, very cold or permanently wet. So if we find no wooden objects at a site, we mustn't conclude that people didn't use them. They may well have owned far more things made of wood than of clay.\nW: That brings me to my last point. A rubbish pit doesn't speak for itself. Its contents are honest in the sense that nobody arranged them to deceive us, but they're incomplete, and we're perfectly capable of deceiving ourselves when we interpret them. A heap of oyster shells might suggest a wealthy household with expensive tastes, until you learn that in some times and places oysters were food for the poor.\nW: So for next week, please make a list of everything you throw away in one day, and swap it with a partner. See what conclusions they reach about your life, and notice how many of them are wrong.",
+    "questions": [
+      {
+        "id": "vstep-l3-08-1",
+        "prompt": "What is the lecturer's main aim?",
+        "options": [
+          "To explain how royal tombs are opened and studied",
+          "To warn students that archaeology can be disappointing",
+          "To encourage students to produce less household waste",
+          "To show that rubbish is a valuable source of evidence"
+        ],
+        "answer": 3,
+        "explanation": "“today I want to persuade you that this isn't the poor relation of archaeology. In many ways, **it's the most honest evidence we have**.” _poor relation_ nghĩa là thứ bị xem là kém quan trọng.",
+        "optionNotes": {
+          "0": "Lăng mộ hoàng gia chỉ là hình ảnh phổ biến mà bà muốn đính chính.",
+          "1": "_I'm sorry to disappoint you_ là câu nói đùa mở đầu, không phải mục đích.",
+          "2": "Bài không bàn về bảo vệ môi trường hay giảm rác."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-08-2",
+        "prompt": "According to the lecturer, how is a grand tomb different from a rubbish pit?",
+        "options": [
+          "It usually contains objects that are made of precious metals.",
+          "Its contents were chosen to present a certain image of someone.",
+          "It keeps the objects inside it in much better condition.",
+          "It gives a more reliable picture of how people lived every day."
+        ],
+        "answer": 1,
+        "explanation": "Mộ được sắp đặt có chủ đích: “it tells us **how a family wished the dead person to be remembered**”, còn không ai vứt xương cá để gây ấn tượng với đời sau.",
+        "optionNotes": {
+          "0": "Vàng được nhắc trong hình dung của công chúng, không phải điểm khác biệt bà phân tích.",
+          "2": "Bà so sánh về **tính có chủ ý**, không về khả năng bảo quản.",
+          "3": "Ngược lại: bà cho rằng rác mới là bằng chứng trung thực hơn."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-08-3",
+        "prompt": "What does the lecturer suggest about the people who were interviewed in Arizona?",
+        "options": [
+          "Most were probably presenting an improved picture of themselves without meaning to deceive.",
+          "Most of them deliberately gave the researchers false information about their habits.",
+          "Most of them did not know what other members of their families had thrown away.",
+          "Most of them drank considerably less alcohol than people in other places did."
+        ],
+        "answer": 0,
+        "explanation": "“I don't think most of them were telling deliberate lies. **We're all inclined to describe the person we'd like to be.**”",
+        "optionNotes": {
+          "1": "Bà nói ngược lại: _I don't think most of them were telling deliberate lies_.",
+          "2": "Bài không giải thích sai lệch bằng việc không biết người nhà vứt gì.",
+          "3": "Họ **khai** uống ít hơn số vỏ lon chai cho thấy, không phải thực sự uống ít."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-08-4",
+        "prompt": "What point does the lecturer make about wooden objects?",
+        "options": [
+          "Ancient people generally preferred objects made of clay.",
+          "They survive better in wet places than pottery or stone does.",
+          "Finding none does not show that people never used them.",
+          "They decay more quickly than paper in modern rubbish dumps."
+        ],
+        "answer": 2,
+        "explanation": "“if we find no wooden objects at a site, **we mustn't conclude that people didn't use them**.” Thiếu bằng chứng không có nghĩa là vật đó không tồn tại.",
+        "optionNotes": {
+          "0": "Bà nói họ **có thể** còn có nhiều đồ gỗ hơn đồ gốm.",
+          "1": "Gốm và đá tồn tại gần như ở mọi nơi; bà không nói gỗ bền hơn chúng.",
+          "3": "Bài không so sánh gỗ với giấy."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-08-5",
+        "prompt": "What does the example of the oyster shells illustrate?",
+        "options": [
+          "Rich households threw away more food than poor ones.",
+          "Remains from the past can easily be misinterpreted.",
+          "Shells last longer in the ground than most materials.",
+          "Rubbish was sometimes arranged to mislead other people."
+        ],
+        "answer": 1,
+        "explanation": "Ngay trước ví dụ là câu: “**we're perfectly capable of deceiving ourselves when we interpret them**.” Đống vỏ hàu có vẻ chỉ nhà giàu, nhưng có nơi, có thời hàu là thức ăn của người nghèo.",
+        "optionNotes": {
+          "0": "Ví dụ cho thấy vỏ hàu **không** chắc là dấu hiệu nhà giàu, không so lượng rác.",
+          "2": "Độ bền được bàn với gốm, đá, vải, gỗ và da, không phải vỏ hàu.",
+          "3": "Bà khẳng định _nobody arranged them to deceive us_; sai lầm là ở người diễn giải."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vstep-l3-09",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 5,
+    "examPart": "vstep.listening.L3",
+    "audio": "audio/vstep/vstep-l3-09.mp3",
+    "plays": 1,
+    "transcript": "N: You're going to hear part of a lecture from a series on the history of everyday life. Today's subject is sleep.\nM: Most of us carry around a very clear idea of what a good night ought to look like. You close your eyes at eleven, you open them at seven, and anything that interrupts that is a fault to be corrected. What I want to do today is not to tell you that this ideal is wrong, but to ask where it came from.\nM: A historian called Roger Ekirch, researching night-time in early modern Europe, kept coming across a phrase that puzzled him: first sleep. It turned up in court records, diaries, medical advice and popular stories, and it was mentioned in passing, with no explanation, as something every reader would recognise. From these scattered references he argued that many people slept in two stretches. They went to bed in the evening, woke after a few hours, stayed awake for an hour or so, praying, talking or doing small jobs, and then slept again until morning.\nM: It's the casualness that I find persuasive. If someone had written a long essay praising this habit, we might suspect that it was unusual, and that the author was trying to promote it. People rarely bother to describe what everybody does.\nM: Why did it disappear, if it did? The usual explanation is artificial light. As homes and streets brightened, evenings grew longer, bedtimes moved later, and the night was gradually squeezed into a single block. I think that's a large part of it. But I'd be reluctant to make light the only villain. The factory clock mattered too. Once thousands of people had to start work at the same minute, a leisurely hour awake in the middle of the night began to look like time that couldn't be afforded.\nM: Here I have to add a note of caution, because this research has been seized upon rather enthusiastically. You'll find articles announcing that eight hours of unbroken sleep is a modern invention, and that humans are designed to wake in the night. The evidence doesn't really stretch that far. Studies of some present-day communities living without electricity have found that most people there sleep in one main period. So two sleeps may have been common in particular societies without being a universal law of our biology.\nM: Is this history useless to someone lying awake at three in the morning? I don't think so. Some sleep specialists suggest that part of the misery of waking in the night comes from the conviction that it shouldn't be happening. You look at the clock, you calculate how little time is left, and the worry keeps you awake far more effectively than whatever woke you. Knowing that for many of our ancestors a waking interval was perfectly ordinary won't cure anyone's insomnia, and persistent sleeplessness certainly deserves medical attention. But it might loosen the grip of the idea that there's only one correct way to spend a night.",
+    "questions": [
+      {
+        "id": "vstep-l3-09-1",
+        "prompt": "What does the speaker say he intends to do in the lecture?",
+        "options": [
+          "Prove that the modern ideal of a good night is mistaken",
+          "Explore where a common idea about sleep comes from",
+          "Advise his listeners on how to avoid interrupted sleep",
+          "Compare how many hours people slept in different periods"
+        ],
+        "answer": 1,
+        "explanation": "“What I want to do today is **not to tell you that this ideal is wrong, but to ask where it came from**.” Cấu trúc _not to … but to …_ nêu mục đích thật.",
+        "optionNotes": {
+          "0": "Ông nói rõ mục đích **không phải** để bảo lý tưởng đó sai.",
+          "2": "_a fault to be corrected_ mô tả cách nghĩ phổ biến, không phải điều ông sẽ dạy.",
+          "3": "Bài bàn về **kiểu** ngủ, không so số giờ ngủ giữa các thời kỳ."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-09-2",
+        "prompt": "Why does the speaker find the references to 'first sleep' persuasive?",
+        "options": [
+          "They include long pieces of writing that praise the habit.",
+          "They were mostly written by experts on medical matters.",
+          "They describe in detail what people did while awake.",
+          "They treat it as something too familiar to need explaining."
+        ],
+        "answer": 3,
+        "explanation": "“**It's the casualness that I find persuasive.** … People rarely bother to describe what everybody does.” _casualness_ là việc được nhắc đến như chuyện hiển nhiên.",
+        "optionNotes": {
+          "0": "Đây là giả định ngược: nếu có bài luận dài ca ngợi thì ta lại **nghi ngờ** đó là thói quen hiếm.",
+          "1": "Lời khuyên y học chỉ là một trong nhiều loại nguồn.",
+          "2": "Điểm thuyết phục là sự nhắc **thoáng qua**, không phải mô tả chi tiết."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-09-3",
+        "prompt": "What is the speaker's view of why the two-sleep pattern disappeared?",
+        "options": [
+          "Artificial light was the one and only cause of the change.",
+          "Factory work had a far greater effect than lighting did.",
+          "Artificial light was important, but working hours also played a part.",
+          "There is no good reason to think that it ever disappeared."
+        ],
+        "answer": 2,
+        "explanation": "“I think that's a large part of it. But I'd be reluctant to make light the only villain. **The factory clock mattered too.**”",
+        "optionNotes": {
+          "0": "Ông _reluctant to make light the only villain_.",
+          "1": "Ông nói đồng hồ nhà máy cũng có vai trò, không nói quan trọng hơn ánh sáng.",
+          "3": "_if it did_ chỉ là cách nói thận trọng; ông vẫn đi vào giải thích nguyên nhân."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-09-4",
+        "prompt": "Why does the speaker mention communities living without electricity?",
+        "options": [
+          "To question the claim that all humans naturally sleep in two parts",
+          "To support the view that electric light ended the two-sleep habit",
+          "To show that the historian's written sources cannot be trusted",
+          "To recommend that people should use less electric light at night"
+        ],
+        "answer": 0,
+        "explanation": "“**The evidence doesn't really stretch that far.**” Theo ông, ngủ hai giấc có thể phổ biến ở một số xã hội “**without being a universal law of our biology**”.",
+        "optionNotes": {
+          "1": "Các cộng đồng không có điện lại chủ yếu ngủ **một giấc**, nên không củng cố ý này.",
+          "2": "Ông không bác bỏ tư liệu; chỉ giới hạn phạm vi của kết luận.",
+          "3": "Không có lời khuyên nào về việc dùng điện."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
+      },
+      {
+        "id": "vstep-l3-09-5",
+        "prompt": "How does the speaker think this history might help people who wake in the night?",
+        "options": [
+          "It might provide a cure for long-term sleeplessness.",
+          "It might encourage them to do small jobs until they feel tired.",
+          "It might remove the need for them to consult a doctor.",
+          "It might make them less anxious about being awake."
+        ],
+        "answer": 3,
+        "explanation": "Một phần khổ sở đến từ niềm tin rằng việc thức giấc không nên xảy ra; lịch sử có thể “**loosen the grip of the idea that there's only one correct way to spend a night**”.",
+        "optionNotes": {
+          "0": "Ông nói thẳng là _won't cure anyone's insomnia_.",
+          "1": "Làm việc vặt là điều người xưa làm khi thức, không phải lời khuyên cho ngày nay.",
+          "2": "Mất ngủ kéo dài _certainly deserves medical attention_."
+        },
+        "theoryTags": [
+          "EN-SK-VSTEP-L3"
+        ]
       }
     ]
   }

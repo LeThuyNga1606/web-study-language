@@ -46,7 +46,7 @@ test("danh sách thi thử: có đề, kiểm tra đầu vào và cấu trúc đ
 test("đề tổng hợp (luyện): làm đúng hết phần Đọc → nộp → báo cáo 40/40, xem được lời giải", async ({ page }) => {
   await start(page, { mode: "relaxed", only: ["Đọc"] });
   await page.getByRole("button", { name: /Bắt đầu phần Đọc/ }).click();
-  const parts = bank("R1").concat(bank("R2"), bank("R3"), bank("R4"));
+  const parts = [bank("R1")[0], bank("R2")[0], bank("R3")[0], bank("R4")[0]]; // đề số 1 dùng bộ đầu
   for (const [i, q] of parts.entries()) {
     await page.getByRole("tab", { name: new RegExp(`Passage ${i + 1}`) }).click();
     await answerCorrectly(page.locator("article").first(), q);
@@ -113,14 +113,14 @@ test("kiểm tra đầu vào: làm đúng hết → báo cáo, gợi ý bài đ�
 
   // Ngữ pháp & từ vựng — đọc đáp án từ nội dung (cùng cách chọn câu với máy chủ)
   const root = path.join(process.cwd(), "content/vstep-b2");
-  const order: string[] = (JSON.parse(readFileSync(path.join(root, "course.json"), "utf8")).lessons as { id: string; order: number }[]).sort((a, b) => a.order - b.order).map((l) => l.id);
-  const withContent = order.filter((id) => existsSync(path.join(root, "lessons", id, "exercises.json")));
-  const perLesson = Math.min(6, Math.max(1, Math.floor(30 / withContent.length))); // cùng quy tắc với placementPerLesson()
-  const picked = withContent.flatMap((id) => {
+  const lessons = (JSON.parse(readFileSync(path.join(root, "course.json"), "utf8")).lessons as { id: string; order: number; kind: string }[])
+    .sort((a, b) => a.order - b.order)
+    .filter((l) => l.kind !== "strategy" && !l.id.endsWith("-review") && existsSync(path.join(root, "lessons", l.id, "exercises.json")));
+  const picked = lessons.flatMap(({ id }) => {
     const qs: Question[] = JSON.parse(readFileSync(path.join(root, "lessons", id, "exercises.json"), "utf8"));
     return qs
       .filter((q) => (q.type === "single_choice" || q.type === "fill_blank" || q.type === "word_bank_fill") && q.difficulty <= 3 && (q.skill === "grammar" || q.skill === "vocabulary"))
-      .slice(0, perLesson);
+      .slice(0, 3); // PLACEMENT_PER_LESSON
   });
   await page.getByRole("button", { name: /Bắt đầu phần Ngữ pháp/ }).click();
   const cards = page.locator("article");

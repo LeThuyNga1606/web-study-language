@@ -21,7 +21,7 @@ for (const part of [
   { id: "R1", examPart: "vstep.reading.R1" },
 ]) {
   test(`luyện ${part.id} chế độ Học: làm đúng hết → 100%, câu nghe xem được lời thoại`, async ({ page }) => {
-    const qs = bank(part.id);
+    const qs = bank(part.id).slice(0, part.id === "L1" ? 8 : 1); // bộ 1 (trang luyện chia theo bộ)
     await page.goto(`/vstep/practice/${part.examPart}`);
     await page.getByRole("button", { name: /Chế độ Học/ }).click();
     const cards = page.locator("article");

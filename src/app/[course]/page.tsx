@@ -30,7 +30,7 @@ async function CourseDashboardContent({ params }: PageProps<"/[course]">) {
   return (
     <>
       <PageHeader title={info.name} subtitle={info.target} />
-      <Dashboard course={course} courseId={COURSES[course].id} lessons={lessons} theory={theory} planLessons={planLessons} mockId={mocks[0]?.id} />
+      <Dashboard course={course} courseId={COURSES[course].id} lessons={lessons} theory={theory} planLessons={planLessons} mockIds={mocks.map((m) => m.id)} />
     </>
   );
 }

@@ -33,8 +33,8 @@ export type PlanInput = {
   lessons: PlanLesson[];
   /** Có đề thi thử không (để xếp lịch thi thử) */
   hasMock: boolean;
-  /** Id đề thi thử dùng cho lịch thi thử (mặc định mock-01) */
-  mockId?: string;
+  /** Các đề thi thử, dùng luân phiên cho lịch thi thử (mặc định mock-01) */
+  mockIds?: string[];
   /** Có phần Nói / Viết luyện được không */
   skills?: { writing: boolean; speaking: boolean };
 };
@@ -190,6 +190,8 @@ export function buildPlan(input: PlanInput): Plan {
     { label: "Luyện lại Sổ lỗi sai", href: "mistakes", kind: "mistakes" },
   ];
   let ri = 0;
+  let mi = 0;
+  const mockIds = input.mockIds?.length ? input.mockIds : ["mock-01"];
   practiceDates.forEach((d, i) => {
     const remaining = practiceDates.length - i;
     const mockEvery = remaining <= 28 ? 7 : 14;
@@ -199,7 +201,7 @@ export function buildPlan(input: PlanInput): Plan {
       const c = overflow.shift() as Chunk;
       tasks.push({ kind: "lesson", label: `${c.lesson.title} — ${STEP_LABEL[c.step]}`, minutes: Math.min(c.minutes, lessonBudget), lessonId: c.lesson.id, step: c.step, href: hrefFor(c), ready: c.lesson.hasContent });
     }
-    if (isMock) tasks.push({ kind: "mock", label: "Thi thử đủ 4 kỹ năng (thi thật)", minutes: Math.max(budget - review, 60), href: `mock/${input.mockId ?? "mock-01"}`, ready: true });
+    if (isMock) tasks.push({ kind: "mock", label: "Thi thử đủ 4 kỹ năng (thi thật)", minutes: Math.max(budget - review, 60), href: `mock/${mockIds[mi++ % mockIds.length]}`, ready: true });
     else {
       const r = rotation[ri++ % rotation.length];
       tasks.push({ kind: r.kind, label: r.label, minutes: lessonBudget, href: r.href, ready: true });

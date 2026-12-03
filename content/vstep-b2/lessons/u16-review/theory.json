@@ -6,17 +6,41 @@
     "group": "Ôn tập",
     "title": "Tóm tắt: thì & cách diễn đạt thời gian",
     "anchor": "on-tap-thi",
-    "summary": "Bảng tóm tắt các thì B2: **hiện tại/quá khứ (đơn – tiếp diễn)**, **hoàn thành (đơn – tiếp diễn)**, **quá khứ hoàn thành**, **các cách nói tương lai**. Câu hỏi chọn thì luôn bắt đầu từ: _mốc thời gian đã kết thúc hay còn kéo dài đến nay? hành động xảy ra trước hay sau mốc kia?_",
+    "summary": "Bảng tóm tắt các thì B2: hiện tại/quá khứ (đơn – tiếp diễn), hoàn thành (đơn – tiếp diễn), quá khứ hoàn thành, các cách nói tương lai. Câu hỏi chọn thì luôn bắt đầu từ: mốc thời gian đã kết thúc hay còn kéo dài đến nay? hành động xảy ra trước hay sau mốc kia?",
     "intro": "Tiếng Việt không chia động từ, nên người học thường “đoán” thì theo cảm giác. Hãy chọn thì bằng **3 câu hỏi**: (1) Khi nào? (mốc đã xong / còn kéo dài / chưa tới); (2) Hành động là một sự kiện trọn vẹn hay một quá trình đang diễn ra?; (3) Có hành động nào xảy ra **trước** một mốc quá khứ khác không? Bảng dưới đây gom lại những gì bạn đã học ở các bài trước.",
     "forms": [
-      { "label": "Hiện tại đơn / tiếp diễn", "pattern": "V(s) → thói quen, sự thật, lịch trình | am/is/are + V-ing → đang diễn ra, tạm thời, xu hướng (is getting)" },
-      { "label": "Quá khứ đơn / tiếp diễn", "pattern": "V2 → việc đã xong có mốc | was/were + V-ing → đang diễn ra thì bị cắt ngang (I was cooking when she called)" },
-      { "label": "Thói quen quá khứ", "pattern": "used to + V (thói quen & trạng thái) | would + V (chỉ thói quen/hành động lặp lại, không dùng với state verb)" },
-      { "label": "Hiện tại hoàn thành", "pattern": "have/has + V3 → kinh nghiệm, kết quả còn đến nay, for/since, already/yet/just/so far" },
-      { "label": "Hiện tại hoàn thành tiếp diễn", "pattern": "have/has been + V-ing → nhấn mạnh quá trình kéo dài (for hours) hoặc vừa mới xong có dấu vết (I'm tired. I've been running.)" },
-      { "label": "Quá khứ hoàn thành", "pattern": "had + V3 → xảy ra trước một mốc/hành động quá khứ khác (When I arrived, the train had left.)" },
-      { "label": "Tương lai", "pattern": "will + V (quyết định tức thì, dự đoán ý kiến) | be going to + V (kế hoạch, dấu hiệu hiện tại) | be V-ing (sắp xếp cố định) | will have V3 (hoàn thành trước một mốc) | will be V-ing (đang diễn ra lúc đó)" },
-      { "label": "Mệnh đề thời gian", "pattern": "when / as soon as / before / after / until / by the time + HIỆN TẠI đơn (không dùng will) cho tương lai" }
+      {
+        "label": "Hiện tại đơn / tiếp diễn",
+        "pattern": "V(s) → thói quen, sự thật, lịch trình | am/is/are + V-ing → đang diễn ra, tạm thời, xu hướng (is getting)"
+      },
+      {
+        "label": "Quá khứ đơn / tiếp diễn",
+        "pattern": "V2 → việc đã xong có mốc | was/were + V-ing → đang diễn ra thì bị cắt ngang (I was cooking when she called)"
+      },
+      {
+        "label": "Thói quen quá khứ",
+        "pattern": "used to + V (thói quen & trạng thái) | would + V (chỉ thói quen/hành động lặp lại, không dùng với state verb)"
+      },
+      {
+        "label": "Hiện tại hoàn thành",
+        "pattern": "have/has + V3 → kinh nghiệm, kết quả còn đến nay, for/since, already/yet/just/so far"
+      },
+      {
+        "label": "Hiện tại hoàn thành tiếp diễn",
+        "pattern": "have/has been + V-ing → nhấn mạnh quá trình kéo dài (for hours) hoặc vừa mới xong có dấu vết (I'm tired. I've been running.)"
+      },
+      {
+        "label": "Quá khứ hoàn thành",
+        "pattern": "had + V3 → xảy ra trước một mốc/hành động quá khứ khác (When I arrived, the train had left.)"
+      },
+      {
+        "label": "Tương lai",
+        "pattern": "will + V (quyết định tức thì, dự đoán ý kiến) | be going to + V (kế hoạch, dấu hiệu hiện tại) | be V-ing (sắp xếp cố định) | will have V3 (hoàn thành trước một mốc) | will be V-ing (đang diễn ra lúc đó)"
+      },
+      {
+        "label": "Mệnh đề thời gian",
+        "pattern": "when / as soon as / before / after / until / by the time + HIỆN TẠI đơn (không dùng will) cho tương lai"
+      }
     ],
     "usage": [
       "**State verbs** (know, like, love, want, believe, belong, understand, own) hầu như **không** dùng thì tiếp diễn: _I know the answer_ (không nói _I am knowing_).",
@@ -26,24 +50,65 @@
       "**by + mốc tương lai** hoặc **by the time** thường đi với **will have V3**: _By 2030, the city will have built three new metro lines._"
     ],
     "examples": [
-      { "text": "I have been learning English for three years, and I have just passed the B1 test.", "translation": "Tôi học tiếng Anh được ba năm rồi và vừa mới đỗ bài kiểm tra B1." },
-      { "text": "When we got to the cinema, the film had already started.", "translation": "Khi chúng tôi tới rạp thì phim đã bắt đầu rồi." },
-      { "text": "While I was waiting for the bus, I met an old classmate.", "translation": "Trong lúc đợi xe buýt, tôi gặp một người bạn học cũ." },
-      { "text": "By the end of this year, I will have saved enough money to travel abroad.", "translation": "Đến cuối năm nay, tôi sẽ đã tiết kiệm đủ tiền để đi du lịch nước ngoài." },
-      { "text": "We are meeting the client at nine tomorrow, so I'm leaving home at seven.", "translation": "Chúng tôi gặp khách hàng lúc chín giờ sáng mai nên tôi sẽ ra khỏi nhà lúc bảy giờ.", "note": "Thì hiện tại tiếp diễn cho kế hoạch đã sắp xếp." }
+      {
+        "text": "I have been learning English for three years, and I have just passed the B1 test.",
+        "translation": "Tôi học tiếng Anh được ba năm rồi và vừa mới đỗ bài kiểm tra B1."
+      },
+      {
+        "text": "When we got to the cinema, the film had already started.",
+        "translation": "Khi chúng tôi tới rạp thì phim đã bắt đầu rồi."
+      },
+      {
+        "text": "While I was waiting for the bus, I met an old classmate.",
+        "translation": "Trong lúc đợi xe buýt, tôi gặp một người bạn học cũ."
+      },
+      {
+        "text": "By the end of this year, I will have saved enough money to travel abroad.",
+        "translation": "Đến cuối năm nay, tôi sẽ đã tiết kiệm đủ tiền để đi du lịch nước ngoài."
+      },
+      {
+        "text": "We are meeting the client at nine tomorrow, so I'm leaving home at seven.",
+        "translation": "Chúng tôi gặp khách hàng lúc chín giờ sáng mai nên tôi sẽ ra khỏi nhà lúc bảy giờ.",
+        "note": "Thì hiện tại tiếp diễn cho kế hoạch đã sắp xếp."
+      }
     ],
     "contrasts": [
-      { "title": "Hiện tại hoàn thành vs quá khứ đơn", "text": "_I have lost my keys_ (bây giờ vẫn chưa tìm thấy) vs _I lost my keys yesterday_ (mốc đã xong). Có **ago / last / in + năm / yesterday / When did…?** → quá khứ đơn." },
-      { "title": "Hoàn thành vs hoàn thành tiếp diễn", "text": "_She has written five emails_ (nhấn mạnh số lượng/kết quả) vs _She has been writing emails all morning_ (nhấn mạnh quá trình kéo dài)." },
-      { "title": "used to vs be used to", "text": "_I used to get up late_ (trước đây từng) vs _I am used to getting up early_ (đã quen với việc) — sau **be used to** là V-ing." }
+      {
+        "title": "Hiện tại hoàn thành vs quá khứ đơn",
+        "text": "_I have lost my keys_ (bây giờ vẫn chưa tìm thấy) vs _I lost my keys yesterday_ (mốc đã xong). Có **ago / last / in + năm / yesterday / When did…?** → quá khứ đơn."
+      },
+      {
+        "title": "Hoàn thành vs hoàn thành tiếp diễn",
+        "text": "_She has written five emails_ (nhấn mạnh số lượng/kết quả) vs _She has been writing emails all morning_ (nhấn mạnh quá trình kéo dài)."
+      },
+      {
+        "title": "used to vs be used to",
+        "text": "_I used to get up late_ (trước đây từng) vs _I am used to getting up early_ (đã quen với việc) — sau **be used to** là V-ing."
+      }
     ],
     "commonErrors": [
-      { "wrong": "I have visited Hue last summer.", "right": "I visited Hue last summer.", "explain": "_last summer_ là mốc đã kết thúc nên dùng quá khứ đơn." },
-      { "wrong": "If I will have time, I will call you.", "right": "If I have time, I will call you.", "explain": "Không dùng **will** trong mệnh đề if / when / as soon as." },
-      { "wrong": "I am knowing him very well.", "right": "I know him very well.", "explain": "_know_ là state verb, không chia tiếp diễn." },
-      { "wrong": "She lives here since 2018.", "right": "She has lived here since 2018.", "explain": "**since** + mốc thời gian đi với hiện tại hoàn thành." }
+      {
+        "wrong": "I have visited Hue last summer.",
+        "right": "I visited Hue last summer.",
+        "explain": "_last summer_ là mốc đã kết thúc nên dùng quá khứ đơn."
+      },
+      {
+        "wrong": "If I will have time, I will call you.",
+        "right": "If I have time, I will call you.",
+        "explain": "Không dùng **will** trong mệnh đề if / when / as soon as."
+      },
+      {
+        "wrong": "I am knowing him very well.",
+        "right": "I know him very well.",
+        "explain": "_know_ là state verb, không chia tiếp diễn."
+      },
+      {
+        "wrong": "She lives here since 2018.",
+        "right": "She has lived here since 2018.",
+        "explain": "**since** + mốc thời gian đi với hiện tại hoàn thành."
+      }
     ],
-    "examTip": "Ở bài **Đọc/ngữ pháp điền từ** hãy khoanh các **tín hiệu thời gian** (since, ago, by the time, while, yet, already) trước khi chọn thì. Ở **Writing**, dùng đúng 3–4 thì khác nhau (hiện tại hoàn thành để nêu thực trạng, quá khứ đơn cho ví dụ, will/would cho dự đoán) giúp bạn ghi điểm “range” ngữ pháp.",
+    "examTip": "Khi **đọc hoặc làm bài tập ngữ pháp**, hãy khoanh các **tín hiệu thời gian** (since, ago, by the time, while, yet, already) trước khi chọn thì. Ở **Writing**, dùng đúng 3–4 thì khác nhau (hiện tại hoàn thành để nêu thực trạng, quá khứ đơn cho ví dụ, will/would cho dự đoán) giúp bạn ghi điểm “range” ngữ pháp.",
     "scoringPhrases": [
       "In recent years, the number of … has risen dramatically.",
       "By the time I finished school, I had already decided to study abroad.",
@@ -56,15 +121,23 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "I ___ in Da Nang since I was a child.",
-        "options": ["live", "lived", "have lived", "am living"],
-        "answer": 2,
+        "options": [
+          "have lived",
+          "lived",
+          "live",
+          "am living"
+        ],
+        "answer": 0,
         "optionNotes": {
-          "0": "Hiện tại đơn không diễn tả khoảng thời gian kéo dài từ quá khứ đến nay với since.",
           "1": "Quá khứ đơn chỉ việc đã kết thúc; ở đây vẫn còn sống ở Đà Nẵng.",
+          "2": "Hiện tại đơn không diễn tả khoảng thời gian kéo dài từ quá khứ đến nay với since.",
           "3": "Hiện tại tiếp diễn dùng cho tình huống tạm thời và không đi với since + mốc."
         },
         "explanation": "**since** + mốc thời gian, hành động còn kéo dài đến nay → **hiện tại hoàn thành**: _have lived_.",
-        "theoryTags": ["EN-GR-REVIEW-TENSES-U16", "EN-GR-PRES-PERF"]
+        "theoryTags": [
+          "EN-GR-REVIEW-TENSES-U16",
+          "EN-GR-PRES-PERF"
+        ]
       },
       {
         "id": "u16-tq-01-2",
@@ -72,15 +145,23 @@
         "skill": "grammar",
         "difficulty": 3,
         "prompt": "When I arrived at the station, the train ___.",
-        "options": ["already left", "had already left", "has already left", "was already leaving"],
+        "options": [
+          "has already left",
+          "had already left",
+          "already left",
+          "was already leaving"
+        ],
         "answer": 1,
         "optionNotes": {
-          "0": "Quá khứ đơn không thể hiện rõ việc tàu rời đi trước thời điểm tôi đến.",
-          "2": "Hiện tại hoàn thành không dùng trong câu kể về mốc quá khứ _when I arrived_.",
+          "0": "Hiện tại hoàn thành không dùng trong câu kể về mốc quá khứ _when I arrived_.",
+          "2": "Quá khứ đơn không thể hiện rõ việc tàu rời đi trước thời điểm tôi đến.",
           "3": "Quá khứ tiếp diễn nghĩa là tàu đang rời đi, không phải đã đi rồi."
         },
         "explanation": "Tàu đi **trước** lúc tôi đến (hai việc cùng ở quá khứ) → **quá khứ hoàn thành** _had already left_.",
-        "theoryTags": ["EN-GR-REVIEW-TENSES-U16", "EN-GR-PAST-PERF"]
+        "theoryTags": [
+          "EN-GR-REVIEW-TENSES-U16",
+          "EN-GR-PAST-PERF"
+        ]
       },
       {
         "id": "u16-tq-01-3",
@@ -88,7 +169,12 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "I will call you as soon as I ___ home.",
-        "options": ["arrive", "will arrive", "arrived", "have been arriving"],
+        "options": [
+          "arrive",
+          "will arrive",
+          "arrived",
+          "have been arriving"
+        ],
         "answer": 0,
         "optionNotes": {
           "1": "Không dùng **will** sau as soon as.",
@@ -96,7 +182,10 @@
           "3": "Hiện tại hoàn thành tiếp diễn không hợp nghĩa."
         },
         "explanation": "Mệnh đề thời gian (as soon as, when, before…) dùng **hiện tại đơn** cho tương lai: _as soon as I arrive_.",
-        "theoryTags": ["EN-GR-REVIEW-TENSES-U16", "EN-GR-FUTURE-FORMS"]
+        "theoryTags": [
+          "EN-GR-REVIEW-TENSES-U16",
+          "EN-GR-FUTURE-FORMS"
+        ]
       }
     ]
   },
@@ -107,16 +196,37 @@
     "group": "Ôn tập",
     "title": "Tóm tắt: bị động & câu tường thuật",
     "anchor": "on-tap-bi-dong-tuong-thuat",
-    "summary": "**Bị động** = be + V3 (đổi be theo thì), dùng khi người/vật chịu tác động quan trọng hơn người làm. **Câu tường thuật** lùi thì và đổi đại từ/trạng từ; mỗi động từ tường thuật (admit, suggest, promise…) đi với mẫu riêng.",
+    "summary": "Bị động = be + V3 (đổi be theo thì), dùng khi người/vật chịu tác động quan trọng hơn người làm. Câu tường thuật lùi thì và đổi đại từ/trạng từ; mỗi động từ tường thuật (admit, suggest, promise…) đi với mẫu riêng.",
     "intro": "Hai cấu trúc này đều giúp văn viết **khách quan, trang trọng** — rất hợp với Writing Task 2 và thư trang trọng. Hãy nhớ: bị động giữ nguyên thì của câu chủ động, chỉ đổi động từ chính thành be + V3; tường thuật thì lùi một bậc so với lời nói gốc (trừ khi sự thật vẫn đúng ở hiện tại).",
     "forms": [
-      { "label": "Bị động theo thì", "pattern": "am/is/are V3 | was/were V3 | has/have been V3 | had been V3 | will be V3 | modal + be V3 (must be done) | being V3 (is being built)" },
-      { "label": "Nhờ ai làm / thuê làm", "pattern": "have/get + O + V3 (We had the car repaired.)" },
-      { "label": "Bị động tường thuật", "pattern": "It is said/believed/reported that S V | S is said/believed to V (hiện tại) | S is said to have V3 (quá khứ)" },
-      { "label": "Lùi thì", "pattern": "am/is/V(s) → was/were/V2 | V2, have V3 → had V3 | will → would | can → could | may → might | must → had to" },
-      { "label": "Đổi từ chỉ thời gian/nơi chốn", "pattern": "now → then | today → that day | tomorrow → the next day | yesterday → the day before | here → there | this → that" },
-      { "label": "Câu hỏi tường thuật", "pattern": "asked + (if/whether | wh-word) + S + V (không đảo ngữ, không do/does/did)" },
-      { "label": "Động từ tường thuật", "pattern": "admit / deny / suggest / recommend + V-ing | agree / promise / refuse / offer / threaten + to V | advise / warn / remind / invite / tell + O + to V | accuse O of V-ing | apologise for V-ing" }
+      {
+        "label": "Bị động theo thì",
+        "pattern": "am/is/are V3 | was/were V3 | has/have been V3 | had been V3 | will be V3 | modal + be V3 (must be done) | being V3 (is being built)"
+      },
+      {
+        "label": "Nhờ ai làm / thuê làm",
+        "pattern": "have/get + O + V3 (We had the car repaired.)"
+      },
+      {
+        "label": "Bị động tường thuật",
+        "pattern": "It is said/believed/reported that S V | S is said/believed to V (hiện tại) | S is said to have V3 (quá khứ)"
+      },
+      {
+        "label": "Lùi thì",
+        "pattern": "am/is/V(s) → was/were/V2 | V2, have V3 → had V3 | will → would | can → could | may → might | must → had to"
+      },
+      {
+        "label": "Đổi từ chỉ thời gian/nơi chốn",
+        "pattern": "now → then | today → that day | tomorrow → the next day | yesterday → the day before | here → there | this → that"
+      },
+      {
+        "label": "Câu hỏi tường thuật",
+        "pattern": "asked + (if/whether | wh-word) + S + V (không đảo ngữ, không do/does/did)"
+      },
+      {
+        "label": "Động từ tường thuật",
+        "pattern": "admit / deny / suggest / recommend + V-ing | agree / promise / refuse / offer / threaten + to V | advise / warn / remind / invite / tell + O + to V | accuse O of V-ing | apologise for V-ing"
+      }
     ],
     "usage": [
       "Dùng **bị động** khi không biết hoặc không cần nêu người thực hiện: _The road was closed for repairs._ Thêm **by + tác nhân** khi tác nhân quan trọng.",
@@ -125,21 +235,58 @@
       "Dùng **say / tell** đúng: _say that…_ / _tell somebody that…_; _suggest that S (should) V_ — **không** có _suggest somebody to do_."
     ],
     "examples": [
-      { "text": "The new stadium is being built by a Japanese company and will be opened next year.", "translation": "Sân vận động mới đang được một công ty Nhật xây và sẽ được khánh thành vào năm sau." },
-      { "text": "It is widely believed that regular exercise improves concentration.", "translation": "Người ta tin rộng rãi rằng tập thể dục thường xuyên cải thiện sự tập trung." },
-      { "text": "The ancient temple is said to have been built in the 11th century.", "translation": "Ngôi đền cổ được cho là đã được xây vào thế kỷ 11." },
-      { "text": "She asked me whether I had ever worked abroad.", "translation": "Cô ấy hỏi tôi đã từng làm việc ở nước ngoài chưa." },
-      { "text": "He admitted breaking the window and promised to pay for it.", "translation": "Anh ấy thừa nhận đã làm vỡ cửa sổ và hứa sẽ trả tiền." }
+      {
+        "text": "The new stadium is being built by a Japanese company and will be opened next year.",
+        "translation": "Sân vận động mới đang được một công ty Nhật xây và sẽ được khánh thành vào năm sau."
+      },
+      {
+        "text": "It is widely believed that regular exercise improves concentration.",
+        "translation": "Người ta tin rộng rãi rằng tập thể dục thường xuyên cải thiện sự tập trung."
+      },
+      {
+        "text": "The ancient temple is said to have been built in the 11th century.",
+        "translation": "Ngôi đền cổ được cho là đã được xây vào thế kỷ 11."
+      },
+      {
+        "text": "She asked me whether I had ever worked abroad.",
+        "translation": "Cô ấy hỏi tôi đã từng làm việc ở nước ngoài chưa."
+      },
+      {
+        "text": "He admitted breaking the window and promised to pay for it.",
+        "translation": "Anh ấy thừa nhận đã làm vỡ cửa sổ và hứa sẽ trả tiền."
+      }
     ],
     "contrasts": [
-      { "title": "Bị động vs have something done", "text": "_The house was painted_ (chỉ nêu sự việc) vs _We had the house painted_ (chúng tôi thuê/nhờ người làm)." },
-      { "title": "S is said to V vs S is said to have V3", "text": "to V → việc xảy ra cùng thời điểm với lời nói (_is said to be rich_); to have V3 → việc xảy ra **trước** đó (_is said to have been rich_)." }
+      {
+        "title": "Bị động vs have something done",
+        "text": "_The house was painted_ (chỉ nêu sự việc) vs _We had the house painted_ (chúng tôi thuê/nhờ người làm)."
+      },
+      {
+        "title": "S is said to V vs S is said to have V3",
+        "text": "to V → việc xảy ra cùng thời điểm với lời nói (_is said to be rich_); to have V3 → việc xảy ra **trước** đó (_is said to have been rich_)."
+      }
     ],
     "commonErrors": [
-      { "wrong": "The meeting was took place yesterday.", "right": "The meeting took place yesterday.", "explain": "_take place_ là nội động từ, không có dạng bị động." },
-      { "wrong": "She asked me where did I live.", "right": "She asked me where I lived.", "explain": "Câu hỏi tường thuật dùng trật tự câu khẳng định và lùi thì." },
-      { "wrong": "He suggested me to see a doctor.", "right": "He suggested that I (should) see a doctor. / He suggested seeing a doctor.", "explain": "_suggest_ không đi với O + to V." },
-      { "wrong": "The accident was happened last night.", "right": "The accident happened last night.", "explain": "_happen_ không có bị động." }
+      {
+        "wrong": "The meeting was took place yesterday.",
+        "right": "The meeting took place yesterday.",
+        "explain": "_take place_ là nội động từ, không có dạng bị động."
+      },
+      {
+        "wrong": "She asked me where did I live.",
+        "right": "She asked me where I lived.",
+        "explain": "Câu hỏi tường thuật dùng trật tự câu khẳng định và lùi thì."
+      },
+      {
+        "wrong": "He suggested me to see a doctor.",
+        "right": "He suggested that I (should) see a doctor. / He suggested seeing a doctor.",
+        "explain": "_suggest_ không đi với O + to V."
+      },
+      {
+        "wrong": "The accident was happened last night.",
+        "right": "The accident happened last night.",
+        "explain": "_happen_ không có bị động."
+      }
     ],
     "examTip": "Trong bài Viết, chuyển một vài câu sang bị động hoặc dùng _It is widely believed that…_ để nâng văn phong lên mức học thuật. Nhưng đừng lạm dụng: tối đa 20–30% số câu.",
     "scoringPhrases": [
@@ -154,15 +301,22 @@
         "skill": "grammar",
         "difficulty": 3,
         "prompt": "He asked me where I ___ the previous day.",
-        "options": ["have been", "had been", "will be", "am"],
+        "options": [
+          "have been",
+          "had been",
+          "am",
+          "will be"
+        ],
         "answer": 1,
         "optionNotes": {
           "0": "Hiện tại hoàn thành chưa lùi thì; _the previous day_ cần quá khứ hoàn thành.",
-          "2": "will không lùi thành quá khứ _the previous day_.",
-          "3": "Hiện tại đơn không hợp với mốc _the previous day_."
+          "2": "Hiện tại đơn không hợp với mốc _the previous day_.",
+          "3": "will không lùi thành quá khứ _the previous day_."
         },
-        "explanation": "Câu hỏi tường thuật lùi thì: lời gốc _Where were/have you been yesterday?_ → _where I **had been** the previous day_.",
-        "theoryTags": ["EN-GR-REVIEW-PASSIVE-REPORT-U16"]
+        "explanation": "Câu hỏi tường thuật lùi thì: lời gốc _“Where were you yesterday?”_ → _where I **had been** the previous day_.",
+        "theoryTags": [
+          "EN-GR-REVIEW-PASSIVE-REPORT-U16"
+        ]
       },
       {
         "id": "u16-tq-02-2",
@@ -170,15 +324,23 @@
         "skill": "grammar",
         "difficulty": 3,
         "prompt": "The suspect is believed ___ the country last night.",
-        "options": ["to leave", "to have left", "that he left", "has left"],
-        "answer": 1,
+        "options": [
+          "to have left",
+          "that he left",
+          "has left",
+          "to leave"
+        ],
+        "answer": 0,
         "optionNotes": {
-          "0": "to leave chỉ hành động xảy ra cùng lúc hoặc sau lời tin tưởng, không phải _last night_.",
-          "2": "_that he left_ đúng nghĩa nhưng không thể đứng sau _is believed_ khi chủ ngữ là _The suspect_.",
-          "3": "Không có dạng _is believed has left_."
+          "1": "_that he left_ đúng nghĩa nhưng không thể đứng sau _is believed_ khi chủ ngữ là _The suspect_.",
+          "2": "Không có dạng _is believed has left_.",
+          "3": "to leave chỉ hành động xảy ra cùng lúc hoặc sau lời tin tưởng, không phải _last night_."
         },
         "explanation": "Hành động xảy ra **trước** thời điểm tin tưởng → **S is believed to have V3**.",
-        "theoryTags": ["EN-GR-REVIEW-PASSIVE-REPORT-U16", "EN-GR-PASSIVE-REPORTING"]
+        "theoryTags": [
+          "EN-GR-REVIEW-PASSIVE-REPORT-U16",
+          "EN-GR-PASSIVE-REPORTING"
+        ]
       },
       {
         "id": "u16-tq-02-3",
@@ -186,15 +348,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "The manager promised ___ the problem immediately.",
-        "options": ["solving", "to solve", "that solving", "solve"],
+        "options": [
+          "that solving",
+          "to solve",
+          "solving",
+          "solve"
+        ],
         "answer": 1,
         "optionNotes": {
-          "0": "_promise_ không đi với V-ing.",
-          "2": "_that solving_ sai cấu trúc.",
+          "0": "_that solving_ sai cấu trúc.",
+          "2": "_promise_ không đi với V-ing.",
           "3": "Cần _to_ trước động từ nguyên mẫu."
         },
         "explanation": "**promise + to V**; ngược lại _admit / deny / suggest_ đi với V-ing.",
-        "theoryTags": ["EN-GR-REVIEW-PASSIVE-REPORT-U16"]
+        "theoryTags": [
+          "EN-GR-REVIEW-PASSIVE-REPORT-U16"
+        ]
       }
     ]
   },
@@ -205,17 +374,41 @@
     "group": "Ôn tập",
     "title": "Tóm tắt: câu điều kiện, câu ước & giả định",
     "anchor": "on-tap-dieu-kien-uoc",
-    "summary": "Câu điều kiện 0–3 và hỗn hợp, **unless / provided that / as long as / in case**, đảo ngữ thay if, và các cấu trúc “không có thật”: **wish, if only, it's time, would rather, as if**, giả định sau suggest/insist/demand.",
+    "summary": "Câu điều kiện 0–3 và hỗn hợp, unless / provided that / as long as / in case, đảo ngữ thay if, và các cấu trúc “không có thật”: wish, if only, it's time, would rather, as if, giả định sau suggest/insist/demand.",
     "intro": "Quy tắc chung: **lùi một thì để nói điều không có thật**. Hiện tại không có thật → quá khứ đơn (were cho mọi ngôi); quá khứ không có thật → quá khứ hoàn thành. Cùng quy tắc đó chi phối cả câu điều kiện và câu ước.",
     "forms": [
-      { "label": "Loại 0 / 1", "pattern": "If + hiện tại đơn, hiện tại đơn (quy luật) | If + hiện tại đơn, will/can/may + V (khả năng thật)" },
-      { "label": "Loại 2", "pattern": "If + quá khứ đơn (were), would/could/might + V (không có thật ở hiện tại)" },
-      { "label": "Loại 3", "pattern": "If + had V3, would/could/might have V3 (không có thật ở quá khứ)" },
-      { "label": "Hỗn hợp", "pattern": "If + had V3, would + V (quá khứ → hiện tại) | If + quá khứ đơn, would have V3 (hiện tại → quá khứ)" },
-      { "label": "Từ thay if", "pattern": "unless (= if … not, + khẳng định) | provided (that) / as long as (chỉ khi) | in case (phòng khi) | otherwise (nếu không thì) | even if" },
-      { "label": "Đảo ngữ", "pattern": "Were I you, … | Had I known, … | Should you need help, …" },
-      { "label": "wish / if only", "pattern": "wish + quá khứ đơn (hiện tại) | wish + had V3 (quá khứ) | wish + would V (phàn nàn về người khác/mong thay đổi)" },
-      { "label": "Giả định khác", "pattern": "It's (high) time + S + V2 | would rather + S + V2 (muốn người khác) | would rather + V (muốn mình) | as if/as though + V2 | suggest/insist/demand that S (should) V" }
+      {
+        "label": "Loại 0 / 1",
+        "pattern": "If + hiện tại đơn, hiện tại đơn (quy luật) | If + hiện tại đơn, will/can/may + V (khả năng thật)"
+      },
+      {
+        "label": "Loại 2",
+        "pattern": "If + quá khứ đơn (were), would/could/might + V (không có thật ở hiện tại)"
+      },
+      {
+        "label": "Loại 3",
+        "pattern": "If + had V3, would/could/might have V3 (không có thật ở quá khứ)"
+      },
+      {
+        "label": "Hỗn hợp",
+        "pattern": "If + had V3, would + V (quá khứ → hiện tại) | If + quá khứ đơn, would have V3 (hiện tại → quá khứ)"
+      },
+      {
+        "label": "Từ thay if",
+        "pattern": "unless (= if … not, + khẳng định) | provided (that) / as long as (chỉ khi) | in case (phòng khi) | otherwise (nếu không thì) | even if"
+      },
+      {
+        "label": "Đảo ngữ",
+        "pattern": "Were I you, … | Had I known, … | Should you need help, …"
+      },
+      {
+        "label": "wish / if only",
+        "pattern": "wish + quá khứ đơn (hiện tại) | wish + had V3 (quá khứ) | wish + would V (phàn nàn về người khác/mong thay đổi)"
+      },
+      {
+        "label": "Giả định khác",
+        "pattern": "It's (high) time + S + V2 | would rather + S + V2 (muốn người khác) | would rather + V (muốn mình) | as if/as though + V2 | suggest/insist/demand that S (should) V"
+      }
     ],
     "usage": [
       "**were** dùng cho mọi ngôi trong mệnh đề if giả định (If I **were** you…). _If I was_ chấp nhận trong văn nói, nhưng _were_ an toàn hơn cho bài thi.",
@@ -225,22 +418,63 @@
       "Sau **suggest / insist / demand / recommend that** động từ ở dạng nguyên mẫu (có thể có should): _She insisted that he apologise._"
     ],
     "examples": [
-      { "text": "If I were the mayor, I would ban cars from the old quarter.", "translation": "Nếu tôi là thị trưởng, tôi sẽ cấm ô tô vào khu phố cổ." },
-      { "text": "If she had taken the earlier train, she wouldn't be stuck at the airport now.", "translation": "Nếu cô ấy đi chuyến tàu sớm hơn, bây giờ cô ấy đã không bị kẹt ở sân bay.", "note": "Hỗn hợp: quá khứ → hiện tại." },
-      { "text": "Had we known about the delay, we would have booked another flight.", "translation": "Nếu biết về việc chậm chuyến, chúng tôi đã đặt chuyến bay khác." },
-      { "text": "I wish I had more time to spend with my family.", "translation": "Ước gì tôi có nhiều thời gian hơn dành cho gia đình." },
-      { "text": "It's high time the government took action against plastic waste.", "translation": "Đã đến lúc chính phủ phải hành động chống rác thải nhựa." },
-      { "text": "I'd rather you didn't use your phone during the meeting.", "translation": "Tôi muốn bạn không dùng điện thoại trong cuộc họp." }
+      {
+        "text": "If I were the mayor, I would ban cars from the old quarter.",
+        "translation": "Nếu tôi là thị trưởng, tôi sẽ cấm ô tô vào khu phố cổ."
+      },
+      {
+        "text": "If she had taken the earlier train, she wouldn't be stuck at the airport now.",
+        "translation": "Nếu cô ấy đi chuyến tàu sớm hơn, bây giờ cô ấy đã không bị kẹt ở sân bay.",
+        "note": "Hỗn hợp: quá khứ → hiện tại."
+      },
+      {
+        "text": "Had we known about the delay, we would have booked another flight.",
+        "translation": "Nếu biết về việc chậm chuyến, chúng tôi đã đặt chuyến bay khác."
+      },
+      {
+        "text": "I wish I had more time to spend with my family.",
+        "translation": "Ước gì tôi có nhiều thời gian hơn dành cho gia đình."
+      },
+      {
+        "text": "It's high time the government took action against plastic waste.",
+        "translation": "Đã đến lúc chính phủ phải hành động chống rác thải nhựa."
+      },
+      {
+        "text": "I'd rather you didn't use your phone during the meeting.",
+        "translation": "Tôi muốn bạn không dùng điện thoại trong cuộc họp."
+      }
     ],
     "contrasts": [
-      { "title": "unless vs if … not", "text": "_Unless we reduce emissions, temperatures will rise_ = _If we don't reduce emissions, temperatures will rise._ Không viết _Unless we don't…_." },
-      { "title": "I wish I were vs I wish I would", "text": "_I wish I were taller_ (điều không đúng ở hiện tại) vs _I wish he would listen_ (mong người khác thay đổi hành vi)." }
+      {
+        "title": "unless vs if … not",
+        "text": "_Unless we reduce emissions, temperatures will rise_ = _If we don't reduce emissions, temperatures will rise._ Không viết _Unless we don't…_."
+      },
+      {
+        "title": "I wish I were vs I wish I would",
+        "text": "_I wish I were taller_ (điều không đúng ở hiện tại) vs _I wish he would listen_ (mong người khác thay đổi hành vi)."
+      }
     ],
     "commonErrors": [
-      { "wrong": "If I would have time, I would travel more.", "right": "If I had time, I would travel more.", "explain": "Không dùng would trong mệnh đề if." },
-      { "wrong": "Unless you don't study, you will fail.", "right": "Unless you study, you will fail.", "explain": "unless đã mang nghĩa phủ định." },
-      { "wrong": "I wish I can speak French.", "right": "I wish I could speak French.", "explain": "wish + quá khứ (could) cho điều không có thật ở hiện tại." },
-      { "wrong": "I'd rather to stay at home.", "right": "I'd rather stay at home.", "explain": "would rather + V nguyên mẫu không to." }
+      {
+        "wrong": "If I would have time, I would travel more.",
+        "right": "If I had time, I would travel more.",
+        "explain": "Không dùng would trong mệnh đề if."
+      },
+      {
+        "wrong": "Unless you don't study, you will fail.",
+        "right": "Unless you study, you will fail.",
+        "explain": "unless đã mang nghĩa phủ định."
+      },
+      {
+        "wrong": "I wish I can speak French.",
+        "right": "I wish I could speak French.",
+        "explain": "wish + quá khứ (could) cho điều không có thật ở hiện tại."
+      },
+      {
+        "wrong": "I'd rather to stay at home.",
+        "right": "I'd rather stay at home.",
+        "explain": "would rather + V nguyên mẫu không to."
+      }
     ],
     "examTip": "Một–hai câu điều kiện loại 2 hoặc loại 3 trong **Task 2** (đề xuất giải pháp hoặc nêu hệ quả) và trong **Speaking Part 3** cho thấy bạn kiểm soát được cấu trúc phức. Kiểm tra kỹ: if → quá khứ / had V3, **không** would.",
     "scoringPhrases": [
@@ -255,15 +489,22 @@
         "skill": "grammar",
         "difficulty": 3,
         "prompt": "It's about time you ___ looking for a job.",
-        "options": ["start", "started", "will start", "are starting"],
-        "answer": 1,
+        "options": [
+          "start",
+          "are starting",
+          "will start",
+          "started"
+        ],
+        "answer": 3,
         "optionNotes": {
           "0": "Sau _It's time + S_ phải lùi thì: quá khứ đơn.",
-          "2": "will không dùng sau _It's time_.",
-          "3": "Hiện tại tiếp diễn không dùng cho cấu trúc giả định này."
+          "1": "Hiện tại tiếp diễn không dùng cho cấu trúc giả định này.",
+          "2": "will không dùng sau _It's time_."
         },
         "explanation": "**It's (about/high) time + S + V2** = đã đến lúc ai đó nên làm điều gì (hiện tại, hơi trách móc).",
-        "theoryTags": ["EN-GR-REVIEW-COND-WISH-U16"]
+        "theoryTags": [
+          "EN-GR-REVIEW-COND-WISH-U16"
+        ]
       },
       {
         "id": "u16-tq-03-2",
@@ -271,15 +512,23 @@
         "skill": "grammar",
         "difficulty": 3,
         "prompt": "If only I ___ the news earlier, I could have warned him.",
-        "options": ["hear", "heard", "had heard", "would hear"],
-        "answer": 2,
+        "options": [
+          "heard",
+          "had heard",
+          "would hear",
+          "hear"
+        ],
+        "answer": 1,
         "optionNotes": {
-          "0": "Hiện tại đơn không dùng với If only.",
-          "1": "Quá khứ đơn chỉ nói về điều không có thật ở hiện tại; đây là tiếc nuối ở quá khứ (_could have warned_).",
-          "3": "would không dùng sau If only trong ngữ cảnh này."
+          "0": "Quá khứ đơn chỉ nói về điều không có thật ở hiện tại; đây là tiếc nuối ở quá khứ (_could have warned_).",
+          "2": "would không dùng sau If only trong ngữ cảnh này.",
+          "3": "Hiện tại đơn không dùng với If only."
         },
         "explanation": "Tiếc nuối về quá khứ: **If only + had V3** (tương tự _wish + had V3_).",
-        "theoryTags": ["EN-GR-REVIEW-COND-WISH-U16", "EN-GR-COND-2-3"]
+        "theoryTags": [
+          "EN-GR-REVIEW-COND-WISH-U16",
+          "EN-GR-COND-2-3"
+        ]
       },
       {
         "id": "u16-tq-03-3",
@@ -287,15 +536,23 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "We'll go for a picnic ___ the weather is fine.",
-        "options": ["unless", "provided that", "in case", "otherwise"],
-        "answer": 1,
+        "options": [
+          "unless",
+          "in case",
+          "otherwise",
+          "provided that"
+        ],
+        "answer": 3,
         "optionNotes": {
           "0": "_unless_ = trừ khi: nghĩa ngược lại (sẽ đi trừ khi thời tiết đẹp).",
-          "2": "_in case_ = phòng khi, không phải điều kiện cần.",
-          "3": "_otherwise_ là trạng từ nối, không nối mệnh đề phụ."
+          "1": "_in case_ = phòng khi, không phải điều kiện cần.",
+          "2": "_otherwise_ là trạng từ nối, không nối mệnh đề phụ."
         },
         "explanation": "**provided that** = với điều kiện là (chỉ khi) → hợp nghĩa: chỉ đi picnic khi thời tiết đẹp.",
-        "theoryTags": ["EN-GR-REVIEW-COND-WISH-U16", "EN-GR-COND-UNLESS"]
+        "theoryTags": [
+          "EN-GR-REVIEW-COND-WISH-U16",
+          "EN-GR-COND-UNLESS"
+        ]
       }
     ]
   },
@@ -306,16 +563,37 @@
     "group": "Ôn tập",
     "title": "Tóm tắt: mệnh đề quan hệ, danh ngữ & câu nhấn mạnh",
     "anchor": "on-tap-quan-he-danh-ngu",
-    "summary": "**Mệnh đề quan hệ** (who/which/that/whose/where…, xác định – không xác định, rút gọn), **mệnh đề danh ngữ** (that/if/whether/wh-), **so sánh nâng cao**, **câu chẻ** và **đảo ngữ** với trạng từ phủ định — các cấu trúc “ghi điểm phức” cho Writing và Speaking.",
+    "summary": "Mệnh đề quan hệ (who/which/that/whose/where…, xác định – không xác định, rút gọn), mệnh đề danh ngữ (that/if/whether/wh-), so sánh nâng cao, câu chẻ và đảo ngữ với trạng từ phủ định — các cấu trúc “ghi điểm phức” cho Writing và Speaking.",
     "intro": "Điểm chung của nhóm này là **gộp nhiều ý vào một câu** mà vẫn rõ ràng. Giám khảo VSTEP đánh giá cao câu phức đúng ngữ pháp, nhưng một câu dài sai vẫn mất điểm — hãy chắc từng cấu trúc trước khi dùng.",
     "forms": [
-      { "label": "Quan hệ xác định", "pattern": "N + who/which/that + V | N + (who(m)/which/that) + S V (có thể bỏ đại từ khi nó là tân ngữ) | N + whose + N | N + where/when/why" },
-      { "label": "Quan hệ không xác định", "pattern": "N, who/which … , (có dấu phẩy; KHÔNG dùng that; không bỏ đại từ) | …, which + cả mệnh đề trước | some/both/all of whom/which" },
-      { "label": "Rút gọn", "pattern": "V-ing (chủ động) | V3 (bị động) | to V (the first/last/only/so sánh nhất) — The man standing there; the data used in …" },
-      { "label": "Mệnh đề danh ngữ", "pattern": "that + S V | if/whether + S V | wh-word + S V (không đảo): I don't know what she wants. / The fact that … / The reason why …" },
-      { "label": "So sánh", "pattern": "the + so sánh hơn, the + so sánh hơn | far/much/slightly + so sánh hơn | twice as + adj + as | not as/so + adj + as | the + so sánh nhất + (that) + S have ever V3" },
-      { "label": "Câu chẻ", "pattern": "It is/was + thành phần nhấn mạnh + that/who + … | What + S V + is/was + … (What I need is a break.)" },
-      { "label": "Đảo ngữ", "pattern": "Never/Rarely/Seldom/Hardly/Not only/Only after/Not until/No sooner + trợ động từ + S + V — Hardly had I … when …; No sooner had … than …" }
+      {
+        "label": "Quan hệ xác định",
+        "pattern": "N + who/which/that + V | N + (who(m)/which/that) + S V (có thể bỏ đại từ khi nó là tân ngữ) | N + whose + N | N + where/when/why"
+      },
+      {
+        "label": "Quan hệ không xác định",
+        "pattern": "N, who/which … , (có dấu phẩy; KHÔNG dùng that; không bỏ đại từ) | …, which + cả mệnh đề trước | some/both/all of whom/which"
+      },
+      {
+        "label": "Rút gọn",
+        "pattern": "V-ing (chủ động) | V3 (bị động) | to V (the first/last/only/so sánh nhất) — The man standing there; the data used in …"
+      },
+      {
+        "label": "Mệnh đề danh ngữ",
+        "pattern": "that + S V | if/whether + S V | wh-word + S V (không đảo): I don't know what she wants. / The fact that … / The reason why …"
+      },
+      {
+        "label": "So sánh",
+        "pattern": "the + so sánh hơn, the + so sánh hơn | far/much/slightly + so sánh hơn | twice as + adj + as | not as/so + adj + as | the + so sánh nhất + (that) + S have ever V3"
+      },
+      {
+        "label": "Câu chẻ",
+        "pattern": "It is/was + thành phần nhấn mạnh + that/who + … | What + S V + is/was + … (What I need is a break.)"
+      },
+      {
+        "label": "Đảo ngữ",
+        "pattern": "Never/Rarely/Seldom/Hardly/Not only/Only after/Not until/No sooner + trợ động từ + S + V — Hardly had I … when …; No sooner had … than …"
+      }
     ],
     "usage": [
       "**that** chỉ dùng trong mệnh đề **xác định**; sau dấu phẩy phải dùng **who / which**.",
@@ -325,22 +603,63 @@
       "Sau **Not only** ở đầu câu phải đảo: _Not only did prices rise, but wages also fell._"
     ],
     "examples": [
-      { "text": "The application, which was launched last year, has attracted over two million users.", "translation": "Ứng dụng này, được ra mắt năm ngoái, đã thu hút hơn hai triệu người dùng." },
-      { "text": "The students taking part in the survey were all under twenty.", "translation": "Các sinh viên tham gia khảo sát đều dưới hai mươi tuổi.", "note": "Rút gọn: who were taking part → taking part." },
-      { "text": "Whether technology improves our lives depends on how we use it.", "translation": "Công nghệ có cải thiện cuộc sống hay không phụ thuộc vào cách chúng ta dùng nó." },
-      { "text": "The more people exercise, the healthier they become.", "translation": "Càng tập thể dục nhiều, con người càng khỏe mạnh." },
-      { "text": "It is education, not money, that creates real opportunities.", "translation": "Chính giáo dục, chứ không phải tiền, mới tạo ra cơ hội thực sự." },
-      { "text": "Rarely do young people read printed newspapers these days.", "translation": "Hiếm khi giới trẻ đọc báo in ngày nay." }
+      {
+        "text": "The application, which was launched last year, has attracted over two million users.",
+        "translation": "Ứng dụng này, được ra mắt năm ngoái, đã thu hút hơn hai triệu người dùng."
+      },
+      {
+        "text": "The students taking part in the survey were all under twenty.",
+        "translation": "Các sinh viên tham gia khảo sát đều dưới hai mươi tuổi.",
+        "note": "Rút gọn: who were taking part → taking part."
+      },
+      {
+        "text": "Whether technology improves our lives depends on how we use it.",
+        "translation": "Công nghệ có cải thiện cuộc sống hay không phụ thuộc vào cách chúng ta dùng nó."
+      },
+      {
+        "text": "The more people exercise, the healthier they become.",
+        "translation": "Càng tập thể dục nhiều, con người càng khỏe mạnh."
+      },
+      {
+        "text": "It is education, not money, that creates real opportunities.",
+        "translation": "Chính giáo dục, chứ không phải tiền, mới tạo ra cơ hội thực sự."
+      },
+      {
+        "text": "Rarely do young people read printed newspapers these days.",
+        "translation": "Hiếm khi giới trẻ đọc báo in ngày nay."
+      }
     ],
     "contrasts": [
-      { "title": "Xác định vs không xác định", "text": "_Students who work part-time often manage time well_ (chỉ một nhóm sinh viên — không dấu phẩy) vs _Students, who often work part-time, …_ (tất cả sinh viên — có dấu phẩy)." },
-      { "title": "Câu hỏi trực tiếp vs mệnh đề danh ngữ", "text": "_Where is the museum?_ nhưng _Do you know where the museum is?_ — trật tự khẳng định, không đảo." }
+      {
+        "title": "Xác định vs không xác định",
+        "text": "_Students who work part-time often manage time well_ (chỉ một nhóm sinh viên — không dấu phẩy) vs _Students, who often work part-time, …_ (tất cả sinh viên — có dấu phẩy)."
+      },
+      {
+        "title": "Câu hỏi trực tiếp vs mệnh đề danh ngữ",
+        "text": "_Where is the museum?_ nhưng _Do you know where the museum is?_ — trật tự khẳng định, không đảo."
+      }
     ],
     "commonErrors": [
-      { "wrong": "The book, that I borrowed, was boring.", "right": "The book, which I borrowed, was boring. / The book that I borrowed was boring.", "explain": "Không dùng that sau dấu phẩy." },
-      { "wrong": "The man who his car was stolen called the police.", "right": "The man whose car was stolen called the police.", "explain": "Dùng whose, không dùng who + his." },
-      { "wrong": "Not only she passed the exam, but she also got a scholarship.", "right": "Not only did she pass the exam, but she also got a scholarship.", "explain": "Not only đầu câu cần đảo ngữ với trợ động từ." },
-      { "wrong": "Hardly I had left when it rained.", "right": "Hardly had I left when it rained.", "explain": "Hardly + had + S + V3 … when." }
+      {
+        "wrong": "The book, that I borrowed, was boring.",
+        "right": "The book, which I borrowed, was boring. / The book that I borrowed was boring.",
+        "explain": "Không dùng that sau dấu phẩy."
+      },
+      {
+        "wrong": "The man who his car was stolen called the police.",
+        "right": "The man whose car was stolen called the police.",
+        "explain": "Dùng whose, không dùng who + his."
+      },
+      {
+        "wrong": "Not only she passed the exam, but she also got a scholarship.",
+        "right": "Not only did she pass the exam, but she also got a scholarship.",
+        "explain": "Not only đầu câu cần đảo ngữ với trợ động từ."
+      },
+      {
+        "wrong": "Hardly I had left when it rained.",
+        "right": "Hardly had I left when it rained.",
+        "explain": "Hardly + had + S + V3 … when."
+      }
     ],
     "examTip": "Mỗi bài luận 250 từ nên có **2–3 mệnh đề quan hệ** (ít nhất một không xác định) và **1 câu nhấn mạnh/đảo ngữ** đặt đúng chỗ (câu chủ đề hoặc kết luận). Đừng dùng đảo ngữ quá 2 lần.",
     "scoringPhrases": [
@@ -355,15 +674,23 @@
         "skill": "grammar",
         "difficulty": 3,
         "prompt": "She has two sons, ___ are doctors.",
-        "options": ["who both", "both of whom", "both of who", "that both"],
-        "answer": 1,
+        "options": [
+          "both of whom",
+          "who both",
+          "that both",
+          "both of who"
+        ],
+        "answer": 0,
         "optionNotes": {
-          "0": "Sai trật tự: phải là both of whom.",
-          "2": "Sau giới từ _of_ phải dùng whom.",
-          "3": "That không dùng trong mệnh đề không xác định (có dấu phẩy)."
+          "1": "Sai trật tự: phải là both of whom.",
+          "2": "That không dùng trong mệnh đề không xác định (có dấu phẩy).",
+          "3": "Sau giới từ _of_ phải dùng whom."
         },
         "explanation": "Mệnh đề không xác định với lượng từ: **both of whom / some of which**.",
-        "theoryTags": ["EN-GR-REVIEW-REL-NOUN-U16", "EN-GR-REL-NONDEFINING"]
+        "theoryTags": [
+          "EN-GR-REVIEW-REL-NOUN-U16",
+          "EN-GR-REL-NONDEFINING"
+        ]
       },
       {
         "id": "u16-tq-04-2",
@@ -371,15 +698,22 @@
         "skill": "grammar",
         "difficulty": 3,
         "prompt": "It was in 2019 ___ the company moved to Hanoi.",
-        "options": ["that", "when", "which", "where"],
+        "options": [
+          "that",
+          "where",
+          "which",
+          "what"
+        ],
         "answer": 0,
         "optionNotes": {
-          "1": "Trong cấu trúc câu chẻ, dùng that; when thường dùng sau danh từ chỉ thời gian trong mệnh đề quan hệ.",
+          "1": "where chỉ nơi chốn.",
           "2": "which thay cho vật, không thay cho mốc thời gian nhấn mạnh.",
-          "3": "where chỉ nơi chốn."
+          "3": "what không dùng để nối phần còn lại của câu chẻ It was … that."
         },
         "explanation": "**It is/was + thành phần nhấn mạnh + that + …** — câu chẻ để nhấn mạnh mốc thời gian.",
-        "theoryTags": ["EN-GR-REVIEW-REL-NOUN-U16"]
+        "theoryTags": [
+          "EN-GR-REVIEW-REL-NOUN-U16"
+        ]
       },
       {
         "id": "u16-tq-04-3",
@@ -387,15 +721,22 @@
         "skill": "grammar",
         "difficulty": 4,
         "prompt": "No sooner had she sat down ___ the phone rang.",
-        "options": ["than", "when", "that", "then"],
+        "options": [
+          "than",
+          "that",
+          "when",
+          "then"
+        ],
         "answer": 0,
         "optionNotes": {
-          "1": "_when_ đi với **hardly** (Hardly had … when).",
-          "2": "that không dùng trong cấu trúc này.",
+          "1": "that không dùng trong cấu trúc này.",
+          "2": "_when_ đi với **hardly** (Hardly had … when).",
           "3": "then không phải liên từ."
         },
         "explanation": "**No sooner … than** và **Hardly … when** là hai cấu trúc khác nhau; cả hai đều đảo ngữ với had.",
-        "theoryTags": ["EN-GR-REVIEW-REL-NOUN-U16"]
+        "theoryTags": [
+          "EN-GR-REVIEW-REL-NOUN-U16"
+        ]
       }
     ]
   },
@@ -406,16 +747,37 @@
     "group": "Ôn tập",
     "title": "Tóm tắt: V-ing / to V, cụm động từ & collocation",
     "anchor": "on-tap-mau-dong-tu-collocation",
-    "summary": "Động từ nào đi với **V-ing**, động từ nào đi với **to V**, nhóm đổi nghĩa (stop, remember, try…), các **cụm động từ** thường gặp B2 và **collocation** với make/do/take/have, tính từ + giới từ.",
+    "summary": "Động từ nào đi với V-ing, động từ nào đi với to V, nhóm đổi nghĩa (stop, remember, try…), các cụm động từ thường gặp B2 và collocation với make/do/take/have, tính từ + giới từ.",
     "intro": "Đây là phần “thuộc lòng có hệ thống”: không có quy tắc chung, nhưng gom theo nhóm nghĩa sẽ nhớ nhanh hơn. Hãy học cả cụm, không học từ rời.",
     "forms": [
-      { "label": "Verb + V-ing", "pattern": "enjoy, avoid, suggest, consider, admit, deny, keep, mind, risk, finish, postpone, practise, imagine, can't help, look forward to, be used to, object to" },
-      { "label": "Verb + to V", "pattern": "decide, plan, hope, manage, afford, refuse, agree, promise, offer, fail, tend, seem, appear, learn, want, would like" },
-      { "label": "Verb + O + to V", "pattern": "allow, enable, encourage, persuade, advise, warn, expect, require, force, remind + O + to V | let/make + O + V (không to)" },
-      { "label": "Đổi nghĩa", "pattern": "stop doing (ngừng) vs stop to do (dừng lại để làm) | remember/forget doing (đã làm) vs to do (cần làm) | try doing (thử) vs try to do (cố gắng) | regret doing vs regret to say" },
-      { "label": "Cụm động từ B2", "pattern": "set up, carry out, look into, come up with, deal with, rely on, cut down on, put off, take up, turn down, get over, run out of, put up with, bring about" },
-      { "label": "Collocation động từ", "pattern": "make a decision/progress/an effort/a mistake | do research/homework/damage/harm | take measures/part in/advantage of/responsibility | have an impact on/a chance/access to" },
-      { "label": "Tính từ + giới từ", "pattern": "interested in, responsible for, capable of, aware of, famous for, keen on, dependent on, similar to, different from" }
+      {
+        "label": "Verb + V-ing",
+        "pattern": "enjoy, avoid, suggest, consider, admit, deny, keep, mind, risk, finish, postpone, practise, imagine, can't help, look forward to, be used to, object to"
+      },
+      {
+        "label": "Verb + to V",
+        "pattern": "decide, plan, hope, manage, afford, refuse, agree, promise, offer, fail, tend, seem, appear, learn, want, would like"
+      },
+      {
+        "label": "Verb + O + to V",
+        "pattern": "allow, enable, encourage, persuade, advise, warn, expect, require, force, remind + O + to V | let/make + O + V (không to)"
+      },
+      {
+        "label": "Đổi nghĩa",
+        "pattern": "stop doing (ngừng) vs stop to do (dừng lại để làm) | remember/forget doing (đã làm) vs to do (cần làm) | try doing (thử) vs try to do (cố gắng) | regret doing vs regret to say"
+      },
+      {
+        "label": "Cụm động từ B2",
+        "pattern": "set up, carry out, look into, come up with, deal with, rely on, cut down on, put off, take up, turn down, get over, run out of, put up with, bring about"
+      },
+      {
+        "label": "Collocation động từ",
+        "pattern": "make a decision/progress/an effort/a mistake | do research/homework/damage/harm | take measures/part in/advantage of/responsibility | have an impact on/a chance/access to"
+      },
+      {
+        "label": "Tính từ + giới từ",
+        "pattern": "interested in, responsible for, capable of, aware of, famous for, keen on, dependent on, similar to, different from"
+      }
     ],
     "usage": [
       "**Sau giới từ** luôn dùng V-ing (kể cả _to_ là giới từ): _look forward to meeting_, _in addition to working_.",
@@ -424,21 +786,58 @@
       "**make** thiên về tạo ra/kết quả (make a decision), **do** thiên về hoạt động/nghĩa chung (do research, do damage)."
     ],
     "examples": [
-      { "text": "She avoided answering the question and suggested postponing the meeting.", "translation": "Cô ấy tránh trả lời câu hỏi và đề nghị hoãn cuộc họp." },
-      { "text": "The new law is expected to encourage people to use public transport.", "translation": "Luật mới được kỳ vọng sẽ khuyến khích mọi người đi phương tiện công cộng." },
-      { "text": "I remember locking the door, so I don't need to go back.", "translation": "Tôi nhớ là đã khóa cửa rồi nên không cần quay lại." },
-      { "text": "The team came up with a creative solution after looking into the complaints.", "translation": "Nhóm đã nghĩ ra một giải pháp sáng tạo sau khi xem xét các khiếu nại." },
-      { "text": "Governments must take urgent measures to tackle climate change.", "translation": "Chính phủ phải thi hành các biện pháp khẩn cấp để giải quyết biến đổi khí hậu." }
+      {
+        "text": "She avoided answering the question and suggested postponing the meeting.",
+        "translation": "Cô ấy tránh trả lời câu hỏi và đề nghị hoãn cuộc họp."
+      },
+      {
+        "text": "The new law is expected to encourage people to use public transport.",
+        "translation": "Luật mới được kỳ vọng sẽ khuyến khích mọi người đi phương tiện công cộng."
+      },
+      {
+        "text": "I remember locking the door, so I don't need to go back.",
+        "translation": "Tôi nhớ là đã khóa cửa rồi nên không cần quay lại."
+      },
+      {
+        "text": "The team came up with a creative solution after looking into the complaints.",
+        "translation": "Nhóm đã nghĩ ra một giải pháp sáng tạo sau khi xem xét các khiếu nại."
+      },
+      {
+        "text": "Governments must take urgent measures to tackle climate change.",
+        "translation": "Chính phủ phải thi hành các biện pháp khẩn cấp để giải quyết biến đổi khí hậu."
+      }
     ],
     "contrasts": [
-      { "title": "stop doing vs stop to do", "text": "_He stopped smoking_ (bỏ thuốc) vs _He stopped to smoke_ (dừng lại để hút một điếu)." },
-      { "title": "make vs do", "text": "_make progress / a mistake / a plan_ vs _do homework / research / the shopping_. Không nói _do a mistake_ hay _make research_." }
+      {
+        "title": "stop doing vs stop to do",
+        "text": "_He stopped smoking_ (bỏ thuốc) vs _He stopped to smoke_ (dừng lại để hút một điếu)."
+      },
+      {
+        "title": "make vs do",
+        "text": "_make progress / a mistake / a plan_ vs _do homework / research / the shopping_. Không nói _do a mistake_ hay _make research_."
+      }
     ],
     "commonErrors": [
-      { "wrong": "I'm looking forward to meet you.", "right": "I'm looking forward to meeting you.", "explain": "to ở đây là giới từ nên theo sau là V-ing." },
-      { "wrong": "She suggested to go by train.", "right": "She suggested going by train.", "explain": "suggest + V-ing." },
-      { "wrong": "My parents don't allow me going out late.", "right": "My parents don't allow me to go out late.", "explain": "allow + O + to V." },
-      { "wrong": "They made a research about pollution.", "right": "They did research on pollution.", "explain": "do research, không dùng make." }
+      {
+        "wrong": "I'm looking forward to meet you.",
+        "right": "I'm looking forward to meeting you.",
+        "explain": "to ở đây là giới từ nên theo sau là V-ing."
+      },
+      {
+        "wrong": "She suggested to go by train.",
+        "right": "She suggested going by train.",
+        "explain": "suggest + V-ing."
+      },
+      {
+        "wrong": "My parents don't allow me going out late.",
+        "right": "My parents don't allow me to go out late.",
+        "explain": "allow + O + to V."
+      },
+      {
+        "wrong": "They made a research about pollution.",
+        "right": "They did research on pollution.",
+        "explain": "do research, không dùng make."
+      }
     ],
     "examTip": "Trong bài **Viết** và **Nói**, thay động từ chung chung (get, do, make, have) bằng collocation cụ thể (_make a contribution, take advantage of, have a significant impact on_) — đây là cách nhanh nhất để nâng điểm **từ vựng**.",
     "scoringPhrases": [
@@ -453,15 +852,22 @@
         "skill": "grammar",
         "difficulty": 3,
         "prompt": "I'll never forget ___ the Great Wall for the first time.",
-        "options": ["to see", "seeing", "see", "saw"],
-        "answer": 1,
+        "options": [
+          "to see",
+          "see",
+          "seeing",
+          "saw"
+        ],
+        "answer": 2,
         "optionNotes": {
           "0": "forget to do = quên không làm (việc chưa làm).",
-          "2": "Sau forget cần V-ing hoặc to V.",
+          "1": "Sau forget cần V-ing hoặc to V.",
           "3": "Quá khứ đơn không đi trực tiếp sau forget."
         },
         "explanation": "**forget doing** = không quên một việc đã xảy ra (trải nghiệm trong quá khứ).",
-        "theoryTags": ["EN-GR-REVIEW-PATTERNS-U16"]
+        "theoryTags": [
+          "EN-GR-REVIEW-PATTERNS-U16"
+        ]
       },
       {
         "id": "u16-tq-05-2",
@@ -469,15 +875,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "The school doesn't allow students ___ phones in class.",
-        "options": ["use", "to use", "using", "for using"],
-        "answer": 1,
+        "options": [
+          "to use",
+          "using",
+          "use",
+          "for using"
+        ],
+        "answer": 0,
         "optionNotes": {
-          "0": "allow + O + to V, không dùng V nguyên mẫu.",
-          "2": "allow sb doing sai; allow doing chỉ dùng khi không có tân ngữ chỉ người.",
+          "1": "allow sb doing sai; allow doing chỉ dùng khi không có tân ngữ chỉ người.",
+          "2": "allow + O + to V, không dùng V nguyên mẫu.",
           "3": "for using sai cấu trúc."
         },
         "explanation": "**allow + O + to V**: _allow students to use_.",
-        "theoryTags": ["EN-GR-REVIEW-PATTERNS-U16"]
+        "theoryTags": [
+          "EN-GR-REVIEW-PATTERNS-U16"
+        ]
       },
       {
         "id": "u16-tq-05-3",
@@ -485,15 +898,22 @@
         "skill": "vocabulary",
         "difficulty": 2,
         "prompt": "We need to ___ a decision before Friday.",
-        "options": ["do", "make", "give", "hold"],
-        "answer": 1,
+        "options": [
+          "make",
+          "hold",
+          "give",
+          "do"
+        ],
+        "answer": 0,
         "optionNotes": {
-          "0": "Không nói _do a decision_.",
+          "1": "hold dùng với a meeting, a party… không dùng với decision.",
           "2": "give a decision hiếm, không phải collocation chuẩn.",
-          "3": "hold dùng với a meeting, a party… không dùng với decision."
+          "3": "Không nói _do a decision_."
         },
         "explanation": "Collocation chuẩn: **make a decision**.",
-        "theoryTags": ["EN-GR-REVIEW-PATTERNS-U16"]
+        "theoryTags": [
+          "EN-GR-REVIEW-PATTERNS-U16"
+        ]
       }
     ]
   },
@@ -504,16 +924,37 @@
     "group": "Ôn tập",
     "title": "Tóm tắt: từ nối & liên kết, mạo từ & lượng từ",
     "anchor": "on-tap-tu-noi-mao-tu",
-    "summary": "Bảng từ nối theo chức năng (đối lập, nguyên nhân – kết quả, bổ sung, mục đích, ví dụ) kèm **loại từ đứng sau** (mệnh đề hay danh từ), và quy tắc **a/an/the/không mạo từ** cùng lượng từ (few/a few, little/a little, fewer/less…).",
+    "summary": "Bảng từ nối theo chức năng (đối lập, nguyên nhân – kết quả, bổ sung, mục đích, ví dụ) kèm loại từ đứng sau (mệnh đề hay danh từ), và quy tắc a/an/the/không mạo từ cùng lượng từ (few/a few, little/a little, fewer/less…).",
     "intro": "Hai lỗi phổ biến nhất của người Việt là **dùng từ nối đúng nghĩa nhưng sai loại từ theo sau** (Despite + clause) và **bỏ hoặc thêm mạo từ**. Hãy học từ nối cùng cấu trúc đi kèm.",
     "forms": [
-      { "label": "Đối lập", "pattern": "although / even though / while / whereas + S V | despite / in spite of + N / V-ing | However, / Nevertheless, / On the other hand, + câu mới" },
-      { "label": "Nguyên nhân", "pattern": "because / since / as + S V | because of / due to / owing to + N / V-ing" },
-      { "label": "Kết quả", "pattern": "As a result, / Therefore, / Consequently, / Thus, + S V | so + adj + that … | such + (a/an) adj N + that …" },
-      { "label": "Bổ sung / ví dụ / mục đích", "pattern": "Moreover, / Furthermore, / In addition, … | For instance, / For example, … | in order to / so as to + V | so that + S V" },
-      { "label": "Sắp xếp ý", "pattern": "Firstly / To begin with / Finally / In conclusion / To sum up" },
-      { "label": "Mạo từ", "pattern": "a/an: nhắc lần đầu, nghề nghiệp, danh từ đếm được số ít | the: đã xác định, duy nhất, so sánh nhất, the + adj (the poor) | không mạo từ: danh từ số nhiều/không đếm được nói chung (Education is important.)" },
-      { "label": "Lượng từ", "pattern": "many/few/fewer + N đếm được | much/little/less + N không đếm được | a few/a little (đủ dùng) vs few/little (gần như không có) | each/every + N số ít | most/all/some of the + N" }
+      {
+        "label": "Đối lập",
+        "pattern": "although / even though / while / whereas + S V | despite / in spite of + N / V-ing | However, / Nevertheless, / On the other hand, + câu mới"
+      },
+      {
+        "label": "Nguyên nhân",
+        "pattern": "because / since / as + S V | because of / due to / owing to + N / V-ing"
+      },
+      {
+        "label": "Kết quả",
+        "pattern": "As a result, / Therefore, / Consequently, / Thus, + S V | so + adj + that … | such + (a/an) adj N + that …"
+      },
+      {
+        "label": "Bổ sung / ví dụ / mục đích",
+        "pattern": "Moreover, / Furthermore, / In addition, … | For instance, / For example, … | in order to / so as to + V | so that + S V"
+      },
+      {
+        "label": "Sắp xếp ý",
+        "pattern": "Firstly / To begin with / Finally / In conclusion / To sum up"
+      },
+      {
+        "label": "Mạo từ",
+        "pattern": "a/an: nhắc lần đầu, nghề nghiệp, danh từ đếm được số ít | the: đã xác định, duy nhất, so sánh nhất, the + adj (the poor) | không mạo từ: danh từ số nhiều/không đếm được nói chung (Education is important.)"
+      },
+      {
+        "label": "Lượng từ",
+        "pattern": "many/few/fewer + N đếm được | much/little/less + N không đếm được | a few/a little (đủ dùng) vs few/little (gần như không có) | each/every + N số ít | most/all/some of the + N"
+      }
     ],
     "usage": [
       "**Although … , but …** sai: chỉ dùng một trong hai (Although it was cheap, I didn't buy it.).",
@@ -523,21 +964,58 @@
       "**the + so sánh nhất**: _the most important factor_; **the + tên nước số nhiều/đại dương/sông**: _the United States, the Pacific_."
     ],
     "examples": [
-      { "text": "Although the course was expensive, it was worth every penny.", "translation": "Mặc dù khóa học đắt, nó hoàn toàn xứng đáng." },
-      { "text": "Despite the heavy traffic, we arrived on time.", "translation": "Mặc dù giao thông đông đúc, chúng tôi vẫn đến đúng giờ." },
-      { "text": "Due to the lack of funding, the project was cancelled.", "translation": "Do thiếu kinh phí, dự án bị hủy." },
-      { "text": "Many students have few opportunities to practise speaking, so they should join English clubs.", "translation": "Nhiều sinh viên có rất ít cơ hội luyện nói nên họ nên tham gia câu lạc bộ tiếng Anh." },
-      { "text": "There are fewer cars in the city centre than there used to be, and less pollution as a result.", "translation": "Trong trung tâm thành phố có ít xe hơn trước kia và vì vậy ít ô nhiễm hơn." }
+      {
+        "text": "Although the course was expensive, it was worth every penny.",
+        "translation": "Mặc dù khóa học đắt, nó hoàn toàn xứng đáng."
+      },
+      {
+        "text": "Despite the heavy traffic, we arrived on time.",
+        "translation": "Mặc dù giao thông đông đúc, chúng tôi vẫn đến đúng giờ."
+      },
+      {
+        "text": "Due to the lack of funding, the project was cancelled.",
+        "translation": "Do thiếu kinh phí, dự án bị hủy."
+      },
+      {
+        "text": "Many students have few opportunities to practise speaking, so they should join English clubs.",
+        "translation": "Nhiều sinh viên có rất ít cơ hội luyện nói nên họ nên tham gia câu lạc bộ tiếng Anh."
+      },
+      {
+        "text": "There are fewer cars in the city centre than there used to be, and less pollution as a result.",
+        "translation": "Trong trung tâm thành phố có ít xe hơn trước kia và vì vậy ít ô nhiễm hơn."
+      }
     ],
     "contrasts": [
-      { "title": "few/little vs a few/a little", "text": "_I have a few friends_ (có vài người bạn — tích cực) vs _I have few friends_ (hầu như không có bạn)." },
-      { "title": "Despite vs Although", "text": "_Despite the rain_ / _Despite being tired_ / _Although it rained_. Muốn dùng despite + mệnh đề phải thêm **the fact that**: _Despite the fact that it rained_." }
+      {
+        "title": "few/little vs a few/a little",
+        "text": "_I have a few friends_ (có vài người bạn — tích cực) vs _I have few friends_ (hầu như không có bạn)."
+      },
+      {
+        "title": "Despite vs Although",
+        "text": "_Despite the rain_ / _Despite being tired_ / _Although it rained_. Muốn dùng despite + mệnh đề phải thêm **the fact that**: _Despite the fact that it rained_."
+      }
     ],
     "commonErrors": [
-      { "wrong": "Despite it was raining, we went out.", "right": "Although it was raining, we went out. / Despite the rain, we went out.", "explain": "Despite + danh từ/V-ing, không + mệnh đề." },
-      { "wrong": "Because the weather was bad, so we stayed home.", "right": "Because the weather was bad, we stayed home.", "explain": "Chỉ dùng một liên từ chỉ nguyên nhân – kết quả." },
-      { "wrong": "The education is very important.", "right": "Education is very important.", "explain": "Danh từ nói chung dùng không mạo từ." },
-      { "wrong": "There are less people in the room.", "right": "There are fewer people in the room.", "explain": "people đếm được nên dùng fewer." }
+      {
+        "wrong": "Despite it was raining, we went out.",
+        "right": "Although it was raining, we went out. / Despite the rain, we went out.",
+        "explain": "Despite + danh từ/V-ing, không + mệnh đề."
+      },
+      {
+        "wrong": "Because the weather was bad, so we stayed home.",
+        "right": "Because the weather was bad, we stayed home.",
+        "explain": "Chỉ dùng một liên từ chỉ nguyên nhân – kết quả."
+      },
+      {
+        "wrong": "The education is very important.",
+        "right": "Education is very important.",
+        "explain": "Danh từ nói chung dùng không mạo từ."
+      },
+      {
+        "wrong": "There are less people in the room.",
+        "right": "There are fewer people in the room.",
+        "explain": "people đếm được nên dùng fewer."
+      }
     ],
     "examTip": "Chỉ dùng từ nối khi **cần thiết**. Mỗi đoạn thân bài nên có 2–3 từ nối đa dạng, không lặp lại _Firstly… Secondly… Thirdly…_ ở mọi đoạn. Rà soát mạo từ ở lần đọc lại cuối cùng.",
     "scoringPhrases": [
@@ -552,15 +1030,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "___ it was raining, we continued playing football.",
-        "options": ["Despite", "In spite", "Although", "However"],
-        "answer": 2,
+        "options": [
+          "In spite",
+          "However",
+          "Despite",
+          "Although"
+        ],
+        "answer": 3,
         "optionNotes": {
-          "0": "Despite + danh từ/V-ing, không đi trực tiếp với mệnh đề.",
-          "1": "In spite phải đi với _of_.",
-          "3": "However là trạng từ nối, đứng đầu câu mới."
+          "0": "In spite phải đi với _of_.",
+          "1": "However là trạng từ nối, đứng đầu câu mới.",
+          "2": "Despite + danh từ/V-ing, không đi trực tiếp với mệnh đề."
         },
         "explanation": "**Although + mệnh đề** (it was raining) diễn tả sự đối lập.",
-        "theoryTags": ["EN-GR-REVIEW-LINKERS-ARTICLES-U16"]
+        "theoryTags": [
+          "EN-GR-REVIEW-LINKERS-ARTICLES-U16"
+        ]
       },
       {
         "id": "u16-tq-06-2",
@@ -568,15 +1053,22 @@
         "skill": "grammar",
         "difficulty": 3,
         "prompt": "We have very ___ time left, so we must hurry.",
-        "options": ["few", "a few", "little", "a little"],
-        "answer": 2,
+        "options": [
+          "little",
+          "few",
+          "a few",
+          "a little"
+        ],
+        "answer": 0,
         "optionNotes": {
-          "0": "few dùng với danh từ đếm được số nhiều; time không đếm được.",
-          "1": "a few cũng chỉ dùng với danh từ đếm được.",
+          "1": "few dùng với danh từ đếm được số nhiều; time không đếm được.",
+          "2": "a few cũng chỉ dùng với danh từ đếm được.",
           "3": "a little mang nghĩa “đủ dùng” nên không hợp với _very_ và ý phải vội."
         },
         "explanation": "time không đếm được và nghĩa tiêu cực (gần như hết) → **little** (_very little time_).",
-        "theoryTags": ["EN-GR-REVIEW-LINKERS-ARTICLES-U16"]
+        "theoryTags": [
+          "EN-GR-REVIEW-LINKERS-ARTICLES-U16"
+        ]
       },
       {
         "id": "u16-tq-06-3",
@@ -584,15 +1076,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "She is ___ most talented singer in our class.",
-        "options": ["a", "an", "the", "(no article)"],
-        "answer": 2,
+        "options": [
+          "a",
+          "an",
+          "(no article)",
+          "the"
+        ],
+        "answer": 3,
         "optionNotes": {
           "0": "a dùng với danh từ đếm được chưa xác định, không đi với so sánh nhất.",
           "1": "an cũng không dùng trước so sánh nhất.",
-          "3": "Không thể bỏ mạo từ trước so sánh nhất."
+          "2": "Không thể bỏ mạo từ trước so sánh nhất."
         },
         "explanation": "So sánh nhất luôn đi với **the**: _the most talented_.",
-        "theoryTags": ["EN-GR-REVIEW-LINKERS-ARTICLES-U16"]
+        "theoryTags": [
+          "EN-GR-REVIEW-LINKERS-ARTICLES-U16"
+        ]
       }
     ]
   },
@@ -603,15 +1102,33 @@
     "group": "Ôn tập",
     "title": "Lỗi hay gặp của người Việt & mẫu câu ghi điểm Viết/Nói",
     "anchor": "on-tap-loi-nguoi-viet",
-    "summary": "Danh sách rà soát nhanh **12 lỗi người Việt hay mắc** (số ít/số nhiều, thì, giới từ đi sau động từ, tính từ -ed/-ing, trật tự câu hỏi, dịch từng chữ) và bộ **mẫu câu ghi điểm** dùng được cho cả Writing và Speaking.",
+    "summary": "Danh sách rà soát nhanh các lỗi người Việt hay mắc (số ít/số nhiều, thì, giới từ đi sau động từ, tính từ -ed/-ing, trật tự câu hỏi, dịch từng chữ) và bộ mẫu câu ghi điểm dùng được cho cả Writing và Speaking.",
     "intro": "Trước khi nộp bài Viết hoặc kết thúc câu trả lời Nói, hãy tự rà theo danh sách này. Phần lớn lỗi mất điểm “accuracy” đều nằm trong nhóm lỗi quen thuộc: chia động từ, mạo từ, số nhiều, giới từ và cấu trúc dịch từ tiếng Việt.",
     "forms": [
-      { "label": "Danh từ không đếm được", "pattern": "information, advice, knowledge, progress, equipment, furniture, traffic, evidence, research — không thêm -s, không dùng a/an" },
-      { "label": "Chia động từ", "pattern": "Chủ ngữ số ít + V-s (The number of … has; Everyone is); people/police luôn đi với động từ số nhiều" },
-      { "label": "Động từ + giới từ", "pattern": "discuss sth (không about), marry sb (không with), enter a room, affect sth, depend on, suffer from, agree with sb, be interested in, be good at" },
-      { "label": "Tính từ -ed / -ing", "pattern": "-ed: cảm xúc của người (I am bored) | -ing: tính chất của vật/việc (The film is boring)" },
-      { "label": "Trật tự câu hỏi", "pattern": "Wh- + trợ động từ + S + V (Where do you live?); trong câu gián tiếp: S V (I wonder where he lives.)" },
-      { "label": "Từ nối", "pattern": "Although … (không but) | Because … (không so) | In my opinion, … (không I think ngay sau)" }
+      {
+        "label": "Danh từ không đếm được",
+        "pattern": "information, advice, knowledge, progress, equipment, furniture, traffic, evidence, research — không thêm -s, không dùng a/an"
+      },
+      {
+        "label": "Chia động từ",
+        "pattern": "Chủ ngữ số ít + V-s (The number of … has; Everyone is); people/police luôn đi với động từ số nhiều"
+      },
+      {
+        "label": "Động từ + giới từ",
+        "pattern": "discuss sth (không about), marry sb (không with), enter a room, affect sth, depend on, suffer from, agree with sb, be interested in, be good at"
+      },
+      {
+        "label": "Tính từ -ed / -ing",
+        "pattern": "-ed: cảm xúc của người (I am bored) | -ing: tính chất của vật/việc (The film is boring)"
+      },
+      {
+        "label": "Trật tự câu hỏi",
+        "pattern": "Wh- + trợ động từ + S + V (Where do you live?); trong câu gián tiếp: S V (I wonder where he lives.)"
+      },
+      {
+        "label": "Từ nối",
+        "pattern": "Although … (không but) | Because … (không so) | In my opinion, … (không I think ngay sau)"
+      }
     ],
     "usage": [
       "Đọc lại bài viết ba lượt: (1) ý & bố cục, (2) ngữ pháp (chủ vị, thì, mạo từ), (3) chính tả & dấu câu.",
@@ -620,25 +1137,78 @@
       "Mẫu câu ghi điểm **Nói**: kéo dài thời gian suy nghĩ (_That's an interesting question…_), nêu lý do (_The main reason is that…_), ví dụ cá nhân (_For instance, last year I…_), nêu giả định (_If I were in that situation, I would…_)."
     ],
     "examples": [
-      { "text": "The government should discuss this problem with local people.", "translation": "Chính phủ nên thảo luận vấn đề này với người dân địa phương." },
-      { "text": "Many people are worried about air pollution.", "translation": "Nhiều người lo lắng về ô nhiễm không khí." },
-      { "text": "I was really bored because the film was so boring.", "translation": "Tôi rất chán vì bộ phim quá nhàm." },
-      { "text": "Admittedly, online learning is convenient; however, it cannot replace face-to-face teaching.", "translation": "Phải thừa nhận học trực tuyến tiện lợi; tuy nhiên nó không thể thay thế việc dạy trực tiếp." },
-      { "text": "That's an interesting question. I would say that the main reason is cost.", "translation": "Đó là câu hỏi thú vị. Tôi cho rằng lý do chính là chi phí." }
+      {
+        "text": "The government should discuss this problem with local people.",
+        "translation": "Chính phủ nên thảo luận vấn đề này với người dân địa phương."
+      },
+      {
+        "text": "Many people are worried about air pollution.",
+        "translation": "Nhiều người lo lắng về ô nhiễm không khí."
+      },
+      {
+        "text": "I was really bored because the film was so boring.",
+        "translation": "Tôi rất chán vì bộ phim quá nhàm."
+      },
+      {
+        "text": "Admittedly, online learning is convenient; however, it cannot replace face-to-face teaching.",
+        "translation": "Phải thừa nhận học trực tuyến tiện lợi; tuy nhiên nó không thể thay thế việc dạy trực tiếp."
+      },
+      {
+        "text": "That's an interesting question. I would say that the main reason is cost.",
+        "translation": "Đó là câu hỏi thú vị. Tôi cho rằng lý do chính là chi phí."
+      }
     ],
     "contrasts": [
-      { "title": "people vs peoples", "text": "_people_ = người (đã là số nhiều, không thêm s); _peoples_ = các dân tộc (hiếm gặp, văn phong học thuật)." },
-      { "title": "In my opinion vs I think", "text": "Chọn **một** trong hai ở mỗi câu — không viết _In my opinion, I think…_." }
+      {
+        "title": "people vs peoples",
+        "text": "_people_ = người (đã là số nhiều, không thêm s); _peoples_ = các dân tộc (hiếm gặp, văn phong học thuật)."
+      },
+      {
+        "title": "In my opinion vs I think",
+        "text": "Chọn **một** trong hai ở mỗi câu — không viết _In my opinion, I think…_."
+      }
     ],
     "commonErrors": [
-      { "wrong": "The informations on this website are useful.", "right": "The information on this website is useful.", "explain": "information không đếm được, đi với động từ số ít." },
-      { "wrong": "I am agree with this opinion.", "right": "I agree with this opinion.", "explain": "agree là động từ, không dùng be." },
-      { "wrong": "Although it was expensive, but I bought it.", "right": "Although it was expensive, I bought it.", "explain": "Không dùng although và but cùng lúc." },
-      { "wrong": "Many peoples are worried about pollution.", "right": "Many people are worried about pollution.", "explain": "people đã là số nhiều." },
-      { "wrong": "She is interested in learn English.", "right": "She is interested in learning English.", "explain": "Sau giới từ dùng V-ing." },
-      { "wrong": "The number of tourists have increased.", "right": "The number of tourists has increased.", "explain": "The number of + N số nhiều vẫn đi với động từ số ít." },
-      { "wrong": "I am boring because there is nothing to do.", "right": "I am bored because there is nothing to do.", "explain": "-ed miêu tả cảm xúc của người." },
-      { "wrong": "Can you tell me where is the station?", "right": "Can you tell me where the station is?", "explain": "Câu hỏi gián tiếp không đảo ngữ." }
+      {
+        "wrong": "The informations on this website are useful.",
+        "right": "The information on this website is useful.",
+        "explain": "information không đếm được, đi với động từ số ít."
+      },
+      {
+        "wrong": "I am agree with this opinion.",
+        "right": "I agree with this opinion.",
+        "explain": "agree là động từ, không dùng be."
+      },
+      {
+        "wrong": "Although it was expensive, but I bought it.",
+        "right": "Although it was expensive, I bought it.",
+        "explain": "Không dùng although và but cùng lúc."
+      },
+      {
+        "wrong": "Many peoples are worried about pollution.",
+        "right": "Many people are worried about pollution.",
+        "explain": "people đã là số nhiều."
+      },
+      {
+        "wrong": "She is interested in learn English.",
+        "right": "She is interested in learning English.",
+        "explain": "Sau giới từ dùng V-ing."
+      },
+      {
+        "wrong": "The number of tourists have increased.",
+        "right": "The number of tourists has increased.",
+        "explain": "The number of + N số nhiều vẫn đi với động từ số ít."
+      },
+      {
+        "wrong": "I am boring because there is nothing to do.",
+        "right": "I am bored because there is nothing to do.",
+        "explain": "-ed miêu tả cảm xúc của người."
+      },
+      {
+        "wrong": "Can you tell me where is the station?",
+        "right": "Can you tell me where the station is?",
+        "explain": "Câu hỏi gián tiếp không đảo ngữ."
+      }
     ],
     "examTip": "Dành **3–5 phút cuối** bài Viết để rà các lỗi trên: tìm từ có -s thừa (informations, peoples), động từ thiếu -s sau chủ ngữ số ít, và kiểm tra từng chỗ dùng **although/despite/because**.",
     "scoringPhrases": [
@@ -656,19 +1226,21 @@
         "difficulty": 3,
         "prompt": "Choose the correct sentence.",
         "options": [
-          "I am agree with this opinion.",
-          "Although it was expensive, but I bought it.",
           "The government should discuss the problem with local people.",
-          "Many peoples are worried about pollution."
+          "Although it was expensive, but I bought it.",
+          "Many peoples are worried about pollution.",
+          "I am agree with this opinion."
         ],
-        "answer": 2,
+        "answer": 0,
         "optionNotes": {
-          "0": "agree là động từ thường, không dùng với be.",
           "1": "Although và but không đi cùng nhau.",
-          "3": "people đã là số nhiều, không thêm s."
+          "2": "people đã là số nhiều, không thêm s.",
+          "3": "agree là động từ thường, không dùng với be."
         },
-        "explanation": "_discuss_ đi thẳng với tân ngữ (không **about**), nên câu 3 đúng.",
-        "theoryTags": ["EN-GR-REVIEW-ERRORS-U16"]
+        "explanation": "_discuss_ đi thẳng với tân ngữ (không **about**), nên câu A đúng.",
+        "theoryTags": [
+          "EN-GR-REVIEW-ERRORS-U16"
+        ]
       },
       {
         "id": "u16-tq-07-2",
@@ -676,15 +1248,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "The film was so ___ that I almost fell asleep.",
-        "options": ["boring", "bored", "bore", "boredom"],
-        "answer": 0,
+        "options": [
+          "bore",
+          "boring",
+          "bored",
+          "boredom"
+        ],
+        "answer": 1,
         "optionNotes": {
-          "1": "bored miêu tả cảm xúc của người, còn chủ ngữ ở đây là the film.",
-          "2": "bore là động từ.",
+          "0": "bore là động từ.",
+          "2": "bored miêu tả cảm xúc của người, còn chủ ngữ ở đây là the film.",
           "3": "boredom là danh từ."
         },
         "explanation": "Tính từ **-ing** miêu tả tính chất của vật/việc: _the film was boring_.",
-        "theoryTags": ["EN-GR-REVIEW-ERRORS-U16"]
+        "theoryTags": [
+          "EN-GR-REVIEW-ERRORS-U16"
+        ]
       },
       {
         "id": "u16-tq-07-3",
@@ -692,7 +1271,12 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "She gave me some useful ___ about my CV.",
-        "options": ["advices", "advice", "an advice", "advise"],
+        "options": [
+          "advices",
+          "advice",
+          "an advice",
+          "advise"
+        ],
         "answer": 1,
         "optionNotes": {
           "0": "advice không đếm được nên không thêm s.",
@@ -700,7 +1284,9 @@
           "3": "advise là động từ."
         },
         "explanation": "**advice** là danh từ không đếm được (a piece of advice).",
-        "theoryTags": ["EN-GR-REVIEW-ERRORS-U16"]
+        "theoryTags": [
+          "EN-GR-REVIEW-ERRORS-U16"
+        ]
       }
     ]
   },
@@ -710,7 +1296,7 @@
     "kind": "vocabulary",
     "title": "Từ vựng ôn tập: 30 từ/cụm giao thoa nhiều chủ đề",
     "anchor": "tu-vung-on-tap",
-    "summary": "30 từ/cụm B2 dùng được ở **hầu hết chủ đề** của VSTEP (giáo dục, công việc, công nghệ, môi trường, xã hội…) — nhất là trong Writing Task 2 và Speaking Part 3. Danh sách đầy đủ kèm phiên âm và ví dụ ở mục **Từ vựng**.",
+    "summary": "30 từ/cụm B2 dùng được ở hầu hết chủ đề của VSTEP (giáo dục, công việc, công nghệ, môi trường, xã hội…) — nhất là trong Writing Task 2 và Speaking Part 3. Danh sách đầy đủ kèm phiên âm và ví dụ ở mục Từ vựng.",
     "intro": "Khác với các bài trước, danh sách này không theo một chủ đề mà theo **chức năng**: nói về vấn đề (_challenge, shortage, drawback_), giải pháp (_tackle, come up with, adopt_), tác động (_impact, influence, outweigh_) và mức độ (_crucial, widespread, reliable_). Học theo cụm sẽ giúp bạn dùng chúng trong bất kỳ đề nào.",
     "usage": [
       "**Vấn đề & thách thức**: _a major challenge, a shortage of skilled workers, a serious drawback_.",
@@ -720,13 +1306,30 @@
       "**Cụm trạng ngữ/diễn đạt**: _in the long run, make a difference, tend to, rely on_."
     ],
     "examples": [
-      { "text": "Governments must tackle the shortage of affordable housing.", "translation": "Chính phủ phải giải quyết tình trạng thiếu nhà ở giá hợp lý." },
-      { "text": "In the long run, the benefits of renewable energy will outweigh the costs.", "translation": "Về lâu dài, lợi ích của năng lượng tái tạo sẽ lớn hơn chi phí." },
-      { "text": "Social media has a powerful influence on how young people see themselves.", "translation": "Mạng xã hội có ảnh hưởng mạnh tới cách giới trẻ nhìn nhận bản thân." }
+      {
+        "text": "Governments must tackle the shortage of affordable housing.",
+        "translation": "Chính phủ phải giải quyết tình trạng thiếu nhà ở giá hợp lý."
+      },
+      {
+        "text": "In the long run, the benefits of renewable energy will outweigh the costs.",
+        "translation": "Về lâu dài, lợi ích của năng lượng tái tạo sẽ lớn hơn chi phí."
+      },
+      {
+        "text": "Social media has a powerful influence on how young people see themselves.",
+        "translation": "Mạng xã hội có ảnh hưởng mạnh tới cách giới trẻ nhìn nhận bản thân."
+      }
     ],
     "commonErrors": [
-      { "wrong": "Technology has a big influence to young people.", "right": "Technology has a big influence on young people.", "explain": "influence on / impact on, không dùng to." },
-      { "wrong": "We must resolve out this problem.", "right": "We must tackle / deal with this problem.", "explain": "tackle và deal with không cần thêm giới từ thừa; học theo cụm." }
+      {
+        "wrong": "Technology has a big influence to young people.",
+        "right": "Technology has a big influence on young people.",
+        "explain": "influence on / impact on, không dùng to."
+      },
+      {
+        "wrong": "We must resolve out this problem.",
+        "right": "We must tackle / deal with this problem.",
+        "explain": "_resolve out_ không tồn tại: _tackle / resolve_ đi thẳng với tân ngữ, còn _deal_ đi với _with_."
+      }
     ],
     "examTip": "Hãy chuẩn bị sẵn 8–10 từ/cụm trong bảng này để **tái sử dụng** trong mọi bài viết và mọi câu trả lời Nói: _tackle, impact, crucial, widespread, enhance, access, drawback, outweigh, in the long run, make a difference_.",
     "scoringPhrases": [
@@ -741,15 +1344,22 @@
         "skill": "vocabulary",
         "difficulty": 2,
         "prompt": "Rising sea levels will have a serious ___ on coastal communities.",
-        "options": ["impact", "shortage", "access", "trend"],
-        "answer": 0,
+        "options": [
+          "shortage",
+          "trend",
+          "access",
+          "impact"
+        ],
+        "answer": 3,
         "optionNotes": {
-          "1": "shortage = sự thiếu hụt, không đi với _have a serious … on_.",
-          "2": "access đi với to, không phải on.",
-          "3": "trend = xu hướng, không hợp nghĩa."
+          "0": "shortage = sự thiếu hụt, không đi với _have a serious … on_.",
+          "1": "trend = xu hướng, không hợp nghĩa.",
+          "2": "access đi với to, không phải on."
         },
         "explanation": "**have an impact on** = có tác động tới.",
-        "theoryTags": ["EN-VO-U16"]
+        "theoryTags": [
+          "EN-VO-U16"
+        ]
       },
       {
         "id": "u16-tq-08-2",
@@ -757,15 +1367,22 @@
         "skill": "vocabulary",
         "difficulty": 3,
         "prompt": "The benefits of online learning ___ its drawbacks.",
-        "options": ["outweigh", "overcome", "afford", "enhance"],
-        "answer": 0,
+        "options": [
+          "enhance",
+          "outweigh",
+          "afford",
+          "overcome"
+        ],
+        "answer": 1,
         "optionNotes": {
-          "1": "overcome = vượt qua (khó khăn), không dùng để so sánh lợi và hại.",
+          "0": "enhance = nâng cao (chất lượng).",
           "2": "afford = có đủ khả năng chi trả.",
-          "3": "enhance = nâng cao (chất lượng)."
+          "3": "overcome = vượt qua (khó khăn), không dùng để so sánh lợi và hại."
         },
         "explanation": "**outweigh** = lớn hơn/quan trọng hơn: _benefits outweigh drawbacks_.",
-        "theoryTags": ["EN-VO-U16"]
+        "theoryTags": [
+          "EN-VO-U16"
+        ]
       }
     ]
   }

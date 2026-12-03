@@ -5,6 +5,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { COURSES, isCourseSlug } from "@/lib/courses";
 import { getAvailableLessons, getCourse } from "@/lib/content";
+import { prerequisites } from "@/lib/lesson-lock";
 import { Badge, PageHeader } from "@/components/ui";
 import { LessonStatus } from "@/components/lesson-status";
 import type { LessonRef } from "@/schemas/course";
@@ -31,12 +32,12 @@ async function LearnPageContent({ params }: PageProps<"/[course]/learn">) {
   const [info, available] = await Promise.all([getCourse(course), getAvailableLessons(course)]);
   const sorted = info.lessons.toSorted((a, b) => a.order - b.order);
   const units = sorted.filter((l) => l.kind === "unit");
-  const availableOrdered = sorted.filter((l) => available.includes(l.id)).map((l) => l.id);
+  const availableOrdered = sorted.filter((l) => available.includes(l.id));
   const lessons = sorted.map((l) => ({
     ...l,
     unitNo: units.indexOf(l) + 1,
     hasContent: available.includes(l.id),
-    previousIds: availableOrdered.slice(0, availableOrdered.indexOf(l.id)),
+    previousIds: prerequisites(availableOrdered, l.id).map((p) => p.id),
   }));
 
   return (
@@ -50,7 +51,7 @@ async function LearnPageContent({ params }: PageProps<"/[course]/learn">) {
         className="mb-4 flex items-center justify-between gap-3 rounded-2xl border-2 border-dashed border-accent/40 bg-accent-soft/40 px-4 py-3 text-sm transition hover:border-accent"
       >
         <span>
-          <strong>Chưa biết bắt đầu từ đâu?</strong> Làm bài kiểm tra đầu vào (~20 phút) để biết bài nào đã vững, có thể bỏ qua.
+          <strong>Chưa biết bắt đầu từ đâu?</strong> Làm bài kiểm tra đầu vào (~35 phút) để biết bài nào đã vững, có thể bỏ qua.
         </span>
         <span className="shrink-0 font-semibold text-accent">Làm kiểm tra →</span>
       </Link>
