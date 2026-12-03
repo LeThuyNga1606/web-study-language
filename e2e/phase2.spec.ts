@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { expect, test } from "@playwright/test";
 import { answerCorrectly, loadExercises } from "./helpers";
 
@@ -63,8 +65,10 @@ test("sổ tay ngữ pháp: có nhóm, mức thành thạo, luyện điểm này
 
 test("từ vựng: tìm kiếm & thêm 1 chạm (HSK)", async ({ page }) => {
   await page.goto("/hsk4/vocab");
-  await page.getByLabel("Tìm từ").fill("照顾");
-  const item = page.locator("li", { hasText: "照顾" }).first();
+  // lấy một từ thật của bài 1 (danh sách từ theo đại cương, không ghi cứng trong test)
+  const word: string = JSON.parse(readFileSync(path.join(process.cwd(), "content/hsk4/lessons/l01-family/lesson.json"), "utf8")).vocab[1].word;
+  await page.getByLabel("Tìm từ").fill(word);
+  const item = page.locator("li", { hasText: word }).first();
   await expect(item.getByText("Chưa thêm")).toBeVisible();
   await item.getByRole("button", { name: /Thêm .* vào flashcard/ }).click();
   await expect(item.getByText("Chờ học")).toBeVisible();
