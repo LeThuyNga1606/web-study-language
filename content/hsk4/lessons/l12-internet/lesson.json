@@ -1,0 +1,799 @@
+{
+  "id": "l12-internet",
+  "objectives": [
+    "Dùng được **48 từ** của bài để nói về mạng, điện thoại, tin nhắn, phát thanh, video và việc tìm – chia sẻ thông tin.",
+    "Dùng đúng các trợ từ **等, 者, 之, 就是** thường gặp trong bài đọc văn viết.",
+    "Nối ý bổ sung bằng **此外, 另外, 加上, 不仅 / 不光** và **并且**, chọn đúng từ theo văn cảnh.",
+    "Viết được câu **不管 / 无论…, 都 / 也…** với phần sau 不管 / 无论 đúng dạng (từ để hỏi, 还是, A不A).",
+    "Hiểu và dùng **phủ định kép** (不得不, 不能不, 没有…不…) mà không hiểu ngược nghĩa.",
+    "Làm **Đọc phần 3** dựa vào liên từ và đại từ; viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về việc dùng mạng."
+  ],
+  "warmUp": "Một ngày của bạn, điện thoại được dùng vào những việc gì? Nếu **cả ngày không có mạng**, bạn thấy bất tiện nhất ở đâu? Hãy kể bằng tiếng Việt, có dùng “ngoài ra” và “dù… cũng…”. Cuối bài bạn sẽ nói lại bằng tiếng Trung với **此外** và **无论…都…**.",
+  "vocab": [
+    {
+      "id": "l12-v01",
+      "word": "互联网",
+      "pos": "n",
+      "pinyin": "hùliánwǎng",
+      "hanViet": "hỗ liên võng",
+      "meaning": "mạng Internet",
+      "example": "互联网让我们的生活方便了很多。",
+      "exampleTranslation": "Internet khiến cuộc sống của chúng ta thuận tiện hơn nhiều.",
+      "collocations": [
+        "互联网时代",
+        "通过互联网"
+      ]
+    },
+    {
+      "id": "l12-v02",
+      "word": "网页",
+      "pos": "n",
+      "pinyin": "wǎngyè",
+      "hanViet": "võng hiệt",
+      "meaning": "trang web (một trang hiển thị trên trình duyệt)",
+      "example": "这个网页打开得太慢了。",
+      "exampleTranslation": "Trang web này mở chậm quá.",
+      "collocations": [
+        "打开网页",
+        "公司网页"
+      ]
+    },
+    {
+      "id": "l12-v03",
+      "word": "网址",
+      "pos": "n",
+      "pinyin": "wǎngzhǐ",
+      "hanViet": "võng chỉ",
+      "meaning": "địa chỉ trang web",
+      "example": "请你把学校的网址发给我。",
+      "exampleTranslation": "Bạn gửi cho mình địa chỉ trang web của trường nhé.",
+      "collocations": [
+        "输入网址",
+        "学校网址"
+      ]
+    },
+    {
+      "id": "l12-v04",
+      "word": "网友",
+      "pos": "n",
+      "pinyin": "wǎngyǒu",
+      "hanViet": "võng hữu",
+      "meaning": "bạn quen trên mạng; cư dân mạng",
+      "example": "很多网友都说这个办法很好。",
+      "exampleTranslation": "Nhiều cư dân mạng nói cách này rất hay.",
+      "collocations": [
+        "一位网友",
+        "网友的看法"
+      ]
+    },
+    {
+      "id": "l12-v05",
+      "word": "密码",
+      "pos": "n",
+      "pinyin": "mìmǎ",
+      "hanViet": "mật mã",
+      "meaning": "mật khẩu",
+      "example": "你的密码不要告诉别人。",
+      "exampleTranslation": "Đừng nói mật khẩu của bạn cho người khác.",
+      "collocations": [
+        "输入密码",
+        "改密码"
+      ]
+    },
+    {
+      "id": "l12-v06",
+      "word": "信号",
+      "pos": "n",
+      "pinyin": "xìnhào",
+      "hanViet": "tín hiệu",
+      "meaning": "tín hiệu, sóng (điện thoại, mạng)",
+      "example": "山上的手机信号不太好。",
+      "exampleTranslation": "Sóng điện thoại trên núi không được tốt lắm.",
+      "collocations": [
+        "信号不好",
+        "没有信号"
+      ]
+    },
+    {
+      "id": "l12-v07",
+      "word": "信息",
+      "pos": "n",
+      "pinyin": "xìnxī",
+      "hanViet": "tín tức",
+      "meaning": "thông tin",
+      "example": "网上的信息太多，有的不一定是真的。",
+      "exampleTranslation": "Thông tin trên mạng quá nhiều, có cái chưa chắc là thật.",
+      "collocations": [
+        "个人信息",
+        "查找信息"
+      ]
+    },
+    {
+      "id": "l12-v08",
+      "word": "消息",
+      "pos": "n",
+      "pinyin": "xiāoxi",
+      "hanViet": "tiêu tức",
+      "meaning": "tin tức, tin (về một việc mới xảy ra)",
+      "example": "听到这个好消息，大家都很高兴。",
+      "exampleTranslation": "Nghe được tin vui này, mọi người đều rất mừng.",
+      "collocations": [
+        "好消息",
+        "发消息"
+      ]
+    },
+    {
+      "id": "l12-v09",
+      "word": "资料",
+      "pos": "n",
+      "pinyin": "zīliào",
+      "hanViet": "tư liệu",
+      "meaning": "tài liệu, dữ liệu, hồ sơ",
+      "example": "我在网上查到了很多有用的资料。",
+      "exampleTranslation": "Tôi tra được trên mạng nhiều tài liệu hữu ích.",
+      "collocations": [
+        "学习资料",
+        "查资料"
+      ]
+    },
+    {
+      "id": "l12-v10",
+      "word": "内容",
+      "pos": "n",
+      "pinyin": "nèiróng",
+      "hanViet": "nội dung",
+      "meaning": "nội dung",
+      "example": "这个网页的内容很丰富。",
+      "exampleTranslation": "Nội dung trang web này rất phong phú.",
+      "collocations": [
+        "主要内容",
+        "内容丰富"
+      ]
+    },
+    {
+      "id": "l12-v11",
+      "word": "文字",
+      "pos": "n",
+      "pinyin": "wénzì",
+      "hanViet": "văn tự",
+      "meaning": "chữ viết; phần chữ, văn bản",
+      "example": "这本书里图片很多，文字很少。",
+      "exampleTranslation": "Cuốn sách này nhiều hình, ít chữ.",
+      "collocations": [
+        "文字说明",
+        "文字内容"
+      ]
+    },
+    {
+      "id": "l12-v12",
+      "word": "图",
+      "pos": "n",
+      "pinyin": "tú",
+      "hanViet": "đồ",
+      "meaning": "tranh, hình vẽ, sơ đồ",
+      "example": "请看图，说一说发生了什么事。",
+      "exampleTranslation": "Hãy xem tranh và kể xem chuyện gì đã xảy ra.",
+      "collocations": [
+        "看图说话",
+        "地图"
+      ]
+    },
+    {
+      "id": "l12-v13",
+      "word": "图片",
+      "pos": "n",
+      "pinyin": "túpiàn",
+      "hanViet": "đồ phiến",
+      "meaning": "hình ảnh, tranh ảnh",
+      "example": "她把旅游时照的图片发到了网上。",
+      "exampleTranslation": "Cô ấy đăng lên mạng những hình ảnh chụp khi đi du lịch.",
+      "collocations": [
+        "一张图片",
+        "下载图片"
+      ]
+    },
+    {
+      "id": "l12-v14",
+      "word": "视频",
+      "pos": "n",
+      "pinyin": "shìpín",
+      "hanViet": "thị tần",
+      "meaning": "video",
+      "example": "我每天晚上都看一会儿学汉语的视频。",
+      "exampleTranslation": "Tối nào tôi cũng xem video học tiếng Trung một lúc.",
+      "collocations": [
+        "看视频",
+        "视频通话"
+      ]
+    },
+    {
+      "id": "l12-v15",
+      "word": "短信",
+      "pos": "n",
+      "pinyin": "duǎnxìn",
+      "hanViet": "đoản tín",
+      "meaning": "tin nhắn (SMS)",
+      "example": "银行给我发来了一条短信。",
+      "exampleTranslation": "Ngân hàng gửi cho tôi một tin nhắn.",
+      "collocations": [
+        "发短信",
+        "一条短信"
+      ]
+    },
+    {
+      "id": "l12-v16",
+      "word": "广播",
+      "pos": "v/n",
+      "pinyin": "guǎngbō",
+      "hanViet": "quảng bá",
+      "meaning": "phát thanh, phát loa; chương trình phát thanh",
+      "example": "爷爷每天早上都听广播。",
+      "exampleTranslation": "Sáng nào ông cũng nghe đài.",
+      "collocations": [
+        "听广播",
+        "广播通知"
+      ]
+    },
+    {
+      "id": "l12-v17",
+      "word": "通知",
+      "pos": "v/n",
+      "pinyin": "tōngzhī",
+      "hanViet": "thông tri",
+      "meaning": "thông báo; bản thông báo",
+      "example": "学校通知我们明天不上课。",
+      "exampleTranslation": "Nhà trường báo cho chúng tôi là ngày mai nghỉ học.",
+      "collocations": [
+        "收到通知",
+        "通知大家"
+      ]
+    },
+    {
+      "id": "l12-v18",
+      "word": "读者",
+      "pos": "n",
+      "pinyin": "dúzhě",
+      "hanViet": "độc giả",
+      "meaning": "người đọc, độc giả",
+      "example": "这本书很受年轻读者的欢迎。",
+      "exampleTranslation": "Cuốn sách này rất được độc giả trẻ yêu thích.",
+      "collocations": [
+        "广大读者",
+        "读者来信"
+      ]
+    },
+    {
+      "id": "l12-v19",
+      "word": "听众",
+      "pos": "n",
+      "pinyin": "tīngzhòng",
+      "hanViet": "thính chúng",
+      "meaning": "người nghe, thính giả",
+      "example": "这个节目有很多老年听众。",
+      "exampleTranslation": "Chương trình này có nhiều thính giả cao tuổi.",
+      "collocations": [
+        "听众朋友",
+        "热心听众"
+      ]
+    },
+    {
+      "id": "l12-v20",
+      "word": "收听",
+      "pos": "v",
+      "pinyin": "shōutīng",
+      "hanViet": "thu thính",
+      "meaning": "nghe (đài, chương trình phát thanh)",
+      "example": "欢迎大家收听今天的节目。",
+      "exampleTranslation": "Mời quý vị đón nghe chương trình hôm nay.",
+      "collocations": [
+        "收听广播",
+        "收听节目"
+      ]
+    },
+    {
+      "id": "l12-v21",
+      "word": "播放",
+      "pos": "v",
+      "pinyin": "bōfàng",
+      "hanViet": "bá phóng",
+      "meaning": "phát (video, nhạc, chương trình)",
+      "example": "电视台正在播放一个关于环境的节目。",
+      "exampleTranslation": "Đài truyền hình đang phát một chương trình về môi trường.",
+      "collocations": [
+        "播放视频",
+        "播放音乐"
+      ]
+    },
+    {
+      "id": "l12-v22",
+      "word": "暂停",
+      "pos": "v",
+      "pinyin": "zàntíng",
+      "hanViet": "tạm đình",
+      "meaning": "tạm dừng",
+      "example": "请先暂停一下视频，我去接个电话。",
+      "exampleTranslation": "Bạn tạm dừng video một chút, mình đi nghe điện thoại.",
+      "collocations": [
+        "暂停播放",
+        "暂停一下"
+      ]
+    },
+    {
+      "id": "l12-v23",
+      "word": "查看",
+      "pos": "v",
+      "pinyin": "chákàn",
+      "hanViet": "tra khán",
+      "meaning": "kiểm tra, xem lại (để biết tình hình)",
+      "example": "我每天早上都先查看一下邮件。",
+      "exampleTranslation": "Sáng nào tôi cũng xem hộp thư trước.",
+      "collocations": [
+        "查看信息",
+        "查看邮件"
+      ]
+    },
+    {
+      "id": "l12-v24",
+      "word": "查找",
+      "pos": "v",
+      "pinyin": "cházhǎo",
+      "hanViet": "tra trảo",
+      "meaning": "tìm kiếm (tài liệu, thông tin)",
+      "example": "写作业以前，我常常上网查找资料。",
+      "exampleTranslation": "Trước khi làm bài tập, tôi hay lên mạng tìm tài liệu.",
+      "collocations": [
+        "查找资料",
+        "查找网址"
+      ]
+    },
+    {
+      "id": "l12-v25",
+      "word": "获取",
+      "pos": "v",
+      "pinyin": "huòqǔ",
+      "hanViet": "hoạch thủ",
+      "meaning": "thu được, lấy được (thông tin, kiến thức)",
+      "example": "现在人们主要通过手机获取新闻。",
+      "exampleTranslation": "Hiện nay người ta chủ yếu nắm tin tức qua điện thoại.",
+      "collocations": [
+        "获取信息",
+        "获取知识"
+      ]
+    },
+    {
+      "id": "l12-v26",
+      "word": "提供",
+      "pos": "v",
+      "pinyin": "tígōng",
+      "hanViet": "đề cung",
+      "meaning": "cung cấp",
+      "example": "这个网站为学生提供免费的学习资料。",
+      "exampleTranslation": "Trang web này cung cấp tài liệu học miễn phí cho học sinh.",
+      "collocations": [
+        "提供服务",
+        "提供帮助"
+      ]
+    },
+    {
+      "id": "l12-v27",
+      "word": "发出",
+      "pos": "v",
+      "pinyin": "fāchū",
+      "hanViet": "phát xuất",
+      "meaning": "gửi đi; phát ra (âm thanh, thông báo)",
+      "example": "通知昨天就发出了，你没收到吗？",
+      "exampleTranslation": "Thông báo đã gửi đi từ hôm qua, bạn không nhận được sao?",
+      "collocations": [
+        "发出通知",
+        "发出声音"
+      ]
+    },
+    {
+      "id": "l12-v28",
+      "word": "发送",
+      "pos": "v",
+      "pinyin": "fāsòng",
+      "hanViet": "phát tống",
+      "meaning": "gửi (tin nhắn, tệp, tín hiệu)",
+      "example": "邮件已经发送成功了。",
+      "exampleTranslation": "Thư điện tử đã được gửi thành công.",
+      "collocations": [
+        "发送邮件",
+        "发送短信"
+      ]
+    },
+    {
+      "id": "l12-v29",
+      "word": "转发",
+      "pos": "v",
+      "pinyin": "zhuǎnfā",
+      "hanViet": "chuyển phát",
+      "meaning": "chuyển tiếp, chia sẻ lại",
+      "example": "没看清楚的消息，不要随便转发。",
+      "exampleTranslation": "Tin chưa đọc kỹ thì đừng tùy tiện chia sẻ lại.",
+      "collocations": [
+        "转发消息",
+        "转发给朋友"
+      ]
+    },
+    {
+      "id": "l12-v30",
+      "word": "回复",
+      "pos": "v",
+      "pinyin": "huífù",
+      "hanViet": "hồi phục",
+      "meaning": "trả lời, phản hồi (tin nhắn, thư); KHÔNG phải “hồi phục” sức khỏe",
+      "example": "对不起，我刚才在开会，没来得及回复你。",
+      "exampleTranslation": "Xin lỗi, lúc nãy mình đang họp nên chưa kịp trả lời bạn.",
+      "collocations": [
+        "回复邮件",
+        "及时回复"
+      ]
+    },
+    {
+      "id": "l12-v31",
+      "word": "回信",
+      "pos": "v/n",
+      "pinyin": "huíxìn",
+      "hanViet": "hồi tín",
+      "meaning": "viết thư trả lời; thư hồi âm",
+      "example": "我给他写了信，可是一直没收到回信。",
+      "exampleTranslation": "Tôi viết thư cho anh ấy nhưng mãi không nhận được hồi âm.",
+      "collocations": [
+        "给他回信",
+        "收到回信"
+      ]
+    },
+    {
+      "id": "l12-v32",
+      "word": "联系",
+      "pos": "v/n",
+      "pinyin": "liánxì",
+      "hanViet": "liên hệ",
+      "meaning": "liên lạc; mối liên hệ",
+      "example": "毕业以后，我们还常常联系。",
+      "exampleTranslation": "Sau khi tốt nghiệp, chúng tôi vẫn thường liên lạc.",
+      "collocations": [
+        "跟……联系",
+        "联系方式"
+      ]
+    },
+    {
+      "id": "l12-v33",
+      "word": "通",
+      "pos": "v/adj",
+      "pinyin": "tōng",
+      "hanViet": "thông",
+      "meaning": "thông, kết nối được (điện thoại, đường sá)",
+      "example": "我给她打了三次电话，都没打通。",
+      "exampleTranslation": "Tôi gọi cho cô ấy ba lần đều không được.",
+      "collocations": [
+        "打通电话",
+        "路不通"
+      ]
+    },
+    {
+      "id": "l12-v34",
+      "word": "线上",
+      "pos": "n",
+      "pinyin": "xiànshàng",
+      "hanViet": "tuyến thượng",
+      "meaning": "trực tuyến, trên mạng",
+      "example": "因为天气不好，今天改成线上上课。",
+      "exampleTranslation": "Vì thời tiết xấu, hôm nay chuyển sang học trực tuyến.",
+      "collocations": [
+        "线上课",
+        "线上购物"
+      ]
+    },
+    {
+      "id": "l12-v35",
+      "word": "线下",
+      "pos": "n",
+      "pinyin": "xiànxià",
+      "hanViet": "tuyến hạ",
+      "meaning": "trực tiếp, ngoài đời (không qua mạng)",
+      "example": "我们在网上认识，后来在线下见了面。",
+      "exampleTranslation": "Chúng tôi quen trên mạng, sau đó gặp nhau ngoài đời.",
+      "collocations": [
+        "线下活动",
+        "线下商店"
+      ]
+    },
+    {
+      "id": "l12-v36",
+      "word": "不便",
+      "pos": "adj/v",
+      "pinyin": "búbiàn",
+      "hanViet": "bất tiện",
+      "meaning": "bất tiện, không thuận tiện",
+      "example": "不能上网给我们的工作带来了很多不便。",
+      "exampleTranslation": "Không lên mạng được gây nhiều bất tiện cho công việc của chúng tôi.",
+      "collocations": [
+        "带来不便",
+        "交通不便"
+      ]
+    },
+    {
+      "id": "l12-v37",
+      "word": "无",
+      "pos": "v",
+      "pinyin": "wú",
+      "hanViet": "vô",
+      "meaning": "không có (văn viết)",
+      "example": "现在很多地方都可以无现金付钱。",
+      "exampleTranslation": "Hiện nay nhiều nơi có thể thanh toán không dùng tiền mặt.",
+      "collocations": [
+        "无法",
+        "无人"
+      ]
+    },
+    {
+      "id": "l12-v38",
+      "word": "等",
+      "pos": "part",
+      "pinyin": "děng",
+      "hanViet": "đẳng",
+      "meaning": "vân vân; như là… (dùng sau phần liệt kê)",
+      "example": "我常用手机看新闻、听音乐等。",
+      "exampleTranslation": "Tôi hay dùng điện thoại để xem tin, nghe nhạc v.v.",
+      "collocations": [
+        "……等地方",
+        "……等等"
+      ]
+    },
+    {
+      "id": "l12-v39",
+      "word": "者",
+      "pos": "part",
+      "pinyin": "zhě",
+      "hanViet": "giả",
+      "meaning": "người (làm việc gì, có đặc điểm gì); đứng sau động từ / tính từ",
+      "example": "参加者要在周五以前在网上报名。",
+      "exampleTranslation": "Người tham gia phải đăng ký trên mạng trước thứ Sáu.",
+      "collocations": [
+        "使用者",
+        "爱好者"
+      ]
+    },
+    {
+      "id": "l12-v40",
+      "word": "之",
+      "pos": "part",
+      "pinyin": "zhī",
+      "hanViet": "chi",
+      "meaning": "của (văn viết); dùng trong 之一, 之间, 之后",
+      "example": "上网是我最大的爱好之一。",
+      "exampleTranslation": "Lên mạng là một trong những sở thích lớn nhất của tôi.",
+      "collocations": [
+        "……之一",
+        "三分之一"
+      ]
+    },
+    {
+      "id": "l12-v41",
+      "word": "就是",
+      "pos": "part/adv/conj",
+      "pinyin": "jiùshì",
+      "hanViet": "tựu thị",
+      "meaning": "cứ… là được; chính là; nhất định (không chịu)",
+      "example": "有什么问题，你给我发消息就是了。",
+      "exampleTranslation": "Có vấn đề gì bạn cứ nhắn cho mình là được.",
+      "collocations": [
+        "……就是了",
+        "就是不"
+      ]
+    },
+    {
+      "id": "l12-v42",
+      "word": "并且",
+      "pos": "conj",
+      "pinyin": "bìngqiě",
+      "hanViet": "tịnh thả",
+      "meaning": "đồng thời, hơn nữa, và còn",
+      "example": "他看完了通知，并且马上回复了老师。",
+      "exampleTranslation": "Anh ấy đọc xong thông báo và trả lời thầy ngay.",
+      "collocations": [
+        "不仅……并且……",
+        "同意并且支持"
+      ]
+    },
+    {
+      "id": "l12-v43",
+      "word": "此外",
+      "pos": "conj",
+      "pinyin": "cǐwài",
+      "hanViet": "thử ngoại",
+      "meaning": "ngoài ra (văn viết)",
+      "example": "手机可以打电话，此外，还可以付钱、看地图。",
+      "exampleTranslation": "Điện thoại có thể gọi, ngoài ra còn trả tiền, xem bản đồ được.",
+      "collocations": [
+        "此外，还……",
+        "此外，也……"
+      ]
+    },
+    {
+      "id": "l12-v44",
+      "word": "另外",
+      "pos": "conj/adv/pron",
+      "pinyin": "lìngwài",
+      "hanViet": "lánh ngoại",
+      "meaning": "ngoài ra; khác (cái khác)",
+      "example": "请带上电脑，另外，别忘了带学生证。",
+      "exampleTranslation": "Nhớ mang máy tính, ngoài ra đừng quên mang thẻ sinh viên.",
+      "collocations": [
+        "另外一个",
+        "另外，还要"
+      ]
+    },
+    {
+      "id": "l12-v45",
+      "word": "加上",
+      "pos": "conj",
+      "pinyin": "jiāshàng",
+      "hanViet": "gia thượng",
+      "meaning": "cộng thêm, lại thêm (nêu thêm nguyên nhân, điều kiện)",
+      "example": "最近工作很忙，加上网络不好，我很少看视频。",
+      "exampleTranslation": "Dạo này bận việc, lại thêm mạng kém nên tôi ít xem video.",
+      "collocations": [
+        "再加上",
+        "加上……所以……"
+      ]
+    },
+    {
+      "id": "l12-v46",
+      "word": "不管",
+      "pos": "conj",
+      "pinyin": "bùguǎn",
+      "hanViet": "bất quản",
+      "meaning": "bất kể, dù… (thế nào)",
+      "example": "不管多忙，她每天都跟父母视频。",
+      "exampleTranslation": "Dù bận thế nào, ngày nào cô ấy cũng gọi video cho bố mẹ.",
+      "collocations": [
+        "不管……都……",
+        "不管怎么样"
+      ]
+    },
+    {
+      "id": "l12-v47",
+      "word": "不论",
+      "pos": "conj",
+      "pinyin": "búlùn",
+      "hanViet": "bất luận",
+      "meaning": "bất luận, bất kể (hơi trang trọng)",
+      "example": "不论男女老少，很多人都离不开手机。",
+      "exampleTranslation": "Bất kể già trẻ trai gái, nhiều người không rời được điện thoại.",
+      "collocations": [
+        "不论……都……",
+        "不论是谁"
+      ]
+    },
+    {
+      "id": "l12-v48",
+      "word": "无论",
+      "pos": "conj",
+      "pinyin": "wúlùn",
+      "hanViet": "vô luận",
+      "meaning": "vô luận, cho dù (văn viết)",
+      "example": "无论在哪儿，只要能上网，就能工作。",
+      "exampleTranslation": "Dù ở đâu, chỉ cần lên mạng được là làm việc được.",
+      "collocations": [
+        "无论……都……",
+        "无论如何"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l12-apply-1",
+      "title": "Viết đoạn văn về Internet trong đời sống (Viết phần 2)",
+      "mode": "writing",
+      "situation": "Câu lạc bộ tiếng Trung mở chuyên mục “Mạng và tôi”. Bạn gửi một đoạn ngắn kể mình dùng mạng để làm gì và có lưu ý gì.",
+      "prompt": "请以“互联网和我的生活”为题写一段话：你常用互联网做什么，它给你带来了什么好处，你觉得应该注意什么。要求：不少于80字。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "此外 / 另外",
+        "无论…都… / 不管…都…",
+        "不得不 / 不能不"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Nêu ít nhất **hai** việc bạn làm trên mạng, nối bằng **此外 / 另外** hoặc **并且**.",
+        "Có một câu **无论 / 不管 + từ để hỏi (hoặc 还是, A不A) …, 都 / 也…**.",
+        "Có một điều cần chú ý, có thể nhấn bằng **不能不** hoặc **不得不**.",
+        "Liệt kê thì kết bằng **等**, không dùng cả 等 lẫn “……” cùng lúc.",
+        "Dùng ít nhất 5 từ mới của bài (资料, 视频, 联系, 信息, 密码, 转发…)."
+      ],
+      "modelAnswer": "互联网是我生活中最重要的东西之一。我常常上网查找学习资料、看汉语视频，此外，还通过它跟家人联系。无论在哪儿，只要能上网，我都能很快获取需要的信息，真是方便极了。不过，上网时间太长对眼睛不好，网上的消息也不一定都是真的。所以我们不能不注意：别随便转发消息，也别把密码告诉别人。",
+      "modelNotes": "Bố cục 3 phần: khẳng định vai trò, hai – ba công dụng kèm lợi ích, rồi điều cần chú ý. Bài dùng tự nhiên **之一**, **此外**, **无论…都…**, **只要…就…** và phủ định kép **不能不**.",
+      "theoryTags": [
+        "ZH-GR-PARTICLES-L12",
+        "ZH-GR-SUPPLEMENT-L12",
+        "ZH-GR-WULUN-BUGUAN-L12",
+        "ZH-GR-DOUBLE-NEGATION-L12"
+      ]
+    },
+    {
+      "id": "l12-apply-2",
+      "title": "Trả lời câu hỏi về mạng và điện thoại (đề nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Phần cuối đề nói yêu cầu trả lời câu hỏi. Đề cho mỗi câu chuẩn bị 3,5 phút, mỗi câu nói trong 2 phút. Hãy luyện một câu: ghi vài từ khóa rồi nói.",
+      "prompt": "有人喜欢在网上买东西，有人喜欢去商店买。你喜欢哪一种？为什么？",
+      "register": "informal",
+      "mustUse": [
+        "不仅…并且 / 而且…",
+        "此外 / 另外",
+        "不管…都…"
+      ],
+      "checklist": [
+        "Trả lời thẳng ngay câu đầu mình thích **线上** hay **线下**.",
+        "Nêu ít nhất **hai** lý do, nối bằng **首先…此外…** hoặc **不仅…并且…**.",
+        "Nhắc đến một **điểm chưa tốt** của cách mình chọn.",
+        "Có **một ví dụ cụ thể**: mua gì, khi nào, chuyện ra sao.",
+        "Có một câu **不管 / 无论…都…** và câu kết nhắc lại lựa chọn."
+      ],
+      "modelAnswer": "我比较喜欢在网上买东西。首先，线上购物很方便，不管天气好不好，在家里都能买到需要的东西。此外，网上的东西种类很多，并且价格常常比商店便宜，我可以慢慢比较。比如说，上个月我想买一本汉语词典，去了两家书店都没找到，后来在网上查了一下，几分钟就买到了，两天以后就送到了我家。当然，网上购物也有不便的地方。图片看起来很漂亮，可是实际的东西不一定一样。所以买衣服的时候，我有时候不得不去商店试一试。总的来说，我还是更喜欢线上购物，因为它能让我节省很多时间。",
+      "modelNotes": "Khung: **lựa chọn → 首先 / 此外 → 比如说 (ví dụ) → 当然 (mặt hạn chế) → 总的来说 (kết)**. Nêu cả mặt hạn chế giúp bài nói đủ dài và có chiều sâu.",
+      "theoryTags": [
+        "ZH-GR-SUPPLEMENT-L12",
+        "ZH-GR-BINGQIE-L12",
+        "ZH-GR-WULUN-BUGUAN-L12",
+        "ZH-GR-DOUBLE-NEGATION-L12"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**等** đóng phần liệt kê (có thể thêm danh từ phía sau), **等等** không đứng trước danh từ; **V + 者** = người làm; **之一 / 之间 / 分之** là văn viết; **…就是了** = cứ… là được.",
+      "**此外** văn viết; **另外** dùng được cả khi nói và còn nghĩa “khác”; **(再)加上** hay nêu thêm nguyên nhân.",
+      "**并且** nối hai hành động hoặc hai phân câu theo hướng tăng thêm, **không nối hai danh từ**.",
+      "**不管 / 不论 / 无论** + từ để hỏi / A还是B / A不A, vế sau có **都 / 也**; không đi với một sự thật đã xác định (dùng **虽然 / 尽管**).",
+      "Phủ định kép = khẳng định mạnh: **没有人不知道** = ai cũng biết; **不得不** = đành phải; **不能不** = không thể không.",
+      "Phân biệt: **信息** (thông tin nói chung) / **消息** (tin mới); **查看** (xem, kiểm tra) / **查找** (tìm); **回复** = trả lời, không phải “hồi phục”.",
+      "Đọc phần 3: bám **liên từ đi cặp, đại từ và chủ ngữ** ở câu trước và sau chỗ trống."
+    ],
+    "phrases": [
+      {
+        "text": "上网是我的爱好之一。",
+        "pinyin": "Shàngwǎng shì wǒ de àihào zhī yī.",
+        "translation": "Lên mạng là một trong những sở thích của tôi."
+      },
+      {
+        "text": "有问题就给我发消息，别客气。",
+        "pinyin": "Yǒu wèntí jiù gěi wǒ fā xiāoxi, bié kèqi.",
+        "translation": "Có vấn đề cứ nhắn cho mình, đừng khách sáo."
+      },
+      {
+        "text": "此外，手机还可以用来付钱。",
+        "pinyin": "Cǐwài, shǒujī hái kěyǐ yòng lái fù qián.",
+        "translation": "Ngoài ra, điện thoại còn dùng để trả tiền được."
+      },
+      {
+        "text": "无论多忙，我都会回复你。",
+        "pinyin": "Wúlùn duō máng, wǒ dōu huì huífù nǐ.",
+        "translation": "Dù bận đến đâu, mình cũng sẽ trả lời bạn."
+      },
+      {
+        "text": "手机没电了，我不得不早点儿回家。",
+        "pinyin": "Shǒujī méi diàn le, wǒ bùdébù zǎo diǎnr huí jiā.",
+        "translation": "Điện thoại hết pin, tôi đành phải về nhà sớm."
+      },
+      {
+        "text": "现在没有人不知道互联网。",
+        "pinyin": "Xiànzài méiyǒu rén bù zhīdào hùliánwǎng.",
+        "translation": "Bây giờ không ai là không biết Internet."
+      },
+      {
+        "text": "不好意思，信号不好，我听不清楚。",
+        "pinyin": "Bù hǎoyìsi, xìnhào bù hǎo, wǒ tīng bu qīngchu.",
+        "translation": "Xin lỗi, sóng yếu, mình nghe không rõ."
+      },
+      {
+        "text": "你查一下网址，再发送给我就是了。",
+        "pinyin": "Nǐ chá yíxià wǎngzhǐ, zài fāsòng gěi wǒ jiùshì le.",
+        "translation": "Bạn tra địa chỉ web rồi gửi cho mình là được."
+      }
+    ]
+  }
+}

@@ -1,0 +1,714 @@
+[
+  {
+    "id": "l10-q01",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 1,
+    "statement": "Câu 「天气一天比一天很暖和。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "Khung **一天比一天** đã là so sánh nên không thêm 很: 天气一天比一天暖和。",
+    "theoryTags": [
+      "ZH-GR-YI-BI-YI-L10"
+    ]
+  },
+  {
+    "id": "l10-q02",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 1,
+    "statement": "Câu 「公园里有花有草，是散步的好地方。」 đúng ngữ pháp.",
+    "answer": true,
+    "explanation": "**有花有草** là khung 有A有B với hai danh từ, nghĩa là có cả hoa lẫn cỏ.",
+    "theoryTags": [
+      "ZH-GR-YOU-A-YOU-B-L10"
+    ]
+  },
+  {
+    "id": "l10-q03",
+    "type": "true_false",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "statement": "「零下八度」 nghĩa là âm 8 độ.",
+    "answer": true,
+    "explanation": "**零下** đứng trước con số, chỉ nhiệt độ dưới 0.",
+    "theoryTags": [
+      "ZH-VO-L10"
+    ]
+  },
+  {
+    "id": "l10-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "那个地方太热了，有时候晚上的气温___高于三十五度。",
+    "options": [
+      "虽然",
+      "甚至",
+      "或者",
+      "因为"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "虽然 cần vế chuyển ý đi kèm.",
+      "2": "或者 chỉ lựa chọn.",
+      "3": "因为 nêu nguyên nhân, nhưng đây là hệ quả ở mức cao của cái nóng."
+    },
+    "explanation": "Ngay cả ban đêm cũng trên 35 độ là mức cực đoan → **甚至**.",
+    "theoryTags": [
+      "ZH-GR-SHENZHI-L10"
+    ]
+  },
+  {
+    "id": "l10-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子是正确的？",
+    "options": [
+      "他连垃圾甚至也不分开扔。",
+      "这些树叶又大又小，很好看。",
+      "经过大家的努力，江水一年比一年很干净了。",
+      "老人们在树下有说有笑地喝茶。"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "甚至 phải đứng trước 连: 他甚至连垃圾也不分开扔。",
+      "1": "Lá cái to cái nhỏ phải nói 有大有小.",
+      "2": "Bỏ 很 sau khung 一年比一年."
+    },
+    "explanation": "**有说有笑地** + động từ: vừa uống trà vừa cười nói vui vẻ.",
+    "theoryTags": [
+      "ZH-GR-YOU-A-YOU-B-L10",
+      "ZH-GR-SHENZHI-L10",
+      "ZH-GR-YI-BI-YI-L10"
+    ]
+  },
+  {
+    "id": "l10-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "爷爷对村里的___都很有感情，一棵树也不让别人动。",
+    "options": [
+      "一草一木",
+      "一问一答",
+      "一早一晚",
+      "一左一右"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "一问一答 là kẻ hỏi người đáp.",
+      "2": "一早一晚 chỉ thời gian sáng và tối.",
+      "3": "一左一右 chỉ vị trí hai bên."
+    },
+    "explanation": "Tình cảm với **mọi thứ** trong làng → 一草一木.",
+    "theoryTags": [
+      "ZH-GR-YI-A-YI-B-L10"
+    ]
+  },
+  {
+    "id": "l10-q07",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "刚才还好好的，他怎么___地哭起来了？",
+    "options": [
+      "无忧无虑",
+      "有说有笑",
+      "无缘无故",
+      "无边无际"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "无忧无虑 là vô tư, vui vẻ, không đi với khóc.",
+      "1": "有说有笑 là cười nói vui vẻ.",
+      "3": "无边无际 tả không gian mênh mông."
+    },
+    "explanation": "Đang bình thường bỗng khóc, không rõ lý do → **无缘无故**.",
+    "theoryTags": [
+      "ZH-GR-WU-A-WU-B-L10"
+    ]
+  },
+  {
+    "id": "l10-q08",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "天气预报说明天要___，你出门的时候多穿件衣服吧。",
+    "options": [
+      "降价",
+      "降落",
+      "降低",
+      "降温"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "降价 là giảm giá.",
+      "1": "降落 là hạ cánh, rơi xuống.",
+      "2": "降低 cần tân ngữ hoặc đối tượng được hạ (降低价格)."
+    },
+    "explanation": "Mặc thêm áo → trời **降温** (trở lạnh).",
+    "theoryTags": [
+      "ZH-VO-L10"
+    ]
+  },
+  {
+    "id": "l10-q09",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "这是一片很大的___，里面有老虎和熊，一般人不能随便进去。",
+    "options": [
+      "鲜花",
+      "森林",
+      "叶子",
+      "市区"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Hổ và gấu không thể sống trong \"hoa tươi\"; lượng từ cũng không hợp.",
+      "2": "叶子 là lá cây.",
+      "3": "市区 là nội thành."
+    },
+    "explanation": "Nơi rộng lớn có hổ, gấu → **森林**.",
+    "theoryTags": [
+      "ZH-VO-L10"
+    ]
+  },
+  {
+    "id": "l10-q10",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "经过几年的努力，这个区的环境___好了。",
+    "options": [
+      "一年一度",
+      "一左一右",
+      "一年比一年",
+      "一大一小"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "一年一度 là mỗi năm một lần, không chỉ mức độ.",
+      "1": "一左一右 chỉ vị trí.",
+      "3": "一大一小 chỉ hai kích cỡ."
+    },
+    "explanation": "Sự cải thiện dần qua từng năm → **一年比一年** + 好.",
+    "theoryTags": [
+      "ZH-GR-YI-BI-YI-L10"
+    ]
+  },
+  {
+    "id": "l10-q11",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "雨下得很大，我们___连门都出不去。（thậm chí）",
+    "accepted": [
+      "甚至"
+    ],
+    "explanation": "Mẫu **甚至连……都……**: thậm chí cửa cũng không ra được.",
+    "theoryTags": [
+      "ZH-GR-SHENZHI-L10"
+    ]
+  },
+  {
+    "id": "l10-q12",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "冬天快到了，天气一天___一天冷。",
+    "accepted": [
+      "比"
+    ],
+    "explanation": "Khung cố định **一天比一天**.",
+    "theoryTags": [
+      "ZH-GR-YI-BI-YI-L10"
+    ]
+  },
+  {
+    "id": "l10-q13",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "放假的时候，孩子们在农村过得无忧无___。",
+    "accepted": [
+      "虑"
+    ],
+    "explanation": "**无忧无虑**: vô tư, không lo nghĩ.",
+    "theoryTags": [
+      "ZH-GR-WU-A-WU-B-L10"
+    ]
+  },
+  {
+    "id": "l10-q14",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "那个村子后面是高高的大山，前面是一条小河，真是个有___有水的好地方。",
+    "accepted": [
+      "山"
+    ],
+    "explanation": "Phía sau là núi lớn, phía trước là sông → cụm **有山有水**.",
+    "theoryTags": [
+      "ZH-GR-YOU-A-YOU-B-L10"
+    ]
+  },
+  {
+    "id": "l10-q15",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "树下一大一小两只熊正在睡觉。",
+      "他忙得很，甚至连饭也忘了吃。",
+      "一年比一年夏天热了。",
+      "他一边一走一唱，很开心。",
+      "来种树的人有老有少。"
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "Đúng: 一大一小两只熊; 甚至连……也……; 有老有少. Câu 3 sai vì chủ ngữ 夏天 phải đứng trước khung: 夏天一年比一年热了. Câu 4 sai vì trộn khung, phải nói 一边走一边唱.",
+    "theoryTags": [
+      "ZH-GR-YI-A-YI-B-L10",
+      "ZH-GR-SHENZHI-L10",
+      "ZH-GR-YI-BI-YI-L10",
+      "ZH-GR-YOU-A-YOU-B-L10"
+    ]
+  },
+  {
+    "id": "l10-q16",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "暖和了",
+      "一天",
+      "天气",
+      "一天",
+      "比"
+    ],
+    "accepted": [
+      [
+        "天气",
+        "一天",
+        "比",
+        "一天",
+        "暖和了"
+      ]
+    ],
+    "explanation": "**Chủ ngữ + 一天比一天 + tính từ + 了**.",
+    "theoryTags": [
+      "ZH-GR-YI-BI-YI-L10"
+    ]
+  },
+  {
+    "id": "l10-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "都不流了",
+      "甚至",
+      "那里太冷了",
+      "连",
+      "河水"
+    ],
+    "accepted": [
+      [
+        "那里太冷了",
+        "甚至",
+        "连",
+        "河水",
+        "都不流了"
+      ]
+    ],
+    "explanation": "Vế nguyên nhân trước, sau đó **甚至 + 连 + danh từ + 都 + vị ngữ**.",
+    "theoryTags": [
+      "ZH-GR-SHENZHI-L10"
+    ]
+  },
+  {
+    "id": "l10-q18",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "地",
+      "大家",
+      "种树",
+      "有说有笑"
+    ],
+    "accepted": [
+      [
+        "大家",
+        "有说有笑",
+        "地",
+        "种树"
+      ]
+    ],
+    "explanation": "Cụm bốn chữ làm trạng ngữ: **chủ ngữ + 有说有笑 + 地 + động từ**.",
+    "theoryTags": [
+      "ZH-GR-YOU-A-YOU-B-L10"
+    ]
+  },
+  {
+    "id": "l10-q19",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "需要",
+      "一草一木",
+      "这里的",
+      "我们保护",
+      "都"
+    ],
+    "accepted": [
+      [
+        "这里的",
+        "一草一木",
+        "都",
+        "需要",
+        "我们保护"
+      ]
+    ],
+    "explanation": "**这里的一草一木** làm chủ ngữ, **都** đứng trước 需要.",
+    "theoryTags": [
+      "ZH-GR-YI-A-YI-B-L10"
+    ]
+  },
+  {
+    "id": "l10-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "垃圾",
+      "暖和",
+      "改变",
+      "污染",
+      "阳光",
+      "郊区"
+    ],
+    "prompt": "请把___扔到门口的桶里，别放在地上。",
+    "answer": 0,
+    "explanation": "Vật được vứt vào thùng → **垃圾** (rác).",
+    "theoryTags": [
+      "ZH-VO-L10"
+    ]
+  },
+  {
+    "id": "l10-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "垃圾",
+      "暖和",
+      "改变",
+      "污染",
+      "阳光",
+      "郊区"
+    ],
+    "prompt": "工厂搬走以后，这条河的___问题慢慢解决了。",
+    "answer": 3,
+    "explanation": "Nhà máy chuyển đi, vấn đề của sông được giải quyết → **污染问题** (vấn đề ô nhiễm).",
+    "theoryTags": [
+      "ZH-VO-L10"
+    ]
+  },
+  {
+    "id": "l10-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "垃圾",
+      "暖和",
+      "改变",
+      "污染",
+      "阳光",
+      "郊区"
+    ],
+    "prompt": "A：你怎么把花都搬到窗户旁边了？\nB：那儿的___好，花能长得更快。",
+    "answer": 4,
+    "explanation": "Cạnh cửa sổ có **阳光** (nắng) tốt, hoa lớn nhanh.",
+    "theoryTags": [
+      "ZH-VO-L10"
+    ]
+  },
+  {
+    "id": "l10-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "垃圾",
+      "暖和",
+      "改变",
+      "污染",
+      "阳光",
+      "郊区"
+    ],
+    "prompt": "A：外面冷不冷？要穿大衣吗？\nB：不用，今天很___，穿一件衬衫就行了。",
+    "answer": 1,
+    "explanation": "Sau 很, chỉ cần mặc một sơ mi → **暖和** (ấm).",
+    "theoryTags": [
+      "ZH-VO-L10"
+    ]
+  },
+  {
+    "id": "l10-q24",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "垃圾",
+      "暖和",
+      "改变",
+      "污染",
+      "阳光",
+      "郊区"
+    ],
+    "prompt": "市区的房子太贵了，所以他们打算搬到___去住。",
+    "answer": 5,
+    "explanation": "Đối lập với **市区** (nội thành) là **郊区** (ngoại ô). Từ 改变 trong ngân hàng không dùng đến.",
+    "theoryTags": [
+      "ZH-VO-L10",
+      "ZH-SK-READ-P2-L10"
+    ]
+  },
+  {
+    "id": "l10-q25",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "房间里的植物",
+    "passage": "很多人喜欢在办公室里放几盆绿色植物。植物不但好看，而且能让房间里的空气更新鲜。工作累了的时候，看一看绿色的叶子，眼睛会舒服很多。不过，不是所有的植物都适合放在房间里，有些花的香味太浓，会让人睡不好觉。",
+    "questions": [
+      {
+        "id": "l10-q25-1",
+        "prompt": "★ 根据这段话，可以知道：",
+        "options": [
+          "所有植物都适合放在房间里",
+          "植物只是为了好看",
+          "看绿叶子能让眼睛放松",
+          "花的香味对睡觉很有帮助"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài nói ngược lại: 不是所有的植物都适合.",
+          "1": "Cây còn làm không khí trong lành.",
+          "3": "Hương quá nồng khiến người ta ngủ không ngon."
+        },
+        "explanation": "看一看绿色的叶子，眼睛会舒服很多 được diễn đạt lại thành \"giúp mắt thư giãn\".",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L10",
+          "ZH-VO-L10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l10-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "山区的天气",
+    "passage": "来这里爬山的朋友请注意：山区的天气变化很快。早上可能阳光很好，到了下午就会刮大风，甚至下雨。山上的气温也比市区低得多。所以即使是夏天，也最好带一件厚一点儿的衣服。",
+    "questions": [
+      {
+        "id": "l10-q26-1",
+        "prompt": "★ 这段话主要是提醒爬山的人：",
+        "options": [
+          "注意天气变化，带好衣服",
+          "不要在夏天爬山",
+          "下午爬山比早上好",
+          "市区的天气比山上差"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài không cấm leo núi mùa hè.",
+          "2": "Buổi chiều có thể gió to, mưa.",
+          "3": "Bài chỉ so nhiệt độ, không nói thời tiết nội thành tệ hơn."
+        },
+        "explanation": "Thời tiết miền núi đổi nhanh và lạnh hơn → nên mang thêm áo.",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L10",
+          "ZH-GR-SHENZHI-L10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l10-q27",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "小村的变化",
+    "passage": "我的老家是一个小村子，村子前面有一条河。二十年前，那里有山有水，夏天孩子们常常在河里游泳。后来，附近建了几家工厂，河水一天比一天脏，鱼越来越少，甚至连河边的树也死了不少。大家这才明白，只想着赚钱，不保护环境是不行的。几年前，工厂搬走了，村里人开始打扫河边的垃圾，每年春天还一起种树。现在，河水又变干净了，很多市区的人周末都喜欢开车来这里玩儿，村里人的收入也增加了。",
+    "questions": [
+      {
+        "id": "l10-q27-1",
+        "prompt": "★ 河水为什么变脏了？",
+        "options": [
+          "孩子们常在河里游泳",
+          "村里人种了很多树",
+          "市区的人来玩儿的太多",
+          "附近建了工厂"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Trẻ bơi là chuyện trước khi sông bẩn.",
+          "1": "Trồng cây là việc làm sau này để cải thiện.",
+          "2": "Khách đến chơi sau khi sông đã sạch lại."
+        },
+        "explanation": "后来，附近建了几家工厂，河水一天比一天脏.",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L10"
+        ]
+      },
+      {
+        "id": "l10-q27-2",
+        "prompt": "★ 工厂搬走以后，村里人做了什么？",
+        "options": [
+          "在河边建了新工厂",
+          "打扫垃圾，种树",
+          "搬到市区去住",
+          "不让外面的人进村"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Không có nhà máy mới.",
+          "2": "Không nhắc đến việc chuyển đi.",
+          "3": "Ngược lại, nhiều người nội thành đến chơi."
+        },
+        "explanation": "村里人开始打扫河边的垃圾，每年春天还一起种树.",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L10",
+          "ZH-VO-L10"
+        ]
+      },
+      {
+        "id": "l10-q27-3",
+        "prompt": "★ 这段话主要想告诉我们：",
+        "options": [
+          "农村生活没有市区方便",
+          "建工厂能让大家长期富起来",
+          "保护环境对生活和收入都有好处",
+          "周末开车出去玩儿很浪费"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Không so sánh sự tiện lợi.",
+          "1": "Nhà máy làm hại sông, cây; trái ý bài.",
+          "3": "Không được nhắc đến."
+        },
+        "explanation": "Sông sạch lại, khách đến, thu nhập tăng → bảo vệ môi trường có lợi cho cả cuộc sống lẫn thu nhập.",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l10-q28",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "地球是我们共同的家。可是这些年，地球的气候发生了很大的变化，[1]。有些地方很久不下雨，有些地方却常常下大雨。很多科学家认为，这和人类的生活方式有关系。比如，[2]。空气污染了，气温也跟着升高。要解决这个问题，[3]。我们可以少开车，多坐公共汽车；离开房间的时候关灯；[4]。这些事情虽然很小，但是如果每个人都能做到，地球一定会越来越美。",
+    "options": [
+      "汽车越来越多，排出了大量脏空气",
+      "夏天一年比一年热",
+      "买东西时尽量自己带购物袋",
+      "不能只靠一个国家或者几个人"
+    ],
+    "answers": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "explanation": "[1] nêu biểu hiện của biến đổi khí hậu: mỗi năm hè một nóng. [2] sau 比如 là ví dụ về lối sống: xe ngày càng nhiều, thải khí bẩn, khớp với 空气污染了 phía sau. [3] giải quyết vấn đề không thể chỉ dựa vào một nước hay vài người. [4] tiếp chuỗi việc nhỏ ngăn cách bằng dấu chấm phẩy: tự mang túi khi mua hàng. Câu \"không cần lo\" trái với cả bài.",
+    "theoryTags": [
+      "ZH-SK-READ-P2-L10",
+      "ZH-GR-YI-BI-YI-L10",
+      "ZH-VO-L10"
+    ]
+  },
+  {
+    "id": "l10-q29",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "污染",
+    "sampleAnswers": [
+      "工厂的脏水污染了这条河。",
+      "这里的空气污染很严重。",
+      "我们不应该污染环境。"
+    ],
+    "explanation": "污染 làm động từ (污染了河水) hoặc đi trong cụm 空气污染 / 污染很严重. Viết một câu hoàn chỉnh, có dấu câu.",
+    "theoryTags": [
+      "ZH-VO-L10"
+    ]
+  },
+  {
+    "id": "l10-q30",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "暖和",
+    "sampleAnswers": [
+      "今天天气很暖和，我们去公园吧。",
+      "春天到了，天气一天比一天暖和了。",
+      "喝杯热茶暖和一下吧。"
+    ],
+    "explanation": "暖和 là tính từ (很暖和) hoặc động từ (暖和一下). Đọc là nuǎnhuo.",
+    "theoryTags": [
+      "ZH-VO-L10",
+      "ZH-GR-YI-BI-YI-L10"
+    ]
+  },
+  {
+    "id": "l10-q31",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "hsk4.writing.W2",
+    "prompt": "请以“我家乡的气候”为题，写一段话。要求：不少于80字。",
+    "minChars": 80,
+    "requiredPoints": [
+      "Quê bạn ở đâu và khí hậu chung thế nào",
+      "Đặc điểm ít nhất hai mùa (nhiệt độ, mưa, nắng, gió)",
+      "Bạn thích mùa nào và vì sao"
+    ],
+    "modelAnswers": [
+      {
+        "band": 8,
+        "text": "我的家乡在越南北部的一个小城市，那里有山有水，一年有四个季节。春天很暖和，常常下小雨，到处都是鲜花。夏天特别热，气温甚至会高于三十八摄氏度。秋天阳光很好，天气一天比一天凉快。冬天虽然不下雪，但是比较冷。我最喜欢秋天，因为空气新鲜，很适合出去走走。",
+        "notes": "Đủ ba ý, đi theo trình tự bốn mùa, dùng đúng 有山有水, 甚至, 一天比一天; câu kết nêu lý do rõ ràng."
+      }
+    ],
+    "theoryTags": [
+      "ZH-VO-L10",
+      "ZH-GR-YI-BI-YI-L10",
+      "ZH-GR-SHENZHI-L10"
+    ]
+  }
+]

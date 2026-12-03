@@ -14,6 +14,9 @@ describe("prerequisites()", () => {
     expect(prerequisites(L, "u03").map((l) => l.id)).toEqual(["u01", "u02"]);
     expect(prerequisites(L, "u01")).toEqual([]);
   });
+  it("bài nền tảng không chặn bài khác", () => {
+    expect(prerequisites([{ id: "l00", kind: "foundation" }, ...L], "u01")).toEqual([]);
+  });
   it("bài chiến thuật luôn mở", () => {
     expect(prerequisites(L, "s2")).toEqual([]);
   });

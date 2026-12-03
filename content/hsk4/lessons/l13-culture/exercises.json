@@ -1,0 +1,750 @@
+[
+  {
+    "id": "l13-q01",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "___这个节日的来历，现在有好几种说法。",
+    "options": [
+      "对于",
+      "与",
+      "拿",
+      "并"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "与 không đứng đầu câu để nêu vấn đề đang bàn.",
+      "2": "拿 phải đi với 来说.",
+      "3": "并 là liên từ nối động từ."
+    },
+    "explanation": "Nêu vấn đề được bàn đến ở đầu câu → **对于**.",
+    "theoryTags": [
+      "ZH-GR-DUIYU-YU-L13"
+    ]
+  },
+  {
+    "id": "l13-q02",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "一个人的性格常常___他小时候的生活有关。",
+    "options": [
+      "对于",
+      "而",
+      "与",
+      "把"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "对于 không tạo khuôn với 有关.",
+      "1": "而 là liên từ, không dẫn đối tượng quan hệ.",
+      "3": "把 cần động từ xử lý tân ngữ."
+    },
+    "explanation": "Khuôn **与……有关** = liên quan đến.",
+    "theoryTags": [
+      "ZH-GR-DUIYU-YU-L13"
+    ]
+  },
+  {
+    "id": "l13-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "这位作家的语言简单___有特点，所以很多人喜欢读他的文章。",
+    "options": [
+      "与",
+      "并",
+      "和",
+      "而"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "与 nối danh từ.",
+      "1": "并 nối động từ.",
+      "2": "和 không nối hai cụm tính từ làm vị ngữ như thế này."
+    },
+    "explanation": "简单 và 有特点 đều là cụm tính chất → **而**.",
+    "theoryTags": [
+      "ZH-GR-BING-ER-YU-L13"
+    ]
+  },
+  {
+    "id": "l13-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "很多节日活动都很有意思。___我们学校的文化节来说，每年都有几百人参加。",
+    "options": [
+      "对",
+      "拿",
+      "用",
+      "从"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "对…来说 nêu góc nhìn của người; 文化节 ở đây là ví dụ.",
+      "2": "Không có khuôn 用…来说 để nêu ví dụ.",
+      "3": "从…来说 là xét về phương diện nào, không dùng để chọn ví dụ minh họa."
+    },
+    "explanation": "Lấy một trường hợp làm ví dụ → **拿……来说**.",
+    "theoryTags": [
+      "ZH-GR-NA-LAISHUO-L13"
+    ]
+  },
+  {
+    "id": "l13-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "男：你不是很喜欢那本小说吗？怎么不买？\n女：喜欢是喜欢，不过我现在没有时间看。\n问：女的是什么意思？",
+    "options": [
+      "她不喜欢那本小说",
+      "她已经买了那本小说",
+      "她喜欢那本小说，但是暂时不打算看",
+      "她觉得那本小说太贵"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Cô ấy nói rõ là thích (喜欢是喜欢).",
+      "1": "Câu hỏi của người nam cho biết cô ấy chưa mua.",
+      "3": "Lý do được nêu là không có thời gian, không nhắc đến giá."
+    },
+    "explanation": "**X是X，不过……**: thừa nhận rồi nêu lý do trái chiều ở vế sau.",
+    "theoryTags": [
+      "ZH-GR-X-SHI-X-L13"
+    ]
+  },
+  {
+    "id": "l13-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "剧院的演出票三天前就卖完了，___，我们这次看不到了。",
+    "options": [
+      "也就是说",
+      "比如说",
+      "拿京剧来说",
+      "对我来说"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "比如说 dùng để nêu ví dụ.",
+      "2": "Câu không đưa ví dụ về kinh kịch.",
+      "3": "Vế sau nói về \"chúng ta\", không phải góc nhìn riêng của tôi."
+    },
+    "explanation": "Vế sau là hệ quả được rút ra → **也就是说**.",
+    "theoryTags": [
+      "ZH-GR-JIUSHISHUO-L13"
+    ]
+  },
+  {
+    "id": "l13-q07",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "为了___公司成立二十年，经理请大家一起吃饭。",
+    "options": [
+      "祝贺你",
+      "庆祝",
+      "流行",
+      "吸引"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "祝贺你 đã có tân ngữ 你, không nối được với \"công ty tròn 20 năm\".",
+      "2": "流行 là thịnh hành.",
+      "3": "吸引 là thu hút."
+    },
+    "explanation": "Ăn mừng một dịp → **庆祝**.",
+    "theoryTags": [
+      "ZH-VO-L13"
+    ]
+  },
+  {
+    "id": "l13-q08",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "这个活动对保护民族艺术___了很大的作用。",
+    "options": [
+      "举行",
+      "留下",
+      "起到",
+      "吸引"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "举行 đi với nghi lễ, cuộc họp.",
+      "1": "留下 đi với 印象, không đi với 作用 trong nghĩa này.",
+      "3": "吸引 đi với người, sự chú ý."
+    },
+    "explanation": "Kết hợp cố định: **起到……作用**.",
+    "theoryTags": [
+      "ZH-VO-L13"
+    ]
+  },
+  {
+    "id": "l13-q09",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "那次去南方旅行，当地热情的人们给我留下了很深的___。",
+    "options": [
+      "方式",
+      "特点",
+      "说法",
+      "印象"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "方式 là cách thức.",
+      "1": "特点 là đặc điểm, không đi với 给我留下 theo nghĩa này.",
+      "2": "说法 là cách nói."
+    },
+    "explanation": "Kết hợp: **给 + người + 留下很深的印象**.",
+    "theoryTags": [
+      "ZH-VO-L13"
+    ]
+  },
+  {
+    "id": "l13-q10",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "哪个句子是正确的？",
+    "options": [
+      "他对于孩子很有耐心地笑了笑。",
+      "他并参加而赢了这次比赛。",
+      "他参加并赢了这次比赛。",
+      "他参加与赢了这次比赛。"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Hành động cười hướng về một người phải dùng 对, không dùng 对于.",
+      "1": "并 đặt trước động từ đầu và 而 giữa hai động từ đều sai.",
+      "3": "与 nối danh từ, không nối hai động từ có tân ngữ như vậy."
+    },
+    "explanation": "**V + 并 + V**: 参加并赢了.",
+    "theoryTags": [
+      "ZH-GR-BING-ER-YU-L13",
+      "ZH-GR-DUIYU-YU-L13"
+    ]
+  },
+  {
+    "id": "l13-q11",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "我喜欢中国的音乐与电影。",
+      "这个晚会热闹与浪漫。",
+      "我们应该了解并保护传统艺术。",
+      "他不是演员，而是一位作家。",
+      "天气很好并公园很热闹。"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Câu đúng: 与 nối hai danh từ (音乐与电影); 并 nối hai động từ (了解并保护); khuôn 不是……而是……. Câu \"热闹与浪漫\" làm vị ngữ phải dùng 而; câu \"天气很好并公园很热闹\" sai vì 并 không nối hai câu khác chủ ngữ kiểu này.",
+    "theoryTags": [
+      "ZH-GR-BING-ER-YU-L13"
+    ]
+  },
+  {
+    "id": "l13-q12",
+    "type": "multi_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "下面哪些量词用得对？（多选）",
+    "options": [
+      "一首歌",
+      "一篇日记",
+      "一首文章",
+      "一篇小说",
+      "一首杂志"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "首 dùng cho bài hát, bài thơ; 篇 dùng cho bài văn, nhật ký, truyện. \"文章\" phải dùng 篇, \"杂志\" dùng 本.",
+    "theoryTags": [
+      "ZH-VO-L13"
+    ]
+  },
+  {
+    "id": "l13-q13",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "每个人的爱好不一样。就拿我___说吧，我最喜欢看话剧。",
+    "accepted": [
+      "来"
+    ],
+    "explanation": "Khuôn cố định **拿……来说**.",
+    "theoryTags": [
+      "ZH-GR-NA-LAISHUO-L13"
+    ]
+  },
+  {
+    "id": "l13-q14",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "过节送礼物，重要的不是东西贵不贵，___是你的心意。",
+    "accepted": [
+      "而"
+    ],
+    "explanation": "Khuôn **不是……而是……**: bác bỏ ý trước, khẳng định ý sau.",
+    "theoryTags": [
+      "ZH-GR-BING-ER-YU-L13"
+    ]
+  },
+  {
+    "id": "l13-q15",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「工作是工作，爱情是爱情。」 có ý là hai chuyện này không nên lẫn lộn.",
+    "answer": true,
+    "explanation": "Khuôn **X是X，Y是Y** vạch ranh giới giữa hai chuyện.",
+    "theoryTags": [
+      "ZH-GR-X-SHI-X-L13"
+    ]
+  },
+  {
+    "id": "l13-q16",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "很难听懂",
+      "来说",
+      "京剧",
+      "对于很多年轻人"
+    ],
+    "accepted": [
+      [
+        "对于很多年轻人",
+        "来说",
+        "京剧",
+        "很难听懂"
+      ],
+      [
+        "京剧",
+        "对于很多年轻人",
+        "来说",
+        "很难听懂"
+      ]
+    ],
+    "explanation": "**对于 + người + 来说** đứng đầu câu, sau đó là chủ đề và nhận xét. Cũng có thể đặt 京剧 lên đầu câu.",
+    "theoryTags": [
+      "ZH-GR-DUIYU-YU-L13"
+    ]
+  },
+  {
+    "id": "l13-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "与读者",
+      "下个星期",
+      "见面",
+      "那位作家",
+      "要"
+    ],
+    "accepted": [
+      [
+        "那位作家",
+        "下个星期",
+        "要",
+        "与读者",
+        "见面"
+      ],
+      [
+        "下个星期",
+        "那位作家",
+        "要",
+        "与读者",
+        "见面"
+      ],
+      [
+        "那位作家",
+        "要",
+        "下个星期",
+        "与读者",
+        "见面"
+      ]
+    ],
+    "explanation": "**Chủ ngữ + thời gian + 要 + 与 + người + động từ**: 那位作家下个星期要与读者见面。",
+    "theoryTags": [
+      "ZH-GR-DUIYU-YU-L13"
+    ]
+  },
+  {
+    "id": "l13-q18",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "拿",
+      "很有特点",
+      "我们民族的音乐",
+      "来说",
+      "就"
+    ],
+    "accepted": [
+      [
+        "就",
+        "拿",
+        "我们民族的音乐",
+        "来说",
+        "很有特点"
+      ],
+      [
+        "拿",
+        "我们民族的音乐",
+        "来说",
+        "就",
+        "很有特点"
+      ]
+    ],
+    "explanation": "**就拿 + ví dụ + 来说 + nhận xét**.",
+    "theoryTags": [
+      "ZH-GR-NA-LAISHUO-L13"
+    ]
+  },
+  {
+    "id": "l13-q19",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "我们应该",
+      "这就是说，",
+      "早一点儿",
+      "去剧院"
+    ],
+    "accepted": [
+      [
+        "这就是说，",
+        "我们应该",
+        "早一点儿",
+        "去剧院"
+      ]
+    ],
+    "explanation": "**这就是说** đứng đầu câu; phó ngữ 早一点儿 đứng trước động từ 去.",
+    "theoryTags": [
+      "ZH-GR-JIUSHISHUO-L13"
+    ]
+  },
+  {
+    "id": "l13-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "举办",
+      "印象",
+      "流利",
+      "吸引",
+      "红包",
+      "翻译"
+    ],
+    "prompt": "过年的时候，孩子们最高兴的事就是收到___。",
+    "answer": 4,
+    "explanation": "Thứ trẻ em **nhận được** dịp Tết → **红包** (lì xì).",
+    "theoryTags": [
+      "ZH-VO-L13"
+    ]
+  },
+  {
+    "id": "l13-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "举办",
+      "印象",
+      "流利",
+      "吸引",
+      "红包",
+      "翻译"
+    ],
+    "prompt": "她在中国生活了三年，现在普通话说得非常___。",
+    "answer": 2,
+    "explanation": "Sau 说得非常 cần tính từ chỉ mức độ trôi chảy → **流利**.",
+    "theoryTags": [
+      "ZH-VO-L13"
+    ]
+  },
+  {
+    "id": "l13-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "举办",
+      "印象",
+      "流利",
+      "吸引",
+      "红包",
+      "翻译"
+    ],
+    "prompt": "今年的艺术节由我们学校___，欢迎大家来参加。",
+    "answer": 0,
+    "explanation": "由 + đơn vị + động từ: đơn vị đứng ra tổ chức → **举办**.",
+    "theoryTags": [
+      "ZH-VO-L13"
+    ]
+  },
+  {
+    "id": "l13-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "举办",
+      "印象",
+      "流利",
+      "吸引",
+      "红包",
+      "翻译"
+    ],
+    "prompt": "A：这本书是法语的，你看得懂吗？\nB：我看的是___成中文的。",
+    "answer": 5,
+    "explanation": "Động từ đi với **成中文** → **翻译** (dịch thành tiếng Trung).",
+    "theoryTags": [
+      "ZH-VO-L13"
+    ]
+  },
+  {
+    "id": "l13-q24",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "举办",
+      "印象",
+      "流利",
+      "吸引",
+      "红包",
+      "翻译"
+    ],
+    "prompt": "A：你觉得昨天那场演出怎么样？\nB：很好，那位年轻演员给我的___最深。",
+    "answer": 1,
+    "explanation": "Sau 给我的 cần danh từ; kết hợp **印象最深**.",
+    "theoryTags": [
+      "ZH-VO-L13"
+    ]
+  },
+  {
+    "id": "l13-q25",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文一",
+    "passage": "很多人认为只有老人才喜欢京剧。其实，现在越来越多的年轻人也开始走进剧院。为了吸引他们，一些演员用大家熟悉的故事来演出，还在网上介绍京剧的特点。这些做法起到了很好的作用。",
+    "questions": [
+      {
+        "id": "l13-q25-1",
+        "prompt": "★ 这段话主要想告诉我们：",
+        "options": [
+          "只有老人喜欢京剧",
+          "演员不应该在网上介绍京剧",
+          "年轻人已经不去剧院了",
+          "一些新做法让更多年轻人关注京剧"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đoạn văn nói đó chỉ là suy nghĩ của nhiều người, thực tế khác.",
+          "1": "Giới thiệu trên mạng là cách làm có tác dụng tốt.",
+          "2": "Ngược lại, ngày càng nhiều người trẻ đến nhà hát."
+        },
+        "explanation": "Đoạn nêu các cách thu hút người trẻ và kết luận 这些做法起到了很好的作用.",
+        "theoryTags": [
+          "ZH-VO-L13"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l13-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文二",
+    "passage": "春节时给孩子红包是中国人的习惯。红包里的钱不一定很多，重要的是大人对孩子的祝福。现在，很多人开始用手机发红包。虽然方式变了，但是人们希望家人和朋友快乐、健康的心情没有变。",
+    "questions": [
+      {
+        "id": "l13-q26-1",
+        "prompt": "★ 根据这段话，可以知道：",
+        "options": [
+          "红包里的钱越多越好",
+          "发红包的方式有了变化",
+          "现在人们不再发红包了",
+          "只有朋友之间才发红包"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đoạn nói tiền không nhất thiết nhiều (不一定很多).",
+          "2": "Người ta vẫn phát, chỉ là bằng điện thoại.",
+          "3": "Đoạn nhắc người lớn cho trẻ em, cả gia đình và bạn bè."
+        },
+        "explanation": "Câu 很多人开始用手机发红包。虽然方式变了…… cho thấy cách phát đã đổi.",
+        "theoryTags": [
+          "ZH-VO-L13"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l13-q27",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文三",
+    "passage": "我有写日记的习惯。开始的时候，是因为老师要求我们每周写一篇文章，我觉得很麻烦。后来我发现，写日记不仅能提高语言水平，还能帮我记住那些难忘的事情。现在，每次阅读以前的日记，我都像又回到了过去。对于我来说，日记就是一位老朋友。",
+    "questions": [
+      {
+        "id": "l13-q27-1",
+        "prompt": "★ 作者一开始觉得写文章怎么样？",
+        "options": [
+          "很麻烦",
+          "很浪漫",
+          "很感人",
+          "很热闹"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đoạn không nói việc viết là lãng mạn.",
+          "2": "Không có chi tiết nói lúc đầu thấy cảm động.",
+          "3": "热闹 tả cảnh đông vui, không liên quan."
+        },
+        "explanation": "Đoạn viết: 我觉得很麻烦.",
+        "theoryTags": [
+          "ZH-VO-L13"
+        ]
+      },
+      {
+        "id": "l13-q27-2",
+        "prompt": "★ 现在对作者来说，日记：",
+        "options": [
+          "是老师给的作业",
+          "只能用来学习语言",
+          "像一位老朋友",
+          "已经没有用了"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đó chỉ là lý do lúc bắt đầu.",
+          "1": "Nhật ký còn giúp nhớ những chuyện khó quên (不仅……还……).",
+          "3": "Tác giả vẫn đọc lại và coi trọng."
+        },
+        "explanation": "Câu cuối: 对于我来说，日记就是一位老朋友.",
+        "theoryTags": [
+          "ZH-GR-DUIYU-YU-L13",
+          "ZH-VO-L13"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l13-q28",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "不同的民族有不同的节日，庆祝的方式也很不一样。[1]，有的民族喜欢在节日里唱歌跳舞，从早上一直热闹到晚上。过节不只是为了玩儿，[2]。孩子们在活动中听老人讲故事，慢慢了解自己民族的历史。现在很多年轻人在外地工作，不一定每个节日都能回家。但是对于他们来说，[3]。哪怕只是打个电话，说一声“节日快乐”，[4]。",
+    "options": [
+      "家里人听了也会很高兴",
+      "拿过节时的活动来说",
+      "节日仍然是一个想念家人的日子",
+      "而是让民族文化能传给下一代"
+    ],
+    "answers": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "explanation": "Chỗ [1]: sau nhận định chung về cách ăn mừng là ví dụ → 拿过节时的活动来说. Chỗ [2]: khuôn 不只是为了……，而是……, câu sau giải thích việc trẻ em học lịch sử. Chỗ [3]: sau 对于他们来说 và 但是 là ý ngày lễ vẫn có ý nghĩa. Chỗ [4]: sau 哪怕只是打个电话 là kết quả 家里人也会很高兴. Câu thừa nói không ăn mừng nữa, trái với cả đoạn.",
+    "theoryTags": [
+      "ZH-SK-READ-P3-L13",
+      "ZH-GR-NA-LAISHUO-L13",
+      "ZH-GR-BING-ER-YU-L13",
+      "ZH-GR-DUIYU-YU-L13"
+    ]
+  },
+  {
+    "id": "l13-q29",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 2,
+    "word": "红包",
+    "imageAlt": "Một người ông đang đưa bao lì xì màu đỏ cho cháu nhỏ.",
+    "sampleAnswers": [
+      "爷爷给了孙子一个红包。",
+      "过年的时候，孩子收到红包很高兴。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): ông đưa lì xì cho cháu. Mẫu an toàn: **A + 给 + B + 一个红包**.",
+    "theoryTags": [
+      "ZH-VO-L13"
+    ]
+  },
+  {
+    "id": "l13-q30",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "word": "演出",
+    "imageAlt": "Mấy diễn viên đang biểu diễn trên sân khấu, khán giả vỗ tay.",
+    "sampleAnswers": [
+      "他们的演出非常精彩，观众都在鼓掌。",
+      "演员们正在剧院里演出。"
+    ],
+    "explanation": "Tình huống gợi ý: diễn viên biểu diễn, khán giả vỗ tay. 演出 dùng làm động từ (**正在……演出**) hoặc danh từ (**演出很精彩**).",
+    "theoryTags": [
+      "ZH-VO-L13"
+    ]
+  },
+  {
+    "id": "l13-q31",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "prompt": "请以“我喜欢的一种艺术”为题，写一段话，不少于80字。",
+    "minChars": 80,
+    "requiredPoints": [
+      "Nói rõ bạn thích loại hình nghệ thuật nào (âm nhạc, phim, kịch, văn học…)",
+      "Nêu đặc điểm hoặc một ví dụ cụ thể",
+      "Nói nó có ảnh hưởng gì đến bạn (nên dùng 对于……来说, 拿……来说 hoặc 而)"
+    ],
+    "modelAnswers": [
+      {
+        "band": 8,
+        "text": "在很多艺术之中，我最喜欢话剧。看话剧与看电视剧很不一样，观众可以在剧院里直接看到演员的表演。拿我上个月看的那场话剧来说，故事简单而感人，很多人都哭了，我到现在还忘不了。对于我来说，话剧不只是让人放松的方式，它还让我更懂得关心身边的人。所以只要有时间，我就会去看。",
+        "notes": "Đủ ba ý, dùng **之中**, **与**, **拿……来说**, **而**, **对于我来说**; hơn 100 chữ."
+      }
+    ],
+    "theoryTags": [
+      "ZH-GR-DUIYU-YU-L13",
+      "ZH-GR-BING-ER-YU-L13",
+      "ZH-GR-NA-LAISHUO-L13",
+      "ZH-VO-L13"
+    ]
+  }
+]

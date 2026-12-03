@@ -1,0 +1,781 @@
+{
+  "id": "l16-news",
+  "objectives": [
+    "Dùng được **47 từ** của bài để kể một tin tức, nói về quy định, pháp luật và nêu quan điểm về vấn đề xã hội.",
+    "Dùng đúng vị trí phó từ **却** và phân biệt với **但是, 然而, 不过**.",
+    "Nêu nguyên nhân và kết quả theo lối trang trọng bằng **由于…，因此…**.",
+    "Nối phân câu đúng logic bằng **而, 既然, 要是, 不过, 然而**, không đặt sai vị trí chủ ngữ.",
+    "Làm **Đọc phần 3** (chọn câu điền vào bài văn) bằng cách bám liên từ, đại từ và mạch ý.",
+    "Viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về tin tức, luật lệ trong đời sống."
+  ],
+  "warmUp": "Gần đây bạn đọc được tin gì đáng chú ý? Vì sao chuyện đó xảy ra, và bạn nghĩ gì về nó? Thử nói bằng tiếng Việt theo khuôn **do… nên…, tuy nhiên…**; cuối bài bạn sẽ nói lại bằng tiếng Trung với **由于…，因此…** và **然而 / 不过**.",
+  "vocab": [
+    {
+      "id": "l16-v01",
+      "word": "社会",
+      "pos": "n",
+      "pinyin": "shèhuì",
+      "hanViet": "xã hội",
+      "meaning": "xã hội",
+      "example": "这个问题引起了社会的关心。",
+      "exampleTranslation": "Vấn đề này đã thu hút sự quan tâm của xã hội.",
+      "collocations": [
+        "社会问题",
+        "社会发展"
+      ]
+    },
+    {
+      "id": "l16-v02",
+      "word": "法律",
+      "pos": "n",
+      "pinyin": "fǎlǜ",
+      "hanViet": "pháp luật",
+      "meaning": "pháp luật, luật",
+      "example": "每个人都必须按照法律办事。",
+      "exampleTranslation": "Mọi người đều phải làm đúng pháp luật.",
+      "collocations": [
+        "按照法律",
+        "法律规定"
+      ]
+    },
+    {
+      "id": "l16-v03",
+      "word": "法",
+      "pos": "n",
+      "pinyin": "fǎ",
+      "hanViet": "pháp",
+      "meaning": "luật; phép, cách làm",
+      "example": "这个国家去年改了交通法。",
+      "exampleTranslation": "Năm ngoái nước này đã sửa luật giao thông.",
+      "collocations": [
+        "交通法",
+        "看法"
+      ]
+    },
+    {
+      "id": "l16-v04",
+      "word": "警察",
+      "pos": "n",
+      "pinyin": "jǐngchá",
+      "hanViet": "cảnh sát",
+      "meaning": "cảnh sát, công an",
+      "example": "警察很快就来到了现场。",
+      "exampleTranslation": "Cảnh sát đã nhanh chóng đến hiện trường.",
+      "collocations": [
+        "交通警察",
+        "叫警察"
+      ]
+    },
+    {
+      "id": "l16-v05",
+      "word": "规定",
+      "pos": "v/n",
+      "pinyin": "guīdìng",
+      "hanViet": "quy định",
+      "meaning": "quy định; điều quy định",
+      "example": "学校规定上课时不能用手机。",
+      "exampleTranslation": "Trường quy định không được dùng điện thoại trong giờ học.",
+      "collocations": [
+        "按照规定",
+        "新的规定"
+      ]
+    },
+    {
+      "id": "l16-v06",
+      "word": "禁止",
+      "pos": "v",
+      "pinyin": "jìnzhǐ",
+      "hanViet": "cấm chỉ",
+      "meaning": "cấm",
+      "example": "公共汽车上禁止吸烟。",
+      "exampleTranslation": "Trên xe buýt cấm hút thuốc.",
+      "collocations": [
+        "禁止停车",
+        "禁止吸烟"
+      ]
+    },
+    {
+      "id": "l16-v07",
+      "word": "改",
+      "pos": "v",
+      "pinyin": "gǎi",
+      "hanViet": "cải",
+      "meaning": "sửa, đổi",
+      "example": "由于天气不好，比赛时间改了。",
+      "exampleTranslation": "Do thời tiết xấu, giờ thi đấu đã đổi.",
+      "collocations": [
+        "改时间",
+        "改错"
+      ]
+    },
+    {
+      "id": "l16-v08",
+      "word": "进行",
+      "pos": "v",
+      "pinyin": "jìnxíng",
+      "hanViet": "tiến hành",
+      "meaning": "tiến hành",
+      "example": "警察正在对这件事进行调查。",
+      "exampleTranslation": "Cảnh sát đang tiến hành điều tra việc này.",
+      "collocations": [
+        "进行调查",
+        "进行讨论"
+      ]
+    },
+    {
+      "id": "l16-v09",
+      "word": "出现",
+      "pos": "v",
+      "pinyin": "chūxiàn",
+      "hanViet": "xuất hiện",
+      "meaning": "xuất hiện, nảy sinh",
+      "example": "最近网上出现了很多假消息。",
+      "exampleTranslation": "Gần đây trên mạng xuất hiện nhiều tin giả.",
+      "collocations": [
+        "出现问题",
+        "出现变化"
+      ]
+    },
+    {
+      "id": "l16-v10",
+      "word": "引起",
+      "pos": "v",
+      "pinyin": "yǐnqǐ",
+      "hanViet": "dẫn khởi",
+      "meaning": "gây ra, làm dấy lên",
+      "example": "这条新闻引起了很多人的注意。",
+      "exampleTranslation": "Bản tin này đã gây chú ý cho nhiều người.",
+      "collocations": [
+        "引起注意",
+        "引起讨论"
+      ]
+    },
+    {
+      "id": "l16-v11",
+      "word": "原因",
+      "pos": "n",
+      "pinyin": "yuányīn",
+      "hanViet": "nguyên nhân",
+      "meaning": "nguyên nhân, lý do",
+      "example": "警察还在调查事情的原因。",
+      "exampleTranslation": "Cảnh sát vẫn đang điều tra nguyên nhân sự việc.",
+      "collocations": [
+        "主要原因",
+        "找出原因"
+      ]
+    },
+    {
+      "id": "l16-v12",
+      "word": "由于",
+      "pos": "prep/conj",
+      "pinyin": "yóuyú",
+      "hanViet": "do vu",
+      "meaning": "do, bởi; vì",
+      "example": "由于下大雨，很多航班都晚点了。",
+      "exampleTranslation": "Do mưa lớn, nhiều chuyến bay bị trễ.",
+      "collocations": [
+        "由于天气原因",
+        "由于工作关系"
+      ]
+    },
+    {
+      "id": "l16-v13",
+      "word": "因此",
+      "pos": "conj",
+      "pinyin": "yīncǐ",
+      "hanViet": "nhân thử",
+      "meaning": "vì vậy, do đó",
+      "example": "他平时很认真，因此大家都相信他。",
+      "exampleTranslation": "Bình thường anh ấy rất nghiêm túc, vì vậy mọi người đều tin anh ấy.",
+      "collocations": [
+        "由于……，因此……",
+        "也因此"
+      ]
+    },
+    {
+      "id": "l16-v14",
+      "word": "然而",
+      "pos": "conj",
+      "pinyin": "rán’ér",
+      "hanViet": "nhiên nhi",
+      "meaning": "thế nhưng, tuy nhiên (văn viết)",
+      "example": "很多人知道这个规定，然而不是每个人都按照规定做。",
+      "exampleTranslation": "Nhiều người biết quy định này, thế nhưng không phải ai cũng làm theo.",
+      "collocations": [
+        "然而事实上",
+        "然而实际上"
+      ]
+    },
+    {
+      "id": "l16-v15",
+      "word": "不过",
+      "pos": "conj/adv",
+      "pinyin": "búguò",
+      "hanViet": "bất quá",
+      "meaning": "nhưng, có điều; chỉ, không quá",
+      "example": "这个办法很好，不过花的时间有点儿长。",
+      "exampleTranslation": "Cách này rất hay, có điều hơi tốn thời gian.",
+      "collocations": [
+        "不过话说回来",
+        "只不过"
+      ]
+    },
+    {
+      "id": "l16-v16",
+      "word": "却",
+      "pos": "adv",
+      "pinyin": "què",
+      "hanViet": "khước",
+      "meaning": "lại, vậy mà",
+      "example": "天气预报说有雨，今天却是晴天。",
+      "exampleTranslation": "Dự báo nói có mưa, hôm nay lại nắng.",
+      "collocations": [
+        "却不知道",
+        "却没有"
+      ]
+    },
+    {
+      "id": "l16-v17",
+      "word": "相反",
+      "pos": "adj/conj",
+      "pinyin": "xiāngfǎn",
+      "hanViet": "tương phản",
+      "meaning": "trái ngược; ngược lại",
+      "example": "我们两个人的看法完全相反。",
+      "exampleTranslation": "Quan điểm của hai chúng tôi hoàn toàn trái ngược.",
+      "collocations": [
+        "正好相反",
+        "相反的方向"
+      ]
+    },
+    {
+      "id": "l16-v18",
+      "word": "仍",
+      "pos": "adv",
+      "pinyin": "réng",
+      "hanViet": "nhưng",
+      "meaning": "vẫn (văn viết)",
+      "example": "事情过去了一个月，原因仍不清楚。",
+      "exampleTranslation": "Sự việc đã qua một tháng, nguyên nhân vẫn chưa rõ.",
+      "collocations": [
+        "仍有问题",
+        "仍在进行"
+      ]
+    },
+    {
+      "id": "l16-v19",
+      "word": "仍然",
+      "pos": "adv",
+      "pinyin": "réngrán",
+      "hanViet": "nhưng nhiên",
+      "meaning": "vẫn, vẫn như cũ",
+      "example": "虽然下着雪，他仍然坚持去上班。",
+      "exampleTranslation": "Tuy đang có tuyết, anh ấy vẫn kiên trì đi làm.",
+      "collocations": [
+        "仍然存在",
+        "仍然坚持"
+      ]
+    },
+    {
+      "id": "l16-v20",
+      "word": "目前",
+      "pos": "n",
+      "pinyin": "mùqián",
+      "hanViet": "mục tiền",
+      "meaning": "hiện nay, trước mắt",
+      "example": "目前还没有人知道结果。",
+      "exampleTranslation": "Hiện nay chưa ai biết kết quả.",
+      "collocations": [
+        "到目前为止",
+        "目前的情况"
+      ]
+    },
+    {
+      "id": "l16-v21",
+      "word": "当时",
+      "pos": "n",
+      "pinyin": "dāngshí",
+      "hanViet": "đương thời",
+      "meaning": "lúc đó, khi ấy",
+      "example": "事情发生的时候，我当时不在家。",
+      "exampleTranslation": "Khi sự việc xảy ra, lúc đó tôi không ở nhà.",
+      "collocations": [
+        "当时的情况",
+        "当时的想法"
+      ]
+    },
+    {
+      "id": "l16-v22",
+      "word": "此次",
+      "pos": "phr",
+      "pinyin": "cǐ cì",
+      "hanViet": "thử thứ",
+      "meaning": "lần này (trang trọng, hay gặp trong tin tức)",
+      "example": "此次活动一共有三百人参加。",
+      "exampleTranslation": "Hoạt động lần này có tổng cộng ba trăm người tham gia.",
+      "collocations": [
+        "此次会议",
+        "此次活动"
+      ]
+    },
+    {
+      "id": "l16-v23",
+      "word": "从此",
+      "pos": "adv",
+      "pinyin": "cóngcǐ",
+      "hanViet": "tòng thử",
+      "meaning": "từ đó, từ đấy",
+      "example": "那件事以后，他从此不再喝酒开车了。",
+      "exampleTranslation": "Sau việc đó, từ đấy anh ấy không còn uống rượu lái xe nữa.",
+      "collocations": [
+        "从此以后",
+        "从此开始"
+      ]
+    },
+    {
+      "id": "l16-v24",
+      "word": "从中",
+      "pos": "adv",
+      "pinyin": "cóngzhōng",
+      "hanViet": "tòng trung",
+      "meaning": "từ trong đó, qua đó",
+      "example": "读新闻不但能了解社会，还能从中学到很多知识。",
+      "exampleTranslation": "Đọc tin tức không những hiểu xã hội mà còn học được nhiều kiến thức từ đó.",
+      "collocations": [
+        "从中学到",
+        "从中发现"
+      ]
+    },
+    {
+      "id": "l16-v25",
+      "word": "不断",
+      "pos": "adv/v",
+      "pinyin": "búduàn",
+      "hanViet": "bất đoạn",
+      "meaning": "không ngừng, liên tục",
+      "example": "随着社会的发展，人们的生活水平不断提高。",
+      "exampleTranslation": "Cùng với sự phát triển của xã hội, mức sống của người dân không ngừng được nâng cao.",
+      "collocations": [
+        "不断发展",
+        "不断增加"
+      ]
+    },
+    {
+      "id": "l16-v26",
+      "word": "通过",
+      "pos": "v/prep",
+      "pinyin": "tōngguò",
+      "hanViet": "thông qua",
+      "meaning": "qua, thông qua; vượt qua, đỗ",
+      "example": "我们通过互联网了解世界上发生的事情。",
+      "exampleTranslation": "Chúng ta tìm hiểu chuyện xảy ra trên thế giới qua Internet.",
+      "collocations": [
+        "通过考试",
+        "通过调查"
+      ]
+    },
+    {
+      "id": "l16-v27",
+      "word": "表示",
+      "pos": "v",
+      "pinyin": "biǎoshì",
+      "hanViet": "biểu thị",
+      "meaning": "bày tỏ, cho biết; có nghĩa là",
+      "example": "很多市民表示支持这个新规定。",
+      "exampleTranslation": "Nhiều người dân thành phố cho biết ủng hộ quy định mới này.",
+      "collocations": [
+        "表示感谢",
+        "表示支持"
+      ]
+    },
+    {
+      "id": "l16-v28",
+      "word": "说明",
+      "pos": "v/n",
+      "pinyin": "shuōmíng",
+      "hanViet": "thuyết minh",
+      "meaning": "giải thích rõ; cho thấy; bản hướng dẫn",
+      "example": "这个数字说明喜欢看网上新闻的人越来越多。",
+      "exampleTranslation": "Con số này cho thấy người thích xem tin trên mạng ngày càng nhiều.",
+      "collocations": [
+        "说明原因",
+        "使用说明"
+      ]
+    },
+    {
+      "id": "l16-v29",
+      "word": "证明",
+      "pos": "v/n",
+      "pinyin": "zhèngmíng",
+      "hanViet": "chứng minh",
+      "meaning": "chứng minh; giấy chứng nhận",
+      "example": "事实证明，他当时说的话是对的。",
+      "exampleTranslation": "Sự thật chứng minh lời anh ấy nói lúc đó là đúng.",
+      "collocations": [
+        "事实证明",
+        "收入证明"
+      ]
+    },
+    {
+      "id": "l16-v30",
+      "word": "指",
+      "pos": "v",
+      "pinyin": "zhǐ",
+      "hanViet": "chỉ",
+      "meaning": "chỉ (tay); ý muốn nói, nói đến",
+      "example": "文章里说的“低头族”指的是常常低头看手机的人。",
+      "exampleTranslation": "\"Tộc cúi đầu\" trong bài là chỉ những người hay cúi đầu xem điện thoại.",
+      "collocations": [
+        "指的是",
+        "用手指着"
+      ]
+    },
+    {
+      "id": "l16-v31",
+      "word": "指出",
+      "pos": "v",
+      "pinyin": "zhǐchū",
+      "hanViet": "chỉ xuất",
+      "meaning": "chỉ ra, nêu rõ",
+      "example": "报告指出，年轻人睡觉的时间越来越少。",
+      "exampleTranslation": "Báo cáo chỉ ra rằng thời gian ngủ của người trẻ ngày càng ít.",
+      "collocations": [
+        "专家指出",
+        "指出问题"
+      ]
+    },
+    {
+      "id": "l16-v32",
+      "word": "提出",
+      "pos": "v",
+      "pinyin": "tíchū",
+      "hanViet": "đề xuất",
+      "meaning": "nêu ra, đưa ra",
+      "example": "会上有人提出了一个新的办法。",
+      "exampleTranslation": "Trong cuộc họp có người đưa ra một cách làm mới.",
+      "collocations": [
+        "提出意见",
+        "提出问题"
+      ]
+    },
+    {
+      "id": "l16-v33",
+      "word": "提到",
+      "pos": "v",
+      "pinyin": "tídào",
+      "hanViet": "đề đáo",
+      "meaning": "nhắc đến, đề cập",
+      "example": "新闻里提到了我们的城市。",
+      "exampleTranslation": "Bản tin có nhắc đến thành phố của chúng tôi.",
+      "collocations": [
+        "上面提到的",
+        "很少提到"
+      ]
+    },
+    {
+      "id": "l16-v34",
+      "word": "看法",
+      "pos": "n",
+      "pinyin": "kànfǎ",
+      "hanViet": "khán pháp",
+      "meaning": "cách nhìn, quan điểm",
+      "example": "对这个问题，每个人的看法都不一样。",
+      "exampleTranslation": "Về vấn đề này, quan điểm mỗi người mỗi khác.",
+      "collocations": [
+        "谈谈看法",
+        "我的看法"
+      ]
+    },
+    {
+      "id": "l16-v35",
+      "word": "想法",
+      "pos": "n",
+      "pinyin": "xiǎngfǎ",
+      "hanViet": "tưởng pháp",
+      "meaning": "ý nghĩ, suy nghĩ",
+      "example": "你有什么想法，可以告诉我们。",
+      "exampleTranslation": "Bạn có suy nghĩ gì thì có thể nói với chúng tôi.",
+      "collocations": [
+        "一个新想法",
+        "当时的想法"
+      ]
+    },
+    {
+      "id": "l16-v36",
+      "word": "意见",
+      "pos": "n",
+      "pinyin": "yìjiàn",
+      "hanViet": "ý kiến",
+      "meaning": "ý kiến (đóng góp); điều phàn nàn",
+      "example": "欢迎大家对我们的工作提出意见。",
+      "exampleTranslation": "Hoan nghênh mọi người góp ý cho công việc của chúng tôi.",
+      "collocations": [
+        "提意见",
+        "对他有意见"
+      ]
+    },
+    {
+      "id": "l16-v37",
+      "word": "主意",
+      "pos": "n",
+      "pinyin": "zhǔyi",
+      "hanViet": "chủ ý",
+      "meaning": "ý hay, kế, cách giải quyết",
+      "example": "这是个好主意，我们试试吧。",
+      "exampleTranslation": "Ý này hay đấy, chúng ta thử xem.",
+      "collocations": [
+        "出主意",
+        "拿主意"
+      ]
+    },
+    {
+      "id": "l16-v38",
+      "word": "肯定",
+      "pos": "v/adj/adv",
+      "pinyin": "kěndìng",
+      "hanViet": "khẳng định",
+      "meaning": "khẳng định, công nhận; chắc chắn",
+      "example": "他的工作得到了大家的肯定。",
+      "exampleTranslation": "Công việc của anh ấy được mọi người công nhận.",
+      "collocations": [
+        "肯定的回答",
+        "得到肯定"
+      ]
+    },
+    {
+      "id": "l16-v39",
+      "word": "是否",
+      "pos": "adv",
+      "pinyin": "shìfǒu",
+      "hanViet": "thị phủ",
+      "meaning": "có … hay không",
+      "example": "记者问他是否同意这个看法。",
+      "exampleTranslation": "Phóng viên hỏi anh ấy có đồng ý với quan điểm này không.",
+      "collocations": [
+        "是否同意",
+        "是否需要"
+      ]
+    },
+    {
+      "id": "l16-v40",
+      "word": "能否",
+      "pos": "phr",
+      "pinyin": "néng fǒu",
+      "hanViet": "năng phủ",
+      "meaning": "có thể … hay không",
+      "example": "能否解决问题，要看大家的态度。",
+      "exampleTranslation": "Có giải quyết được vấn đề hay không còn tùy thái độ của mọi người.",
+      "collocations": [
+        "能否成功",
+        "能否参加"
+      ]
+    },
+    {
+      "id": "l16-v41",
+      "word": "判断",
+      "pos": "v",
+      "pinyin": "pànduàn",
+      "hanViet": "phán đoán",
+      "meaning": "phán đoán, đánh giá",
+      "example": "网上的消息很多，我们要学会判断真假。",
+      "exampleTranslation": "Tin trên mạng rất nhiều, ta phải học cách phân biệt thật giả.",
+      "collocations": [
+        "判断对错",
+        "作出判断"
+      ]
+    },
+    {
+      "id": "l16-v42",
+      "word": "关键",
+      "pos": "n/adj",
+      "pinyin": "guānjiàn",
+      "hanViet": "quan kiện",
+      "meaning": "mấu chốt; then chốt",
+      "example": "解决这个问题的关键是互相理解。",
+      "exampleTranslation": "Mấu chốt để giải quyết vấn đề này là hiểu nhau.",
+      "collocations": [
+        "关键问题",
+        "关键时候"
+      ]
+    },
+    {
+      "id": "l16-v43",
+      "word": "重点",
+      "pos": "n/adv",
+      "pinyin": "zhòngdiǎn",
+      "hanViet": "trọng điểm",
+      "meaning": "trọng tâm; (làm) có trọng điểm",
+      "example": "这篇报道的重点是食品安全。",
+      "exampleTranslation": "Trọng tâm của bài phóng sự này là an toàn thực phẩm.",
+      "collocations": [
+        "工作重点",
+        "重点介绍"
+      ]
+    },
+    {
+      "id": "l16-v44",
+      "word": "重视",
+      "pos": "v",
+      "pinyin": "zhòngshì",
+      "hanViet": "trọng thị",
+      "meaning": "coi trọng, chú trọng",
+      "example": "现在人们越来越重视环境问题。",
+      "exampleTranslation": "Hiện nay người ta ngày càng coi trọng vấn đề môi trường.",
+      "collocations": [
+        "重视教育",
+        "受到重视"
+      ]
+    },
+    {
+      "id": "l16-v45",
+      "word": "真正",
+      "pos": "adj/adv",
+      "pinyin": "zhēnzhèng",
+      "hanViet": "chân chính",
+      "meaning": "thật sự, đích thực",
+      "example": "看了这篇报道，我才真正了解了他们的生活。",
+      "exampleTranslation": "Đọc bài phóng sự này tôi mới thật sự hiểu cuộc sống của họ.",
+      "collocations": [
+        "真正的原因",
+        "真正的朋友"
+      ]
+    },
+    {
+      "id": "l16-v46",
+      "word": "实在",
+      "pos": "adj/adv",
+      "pinyin": "shízài",
+      "hanViet": "thực tại",
+      "meaning": "thật thà; thật là, quả thực",
+      "example": "这件事实在让人难以相信。",
+      "exampleTranslation": "Việc này quả thực khiến người ta khó tin.",
+      "collocations": [
+        "实在太忙",
+        "为人实在"
+      ]
+    },
+    {
+      "id": "l16-v47",
+      "word": "完全",
+      "pos": "adj/adv",
+      "pinyin": "wánquán",
+      "hanViet": "hoàn toàn",
+      "meaning": "đầy đủ; hoàn toàn",
+      "example": "网上的说法并不完全正确。",
+      "exampleTranslation": "Cách nói trên mạng không hoàn toàn đúng.",
+      "collocations": [
+        "完全同意",
+        "完全不同"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l16-apply-1",
+      "title": "Viết đoạn văn về một quy định mới (Viết phần 2)",
+      "mode": "writing",
+      "situation": "Khu bạn ở vừa có quy định mới về việc giữ yên tĩnh buổi tối. Diễn đàn cư dân mời mọi người viết một đoạn ngắn nêu ý kiến.",
+      "prompt": "请以“我对一个新规定的看法”为题写一段话：这个规定是什么，为什么会有这个规定，你同意不同意。要求：不少于80字。",
+      "register": "formal",
+      "minChars": 80,
+      "mustUse": [
+        "由于…，因此…",
+        "却",
+        "不过 / 然而"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Câu đầu nói rõ **quy định gì** (…规定… / …禁止…).",
+        "Nêu nguyên nhân bằng **由于…，因此…**.",
+        "Có một chỗ chuyển ý bằng **不过 / 然而** (đứng đầu phân câu) hoặc **却** (đứng sau chủ ngữ).",
+        "Có câu nêu quan điểm rõ ràng (**我的看法是… / 我完全同意…**).",
+        "Dùng ít nhất 5 từ mới của bài (规定, 禁止, 原因, 重视, 意见, 目前…)."
+      ],
+      "modelAnswer": "最近，我们小区有了一个新规定：晚上十点以后禁止在楼下大声唱歌、跳舞。由于很多老人和孩子睡得早，因此这个问题引起了大家的重视。有些人开始时不太愿意，现在却也习惯了。我完全同意这个规定，因为安静的环境对每个人都很重要。不过，我希望小区能提供一个房间，让喜欢唱歌的人也有地方活动。",
+      "modelNotes": "Bố cục 4 bước: **quy định → nguyên nhân (由于…因此…) → thay đổi (…却…) → quan điểm và đề nghị (不过…)**. Câu cuối vừa đồng ý vừa bổ sung, nghe chín chắn hơn là chỉ khen hoặc chê.",
+      "theoryTags": [
+        "ZH-GR-YOUYU-L16",
+        "ZH-GR-QUE-L16",
+        "ZH-GR-RANER-BUGUO-L16",
+        "ZH-VO-L16"
+      ]
+    },
+    {
+      "id": "l16-apply-2",
+      "title": "Trả lời câu hỏi về tin tức (đề nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Phần cuối đề nói yêu cầu trả lời câu hỏi. Phần này có 2 câu; thời gian chuẩn bị 3,5 phút, nói 2 phút mỗi câu. Hãy luyện một câu: ghi vài từ khóa rồi nói liền mạch.",
+      "prompt": "你平时通过什么方法了解新闻？你认为网上的消息都可以相信吗？为什么？",
+      "register": "informal",
+      "mustUse": [
+        "通过",
+        "要是…就…",
+        "然而 / 不过"
+      ],
+      "checklist": [
+        "Trả lời đủ **cả ba ý**: cách xem tin, có tin được không, vì sao.",
+        "Dùng **通过** để nói phương tiện.",
+        "Nêu mặt tốt rồi chuyển ý bằng **不过 / 然而**.",
+        "Có **một ví dụ cụ thể** về một tin sai hoặc chưa rõ.",
+        "Có câu giả định **要是…，就…** và câu kết nhắc lại quan điểm."
+      ],
+      "modelAnswer": "我平时主要通过手机了解新闻。每天早上坐地铁的时候，我都会看一看国内和国外发生了什么事。用手机看新闻很方便，也很快，不过，我认为网上的消息不能完全相信。由于每个人都可以在网上发消息，因此有些内容是假的。比如说，有一次我看到一条消息，说我们城市的地铁要停一个星期。很多朋友都很着急，后来才知道，只是一个车站要停两天。从那以后，我看到让人吃惊的消息，不会马上相信，也不会马上发给别人。我的办法是：先看看是谁说的，再找一找别的报道。要是只有一个地方提到这件事，我就再等一等。总之，互联网给我们带来了方便，然而能否判断真假，关键还要看我们自己。",
+      "modelNotes": "Khung: **cách xem → ưu điểm, 不过 → nguyên nhân → 比如说 + chuyện cụ thể → cách làm của tôi (要是…就…) → 总之**. Câu chuyện giúp kéo đủ thời gian mà không cần ý trừu tượng.",
+      "theoryTags": [
+        "ZH-GR-RANER-BUGUO-L16",
+        "ZH-GR-YOUYU-L16",
+        "ZH-GR-JIRAN-YAOSHI-L16",
+        "ZH-VO-L16"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**却** là phó từ: đứng **sau chủ ngữ**, trước vị ngữ (他**却**不知道), không đứng trước chủ ngữ.",
+      "**由于** nêu nguyên nhân (văn viết): 由于 + danh từ, hoặc 由于 + mệnh đề，**因此 / 所以** + kết quả.",
+      "**因此** đứng ở vế kết quả; đừng dùng nó để mở vế nguyên nhân.",
+      "**然而** trang trọng, chuyển ý rõ; **不过** khẩu ngữ, nhẹ, thường để bổ sung một hạn chế. Cả hai đứng đầu phân câu sau.",
+      "**而** nối đối chiếu, 不是…而是…, hai tính từ; **không** nối hai danh từ.",
+      "**既然** + sự thật đã biết，就 + đề nghị / kết luận; **要是** + giả định，就 + kết quả.",
+      "Phân biệt **看法** (quan điểm), **想法** (ý nghĩ), **意见** (ý kiến góp ý), **主意** (cách giải quyết).",
+      "Đọc phần 3: nhìn **liên từ đi cặp → từ thay thế (这, 他们…) → mạch ý**, rồi đọc lại cả đoạn."
+    ],
+    "phrases": [
+      {
+        "text": "由于天气原因，比赛改到明天进行。",
+        "pinyin": "Yóuyú tiānqì yuányīn, bǐsài gǎi dào míngtiān jìnxíng.",
+        "translation": "Do thời tiết, trận đấu chuyển sang ngày mai."
+      },
+      {
+        "text": "这件事引起了社会的重视。",
+        "pinyin": "Zhè jiàn shì yǐnqǐle shèhuì de zhòngshì.",
+        "translation": "Việc này đã khiến xã hội coi trọng."
+      },
+      {
+        "text": "大家都知道这个规定，他却说没听过。",
+        "pinyin": "Dàjiā dōu zhīdào zhège guīdìng, tā què shuō méi tīngguo.",
+        "translation": "Ai cũng biết quy định này, anh ta lại bảo chưa nghe."
+      },
+      {
+        "text": "我同意你的看法，不过还有一个问题。",
+        "pinyin": "Wǒ tóngyì nǐ de kànfǎ, búguò hái yǒu yí ge wèntí.",
+        "translation": "Tôi đồng ý với quan điểm của bạn, có điều còn một vấn đề."
+      },
+      {
+        "text": "既然已经规定了，我们就应该按照规定做。",
+        "pinyin": "Jìrán yǐjīng guīdìng le, wǒmen jiù yīnggāi ànzhào guīdìng zuò.",
+        "translation": "Đã quy định rồi thì chúng ta nên làm theo."
+      },
+      {
+        "text": "要是你有更好的主意，就提出来吧。",
+        "pinyin": "Yàoshi nǐ yǒu gèng hǎo de zhǔyi, jiù tí chūlai ba.",
+        "translation": "Nếu bạn có cách hay hơn thì cứ nêu ra."
+      },
+      {
+        "text": "解决问题的关键是大家的态度。",
+        "pinyin": "Jiějué wèntí de guānjiàn shì dàjiā de tàidu.",
+        "translation": "Mấu chốt giải quyết vấn đề là thái độ của mọi người."
+      }
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { compareToTarget } from "@/lib/speech/browser-stt";
 import { buildSpeakingPrompt, GradeSpeakingMetaSchema, normalizeShadow, normalizeSpeaking, type SpeakingFeedbackOutput } from "@/lib/ai/speaking";
-import { segmentsFor } from "@/components/speaking/speaking-session";
+import { segmentsFor } from "@/lib/speech/segments";
 import { QuestionSchema } from "@/schemas/question";
 
 describe("compareToTarget() — so câu nói với câu mẫu", () => {

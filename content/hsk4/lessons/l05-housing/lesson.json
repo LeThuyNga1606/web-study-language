@@ -1,0 +1,949 @@
+{
+  "id": "l05-housing",
+  "objectives": [
+    "Dùng **lượng từ mượn từ danh từ** (一脸汗, 一手泥, 两盒牛奶, 一屋子人, 一桌子菜) và hiểu vì sao kiểu \"đầy khắp\" thường chỉ đi với 一.",
+    "Dùng đúng các giới từ **将 / 由 / 叫 / 让** và viết được câu bị động **chủ ngữ + 叫/让 + người gây ra + động từ + thành phần khác**.",
+    "Nói được **làm nổi / không làm nổi, hết / không hết** bằng bổ ngữ khả năng **V得了 / V不了**, và chấp nhận một điều chưa vừa ý bằng **X就X（点儿）吧**.",
+    "Nắm 59 mục từ về nhà ở, thuê nhà, đồ dùng và việc nhà (房东, 房租, 收拾, 修理, 钥匙…), phân biệt các cặp dễ nhầm như 空 kōng / kòng, 修 / 修理, 掉 / 扔.",
+    "Luyện **Viết P1** (看图，用词造句): nhìn tranh và dùng từ cho sẵn đặt một câu đúng, đủ ý.",
+    "Viết đoạn văn **≥ 80 chữ** về một lần thuê nhà hoặc căn phòng của mình, và trả lời miệng câu hỏi về việc ở ký túc xá hay thuê nhà."
+  ],
+  "warmUp": "Bạn muốn thuê một căn phòng. Phòng thứ nhất rẻ nhưng xa trường, phòng thứ hai gần trường nhưng đắt. Bạn chọn phòng nào? Nếu muốn nói \"**đắt thì đắt vậy**\", \"đồ này **một mình tôi chuyển không nổi**\" hay \"chìa khóa **bị em trai lấy đi rồi**\" thì tiếng Trung nói thế nào?",
+  "vocab": [
+    {
+      "id": "l05-v01",
+      "word": "厨房",
+      "pos": "n",
+      "pinyin": "chúfáng",
+      "hanViet": "trù phòng",
+      "meaning": "nhà bếp, phòng bếp",
+      "example": "妈妈正在厨房里做饭。",
+      "exampleTranslation": "Mẹ đang nấu cơm trong bếp.",
+      "collocations": [
+        "厨房很干净",
+        "在厨房做饭"
+      ]
+    },
+    {
+      "id": "l05-v02",
+      "word": "客厅",
+      "pos": "n",
+      "pinyin": "kètīng",
+      "hanViet": "khách sảnh",
+      "meaning": "phòng khách",
+      "example": "我们家的客厅又大又亮。",
+      "exampleTranslation": "Phòng khách nhà tôi vừa rộng vừa sáng.",
+      "collocations": [
+        "打扫客厅",
+        "客厅的沙发"
+      ]
+    },
+    {
+      "id": "l05-v03",
+      "word": "厕所",
+      "pos": "n",
+      "pinyin": "cèsuǒ",
+      "hanViet": "xí sở",
+      "meaning": "nhà vệ sinh (nói lịch sự hơn: 洗手间)",
+      "example": "请问，厕所在哪儿？",
+      "exampleTranslation": "Xin hỏi nhà vệ sinh ở đâu?",
+      "collocations": [
+        "上厕所",
+        "公共厕所"
+      ]
+    },
+    {
+      "id": "l05-v04",
+      "word": "院子",
+      "pos": "n",
+      "pinyin": "yuànzi",
+      "hanViet": "viện tử",
+      "meaning": "sân (có tường, rào bao quanh)",
+      "example": "奶奶在院子里种了很多花。",
+      "exampleTranslation": "Bà trồng rất nhiều hoa ở ngoài sân.",
+      "collocations": [
+        "小院子",
+        "在院子里玩儿"
+      ]
+    },
+    {
+      "id": "l05-v05",
+      "word": "窗",
+      "pos": "n",
+      "pinyin": "chuāng",
+      "hanViet": "song",
+      "meaning": "cửa sổ (thường đi trong từ ghép)",
+      "example": "他坐在窗前看书。",
+      "exampleTranslation": "Anh ấy ngồi đọc sách trước cửa sổ.",
+      "collocations": [
+        "窗前",
+        "车窗"
+      ]
+    },
+    {
+      "id": "l05-v06",
+      "word": "窗户",
+      "pos": "n",
+      "pinyin": "chuānghu",
+      "hanViet": "song hộ",
+      "meaning": "cửa sổ",
+      "example": "外面下雨了，快把窗户关上。",
+      "exampleTranslation": "Ngoài trời mưa rồi, mau đóng cửa sổ lại.",
+      "collocations": [
+        "打开窗户",
+        "擦窗户"
+      ]
+    },
+    {
+      "id": "l05-v07",
+      "word": "底",
+      "pos": "n",
+      "pinyin": "dǐ",
+      "hanViet": "để",
+      "meaning": "đáy; cuối (tháng, năm)",
+      "example": "房租要在月底以前交。",
+      "exampleTranslation": "Tiền nhà phải nộp trước cuối tháng.",
+      "collocations": [
+        "月底",
+        "年底"
+      ]
+    },
+    {
+      "id": "l05-v08",
+      "word": "底下",
+      "pos": "n",
+      "pinyin": "dǐxia",
+      "hanViet": "để hạ",
+      "meaning": "bên dưới, phía dưới",
+      "example": "你的鞋在床底下。",
+      "exampleTranslation": "Giày của bạn ở dưới gầm giường.",
+      "collocations": [
+        "床底下",
+        "桌子底下"
+      ]
+    },
+    {
+      "id": "l05-v09",
+      "word": "周围",
+      "pos": "n",
+      "pinyin": "zhōuwéi",
+      "hanViet": "chu vi",
+      "meaning": "xung quanh",
+      "example": "我家周围有超市，也有公园。",
+      "exampleTranslation": "Xung quanh nhà tôi có siêu thị, cũng có công viên.",
+      "collocations": [
+        "周围的环境",
+        "学校周围"
+      ]
+    },
+    {
+      "id": "l05-v10",
+      "word": "地址",
+      "pos": "n",
+      "pinyin": "dìzhǐ",
+      "hanViet": "địa chỉ",
+      "meaning": "địa chỉ",
+      "example": "请把你的地址发给我。",
+      "exampleTranslation": "Hãy gửi địa chỉ của bạn cho tôi.",
+      "collocations": [
+        "家庭地址",
+        "填写地址"
+      ]
+    },
+    {
+      "id": "l05-v11",
+      "word": "租",
+      "pos": "v",
+      "pinyin": "zū",
+      "hanViet": "tô",
+      "meaning": "thuê; cho thuê",
+      "example": "我在公司附近租了一套房子。",
+      "exampleTranslation": "Tôi thuê một căn nhà gần công ty.",
+      "collocations": [
+        "租房子",
+        "租车"
+      ]
+    },
+    {
+      "id": "l05-v12",
+      "word": "出租",
+      "pos": "v",
+      "pinyin": "chūzū",
+      "hanViet": "xuất tô",
+      "meaning": "cho thuê",
+      "example": "这套房子现在向外出租。",
+      "exampleTranslation": "Căn nhà này hiện đang cho thuê.",
+      "collocations": [
+        "房屋出租",
+        "出租给学生"
+      ]
+    },
+    {
+      "id": "l05-v13",
+      "word": "房东",
+      "pos": "n",
+      "pinyin": "fángdōng",
+      "hanViet": "phòng đông",
+      "meaning": "chủ nhà (cho thuê)",
+      "example": "房东对我们很客气。",
+      "exampleTranslation": "Chủ nhà rất lịch sự với chúng tôi.",
+      "collocations": [
+        "联系房东",
+        "女房东"
+      ]
+    },
+    {
+      "id": "l05-v14",
+      "word": "房租",
+      "pos": "n",
+      "pinyin": "fángzū",
+      "hanViet": "phòng tô",
+      "meaning": "tiền thuê nhà",
+      "example": "这儿的房租一个月两千块。",
+      "exampleTranslation": "Tiền thuê nhà ở đây là hai nghìn tệ một tháng.",
+      "collocations": [
+        "交房租",
+        "房租很贵"
+      ]
+    },
+    {
+      "id": "l05-v15",
+      "word": "家具",
+      "pos": "n",
+      "pinyin": "jiājù",
+      "hanViet": "gia cụ",
+      "meaning": "đồ đạc, đồ nội thất (danh từ tập hợp)",
+      "example": "房间里的家具都是新的。",
+      "exampleTranslation": "Đồ đạc trong phòng đều mới.",
+      "collocations": [
+        "买家具",
+        "一套家具"
+      ]
+    },
+    {
+      "id": "l05-v16",
+      "word": "上门",
+      "pos": "v",
+      "pinyin": "shàngmén",
+      "hanViet": "thượng môn",
+      "meaning": "đến tận nhà",
+      "example": "师傅下午上门修空调。",
+      "exampleTranslation": "Chiều nay thợ đến tận nhà sửa điều hòa.",
+      "collocations": [
+        "上门服务",
+        "送货上门"
+      ]
+    },
+    {
+      "id": "l05-v17",
+      "word": "邀请",
+      "pos": "v/n",
+      "pinyin": "yāoqǐng",
+      "hanViet": "yêu thỉnh",
+      "meaning": "mời; lời mời (trang trọng)",
+      "example": "搬家以后，我邀请朋友来家里吃饭。",
+      "exampleTranslation": "Sau khi chuyển nhà, tôi mời bạn bè đến nhà ăn cơm.",
+      "collocations": [
+        "邀请朋友",
+        "接受邀请"
+      ]
+    },
+    {
+      "id": "l05-v18",
+      "word": "钥匙",
+      "pos": "n",
+      "pinyin": "yàoshi",
+      "hanViet": "thược thi",
+      "meaning": "chìa khóa",
+      "example": "我把钥匙忘在办公室了。",
+      "exampleTranslation": "Tôi để quên chìa khóa ở văn phòng rồi.",
+      "collocations": [
+        "一把钥匙",
+        "带钥匙"
+      ]
+    },
+    {
+      "id": "l05-v19",
+      "word": "镜子",
+      "pos": "n",
+      "pinyin": "jìngzi",
+      "hanViet": "kính tử",
+      "meaning": "cái gương",
+      "example": "她正在照镜子。",
+      "exampleTranslation": "Cô ấy đang soi gương.",
+      "collocations": [
+        "照镜子",
+        "一面镜子"
+      ]
+    },
+    {
+      "id": "l05-v20",
+      "word": "桶",
+      "pos": "n",
+      "pinyin": "tǒng",
+      "hanViet": "dũng",
+      "meaning": "cái thùng, cái xô (cũng dùng làm lượng từ)",
+      "example": "请把脏水倒进那个桶里。",
+      "exampleTranslation": "Hãy đổ nước bẩn vào cái xô kia.",
+      "collocations": [
+        "水桶",
+        "一桶水"
+      ]
+    },
+    {
+      "id": "l05-v21",
+      "word": "烟",
+      "pos": "n",
+      "pinyin": "yān",
+      "hanViet": "yên",
+      "meaning": "khói; thuốc lá",
+      "example": "厨房里全是烟，快开窗户。",
+      "exampleTranslation": "Trong bếp toàn là khói, mau mở cửa sổ.",
+      "collocations": [
+        "抽烟",
+        "一支烟"
+      ]
+    },
+    {
+      "id": "l05-v22",
+      "word": "火",
+      "pos": "n/adj",
+      "pinyin": "huǒ",
+      "hanViet": "hỏa",
+      "meaning": "lửa; (khẩu ngữ) đắt khách, nổi tiếng",
+      "example": "做完饭别忘了关火。",
+      "exampleTranslation": "Nấu xong đừng quên tắt bếp.",
+      "collocations": [
+        "关火",
+        "生意很火"
+      ]
+    },
+    {
+      "id": "l05-v23",
+      "word": "着",
+      "pos": "v",
+      "pinyin": "zháo",
+      "hanViet": "trước",
+      "meaning": "cháy, bén lửa; (làm bổ ngữ) đạt được: 睡着 = ngủ được",
+      "example": "他太累了，一躺下就睡着了。",
+      "exampleTranslation": "Anh ấy mệt quá, vừa nằm xuống là ngủ mất.",
+      "collocations": [
+        "睡着了",
+        "找不着"
+      ]
+    },
+    {
+      "id": "l05-v24",
+      "word": "着火",
+      "pos": "v",
+      "pinyin": "zháohuǒ",
+      "hanViet": "trước hỏa",
+      "meaning": "bốc cháy, bị hỏa hoạn",
+      "example": "楼下的饭店昨天晚上着火了。",
+      "exampleTranslation": "Quán ăn dưới lầu tối qua bị cháy.",
+      "collocations": [
+        "房子着火了",
+        "着火的时候"
+      ]
+    },
+    {
+      "id": "l05-v25",
+      "word": "收拾",
+      "pos": "v",
+      "pinyin": "shōushi",
+      "hanViet": "thu thập",
+      "meaning": "dọn dẹp, thu xếp",
+      "example": "客人要来了，快收拾一下房间。",
+      "exampleTranslation": "Khách sắp đến rồi, mau dọn phòng đi.",
+      "collocations": [
+        "收拾房间",
+        "收拾行李"
+      ]
+    },
+    {
+      "id": "l05-v26",
+      "word": "整理",
+      "pos": "v",
+      "pinyin": "zhěnglǐ",
+      "hanViet": "chỉnh lý",
+      "meaning": "sắp xếp lại cho gọn gàng, có trật tự",
+      "example": "他周末在家整理书和衣服。",
+      "exampleTranslation": "Cuối tuần anh ấy ở nhà sắp xếp sách và quần áo.",
+      "collocations": [
+        "整理房间",
+        "整理材料"
+      ]
+    },
+    {
+      "id": "l05-v27",
+      "word": "擦",
+      "pos": "v",
+      "pinyin": "cā",
+      "hanViet": "sát",
+      "meaning": "lau, chùi",
+      "example": "我每个星期擦一次窗户。",
+      "exampleTranslation": "Mỗi tuần tôi lau cửa sổ một lần.",
+      "collocations": [
+        "擦桌子",
+        "擦汗"
+      ]
+    },
+    {
+      "id": "l05-v28",
+      "word": "扔",
+      "pos": "v",
+      "pinyin": "rēng",
+      "hanViet": "nhưng",
+      "meaning": "vứt, ném",
+      "example": "这些旧报纸可以扔了。",
+      "exampleTranslation": "Mấy tờ báo cũ này vứt được rồi.",
+      "collocations": [
+        "扔垃圾",
+        "扔掉"
+      ]
+    },
+    {
+      "id": "l05-v29",
+      "word": "修",
+      "pos": "v",
+      "pinyin": "xiū",
+      "hanViet": "tu",
+      "meaning": "sửa chữa; xây",
+      "example": "我的自行车坏了，得去修一下。",
+      "exampleTranslation": "Xe đạp của tôi hỏng rồi, phải đi sửa.",
+      "collocations": [
+        "修车",
+        "修好了"
+      ]
+    },
+    {
+      "id": "l05-v30",
+      "word": "修理",
+      "pos": "v",
+      "pinyin": "xiūlǐ",
+      "hanViet": "tu lý",
+      "meaning": "sửa chữa (trang trọng hơn 修)",
+      "example": "房东请人来修理冰箱。",
+      "exampleTranslation": "Chủ nhà nhờ người đến sửa tủ lạnh.",
+      "collocations": [
+        "修理家具",
+        "修理电脑"
+      ]
+    },
+    {
+      "id": "l05-v31",
+      "word": "装",
+      "pos": "v",
+      "pinyin": "zhuāng",
+      "hanViet": "trang",
+      "meaning": "lắp đặt; đựng, cho vào",
+      "example": "我们打算在客厅装一个空调。",
+      "exampleTranslation": "Chúng tôi định lắp một cái điều hòa ở phòng khách.",
+      "collocations": [
+        "装空调",
+        "装进箱子里"
+      ]
+    },
+    {
+      "id": "l05-v32",
+      "word": "挂",
+      "pos": "v",
+      "pinyin": "guà",
+      "hanViet": "quải",
+      "meaning": "treo",
+      "example": "墙上挂着一张全家的照片。",
+      "exampleTranslation": "Trên tường treo một tấm ảnh cả gia đình.",
+      "collocations": [
+        "挂衣服",
+        "挂在墙上"
+      ]
+    },
+    {
+      "id": "l05-v33",
+      "word": "推",
+      "pos": "v",
+      "pinyin": "tuī",
+      "hanViet": "thôi",
+      "meaning": "đẩy",
+      "example": "他推开门走了进来。",
+      "exampleTranslation": "Anh ấy đẩy cửa bước vào.",
+      "collocations": [
+        "推门",
+        "推开窗户"
+      ]
+    },
+    {
+      "id": "l05-v34",
+      "word": "拉",
+      "pos": "v",
+      "pinyin": "lā",
+      "hanViet": "lạp",
+      "meaning": "kéo",
+      "example": "这个门要往外拉，不能推。",
+      "exampleTranslation": "Cửa này phải kéo ra ngoài, không đẩy được.",
+      "collocations": [
+        "拉开",
+        "拉着我的手"
+      ]
+    },
+    {
+      "id": "l05-v35",
+      "word": "抬",
+      "pos": "v",
+      "pinyin": "tái",
+      "hanViet": "đài",
+      "meaning": "khiêng (hai người trở lên); ngẩng, giơ lên",
+      "example": "你帮我抬一下这张桌子吧。",
+      "exampleTranslation": "Bạn giúp tôi khiêng cái bàn này một chút nhé.",
+      "collocations": [
+        "抬桌子",
+        "抬起头"
+      ]
+    },
+    {
+      "id": "l05-v36",
+      "word": "敲",
+      "pos": "v",
+      "pinyin": "qiāo",
+      "hanViet": "xao",
+      "meaning": "gõ",
+      "example": "进别人的房间以前要先敲门。",
+      "exampleTranslation": "Trước khi vào phòng người khác phải gõ cửa.",
+      "collocations": [
+        "敲门",
+        "敲窗户"
+      ]
+    },
+    {
+      "id": "l05-v37",
+      "word": "压",
+      "pos": "v",
+      "pinyin": "yā",
+      "hanViet": "áp",
+      "meaning": "đè, ép",
+      "example": "别把重的东西压在蛋糕上。",
+      "exampleTranslation": "Đừng đè đồ nặng lên bánh.",
+      "collocations": [
+        "压坏了",
+        "压在底下"
+      ]
+    },
+    {
+      "id": "l05-v38",
+      "word": "弄",
+      "pos": "v",
+      "pinyin": "nòng",
+      "hanViet": "lộng",
+      "meaning": "làm (cho ra một trạng thái nào đó)",
+      "example": "对不起，我把你的杯子弄破了。",
+      "exampleTranslation": "Xin lỗi, tôi làm vỡ cốc của bạn rồi.",
+      "collocations": [
+        "弄坏",
+        "弄脏"
+      ]
+    },
+    {
+      "id": "l05-v39",
+      "word": "破",
+      "pos": "v/adj",
+      "pinyin": "pò",
+      "hanViet": "phá",
+      "meaning": "rách, vỡ, thủng; cũ nát",
+      "example": "我的衣服破了一个小洞。",
+      "exampleTranslation": "Áo tôi bị rách một lỗ nhỏ.",
+      "collocations": [
+        "打破",
+        "弄破"
+      ]
+    },
+    {
+      "id": "l05-v40",
+      "word": "掉",
+      "pos": "v",
+      "pinyin": "diào",
+      "hanViet": "điệu",
+      "meaning": "rơi, rụng; (sau động từ) … đi mất",
+      "example": "你的手机掉在地上了。",
+      "exampleTranslation": "Điện thoại của bạn rơi xuống đất rồi.",
+      "collocations": [
+        "掉在地上",
+        "扔掉"
+      ]
+    },
+    {
+      "id": "l05-v41",
+      "word": "落",
+      "pos": "v",
+      "pinyin": "luò",
+      "hanViet": "lạc",
+      "meaning": "rơi, rụng; (mặt trời) lặn; hạ xuống",
+      "example": "秋天到了，院子里落了很多树叶。",
+      "exampleTranslation": "Mùa thu đến, trong sân rụng rất nhiều lá.",
+      "collocations": [
+        "落叶",
+        "太阳落了"
+      ]
+    },
+    {
+      "id": "l05-v42",
+      "word": "倒",
+      "pos": "v/adv",
+      "pinyin": "dào",
+      "hanViet": "đảo",
+      "meaning": "đổ, rót; lùi, ngược",
+      "example": "客人来了，快给他倒杯茶。",
+      "exampleTranslation": "Khách đến rồi, mau rót cho ông ấy chén trà.",
+      "collocations": [
+        "倒水",
+        "倒垃圾"
+      ]
+    },
+    {
+      "id": "l05-v43",
+      "word": "存",
+      "pos": "v",
+      "pinyin": "cún",
+      "hanViet": "tồn",
+      "meaning": "gửi, cất, lưu",
+      "example": "他每个月都存一点儿钱，打算以后买房子。",
+      "exampleTranslation": "Tháng nào anh ấy cũng để dành một ít tiền, định sau này mua nhà.",
+      "collocations": [
+        "存钱",
+        "存行李"
+      ]
+    },
+    {
+      "id": "l05-v44",
+      "word": "留",
+      "pos": "v",
+      "pinyin": "liú",
+      "hanViet": "lưu",
+      "meaning": "ở lại; giữ lại, để lại",
+      "example": "这些旧照片我想留着。",
+      "exampleTranslation": "Mấy tấm ảnh cũ này tôi muốn giữ lại.",
+      "collocations": [
+        "留在家里",
+        "给他留饭"
+      ]
+    },
+    {
+      "id": "l05-v45",
+      "word": "留下",
+      "pos": "v",
+      "pinyin": "liúxia",
+      "hanViet": "lưu hạ",
+      "meaning": "để lại; ở lại",
+      "example": "请留下您的电话和地址。",
+      "exampleTranslation": "Xin để lại số điện thoại và địa chỉ của ông/bà.",
+      "collocations": [
+        "留下地址",
+        "留下很深的印象"
+      ]
+    },
+    {
+      "id": "l05-v46",
+      "word": "剩",
+      "pos": "v",
+      "pinyin": "shèng",
+      "hanViet": "thặng",
+      "meaning": "còn thừa, còn lại",
+      "example": "冰箱里只剩两个鸡蛋了。",
+      "exampleTranslation": "Trong tủ lạnh chỉ còn hai quả trứng.",
+      "collocations": [
+        "剩下",
+        "剩菜"
+      ]
+    },
+    {
+      "id": "l05-v47",
+      "word": "满",
+      "pos": "adj/v",
+      "pinyin": "mǎn",
+      "hanViet": "mãn",
+      "meaning": "đầy; tròn, đủ",
+      "example": "桌子上放满了书。",
+      "exampleTranslation": "Trên bàn để đầy sách.",
+      "collocations": [
+        "放满了",
+        "满18岁"
+      ]
+    },
+    {
+      "id": "l05-v48",
+      "word": "空",
+      "pos": "adj",
+      "pinyin": "kōng",
+      "hanViet": "không",
+      "meaning": "trống rỗng, không có gì bên trong (đọc kōng)",
+      "example": "这个箱子是空的。",
+      "exampleTranslation": "Cái hộp/va li này trống không.",
+      "collocations": [
+        "空房子",
+        "空箱子"
+      ]
+    },
+    {
+      "id": "l05-v49",
+      "word": "空",
+      "pos": "n/v/adj",
+      "pinyin": "kòng",
+      "hanViet": "không",
+      "meaning": "chỗ trống, lúc rảnh; để trống (đọc kòng)",
+      "example": "周末你有空吗？来我的新家看看吧。",
+      "exampleTranslation": "Cuối tuần bạn rảnh không? Đến xem nhà mới của tôi nhé.",
+      "collocations": [
+        "有空",
+        "没空儿"
+      ]
+    },
+    {
+      "id": "l05-v50",
+      "word": "亮",
+      "pos": "adj/v",
+      "pinyin": "liàng",
+      "hanViet": "lượng",
+      "meaning": "sáng; (đèn) bật sáng",
+      "example": "这间屋子窗户大，所以很亮。",
+      "exampleTranslation": "Căn phòng này cửa sổ lớn nên rất sáng.",
+      "collocations": [
+        "天亮了",
+        "灯亮着"
+      ]
+    },
+    {
+      "id": "l05-v51",
+      "word": "响",
+      "pos": "v/adj",
+      "pinyin": "xiǎng",
+      "hanViet": "hưởng",
+      "meaning": "kêu, reo; to, vang",
+      "example": "电话响了半天也没人接。",
+      "exampleTranslation": "Điện thoại reo mãi mà không ai nghe.",
+      "collocations": [
+        "门铃响了",
+        "声音很响"
+      ]
+    },
+    {
+      "id": "l05-v52",
+      "word": "轻",
+      "pos": "adj",
+      "pinyin": "qīng",
+      "hanViet": "khinh",
+      "meaning": "nhẹ",
+      "example": "这把椅子很轻，孩子也拿得动。",
+      "exampleTranslation": "Cái ghế này rất nhẹ, trẻ con cũng cầm nổi.",
+      "collocations": [
+        "很轻",
+        "轻轻地关门"
+      ]
+    },
+    {
+      "id": "l05-v53",
+      "word": "重",
+      "pos": "adj/n",
+      "pinyin": "zhòng",
+      "hanViet": "trọng",
+      "meaning": "nặng; trọng lượng",
+      "example": "这个沙发太重了，我一个人搬不了。",
+      "exampleTranslation": "Cái sofa này nặng quá, một mình tôi không chuyển nổi.",
+      "collocations": [
+        "很重",
+        "体重"
+      ]
+    },
+    {
+      "id": "l05-v54",
+      "word": "厚",
+      "pos": "adj",
+      "pinyin": "hòu",
+      "hanViet": "hậu",
+      "meaning": "dày",
+      "example": "冬天快到了，该换厚一点儿的窗帘了。",
+      "exampleTranslation": "Sắp đến mùa đông, nên đổi sang rèm cửa dày hơn.",
+      "collocations": [
+        "很厚的书",
+        "厚衣服"
+      ]
+    },
+    {
+      "id": "l05-v55",
+      "word": "粗",
+      "pos": "adj",
+      "pinyin": "cū",
+      "hanViet": "thô",
+      "meaning": "to, thô (vật dài, hình trụ); cẩu thả (trong 粗心)",
+      "example": "院子里有一棵很粗的老树。",
+      "exampleTranslation": "Trong sân có một cây cổ thụ thân rất to.",
+      "collocations": [
+        "很粗",
+        "粗心"
+      ]
+    },
+    {
+      "id": "l05-v56",
+      "word": "细",
+      "pos": "adj",
+      "pinyin": "xì",
+      "hanViet": "tế",
+      "meaning": "mảnh, nhỏ (vật dài); tỉ mỉ",
+      "example": "这根绳子太细，挂不了重东西。",
+      "exampleTranslation": "Sợi dây này mảnh quá, không treo được đồ nặng.",
+      "collocations": [
+        "很细",
+        "细心"
+      ]
+    },
+    {
+      "id": "l05-v57",
+      "word": "力气",
+      "pos": "n",
+      "pinyin": "lìqi",
+      "hanViet": "lực khí",
+      "meaning": "sức lực",
+      "example": "他力气很大，一个人就把箱子搬上楼了。",
+      "exampleTranslation": "Anh ấy rất khỏe, một mình đã bê cái thùng lên lầu.",
+      "collocations": [
+        "力气大",
+        "没有力气"
+      ]
+    },
+    {
+      "id": "l05-v58",
+      "word": "由",
+      "pos": "prep",
+      "pinyin": "yóu",
+      "hanViet": "do",
+      "meaning": "do, bởi (nêu người phụ trách)",
+      "example": "家里的饭一般由爸爸来做。",
+      "exampleTranslation": "Cơm nước trong nhà thường do bố nấu.",
+      "collocations": [
+        "由我负责",
+        "由房东来付"
+      ]
+    },
+    {
+      "id": "l05-v59",
+      "word": "叫作",
+      "pos": "v",
+      "pinyin": "jiàozuò",
+      "hanViet": "khiếu tác",
+      "meaning": "được gọi là, gọi là",
+      "example": "房子的主人，如果把房子租给别人，就叫作房东。",
+      "exampleTranslation": "Chủ của căn nhà, nếu cho người khác thuê, thì được gọi là 房东.",
+      "collocations": [
+        "叫作……",
+        "什么叫作幸福"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l05-apply-1",
+      "title": "Viết đoạn văn kể về một lần dọn đến chỗ ở mới (Viết P2)",
+      "mode": "writing",
+      "situation": "Bạn vừa chuyển đến một căn phòng thuê. Một người bạn Trung Quốc nhắn hỏi chỗ ở mới thế nào, và bạn viết một đoạn kể lại cho bạn ấy.",
+      "prompt": "请以\"我的新住处\"为题，写一段话：房子在哪儿，里面有什么，周围怎么样，你对它满意不满意。要求：不少于80字，用上\"……就……（点儿）吧\"和\"V得了 / V不了\"。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "X就X（点儿）吧",
+        "V得了 / V不了"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Nói rõ chỗ ở **ở đâu**, bên trong **có gì**, **xung quanh** thế nào.",
+        "Dùng đúng **X就X（点儿）吧**: nêu một nhược điểm rồi chấp nhận, sau đó nói lý do vẫn chọn.",
+        "Dùng đúng **V得了 / V不了** (了 đọc **liǎo**), không thêm 能 thừa trước câu phủ định kiểu 不能搬得了.",
+        "Dùng ít nhất 4 từ mới của bài (租, 房东, 房租, 家具, 客厅, 周围, 收拾…).",
+        "Có câu kết nêu cảm nhận (hài lòng hay không)."
+      ],
+      "modelAnswer": "上个星期我在公司附近租了一套小房子。房子里有一个客厅、一个房间，还有厨房和厕所，家具都是房东留下的。周围很安静，下楼就有超市。房租有点儿贵，再贵一点儿我就付不了了，可是上班走路只要十分钟，贵就贵点儿吧。周末我花了一天时间收拾屋子，现在又干净又亮，我很满意。欢迎你有空来玩儿！",
+      "modelNotes": "**Bố cục 4 bước**: thuê ở đâu → bên trong có gì → xung quanh và giá cả → cảm nhận, lời mời. **付不了** là bổ ngữ khả năng (không trả nổi); **贵就贵点儿吧** chấp nhận nhược điểm và vế trước đó đã nêu lý do bù lại. Từ của bài: 租, 客厅, 厨房, 厕所, 家具, 房东, 留下, 周围, 房租, 收拾, 亮, 有空.",
+      "theoryTags": [
+        "ZH-GR-X-JIU-X-BA-L05",
+        "ZH-GR-DE-BU-LIAO-L05",
+        "ZH-VO-L05"
+      ]
+    },
+    {
+      "id": "l05-apply-2",
+      "title": "Trả lời câu hỏi: ở ký túc xá hay thuê nhà? (Nói — 回答问题)",
+      "mode": "speaking",
+      "situation": "Phần cuối đề nói, bạn nhận một câu hỏi về đời sống và phải nêu quan điểm kèm lý do. Hãy tự chuẩn bị vài phút rồi nói thành tiếng trong khoảng 1,5–2 phút.",
+      "prompt": "大学生住学校宿舍好，还是在外面租房子好？请说说你的看法和理由。",
+      "mustUse": [
+        "让 / 由",
+        "V得了 / V不了"
+      ],
+      "checklist": [
+        "Câu đầu **nêu rõ lựa chọn**: 我认为住……比较好.",
+        "Có **ít nhất 2 lý do**, nối bằng 首先……，其次…….",
+        "Có nhắc đến **mặt chưa tốt** của lựa chọn đó rồi chấp nhận (小就小点儿吧).",
+        "Dùng được một câu với **由** hoặc **让** và một câu với **得了 / 不了**.",
+        "Câu cuối **tóm lại** ý kiến; nói liền mạch, không dừng quá lâu."
+      ],
+      "modelAnswer": "我认为大学生住学校宿舍比较好。首先，宿舍的房租便宜，在外面租房子很贵，很多学生付不了。其次，宿舍离教室很近，每天可以多睡一会儿。另外，跟同学住在一起，遇到问题可以互相帮助，东西坏了也由学校找人来修理。当然，宿舍也有缺点，房间比较小，东西多了放不了，有时候还会让别人的电话吵醒。不过，小就小点儿吧，只要大家经常收拾，住着还是很舒服的。总之，我觉得住宿舍又方便又省钱。",
+      "modelNotes": "Cấu trúc **quan điểm → 3 lý do → nhược điểm và cách chấp nhận → kết luận**. 由学校找人来修理 (do trường tìm người đến sửa), 让别人的电话吵醒 (bị điện thoại của người khác đánh thức), 付不了 / 放不了 và 小就小点儿吧 đều là ngữ pháp của bài. Trong phòng thi, ý đơn giản mà nói trôi chảy tốt hơn ý phức tạp mà ngập ngừng.",
+      "theoryTags": [
+        "ZH-GR-JIANG-YOU-L05",
+        "ZH-GR-BEI-JIAO-RANG-L05",
+        "ZH-GR-DE-BU-LIAO-L05"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Lượng từ mượn**: 一脸汗, 一手泥, 一屋子人, 一桌子菜 = \"đầy khắp\", thường chỉ dùng 一; 盒 là vật đựng nên đếm bình thường (两盒药).",
+      "**将** = 把 (văn viết, thông báo); **由** nêu người **có trách nhiệm làm** (由我来付).",
+      "**Bị động với 叫 / 让**: vật chịu tác động + 叫/让 + **người gây ra (bắt buộc)** + V + 了 / bổ ngữ.",
+      "Phủ định và phó từ (没, 别, 已经) đứng **trước** 叫 / 让, không đứng trước động từ chính.",
+      "**V得了 / V不了** (liǎo): có làm được không, có làm hết được không. Phủ định khả năng dùng V不了, không nói 不能V得了.",
+      "**X就X（点儿）吧**: chấp nhận miễn cưỡng. Tính từ thường thêm 点儿 (贵就贵点儿吧), động từ không thêm (搬就搬吧).",
+      "Từ dễ nhầm: **空** kōng (trống rỗng) / kòng (rảnh); **掉** (rơi) / **扔** (vứt); **收拾** = dọn dẹp, không phải \"thu thập tài liệu\".",
+      "**Viết P1**: nhìn tranh → xác định ai, làm gì, với vật gì → đặt một câu ngắn có từ cho sẵn, đúng từ loại."
+    ],
+    "phrases": [
+      {
+        "text": "他热得一脸汗。",
+        "pinyin": "Tā rè de yì liǎn hàn.",
+        "translation": "Anh ấy nóng đến mức mặt đầy mồ hôi."
+      },
+      {
+        "text": "妈妈做了一桌子菜。",
+        "pinyin": "Māma zuòle yì zhuōzi cài.",
+        "translation": "Mẹ nấu cả một bàn đầy món."
+      },
+      {
+        "text": "房租由我们两个人付。",
+        "pinyin": "Fángzū yóu wǒmen liǎng ge rén fù.",
+        "translation": "Tiền nhà do hai chúng tôi trả."
+      },
+      {
+        "text": "我的钥匙让弟弟拿走了。",
+        "pinyin": "Wǒ de yàoshi ràng dìdi názǒu le.",
+        "translation": "Chìa khóa của tôi bị em trai cầm đi mất rồi."
+      },
+      {
+        "text": "这个沙发太重了，我一个人搬不了。",
+        "pinyin": "Zhège shāfā tài zhòng le, wǒ yí ge rén bān bu liǎo.",
+        "translation": "Cái sofa này nặng quá, một mình tôi chuyển không nổi."
+      },
+      {
+        "text": "房子小就小点儿吧，离学校近就行。",
+        "pinyin": "Fángzi xiǎo jiù xiǎo diǎnr ba, lí xuéxiào jìn jiù xíng.",
+        "translation": "Nhà nhỏ thì nhỏ vậy, gần trường là được."
+      },
+      {
+        "text": "周末你有空吗？来我家坐坐吧。",
+        "pinyin": "Zhōumò nǐ yǒu kòng ma? Lái wǒ jiā zuòzuo ba.",
+        "translation": "Cuối tuần bạn rảnh không? Đến nhà mình chơi nhé."
+      },
+      {
+        "text": "房间太乱了，得好好儿收拾一下。",
+        "pinyin": "Fángjiān tài luàn le, děi hǎohāor shōushi yíxià.",
+        "translation": "Phòng bừa quá, phải dọn dẹp cho đàng hoàng."
+      }
+    ]
+  }
+}

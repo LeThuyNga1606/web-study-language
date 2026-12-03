@@ -1,0 +1,746 @@
+[
+  {
+    "id": "l06-q01",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「我今天很累死了。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "**死了** đã chỉ mức độ cực cao nên không thêm 很: 我今天累死了。",
+    "theoryTags": [
+      "ZH-GR-COMP-SILE-LIHAI-L06"
+    ]
+  },
+  {
+    "id": "l06-q02",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「你快去换衣服，否则会感冒的。」 đúng ngữ pháp.",
+    "answer": true,
+    "explanation": "Lời giục + **否则** + hậu quả xấu. Nghĩa: Mau đi thay quần áo, kẻo bị cảm.",
+    "theoryTags": [
+      "ZH-GR-FOUZE-L06"
+    ]
+  },
+  {
+    "id": "l06-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "我早上没带钥匙，只好又回了一___家。",
+    "options": [
+      "趟",
+      "顿",
+      "场",
+      "张"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "顿 dùng cho bữa ăn, trận mắng.",
+      "2": "场 dùng cho trận mưa, trận ốm, trận đấu.",
+      "3": "张 dùng cho vật mỏng, phẳng."
+    },
+    "explanation": "Đi về nhà rồi quay lại là **một chuyến**: 回了一趟家.",
+    "theoryTags": [
+      "ZH-GR-CLF-CHANG-DUN-TANG-L06"
+    ]
+  },
+  {
+    "id": "l06-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子是正确的？",
+    "options": [
+      "经理批评了一顿他。",
+      "经理批评了他一趟。",
+      "经理批评一顿了他。",
+      "经理批评了他一顿。"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Đại từ 他 phải đứng trước số lượng.",
+      "1": "Phê bình dùng 顿, không dùng 趟.",
+      "2": "了 phải đứng ngay sau 批评, còn 他 đứng trước 一顿."
+    },
+    "explanation": "**Động từ + 了 + đại từ + 一顿**: 批评了他一顿.",
+    "theoryTags": [
+      "ZH-GR-CLF-CHANG-DUN-TANG-L06"
+    ]
+  },
+  {
+    "id": "l06-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "他的胳膊疼___厉害，连衣服都穿不了。",
+    "options": [
+      "的",
+      "得",
+      "地",
+      "了"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "的 nối định ngữ với danh từ.",
+      "2": "地 nối trạng ngữ với động từ đứng sau.",
+      "3": "了 không nối được bổ ngữ trình độ."
+    },
+    "explanation": "Bổ ngữ trình độ: **疼 + 得 + 厉害**.",
+    "theoryTags": [
+      "ZH-GR-COMP-SILE-LIHAI-L06"
+    ]
+  },
+  {
+    "id": "l06-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子用\"恐怕\"最合适？",
+    "options": [
+      "太好了，恐怕明天就放假了！",
+      "我从小就恐怕打针。",
+      "已经八点半了，恐怕我们要迟到了。",
+      "祝你生日快乐，恐怕你每天都开心。"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Tin vui (được nghỉ) không dùng 恐怕.",
+      "1": "Sợ cái gì dùng 怕: 我从小就怕打针.",
+      "3": "Lời chúc điều tốt phải dùng 希望, không dùng 恐怕."
+    },
+    "explanation": "**恐怕** dự đoán điều không mong muốn: đến trễ.",
+    "theoryTags": [
+      "ZH-GR-YEXU-KONGPA-L06"
+    ]
+  },
+  {
+    "id": "l06-q07",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "要是你周末有时间，___跟我一起去健身房吧。",
+    "options": [
+      "才",
+      "却",
+      "就",
+      "又"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "才 nhấn mạnh muộn / khó, đi với 只有.",
+      "1": "却 chỉ ý trái ngược.",
+      "3": "又 chỉ lặp lại."
+    },
+    "explanation": "Cặp **要是…就…**.",
+    "theoryTags": [
+      "ZH-GR-YAOSHI-JIU-L06"
+    ]
+  },
+  {
+    "id": "l06-q08",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "经常运动不但对身体好，还能___学习和工作带来的压力。",
+    "options": [
+      "养成",
+      "减轻",
+      "受伤",
+      "打针"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "养成 đi với 习惯.",
+      "2": "受伤 là bị thương, không mang tân ngữ.",
+      "3": "打针 là tiêm, không mang tân ngữ."
+    },
+    "explanation": "Cụm cố định **减轻压力** (giảm áp lực).",
+    "theoryTags": [
+      "ZH-VO-L06"
+    ]
+  },
+  {
+    "id": "l06-q09",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "（Điền một lượng từ）昨天下了一___大雨，路上的水到现在还没干。",
+    "accepted": [
+      "场",
+      "阵"
+    ],
+    "explanation": "Một **trận** mưa: 一场大雨 (đọc cháng). 一阵大雨 cũng đúng, nhưng 阵 không phải trọng tâm bài này.",
+    "theoryTags": [
+      "ZH-GR-CLF-CHANG-DUN-TANG-L06"
+    ]
+  },
+  {
+    "id": "l06-q10",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "（Điền liên từ hai chữ, nghĩa là \"nếu không thì\"）你最好现在就出发，___就赶不上飞机了。",
+    "accepted": [
+      "否则",
+      "不然"
+    ],
+    "explanation": "**否则** (hoặc 不然): nếu không xuất phát ngay thì sẽ không kịp máy bay.",
+    "theoryTags": [
+      "ZH-GR-FOUZE-L06"
+    ]
+  },
+  {
+    "id": "l06-q11",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "放松",
+      "养成",
+      "减轻",
+      "受伤",
+      "卫生",
+      "危险"
+    ],
+    "prompt": "考试结束了，我们去唱唱歌，___一下吧。",
+    "answer": 0,
+    "explanation": "Thi xong đi hát để **放松一下** (thư giãn một chút).",
+    "theoryTags": [
+      "ZH-VO-L06"
+    ]
+  },
+  {
+    "id": "l06-q12",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "放松",
+      "养成",
+      "减轻",
+      "受伤",
+      "卫生",
+      "危险"
+    ],
+    "prompt": "小孩子应该从小___早睡早起的好习惯。",
+    "answer": 1,
+    "explanation": "Cụm cố định **养成…习惯** (hình thành thói quen).",
+    "theoryTags": [
+      "ZH-VO-L06"
+    ]
+  },
+  {
+    "id": "l06-q13",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "放松",
+      "养成",
+      "减轻",
+      "受伤",
+      "卫生",
+      "危险"
+    ],
+    "prompt": "昨天的足球比赛中，他的腿___了，现在走路很不方便。",
+    "answer": 3,
+    "explanation": "Chân + đi lại khó khăn → **受伤** (bị thương).",
+    "theoryTags": [
+      "ZH-VO-L06"
+    ]
+  },
+  {
+    "id": "l06-q14",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "放松",
+      "养成",
+      "减轻",
+      "受伤",
+      "卫生",
+      "危险"
+    ],
+    "prompt": "路边卖的这些东西看起来不太___，你还是别吃了。",
+    "answer": 4,
+    "explanation": "Đồ ăn + khuyên đừng ăn → không **卫生** (không hợp vệ sinh).",
+    "theoryTags": [
+      "ZH-VO-L06"
+    ]
+  },
+  {
+    "id": "l06-q15",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "放松",
+      "养成",
+      "减轻",
+      "受伤",
+      "卫生",
+      "危险"
+    ],
+    "prompt": "吃了大夫给的药以后，我的头痛___了很多。",
+    "answer": 2,
+    "explanation": "Uống thuốc → cơn đau đầu **减轻了很多** (đỡ đi nhiều).",
+    "theoryTags": [
+      "ZH-VO-L06"
+    ]
+  },
+  {
+    "id": "l06-q16",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "恐怕",
+      "否则",
+      "难受",
+      "厉害",
+      "体检",
+      "正常"
+    ],
+    "prompt": "A：大夫，我的血有问题吗？\nB：别担心，检查结果都很___。",
+    "answer": 5,
+    "explanation": "Bác sĩ bảo đừng lo, kết quả đều **正常** (bình thường).",
+    "theoryTags": [
+      "ZH-VO-L06"
+    ]
+  },
+  {
+    "id": "l06-q17",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "恐怕",
+      "否则",
+      "难受",
+      "厉害",
+      "体检",
+      "正常"
+    ],
+    "prompt": "A：你怎么了？脸色这么差。\nB：早饭可能吃坏了，现在肚子很___。",
+    "answer": 2,
+    "explanation": "Sau 很, nói cảm giác của bụng → **难受** (khó chịu).",
+    "theoryTags": [
+      "ZH-VO-L06"
+    ]
+  },
+  {
+    "id": "l06-q18",
+    "type": "word_bank_fill",
+    "skill": "grammar",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "恐怕",
+      "否则",
+      "难受",
+      "厉害",
+      "体检",
+      "正常"
+    ],
+    "prompt": "A：今晚的电影你能去看吗？\nB：我还有很多工作没做完，___去不了了。",
+    "answer": 0,
+    "explanation": "Từ chối khéo vì còn nhiều việc → **恐怕**去不了了.",
+    "theoryTags": [
+      "ZH-GR-YEXU-KONGPA-L06"
+    ]
+  },
+  {
+    "id": "l06-q19",
+    "type": "word_bank_fill",
+    "skill": "grammar",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "恐怕",
+      "否则",
+      "难受",
+      "厉害",
+      "体检",
+      "正常"
+    ],
+    "prompt": "A：你咳嗽得这么___，去医院了没有？\nB：还没有，我打算下午去一趟。",
+    "answer": 3,
+    "explanation": "Mẫu **咳嗽得这么厉害** (ho dữ thế này).",
+    "theoryTags": [
+      "ZH-GR-COMP-SILE-LIHAI-L06"
+    ]
+  },
+  {
+    "id": "l06-q20",
+    "type": "word_bank_fill",
+    "skill": "grammar",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "恐怕",
+      "否则",
+      "难受",
+      "厉害",
+      "体检",
+      "正常"
+    ],
+    "prompt": "A：这个药一天吃几次？\nB：三次，要饭后吃，___胃会不舒服。",
+    "answer": 1,
+    "explanation": "Yêu cầu (uống sau ăn) + hậu quả nếu không làm → **否则**.",
+    "theoryTags": [
+      "ZH-GR-FOUZE-L06"
+    ]
+  },
+  {
+    "id": "l06-q21",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "要是你累了，你就躺一会儿吧。",
+      "他一定很忙，否则不会不接电话。",
+      "我的牙疼厉害。",
+      "我下午要去一趟理发店。",
+      "快走吧，我们否则要迟到了。"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Ba câu đúng: 要是…就… (就 sau chủ ngữ), 否则 dùng để lập luận, và 去一趟理发店. Câu 我的牙疼厉害 thiếu **得** (疼得厉害). Câu cuối đặt 否则 sai chỗ: phải là 否则我们要迟到了.",
+    "theoryTags": [
+      "ZH-GR-YAOSHI-JIU-L06",
+      "ZH-GR-FOUZE-L06",
+      "ZH-GR-COMP-SILE-LIHAI-L06",
+      "ZH-GR-CLF-CHANG-DUN-TANG-L06"
+    ]
+  },
+  {
+    "id": "l06-q22",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "一趟",
+      "我",
+      "医院",
+      "昨天",
+      "去了"
+    ],
+    "accepted": [
+      [
+        "我",
+        "昨天",
+        "去了",
+        "一趟",
+        "医院"
+      ],
+      [
+        "昨天",
+        "我",
+        "去了",
+        "一趟",
+        "医院"
+      ]
+    ],
+    "explanation": "**Chủ ngữ + thời gian + 去了 + 一趟 + nơi chốn**.",
+    "theoryTags": [
+      "ZH-GR-CLF-CHANG-DUN-TANG-L06"
+    ]
+  },
+  {
+    "id": "l06-q23",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "就",
+      "不舒服",
+      "回家休息吧",
+      "要是",
+      "你"
+    ],
+    "accepted": [
+      [
+        "要是",
+        "你",
+        "不舒服",
+        "就",
+        "回家休息吧"
+      ],
+      [
+        "你",
+        "要是",
+        "不舒服",
+        "就",
+        "回家休息吧"
+      ],
+      [
+        "要是",
+        "不舒服",
+        "你",
+        "就",
+        "回家休息吧"
+      ]
+    ],
+    "explanation": "**要是 + điều kiện，(chủ ngữ) + 就 + kết quả**.",
+    "theoryTags": [
+      "ZH-GR-YAOSHI-JIU-L06"
+    ]
+  },
+  {
+    "id": "l06-q24",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "得",
+      "昨天晚上",
+      "很厉害",
+      "他",
+      "咳嗽"
+    ],
+    "accepted": [
+      [
+        "他",
+        "昨天晚上",
+        "咳嗽",
+        "得",
+        "很厉害"
+      ],
+      [
+        "昨天晚上",
+        "他",
+        "咳嗽",
+        "得",
+        "很厉害"
+      ]
+    ],
+    "explanation": "**Động từ + 得 + 很厉害**; thời gian đứng trước hoặc sau chủ ngữ.",
+    "theoryTags": [
+      "ZH-GR-COMP-SILE-LIHAI-L06"
+    ]
+  },
+  {
+    "id": "l06-q25",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "passage": "很多人睡觉以前喜欢躺在床上看手机，本来只想看几分钟，结果一看就是一两个小时。这样不但对眼睛不好，而且会让人睡不着。要是想睡个好觉，最好在睡前半个小时就把手机放到一边。",
+    "questions": [
+      {
+        "id": "l06-q25-1",
+        "prompt": "★ 想睡得好，应该怎么做？",
+        "options": [
+          "躺在床上多看一会儿手机",
+          "每天多睡一两个小时",
+          "睡觉以前先去运动",
+          "睡前半小时不再看手机"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đây chính là thói quen đoạn văn cho là có hại.",
+          "1": "一两个小时 là thời gian xem điện thoại, không phải ngủ thêm.",
+          "2": "Đoạn văn không nhắc đến vận động."
+        },
+        "explanation": "Câu cuối: 最好在睡前半个小时就把手机放到一边.",
+        "theoryTags": [
+          "ZH-GR-YAOSHI-JIU-L06"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l06-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "passage": "有些人为了让体重快点儿减轻，每天只吃一顿饭。开始的时候也许有用，可是时间长了，人会没有力气，还很容易生病。健康的办法是三顿饭都要吃，但是别吃得太多，同时坚持运动。",
+    "questions": [
+      {
+        "id": "l06-q26-1",
+        "prompt": "★ 这段话主要想告诉我们：",
+        "options": [
+          "减轻体重要用健康的办法",
+          "每天吃一顿饭对身体好",
+          "运动的时候不能吃东西",
+          "生病的人应该多吃饭"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Ngược lại: ăn một bữa lâu ngày sẽ mệt và dễ ốm.",
+          "2": "Đoạn văn không nói vậy.",
+          "3": "Đoạn văn không bàn về cách ăn của người bệnh."
+        },
+        "explanation": "Đoạn nêu cách làm sai (ăn một bữa) rồi đưa ra 健康的办法: ăn đủ ba bữa, không quá nhiều, kiên trì vận động.",
+        "theoryTags": [
+          "ZH-GR-CLF-CHANG-DUN-TANG-L06",
+          "ZH-GR-YEXU-KONGPA-L06"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l06-q27",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "passage": "王明今年三十五岁，是一家公司的经理。他工作很忙，常常很晚才回家，也很少运动。上个月公司安排体检，他本来不想去，觉得自己身体没问题，在妻子的要求下才去了一趟医院。检查结果让他吃了一惊：体重增加了很多，血压也不正常。大夫对他说：\"现在还不太严重，但是你必须改变生活习惯，否则以后会很麻烦。\"从那以后，王明每个星期去三次健身房，晚上十一点以前一定睡觉。两个月过去了，他感觉全身轻松，工作的时候也不容易困了。",
+    "questions": [
+      {
+        "id": "l06-q27-1",
+        "prompt": "★ 王明一开始为什么不想去体检？",
+        "options": [
+          "医院离公司太远",
+          "他认为自己很健康",
+          "他妻子不让他去",
+          "他害怕打针"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đoạn văn không nói đến khoảng cách.",
+          "2": "Ngược lại, vợ yêu cầu nên anh mới đi.",
+          "3": "Không có thông tin về tiêm."
+        },
+        "explanation": "觉得自己身体没问题 = cho rằng mình khỏe.",
+        "theoryTags": [
+          "ZH-VO-L06"
+        ]
+      },
+      {
+        "id": "l06-q27-2",
+        "prompt": "★ 大夫的意思是：",
+        "options": [
+          "王明的病已经很严重了",
+          "王明应该马上住院",
+          "王明要是不改变习惯，会有问题",
+          "王明不需要担心任何事"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bác sĩ nói 现在还不太严重.",
+          "1": "Không nhắc đến việc nằm viện.",
+          "3": "Bác sĩ cảnh báo rõ hậu quả nếu không thay đổi."
+        },
+        "explanation": "必须改变生活习惯，否则以后会很麻烦 = nếu không đổi thói quen thì sau này sẽ rắc rối.",
+        "theoryTags": [
+          "ZH-GR-FOUZE-L06"
+        ]
+      },
+      {
+        "id": "l06-q27-3",
+        "prompt": "★ 两个月以后，王明怎么样了？",
+        "options": [
+          "身体感觉比以前好了",
+          "换了一份轻松的工作",
+          "每天都去健身房",
+          "上班时常常想睡觉"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "全身轻松 nói về cảm giác cơ thể, không phải đổi việc.",
+          "2": "Anh đi ba lần mỗi tuần, không phải ngày nào cũng đi.",
+          "3": "Ngược lại: 不容易困了."
+        },
+        "explanation": "他感觉全身轻松，工作的时候也不容易困了.",
+        "theoryTags": [
+          "ZH-VO-L06"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l06-q28",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "现在很多年轻人觉得压力很大。有的人一紧张就头痛，有的人晚上睡不着，[1]。其实，减轻压力的办法很多。首先可以运动，比如跑步、游泳或者打球，[2]。其次可以找朋友聊聊天，把心里的话说出来。另外，周末最好出去走一走，[3]。要是这些办法都没有用，难受的时间也越来越长，[4]。",
+    "options": [
+      "出了一身汗以后，心情往往会好很多",
+      "就应该去看看大夫，不要一个人扛着",
+      "看看外面的风景，让自己放松放松",
+      "就算睡着了也常常做梦，第二天很没有精神"
+    ],
+    "answers": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "explanation": "Chỗ 1 tiếp ý mất ngủ (kể cả ngủ được cũng hay mơ, hôm sau mệt). Chỗ 2 sau các môn thể thao là tác dụng của việc ra mồ hôi. Chỗ 3 sau 出去走一走 là ngắm cảnh để thư giãn. Chỗ 4 vế trước có **要是** nên vế điền có **就** và đưa ra lời khuyên đi khám. Câu \"họ không bao giờ cần nghỉ\" trái với cả bài.",
+    "theoryTags": [
+      "ZH-GR-YAOSHI-JIU-L06",
+      "ZH-VO-L06"
+    ]
+  },
+  {
+    "id": "l06-q29",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "打针",
+    "imageAlt": "Một y tá đang tiêm cho một em bé, em bé trông rất sợ.",
+    "sampleAnswers": [
+      "护士正在给孩子打针。",
+      "这个孩子很怕打针。"
+    ],
+    "explanation": "Tưởng tượng cảnh: y tá tiêm cho em bé đang sợ. **打针** là động từ li hợp, không mang tân ngữ; người được tiêm đi với **给**.",
+    "theoryTags": [
+      "ZH-SK-WRITE-P1-L06",
+      "ZH-VO-L06"
+    ]
+  },
+  {
+    "id": "l06-q30",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "躺",
+    "imageAlt": "Một người đàn ông bị ốm đang nằm trên giường.",
+    "sampleAnswers": [
+      "他生病了，正躺在床上休息。",
+      "他难受得只能躺着。"
+    ],
+    "explanation": "Tưởng tượng cảnh: người ốm nằm trên giường. Dùng **躺在 + nơi chốn** hoặc **躺着**.",
+    "theoryTags": [
+      "ZH-SK-WRITE-P1-L06",
+      "ZH-VO-L06"
+    ]
+  },
+  {
+    "id": "l06-q31",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "汗",
+    "imageAlt": "Một cô gái vừa chạy bộ xong, mồ hôi đầy mặt.",
+    "sampleAnswers": [
+      "她跑完步，出了很多汗。",
+      "她跑得一身都是汗。"
+    ],
+    "explanation": "Tưởng tượng cảnh: cô gái vừa chạy xong. Cụm cố định **出汗**, **一身汗**.",
+    "theoryTags": [
+      "ZH-SK-WRITE-P1-L06",
+      "ZH-VO-L06"
+    ]
+  }
+]

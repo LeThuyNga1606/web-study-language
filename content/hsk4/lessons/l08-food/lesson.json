@@ -1,0 +1,893 @@
+{
+  "id": "l08-food",
+  "objectives": [
+    "Dùng cụm **số từ + tính từ + lượng từ** (一大碗汤, 一小口酒, 一长排人) và đặt tính từ đúng chỗ.",
+    "Dùng **有的是** để nói \"có thừa, không thiếu\", và **连……也/都……，……更……** để nhấn mạnh, suy ra ý mạnh hơn.",
+    "Dùng **X是X** (X ra X) và **X是X，就是/不过……** (X thì X thật, nhưng…) khi nhận xét món ăn, nhà hàng.",
+    "Nắm 55 từ về ăn uống và nhà hàng, phân biệt các cặp dễ nhầm (食物/食品, 味/味道, 零食/小吃, 座/座位).",
+    "Luyện **Viết phần 1** (dùng từ cho sẵn đặt câu) và viết đoạn **≥ 80 chữ** về chủ đề ăn uống.",
+    "Trả lời câu hỏi dạng **回答问题** về thói quen ăn uống, có quan điểm, lý do và ví dụ."
+  ],
+  "warmUp": "Lần gần nhất bạn đi ăn ngoài, món nào làm bạn nhớ nhất? Thử nghĩ cách nói bằng tiếng Trung: \"Món đó **ngon thì ngon thật, nhưng** hơi cay\" và \"**ngay cả** người thích ăn cay **cũng** chịu không nổi\".",
+  "vocab": [
+    {
+      "id": "l08-v01",
+      "word": "白酒",
+      "pos": "n",
+      "pinyin": "báijiǔ",
+      "hanViet": "bạch tửu",
+      "meaning": "rượu trắng (rượu chưng cất, nồng độ cao)",
+      "example": "爸爸只在过节的时候喝一点儿白酒。",
+      "exampleTranslation": "Bố chỉ uống một chút rượu trắng vào dịp lễ Tết.",
+      "collocations": [
+        "一瓶白酒",
+        "喝白酒"
+      ]
+    },
+    {
+      "id": "l08-v02",
+      "word": "饼干",
+      "pos": "n",
+      "pinyin": "bǐnggān",
+      "hanViet": "bính can",
+      "meaning": "bánh quy",
+      "example": "我包里总是放着一盒饼干，饿了就吃两块。",
+      "exampleTranslation": "Trong túi tôi lúc nào cũng có một hộp bánh quy, đói thì ăn hai cái.",
+      "collocations": [
+        "一盒饼干",
+        "一块饼干"
+      ]
+    },
+    {
+      "id": "l08-v03",
+      "word": "餐厅",
+      "pos": "n",
+      "pinyin": "cāntīng",
+      "hanViet": "xan sảnh",
+      "meaning": "nhà hàng; phòng ăn, nhà ăn",
+      "example": "学校附近新开了一家餐厅。",
+      "exampleTranslation": "Gần trường mới mở một nhà hàng.",
+      "collocations": [
+        "一家餐厅",
+        "学生餐厅"
+      ]
+    },
+    {
+      "id": "l08-v04",
+      "word": "茶叶",
+      "pos": "n",
+      "pinyin": "cháyè",
+      "hanViet": "trà diệp",
+      "meaning": "lá trà, trà khô",
+      "example": "这是我从老家带来的茶叶，您尝尝。",
+      "exampleTranslation": "Đây là trà tôi mang từ quê lên, mời bác dùng thử.",
+      "collocations": [
+        "一包茶叶",
+        "买茶叶"
+      ]
+    },
+    {
+      "id": "l08-v05",
+      "word": "厨师",
+      "pos": "n",
+      "pinyin": "chúshī",
+      "hanViet": "trù sư",
+      "meaning": "đầu bếp",
+      "example": "那位厨师做的鱼特别有名。",
+      "exampleTranslation": "Món cá của vị đầu bếp đó rất nổi tiếng.",
+      "collocations": [
+        "一位厨师",
+        "当厨师"
+      ]
+    },
+    {
+      "id": "l08-v06",
+      "word": "刀",
+      "pos": "n",
+      "pinyin": "dāo",
+      "hanViet": "đao",
+      "meaning": "con dao",
+      "example": "这把刀很快，切菜的时候要小心。",
+      "exampleTranslation": "Con dao này rất sắc, khi thái rau phải cẩn thận.",
+      "collocations": [
+        "一把刀",
+        "菜刀"
+      ]
+    },
+    {
+      "id": "l08-v07",
+      "word": "订",
+      "pos": "v",
+      "pinyin": "dìng",
+      "hanViet": "đính",
+      "meaning": "đặt trước (bàn, phòng, vé, món)",
+      "example": "我已经订好了座位，六点见吧。",
+      "exampleTranslation": "Tôi đã đặt chỗ rồi, sáu giờ gặp nhé.",
+      "collocations": [
+        "订座位",
+        "订餐"
+      ]
+    },
+    {
+      "id": "l08-v08",
+      "word": "多样",
+      "pos": "adj",
+      "pinyin": "duōyàng",
+      "hanViet": "đa dạng",
+      "meaning": "đa dạng, nhiều kiểu",
+      "example": "这里的早餐又便宜又多样。",
+      "exampleTranslation": "Bữa sáng ở đây vừa rẻ vừa đa dạng.",
+      "collocations": [
+        "多样的选择",
+        "味道多样"
+      ]
+    },
+    {
+      "id": "l08-v09",
+      "word": "丰富",
+      "pos": "adj",
+      "pinyin": "fēngfù",
+      "hanViet": "phong phú",
+      "meaning": "phong phú, dồi dào",
+      "example": "今天的晚餐真丰富，有鱼有肉还有汤。",
+      "exampleTranslation": "Bữa tối hôm nay thật thịnh soạn, có cá, có thịt, lại có canh.",
+      "collocations": [
+        "丰富的晚餐",
+        "营养丰富"
+      ]
+    },
+    {
+      "id": "l08-v10",
+      "word": "干",
+      "pos": "adj",
+      "pinyin": "gān",
+      "hanViet": "can",
+      "meaning": "khô; (danh từ, trong từ ghép) đồ phơi/sấy khô như 饼干",
+      "example": "面包放了两天，已经很干了。",
+      "exampleTranslation": "Bánh mì để hai ngày, đã khô cứng rồi.",
+      "collocations": [
+        "很干",
+        "擦干"
+      ]
+    },
+    {
+      "id": "l08-v11",
+      "word": "干杯",
+      "pos": "v",
+      "pinyin": "gānbēi",
+      "hanViet": "can bôi",
+      "meaning": "cạn ly",
+      "example": "为我们的友谊干杯！",
+      "exampleTranslation": "Cạn ly vì tình bạn của chúng ta!",
+      "collocations": [
+        "为……干杯",
+        "跟朋友干杯"
+      ]
+    },
+    {
+      "id": "l08-v12",
+      "word": "果汁",
+      "pos": "n",
+      "pinyin": "guǒzhī",
+      "hanViet": "quả trấp",
+      "meaning": "nước ép trái cây",
+      "example": "我不喝酒，给我来一杯果汁吧。",
+      "exampleTranslation": "Tôi không uống rượu, cho tôi một ly nước ép nhé.",
+      "collocations": [
+        "一杯果汁",
+        "新鲜果汁"
+      ]
+    },
+    {
+      "id": "l08-v13",
+      "word": "好处",
+      "pos": "n",
+      "pinyin": "hǎochù",
+      "hanViet": "hảo xứ",
+      "meaning": "lợi ích, điểm tốt",
+      "example": "多吃水果对身体有很多好处。",
+      "exampleTranslation": "Ăn nhiều trái cây có rất nhiều lợi ích cho sức khỏe.",
+      "collocations": [
+        "对……有好处",
+        "带来好处"
+      ]
+    },
+    {
+      "id": "l08-v14",
+      "word": "坏处",
+      "pos": "n",
+      "pinyin": "huàichù",
+      "hanViet": "hoại xứ",
+      "meaning": "tác hại, điểm xấu",
+      "example": "经常不吃早餐有很多坏处。",
+      "exampleTranslation": "Thường xuyên bỏ bữa sáng có nhiều tác hại.",
+      "collocations": [
+        "对……有坏处",
+        "好处和坏处"
+      ]
+    },
+    {
+      "id": "l08-v15",
+      "word": "节约",
+      "pos": "v",
+      "pinyin": "jiéyuē",
+      "hanViet": "tiết ước",
+      "meaning": "tiết kiệm (lương thực, nước, thời gian, tiền)",
+      "example": "我们应该节约粮食，吃多少点多少。",
+      "exampleTranslation": "Chúng ta nên tiết kiệm lương thực, ăn bao nhiêu gọi bấy nhiêu.",
+      "collocations": [
+        "节约用水",
+        "节约时间"
+      ]
+    },
+    {
+      "id": "l08-v16",
+      "word": "聚餐",
+      "pos": "v",
+      "pinyin": "jùcān",
+      "hanViet": "tụ xan",
+      "meaning": "tụ họp ăn uống, liên hoan",
+      "example": "这个周末我们班要去饭店聚餐。",
+      "exampleTranslation": "Cuối tuần này lớp tôi sẽ đi nhà hàng liên hoan.",
+      "collocations": [
+        "同学聚餐",
+        "公司聚餐"
+      ]
+    },
+    {
+      "id": "l08-v17",
+      "word": "烤",
+      "pos": "v",
+      "pinyin": "kǎo",
+      "hanViet": "khảo",
+      "meaning": "nướng, quay; hơ, sấy",
+      "example": "妈妈烤的蛋糕又香又甜。",
+      "exampleTranslation": "Bánh ngọt mẹ nướng vừa thơm vừa ngọt.",
+      "collocations": [
+        "烤鸭",
+        "烤面包"
+      ]
+    },
+    {
+      "id": "l08-v18",
+      "word": "苦",
+      "pos": "adj",
+      "pinyin": "kǔ",
+      "hanViet": "khổ",
+      "meaning": "đắng; khổ cực",
+      "example": "这种药太苦了，孩子不愿意喝。",
+      "exampleTranslation": "Loại thuốc này đắng quá, đứa bé không chịu uống.",
+      "collocations": [
+        "很苦",
+        "苦味"
+      ]
+    },
+    {
+      "id": "l08-v19",
+      "word": "快餐",
+      "pos": "n",
+      "pinyin": "kuàicān",
+      "hanViet": "khoái xan",
+      "meaning": "thức ăn nhanh, suất ăn nhanh",
+      "example": "中午时间太紧，我只好吃快餐。",
+      "exampleTranslation": "Buổi trưa thời gian gấp quá, tôi đành ăn đồ ăn nhanh.",
+      "collocations": [
+        "快餐店",
+        "吃快餐"
+      ]
+    },
+    {
+      "id": "l08-v20",
+      "word": "辣",
+      "pos": "adj",
+      "pinyin": "là",
+      "hanViet": "lạt",
+      "meaning": "cay",
+      "example": "我不太能吃辣的菜。",
+      "exampleTranslation": "Tôi không ăn cay được lắm.",
+      "collocations": [
+        "很辣",
+        "怕辣"
+      ]
+    },
+    {
+      "id": "l08-v21",
+      "word": "浪费",
+      "pos": "v",
+      "pinyin": "làngfèi",
+      "hanViet": "lãng phí",
+      "meaning": "lãng phí",
+      "example": "点太多菜吃不完，就是浪费。",
+      "exampleTranslation": "Gọi quá nhiều món ăn không hết chính là lãng phí.",
+      "collocations": [
+        "浪费食物",
+        "浪费时间"
+      ]
+    },
+    {
+      "id": "l08-v22",
+      "word": "连",
+      "pos": "prep",
+      "pinyin": "lián",
+      "hanViet": "liên",
+      "meaning": "ngay cả, đến cả (đi với 都/也)",
+      "example": "他忙得连午餐都没吃。",
+      "exampleTranslation": "Anh ấy bận đến mức ngay cả bữa trưa cũng chưa ăn.",
+      "collocations": [
+        "连……都……",
+        "连……也……"
+      ]
+    },
+    {
+      "id": "l08-v23",
+      "word": "凉",
+      "pos": "adj",
+      "pinyin": "liáng",
+      "hanViet": "lương",
+      "meaning": "nguội; mát, lạnh",
+      "example": "菜都凉了，快吃吧。",
+      "exampleTranslation": "Thức ăn nguội cả rồi, mau ăn đi.",
+      "collocations": [
+        "凉水",
+        "凉菜"
+      ]
+    },
+    {
+      "id": "l08-v24",
+      "word": "零食",
+      "pos": "n",
+      "pinyin": "língshí",
+      "hanViet": "linh thực",
+      "meaning": "đồ ăn vặt",
+      "example": "她一边看电视一边吃零食。",
+      "exampleTranslation": "Cô ấy vừa xem tivi vừa ăn vặt.",
+      "collocations": [
+        "吃零食",
+        "一包零食"
+      ]
+    },
+    {
+      "id": "l08-v25",
+      "word": "馒头",
+      "pos": "n",
+      "pinyin": "mántou",
+      "hanViet": "man đầu",
+      "meaning": "bánh màn thầu (bánh bao không nhân)",
+      "example": "北方人早上常常吃馒头。",
+      "exampleTranslation": "Người miền Bắc (Trung Quốc) buổi sáng thường ăn màn thầu.",
+      "collocations": [
+        "一个馒头",
+        "热馒头"
+      ]
+    },
+    {
+      "id": "l08-v26",
+      "word": "美食",
+      "pos": "n",
+      "pinyin": "měishí",
+      "hanViet": "mỹ thực",
+      "meaning": "món ngon, ẩm thực",
+      "example": "这个城市有很多有名的美食。",
+      "exampleTranslation": "Thành phố này có nhiều món ngon nổi tiếng.",
+      "collocations": [
+        "美食节",
+        "当地美食"
+      ]
+    },
+    {
+      "id": "l08-v27",
+      "word": "排",
+      "pos": "v",
+      "pinyin": "pái",
+      "hanViet": "bài",
+      "meaning": "xếp (hàng); (danh từ, lượng từ) hàng, dãy",
+      "example": "门口排着长长的队。",
+      "exampleTranslation": "Trước cửa người ta đang xếp một hàng dài.",
+      "collocations": [
+        "一排椅子",
+        "排在前面"
+      ]
+    },
+    {
+      "id": "l08-v28",
+      "word": "排队",
+      "pos": "v",
+      "pinyin": "páiduì",
+      "hanViet": "bài đội",
+      "meaning": "xếp hàng",
+      "example": "买这家的小吃常常要排队。",
+      "exampleTranslation": "Mua đồ ăn vặt của quán này thường phải xếp hàng.",
+      "collocations": [
+        "排队买票",
+        "排长队"
+      ]
+    },
+    {
+      "id": "l08-v29",
+      "word": "葡萄",
+      "pos": "n",
+      "pinyin": "pútao",
+      "hanViet": "bồ đào",
+      "meaning": "quả nho",
+      "example": "这些葡萄又大又甜。",
+      "exampleTranslation": "Chỗ nho này vừa to vừa ngọt.",
+      "collocations": [
+        "一串葡萄",
+        "葡萄汁"
+      ]
+    },
+    {
+      "id": "l08-v30",
+      "word": "葡萄酒",
+      "pos": "n",
+      "pinyin": "pútaojiǔ",
+      "hanViet": "bồ đào tửu",
+      "meaning": "rượu vang (nho)",
+      "example": "晚餐时他们喝了一点儿葡萄酒。",
+      "exampleTranslation": "Trong bữa tối họ uống một chút rượu vang.",
+      "collocations": [
+        "红葡萄酒",
+        "一瓶葡萄酒"
+      ]
+    },
+    {
+      "id": "l08-v31",
+      "word": "汽水",
+      "pos": "n",
+      "pinyin": "qìshuǐ",
+      "hanViet": "khí thủy",
+      "meaning": "nước ngọt có ga",
+      "example": "天气热的时候，孩子们最爱喝汽水。",
+      "exampleTranslation": "Khi trời nóng, bọn trẻ thích uống nước ngọt có ga nhất.",
+      "collocations": [
+        "一瓶汽水",
+        "冰汽水"
+      ]
+    },
+    {
+      "id": "l08-v32",
+      "word": "巧克力",
+      "pos": "n",
+      "pinyin": "qiǎokèlì",
+      "hanViet": "xảo khắc lực",
+      "meaning": "sô-cô-la (từ phiên âm)",
+      "example": "生日那天，朋友送了我一盒巧克力。",
+      "exampleTranslation": "Hôm sinh nhật, bạn tặng tôi một hộp sô-cô-la.",
+      "collocations": [
+        "一盒巧克力",
+        "巧克力蛋糕"
+      ]
+    },
+    {
+      "id": "l08-v33",
+      "word": "食品",
+      "pos": "n",
+      "pinyin": "shípǐn",
+      "hanViet": "thực phẩm",
+      "meaning": "thực phẩm (hàng hóa đã chế biến, đóng gói)",
+      "example": "超市里的食品都写着生产日期。",
+      "exampleTranslation": "Thực phẩm trong siêu thị đều ghi ngày sản xuất.",
+      "collocations": [
+        "食品安全",
+        "食品公司"
+      ]
+    },
+    {
+      "id": "l08-v34",
+      "word": "食物",
+      "pos": "n",
+      "pinyin": "shíwù",
+      "hanViet": "thực vật",
+      "meaning": "thức ăn, đồ ăn (nói chung)",
+      "example": "天气太热，食物很容易坏。",
+      "exampleTranslation": "Trời nóng quá, thức ăn rất dễ hỏng.",
+      "collocations": [
+        "浪费食物",
+        "健康的食物"
+      ]
+    },
+    {
+      "id": "l08-v35",
+      "word": "熟",
+      "pos": "adj",
+      "pinyin": "shú/shóu",
+      "hanViet": "thục",
+      "meaning": "chín; quen thuộc; thành thạo",
+      "example": "肉还没熟，再等几分钟吧。",
+      "exampleTranslation": "Thịt chưa chín, đợi thêm vài phút nữa.",
+      "collocations": [
+        "煮熟",
+        "很熟的朋友"
+      ]
+    },
+    {
+      "id": "l08-v36",
+      "word": "酸",
+      "pos": "adj",
+      "pinyin": "suān",
+      "hanViet": "toan",
+      "meaning": "chua; mỏi, ê ẩm",
+      "example": "这些葡萄太酸了，一点儿也不甜。",
+      "exampleTranslation": "Chỗ nho này chua quá, chẳng ngọt chút nào.",
+      "collocations": [
+        "酸味",
+        "又酸又甜"
+      ]
+    },
+    {
+      "id": "l08-v37",
+      "word": "酸奶",
+      "pos": "n",
+      "pinyin": "suānnǎi",
+      "hanViet": "toan nãi",
+      "meaning": "sữa chua",
+      "example": "我每天早上喝一杯酸奶。",
+      "exampleTranslation": "Sáng nào tôi cũng uống một cốc sữa chua.",
+      "collocations": [
+        "一瓶酸奶",
+        "水果酸奶"
+      ]
+    },
+    {
+      "id": "l08-v38",
+      "word": "汤",
+      "pos": "n",
+      "pinyin": "tāng",
+      "hanViet": "thang",
+      "meaning": "canh, súp",
+      "example": "饭前喝一碗汤，对胃很好。",
+      "exampleTranslation": "Uống một bát canh trước bữa ăn rất tốt cho dạ dày.",
+      "collocations": [
+        "一碗汤",
+        "鸡蛋汤"
+      ]
+    },
+    {
+      "id": "l08-v39",
+      "word": "晚餐",
+      "pos": "n",
+      "pinyin": "wǎncān",
+      "hanViet": "vãn xan",
+      "meaning": "bữa tối",
+      "example": "今天的晚餐由我来准备。",
+      "exampleTranslation": "Bữa tối hôm nay để tôi chuẩn bị.",
+      "collocations": [
+        "准备晚餐",
+        "丰富的晚餐"
+      ]
+    },
+    {
+      "id": "l08-v40",
+      "word": "味",
+      "pos": "n",
+      "pinyin": "wèi",
+      "hanViet": "vị",
+      "meaning": "mùi; vị (thường trong từ ghép hoặc khẩu ngữ)",
+      "example": "厨房里有一股香味。",
+      "exampleTranslation": "Trong bếp có một mùi thơm.",
+      "collocations": [
+        "香味",
+        "甜味"
+      ]
+    },
+    {
+      "id": "l08-v41",
+      "word": "味道",
+      "pos": "n",
+      "pinyin": "wèidào",
+      "hanViet": "vị đạo",
+      "meaning": "hương vị",
+      "example": "这个汤的味道好极了。",
+      "exampleTranslation": "Hương vị món canh này ngon tuyệt.",
+      "collocations": [
+        "味道不错",
+        "尝尝味道"
+      ]
+    },
+    {
+      "id": "l08-v42",
+      "word": "闻",
+      "pos": "v",
+      "pinyin": "wén",
+      "hanViet": "văn",
+      "meaning": "ngửi",
+      "example": "你闻一闻，这花多香啊！",
+      "exampleTranslation": "Bạn ngửi thử xem, hoa này thơm biết bao!",
+      "collocations": [
+        "闻到香味",
+        "闻一闻"
+      ]
+    },
+    {
+      "id": "l08-v43",
+      "word": "午餐",
+      "pos": "n",
+      "pinyin": "wǔcān",
+      "hanViet": "ngọ xan",
+      "meaning": "bữa trưa",
+      "example": "公司给员工提供免费午餐。",
+      "exampleTranslation": "Công ty cung cấp bữa trưa miễn phí cho nhân viên.",
+      "collocations": [
+        "免费午餐",
+        "吃午餐"
+      ]
+    },
+    {
+      "id": "l08-v44",
+      "word": "西红柿",
+      "pos": "n",
+      "pinyin": "xīhóngshì",
+      "hanViet": "tây hồng thị",
+      "meaning": "cà chua",
+      "example": "西红柿炒鸡蛋是我最拿手的菜。",
+      "exampleTranslation": "Cà chua xào trứng là món tôi làm giỏi nhất.",
+      "collocations": [
+        "西红柿汤",
+        "西红柿炒鸡蛋"
+      ]
+    },
+    {
+      "id": "l08-v45",
+      "word": "鲜",
+      "pos": "adj",
+      "pinyin": "xiān",
+      "hanViet": "tiên",
+      "meaning": "tươi; ngọt nước (vị ngon của cá, thịt, canh)",
+      "example": "刚做好的鱼汤特别鲜。",
+      "exampleTranslation": "Canh cá vừa nấu xong ngọt nước vô cùng.",
+      "collocations": [
+        "鲜鱼",
+        "味道很鲜"
+      ]
+    },
+    {
+      "id": "l08-v46",
+      "word": "咸",
+      "pos": "adj",
+      "pinyin": "xián",
+      "hanViet": "hàm",
+      "meaning": "mặn",
+      "example": "盐放多了，菜太咸了。",
+      "exampleTranslation": "Cho nhiều muối quá, món ăn mặn quá.",
+      "collocations": [
+        "太咸",
+        "咸味"
+      ]
+    },
+    {
+      "id": "l08-v47",
+      "word": "香",
+      "pos": "adj",
+      "pinyin": "xiāng",
+      "hanViet": "hương",
+      "meaning": "thơm; (ăn) ngon miệng",
+      "example": "你做的饭真香！",
+      "exampleTranslation": "Cơm bạn nấu thơm thật!",
+      "collocations": [
+        "香味",
+        "吃得很香"
+      ]
+    },
+    {
+      "id": "l08-v48",
+      "word": "小吃",
+      "pos": "n",
+      "pinyin": "xiǎochī",
+      "hanViet": "tiểu cật",
+      "meaning": "món ăn vặt đặc sản, món ăn đường phố",
+      "example": "来到这里一定要尝尝当地的小吃。",
+      "exampleTranslation": "Đã đến đây thì nhất định phải nếm thử món ăn vặt địa phương.",
+      "collocations": [
+        "小吃店",
+        "风味小吃"
+      ]
+    },
+    {
+      "id": "l08-v49",
+      "word": "盐",
+      "pos": "n",
+      "pinyin": "yán",
+      "hanViet": "diêm",
+      "meaning": "muối",
+      "example": "汤里再放一点儿盐吧。",
+      "exampleTranslation": "Cho thêm chút muối vào canh đi.",
+      "collocations": [
+        "放盐",
+        "少盐"
+      ]
+    },
+    {
+      "id": "l08-v50",
+      "word": "油",
+      "pos": "n",
+      "pinyin": "yóu",
+      "hanViet": "du",
+      "meaning": "dầu, mỡ (ăn); xăng dầu",
+      "example": "这个菜油太多了，不太健康。",
+      "exampleTranslation": "Món này nhiều dầu mỡ quá, không tốt cho sức khỏe lắm.",
+      "collocations": [
+        "少油少盐",
+        "放油"
+      ]
+    },
+    {
+      "id": "l08-v51",
+      "word": "月饼",
+      "pos": "n",
+      "pinyin": "yuèbing",
+      "hanViet": "nguyệt bính",
+      "meaning": "bánh Trung thu",
+      "example": "中秋节我们一家人一起吃月饼。",
+      "exampleTranslation": "Tết Trung thu cả nhà tôi cùng ăn bánh Trung thu.",
+      "collocations": [
+        "一块月饼",
+        "一盒月饼"
+      ]
+    },
+    {
+      "id": "l08-v52",
+      "word": "早餐",
+      "pos": "n",
+      "pinyin": "zǎocān",
+      "hanViet": "tảo xan",
+      "meaning": "bữa sáng",
+      "example": "再忙也要吃早餐。",
+      "exampleTranslation": "Bận đến mấy cũng phải ăn sáng.",
+      "collocations": [
+        "吃早餐",
+        "营养早餐"
+      ]
+    },
+    {
+      "id": "l08-v53",
+      "word": "中餐",
+      "pos": "n",
+      "pinyin": "zhōngcān",
+      "hanViet": "trung xan",
+      "meaning": "món ăn Trung Quốc, cơm Tàu",
+      "example": "比起西餐，我更喜欢中餐。",
+      "exampleTranslation": "So với món Tây, tôi thích món Trung hơn.",
+      "collocations": [
+        "中餐厅",
+        "做中餐"
+      ]
+    },
+    {
+      "id": "l08-v54",
+      "word": "座",
+      "pos": "m",
+      "pinyin": "zuò",
+      "hanViet": "tọa",
+      "meaning": "lượng từ cho núi, nhà lớn, cầu, thành phố; (danh từ) chỗ ngồi",
+      "example": "那座楼的一层是一家大餐厅。",
+      "exampleTranslation": "Tầng một của tòa nhà kia là một nhà hàng lớn.",
+      "collocations": [
+        "一座山",
+        "一座楼"
+      ]
+    },
+    {
+      "id": "l08-v55",
+      "word": "座位",
+      "pos": "n",
+      "pinyin": "zuòwèi",
+      "hanViet": "tọa vị",
+      "meaning": "chỗ ngồi",
+      "example": "请问，这个座位有人吗？",
+      "exampleTranslation": "Xin hỏi, chỗ này có ai ngồi chưa?",
+      "collocations": [
+        "找座位",
+        "靠窗的座位"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l08-apply-1",
+      "title": "Viết đoạn nhận xét một quán ăn (Viết phần 2)",
+      "mode": "writing",
+      "situation": "Một người bạn Trung Quốc sắp đến thành phố của bạn và hỏi nên ăn ở đâu. Hãy viết một đoạn ngắn giới thiệu một quán ăn bạn biết, nói cả điểm hay và điểm chưa hay.",
+      "prompt": "请以\"我喜欢的一家饭馆\"为题，写一段话：它在哪儿，有什么好吃的，有什么缺点，你为什么喜欢它。要求：不少于80字，用上\"连……都……\"和\"……是……，就是/不过……\"。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "连……都/也……",
+        "X是X，就是/不过……"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Mở đầu nói rõ quán ở đâu, bán món gì.",
+        "Có ít nhất một câu **连……都/也……**, phần sau 连 là trường hợp đáng ngạc nhiên nhất.",
+        "Có một câu **X是X，就是/不过……**: hai chữ X giống hệt nhau, vế sau nêu điểm trừ.",
+        "Dùng ít nhất 5 từ mới của bài (味道, 排队, 座位, 汤, 辣…).",
+        "Câu kết nói vì sao bạn vẫn thích hoặc khuyên bạn bè đến ăn."
+      ],
+      "modelAnswer": "我最喜欢的饭馆在我家附近。它不大，只有十几个座位，可是菜的味道非常好。我最爱喝他们做的鱼汤，一大碗才二十块钱，又鲜又香。这家饭馆很受欢迎，连住得很远的人都开车来吃。好吃是好吃，就是人太多，常常要排队半个小时。不过我觉得为了这碗汤，等一会儿也值得。你来的时候，我一定带你去尝尝。",
+      "modelNotes": "Bố cục: giới thiệu quán → món ngon (**一大碗** + 又鲜又香) → độ nổi tiếng (**连……都……**) → điểm trừ (**好吃是好吃，就是……**) → kết bằng ý kiến riêng và lời rủ. Câu chuyển 不过 giúp đoạn không dừng ở điểm trừ. Đoạn dài hơn 80 chữ một chút, vừa đủ để kiểm soát lỗi.",
+      "theoryTags": [
+        "ZH-GR-LIAN-GENG-L08",
+        "ZH-GR-SHI-JIUSHI-L08",
+        "ZH-GR-NUM-ADJ-MW-L08"
+      ]
+    },
+    {
+      "id": "l08-apply-2",
+      "title": "Trả lời câu hỏi về thói quen ăn uống (Nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Phần nói dạng 回答问题: bạn có thời gian chuẩn bị rồi trả lời một câu hỏi thành đoạn. Hãy nói trong khoảng 2 phút, nêu quan điểm, lý do và ví dụ của bản thân.",
+      "prompt": "现在很多年轻人喜欢吃快餐或者叫外卖，很少自己做饭。你觉得这样好不好？为什么？",
+      "mustUse": [
+        "X是X，不过/就是……",
+        "连……都/也……",
+        "有的是"
+      ],
+      "checklist": [
+        "Câu đầu trả lời thẳng: tốt, không tốt, hay có cả hai mặt.",
+        "Nêu ít nhất 1 **好处** và 2 **坏处**, nối bằng 首先……，其次…….",
+        "Có ví dụ của chính bạn hoặc người quen.",
+        "Dùng đúng ít nhất 2 trong 3 cấu trúc bắt buộc.",
+        "Kết bằng đề xuất cụ thể (应该……)."
+      ],
+      "modelAnswer": "我觉得经常吃快餐不太好。快餐方便是方便，不过坏处也不少。首先，很多快餐油和盐都很多，青菜很少，吃久了对身体没有好处。其次，叫外卖常常比自己做饭花钱多。有的人说工作太忙，没时间做饭。其实，做简单饭菜的办法有的是，比如西红柿炒鸡蛋，十分钟就做好了，连我这样不太会做饭的人都能学会。我以前每天中午都吃快餐，后来胖了很多，身体也没有以前好了。现在我周末买好菜，平时自己做晚餐，感觉舒服多了。所以我认为，快餐可以偶尔吃，但是不应该天天吃。年轻人最好学会做几个菜，这样既健康又省钱。",
+      "modelNotes": "Trả lời thẳng ngay câu đầu → nhượng bộ bằng **方便是方便，不过……** → hai lý do với 首先/其次 → phản bác ý \"không có thời gian\" bằng **办法有的是** và **连……都……** → ví dụ bản thân → kết luận. Nói chậm rãi, đoạn này đủ dùng cho khoảng 1,5–2 phút.",
+      "theoryTags": [
+        "ZH-GR-SHI-JIUSHI-L08",
+        "ZH-GR-LIAN-GENG-L08",
+        "ZH-GR-YOUDESHI-L08"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Số từ + tính từ + lượng từ + danh từ**: 一大碗汤, 两小块蛋糕. Tính từ đứng trước lượng từ, thường là 大, 小, 长, 整 và **không thêm 很**.",
+      "**有的是** = có thừa, không thiếu: 时间有的是 / 有的是时间. Không thêm 很, 很多 vào cụm này.",
+      "**连 A 都/也……，B 更……**: A là trường hợp khó ngờ nhất; B càng như thế.",
+      "**X是X** khẳng định bản chất không đổi (规定是规定); **X是X，Y是Y** tách bạch hai thứ.",
+      "**X是X，就是/不过……**: công nhận X rồi nêu điểm trừ; 就是 thiên về chê nhẹ, 不过 trung tính hơn.",
+      "Cặp dễ nhầm: **食物** (đồ ăn nói chung, không phải \"thực vật\") / **食品** (thực phẩm hàng hóa); **闻** là ngửi; **汤** là canh.",
+      "Viết phần 1: nhìn tranh, xác định **ai làm gì, ở đâu**, đặt một câu ngắn mà đúng, có dùng từ cho sẵn."
+    ],
+    "phrases": [
+      {
+        "text": "服务员，请给我来一大杯果汁。",
+        "pinyin": "Fúwùyuán, qǐng gěi wǒ lái yí dà bēi guǒzhī.",
+        "translation": "Phục vụ ơi, cho tôi một ly nước ép lớn."
+      },
+      {
+        "text": "别着急，我们有的是时间。",
+        "pinyin": "Bié zháojí, wǒmen yǒudeshì shíjiān.",
+        "translation": "Đừng vội, chúng ta có thừa thời gian."
+      },
+      {
+        "text": "这个菜连四川人都觉得辣，我更吃不了了。",
+        "pinyin": "Zhège cài lián Sìchuānrén dōu juéde là, wǒ gèng chī bu liǎo le.",
+        "translation": "Món này đến người Tứ Xuyên còn thấy cay, tôi càng chịu không nổi."
+      },
+      {
+        "text": "好吃是好吃，就是太贵了。",
+        "pinyin": "Hǎochī shì hǎochī, jiùshì tài guì le.",
+        "translation": "Ngon thì ngon thật, mỗi tội đắt quá."
+      },
+      {
+        "text": "请问，还有靠窗的座位吗？",
+        "pinyin": "Qǐngwèn, hái yǒu kào chuāng de zuòwèi ma?",
+        "translation": "Xin hỏi, còn chỗ cạnh cửa sổ không?"
+      },
+      {
+        "text": "我想订一张今天晚上的桌子。",
+        "pinyin": "Wǒ xiǎng dìng yì zhāng jīntiān wǎnshang de zhuōzi.",
+        "translation": "Tôi muốn đặt một bàn tối nay."
+      },
+      {
+        "text": "为我们的友谊干杯！",
+        "pinyin": "Wèi wǒmen de yǒuyì gānbēi!",
+        "translation": "Cạn ly vì tình bạn của chúng ta!"
+      },
+      {
+        "text": "吃不完的菜打包带走，别浪费。",
+        "pinyin": "Chī bu wán de cài dǎbāo dàizǒu, bié làngfèi.",
+        "translation": "Món ăn không hết thì gói mang về, đừng lãng phí."
+      }
+    ]
+  }
+}

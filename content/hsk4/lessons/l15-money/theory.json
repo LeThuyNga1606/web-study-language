@@ -1,0 +1,722 @@
+[
+  {
+    "id": "ZH-GR-JIRAN-JIU-L15",
+    "lessonId": "l15-money",
+    "kind": "grammar",
+    "group": "Câu phức (复句)",
+    "title": "既然……，就…… — đã… thì…",
+    "anchor": "ji-ran-jiu",
+    "summary": "Vế **既然** nêu một sự thật **đã xảy ra hoặc đã được biết**; vế **就** rút ra đề nghị, quyết định, nhận xét từ sự thật đó.",
+    "intro": "Tiếng Việt nói \"đã mua rồi thì dùng đi\", \"bạn bận thế thì thôi\". Tiếng Trung dùng **既然……，就……**. Điểm cốt lõi: người nói **không giải thích nguyên nhân** mà **lấy một điều đã rõ làm tiền đề** để đi đến kết luận.",
+    "forms": [
+      {
+        "label": "Cùng chủ ngữ",
+        "pattern": "(Chủ ngữ) + 既然 + sự thật，就 + đề nghị / quyết định"
+      },
+      {
+        "label": "Khác chủ ngữ",
+        "pattern": "既然 + chủ ngữ 1 + sự thật，chủ ngữ 2 + 就 + V"
+      },
+      {
+        "label": "Vế sau là câu hỏi vặn",
+        "pattern": "既然 + sự thật，(那)为什么 / 怎么 + ……？"
+      },
+      {
+        "label": "Kèm 那(么)",
+        "pattern": "既然 + sự thật，那(么) + chủ ngữ + 就 + V + 吧"
+      }
+    ],
+    "usage": [
+      "Sự thật sau **既然** thường là điều đối phương vừa nói hoặc cả hai đã biết: 既然你不喜欢……",
+      "Vế sau hay là **lời khuyên, đề nghị, quyết định**, thường có 吧, 应该, 别.",
+      "**就** là phó từ nên đứng **sau chủ ngữ** của vế sau: 既然他不来，**我们就**先走吧.",
+      "Vế sau có thể thay **就** bằng **也**, **还**, hoặc là câu hỏi: 既然知道很贵，为什么还要买？",
+      "Chủ ngữ giống nhau thì 既然 đứng trước hay sau chủ ngữ đều được: 你既然来了 / 既然你来了."
+    ],
+    "examples": [
+      {
+        "text": "既然已经买了，就别后悔了。",
+        "pinyin": "Jìrán yǐjīng mǎi le, jiù bié hòuhuǐ le.",
+        "translation": "Đã mua rồi thì đừng tiếc nữa."
+      },
+      {
+        "text": "既然你没带钱，今天我就请客吧。",
+        "pinyin": "Jìrán nǐ méi dài qián, jīntiān wǒ jiù qǐngkè ba.",
+        "translation": "Bạn không mang tiền thì hôm nay tôi mời vậy."
+      },
+      {
+        "text": "你既然收入不高，就应该少花一点儿。",
+        "pinyin": "Nǐ jìrán shōurù bù gāo, jiù yīnggāi shǎo huā yìdiǎnr.",
+        "translation": "Bạn đã thu nhập không cao thì nên tiêu ít đi."
+      },
+      {
+        "text": "既然生意不好，那我们就换一个办法吧。",
+        "pinyin": "Jìrán shēngyi bù hǎo, nà wǒmen jiù huàn yí ge bànfǎ ba.",
+        "translation": "Làm ăn đã không tốt thì chúng ta đổi cách khác đi."
+      },
+      {
+        "text": "既然知道自己缺钱，为什么还要买这么贵的手机？",
+        "pinyin": "Jìrán zhīdào zìjǐ quē qián, wèi shénme hái yào mǎi zhème guì de shǒujī?",
+        "translation": "Đã biết mình thiếu tiền, sao còn mua điện thoại đắt thế?"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "既然……就…… và 因为……所以……",
+        "text": "**因为…所以…** giải thích **vì sao** có kết quả (người nghe có thể chưa biết nguyên nhân). **既然…就…** lấy điều **đã biết** làm cơ sở để **đề nghị hoặc quyết định**: 因为下雨，所以比赛取消了 (thông báo) / 既然下雨了，就别出去了 (khuyên)."
+      },
+      {
+        "title": "既然……就…… và 如果……就……",
+        "text": "**如果** là giả thiết, chuyện **chưa chắc**. **既然** là chuyện **chắc rồi**: 如果你喜欢，就买吧 (nếu thích) / 既然你喜欢，就买吧 (bạn thích rồi thì)."
+      },
+      {
+        "title": "既然 và 既",
+        "text": "**既……又……** là \"vừa… vừa…\" (hai đặc điểm song song). **既然** là \"đã… thì…\". Không thay cho nhau."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "既然你不想买，就我们回去吧。",
+        "right": "既然你不想买，我们就回去吧。",
+        "explain": "**就** là phó từ, phải đứng **sau chủ ngữ** vế sau. Người Việt đặt theo trật tự \"thì chúng ta về\"."
+      },
+      {
+        "wrong": "既然他明天来不来，就我们不知道。",
+        "right": "他明天来不来，我们不知道。",
+        "explain": "Điều sau 既然 phải là sự thật **đã xác định**, không thể là một câu hỏi còn bỏ ngỏ."
+      },
+      {
+        "wrong": "既然你已经决定了，所以我不说什么了。",
+        "right": "既然你已经决定了，我就不说什么了。",
+        "explain": "既然 đi với **就 / 那么**, không ghép với 所以."
+      }
+    ],
+    "examTip": "**Đọc phần 1 và phần 3**: vế sau có **就** và lời khuyên (吧, 应该, 别), vế trước là chuyện đã rồi (了, 已经) → **既然**. **Nghe**: câu **既然……** thường mở đầu lượt đáp; đáp án nằm ở lời khuyên phía sau.",
+    "scoringPhrases": [
+      "既然决定了，就好好做吧。",
+      "既然收入有限，就应该计划着花。"
+    ],
+    "quiz": [
+      {
+        "id": "l15-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "___你已经把钱花完了，就只好等下个月发工资了。",
+        "options": [
+          "如果不",
+          "虽然",
+          "既然",
+          "即使"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "如果不 làm câu thành giả thiết phủ định, trái với 已经花完了.",
+          "1": "虽然 đi với 但是, không đi với 就.",
+          "3": "即使 đi với 也 và nói chuyện giả định."
+        },
+        "explanation": "Chuyện tiêu hết tiền **đã xảy ra**, vế sau có **就** → **既然**.",
+        "theoryTags": [
+          "ZH-GR-JIRAN-JIU-L15"
+        ]
+      },
+      {
+        "id": "l15-tq-02",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Chọn câu **đúng**:",
+        "options": [
+          "既然大家都同意，就我们开始吧。",
+          "既然大家都同意，我们就开始吧。",
+          "大家都同意既然，我们就开始吧。",
+          "既然大家都同意，所以开始我们吧。"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "就 đứng trước chủ ngữ là sai vị trí.",
+          "2": "既然 phải đứng đầu vế (hoặc ngay sau chủ ngữ), không đứng cuối.",
+          "3": "Không ghép 既然 với 所以, và trật tự 开始我们 sai."
+        },
+        "explanation": "Mẫu: **既然 + sự thật，chủ ngữ + 就 + V**.",
+        "theoryTags": [
+          "ZH-GR-JIRAN-JIU-L15"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-YEDEI-L15",
+    "lessonId": "l15-money",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định (固定格式)",
+    "title": "X也得X，不X也得X — muốn hay không cũng phải X",
+    "anchor": "x-ye-dei-x",
+    "summary": "Lặp lại **cùng một động từ**: dù muốn làm hay không thì **cũng bắt buộc phải làm**, không có lựa chọn.",
+    "intro": "Giống tiếng Việt \"đi cũng phải đi, không đi cũng phải đi\". Chữ **得** ở đây đọc **děi** (phải), không phải de hay dé. Giọng điệu khá cứng: dùng khi ra lệnh trong gia đình, thúc ép bạn thân, hoặc than thở về việc không tránh được.",
+    "forms": [
+      {
+        "label": "Cơ bản",
+        "pattern": "Chủ ngữ + V + 也得 + V，不 + V + 也得 + V"
+      },
+      {
+        "label": "Có tân ngữ",
+        "pattern": "Tân ngữ (đưa lên đầu) + chủ ngữ + V + 也得 + V，不 + V + 也得 + V"
+      },
+      {
+        "label": "Nghĩa tương đương",
+        "pattern": "不管 + 愿意不愿意，都得 + V"
+      }
+    ],
+    "usage": [
+      "**X** thường là một **động từ ngắn**: 去, 来, 交, 买, 卖, 学, 做, 参加.",
+      "Tân ngữ **không lặp bốn lần** mà đưa lên đầu làm chủ đề: **这个钱**，你交也得交，不交也得交.",
+      "Bốn chỗ phải là **cùng một động từ**; vế sau thêm **不** trước động từ đầu.",
+      "Thường dùng khi có **lý do khiến không thể tránh**: quy định, hoàn cảnh, lệnh của người trên.",
+      "Giọng ép buộc nên **không dùng để nhờ vả lịch sự** hay nói với khách, cấp trên."
+    ],
+    "examples": [
+      {
+        "text": "房租这个钱，你交也得交，不交也得交。",
+        "pinyin": "Fángzū zhège qián, nǐ jiāo yě děi jiāo, bù jiāo yě děi jiāo.",
+        "translation": "Tiền thuê nhà ấy mà, muốn hay không bạn cũng phải nộp."
+      },
+      {
+        "text": "经理让我去，我去也得去，不去也得去。",
+        "pinyin": "Jīnglǐ ràng wǒ qù, wǒ qù yě děi qù, bú qù yě děi qù.",
+        "translation": "Giám đốc bảo đi, tôi muốn hay không cũng phải đi."
+      },
+      {
+        "text": "生意不好，这辆车他卖也得卖，不卖也得卖。",
+        "pinyin": "Shēngyi bù hǎo, zhè liàng chē tā mài yě děi mài, bú mài yě děi mài.",
+        "translation": "Làm ăn không tốt, chiếc xe này anh ấy muốn hay không cũng phải bán."
+      },
+      {
+        "text": "这次会议很重要，你参加也得参加，不参加也得参加。",
+        "pinyin": "Zhè cì huìyì hěn zhòngyào, nǐ cānjiā yě děi cānjiā, bù cānjiā yě děi cānjiā.",
+        "translation": "Cuộc họp lần này quan trọng, bạn muốn hay không cũng phải dự."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "X也得X，不X也得X và 不得不",
+        "text": "**不得不 + V** (đành phải) kể một cách trung tính: 我不得不卖车. **X也得X，不X也得X** nhấn mạnh **không còn lựa chọn**, hay nói thẳng với người nghe."
+      },
+      {
+        "title": "得 (děi) / 得 (de) / 得 (dé)",
+        "text": "**děi** = phải (你得去). **de** nối bổ ngữ (跑得快). **dé** = được, đạt (得到). Trong cấu trúc này luôn đọc **děi**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "这个钱你交也得，不交也得。",
+        "right": "这个钱你交也得交，不交也得交。",
+        "explain": "Sau 也得 phải **lặp lại động từ**, không được bỏ."
+      },
+      {
+        "wrong": "你去也得去，不去也不得去。",
+        "right": "你去也得去，不去也得去。",
+        "explain": "Hai vế đều là **也得 + V**. Thêm 不 trước 得 làm câu mất nghĩa."
+      },
+      {
+        "wrong": "这个会你参加会也得参加会，不参加会也得参加会。",
+        "right": "这个会你参加也得参加，不参加也得参加。",
+        "explain": "Không lặp tân ngữ bốn lần; đưa **这个会** lên trước, chỉ lặp động từ."
+      }
+    ],
+    "examTip": "**Nghe**: nghe thấy **……也得……，不……也得……** thì người nói đang nói **không thể từ chối**. Đáp án đúng thường diễn đạt lại bằng **必须** hoặc **没有别的办法**, đừng chọn \"có thể đi hoặc không\".",
+    "scoringPhrases": [
+      "房租交也得交，不交也得交。",
+      "这件事我做也得做，不做也得做。"
+    ],
+    "quiz": [
+      {
+        "id": "l15-tq-03",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "「这个班你上也得上，不上也得上。」 Ý của người nói là gì?",
+        "options": [
+          "你可以自己决定上不上",
+          "这个班不太好，别上了",
+          "你上过这个班了",
+          "你必须上这个班"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Cấu trúc này nói **không có** quyền lựa chọn.",
+          "1": "Không có ý khuyên bỏ lớp.",
+          "2": "Câu không nói chuyện đã qua."
+        },
+        "explanation": "**X也得X，不X也得X** = bắt buộc phải X.",
+        "theoryTags": [
+          "ZH-GR-YEDEI-L15"
+        ]
+      },
+      {
+        "id": "l15-tq-04",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "这些钱是一定要还的，你还也得还，不还也___还。（填一个字：固定格式，读 děi）",
+        "accepted": [
+          "得"
+        ],
+        "explanation": "Cả hai vế đều là **也得 (děi) + V**.",
+        "theoryTags": [
+          "ZH-GR-YEDEI-L15"
+        ]
+      },
+      {
+        "id": "l15-tq-05",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 1,
+        "statement": "Trong cấu trúc 「去也得去，不去也得去」, chữ 得 đọc là de (thanh nhẹ).",
+        "answer": false,
+        "explanation": "得 ở đây nghĩa là \"phải\", đọc **děi**.",
+        "theoryTags": [
+          "ZH-GR-YEDEI-L15"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-JIUSHILE-L15",
+    "lessonId": "l15-money",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định (固定格式)",
+    "title": "……就是了 — cứ… là được / là xong",
+    "anchor": "jiu-shi-le",
+    "summary": "Đặt **cuối câu** sau một cách giải quyết: **cứ làm thế là được**, việc đơn giản, không cần lo hay bàn thêm.",
+    "intro": "Tiếng Việt: \"không thích thì đừng mua **là xong**\", \"có gì cứ hỏi anh ấy **là được**\". Tiếng Trung thêm **就是了** vào cuối câu. Đây là khẩu ngữ, giúp lời khuyên nghe nhẹ nhàng, dứt khoát.",
+    "forms": [
+      {
+        "label": "Đưa cách giải quyết",
+        "pattern": "(Điều kiện)，V + (O) + 就是了"
+      },
+      {
+        "label": "Trấn an",
+        "pattern": "你 + 放心 / 别担心 + ……就是了 (vd. 你放心就是了)"
+      },
+      {
+        "label": "Giảm nhẹ",
+        "pattern": "……(只是 / 不过) + …… + 就是了 = … thế thôi"
+      }
+    ],
+    "usage": [
+      "Trước đó thường có **vấn đề hoặc điều kiện**: 钱不够的话，……",
+      "**就是了** luôn đứng **cuối câu**, phía trước là một động từ hoặc cụm động từ.",
+      "Giọng điệu: \"chuyện nhỏ, cứ thế mà làm\". Gần với **就行了 / 就可以了**.",
+      "Cũng dùng để **hạ thấp tầm quan trọng**: 我只是问问就是了 (tôi chỉ hỏi vậy thôi).",
+      "Đừng nhầm với **就是** nghĩa \"chính là\" (这就是我家) hay \"dù\" (就是……也……)."
+    ],
+    "examples": [
+      {
+        "text": "钱不够的话，下个月再买就是了。",
+        "pinyin": "Qián bú gòu de huà, xià ge yuè zài mǎi jiùshì le.",
+        "translation": "Không đủ tiền thì tháng sau mua là được."
+      },
+      {
+        "text": "你觉得太贵，不买就是了。",
+        "pinyin": "Nǐ juéde tài guì, bù mǎi jiùshì le.",
+        "translation": "Thấy đắt quá thì không mua là xong."
+      },
+      {
+        "text": "价格的问题，你问经理就是了。",
+        "pinyin": "Jiàgé de wèntí, nǐ wèn jīnglǐ jiùshì le.",
+        "translation": "Chuyện giá cả thì cứ hỏi giám đốc."
+      },
+      {
+        "text": "钱我下个星期一定还你，你放心就是了。",
+        "pinyin": "Qián wǒ xià ge xīngqī yídìng huán nǐ, nǐ fàngxīn jiùshì le.",
+        "translation": "Tuần sau nhất định trả tiền cho bạn, cứ yên tâm."
+      },
+      {
+        "text": "我只是随便看看就是了。",
+        "pinyin": "Wǒ zhǐshì suíbiàn kànkan jiùshì le.",
+        "translation": "Tôi chỉ xem qua chút thôi mà."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "就是了 và 就行了 / 就可以了",
+        "text": "Đều nghĩa \"là được\". **就行了 / 就可以了** nhấn \"đủ rồi, đạt yêu cầu\". **就是了** nhấn \"khỏi phải đắn đo\", giọng dứt khoát hơn."
+      },
+      {
+        "title": "就是了 và X就X（点儿）吧",
+        "text": "**贵就贵点儿吧** = chấp nhận một điểm không vừa ý (đắt thì đắt chút vậy). **不买就是了** = đưa ra cách xử lý đơn giản."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "你不喜欢，就是了不买。",
+        "right": "你不喜欢，不买就是了。",
+        "explain": "就是了 đứng **cuối câu**, sau cách giải quyết, không đứng trước động từ."
+      },
+      {
+        "wrong": "钱不够的话，下次再买就是。",
+        "right": "钱不够的话，下次再买就是了。",
+        "explain": "Trong cấu trúc cố định này không bỏ **了**."
+      },
+      {
+        "wrong": "你放心就是了吗？（muốn nói \"cứ yên tâm\"）",
+        "right": "你放心就是了。",
+        "explain": "Đây là câu **khẳng định, trấn an**, không thêm 吗."
+      }
+    ],
+    "examTip": "**Nghe**: lượt đáp kết thúc bằng **……就是了** thường cho biết người nói thấy vấn đề **dễ giải quyết**. Câu hỏi hay là 男的 / 女的是什么意思 hoặc 建议怎么做; đáp án chính là động từ đứng trước 就是了.",
+    "scoringPhrases": [
+      "有问题的话，问我就是了。",
+      "太贵的话，不买就是了。"
+    ],
+    "quiz": [
+      {
+        "id": "l15-tq-06",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "A：这件衣服好看是好看，可是太贵了。\nB：那就___。",
+        "options": [
+          "不买就是了",
+          "就是了不买",
+          "不买就是吗",
+          "不买是就了"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "就是了 phải đứng cuối câu.",
+          "2": "Không dùng 就是吗 để đưa lời khuyên.",
+          "3": "Sai trật tự từ."
+        },
+        "explanation": "**Cách giải quyết + 就是了**: không mua là xong.",
+        "theoryTags": [
+          "ZH-GR-JIUSHILE-L15"
+        ]
+      },
+      {
+        "id": "l15-tq-07",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 1,
+        "statement": "「你放心就是了。」 là lời trấn an người nghe, nghĩa là \"bạn cứ yên tâm\".",
+        "answer": true,
+        "explanation": "**就是了** làm giọng dứt khoát: cứ yên tâm, không phải lo.",
+        "theoryTags": [
+          "ZH-GR-JIUSHILE-L15"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-VO-L15",
+    "lessonId": "l15-money",
+    "kind": "vocabulary",
+    "group": "Từ vựng theo chủ đề",
+    "title": "Từ vựng: tiền bạc, số liệu, tăng giảm và các cặp dễ nhầm",
+    "anchor": "tu-vung-tien-bac-so-lieu",
+    "summary": "Học theo nhóm: **làm ăn, tăng giảm, số lượng, thời gian, đánh giá**. Chú ý các cặp 增加 / 增长, 降低 / 下降, 缺 / 缺少, 值 / 值得 và bẫy Hán Việt.",
+    "intro": "Danh sách đầy đủ nằm ở phần **Từ mới**. Chủ đề kinh tế trong đề đọc thường chỉ cần hiểu **tăng hay giảm, nhiều hay ít, so với lúc nào**.",
+    "forms": [
+      {
+        "label": "Làm ăn, tiền",
+        "pattern": "经济 · 生意 · 竞争 · 赚 · 收入 · 零花钱 · 积累"
+      },
+      {
+        "label": "Tăng, giảm, đẩy mạnh",
+        "pattern": "增加 · 增长 · 减 · 减少 · 降低 · 下降 · 大大 · 加快 · 加强"
+      },
+      {
+        "label": "Số và lượng",
+        "pattern": "数 · 数字 · 数量 · 人数 · 大量 · 少量 · 多数 · 少数 · 许多"
+      },
+      {
+        "label": "Thời gian, đơn vị",
+        "pattern": "日期 · 月份 · 年底 · 期 · 项 · 片 · 列"
+      },
+      {
+        "label": "Đánh giá, nối ý",
+        "pattern": "标准 · 基本(上) · 实际(上) · 结果 · 总结 · 值 · 值得 · 缺 · 缺少 · 允许 · 既然"
+      }
+    ],
+    "usage": [
+      "**增加** dùng cho số lượng nói chung, mang được tân ngữ (增加收入). **增长** thiên về tăng trưởng tự thân, hay nói 经济增长, 增长知识.",
+      "**降低** thường có chủ thể làm giảm: 商店降低了价格. **下降** là tự giảm, không mang tân ngữ chỉ vật bị giảm: 价格下降了.",
+      "**值** + 数目 (值一百块) hoặc nói 很值. **值得** đi trước **động từ**: 值得买, 值得看.",
+      "**基本上, 实际上** làm trạng ngữ; **基本, 实际** còn làm định ngữ: 基本要求, 实际情况.",
+      "**大量 / 少量** hay đứng trước danh từ (大量的时间) hoặc động từ (大量减少); **多数 / 少数** chỉ phần trong một tổng thể (多数人).",
+      "**大大** đứng trước động từ hai âm tiết, thường có 了 hoặc bổ ngữ: 大大提高了收入."
+    ],
+    "examples": [
+      {
+        "text": "今年公司的收入大大增加了。",
+        "pinyin": "Jīnnián gōngsī de shōurù dàdà zēngjiā le.",
+        "translation": "Thu nhập của công ty năm nay tăng đáng kể."
+      },
+      {
+        "text": "最近几个月，房子的价格下降了一些。",
+        "pinyin": "Zuìjìn jǐ ge yuè, fángzi de jiàgé xiàjiàngle yìxiē.",
+        "translation": "Mấy tháng gần đây giá nhà giảm chút ít."
+      },
+      {
+        "text": "许多商店在年底降低价格。",
+        "pinyin": "Xǔduō shāngdiàn zài niándǐ jiàngdī jiàgé.",
+        "translation": "Nhiều cửa hàng hạ giá dịp cuối năm."
+      },
+      {
+        "text": "竞争越大，越要加强管理。",
+        "pinyin": "Jìngzhēng yuè dà, yuè yào jiāqiáng guǎnlǐ.",
+        "translation": "Cạnh tranh càng lớn càng phải tăng cường quản lý."
+      },
+      {
+        "text": "多数人认为这项计划值得试一试。",
+        "pinyin": "Duōshù rén rènwéi zhè xiàng jìhuà zhídé shì yi shì.",
+        "translation": "Đa số cho rằng kế hoạch này đáng thử."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "缺 / 缺少",
+        "text": "**缺** khẩu ngữ, hay đi với tiền, người, con số cụ thể: 还缺十块钱. **缺少** đi với thứ cần có, thường trừu tượng: 缺少经验, 缺少锻炼."
+      },
+      {
+        "title": "数 / 数字 / 数量 / 人数",
+        "text": "**数字** là con số, chữ số. **数量** là số lượng nhiều hay ít. **人数** là số người. **数** (shù) là \"số\" trong từ ghép hoặc khẩu ngữ; đọc **shǔ** khi nghĩa là \"đếm\"."
+      },
+      {
+        "title": "日期 / 月份",
+        "text": "**日期** là ngày cụ thể (出发日期). **月份** chỉ tháng nào: 五月份. Không nói 五月份三号 trong văn viết trang trọng, chỉ cần 五月三号."
+      },
+      {
+        "title": "结果 (danh từ / liên từ)",
+        "text": "Danh từ: 考试结果. Liên từ nối vế sau, thường dẫn đến việc không mong muốn: 他没计划，结果钱不够了."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我想到一个很好的生意。（muốn nói \"ý tưởng hay\"）",
+        "right": "我想到一个很好的主意。",
+        "explain": "**生意** là việc buôn bán. \"Ý tưởng\" là **主意**."
+      },
+      {
+        "wrong": "这本书很值得。",
+        "right": "这本书很值得看。",
+        "explain": "Khi khen vật, **值得** cần động từ phía sau; muốn nói \"đáng tiền\" thì dùng **很值**."
+      },
+      {
+        "wrong": "商店下降了价格。",
+        "right": "商店降低了价格。",
+        "explain": "**下降** không mang tân ngữ chỉ vật bị làm giảm; có người làm thì dùng **降低**."
+      },
+      {
+        "wrong": "我的收入很增加。",
+        "right": "我的收入增加了很多。",
+        "explain": "增加 là động từ, mức độ nói bằng **bổ ngữ phía sau**, không đặt 很 phía trước."
+      }
+    ],
+    "examTip": "**Đọc phần 1**: chỗ trống trước **价格 / 要求** và có chủ thể → 降低; trước **经验** → 积累 hoặc 缺少; trước **động từ** sau tính từ khen → 值得. **Nghe**: bắt kỹ 增加 / 减少 / 下降 vì đổi một từ là đổi đáp án.",
+    "scoringPhrases": [
+      "收入比以前增加了很多。",
+      "这项计划值得试一试。",
+      "我缺少这方面的经验。"
+    ],
+    "quiz": [
+      {
+        "id": "l15-tq-08",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "你刚开始做生意，还___经验，应该多向别人学习。",
+        "options": [
+          "减少",
+          "降低",
+          "下降",
+          "缺少"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "减少 là làm cho ít đi, không phải \"đang thiếu\".",
+          "1": "降低 là hạ thấp mức, giá.",
+          "2": "下降 là tự giảm, không mang tân ngữ này."
+        },
+        "explanation": "**缺少经验** = thiếu kinh nghiệm.",
+        "theoryTags": [
+          "ZH-VO-L15"
+        ]
+      },
+      {
+        "id": "l15-tq-09",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "这个电影很不错，___一看。",
+        "options": [
+          "值得",
+          "值",
+          "标准",
+          "允许"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "值 không đi trước 一看 theo kiểu này.",
+          "2": "标准 là tiêu chuẩn.",
+          "3": "允许 là cho phép, không hợp lời giới thiệu."
+        },
+        "explanation": "**值得 + động từ**: đáng xem.",
+        "theoryTags": [
+          "ZH-VO-L15"
+        ]
+      },
+      {
+        "id": "l15-tq-10",
+        "type": "true_false",
+        "skill": "vocabulary",
+        "difficulty": 1,
+        "statement": "「大量」 trong 「大量的时间」 nghĩa là \"rất nhiều\".",
+        "answer": true,
+        "explanation": "**大量** = số lượng lớn, khác thuật ngữ \"đại lượng\" trong tiếng Việt.",
+        "theoryTags": [
+          "ZH-VO-L15"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-READ-P2-L15",
+    "lessonId": "l15-money",
+    "kind": "skill",
+    "group": "Kỹ năng Đọc",
+    "title": "Đọc phần 2: đoạn văn có số liệu",
+    "anchor": "doc-p2-so-lieu",
+    "summary": "Câu 43–57: đọc đoạn và trả lời câu hỏi ★. Gặp số liệu: **đọc câu hỏi trước → khoanh mốc và con số → xét chiều tăng giảm**.",
+    "intro": "Đọc phần 2 gồm đoạn ngắn 1 câu hỏi (43–50) và đoạn dài hơn 2–3 câu hỏi (51–57). Đoạn về tiền bạc, khảo sát thường có nhiều con số, nhưng câu hỏi chỉ cần **một vài con số** hoặc **ý chung**.",
+    "forms": [
+      {
+        "label": "Bước 1",
+        "pattern": "Đọc câu ★ và bốn phương án, đánh dấu đối tượng được hỏi"
+      },
+      {
+        "label": "Bước 2",
+        "pattern": "Trong đoạn, khoanh mốc thời gian, đối tượng, con số"
+      },
+      {
+        "label": "Bước 3",
+        "pattern": "Phân biệt 增加了 (thêm) với 增加到 (lên đến)"
+      },
+      {
+        "label": "Bước 4",
+        "pattern": "Loại phương án đổi chiều tăng giảm, đổi đối tượng hoặc nói quá (都, 一定, 只)"
+      }
+    ],
+    "usage": [
+      "**增加了 / 减少了 / 下降了 + số**: con số là **phần chênh lệch**. 从100增加了20 → 120.",
+      "**增加到 / 减少到 / 下降到 + số**: con số là **kết quả cuối**. 从100增加到120.",
+      "**百分之三十** = 30% (đọc phần trăm trước). **一半** = 50%.",
+      "**超过一半, 大多数** = quá nửa; **少数** = phần nhỏ; **左右** = khoảng; **以上 / 以下** = trở lên / trở xuống.",
+      "**打八折** = trả 80% giá, tức giảm 20%.",
+      "Sau **但是, 实际上, 其实** thường là ý được hỏi."
+    ],
+    "examples": [
+      {
+        "text": "参加人数从五十增加到八十。",
+        "pinyin": "Cānjiā rénshù cóng wǔshí zēngjiā dào bāshí.",
+        "translation": "Số người tham gia tăng từ 50 lên 80."
+      },
+      {
+        "text": "参加人数比去年增加了三十个。",
+        "pinyin": "Cānjiā rénshù bǐ qùnián zēngjiāle sānshí ge.",
+        "translation": "Số người tham gia tăng thêm 30 so với năm ngoái."
+      },
+      {
+        "text": "超过百分之六十的学生有零花钱。",
+        "pinyin": "Chāoguò bǎi fēn zhī liùshí de xuéshēng yǒu línghuāqián.",
+        "translation": "Hơn 60% học sinh có tiền tiêu vặt."
+      },
+      {
+        "text": "这件衣服原来两百块，现在打八折。",
+        "pinyin": "Zhè jiàn yīfu yuánlái liǎng bǎi kuài, xiànzài dǎ bā zhé.",
+        "translation": "Áo này vốn 200 tệ, giờ giảm còn 80% (160 tệ)."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "增加了 và 增加到",
+        "text": "价格**增加了**十块: đắt thêm 10 tệ. 价格**增加到**十块: giá bây giờ là 10 tệ."
+      },
+      {
+        "title": "Câu hỏi chi tiết và câu hỏi ý chính",
+        "text": "Chi tiết (★ 去年有多少人) thì tìm đúng con số. Ý chính (★ 这段话主要告诉我们) thì đọc câu đầu và câu cuối, không sa vào số."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Thấy con số trong phương án trùng con số trong đoạn thì chọn ngay.",
+        "right": "Kiểm tra con số đó thuộc **đối tượng nào, năm nào**.",
+        "explain": "Phương án sai thường dùng đúng con số nhưng gắn sai đối tượng."
+      },
+      {
+        "wrong": "Hiểu 打八折 là giảm 80%.",
+        "right": "打八折 là còn 80% giá, giảm 20%.",
+        "explain": "Cách nói giảm giá của tiếng Trung ngược với thói quen \"giảm 80%\"."
+      },
+      {
+        "wrong": "Hiểu 减少到三十 là \"giảm đi 30\".",
+        "right": "减少到三十 là \"giảm còn 30\".",
+        "explain": "**到** chỉ mức đạt được."
+      }
+    ],
+    "examTip": "Không cần tính phức tạp: thường chỉ cộng trừ đơn giản hoặc so lớn nhỏ. Đoạn nhiều số mà câu hỏi hỏi ý chính thì **đừng dịch từng con số**.",
+    "scoringPhrases": [
+      "从……增加到……",
+      "超过一半的人认为……"
+    ],
+    "quiz": [
+      {
+        "id": "l15-tq-11",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "「学生人数从两百增加了五十。」 Bây giờ có bao nhiêu học sinh?",
+        "options": [
+          "五十个",
+          "一百五十个",
+          "两百五十个",
+          "两百个"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "50 là phần tăng thêm.",
+          "1": "Đây là phép trừ, nhưng số học sinh **tăng**.",
+          "3": "200 là số lúc đầu."
+        },
+        "explanation": "**增加了五十** = thêm 50: 200 + 50 = 250.",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L15"
+        ]
+      },
+      {
+        "id": "l15-tq-12",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "「一双一百块的鞋打七折。」 Phải trả bao nhiêu tiền?",
+        "options": [
+          "三十块",
+          "七十块",
+          "九十三块",
+          "一百块"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "30 tệ là số được giảm.",
+          "2": "打七折 không phải trừ 7 tệ.",
+          "3": "Đã giảm giá thì không trả đủ."
+        },
+        "explanation": "**打七折** = trả 70% giá.",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L15"
+        ]
+      }
+    ]
+  }
+]

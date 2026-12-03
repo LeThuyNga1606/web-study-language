@@ -1,0 +1,795 @@
+{
+  "id": "l10-weather",
+  "objectives": [
+    "Dùng **……，甚至……** để đẩy ý lên mức cao nhất, biết đặt 甚至 đúng chỗ và phối hợp với **连……都/也**.",
+    "Dùng **一 + lượng từ + 比 + 一 + lượng từ** (一天比一天, 一个比一个) để nói sự thay đổi tăng dần và so sánh lần lượt.",
+    "Hiểu và dùng ba khung cụm bốn chữ **一A一B**, **无A无B**, **有A有B** (一草一木, 无忧无虑, 有山有水).",
+    "Nắm 48 từ về **thời tiết, nhiệt độ, thiên nhiên và môi trường**, phân biệt các cặp dễ nhầm (气候/天气, 降/降温, 树林/森林).",
+    "Luyện **Đọc P2** (câu hỏi ★) với đoạn văn về khí hậu, môi trường.",
+    "Viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về bảo vệ môi trường."
+  ],
+  "warmUp": "Thời tiết ở quê bạn thế nào? Mấy năm gần đây mùa hè có **ngày càng** nóng hơn không? Bạn thử nghĩ xem nói \"mỗi năm một nóng hơn\" và \"nóng đến mức **thậm chí** không muốn ra đường\" bằng tiếng Trung ra sao.",
+  "vocab": [
+    {
+      "id": "l10-v01",
+      "word": "保护",
+      "pos": "v",
+      "pinyin": "bǎohù",
+      "hanViet": "bảo hộ",
+      "meaning": "bảo vệ, giữ gìn",
+      "example": "保护环境是每个人应该做的事。",
+      "exampleTranslation": "Bảo vệ môi trường là việc mỗi người nên làm.",
+      "collocations": [
+        "保护环境",
+        "保护动物"
+      ]
+    },
+    {
+      "id": "l10-v02",
+      "word": "吹",
+      "pos": "v",
+      "pinyin": "chuī",
+      "hanViet": "xuy",
+      "meaning": "thổi (gió thổi, thổi bằng miệng)",
+      "example": "风从北边吹过来，有点儿冷。",
+      "exampleTranslation": "Gió từ phía bắc thổi tới, hơi lạnh.",
+      "collocations": [
+        "风吹",
+        "吹空调"
+      ]
+    },
+    {
+      "id": "l10-v03",
+      "word": "村",
+      "pos": "n",
+      "pinyin": "cūn",
+      "hanViet": "thôn",
+      "meaning": "làng, thôn",
+      "example": "我爷爷住的那个村很安静。",
+      "exampleTranslation": "Ngôi làng ông nội tôi ở rất yên tĩnh.",
+      "collocations": [
+        "小村",
+        "村里"
+      ]
+    },
+    {
+      "id": "l10-v04",
+      "word": "大自然",
+      "pos": "n",
+      "pinyin": "dàzìrán",
+      "hanViet": "đại tự nhiên",
+      "meaning": "thiên nhiên",
+      "example": "周末我们喜欢去山里，走进大自然。",
+      "exampleTranslation": "Cuối tuần chúng tôi thích lên núi, hòa mình vào thiên nhiên.",
+      "collocations": [
+        "走进大自然",
+        "保护大自然"
+      ]
+    },
+    {
+      "id": "l10-v05",
+      "word": "到来",
+      "pos": "v",
+      "pinyin": "dàolái",
+      "hanViet": "đáo lai",
+      "meaning": "đến, tới (mùa, thời điểm)",
+      "example": "春天到来了，天气越来越暖和。",
+      "exampleTranslation": "Mùa xuân đến rồi, trời ngày càng ấm.",
+      "collocations": [
+        "春天的到来",
+        "夏天到来"
+      ]
+    },
+    {
+      "id": "l10-v06",
+      "word": "低",
+      "pos": "adj/v",
+      "pinyin": "dī",
+      "hanViet": "đê",
+      "meaning": "thấp; cúi (đầu)",
+      "example": "今天晚上的气温很低。",
+      "exampleTranslation": "Nhiệt độ tối nay rất thấp.",
+      "collocations": [
+        "气温很低",
+        "低下头"
+      ]
+    },
+    {
+      "id": "l10-v07",
+      "word": "低温",
+      "pos": "n",
+      "pinyin": "dīwēn",
+      "hanViet": "đê ôn",
+      "meaning": "nhiệt độ thấp",
+      "example": "这种植物不怕低温。",
+      "exampleTranslation": "Loại cây này không sợ nhiệt độ thấp.",
+      "collocations": [
+        "低温天气",
+        "低温环境"
+      ]
+    },
+    {
+      "id": "l10-v08",
+      "word": "低于",
+      "pos": "v",
+      "pinyin": "dīyú",
+      "hanViet": "đê vu",
+      "meaning": "thấp hơn, dưới (mức)",
+      "example": "这里冬天的气温常常低于零摄氏度。",
+      "exampleTranslation": "Mùa đông ở đây nhiệt độ thường dưới 0 độ C.",
+      "collocations": [
+        "低于零度",
+        "低于平时"
+      ]
+    },
+    {
+      "id": "l10-v09",
+      "word": "地球",
+      "pos": "n",
+      "pinyin": "dìqiú",
+      "hanViet": "địa cầu",
+      "meaning": "Trái Đất",
+      "example": "我们只有一个地球。",
+      "exampleTranslation": "Chúng ta chỉ có một Trái Đất.",
+      "collocations": [
+        "保护地球",
+        "地球上"
+      ]
+    },
+    {
+      "id": "l10-v10",
+      "word": "改变",
+      "pos": "v",
+      "pinyin": "gǎibiàn",
+      "hanViet": "cải biến",
+      "meaning": "thay đổi, làm thay đổi",
+      "example": "环保要从改变生活习惯开始。",
+      "exampleTranslation": "Bảo vệ môi trường phải bắt đầu từ việc thay đổi thói quen sống.",
+      "collocations": [
+        "改变习惯",
+        "改变气候"
+      ]
+    },
+    {
+      "id": "l10-v11",
+      "word": "高温",
+      "pos": "n",
+      "pinyin": "gāowēn",
+      "hanViet": "cao ôn",
+      "meaning": "nhiệt độ cao, nắng nóng",
+      "example": "最近几天一直是高温天气。",
+      "exampleTranslation": "Mấy ngày gần đây liên tục nắng nóng.",
+      "collocations": [
+        "高温天气",
+        "持续高温"
+      ]
+    },
+    {
+      "id": "l10-v12",
+      "word": "高于",
+      "pos": "v",
+      "pinyin": "gāoyú",
+      "hanViet": "cao vu",
+      "meaning": "cao hơn (mức)",
+      "example": "今年夏天的气温高于往年。",
+      "exampleTranslation": "Nhiệt độ mùa hè năm nay cao hơn mọi năm.",
+      "collocations": [
+        "高于去年",
+        "高于零度"
+      ]
+    },
+    {
+      "id": "l10-v13",
+      "word": "海洋",
+      "pos": "n",
+      "pinyin": "hǎiyáng",
+      "hanViet": "hải dương",
+      "meaning": "biển, đại dương",
+      "example": "地球上大部分地方是海洋。",
+      "exampleTranslation": "Phần lớn bề mặt Trái Đất là đại dương.",
+      "collocations": [
+        "海洋动物",
+        "保护海洋"
+      ]
+    },
+    {
+      "id": "l10-v14",
+      "word": "寒冷",
+      "pos": "adj",
+      "pinyin": "hánlěng",
+      "hanViet": "hàn lãnh",
+      "meaning": "lạnh giá, rét buốt (văn viết)",
+      "example": "北方的冬天十分寒冷。",
+      "exampleTranslation": "Mùa đông miền Bắc vô cùng lạnh giá.",
+      "collocations": [
+        "寒冷的冬天",
+        "天气寒冷"
+      ]
+    },
+    {
+      "id": "l10-v15",
+      "word": "环保",
+      "pos": "n/adj",
+      "pinyin": "huánbǎo",
+      "hanViet": "hoàn bảo",
+      "meaning": "bảo vệ môi trường; thân thiện với môi trường",
+      "example": "骑自行车上班很环保。",
+      "exampleTranslation": "Đạp xe đi làm rất thân thiện với môi trường.",
+      "collocations": [
+        "环保习惯",
+        "很环保"
+      ]
+    },
+    {
+      "id": "l10-v16",
+      "word": "江",
+      "pos": "n",
+      "pinyin": "jiāng",
+      "hanViet": "giang",
+      "meaning": "sông lớn",
+      "example": "这条江从我们城市中间流过。",
+      "exampleTranslation": "Con sông này chảy qua giữa thành phố chúng tôi.",
+      "collocations": [
+        "一条江",
+        "江边"
+      ]
+    },
+    {
+      "id": "l10-v17",
+      "word": "降",
+      "pos": "v",
+      "pinyin": "jiàng",
+      "hanViet": "giáng",
+      "meaning": "giảm, hạ, rơi xuống",
+      "example": "昨天晚上气温降了五度。",
+      "exampleTranslation": "Tối qua nhiệt độ giảm 5 độ.",
+      "collocations": [
+        "气温下降",
+        "降价"
+      ]
+    },
+    {
+      "id": "l10-v18",
+      "word": "降温",
+      "pos": "v",
+      "pinyin": "jiàngwēn",
+      "hanViet": "giáng ôn",
+      "meaning": "giảm nhiệt, trở lạnh",
+      "example": "明天要降温了，你多穿点儿衣服。",
+      "exampleTranslation": "Mai trời trở lạnh, bạn mặc thêm áo nhé.",
+      "collocations": [
+        "大降温",
+        "突然降温"
+      ]
+    },
+    {
+      "id": "l10-v19",
+      "word": "郊区",
+      "pos": "n",
+      "pinyin": "jiāoqū",
+      "hanViet": "giao khu",
+      "meaning": "ngoại ô",
+      "example": "我家住在郊区，空气很好。",
+      "exampleTranslation": "Nhà tôi ở ngoại ô, không khí rất tốt.",
+      "collocations": [
+        "住在郊区",
+        "郊区的房子"
+      ]
+    },
+    {
+      "id": "l10-v20",
+      "word": "空气",
+      "pos": "n",
+      "pinyin": "kōngqì",
+      "hanViet": "không khí",
+      "meaning": "không khí",
+      "example": "下雨以后，空气特别新鲜。",
+      "exampleTranslation": "Sau cơn mưa, không khí đặc biệt trong lành.",
+      "collocations": [
+        "新鲜的空气",
+        "空气污染"
+      ]
+    },
+    {
+      "id": "l10-v21",
+      "word": "垃圾",
+      "pos": "n",
+      "pinyin": "lājī",
+      "hanViet": "lạp ngập",
+      "meaning": "rác",
+      "example": "请不要在路上乱扔垃圾。",
+      "exampleTranslation": "Xin đừng vứt rác bừa bãi trên đường.",
+      "collocations": [
+        "扔垃圾",
+        "垃圾桶"
+      ]
+    },
+    {
+      "id": "l10-v22",
+      "word": "老虎",
+      "pos": "n",
+      "pinyin": "lǎohǔ",
+      "hanViet": "lão hổ",
+      "meaning": "con hổ",
+      "example": "现在野外的老虎越来越少了。",
+      "exampleTranslation": "Hiện nay hổ ngoài tự nhiên ngày càng ít.",
+      "collocations": [
+        "一只老虎",
+        "保护老虎"
+      ]
+    },
+    {
+      "id": "l10-v23",
+      "word": "零下",
+      "pos": "n",
+      "pinyin": "líng xià",
+      "hanViet": "linh hạ",
+      "meaning": "dưới 0 (độ), âm",
+      "example": "哈尔滨冬天常常到零下二十度。",
+      "exampleTranslation": "Mùa đông Cáp Nhĩ Tân thường xuống âm 20 độ.",
+      "collocations": [
+        "零下十度",
+        "零下几度"
+      ]
+    },
+    {
+      "id": "l10-v24",
+      "word": "流",
+      "pos": "v",
+      "pinyin": "liú",
+      "hanViet": "lưu",
+      "meaning": "chảy",
+      "example": "河水慢慢地向东流。",
+      "exampleTranslation": "Nước sông chầm chậm chảy về phía đông.",
+      "collocations": [
+        "流水",
+        "流过"
+      ]
+    },
+    {
+      "id": "l10-v25",
+      "word": "农村",
+      "pos": "n",
+      "pinyin": "nóngcūn",
+      "hanViet": "nông thôn",
+      "meaning": "nông thôn",
+      "example": "农村的生活比城市安静得多。",
+      "exampleTranslation": "Cuộc sống ở nông thôn yên tĩnh hơn thành phố nhiều.",
+      "collocations": [
+        "农村生活",
+        "在农村长大"
+      ]
+    },
+    {
+      "id": "l10-v26",
+      "word": "暖和",
+      "pos": "adj/v",
+      "pinyin": "nuǎnhuo",
+      "hanViet": "noãn hòa",
+      "meaning": "ấm áp; sưởi ấm",
+      "example": "今天比昨天暖和多了。",
+      "exampleTranslation": "Hôm nay ấm hơn hôm qua nhiều.",
+      "collocations": [
+        "天气暖和",
+        "暖和一下"
+      ]
+    },
+    {
+      "id": "l10-v27",
+      "word": "气候",
+      "pos": "n",
+      "pinyin": "qìhòu",
+      "hanViet": "khí hậu",
+      "meaning": "khí hậu",
+      "example": "昆明的气候很舒服，不冷也不热。",
+      "exampleTranslation": "Khí hậu Côn Minh rất dễ chịu, không lạnh cũng không nóng.",
+      "collocations": [
+        "气候变化",
+        "气候很好"
+      ]
+    },
+    {
+      "id": "l10-v28",
+      "word": "气温",
+      "pos": "n",
+      "pinyin": "qìwēn",
+      "hanViet": "khí ôn",
+      "meaning": "nhiệt độ không khí",
+      "example": "明天的最高气温是三十度。",
+      "exampleTranslation": "Nhiệt độ cao nhất ngày mai là 30 độ.",
+      "collocations": [
+        "最高气温",
+        "气温下降"
+      ]
+    },
+    {
+      "id": "l10-v29",
+      "word": "强",
+      "pos": "adj",
+      "pinyin": "qiáng",
+      "hanViet": "cường",
+      "meaning": "mạnh; giỏi, tốt hơn",
+      "example": "今天风很强，出门要小心。",
+      "exampleTranslation": "Hôm nay gió rất mạnh, ra ngoài phải cẩn thận.",
+      "collocations": [
+        "很强的风",
+        "环保意识很强"
+      ]
+    },
+    {
+      "id": "l10-v30",
+      "word": "区",
+      "pos": "n",
+      "pinyin": "qū",
+      "hanViet": "khu",
+      "meaning": "khu, quận, vùng",
+      "example": "我们区新建了一个很大的公园。",
+      "exampleTranslation": "Quận chúng tôi mới xây một công viên rất lớn.",
+      "collocations": [
+        "住宅区",
+        "山区"
+      ]
+    },
+    {
+      "id": "l10-v31",
+      "word": "森林",
+      "pos": "n",
+      "pinyin": "sēnlín",
+      "hanViet": "sâm lâm",
+      "meaning": "rừng (rộng, rậm)",
+      "example": "森林里住着很多动物。",
+      "exampleTranslation": "Trong rừng có rất nhiều động vật sinh sống.",
+      "collocations": [
+        "一片森林",
+        "保护森林"
+      ]
+    },
+    {
+      "id": "l10-v32",
+      "word": "摄氏度",
+      "pos": "m",
+      "pinyin": "shèshìdù",
+      "hanViet": "nhiếp thị độ",
+      "meaning": "độ C",
+      "example": "水到一百摄氏度就开了。",
+      "exampleTranslation": "Nước đến 100 độ C thì sôi.",
+      "collocations": [
+        "零摄氏度",
+        "三十摄氏度"
+      ]
+    },
+    {
+      "id": "l10-v33",
+      "word": "甚至",
+      "pos": "conj",
+      "pinyin": "shènzhì",
+      "hanViet": "thậm chí",
+      "meaning": "thậm chí",
+      "example": "天太热了，他甚至不想出门。",
+      "exampleTranslation": "Trời nóng quá, anh ấy thậm chí không muốn ra khỏi nhà.",
+      "collocations": [
+        "甚至连……都……",
+        "甚至更多"
+      ]
+    },
+    {
+      "id": "l10-v34",
+      "word": "市区",
+      "pos": "n",
+      "pinyin": "shìqū",
+      "hanViet": "thị khu",
+      "meaning": "nội thành, khu trung tâm",
+      "example": "市区的车太多，空气不太好。",
+      "exampleTranslation": "Nội thành nhiều xe quá, không khí không được tốt.",
+      "collocations": [
+        "市区交通",
+        "离市区很远"
+      ]
+    },
+    {
+      "id": "l10-v35",
+      "word": "树林",
+      "pos": "n",
+      "pinyin": "shùlín",
+      "hanViet": "thụ lâm",
+      "meaning": "rừng cây nhỏ, khu cây cối",
+      "example": "学校后面有一片小树林。",
+      "exampleTranslation": "Phía sau trường có một khu rừng cây nhỏ.",
+      "collocations": [
+        "一片树林",
+        "在树林里散步"
+      ]
+    },
+    {
+      "id": "l10-v36",
+      "word": "土",
+      "pos": "n/adj",
+      "pinyin": "tǔ",
+      "hanViet": "thổ",
+      "meaning": "đất; (nghĩa phụ) quê mùa",
+      "example": "种花要用好一点儿的土。",
+      "exampleTranslation": "Trồng hoa nên dùng loại đất tốt một chút.",
+      "collocations": [
+        "黄土",
+        "土地"
+      ]
+    },
+    {
+      "id": "l10-v37",
+      "word": "温度",
+      "pos": "n",
+      "pinyin": "wēndù",
+      "hanViet": "ôn độ",
+      "meaning": "nhiệt độ",
+      "example": "房间里的温度是二十五度。",
+      "exampleTranslation": "Nhiệt độ trong phòng là 25 độ.",
+      "collocations": [
+        "温度很高",
+        "室内温度"
+      ]
+    },
+    {
+      "id": "l10-v38",
+      "word": "污染",
+      "pos": "v",
+      "pinyin": "wūrǎn",
+      "hanViet": "ô nhiễm",
+      "meaning": "ô nhiễm, làm ô nhiễm",
+      "example": "工厂的脏水污染了这条河。",
+      "exampleTranslation": "Nước bẩn của nhà máy đã làm ô nhiễm con sông này.",
+      "collocations": [
+        "环境污染",
+        "污染空气"
+      ]
+    },
+    {
+      "id": "l10-v39",
+      "word": "鲜花",
+      "pos": "n",
+      "pinyin": "xiānhuā",
+      "hanViet": "tiên hoa",
+      "meaning": "hoa tươi",
+      "example": "公园里到处都是鲜花。",
+      "exampleTranslation": "Trong công viên khắp nơi đều là hoa tươi.",
+      "collocations": [
+        "一束鲜花",
+        "鲜花盛开"
+      ]
+    },
+    {
+      "id": "l10-v40",
+      "word": "星星",
+      "pos": "n",
+      "pinyin": "xīngxing",
+      "hanViet": "tinh tinh",
+      "meaning": "ngôi sao (trên trời)",
+      "example": "在农村，晚上能看到很多星星。",
+      "exampleTranslation": "Ở nông thôn, buổi tối có thể thấy rất nhiều sao.",
+      "collocations": [
+        "看星星",
+        "满天星星"
+      ]
+    },
+    {
+      "id": "l10-v41",
+      "word": "熊",
+      "pos": "n",
+      "pinyin": "xióng",
+      "hanViet": "hùng",
+      "meaning": "con gấu",
+      "example": "冬天的时候，有些熊会一直睡觉。",
+      "exampleTranslation": "Vào mùa đông, một số loài gấu ngủ suốt.",
+      "collocations": [
+        "黑熊",
+        "一只熊"
+      ]
+    },
+    {
+      "id": "l10-v42",
+      "word": "阳光",
+      "pos": "n",
+      "pinyin": "yángguāng",
+      "hanViet": "dương quang",
+      "meaning": "ánh nắng",
+      "example": "早上的阳光照进房间，很舒服。",
+      "exampleTranslation": "Nắng sớm chiếu vào phòng, rất dễ chịu.",
+      "collocations": [
+        "阳光很好",
+        "一片阳光"
+      ]
+    },
+    {
+      "id": "l10-v43",
+      "word": "叶子",
+      "pos": "n",
+      "pinyin": "yèzi",
+      "hanViet": "diệp tử",
+      "meaning": "lá cây",
+      "example": "秋天到了，树上的叶子都黄了。",
+      "exampleTranslation": "Thu đến, lá trên cây đều vàng cả.",
+      "collocations": [
+        "一片叶子",
+        "绿叶子"
+      ]
+    },
+    {
+      "id": "l10-v44",
+      "word": "一切",
+      "pos": "pron",
+      "pinyin": "yíqiè",
+      "hanViet": "nhất thiết",
+      "meaning": "tất cả, mọi thứ",
+      "example": "大自然的一切都值得我们保护。",
+      "exampleTranslation": "Mọi thứ trong thiên nhiên đều đáng để chúng ta bảo vệ.",
+      "collocations": [
+        "一切顺利",
+        "一切问题"
+      ]
+    },
+    {
+      "id": "l10-v45",
+      "word": "云",
+      "pos": "n",
+      "pinyin": "yún",
+      "hanViet": "vân",
+      "meaning": "mây",
+      "example": "今天天上一点儿云也没有。",
+      "exampleTranslation": "Hôm nay trên trời không có một gợn mây.",
+      "collocations": [
+        "白云",
+        "一片云"
+      ]
+    },
+    {
+      "id": "l10-v46",
+      "word": "植物",
+      "pos": "n",
+      "pinyin": "zhíwù",
+      "hanViet": "thực vật",
+      "meaning": "thực vật, cây cỏ",
+      "example": "房间里放几盆植物对身体有好处。",
+      "exampleTranslation": "Đặt vài chậu cây trong phòng có lợi cho sức khỏe.",
+      "collocations": [
+        "一种植物",
+        "植物园"
+      ]
+    },
+    {
+      "id": "l10-v47",
+      "word": "种",
+      "pos": "v",
+      "pinyin": "zhòng",
+      "hanViet": "chủng",
+      "meaning": "trồng, gieo (đọc zhòng)",
+      "example": "每年春天，我们都去郊区种树。",
+      "exampleTranslation": "Mùa xuân hằng năm, chúng tôi đều ra ngoại ô trồng cây.",
+      "collocations": [
+        "种树",
+        "种花"
+      ]
+    },
+    {
+      "id": "l10-v48",
+      "word": "自然",
+      "pos": "n/adj/adv",
+      "pinyin": "zìrán",
+      "hanViet": "tự nhiên",
+      "meaning": "tự nhiên; (nói, làm) tự nhiên; đương nhiên",
+      "example": "人和自然应该成为好朋友。",
+      "exampleTranslation": "Con người và tự nhiên nên trở thành bạn tốt của nhau.",
+      "collocations": [
+        "自然环境",
+        "自然现象"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l10-apply-1",
+      "title": "Viết đoạn văn: bảo vệ môi trường từ những việc nhỏ (Viết P2)",
+      "mode": "writing",
+      "situation": "Khu bạn đang ở phát động tuần lễ môi trường và mời cư dân viết một đoạn ngắn chia sẻ suy nghĩ để dán lên bảng tin.",
+      "prompt": "请以“保护环境，从小事做起”为题写一段话：你身边的环境有什么变化或问题？你平时怎么做？要求：不少于80字，用上“甚至”和“一……比一……”。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "甚至",
+        "一…比一…"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Có câu nêu **hiện trạng** môi trường quanh bạn (thay đổi hoặc vấn đề).",
+        "Dùng **甚至** đúng chỗ: đứng trước ý ở mức cao hơn, bất ngờ hơn.",
+        "Dùng **一天比一天 / 一年比一年** + tính từ, **không** thêm 很 trước tính từ.",
+        "Nêu ít nhất **hai việc cụ thể** bạn làm để bảo vệ môi trường.",
+        "Dùng ít nhất 4 từ mới của bài (污染, 空气, 垃圾, 环保, 种, 改变…) và có câu kết."
+      ],
+      "modelAnswer": "以前我家附近的空气很好，河水也很干净。可是这几年车一年比一年多，空气污染也越来越严重，有时候甚至看不见蓝天。我觉得保护环境应该从小事做起。我平时坐公共汽车或者骑自行车上班，不乱扔垃圾，出门的时候关好灯。周末有时间，我还和邻居一起种树。如果每个人都改变一点儿生活习惯，我们的城市一定会一天比一天美丽。",
+      "modelNotes": "**Bố cục**: (1) trước đây và hiện nay (đối lập bằng 以前…可是…); (2) quan điểm 从小事做起; (3) các việc cụ thể; (4) câu kết điều kiện 如果…一定会…. Bài dùng **一年比一年多**, **甚至看不见蓝天** (mức độ nghiêm trọng nhất) và lặp lại khung **一天比一天美丽** ở câu kết.",
+      "theoryTags": [
+        "ZH-GR-SHENZHI-L10",
+        "ZH-GR-YI-BI-YI-L10",
+        "ZH-VO-L10"
+      ]
+    },
+    {
+      "id": "l10-apply-2",
+      "title": "Trả lời câu hỏi về nơi bạn muốn sống (回答问题)",
+      "mode": "speaking",
+      "situation": "Phần thi nói 回答问题: bạn chuẩn bị rồi trả lời một câu hỏi trong khoảng 2 phút.",
+      "prompt": "你喜欢住在市区还是郊区（或者农村）？为什么？请结合天气和环境说一说。",
+      "mustUse": [
+        "甚至",
+        "有…有…"
+      ],
+      "checklist": [
+        "Nói **rõ lựa chọn** ngay câu đầu tiên.",
+        "Đưa ra **ít nhất hai lý do**, đánh dấu bằng 第一, 第二 hoặc 首先, 另外.",
+        "Có **một ví dụ** từ cuộc sống của bạn.",
+        "Dùng được **有山有水 / 有说有笑** hoặc **甚至**.",
+        "Nhắc đến mặt chưa tiện của lựa chọn rồi **kết luận**.",
+        "Nói liền mạch khoảng 1,5–2 phút, không dừng quá lâu."
+      ],
+      "modelAnswer": "我比较喜欢住在郊区。首先，郊区的环境比市区好得多。我现在住的地方有山有水，有花有草，空气很新鲜，晚上甚至能看到很多星星。市区的车太多，空气污染比较严重，夏天的气温也比郊区高。其次，郊区很安静。每天早上我可以去树林里散步，邻居们见了面总是有说有笑，心情自然就好了。当然，住在郊区也有不方便的地方，比如离公司比较远，上下班要花很长时间，买东西也没有市区方便。可是现在交通一年比一年方便，我觉得这些问题都可以解决。对我来说，健康是最重要的，所以我还是愿意住在郊区。",
+      "modelNotes": "Mở đầu **trả lời thẳng**, thân bài chia **首先 / 其次**, có chi tiết cụ thể (有山有水, 看星星, 去树林散步), thừa nhận nhược điểm bằng **当然……** rồi phản biện và kết bằng **对我来说……所以……**. Khung này dùng lại được cho nhiều câu hỏi lựa chọn.",
+      "theoryTags": [
+        "ZH-GR-YOU-A-YOU-B-L10",
+        "ZH-GR-SHENZHI-L10",
+        "ZH-VO-L10"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**甚至** đưa ra ví dụ ở mức cao nhất, bất ngờ nhất; hay đi với **连……都/也**. Thứ tự ý: nhẹ trước, mạnh sau.",
+      "**一天比一天 / 一年比一年** = thay đổi dần theo thời gian; **一个比一个** = cái sau hơn cái trước. Sau đó **không** dùng 很, 非常.",
+      "**一A一B**: toàn bộ (一草一木), luân phiên (一问一答), đối nhau (一左一右, 一大一小).",
+      "**无A无B** = không A cũng không B (无忧无虑, 无缘无故); **有A有B** = vừa có A vừa có B (有山有水, 有说有笑).",
+      "**天气** là thời tiết ngắn hạn, **气候** là khí hậu lâu dài; **降温** là trở lạnh, không cần thêm 气温.",
+      "**种** đọc **zhòng** khi là \"trồng\" (种树).",
+      "Đọc P2: đọc **câu hỏi ★ trước**, tìm câu chủ đề hoặc từ chuyển ý (但是, 其实, 所以)."
+    ],
+    "phrases": [
+      {
+        "text": "天气一天比一天暖和了。",
+        "pinyin": "Tiānqì yì tiān bǐ yì tiān nuǎnhuo le.",
+        "translation": "Trời mỗi ngày một ấm hơn."
+      },
+      {
+        "text": "今天太冷了，气温甚至降到了零下。",
+        "pinyin": "Jīntiān tài lěng le, qìwēn shènzhì jiàngdàole líng xià.",
+        "translation": "Hôm nay lạnh quá, nhiệt độ thậm chí xuống dưới 0."
+      },
+      {
+        "text": "那个村子有山有水，非常美丽。",
+        "pinyin": "Nàge cūnzi yǒu shān yǒu shuǐ, fēicháng měilì.",
+        "translation": "Ngôi làng đó có núi có sông, rất đẹp."
+      },
+      {
+        "text": "孩子们在树林里过得无忧无虑。",
+        "pinyin": "Háizimen zài shùlín li guò de wú yōu wú lǜ.",
+        "translation": "Bọn trẻ sống vô tư lự trong rừng cây."
+      },
+      {
+        "text": "这里的一草一木都需要我们保护。",
+        "pinyin": "Zhèlǐ de yì cǎo yí mù dōu xūyào wǒmen bǎohù.",
+        "translation": "Từng ngọn cỏ gốc cây ở đây đều cần chúng ta bảo vệ."
+      },
+      {
+        "text": "保护环境应该从身边的小事做起。",
+        "pinyin": "Bǎohù huánjìng yīnggāi cóng shēnbiān de xiǎo shì zuòqǐ.",
+        "translation": "Bảo vệ môi trường nên bắt đầu từ việc nhỏ quanh mình."
+      },
+      {
+        "text": "下雨以后，空气特别新鲜。",
+        "pinyin": "Xià yǔ yǐhòu, kōngqì tèbié xīnxiān.",
+        "translation": "Sau cơn mưa, không khí đặc biệt trong lành."
+      },
+      {
+        "text": "明天要降温了，多穿点儿衣服。",
+        "pinyin": "Míngtiān yào jiàngwēn le, duō chuān diǎnr yīfu.",
+        "translation": "Mai trở lạnh, mặc thêm áo nhé."
+      }
+    ]
+  }
+}

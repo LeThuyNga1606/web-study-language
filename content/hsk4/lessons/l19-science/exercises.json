@@ -1,0 +1,724 @@
+[
+  {
+    "id": "l19-q01",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 1,
+    "prompt": "外面车太多了，开车去很麻烦，___坐地铁吧。",
+    "options": [
+      "不如",
+      "不比",
+      "相比",
+      "比较"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "不比 dùng để phủ nhận \"A hơn B\", không dùng để đề nghị.",
+      "2": "相比 cần khung 跟……相比.",
+      "3": "比较 là \"tương đối\" hoặc \"so sánh\", không mở đầu lời đề nghị kiểu này."
+    },
+    "explanation": "Chê một cách rồi đề nghị cách khác, cuối câu có **吧** → **不如** (chi bằng).",
+    "theoryTags": [
+      "ZH-GR-BURU-L19"
+    ]
+  },
+  {
+    "id": "l19-q02",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "A：新房子怎么样？\nB：房子很大，可是交通___原来那儿方便。",
+    "options": [
+      "不比较",
+      "不如",
+      "比较",
+      "相比"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "不比较 là \"không so sánh\" hoặc \"không … lắm\", không đứng trước mốc so sánh.",
+      "2": "比较 là \"tương đối\", không đặt trước 原来那儿 để so hai nơi.",
+      "3": "相比 phải đi sau 跟 + đối tượng."
+    },
+    "explanation": "Sau **可是** là điểm kém hơn: **A不如B方便**.",
+    "theoryTags": [
+      "ZH-GR-BURU-L19"
+    ]
+  },
+  {
+    "id": "l19-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "___纸书相比，电子书更便于带在身上。",
+    "options": [
+      "对",
+      "比",
+      "跟",
+      "给"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "对 không tạo khung so sánh với 相比.",
+      "1": "Đã có 相比 thì đứng trước mốc so sánh là 跟 / 和 / 与.",
+      "3": "给 chỉ người nhận."
+    },
+    "explanation": "Khung **跟……相比**.",
+    "theoryTags": [
+      "ZH-GR-XIANGBI-L19"
+    ]
+  },
+  {
+    "id": "l19-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "我们班有四十个学生，其中十个是男生。男生人数是全班的___。",
+    "options": [
+      "十分之一",
+      "三分之一",
+      "四分之三",
+      "四分之一"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "1/10 của 40 là 4 người.",
+      "1": "10 không bằng một phần ba của 40.",
+      "2": "3/4 là tỉ lệ học sinh nữ, không phải nam."
+    },
+    "explanation": "10 / 40 = 1/4 → **四分之一** (mẫu số đọc trước).",
+    "theoryTags": [
+      "ZH-GR-NUMBERS-L19"
+    ]
+  },
+  {
+    "id": "l19-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "这家公司以前有二十个人，现在增加到六十个。现在的人数是以前的___。",
+    "options": [
+      "两倍",
+      "三倍",
+      "四倍",
+      "一半"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Hai lần của 20 là 40; 40 mới chỉ là phần tăng thêm.",
+      "2": "Bốn lần của 20 là 80.",
+      "3": "Số người tăng chứ không giảm."
+    },
+    "explanation": "60 = 3 × 20 → **三倍**. Cũng có thể nói **增加了两倍**.",
+    "theoryTags": [
+      "ZH-GR-NUMBERS-L19"
+    ]
+  },
+  {
+    "id": "l19-q06",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "这台机器是___打扫房间的，不是给孩子玩儿的。",
+    "options": [
+      "分为",
+      "用来",
+      "有着",
+      "相比"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "分为 là chia thành.",
+      "2": "有着 là \"có\" (điều trừu tượng).",
+      "3": "相比 dùng để so sánh."
+    },
+    "explanation": "**是 + 用来 + việc làm + 的**: dùng để làm gì.",
+    "theoryTags": [
+      "ZH-VO-L19"
+    ]
+  },
+  {
+    "id": "l19-q07",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "看了这本书以后，我儿子对科学___了很大的兴趣。",
+    "options": [
+      "产生",
+      "调查",
+      "使用",
+      "举例"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "调查 là điều tra, khảo sát.",
+      "2": "使用 là sử dụng đồ vật, phương pháp; không đi với 兴趣.",
+      "3": "举例 là nêu ví dụ."
+    },
+    "explanation": "**对……产生兴趣** = nảy sinh hứng thú với.",
+    "theoryTags": [
+      "ZH-VO-L19"
+    ]
+  },
+  {
+    "id": "l19-q08",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "「坐飞机不如坐火车便宜。」 这句话的意思是：",
+    "options": [
+      "坐飞机比坐火车便宜",
+      "两种车票一样便宜",
+      "坐火车比坐飞机便宜",
+      "坐火车比坐飞机贵"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Ngược nghĩa.",
+      "1": "不如 cho biết có chênh lệch.",
+      "3": "Ngược nghĩa: đi tàu rẻ hơn."
+    },
+    "explanation": "**A不如B便宜** → B rẻ hơn A.",
+    "theoryTags": [
+      "ZH-GR-BURU-L19"
+    ]
+  },
+  {
+    "id": "l19-q09",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "这两个词的意思差不多，但是用法上还是有___的。",
+    "options": [
+      "效果",
+      "情况",
+      "作用",
+      "区别"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "效果 là hiệu quả.",
+      "1": "情况 là tình hình, không đi với ý \"gần giống nhưng…\".",
+      "2": "作用 là tác dụng."
+    },
+    "explanation": "Vế trước nói giống, sau **但是** nói khác → **区别**.",
+    "theoryTags": [
+      "ZH-VO-L19"
+    ]
+  },
+  {
+    "id": "l19-q10",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "跟十年前___比，现在人们的生活方便多了。",
+    "accepted": [
+      "相"
+    ],
+    "explanation": "Khung **跟……相比**.",
+    "theoryTags": [
+      "ZH-GR-XIANGBI-L19"
+    ]
+  },
+  {
+    "id": "l19-q11",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "这次调查中，百___之六十的人每天上网超过三个小时。",
+    "accepted": [
+      "分"
+    ],
+    "explanation": "Phần trăm: **百分之 + số**.",
+    "theoryTags": [
+      "ZH-GR-NUMBERS-L19"
+    ]
+  },
+  {
+    "id": "l19-q12",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「这种药的效果不如那种很好。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "Câu so sánh với **不如** không dùng 很: 这种药的效果不如那种好。",
+    "theoryTags": [
+      "ZH-GR-BURU-L19"
+    ]
+  },
+  {
+    "id": "l19-q13",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "Giá từ 100 元 xuống còn 50 元 thì nói là 「价钱减少了一倍」.",
+    "answer": false,
+    "explanation": "Giảm không dùng **倍**; nói **减少了一半** hoặc **减少了百分之五十**.",
+    "theoryTags": [
+      "ZH-GR-NUMBERS-L19"
+    ]
+  },
+  {
+    "id": "l19-q14",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "跟他相比，我的汉语差得远。",
+      "我不如跑得他快。",
+      "弟弟不如哥哥那么高。",
+      "相比跟昨天，今天冷多了。",
+      "与去年相比，学生人数增加了百分之十。"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Đúng: \"跟他相比，我的汉语差得远\", \"弟弟不如哥哥那么高\", \"与去年相比，学生人数增加了百分之十\". Câu \"我不如跑得他快\" sai trật tự (phải là 我跑得不如他快). Câu \"相比跟昨天\" sai khung (phải là 跟昨天相比).",
+    "theoryTags": [
+      "ZH-GR-XIANGBI-L19",
+      "ZH-GR-BURU-L19"
+    ]
+  },
+  {
+    "id": "l19-q15",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "去年有一百人，今年有三百人。下面哪些说法是对的？（多选）",
+    "options": [
+      "今年增加了两倍",
+      "今年增加到原来的两倍",
+      "今年的人数是去年的三倍",
+      "今年增加了三倍",
+      "去年的人数是今年的三分之一"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Phần tăng thêm là 200 = 2 lần mốc cũ → \"增加了两倍\" đúng, \"增加了三倍\" sai. Kết quả 300 = 3 lần → \"是去年的三倍\" đúng, \"增加到原来的两倍\" sai. 100 bằng 1/3 của 300 nên câu \"三分之一\" đúng.",
+    "theoryTags": [
+      "ZH-GR-NUMBERS-L19"
+    ]
+  },
+  {
+    "id": "l19-q16",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "不如",
+      "好听",
+      "我唱歌",
+      "姐姐",
+      "唱得"
+    ],
+    "accepted": [
+      [
+        "我唱歌",
+        "唱得",
+        "不如",
+        "姐姐",
+        "好听"
+      ],
+      [
+        "我唱歌",
+        "不如",
+        "姐姐",
+        "唱得",
+        "好听"
+      ]
+    ],
+    "explanation": "**A + V + 得 + 不如 + B + tính từ**: 我唱歌唱得不如姐姐好听。Cũng đúng: 我唱歌不如姐姐唱得好听。",
+    "theoryTags": [
+      "ZH-GR-BURU-L19"
+    ]
+  },
+  {
+    "id": "l19-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "方便多了",
+      "相比",
+      "现在交电费",
+      "跟以前"
+    ],
+    "accepted": [
+      [
+        "跟以前",
+        "相比",
+        "现在交电费",
+        "方便多了"
+      ],
+      [
+        "现在交电费",
+        "跟以前",
+        "相比",
+        "方便多了"
+      ]
+    ],
+    "explanation": "**跟 + mốc + 相比** rồi đến nhận xét: 跟以前相比，现在交电费方便多了。Chủ ngữ cũng có thể đứng trước cả khung.",
+    "theoryTags": [
+      "ZH-GR-XIANGBI-L19"
+    ]
+  },
+  {
+    "id": "l19-q18",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "三分之一",
+      "用来",
+      "人一生中",
+      "睡觉",
+      "的时间"
+    ],
+    "accepted": [
+      [
+        "人一生中",
+        "三分之一",
+        "的时间",
+        "用来",
+        "睡觉"
+      ]
+    ],
+    "explanation": "Phân số + 的 + danh từ làm chủ ngữ, sau đó **用来 + việc**: 人一生中三分之一的时间用来睡觉。",
+    "theoryTags": [
+      "ZH-GR-NUMBERS-L19",
+      "ZH-VO-L19"
+    ]
+  },
+  {
+    "id": "l19-q19",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "是原来的",
+      "这台电脑的",
+      "两倍",
+      "速度"
+    ],
+    "accepted": [
+      [
+        "这台电脑的",
+        "速度",
+        "是原来的",
+        "两倍"
+      ]
+    ],
+    "explanation": "**A + 是 + B + 的 + n 倍**: 这台电脑的速度是原来的两倍。",
+    "theoryTags": [
+      "ZH-GR-NUMBERS-L19"
+    ]
+  },
+  {
+    "id": "l19-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "效果",
+      "说明书",
+      "区别",
+      "研究",
+      "普遍",
+      "麻烦"
+    ],
+    "prompt": "使用这台机器以前，请先认真看一下___。",
+    "answer": 1,
+    "explanation": "Trước khi dùng máy cần **看** cái gì → **说明书**.",
+    "theoryTags": [
+      "ZH-VO-L19"
+    ]
+  },
+  {
+    "id": "l19-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "效果",
+      "说明书",
+      "区别",
+      "研究",
+      "普遍",
+      "麻烦"
+    ],
+    "prompt": "现在用手机买票已经很___了，连很多老人都会。",
+    "answer": 4,
+    "explanation": "Sau **很** cần tính từ; vế sau cho thấy rộng khắp → **普遍**.",
+    "theoryTags": [
+      "ZH-VO-L19"
+    ]
+  },
+  {
+    "id": "l19-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "效果",
+      "说明书",
+      "区别",
+      "研究",
+      "普遍",
+      "麻烦"
+    ],
+    "prompt": "这种学习方法我试过了，___很不错，你也可以试试。",
+    "answer": 0,
+    "explanation": "Thử một cách rồi đánh giá **很不错** → **效果**.",
+    "theoryTags": [
+      "ZH-VO-L19"
+    ]
+  },
+  {
+    "id": "l19-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "效果",
+      "说明书",
+      "区别",
+      "研究",
+      "普遍",
+      "麻烦"
+    ],
+    "prompt": "A：能不能___你帮我看看电脑？\nB：没问题，我现在就过去。",
+    "answer": 5,
+    "explanation": "Nhờ vả lịch sự: **麻烦你** + việc.",
+    "theoryTags": [
+      "ZH-VO-L19"
+    ]
+  },
+  {
+    "id": "l19-q24",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "效果",
+      "说明书",
+      "区别",
+      "研究",
+      "普遍",
+      "麻烦"
+    ],
+    "prompt": "科学家们正在___怎么让塑料变得对环境没有坏处。",
+    "answer": 3,
+    "explanation": "Chủ ngữ là nhà khoa học, sau **正在** cần động từ, theo sau là câu hỏi 怎么 → **研究**.",
+    "theoryTags": [
+      "ZH-VO-L19"
+    ]
+  },
+  {
+    "id": "l19-q25",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文一",
+    "passage": "很多人习惯睡觉前看一会儿手机。一项调查发现，睡觉前看手机超过一个小时的人，睡得常常不如那些看书的人好。研究的人认为，手机的光会让人觉得现在还是白天。因此，要想睡得好，最好在睡觉前半个小时就放下手机。",
+    "questions": [
+      {
+        "id": "l19-q25-1",
+        "prompt": "★ 根据这段话，可以知道：",
+        "options": [
+          "睡前看书的人比长时间看手机的人睡得好",
+          "看手机的人睡觉时间是看书的人的两倍",
+          "所有人睡觉前都看手机",
+          "睡觉前看书会让人觉得是白天"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đoạn không đưa ra tỉ lệ nào về thời gian ngủ.",
+          "2": "Đoạn chỉ nói 很多人, không phải tất cả.",
+          "3": "Chính ánh sáng điện thoại mới gây ra điều đó, không phải sách."
+        },
+        "explanation": "\"看手机超过一个小时的人，睡得常常不如那些看书的人好\" → người đọc sách ngủ ngon hơn.",
+        "theoryTags": [
+          "ZH-GR-BURU-L19",
+          "ZH-SK-READ-P2-L19"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l19-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文二",
+    "passage": "普通塑料袋用起来很方便，可是用过以后很难处理，在土里很多年都不会消失。现在有一种用新材料做的袋子，扔掉以后几个月内就能消失。不过，它的价钱是普通塑料袋的三倍，所以使用得还不普遍。",
+    "questions": [
+      {
+        "id": "l19-q26-1",
+        "prompt": "★ 新材料做的袋子使用得不普遍，是因为：",
+        "options": [
+          "用起来很不方便",
+          "很多年都不会消失",
+          "价钱比较高",
+          "用几个月就坏了"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn chỉ nói túi nhựa thường tiện, không nói túi mới bất tiện.",
+          "1": "Đó là nhược điểm của túi nhựa thường.",
+          "3": "Vài tháng là thời gian túi tự mất đi **sau khi vứt**, không phải hỏng khi đang dùng."
+        },
+        "explanation": "\"价钱是普通塑料袋的三倍，所以使用得还不普遍\" → giá cao.",
+        "theoryTags": [
+          "ZH-GR-NUMBERS-L19",
+          "ZH-SK-READ-P2-L19"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l19-q27",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文三",
+    "passage": "一家公司做过一次调查：与五年前相比，在网上学习的人增加了一倍，其中百分之六十是已经工作的人。他们觉得网上学习的好处是时间自由，在家里、在路上都能学。但是也有人说，一个人学习容易放弃，效果不如在教室里好。做调查的人建议，在网上学习时可以找几个朋友一起学，互相提醒，这样更容易坚持。",
+    "questions": [
+      {
+        "id": "l19-q27-1",
+        "prompt": "★ 关于在网上学习的人，下面哪句话是对的？",
+        "options": [
+          "比五年前少了一半",
+          "现在是五年前的两倍",
+          "大部分是还没工作的学生",
+          "都觉得效果比在教室好"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Số người tăng chứ không giảm.",
+          "2": "60% là người **đã đi làm**.",
+          "3": "Có người còn cho rằng hiệu quả không bằng học ở lớp."
+        },
+        "explanation": "**增加了一倍** = thêm đúng một lần mức cũ → gấp đôi.",
+        "theoryTags": [
+          "ZH-GR-NUMBERS-L19",
+          "ZH-SK-READ-P2-L19"
+        ]
+      },
+      {
+        "id": "l19-q27-2",
+        "prompt": "★ 为了更容易坚持，做调查的人建议：",
+        "options": [
+          "只在路上学习",
+          "回到教室上课",
+          "每天学习更长时间",
+          "跟朋友一起学习"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "在路上 chỉ là một nơi có thể học, không phải lời khuyên.",
+          "1": "Đoạn không khuyên bỏ học trên mạng.",
+          "2": "Đoạn không nói gì về việc học lâu hơn."
+        },
+        "explanation": "\"可以找几个朋友一起学，互相提醒\".",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L19",
+          "ZH-VO-L19"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l19-q28",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "以前，我们家交电费很麻烦，爸爸每个月都要出门去排队，[1]。现在有了手机，在家里几秒钟就能交好。跟爸爸相比，我奶奶学新东西比较慢，[2]。我教了她好几次，还给她写了一张简单的“说明书”。现在她自己能够交电费了，高兴地说：“[3]！”",
+    "options": [
+      "原来这么简单",
+      "有时候要花半天时间",
+      "刚开始常常按错地方"
+    ],
+    "answers": [
+      1,
+      2,
+      0
+    ],
+    "explanation": "Chỗ [1]: nói rõ sự phiền phức khi xếp hàng → tốn nửa ngày. Chỗ [2]: sau \"bà học cái mới khá chậm\" là biểu hiện của sự chậm → lúc đầu hay bấm sai chỗ. Chỗ [3]: bà vui mừng nhận ra việc không khó → **原来这么简单**.",
+    "theoryTags": [
+      "ZH-VO-L19",
+      "ZH-GR-XIANGBI-L19"
+    ]
+  },
+  {
+    "id": "l19-q29",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 2,
+    "word": "量",
+    "imageAlt": "Một y tá đang đo thân nhiệt cho một cậu bé.",
+    "sampleAnswers": [
+      "护士正在给孩子量体温。",
+      "她在给这个男孩儿量体温呢。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): y tá đo thân nhiệt cho bé trai. Mẫu an toàn: **A + 给 + B + 量体温**. Ở đây 量 đọc **liáng**.",
+    "theoryTags": [
+      "ZH-VO-L19"
+    ]
+  },
+  {
+    "id": "l19-q30",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "word": "研究",
+    "imageAlt": "Một người mặc áo trắng đang chăm chú xem một chiếc lá trong phòng thí nghiệm.",
+    "sampleAnswers": [
+      "他正在认真地研究一片叶子。",
+      "这位科学家在研究植物。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): một người đang nghiên cứu lá cây trong phòng thí nghiệm. Mẫu: **Chủ ngữ + 正在 + (认真地) + 研究 + tân ngữ**.",
+    "theoryTags": [
+      "ZH-VO-L19"
+    ]
+  },
+  {
+    "id": "l19-q31",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "prompt": "请以“手机和我的生活”为题，写一段话，不少于80字。",
+    "minChars": 80,
+    "requiredPoints": [
+      "Nói bạn dùng điện thoại vào những việc gì",
+      "So sánh với trước đây (dùng 跟……相比 hoặc 不如)",
+      "Nêu một vấn đề và cách giải quyết"
+    ],
+    "modelAnswers": [
+      {
+        "band": 8,
+        "text": "手机在我的生活中有着很重要的作用。我每天用它来学习汉语、买东西、跟家人联系。跟以前相比，现在查生词快多了，几秒钟就能找到。可是，我发现自己看手机的时间太长，休息得不如以前好。为了解决这个问题，我决定睡觉前一个小时不使用手机，改成看书。试了一个星期，效果很不错。",
+        "notes": "Đủ ba ý (dùng làm gì, so sánh, vấn đề và cách giải quyết), có **用它来**, **跟以前相比**, **不如以前好**, **有着……作用**, **效果**; hơn 100 chữ."
+      }
+    ],
+    "theoryTags": [
+      "ZH-VO-L19",
+      "ZH-GR-XIANGBI-L19",
+      "ZH-GR-BURU-L19"
+    ]
+  }
+]

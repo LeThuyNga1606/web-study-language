@@ -1,0 +1,751 @@
+[
+  {
+    "id": "l03-q01",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 1,
+    "statement": "Câu 「他工作很认真，从来迟到。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "从来 ở đây cần phủ định: 他从来**不**迟到 (xưa nay không đi muộn) hoặc 从来**没**迟到过.",
+    "theoryTags": [
+      "ZH-GR-TIME-ADV-L03"
+    ]
+  },
+  {
+    "id": "l03-q02",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「请把你的办公桌整理整理。」 đúng ngữ pháp.",
+    "answer": true,
+    "explanation": "把 + tân ngữ xác định (你的办公桌) + động từ hai âm tiết lặp ABAB (整理整理).",
+    "theoryTags": [
+      "ZH-GR-BA-VV-L03"
+    ]
+  },
+  {
+    "id": "l03-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "我___打算毕业以后回家乡工作，可是后来在这儿找到了很好的单位。",
+    "options": [
+      "忽然",
+      "按时",
+      "赶紧",
+      "本来"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "忽然 = bỗng nhiên, không đi với một dự định rồi bị thay đổi về sau.",
+      "1": "按时 = đúng giờ, không hợp nghĩa.",
+      "2": "赶紧 = mau làm ngay, không đi với 打算 và 后来."
+    },
+    "explanation": "**本来**打算…可是后来…: lúc đầu định thế này, sau lại khác.",
+    "theoryTags": [
+      "ZH-GR-TIME-ADV-L03"
+    ]
+  },
+  {
+    "id": "l03-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "下面哪个句子是正确的？",
+    "options": [
+      "大家选李明当会议的负责人。",
+      "大家选李明是会议的负责人。",
+      "大家选当李明会议的负责人。",
+      "大家把李明选负责人会议的。"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Không dùng 是 trong cấu trúc 选 + người + 当.",
+      "2": "Người được chọn phải đứng ngay sau 选.",
+      "3": "Trật tự sai và thiếu 为 / 当 nối với chức vụ."
+    },
+    "explanation": "**选 + người + 当 + chức vụ**.",
+    "theoryTags": [
+      "ZH-GR-JIANYU-L03"
+    ]
+  },
+  {
+    "id": "l03-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子**没有**语病？",
+    "options": [
+      "请按照时把报名表交上来。",
+      "作为学校的规定，学生不能迟到。",
+      "作为一名律师，他说话一直很小心。",
+      "我们必须完成这个任务按时。"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "按照 không đi với từ đơn âm tiết 时; phải nói 按时.",
+      "1": "规定 là căn cứ → 按照学校的规定.",
+      "3": "按时 phải đứng trước động từ: 必须按时完成这个任务."
+    },
+    "explanation": "**作为 + thân phận** (一名律师), chủ ngữ 他 chính là người mang thân phận đó.",
+    "theoryTags": [
+      "ZH-GR-ZUOWEI-ANZHAO-L03",
+      "ZH-GR-TIME-ADV-L03"
+    ]
+  },
+  {
+    "id": "l03-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子是正确的？",
+    "options": [
+      "我把那家公司很喜欢。",
+      "他把原来的工作辞了。",
+      "你把这件事别忘了。",
+      "我把一些问题知道了。"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "喜欢 là động từ tâm lý, không dùng trong câu 把.",
+      "2": "别 phải đứng trước 把: 你别把这件事忘了.",
+      "3": "知道 không làm đối tượng thay đổi, và tân ngữ của 把 phải xác định."
+    },
+    "explanation": "**把 + O xác định + V + 了** với động từ làm đối tượng thay đổi (辞).",
+    "theoryTags": [
+      "ZH-GR-BA-LE-L03"
+    ]
+  },
+  {
+    "id": "l03-q07",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "经理，请您把我的申请看___看。",
+    "accepted": [
+      "一"
+    ],
+    "explanation": "Động từ một âm tiết lặp theo mẫu **V一V** (看一看): lời đề nghị nhẹ nhàng.",
+    "theoryTags": [
+      "ZH-GR-BA-VV-L03"
+    ]
+  },
+  {
+    "id": "l03-q08",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "我选这个专业，一方面是因为自己喜欢，___一方面是因为容易找工作。",
+    "accepted": [
+      "另"
+    ],
+    "explanation": "Cặp cố định **一方面……，另一方面……**.",
+    "theoryTags": [
+      "ZH-GR-YIFANGMIAN-L03"
+    ]
+  },
+  {
+    "id": "l03-q09",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "她在管理方面很有经验。",
+      "他一边打电话，一边打印文件。",
+      "师傅收他做学生。",
+      "公司将要在下个月招聘新人。",
+      "他很有能力在工作方面。"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Bốn câu đầu đúng: 在……方面 đứng trước vị ngữ; 一边…一边… cho hai hành động cùng lúc; 收 + người + 做 + thân phận; 将要 + động từ (việc sắp tới). Câu còn lại sai vì cụm 在工作方面 bị đặt sau vị ngữ.",
+    "theoryTags": [
+      "ZH-GR-ZAI-FANGMIAN-L03",
+      "ZH-GR-JIANYU-L03",
+      "ZH-GR-TIME-ADV-L03"
+    ]
+  },
+  {
+    "id": "l03-q10",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "填一填",
+      "请你",
+      "这张表格",
+      "把",
+      "先"
+    ],
+    "accepted": [
+      [
+        "请你",
+        "先",
+        "把",
+        "这张表格",
+        "填一填"
+      ],
+      [
+        "先",
+        "请你",
+        "把",
+        "这张表格",
+        "填一填"
+      ],
+      [
+        "请你",
+        "把",
+        "这张表格",
+        "先",
+        "填一填"
+      ]
+    ],
+    "explanation": "**请你 + 先 + 把 + tân ngữ + V一V**. Phó từ 先 thường đứng trước 把; đặt ngay trước động từ (请你把这张表格先填一填) cũng được.",
+    "theoryTags": [
+      "ZH-GR-BA-VV-L03"
+    ]
+  },
+  {
+    "id": "l03-q11",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "当",
+      "同事们",
+      "部门负责人",
+      "选",
+      "小张"
+    ],
+    "accepted": [
+      [
+        "同事们",
+        "选",
+        "小张",
+        "当",
+        "部门负责人"
+      ]
+    ],
+    "explanation": "**Chủ ngữ + 选 + người + 当 + chức vụ**.",
+    "theoryTags": [
+      "ZH-GR-JIANYU-L03"
+    ]
+  },
+  {
+    "id": "l03-q12",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "很专业",
+      "方面",
+      "王律师",
+      "这",
+      "在"
+    ],
+    "accepted": [
+      [
+        "王律师",
+        "在",
+        "这",
+        "方面",
+        "很专业"
+      ],
+      [
+        "在",
+        "这",
+        "方面",
+        "王律师",
+        "很专业"
+      ]
+    ],
+    "explanation": "**Chủ ngữ + 在 + 这 + 方面 + vị ngữ**.",
+    "theoryTags": [
+      "ZH-GR-ZAI-FANGMIAN-L03"
+    ]
+  },
+  {
+    "id": "l03-q13",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "忘了",
+      "把",
+      "你",
+      "面试的时间",
+      "别"
+    ],
+    "accepted": [
+      [
+        "你",
+        "别",
+        "把",
+        "面试的时间",
+        "忘了"
+      ],
+      [
+        "别",
+        "把",
+        "你",
+        "面试的时间",
+        "忘了"
+      ]
+    ],
+    "explanation": "**别 + 把 + tân ngữ + V + 了**; 别 đứng trước 把. Cũng đúng: 别把你面试的时间忘了.",
+    "theoryTags": [
+      "ZH-GR-BA-LE-L03"
+    ]
+  },
+  {
+    "id": "l03-q14",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "经验",
+      "按时",
+      "招聘",
+      "工资",
+      "填写",
+      "出差"
+    ],
+    "prompt": "我们公司正在___会说外语的人，有兴趣的同学可以报名。",
+    "answer": 2,
+    "explanation": "Công ty tìm người, mời đăng ký → **招聘**.",
+    "theoryTags": [
+      "ZH-VO-L03"
+    ]
+  },
+  {
+    "id": "l03-q15",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "经验",
+      "按时",
+      "招聘",
+      "工资",
+      "填写",
+      "出差"
+    ],
+    "prompt": "请您先___这张表格，写清楚姓名和联系电话。",
+    "answer": 4,
+    "explanation": "Kết hợp cố định **填写表格**.",
+    "theoryTags": [
+      "ZH-VO-L03"
+    ]
+  },
+  {
+    "id": "l03-q16",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "经验",
+      "按时",
+      "招聘",
+      "工资",
+      "填写",
+      "出差"
+    ],
+    "prompt": "他刚毕业，虽然很努力，但是还缺少工作___。",
+    "answer": 0,
+    "explanation": "Mới tốt nghiệp thì thiếu **工作经验** (kinh nghiệm làm việc).",
+    "theoryTags": [
+      "ZH-VO-L03"
+    ]
+  },
+  {
+    "id": "l03-q17",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "经验",
+      "按时",
+      "招聘",
+      "工资",
+      "填写",
+      "出差"
+    ],
+    "prompt": "这个任务很重要，大家一定要___完成。",
+    "answer": 1,
+    "explanation": "Trước động từ 完成 cần phó từ: **按时完成** (hoàn thành đúng hạn).",
+    "theoryTags": [
+      "ZH-GR-TIME-ADV-L03"
+    ]
+  },
+  {
+    "id": "l03-q18",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "经验",
+      "按时",
+      "招聘",
+      "工资",
+      "填写",
+      "出差"
+    ],
+    "prompt": "爸爸经常去外地___，一个月只有一半时间在家。",
+    "answer": 5,
+    "explanation": "去外地 + **出差** (đi công tác), vì thế ít ở nhà.",
+    "theoryTags": [
+      "ZH-VO-L03"
+    ]
+  },
+  {
+    "id": "l03-q19",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "辛苦",
+      "责任",
+      "打印机",
+      "赶紧",
+      "从来",
+      "按照"
+    ],
+    "prompt": "A：糟糕，会议马上就要开始了，材料还没准备好。\nB：别着急，我们___去打印吧。",
+    "answer": 3,
+    "explanation": "Sắp họp, cần làm ngay → **赶紧**去打印.",
+    "theoryTags": [
+      "ZH-GR-TIME-ADV-L03"
+    ]
+  },
+  {
+    "id": "l03-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "辛苦",
+      "责任",
+      "打印机",
+      "赶紧",
+      "从来",
+      "按照"
+    ],
+    "prompt": "A：小王今天怎么还没到？\nB：是啊，他___不迟到，是不是路上出什么事了？",
+    "answer": 4,
+    "explanation": "**从来不**迟到 = xưa nay không đi muộn, nên hôm nay mới lạ.",
+    "theoryTags": [
+      "ZH-GR-TIME-ADV-L03"
+    ]
+  },
+  {
+    "id": "l03-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "辛苦",
+      "责任",
+      "打印机",
+      "赶紧",
+      "从来",
+      "按照"
+    ],
+    "prompt": "A：这个表应该怎么填？\nB：你___上面的要求填就可以了。",
+    "answer": 5,
+    "explanation": "**按照** + 要求 = làm theo yêu cầu.",
+    "theoryTags": [
+      "ZH-GR-ZUOWEI-ANZHAO-L03"
+    ]
+  },
+  {
+    "id": "l03-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "辛苦",
+      "责任",
+      "打印机",
+      "赶紧",
+      "从来",
+      "按照"
+    ],
+    "prompt": "A：这次出了这么大的问题，是谁的___？\nB：是我的，我没有检查清楚。",
+    "answer": 1,
+    "explanation": "Sau 谁的 cần danh từ: **责任** (trách nhiệm thuộc về ai).",
+    "theoryTags": [
+      "ZH-VO-L03"
+    ]
+  },
+  {
+    "id": "l03-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "辛苦",
+      "责任",
+      "打印机",
+      "赶紧",
+      "从来",
+      "按照"
+    ],
+    "prompt": "A：你昨天又加班到很晚吧？太___了。\nB：没什么，忙完这几天就好了。",
+    "answer": 0,
+    "explanation": "太……了 cần tính từ; tăng ca muộn → **太辛苦了**.",
+    "theoryTags": [
+      "ZH-VO-L03"
+    ]
+  },
+  {
+    "id": "l03-q24",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "passage": "很多人以为，面试的时候说得越多越好。其实，经理一天可能要见十几个应聘的人，没有时间听很长的介绍。回答问题时，应该先把最重要的内容说清楚，再用一两个例子说明自己的能力。",
+    "questions": [
+      {
+        "id": "l03-q24-1",
+        "prompt": "★ 这段话认为，面试时回答问题应该：",
+        "options": [
+          "说得越长越好",
+          "只举例子，不说看法",
+          "先说最重要的内容",
+          "多问经理问题"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn văn phủ nhận quan niệm nói càng nhiều càng tốt.",
+          "1": "Ví dụ dùng để minh họa sau khi đã nói nội dung chính.",
+          "3": "Đoạn văn không nhắc đến việc hỏi giám đốc."
+        },
+        "explanation": "应该先把最重要的内容说清楚.",
+        "theoryTags": [
+          "ZH-GR-BA-VV-L03",
+          "ZH-VO-L03"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l03-q25",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "passage": "本店现招聘服务员两名，年龄在十八岁到三十岁之间。有没有经验都可以，但是办事要认真，对客人要热情。工作时间为下午两点到晚上十点，周末需要上班。有意者请于本周五前到店里填表。",
+    "questions": [
+      {
+        "id": "l03-q25-1",
+        "prompt": "★ 关于这份工作，可以知道：",
+        "options": [
+          "只招有经验的人",
+          "周末也要上班",
+          "上午开始工作",
+          "下个月才可以报名"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "有没有经验都可以: có hay không kinh nghiệm đều được.",
+          "2": "Giờ làm bắt đầu từ hai giờ chiều.",
+          "3": "Hạn là trước thứ Sáu tuần này."
+        },
+        "explanation": "周末需要上班.",
+        "theoryTags": [
+          "ZH-VO-L03"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l03-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "第一次面试",
+    "passage": "大学将要毕业的时候，我向一家报社申请当记者。面试那天，我本来打算八点出门，可是忽然下起了大雨，路上车很多，我到的时候已经晚了十分钟。负责面试的张经理没有批评我，只是让我填写一张表，然后问了我几个问题。我的专业不是新闻，也没有当记者的经验，心里很紧张。张经理却说：“经验可以慢慢积累，我们更看重一个人对工作的态度。你虽然迟到了，但是一进门就先道歉，没有找别的理由，这说明你有责任心。”一个星期以后，我收到了报社的通知。从那以后，我从来没有再迟到过。",
+    "questions": [
+      {
+        "id": "l03-q26-1",
+        "prompt": "★ “我”面试那天为什么迟到了？",
+        "options": [
+          "起床起晚了",
+          "记错了时间",
+          "天气不好，路上车多",
+          "找不到报社"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài không nói dậy muộn; \"tôi\" vốn định ra khỏi nhà lúc tám giờ.",
+          "1": "Không có chi tiết nhớ nhầm giờ.",
+          "3": "Không có chi tiết không tìm được tòa soạn."
+        },
+        "explanation": "忽然下起了大雨，路上车很多.",
+        "theoryTags": [
+          "ZH-GR-TIME-ADV-L03"
+        ]
+      },
+      {
+        "id": "l03-q26-2",
+        "prompt": "★ 张经理认为什么更重要？",
+        "options": [
+          "学习的专业",
+          "对工作的态度",
+          "工作经验",
+          "写字好看"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Chuyên ngành không đúng nhưng vẫn được nhận.",
+          "2": "Giám đốc nói kinh nghiệm có thể tích lũy dần.",
+          "3": "Bài không nhắc đến chữ viết."
+        },
+        "explanation": "我们更看重一个人对工作的态度.",
+        "theoryTags": [
+          "ZH-VO-L03"
+        ]
+      },
+      {
+        "id": "l03-q26-3",
+        "prompt": "★ 根据这段话，下面哪个是对的？",
+        "options": [
+          "“我”找了很多理由",
+          "“我”没有得到这份工作",
+          "“我”后来还常常迟到",
+          "“我”以前没当过记者"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "\"Tôi\" xin lỗi ngay, không tìm lý do khác.",
+          "1": "Một tuần sau nhận được thông báo của tòa soạn và từ đó đi làm đúng giờ.",
+          "2": "从来没有再迟到过: không bao giờ đi muộn nữa."
+        },
+        "explanation": "也没有当记者的经验 → trước đó chưa từng làm phóng viên.",
+        "theoryTags": [
+          "ZH-VO-L03",
+          "ZH-GR-TIME-ADV-L03"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l03-q27",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "刚到工厂的时候，我什么都不会。[1]。王师傅在这里工作了二十多年，[2]。他教我干活儿时很耐心，一遍不懂就再讲一遍。他常说，工人一方面要把活儿做快，[3]。有一次，我着急下班，没有检查机器就走了。王师傅发现以后，[4]。从那以后，我做事再也不敢马马虎虎了。",
+    "options": [
+      "在技术方面很有经验",
+      "厂里让王师傅收我做学生",
+      "另一方面也要把活儿做好",
+      "严肃地告诉我这是对工作不负责"
+    ],
+    "answers": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "explanation": "[1] \"không biết gì\" nên nhà máy để thầy Vương nhận tôi làm học trò (收我做学生). [2] Làm hơn hai mươi năm → 在技术方面很有经验. [3] Trước đó có **一方面** → câu bắt đầu bằng **另一方面**. [4] Phát hiện tôi chưa kiểm tra máy → nghiêm túc nói như vậy là thiếu trách nhiệm. Câu về đổi việc không khớp với đoạn nào.",
+    "theoryTags": [
+      "ZH-GR-JIANYU-L03",
+      "ZH-GR-ZAI-FANGMIAN-L03",
+      "ZH-GR-YIFANGMIAN-L03"
+    ]
+  },
+  {
+    "id": "l03-q28",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "表格",
+    "sampleAnswers": [
+      "他正在认真地填写表格。",
+      "请把这张表格填一下。"
+    ],
+    "explanation": "表格 là danh từ, lượng từ **张**; động từ đi kèm thường là 填写 / 填. Viết một câu ngắn về cảnh điền biểu mẫu ở văn phòng.",
+    "theoryTags": [
+      "ZH-SK-WRITE-P1-L03",
+      "ZH-VO-L03"
+    ]
+  },
+  {
+    "id": "l03-q29",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "加班",
+    "sampleAnswers": [
+      "已经晚上十点了，她还在办公室加班。",
+      "最近工作很忙，我们经常加班。"
+    ],
+    "explanation": "加班 là động từ ly hợp, **không** thêm tân ngữ phía sau. Viết một câu về cảnh làm việc muộn.",
+    "theoryTags": [
+      "ZH-SK-WRITE-P1-L03",
+      "ZH-VO-L03"
+    ]
+  },
+  {
+    "id": "l03-q30",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "复印",
+    "sampleAnswers": [
+      "请帮我把这份文件复印一下。",
+      "小王正在复印会议材料。"
+    ],
+    "explanation": "Mẫu an toàn: **正在 + 复印 + đồ vật** hoặc **请把…复印一下**. Viết một câu về cảnh dùng máy photo.",
+    "theoryTags": [
+      "ZH-SK-WRITE-P1-L03",
+      "ZH-GR-BA-VV-L03"
+    ]
+  },
+  {
+    "id": "l03-q31",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "hsk4.writing.W2",
+    "prompt": "请以“一次难忘的工作经历”为题，写一段话（可以是打工经历，也可以自己想）。要求：不少于80字，用上“本来”和一个“把”字句。",
+    "minChars": 80,
+    "requiredPoints": [
+      "Nói rõ làm việc gì, ở đâu, khi nào",
+      "Dùng 本来 để nói dự tính hoặc suy nghĩ ban đầu",
+      "Có ít nhất một câu 把 đúng",
+      "Kết bằng điều học được"
+    ],
+    "modelAnswers": [
+      {
+        "band": 9,
+        "text": "去年暑假，我在一家饭店打工。我本来以为服务员的工作很容易，可是第一天就忙得连饭都没时间吃。有一次，我不小心把客人点的菜记错了，客人很不高兴。经理没有批评我，他让我先向客人道歉，再把菜换了。从那以后，我做事认真多了。这次经历让我明白，任何工作都需要责任心。",
+        "notes": "Đủ trên 80 chữ, có bối cảnh, sự việc, bài học; dùng đúng 本来 và hai câu 把 (把…记错了, 把菜换了)."
+      }
+    ],
+    "theoryTags": [
+      "ZH-GR-TIME-ADV-L03",
+      "ZH-GR-BA-LE-L03"
+    ]
+  }
+]

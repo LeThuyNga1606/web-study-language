@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect width="400" height="300" fill="#fff4df"/>
+<rect y="250" width="400" height="50" fill="#d9b183"/>
+<!-- sofa -->
+<rect x="14" y="178" width="108" height="52" rx="16" fill="#5aa9e6"/>
+<rect x="8" y="206" width="120" height="36" rx="10" fill="#3d8fd1"/>
+<rect x="20" y="240" width="10" height="14" fill="#5b3a29"/><rect x="106" y="240" width="10" height="14" fill="#5b3a29"/>
+<!-- nail -->
+<circle cx="296" cy="42" r="6" fill="#555f6b"/>
+<!-- stool -->
+<rect x="150" y="214" width="80" height="12" rx="4" fill="#a8652f"/>
+<path d="M162 226 L156 268 M218 226 L224 268" stroke="#8a4f22" stroke-width="9" stroke-linecap="round"/>
+<!-- legs, torso -->
+<path d="M176 166 L174 208 M200 166 L204 208" stroke="#3b50b5" stroke-width="17" stroke-linecap="round"/>
+<ellipse cx="177" cy="210" rx="15" ry="7" fill="#2d2a45"/><ellipse cx="207" cy="210" rx="15" ry="7" fill="#2d2a45"/>
+<rect x="164" y="106" width="48" height="68" rx="18" fill="#ff5f6d"/>
+<!-- head, facing picture -->
+<path d="M152 112 Q148 52 188 52 Q222 54 218 96 L212 118 Z" fill="#4a2c23"/>
+<circle cx="190" cy="82" r="26" fill="#ffd3ad"/>
+<path d="M164 80 Q170 54 198 58 Q214 62 216 76 Q192 66 164 80 Z" fill="#4a2c23"/>
+<circle cx="193" cy="83" r="3" fill="#2d2a45"/><circle cx="207" cy="83" r="3" fill="#2d2a45"/>
+<path d="M194 94 Q201 100 208 94" stroke="#c0392b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<!-- picture on its way to the nail -->
+<path d="M252 66 L296 42 L340 66" fill="none" stroke="#555f6b" stroke-width="3"/>
+<rect x="238" y="64" width="116" height="86" rx="3" fill="#bfe8ff" stroke="#8a4f22" stroke-width="9"/>
+<circle cx="326" cy="88" r="11" fill="#ffc93c"/>
+<path d="M243 145 L276 100 L300 132 L316 114 L349 145 Z" fill="#43b05c"/>
+<!-- arms -->
+<path d="M194 118 L216 100 L238 84" fill="none" stroke="#e84a59" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200 138 L220 146 L240 136" fill="none" stroke="#ff5f6d" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="240" cy="83" r="8" fill="#ffd3ad"/><circle cx="242" cy="135" r="8" fill="#ffd3ad"/>
+</svg>

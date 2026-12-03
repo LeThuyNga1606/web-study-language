@@ -1,306 +1,818 @@
 [
   {
-    "id": "ZH-GR-BUDAN-ERQIE",
+    "id": "ZH-GR-INTERJECTION-L01",
     "lessonId": "l01-family",
     "kind": "grammar",
-    "group": "Liên từ (关联词)",
-    "title": "不但…而且… — không những… mà còn…",
-    "anchor": "bu-dan-er-qie",
-    "summary": "Câu phức **tăng tiến** (递进): vế sau nói thêm một ý **cao hơn / xa hơn** vế trước. Cùng chủ ngữ → chủ ngữ đứng **trước** 不但; khác chủ ngữ → 不但 đứng **trước** chủ ngữ thứ nhất.",
-    "source": "GF0025-2021, 语法等级大纲 — 复句: 递进复句 (不但…而且…, 不仅…还/也…). Cần đối chiếu lại cấp chính xác.",
-    "intro": "Bạn đã biết dùng 也, 还 để nói thêm ý. Ở cấp 4, để nói kiểu **\"không những… mà còn…\"** người ta dùng cặp liên từ **不但…而且…**. Điểm khó nhất với người Việt **không phải là nghĩa** mà là **vị trí của chủ ngữ**: trong tiếng Việt ta có thể nói \"Không những anh ấy biết nấu ăn…\" nhưng trong tiếng Trung, nếu hai vế cùng một chủ ngữ thì chủ ngữ phải đứng **trước** 不但.",
+    "group": "Thán từ (叹词)",
+    "title": "Thán từ 啊 và 嗯 — thanh điệu quyết định thái độ",
+    "anchor": "than-tu-a-en",
+    "summary": "**啊** bộc lộ ngạc nhiên, khen ngợi, hỏi lại hoặc vỡ lẽ; **嗯** dùng để đáp lời. Thán từ đứng **riêng**, thường ở đầu câu, thanh điệu đổi thì thái độ đổi.",
+    "intro": "Tiếng Việt có \"a, ồ, hả, ừ, ơ\"; tiếng Trung cũng vậy, nhưng nhiều khi chỉ dùng **một chữ** với các thanh điệu khác nhau. Trong phần Nghe, nhận ra giọng điệu của 啊 / 嗯 giúp bạn đoán người nói đang đồng ý, ngạc nhiên hay chưa nghe rõ.",
     "forms": [
-      { "label": "Cùng chủ ngữ", "pattern": "Chủ ngữ + 不但 + A，而且 (还/也) + B" },
-      { "label": "Khác chủ ngữ", "pattern": "不但 + Chủ ngữ 1 + A，而且 + Chủ ngữ 2 + 也 + B" },
-      { "label": "Biến thể (văn viết hơn)", "pattern": "Chủ ngữ + 不仅 + A，还 / 也 / 而且 + B" },
-      { "label": "Rút gọn (chỉ dùng vế sau)", "pattern": "A，而且 + B" }
+      {
+        "label": "Ngạc nhiên, khen",
+        "pattern": "啊 (ā)，+ câu cảm thán"
+      },
+      {
+        "label": "Hỏi lại",
+        "pattern": "啊 (á)？+ câu hỏi"
+      },
+      {
+        "label": "Nghi hoặc, lạ lùng",
+        "pattern": "啊 (ǎ)？+ câu hỏi"
+      },
+      {
+        "label": "Vỡ lẽ, đáp lời",
+        "pattern": "啊 (à)，+ câu trả lời"
+      },
+      {
+        "label": "Đồng ý",
+        "pattern": "嗯 (ǹg)，+ câu trả lời"
+      },
+      {
+        "label": "Hỏi, thắc mắc / bất ngờ",
+        "pattern": "嗯 (ńg)？ / 嗯 (ňg)？"
+      }
     ],
     "usage": [
-      "Vế B phải **tăng tiến** so với vế A: thêm một ý mới, mạnh hơn, rộng hơn (lớp → toàn quốc; biết nấu → nấu ngon; mình thích → cả bố mẹ cũng thích).",
-      "**Cùng chủ ngữ**: chủ ngữ chỉ xuất hiện **một lần, trước 不但**. Vế sau thường thêm 还 hoặc 也 sau 而且 để nhấn mạnh (而且还…).",
-      "**Khác chủ ngữ**: 不但 đặt **trước chủ ngữ thứ nhất**, vế sau có chủ ngữ thứ hai và thường có **也**: 不但我…，而且我父母也…",
-      "**不仅** = 不但 nhưng trang trọng, hay gặp trong văn viết, bài đọc; vế sau hay dùng **还** hoặc **也** (không bắt buộc có 而且).",
-      "A và B có thể là động từ, tính từ hoặc cả một mệnh đề; khi là tính từ nên thêm phó từ mức độ (很, 特别…) ở vế B cho tự nhiên."
+      "Thán từ **không làm thành phần ngữ pháp**, được tách khỏi câu bằng dấu phẩy, dấu hỏi hoặc dấu chấm than.",
+      "**啊 ā**: ngạc nhiên nhẹ, vui mừng, khen (啊，下雪了！). **啊 á**: chưa nghe rõ, hỏi dồn (啊？你说什么？). **啊 ǎ**: ngạc nhiên kèm nghi ngờ. **啊 à**: đọc ngắn là \"vâng, ừ\"; đọc dài là \"à, ra thế\".",
+      "**嗯 ǹg** là tiếng \"ừ\" quen thuộc khi nhận lời. **嗯 ńg** là \"hửm?\" khi hỏi lại; **嗯 ňg** tỏ ý không ngờ tới hoặc không đồng tình.",
+      "Đừng nhầm với **trợ từ ngữ khí 啊 (a, thanh nhẹ)** đứng **cuối câu** (多么漂亮啊！).",
+      "嗯 khá thân mật. Với người lớn tuổi, cấp trên, nên đáp **好的** hoặc thêm câu đầy đủ sau 嗯 cho lịch sự."
     ],
     "examples": [
       {
-        "text": "我哥哥不但会做饭，而且做得很好吃。",
-        "pinyin": "Wǒ gēge búdàn huì zuò fàn, érqiě zuò de hěn hǎochī.",
-        "translation": "Anh trai tôi không những biết nấu ăn mà còn nấu rất ngon.",
-        "note": "Cùng chủ ngữ 我哥哥 → đứng trước 不但."
+        "text": "啊，下雪了！真漂亮！",
+        "pinyin": "Ā, xià xuě le! Zhēn piàoliang!",
+        "translation": "A, tuyết rơi rồi! Đẹp quá!"
       },
       {
-        "text": "不但我喜欢这个邻居，而且我的父母也很喜欢她。",
-        "pinyin": "Búdàn wǒ xǐhuan zhège línjū, érqiě wǒ de fùmǔ yě hěn xǐhuan tā.",
-        "translation": "Không chỉ tôi thích người hàng xóm này mà bố mẹ tôi cũng rất thích cô ấy.",
-        "note": "Hai chủ ngữ khác nhau (我 / 我的父母) → 不但 đứng trước chủ ngữ thứ nhất, vế sau có 也."
+        "text": "啊？你说什么？我没听清楚。",
+        "pinyin": "Á? Nǐ shuō shénme? Wǒ méi tīng qīngchu.",
+        "translation": "Hả? Bạn nói gì? Mình nghe không rõ."
       },
       {
-        "text": "奶奶不但照顾我们的生活，而且还关心我们的学习。",
-        "pinyin": "Nǎinai búdàn zhàogù wǒmen de shēnghuó, érqiě hái guānxīn wǒmen de xuéxí.",
-        "translation": "Bà không những chăm lo cuộc sống của chúng tôi mà còn quan tâm đến việc học của chúng tôi.",
-        "note": "而且还 — cách nói rất tự nhiên."
+        "text": "啊，原来你们是兄弟！",
+        "pinyin": "À, yuánlái nǐmen shì xiōngdì!",
+        "translation": "À, hóa ra hai người là anh em!"
       },
       {
-        "text": "他不仅是我的同事，还是我最好的朋友。",
-        "pinyin": "Tā bùjǐn shì wǒ de tóngshì, hái shì wǒ zuì hǎo de péngyou.",
-        "translation": "Anh ấy không chỉ là đồng nghiệp mà còn là người bạn thân nhất của tôi.",
-        "note": "不仅…还… — biến thể trang trọng hơn."
+        "text": "A：下班早点儿回家。B：嗯，知道了。",
+        "pinyin": "A: Xiàbān zǎo diǎnr huí jiā. B: Ǹg, zhīdào le.",
+        "translation": "A: Tan làm về sớm nhé. B: Ừ, biết rồi."
       },
       {
-        "text": "常跟朋友聊天不但能让心情变好，而且能减轻压力。",
-        "pinyin": "Cháng gēn péngyou liáotiān búdàn néng ràng xīnqíng biàn hǎo, érqiě néng jiǎnqīng yālì.",
-        "translation": "Thường trò chuyện với bạn bè không những giúp tâm trạng tốt hơn mà còn giảm bớt áp lực.",
-        "note": "Chủ ngữ là cả một cụm động từ (常跟朋友聊天)."
+        "text": "嗯？我的手机怎么不见了？",
+        "pinyin": "Ńg? Wǒ de shǒujī zěnme bújiàn le?",
+        "translation": "Ơ? Điện thoại của tôi đâu mất rồi?"
       }
     ],
     "contrasts": [
       {
-        "title": "不但…而且… vs 不仅…还/也…",
-        "text": "Nghĩa gần như giống nhau. **不仅** trang trọng hơn, gặp nhiều trong bài đọc HSK; vế sau thường đi với **还 / 也**. **不但** thông dụng trong cả nói và viết, vế sau thường đi với **而且**."
+        "title": "啊 (thán từ) và 啊 (trợ từ)",
+        "text": "Thán từ đứng **đầu**, tách riêng, có thanh điệu: _啊，是你！_. Trợ từ đứng **cuối câu**, đọc nhẹ, làm giọng mềm hoặc nhấn cảm thán: _天气真好啊！_"
       },
       {
-        "title": "不但…而且… (tăng tiến) vs 虽然…但是… (nhượng bộ)",
-        "text": "不但…而且… nối hai ý **cùng chiều** (tốt + tốt hơn). 虽然…但是… nối hai ý **ngược chiều**. Vì vậy **không** được ghép 不但… với 但是…: _他不但很高，但是很瘦_ (sai)."
-      },
-      {
-        "title": "不但…而且… vs 既…又…",
-        "text": "既…又… chỉ **hai đặc điểm song song, ngang hàng** (vừa… vừa…). 不但…而且… có **thứ bậc**: vế sau đi xa hơn vế trước. Xem điểm ZH-GR-JI-YOU."
+        "title": "嗯 và 是",
+        "text": "**嗯** chỉ là tiếng đáp, thân mật. **是 / 是的** là câu trả lời xác nhận rõ ràng, lịch sự hơn."
       }
     ],
     "commonErrors": [
       {
-        "wrong": "不但我妹妹喜欢唱歌，而且喜欢跳舞。",
-        "right": "我妹妹不但喜欢唱歌，而且喜欢跳舞。",
-        "explain": "Hai vế **cùng chủ ngữ** (我妹妹) → chủ ngữ phải đứng **trước** 不但. Người Việt hay đặt theo trật tự \"Không những em gái tôi…\"."
+        "wrong": "我知道了嗯。",
+        "right": "嗯，我知道了。",
+        "explain": "Người Việt quen đặt tiếng đáp ở **cuối câu** (\"con biết rồi, ừm\"). 嗯 là thán từ, đứng **trước** câu trả lời, không làm trợ từ cuối câu."
       },
       {
-        "wrong": "我不但喜欢她，而且我父母喜欢她。",
-        "right": "不但我喜欢她，而且我父母也喜欢她。",
-        "explain": "Hai chủ ngữ **khác nhau** → 不但 đứng **trước** chủ ngữ thứ nhất, và vế sau nên có **也**."
-      },
-      {
-        "wrong": "他不但很聪明，但是很努力。",
-        "right": "他不但很聪明，而且很努力。",
-        "explain": "不但 đi với 而且 / 还 / 也, **không** đi với 但是 (但是 là chuyển ý ngược)."
-      },
-      {
-        "wrong": "她不但是全国冠军，而且是我们学校的冠军。",
-        "right": "她不但是我们学校的冠军，而且是全国冠军。",
-        "explain": "Vế sau phải **cao hơn / rộng hơn** vế trước. Đảo thứ tự làm câu mất logic tăng tiến."
+        "wrong": "A：你是王明吗？ B：嗯？（muốn nói \"vâng\"）",
+        "right": "B：嗯。（ǹg，giọng đi xuống）",
+        "explain": "Người Việt hay đáp \"ừm\" với giọng đi lên. 嗯 đọc giọng lên (ńg) nghĩa là \"hả?\", người nghe sẽ tưởng bạn không hiểu."
       }
     ],
-    "examTip": "**Đọc P1**: chỗ trống ngay sau chủ ngữ mà vế sau có 而且/还 → nghĩ ngay đến **不但 / 不仅**. **Đọc P3**: câu cần điền bắt đầu bằng **而且…** thì chỗ trống phải đứng sau một vế có 不但/不仅. **Viết P1** (đặt câu với từ cho sẵn): nếu đề cho 不但 hoặc 而且, viết câu cùng chủ ngữ cho an toàn: _我朋友不但……，而且……_. **Nghe**: nghe thấy 不但… thì chú ý vế 而且… vì thông tin quan trọng thường nằm ở đó.",
+    "examTip": "**Nghe**: sau câu hỏi, lượt đáp mở đầu bằng **嗯** (giọng xuống) thường là đồng ý; **啊？** thường báo trước sự ngạc nhiên, và thông tin trái với dự đoán xuất hiện ngay sau đó.",
     "scoringPhrases": [
-      "他不但……，而且还……",
-      "不但我……，而且我的家人也……",
-      "……不仅能……，还能……"
+      "嗯，你说得对。",
+      "啊，原来是这样！"
     ],
     "quiz": [
       {
-        "id": "l01-tq01",
+        "id": "l01-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "A：周末陪我去看爷爷奶奶，好吗？\nB：___，好的，我也很想他们。",
+        "options": [
+          "喂",
+          "嗯",
+          "哪",
+          "吧"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "喂 dùng khi gọi ai hoặc nghe điện thoại.",
+          "2": "哪 là từ để hỏi \"nào\".",
+          "3": "吧 là trợ từ cuối câu, không đứng một mình ở đầu câu."
+        },
+        "explanation": "Lời đáp nhận lời dùng thán từ **嗯** (ǹg).",
+        "theoryTags": [
+          "ZH-GR-INTERJECTION-L01"
+        ]
+      },
+      {
+        "id": "l01-tq-02",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 1,
+        "statement": "Trong câu 「啊？你要搬家？」, 啊 đọc giọng đi lên và tỏ ý ngạc nhiên, muốn hỏi lại.",
+        "answer": true,
+        "explanation": "啊 đọc giọng lên (á) dùng để **hỏi lại** khi bất ngờ hoặc chưa tin vào điều vừa nghe.",
+        "theoryTags": [
+          "ZH-GR-INTERJECTION-L01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-DEGREE-ADV-L01",
+    "lessonId": "l01-family",
+    "kind": "grammar",
+    "group": "Phó từ (副词)",
+    "title": "Phó từ mức độ: 十分、更加、稍、稍微、尤其、多么",
+    "anchor": "pho-tu-muc-do",
+    "summary": "**十分** (rất), **更加** (càng hơn), **稍 / 稍微** (hơi), **尤其** (nhất là), **多么** (biết bao). Đã dùng một phó từ mức độ thì **không thêm 很**.",
+    "intro": "Ở HSK 1–3 bạn quen với 很, 非常, 更, 有点儿. Lên cấp 4, bài đọc dùng nhiều từ \"đậm chất văn viết\" hơn. Mỗi từ có một khuôn đi kèm riêng, học theo khuôn sẽ không sai.",
+    "forms": [
+      {
+        "label": "Rất",
+        "pattern": "十分 + tính từ / động từ tâm lý"
+      },
+      {
+        "label": "Càng hơn",
+        "pattern": "(比 + N) + 更加 + tính từ / động từ hai âm tiết"
+      },
+      {
+        "label": "Một chút",
+        "pattern": "稍 / 稍微 + V + 一下 / 一会儿 (hoặc VV)"
+      },
+      {
+        "label": "Hơi … hơn",
+        "pattern": "稍 / 稍微 + tính từ + 一点儿 / 一些"
+      },
+      {
+        "label": "Nhất là",
+        "pattern": "…，尤其 (是) + phần được nhấn"
+      },
+      {
+        "label": "Biết bao",
+        "pattern": "多么 + tính từ / động từ tâm lý + 啊！"
+      }
+    ],
+    "usage": [
+      "**十分** = 很 / 非常 nhưng trang trọng hơn: 十分重要, 十分喜欢. Phủ định nhẹ: **不十分** + tính từ (không … lắm).",
+      "**更加** hàm ý \"vốn đã … nay càng …\", hay đi với từ hai âm tiết: 更加漂亮, 更加关心. Với từ một âm tiết dùng **更**: 更好, 更高.",
+      "**稍 / 稍微** không đứng trơ trước tính từ: phải có **一点儿 / 一些** (稍微大一点儿) hoặc **有点儿** (稍微有点儿累). **稍** mang tính văn viết, hay gặp trong 请稍等.",
+      "**尤其** chọn ra phần nổi bật nhất trong một nhóm đã nói trước, thường đứng đầu vế sau: 我喜欢运动，尤其是游泳.",
+      "**多么** dùng trong câu cảm thán (多么幸福啊！) hoặc trong mẫu **无论 / 不管 + 多么 + adj，…都…** (dù … đến đâu cũng …)."
+    ],
+    "examples": [
+      {
+        "text": "孙女回来了，奶奶十分高兴。",
+        "pinyin": "Sūnnǚ huílái le, nǎinai shífēn gāoxìng.",
+        "translation": "Cháu gái về, bà vô cùng vui."
+      },
+      {
+        "text": "有了孩子以后，他更加明白父母的爱了。",
+        "pinyin": "Yǒule háizi yǐhòu, tā gèngjiā míngbai fùmǔ de ài le.",
+        "translation": "Sau khi có con, anh ấy càng hiểu tình yêu của bố mẹ."
+      },
+      {
+        "text": "你说话稍微慢一点儿，爷爷听不清楚。",
+        "pinyin": "Nǐ shuōhuà shāowēi màn yìdiǎnr, yéye tīng bu qīngchu.",
+        "translation": "Bạn nói chậm một chút, ông nghe không rõ."
+      },
+      {
+        "text": "请稍等，我父亲马上就来。",
+        "pinyin": "Qǐng shāo děng, wǒ fùqīn mǎshàng jiù lái.",
+        "translation": "Xin đợi một lát, bố tôi ra ngay."
+      },
+      {
+        "text": "全家人都爱旅游，尤其是我母亲。",
+        "pinyin": "Quánjiā rén dōu ài lǚyóu, yóuqí shì wǒ mǔqīn.",
+        "translation": "Cả nhà đều thích du lịch, nhất là mẹ tôi."
+      },
+      {
+        "text": "我们的童年多么快乐啊！",
+        "pinyin": "Wǒmen de tóngnián duōme kuàilè a!",
+        "translation": "Tuổi thơ của chúng ta vui biết bao!"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "更加 và 更",
+        "text": "Nghĩa giống nhau. **更** đi được với từ một hoặc hai âm tiết; **更加** thường đi với từ **hai âm tiết**, giọng văn viết."
+      },
+      {
+        "title": "稍微 và 有点儿",
+        "text": "**有点儿** + tính từ thường mang ý không vừa lòng (有点儿贵). **稍微** chỉ mức độ nhỏ, trung tính, và cần 一点儿 / 一下 đi sau (稍微便宜一点儿)."
+      },
+      {
+        "title": "尤其 và 特别",
+        "text": "**特别** vừa là \"rất\" vừa là \"nhất là\". **尤其** chỉ dùng để **nhấn một phần trong tổng thể**, không thay cho 很: không nói _今天尤其冷_ khi trước đó không có gì để so."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我的家庭十分很幸福。",
+        "right": "我的家庭十分幸福。",
+        "explain": "十分 đã nghĩa là \"rất\", không chồng thêm 很."
+      },
+      {
+        "wrong": "他比我很更加高。",
+        "right": "他比我更高。",
+        "explain": "Câu 比 không dùng 很; 更 / 更加 đã đủ, và từ một âm tiết (高) đi với 更 tự nhiên hơn."
+      },
+      {
+        "wrong": "这件衣服稍微大。",
+        "right": "这件衣服稍微大了一点儿。",
+        "explain": "稍微 + tính từ bắt buộc có **一点儿 / 一些** đi sau."
+      },
+      {
+        "wrong": "多么你的女儿可爱啊！",
+        "right": "你的女儿多么可爱啊！",
+        "explain": "多么 đứng **ngay trước tính từ**, sau chủ ngữ, không đưa lên đầu câu theo kiểu \"Đáng yêu biết bao con gái bạn\"."
+      }
+    ],
+    "examTip": "**Đọc phần 1**: sau chỗ trống có **一点儿 / 一下** → nghĩ đến 稍微; sau chỗ trống là **是 + một ví dụ nổi bật** → 尤其; cuối câu có **啊！** → 多么. **Viết phần 2**: thay một hai chữ 很 bằng 十分, 更加 để câu văn đỡ đơn điệu.",
+    "scoringPhrases": [
+      "这件事对我来说十分重要。",
+      "我喜欢……，尤其是……",
+      "那是多么难忘的回忆啊！"
+    ],
+    "quiz": [
+      {
+        "id": "l01-tq-03",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "我很喜欢我的家乡，___是春天的时候。",
+        "options": [
+          "稍微",
+          "多么",
+          "尤其",
+          "更加"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "稍微 nghĩa là \"hơi\", không đứng trước 是 để nhấn mạnh.",
+          "1": "多么 dùng cảm thán, trước tính từ.",
+          "3": "更加 đi trước tính từ / động từ, không dùng trong khuôn \"…是…\" này."
+        },
+        "explanation": "**尤其是** = nhất là: chọn ra mùa xuân trong tình cảm chung dành cho quê hương.",
+        "theoryTags": [
+          "ZH-GR-DEGREE-ADV-L01"
+        ]
+      },
+      {
+        "id": "l01-tq-04",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "这个房间有点儿小，有没有___大一点儿的？（填：稍…）",
+        "accepted": [
+          "稍微",
+          "稍"
+        ],
+        "explanation": "Mẫu **稍 / 稍微 + tính từ + 一点儿**: lớn hơn một chút.",
+        "theoryTags": [
+          "ZH-GR-DEGREE-ADV-L01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-MANNER-ADV-L01",
+    "lessonId": "l01-family",
+    "kind": "grammar",
+    "group": "Phó từ (副词)",
+    "title": "Phó từ phương thức: 故意、互相、相互",
+    "anchor": "pho-tu-phuong-thuc",
+    "summary": "**故意** = cố ý; **互相 / 相互** = lẫn nhau. Cả ba đứng **trước động từ**; 互相 / 相互 cần chủ ngữ từ hai bên trở lên.",
+    "intro": "Tiếng Việt đặt \"lẫn nhau\" **sau** động từ (giúp đỡ lẫn nhau). Tiếng Trung ngược lại: **互相帮助**. Đây là chỗ người Việt sai nhiều nhất của bài này.",
+    "forms": [
+      {
+        "label": "Cố ý",
+        "pattern": "Chủ ngữ + 故意 + V"
+      },
+      {
+        "label": "Không cố ý",
+        "pattern": "Chủ ngữ + 不是故意 + (V) + 的"
+      },
+      {
+        "label": "Lẫn nhau",
+        "pattern": "A 和 B / 大家 + 互相 / 相互 + V (hai âm tiết)"
+      },
+      {
+        "label": "Làm định ngữ",
+        "pattern": "相互之间 / 相互的 + N"
+      }
+    ],
+    "usage": [
+      "**故意** chỉ việc làm có chủ đích, thường là điều gây khó chịu hoặc để đùa: 故意不接电话, 故意开玩笑.",
+      "Xin lỗi: **我不是故意的** (tôi không cố ý). Phân biệt **故意不 + V** (cố tình không làm) với **不是故意 + V** (không cố tình làm).",
+      "**互相** và **相互** gần như thay được cho nhau trước động từ; **相互** trang trọng hơn và làm định ngữ tự nhiên hơn (相互之间的关系).",
+      "Chủ ngữ phải là **số nhiều** (我们, 他们俩, A 和 B) vì hành động diễn ra hai chiều.",
+      "Sau 互相 + V **không thêm tân ngữ** chỉ người nữa: nói 他们互相关心, không nói 他们互相关心对方朋友."
+    ],
+    "examples": [
+      {
+        "text": "弟弟故意把我的书藏起来了。",
+        "pinyin": "Dìdi gùyì bǎ wǒ de shū cáng qǐlái le.",
+        "translation": "Em trai cố tình giấu sách của tôi đi."
+      },
+      {
+        "text": "对不起，我不是故意迟到的。",
+        "pinyin": "Duìbuqǐ, wǒ búshì gùyì chídào de.",
+        "translation": "Xin lỗi, tôi không cố ý đến muộn."
+      },
+      {
+        "text": "邻居之间应该互相帮助。",
+        "pinyin": "Línjū zhījiān yīnggāi hùxiāng bāngzhù.",
+        "translation": "Hàng xóm với nhau nên giúp đỡ lẫn nhau."
+      },
+      {
+        "text": "他们俩见了面，互相打了个招呼。",
+        "pinyin": "Tāmen liǎ jiànle miàn, hùxiāng dǎle ge zhāohu.",
+        "translation": "Hai người gặp nhau, chào nhau một tiếng."
+      },
+      {
+        "text": "夫妻之间要相互理解。",
+        "pinyin": "Fūqī zhījiān yào xiānghù lǐjiě.",
+        "translation": "Vợ chồng cần hiểu nhau."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "互相 và 相互",
+        "text": "Trước động từ dùng cái nào cũng được: 互相信任 = 相互信任. Làm định ngữ thì ưu tiên **相互**: 相互关系, 相互之间."
+      },
+      {
+        "title": "故意 và 愿意",
+        "text": "**故意** = cố tình (thường không tốt). **愿意** = sẵn lòng, bằng lòng: 我愿意帮助你 (không nói 故意帮助 nếu ý là \"vui lòng giúp\")."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我们应该帮助互相。",
+        "right": "我们应该互相帮助。",
+        "explain": "互相 là phó từ, phải đứng **trước** động từ, không theo trật tự \"giúp đỡ lẫn nhau\" của tiếng Việt."
+      },
+      {
+        "wrong": "我互相帮助他。",
+        "right": "我和他互相帮助。",
+        "explain": "互相 cần chủ ngữ gồm **hai bên**; không thể một người \"lẫn nhau\" rồi thêm tân ngữ."
+      },
+      {
+        "wrong": "我故意不是弄坏你的手机。",
+        "right": "我不是故意弄坏你的手机的。",
+        "explain": "Phủ định đặt **trước 故意**: 不是故意…的."
+      }
+    ],
+    "examTip": "**Đọc phần 1**: chủ ngữ số nhiều + chỗ trống + động từ như 帮助, 理解, 关心, 学习 → rất có thể là **互相**. **Nghe**: câu **我不是故意的** là lời xin lỗi, câu hỏi thường hỏi về thái độ người nói.",
+    "scoringPhrases": [
+      "朋友之间要互相信任。",
+      "我们应该相互学习。"
+    ],
+    "quiz": [
+      {
+        "id": "l01-tq-05",
         "type": "single_choice",
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "Chọn câu **đúng**:",
         "options": [
-          "他不但会说汉语，而且他妹妹会说。",
-          "不但他会说汉语，而且他妹妹也会说。",
-          "不但他会说汉语，但是他妹妹也会说。",
-          "他会说汉语不但，而且他妹妹也会说。"
+          "我们要学习互相。",
+          "我互相学习他。",
+          "我们要学习他互相。",
+          "我们要互相学习。"
         ],
-        "answer": 1,
+        "answer": 3,
         "optionNotes": {
-          "0": "Hai chủ ngữ khác nhau (他 / 他妹妹) nên 不但 phải đứng trước 他, và vế sau thiếu 也.",
-          "2": "不但 không đi với 但是.",
-          "3": "不但 phải đứng trước phần được nói đến, không đặt cuối vế."
+          "0": "互相 không đứng sau động từ.",
+          "1": "Chủ ngữ một người không dùng 互相 kèm tân ngữ.",
+          "2": "Sai vị trí: 互相 phải đứng trước động từ và không kèm tân ngữ chỉ người."
         },
-        "explanation": "Hai chủ ngữ khác nhau → **不但 + chủ ngữ 1…，而且 + chủ ngữ 2 + 也…**.",
-        "theoryTags": ["ZH-GR-BUDAN-ERQIE"]
+        "explanation": "Mẫu: **chủ ngữ số nhiều + 互相 + động từ**.",
+        "theoryTags": [
+          "ZH-GR-MANNER-ADV-L01"
+        ]
       },
       {
-        "id": "l01-tq02",
-        "type": "true_false",
-        "skill": "grammar",
-        "difficulty": 1,
-        "statement": "Câu 「小王不但很热情，而且很幽默。」 đúng ngữ pháp.",
-        "answer": true,
-        "explanation": "Hai vế cùng chủ ngữ 小王 và chủ ngữ đứng **trước** 不但 → đúng.",
-        "theoryTags": ["ZH-GR-BUDAN-ERQIE"]
-      },
-      {
-        "id": "l01-tq03",
-        "type": "fill_blank",
-        "skill": "grammar",
-        "difficulty": 2,
-        "prompt": "我的好朋友不仅很漂亮，___很善良。",
-        "accepted": ["还", "也", "而且"],
-        "explanation": "不仅 thường đi với **还 / 也** ở vế sau (cũng có thể dùng 而且). Nghĩa: Bạn thân tôi không chỉ xinh mà còn rất tốt bụng.",
-        "theoryTags": ["ZH-GR-BUDAN-ERQIE"]
-      },
-      {
-        "id": "l01-tq04",
+        "id": "l01-tq-06",
         "type": "single_choice",
         "skill": "grammar",
-        "difficulty": 3,
-        "prompt": "Câu nào có thứ tự ý **hợp lý** nhất?",
+        "difficulty": 2,
+        "prompt": "他明明听见了，却___不回答。",
         "options": [
-          "这个菜不但我们全家都爱吃，而且我也爱吃。",
-          "这个菜不但我爱吃，而且我们全家都爱吃。",
-          "这个菜不但我爱吃，但是我们全家都爱吃。"
+          "互相",
+          "故意",
+          "十分",
+          "稍微"
         ],
         "answer": 1,
         "optionNotes": {
-          "0": "Vế sau (chỉ mình tôi) hẹp hơn vế trước (cả nhà) → ngược logic tăng tiến.",
-          "2": "不但 không đi với 但是."
+          "0": "Chỉ có một người, không có quan hệ hai chiều.",
+          "2": "十分 chỉ mức độ, không đi với 不回答.",
+          "3": "稍微 không đi với dạng phủ định này."
         },
-        "explanation": "Vế sau phải **rộng hơn / cao hơn** vế trước: từ \"tôi\" mở rộng ra \"cả nhà\".",
-        "theoryTags": ["ZH-GR-BUDAN-ERQIE"]
+        "explanation": "\"Rõ ràng nghe thấy mà lại không trả lời\" → cố tình: **故意**.",
+        "theoryTags": [
+          "ZH-GR-MANNER-ADV-L01"
+        ]
       }
     ]
   },
   {
-    "id": "ZH-GR-JI-YOU",
+    "id": "ZH-GR-JI-YOU-L01",
     "lessonId": "l01-family",
     "kind": "grammar",
-    "group": "Liên từ (关联词)",
-    "title": "既…又… / 既…也… — vừa… vừa…; vừa là… lại là…",
+    "group": "Câu phức (复句)",
+    "title": "既……，又 / 也…… — vừa… vừa…",
     "anchor": "ji-you",
-    "summary": "Nối **hai đặc điểm / hai hành động song song** của **cùng một chủ ngữ**: 既 + A + 又/也 + B. 既 luôn đứng **sau** chủ ngữ; A và B nên có **cấu trúc giống nhau**.",
-    "source": "GF0025-2021, 语法等级大纲 — 复句: 并列复句 (既…又…, 既…也…). Cần đối chiếu lại cấp chính xác.",
-    "intro": "Bạn đã biết **又…又…** (又高又大). Ở cấp 4, **既…又…** dùng để nói \"vừa… vừa…\", \"vừa là… lại vừa là…\", nghe **trang trọng và chặt chẽ hơn**, rất hợp để miêu tả tính cách người thân, bạn bè trong bài viết.",
+    "summary": "Nối **hai đặc điểm hoặc hành động song song** của cùng một chủ ngữ: **chủ ngữ + 既 + A + 又 / 也 + B**. A và B nên cùng loại, cùng cấu trúc.",
+    "intro": "Bạn đã biết 又…又… (又高又大). **既…又…** có nghĩa tương tự nhưng trang trọng và chặt chẽ hơn, rất hợp để tả tính cách người thân, bạn bè trong bài viết.",
     "forms": [
-      { "label": "Tính từ", "pattern": "Chủ ngữ + 既 + Tính từ 1 + 又 + Tính từ 2" },
-      { "label": "Động từ / cụm động từ", "pattern": "Chủ ngữ + 既 + V1 (+ O) + 又/也 + V2 (+ O)" },
-      { "label": "Hai thân phận", "pattern": "Chủ ngữ + 既是 + N1，又是/也是 + N2" }
+      {
+        "label": "Tính từ",
+        "pattern": "Chủ ngữ + 既 + tính từ 1 + 又 + tính từ 2"
+      },
+      {
+        "label": "Cụm động từ",
+        "pattern": "Chủ ngữ + 既 + V1 (+ O)，又 / 也 + V2 (+ O)"
+      },
+      {
+        "label": "Hai thân phận",
+        "pattern": "Chủ ngữ + 既是 + N1，又是 / 也是 + N2"
+      }
     ],
     "usage": [
-      "Hai vế phải cùng **một chủ ngữ**, và chủ ngữ đứng **trước 既**. Không đặt chủ ngữ sau 既.",
-      "A và B nên **cùng loại, cùng cấu trúc** (tính từ + tính từ, động từ + động từ, 是 + N + 是 + N) và thường **cùng chiều nghĩa** (cùng tốt hoặc cùng xấu).",
-      "**既…又…**: hai đặc điểm ngang hàng, nhấn mạnh \"có cả hai\". **既…也…**: vế sau mang tính **bổ sung** thêm (\"…và cũng…\").",
-      "Khi A, B là tính từ, thường **không** thêm 很 trước mỗi tính từ: nói 既聪明又努力, ít khi nói 既很聪明又很努力.",
-      "Câu tính từ **không cần 是**: 她既温柔又耐心 (không nói 她是既温柔又耐心)."
+      "Chủ ngữ đứng **trước 既** và dùng chung cho cả hai vế.",
+      "A và B **cùng loại** (tính từ với tính từ, động từ với động từ) và thường cùng chiều khen hoặc chê.",
+      "**又** nhấn mạnh \"có cả hai\"; **也** có sắc thái bổ sung \"và cũng\". Mẫu **既不…也不…** = không … cũng không ….",
+      "Vị ngữ tính từ **không cần 是**, và thường không thêm 很 sau 既 / 又."
     ],
     "examples": [
       {
-        "text": "我的同桌既聪明又努力。",
-        "pinyin": "Wǒ de tóngzhuō jì cōngming yòu nǔlì.",
-        "translation": "Bạn cùng bàn của tôi vừa thông minh vừa chăm chỉ."
+        "text": "我的母亲既热情又耐心。",
+        "pinyin": "Wǒ de mǔqīn jì rèqíng yòu nàixīn.",
+        "translation": "Mẹ tôi vừa nhiệt tình vừa kiên nhẫn."
       },
       {
-        "text": "我妈妈既是一位老师，又是一位好母亲。",
-        "pinyin": "Wǒ māma jì shì yí wèi lǎoshī, yòu shì yí wèi hǎo mǔqīn.",
-        "translation": "Mẹ tôi vừa là một giáo viên, lại vừa là một người mẹ tốt.",
-        "note": "Mẫu 既是…又是… — nói hai thân phận."
+        "text": "他既是我的哥哥，也是我最好的朋友。",
+        "pinyin": "Tā jì shì wǒ de gēge, yě shì wǒ zuì hǎo de péngyou.",
+        "translation": "Anh ấy vừa là anh trai, cũng là người bạn thân nhất của tôi."
       },
       {
-        "text": "爷爷对孙子既耐心又温和。",
-        "pinyin": "Yéye duì sūnzi jì nàixīn yòu wēnhé.",
-        "translation": "Ông nội đối với cháu trai vừa kiên nhẫn vừa ôn hòa.",
-        "note": "Trạng ngữ (对孙子) đứng trước 既."
+        "text": "跟朋友去旅游既能放松心情，又能增加了解。",
+        "pinyin": "Gēn péngyou qù lǚyóu jì néng fàngsōng xīnqíng, yòu néng zēngjiā liǎojiě.",
+        "translation": "Đi du lịch với bạn vừa thư giãn, vừa hiểu nhau thêm."
       },
       {
-        "text": "跟朋友去旅行既能放松心情，又能加深友谊。",
-        "pinyin": "Gēn péngyou qù lǚxíng jì néng fàngsōng xīnqíng, yòu néng jiāshēn yǒuyì.",
-        "translation": "Đi du lịch với bạn bè vừa có thể thư giãn tinh thần, vừa có thể làm tình bạn thêm sâu sắc.",
-        "note": "Hai vế cùng cấu trúc 能 + V + O."
+        "text": "那个姑娘既不高也不矮。",
+        "pinyin": "Nàge gūniang jì bù gāo yě bù ǎi.",
+        "translation": "Cô gái ấy không cao cũng không thấp."
       },
       {
-        "text": "王叔叔既是我们的邻居，也是我爸爸的老同学。",
-        "pinyin": "Wáng shūshu jì shì wǒmen de línjū, yě shì wǒ bàba de lǎo tóngxué.",
-        "translation": "Chú Vương vừa là hàng xóm của chúng tôi, cũng là bạn học cũ của bố tôi.",
-        "note": "既…也…: vế sau bổ sung thêm thông tin."
+        "text": "爷爷既会唱歌，又会画画儿。",
+        "pinyin": "Yéye jì huì chànggē, yòu huì huà huàr.",
+        "translation": "Ông vừa biết hát, vừa biết vẽ."
       }
     ],
     "contrasts": [
       {
-        "title": "既…又… vs 又…又…",
-        "text": "**又…又…** khẩu ngữ, hay đi với tính từ/động từ ngắn (又高又大, 又哭又笑) và cả trạng thái cảm xúc (又急又气). **既…又…** trang trọng hơn, hợp với văn viết, hai vế có thể dài hơn (既能放松心情，又能加深友谊)."
+        "title": "既…又… và 又…又…",
+        "text": "**又…又…** khẩu ngữ, hay đi với từ ngắn (又高又大). **既…又…** trang trọng hơn, hai vế có thể dài."
       },
       {
-        "title": "既…又… vs 不但…而且…",
-        "text": "既…又…: hai ý **ngang hàng**, đảo thứ tự vẫn được (既聪明又努力 = 既努力又聪明). 不但…而且…: ý sau **cao hơn** ý trước, đảo thứ tự thường mất logic."
+        "title": "既…又… và 不仅…还…",
+        "text": "**既…又…** hai ý **ngang hàng**, đổi chỗ vẫn được. **不仅…还…** ý sau **cao hơn** ý trước."
       },
       {
-        "title": "既…又… vs 既然…就…",
-        "text": "Đừng nhầm **既** (vừa) với **既然** (đã… thì…, chỉ nguyên nhân/tiền đề): 既然你来了，就多住几天吧. Hai cấu trúc hoàn toàn khác nhau."
+        "title": "既 và 既然",
+        "text": "**既然…就…** = \"đã … thì …\" (nêu tiền đề): 既然来了，就多住几天吧. Không liên quan đến \"vừa … vừa …\"."
       }
     ],
     "commonErrors": [
       {
-        "wrong": "我奶奶是既热情又耐心。",
-        "right": "我奶奶既热情又耐心。",
-        "explain": "Theo thói quen tiếng Việt \"bà tôi **là** người…\", người Việt hay thêm 是 trước tính từ. Vị ngữ tính từ trong tiếng Trung **không cần 是**."
+        "wrong": "我奶奶是既热情又幽默。",
+        "right": "我奶奶既热情又幽默。",
+        "explain": "Người Việt hay thêm \"là\" trước tính từ; vị ngữ tính từ tiếng Trung không cần 是."
       },
       {
         "wrong": "既我姐姐喜欢唱歌，又我哥哥喜欢唱歌。",
-        "right": "我姐姐和我哥哥都喜欢唱歌。 / 不但我姐姐喜欢唱歌，而且我哥哥也喜欢。",
-        "explain": "既…又… chỉ dùng cho **một chủ ngữ** và 既 đứng **sau** chủ ngữ. Hai chủ ngữ khác nhau thì dùng 都 hoặc 不但…而且…也…."
+        "right": "我姐姐和我哥哥都喜欢唱歌。",
+        "explain": "既…又… chỉ dùng cho **một chủ ngữ**; hai chủ ngữ thì dùng 都 hoặc câu tăng tiến."
       },
       {
         "wrong": "我的邻居既热情，而且很幽默。",
         "right": "我的邻居既热情又幽默。",
-        "explain": "Cặp liên từ phải đi đúng đôi: **既…又/也…**, **不但…而且…**. Không ghép chéo 既…而且…."
-      },
-      {
-        "wrong": "他既喜欢踢足球，又聪明。",
-        "right": "他既喜欢踢足球，又喜欢打篮球。 / 他既聪明又努力。",
-        "explain": "Hai vế nên **cùng loại** (động từ + động từ, tính từ + tính từ). Một bên là cụm động từ, một bên là tính từ thì câu lủng củng."
+        "explain": "既 đi với **又 / 也**, không ghép với 而且."
       }
     ],
-    "examTip": "**Đọc P1**: thấy 又 hoặc 也 ở vế sau, chỗ trống ngay sau chủ ngữ → cân nhắc **既**. **Viết P2**: 既…又… là cách nhanh nhất để miêu tả tính cách nhân vật (他既幽默又热情) → câu \"ghi điểm\" cho đoạn văn về người thân, bạn bè. **Viết P1**: nếu đề cho từ 既, viết mẫu an toàn: _Chủ ngữ + 既 + adj + 又 + adj_.",
+    "examTip": "**Đọc phần 1**: vế sau có **又 / 也**, chỗ trống ngay sau chủ ngữ → **既**. **Viết phần 1** (đặt câu với từ cho sẵn): gặp tính từ như 幸福, 友好, bạn có thể viết câu an toàn _他们既健康又幸福_.",
     "scoringPhrases": [
       "他既……又……，大家都很喜欢他。",
-      "她既是我的……，也是我的……",
-      "……既能……，又能……"
+      "这样既能……，又能……"
     ],
     "quiz": [
       {
-        "id": "l01-tq05",
+        "id": "l01-tq-07",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "王老师___是我们的老师，又是我们的好朋友。",
+        "accepted": [
+          "既"
+        ],
+        "explanation": "Cặp **既是…又是…**: vừa là … vừa là ….",
+        "theoryTags": [
+          "ZH-GR-JI-YOU-L01"
+        ]
+      },
+      {
+        "id": "l01-tq-08",
         "type": "single_choice",
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "Chọn câu **đúng**:",
         "options": [
           "我爸爸是既高又帅。",
-          "我爸爸既高又帅。",
           "既我爸爸高又帅。",
+          "我爸爸既高又帅。",
           "我爸爸既高而且帅。"
         ],
-        "answer": 1,
+        "answer": 2,
         "optionNotes": {
           "0": "Vị ngữ tính từ không cần 是.",
-          "2": "既 phải đứng sau chủ ngữ.",
-          "3": "既 đi với 又/也, không ghép với 而且."
+          "1": "既 phải đứng sau chủ ngữ.",
+          "3": "既 không ghép với 而且."
         },
-        "explanation": "Mẫu đúng: **Chủ ngữ + 既 + tính từ + 又 + tính từ**, không thêm 是.",
-        "theoryTags": ["ZH-GR-JI-YOU"]
+        "explanation": "Mẫu: **chủ ngữ + 既 + tính từ + 又 + tính từ**.",
+        "theoryTags": [
+          "ZH-GR-JI-YOU-L01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-BUJIN-ERQIE-L01",
+    "lessonId": "l01-family",
+    "kind": "grammar",
+    "group": "Câu phức (复句)",
+    "title": "不仅 / 不光……，还 / 而且…… — không những… mà còn…",
+    "anchor": "bu-jin-er-qie",
+    "summary": "Câu phức **tăng tiến**: vế sau nói thêm ý cao hơn hoặc rộng hơn. Cùng chủ ngữ → chủ ngữ đứng **trước** 不仅; khác chủ ngữ → 不仅 đứng **trước** chủ ngữ thứ nhất.",
+    "intro": "Có thể bạn đã gặp **不但…而且…**. **不仅** và **不光** dùng cùng khuôn: 不仅 thiên về văn viết, 不光 thiên về khẩu ngữ. Điểm khó nhất không phải nghĩa mà là **vị trí chủ ngữ**.",
+    "forms": [
+      {
+        "label": "Cùng chủ ngữ",
+        "pattern": "Chủ ngữ + 不仅 / 不光 + A，而且 / 还 / 也 + B"
       },
       {
-        "id": "l01-tq06",
-        "type": "true_false",
-        "skill": "grammar",
-        "difficulty": 1,
-        "statement": "Câu 「既我姐姐喜欢唱歌，又我哥哥喜欢唱歌。」 đúng ngữ pháp.",
-        "answer": false,
-        "explanation": "既…又… chỉ dùng cho **một chủ ngữ** và 既 đứng sau chủ ngữ. Câu này có hai chủ ngữ khác nhau → sai. Nên nói: 我姐姐和我哥哥都喜欢唱歌。",
-        "theoryTags": ["ZH-GR-JI-YOU"]
+        "label": "Khác chủ ngữ",
+        "pattern": "不仅 / 不光 + chủ ngữ 1 + A，(而且) + chủ ngữ 2 + 也 / 都 + B"
       },
       {
-        "id": "l01-tq07",
+        "label": "Nhấn mạnh thêm",
+        "pattern": "…不仅 + A，而且还 + B"
+      }
+    ],
+    "usage": [
+      "Vế B phải **tiến thêm** so với vế A: biết nấu → nấu ngon; mình thích → cả nhà đều thích.",
+      "**还, 也, 都** là phó từ nên đứng **sau chủ ngữ** của vế sau; **而且** là liên từ, đứng **trước** chủ ngữ vế sau.",
+      "Khác chủ ngữ: không đặt 还 trước chủ ngữ thứ hai; dùng **也** hoặc **都** sau chủ ngữ đó.",
+      "**不光** thân mật, hay gặp trong hội thoại phần Nghe; **不仅** hay gặp trong bài đọc."
+    ],
+    "examples": [
+      {
+        "text": "我哥哥不仅会做饭，而且做得很好吃。",
+        "pinyin": "Wǒ gēge bùjǐn huì zuò fàn, érqiě zuò de hěn hǎochī.",
+        "translation": "Anh tôi không những biết nấu mà còn nấu rất ngon."
+      },
+      {
+        "text": "他不仅是我的同事，还是我的好朋友。",
+        "pinyin": "Tā bùjǐn shì wǒ de tóngshì, hái shì wǒ de hǎo péngyou.",
+        "translation": "Anh ấy không chỉ là đồng nghiệp mà còn là bạn tốt của tôi."
+      },
+      {
+        "text": "不仅我喜欢这位邻居，我父母也很喜欢她。",
+        "pinyin": "Bùjǐn wǒ xǐhuan zhè wèi línjū, wǒ fùmǔ yě hěn xǐhuan tā.",
+        "translation": "Không chỉ tôi quý người hàng xóm này, bố mẹ tôi cũng rất quý cô ấy."
+      },
+      {
+        "text": "不光孩子爱看这个节目，大人也爱看。",
+        "pinyin": "Bùguāng háizi ài kàn zhège jiémù, dàrén yě ài kàn.",
+        "translation": "Không chỉ trẻ con mà người lớn cũng thích xem chương trình này."
+      },
+      {
+        "text": "常回家看看不光能让父母高兴，还能让自己放松。",
+        "pinyin": "Cháng huí jiā kànkan bùguāng néng ràng fùmǔ gāoxìng, hái néng ràng zìjǐ fàngsōng.",
+        "translation": "Năng về nhà không chỉ làm bố mẹ vui mà còn giúp mình thư giãn."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "不仅 / 不光 / 不但",
+        "text": "Cùng nghĩa. **不但** dùng rộng rãi nhất; **不仅** trang trọng hơn; **不光** khẩu ngữ."
+      },
+      {
+        "title": "Tăng tiến và chuyển ý",
+        "text": "不仅… nối hai ý **cùng chiều**, đi với 而且 / 还 / 也. Ý ngược chiều thì dùng **虽然…但是…**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "不仅我妹妹喜欢唱歌，而且喜欢跳舞。",
+        "right": "我妹妹不仅喜欢唱歌，而且喜欢跳舞。",
+        "explain": "Hai vế **cùng chủ ngữ** nên chủ ngữ đứng trước 不仅. Đây là lỗi dịch theo \"Không những em gái tôi…\"."
+      },
+      {
+        "wrong": "不光我想他，还我妈妈想他。",
+        "right": "不光我想他，我妈妈也想他。",
+        "explain": "还 là phó từ, không đứng trước chủ ngữ; khi đổi chủ ngữ dùng **chủ ngữ 2 + 也**."
+      },
+      {
+        "wrong": "他不仅很热情，但是很幽默。",
+        "right": "他不仅很热情，而且很幽默。",
+        "explain": "不仅 không đi với 但是."
+      }
+    ],
+    "examTip": "**Đọc phần 3**: câu cần điền mở đầu bằng **而且 / 还** thì ngay trước chỗ trống phải là vế có 不仅 / 不光, và ngược lại. **Nghe**: thông tin được hỏi thường nằm ở vế sau 而且 / 还.",
+    "scoringPhrases": [
+      "他不仅……，而且还……",
+      "不仅我……，我的家人也……"
+    ],
+    "quiz": [
+      {
+        "id": "l01-tq-09",
         "type": "single_choice",
         "skill": "grammar",
         "difficulty": 2,
-        "prompt": "王老师既是我们的老师，___是我们的好朋友。",
-        "options": ["又", "而且", "但是", "就"],
-        "answer": 0,
+        "prompt": "不光我爸爸会做饭，我哥哥___会。",
+        "options": [
+          "而",
+          "也",
+          "又",
+          "但"
+        ],
+        "answer": 1,
         "optionNotes": {
-          "1": "而且 đi với 不但, không đi với 既.",
-          "2": "但是 chỉ quan hệ ngược chiều.",
-          "3": "就 đi với 既然 (既然…就…), không phải 既."
+          "0": "而 không đứng trong khuôn này để nghĩa \"cũng\".",
+          "2": "又 dùng cho cùng một chủ thể (lại), không dùng khi đổi chủ ngữ để nói \"cũng\".",
+          "3": "但 chỉ ý ngược chiều."
         },
-        "explanation": "既 đi đôi với **又** (hoặc 也): 既是…又是… = vừa là… lại vừa là….",
-        "theoryTags": ["ZH-GR-JI-YOU"]
+        "explanation": "Hai chủ ngữ khác nhau → vế sau là **chủ ngữ 2 + 也**.",
+        "theoryTags": [
+          "ZH-GR-BUJIN-ERQIE-L01"
+        ]
+      },
+      {
+        "id": "l01-tq-10",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 1,
+        "statement": "Câu 「小王不仅很热情，而且很幽默。」 đúng ngữ pháp.",
+        "answer": true,
+        "explanation": "Hai vế cùng chủ ngữ 小王 và chủ ngữ đứng trước 不仅.",
+        "theoryTags": [
+          "ZH-GR-BUJIN-ERQIE-L01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-SHI-RANG-L01",
+    "lessonId": "l01-family",
+    "kind": "grammar",
+    "group": "Câu đặc biệt (特殊句式)",
+    "title": "Câu kiêm ngữ gây khiến: 使 / 让 + người + …",
+    "anchor": "kiem-ngu-shi-rang",
+    "summary": "**Chủ ngữ + 使 / 让 + người + động từ / tính từ**: cái gì khiến ai thế nào. Từ chỉ người vừa là tân ngữ của 使 / 让, vừa là chủ ngữ của vế sau.",
+    "intro": "Giống tiếng Việt \"làm cho / khiến tôi vui\". **使** trang trọng, dùng khi một sự việc gây ra thay đổi. **让** khẩu ngữ, ngoài nghĩa \"khiến\" còn có nghĩa \"bảo, cho phép\".",
+    "forms": [
+      {
+        "label": "Gây ra cảm xúc, thay đổi",
+        "pattern": "Sự việc + 使 / 让 + người + (phó từ) + tính từ / động từ"
+      },
+      {
+        "label": "Bảo, cho phép",
+        "pattern": "Người + 让 + người + V"
+      },
+      {
+        "label": "Phủ định",
+        "pattern": "Chủ ngữ + 不 / 没 + 让 + người + V"
+      }
+    ],
+    "usage": [
+      "Phó từ mức độ đứng **trước tính từ / động từ của vế sau**: 让我**十分**感动.",
+      "Phủ định, 能, 会, 想 đứng **trước 使 / 让**: 妈妈**不让**我出去; 这样**会让**他难过.",
+      "Sai bảo hoặc cho phép chỉ dùng **让**, không dùng 使.",
+      "Câu phải có **chủ ngữ** (sự việc hoặc người gây ra). Tránh mở đầu bằng 通过… rồi 使我…, câu sẽ mất chủ ngữ."
+    ],
+    "examples": [
+      {
+        "text": "孙子的话使爷爷十分开心。",
+        "pinyin": "Sūnzi de huà shǐ yéye shífēn kāixīn.",
+        "translation": "Lời cháu trai khiến ông vô cùng vui."
+      },
+      {
+        "text": "这张老照片让我回忆起了童年。",
+        "pinyin": "Zhè zhāng lǎo zhàopiàn ràng wǒ huíyì qǐle tóngnián.",
+        "translation": "Tấm ảnh cũ này làm tôi nhớ lại tuổi thơ."
+      },
+      {
+        "text": "母亲让我给亲戚打个电话。",
+        "pinyin": "Mǔqīn ràng wǒ gěi qīnqi dǎ ge diànhuà.",
+        "translation": "Mẹ bảo tôi gọi điện cho họ hàng."
+      },
+      {
+        "text": "父亲不让弟弟一个人去河边玩儿。",
+        "pinyin": "Fùqīn bú ràng dìdi yí ge rén qù hé biān wánr.",
+        "translation": "Bố không cho em trai ra bờ sông chơi một mình."
+      },
+      {
+        "text": "互联网使人们的联系更加方便。",
+        "pinyin": "Hùliánwǎng shǐ rénmen de liánxì gèngjiā fāngbiàn.",
+        "translation": "Internet khiến việc liên lạc của mọi người thuận tiện hơn."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "使 và 让",
+        "text": "Gây ra kết quả: cả hai đều được (这件事使 / 让我很高兴). Bảo, nhờ, cho phép: chỉ **让**. Văn viết, kết quả là sự thay đổi chung: ưu tiên **使**."
+      },
+      {
+        "title": "让 và 叫",
+        "text": "**叫** cũng có nghĩa bảo ai làm gì trong khẩu ngữ (妈妈叫我回家). Nghĩa \"cho phép\" thì dùng **让**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "妈妈使我去超市买菜。",
+        "right": "妈妈让我去超市买菜。",
+        "explain": "Sai bảo ai làm gì không dùng 使."
+      },
+      {
+        "wrong": "通过这次聚会，使我很高兴。",
+        "right": "这次聚会使我很高兴。",
+        "explain": "通过… làm trạng ngữ nên câu bị **mất chủ ngữ**. Bỏ 通过 để sự việc làm chủ ngữ."
+      },
+      {
+        "wrong": "爸爸让我不看电视。（muốn nói \"bố không cho xem\"）",
+        "right": "爸爸不让我看电视。",
+        "explain": "\"Không cho phép\" thì 不 đứng **trước 让**. 让我不看 thành \"bảo tôi đừng xem\", lệch sắc thái."
+      }
+    ],
+    "examTip": "**Đọc phần 1**: khuôn **… + chỗ trống + 人 + tính từ cảm xúc** → 使 / 让. **Viết phần 1**: sắp được ngay câu _这个消息让我很高兴_. **Nói**: kết câu chuyện bằng **那件事让我很感动**.",
+    "scoringPhrases": [
+      "那件事让我十分感动。",
+      "……使我们的关系更好了。"
+    ],
+    "quiz": [
+      {
+        "id": "l01-tq-11",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "老师___我们回家问问爷爷奶奶童年的故事。",
+        "options": [
+          "使",
+          "让",
+          "被",
+          "对"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "使 không dùng để sai bảo.",
+          "2": "被 là câu bị động, nghĩa không hợp.",
+          "3": "对 giới thiệu đối tượng, không tạo câu \"bảo ai làm gì\"."
+        },
+        "explanation": "Yêu cầu ai làm việc gì → **让 + người + V**.",
+        "theoryTags": [
+          "ZH-GR-SHI-RANG-L01"
+        ]
+      },
+      {
+        "id": "l01-tq-12",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 1,
+        "statement": "Câu 「他的进步使父母很高兴。」 đúng ngữ pháp.",
+        "answer": true,
+        "explanation": "Sự việc (他的进步) gây ra cảm xúc → **使 + người + tính từ**.",
+        "theoryTags": [
+          "ZH-GR-SHI-RANG-L01"
+        ]
       }
     ]
   },
@@ -309,205 +821,282 @@
     "lessonId": "l01-family",
     "kind": "vocabulary",
     "group": "Từ vựng theo chủ đề",
-    "title": "Từ vựng: gia đình, bạn bè & các mối quan hệ",
+    "title": "Từ vựng: nhóm từ gia đình, bạn bè và bẫy Hán Việt",
     "anchor": "tu-vung-gia-dinh-ban-be",
-    "summary": "24 từ về **gia đình, bạn bè, tính cách và cách đối xử với nhau** (照顾, 陪, 尊重, 信任…). Chú ý **cụm từ cố định** và các từ **Hán Việt dễ hiểu nhầm** như 感情, 理解, 照顾.",
-    "intro": "Danh sách đầy đủ (pinyin, Hán Việt, nghĩa, ví dụ) nằm ở phần **Từ mới** của bài. Phần này tóm tắt cách **nhóm từ** và **kết hợp từ** để bạn dùng được ngay trong Đọc P1 và Viết P2.",
+    "summary": "Học theo nhóm: **người thân, lứa tuổi và giới tính, tình cảm, hoạt động**. Cẩn thận từ Hán Việt đổi nghĩa (家长, 父女, 男性, 童年) và các cặp gần nghĩa.",
+    "intro": "Danh sách đầy đủ (pinyin, Hán Việt, nghĩa, ví dụ) nằm ở phần **Từ mới**. Ở đây gom nhóm cho dễ nhớ và chỉ ra những cặp hay nhầm.",
     "forms": [
-      { "label": "Người", "pattern": "家庭 · 亲戚 · 父亲 · 母亲 · 孙子 · 邻居" },
-      { "label": "Quan hệ", "pattern": "关系 · 感情 · 友谊 · 联系 · 互相" },
-      { "label": "Đối xử với nhau", "pattern": "照顾 · 陪 · 关心 · 尊重 · 理解 · 支持 · 信任 · 羡慕" },
-      { "label": "Tính cách", "pattern": "性格 · 脾气 · 热情 · 耐心 · 幽默" }
+      {
+        "label": "Người thân",
+        "pattern": "家庭 · 父母 · 父亲 · 母亲 · 父子 · 父女 · 母子 · 母女 · 兄弟 · 孙子 · 孙女 · 亲戚 · 家长 · 家乡 · 老家"
+      },
+      {
+        "label": "Lứa tuổi, giới tính",
+        "pattern": "儿童 → 少年 → 青年 → 中年 → 老年 · 童年 · 年龄 · 性别 · 男性 · 女性 · 男士 · 姑娘 · 小伙子"
+      },
+      {
+        "label": "Tình cảm, cuộc đời",
+        "pattern": "爱情 · 友情 · 友谊 · 友好 · 爱心 · 幸福 · 人生 · 一生 · 回忆"
+      },
+      {
+        "label": "Hoạt động",
+        "pattern": "打招呼 · 抱 · 陪 · 聚 · 聚会 · 约会"
+      }
     ],
     "usage": [
-      "**Cụm từ cố định nên học cả cụm**: 保持联系 (giữ liên lạc), 互相帮助 / 互相理解 / 互相信任, 照顾老人 / 照顾孩子, 性格开朗, 脾气很好 / 发脾气, 感情很深, 对人热情.",
-      "**陪** = ở bên, đi cùng ai làm gì (陪妈妈去医院); **照顾** = chăm sóc, lo cho ai (照顾生病的奶奶). Có \"đi cùng\" thì dùng 陪; có \"lo lắng, chăm nom\" thì dùng 照顾.",
-      "**关心** + người/việc (关心父母的身体); **关系** là danh từ \"mối quan hệ\" (跟邻居的关系很好). Hai từ đọc gần giống nhau, đừng nhầm.",
-      "**性格** là tính cách nói chung (性格开朗/内向); **脾气** thiên về tính khí, dễ nổi nóng hay không (脾气不好 = hay cáu).",
-      "**互相** là phó từ, đứng **trước động từ**: 互相帮助 (không nói 帮助互相).",
-      "Lượng từ hay dùng: 一**位**老人 / 邻居 (lịch sự), 一**个**家庭, 一**段**友谊 / 感情."
+      "**父子, 父女, 母子, 母女** chỉ **hai người trong quan hệ đó**, hay thêm 俩: 母女俩.",
+      "**俩** = 两个, đã bao gồm lượng từ: 我们俩 (không nói 俩个).",
+      "**聚** là động từ, thường nói 聚一聚, 聚在一起; **聚会** vừa là danh từ (参加聚会) vừa là động từ.",
+      "**打招呼** là động từ ly hợp: **跟 / 和 + người + 打招呼**; chen được từ vào giữa (打个招呼).",
+      "**男士 / 女士** lịch sự, dùng cho một người cụ thể (那位男士); **男性 / 女性** nói về giới nói chung (女性朋友)."
     ],
     "examples": [
       {
-        "text": "毕业以后，我们一直保持联系。",
-        "pinyin": "Bìyè yǐhòu, wǒmen yìzhí bǎochí liánxì.",
-        "translation": "Sau khi tốt nghiệp, chúng tôi vẫn luôn giữ liên lạc."
+        "text": "周末我们全家聚在一起吃饭。",
+        "pinyin": "Zhōumò wǒmen quánjiā jù zài yìqǐ chīfàn.",
+        "translation": "Cuối tuần cả nhà tôi quây quần ăn cơm."
       },
       {
-        "text": "好朋友应该互相理解、互相信任。",
-        "pinyin": "Hǎo péngyou yīnggāi hùxiāng lǐjiě, hùxiāng xìnrèn.",
-        "translation": "Bạn tốt nên hiểu nhau và tin tưởng nhau."
+        "text": "她跟新邻居打了个招呼。",
+        "pinyin": "Tā gēn xīn línjū dǎle ge zhāohu.",
+        "translation": "Cô ấy chào hàng xóm mới một tiếng."
       },
       {
-        "text": "周末我常常陪奶奶去公园散步。",
-        "pinyin": "Zhōumò wǒ chángcháng péi nǎinai qù gōngyuán sànbù.",
-        "translation": "Cuối tuần tôi thường đi cùng bà ra công viên đi dạo."
+        "text": "下午学校要开家长会。",
+        "pinyin": "Xiàwǔ xuéxiào yào kāi jiāzhǎng huì.",
+        "translation": "Buổi chiều trường họp phụ huynh."
       },
       {
-        "text": "他们结婚二十年了，感情还是那么好。",
-        "pinyin": "Tāmen jiéhūn èrshí nián le, gǎnqíng háishi nàme hǎo.",
-        "translation": "Họ kết hôn hai mươi năm rồi mà tình cảm vẫn tốt như vậy."
+        "text": "他们俩的爱情让人羡慕。",
+        "pinyin": "Tāmen liǎ de àiqíng ràng rén xiànmù.",
+        "translation": "Tình yêu của hai người họ khiến người ta ngưỡng mộ."
+      },
+      {
+        "text": "那个小伙子很有爱心。",
+        "pinyin": "Nàge xiǎohuǒzi hěn yǒu àixīn.",
+        "translation": "Chàng trai ấy rất giàu lòng nhân ái."
       }
     ],
     "contrasts": [
       {
-        "title": "Hán Việt dễ hiểu nhầm (false friends)",
-        "text": "**感情** (cảm tình) = _tình cảm_, không phải \"có cảm tình\" (có cảm tình = 有好感). **理解** (lý giải) = _hiểu, thông cảm_, không phải \"giải thích\" (giải thích = 解释). **照顾** (chiếu cố) = _chăm sóc_, không phải \"chiếu cố, nhân nhượng\" như tiếng Việt. **羡慕** (tiện mộ) = _ngưỡng mộ, thèm muốn (mong có được như người khác)_."
+        "title": "爱情 / 友情 / 友谊 / 友好",
+        "text": "**爱情**: tình yêu đôi lứa. **友情**: tình bạn giữa cá nhân. **友谊**: trang trọng, dùng được cho cả hai nước. **友好** là **tính từ**: 态度友好."
       },
       {
-        "title": "父亲 / 母亲 vs 爸爸 / 妈妈",
-        "text": "父亲, 母亲 trang trọng, dùng trong văn viết, bài phát biểu; 爸爸, 妈妈 dùng trong giao tiếp hằng ngày. Trong Viết P2 dùng cái nào cũng được, nhưng nên nhất quán trong một đoạn."
+        "title": "家乡 / 老家",
+        "text": "**家乡**: quê hương, nơi sinh ra hoặc lớn lên, trang trọng hơn. **老家**: quê gốc, nhà cũ, khẩu ngữ (回老家)."
+      },
+      {
+        "title": "人生 / 一生 / 生活",
+        "text": "**人生**: đời người xét về ý nghĩa (人生目标). **一生**: cả quãng đời (幸福的一生). **生活**: sinh hoạt, đời sống hằng ngày."
+      },
+      {
+        "title": "爱心 và lòng \"ái tâm\"",
+        "text": "**爱心** là lòng thương người, quan tâm người khác (有爱心), không dùng cho tình yêu đôi lứa."
       }
     ],
     "commonErrors": [
       {
-        "wrong": "我们要帮助互相。",
-        "right": "我们要互相帮助。",
-        "explain": "互相 là phó từ, phải đứng **trước** động từ. Người Việt hay dịch theo trật tự \"giúp đỡ lẫn nhau\"."
+        "wrong": "他是一个很家长的爸爸。（muốn nói \"gia trưởng\"）",
+        "right": "他是一个什么都要自己决定的爸爸。",
+        "explain": "家长 là danh từ \"phụ huynh\", không phải tính từ \"gia trưởng\" của tiếng Việt."
       },
       {
-        "wrong": "我很理解这道题，可以给你理解一下。",
-        "right": "我懂这道题，可以给你解释一下。",
-        "explain": "\"Giải thích\" là **解释**, không phải 理解 (理解 = hiểu)."
+        "wrong": "我童年的朋友都和我一样大，我们是童年。（muốn nói \"đồng niên\"）",
+        "right": "我们年龄一样大。",
+        "explain": "童年 là **tuổi thơ**; \"cùng tuổi\" nói 年龄一样大."
       },
       {
-        "wrong": "我对她有感情，但是我们不太熟。",
-        "right": "我对她有好感，但是我们不太熟。",
-        "explain": "\"Có cảm tình (thiện cảm)\" là **有好感**; 有感情 nói tình cảm đã gắn bó sâu."
+        "wrong": "我们俩个是好朋友。",
+        "right": "我们俩是好朋友。",
+        "explain": "俩 đã mang nghĩa \"hai người\", không thêm 个."
+      },
+      {
+        "wrong": "我打招呼老师。",
+        "right": "我跟老师打招呼。",
+        "explain": "打招呼 đã có tân ngữ 招呼 bên trong, người được chào đi sau 跟 / 和 / 向."
       }
     ],
-    "examTip": "Đọc P1 rất hay kiểm tra **kết hợp từ**: 保持 + 联系, 互相 + 动词, 发 + 脾气, 照顾 + người cần được chăm sóc. Khi ôn, hãy học **cả cụm**, đừng chỉ học nghĩa từng chữ.",
+    "examTip": "**Nghe** hay hỏi **quan hệ giữa hai người** (他们是什么关系？) với các đáp án 母子, 父女, 夫妻, 邻居. Nghe cách xưng hô (妈, 爸, 儿子) để suy ra.",
     "quiz": [
       {
-        "id": "l01-tq08",
+        "id": "l01-tq-13",
         "type": "single_choice",
         "skill": "vocabulary",
         "difficulty": 2,
-        "prompt": "我的同桌很___，常常讲笑话，让大家哈哈大笑。",
-        "options": ["幽默", "耐心", "尊重", "羡慕"],
-        "answer": 0,
+        "prompt": "Câu: 「妈，我回来了。」「儿子，快去洗手吃饭。」 Hai người nói có quan hệ gì?",
+        "options": [
+          "父女",
+          "母女",
+          "母子",
+          "兄弟"
+        ],
+        "answer": 2,
         "optionNotes": {
-          "1": "耐心 = kiên nhẫn, không liên quan đến kể chuyện cười.",
-          "2": "尊重 là động từ (tôn trọng ai), không đứng sau 很 để miêu tả tính cách kiểu này.",
-          "3": "羡慕 là động từ, cần tân ngữ (羡慕别人)."
+          "0": "父女 là bố và con gái.",
+          "1": "母女 là mẹ và con gái, nhưng người con được gọi là 儿子.",
+          "3": "兄弟 là anh em trai."
         },
-        "explanation": "讲笑话 (kể chuyện cười), 让大家笑 → tính cách **幽默** (hài hước).",
-        "theoryTags": ["ZH-VO-L01"]
+        "explanation": "Người con gọi 妈, người mẹ gọi 儿子 → **母子**.",
+        "theoryTags": [
+          "ZH-VO-L01"
+        ]
       },
       {
-        "id": "l01-tq09",
+        "id": "l01-tq-14",
         "type": "true_false",
         "skill": "vocabulary",
         "difficulty": 1,
-        "statement": "Từ 理解 trong tiếng Trung có nghĩa là \"giải thích\" giống từ \"lý giải\" trong tiếng Việt.",
+        "statement": "女性 nghĩa là \"nữ tính, dịu dàng\".",
         "answer": false,
-        "explanation": "理解 = **hiểu, thông cảm** (我理解你的心情). \"Giải thích\" là **解释**. Đây là từ Hán Việt dễ hiểu nhầm.",
-        "theoryTags": ["ZH-VO-L01"]
+        "explanation": "女性 là **nữ giới, phụ nữ**; đây là từ Hán Việt dễ hiểu nhầm.",
+        "theoryTags": [
+          "ZH-VO-L01"
+        ]
       },
       {
-        "id": "l01-tq10",
+        "id": "l01-tq-15",
         "type": "single_choice",
         "skill": "vocabulary",
         "difficulty": 2,
-        "prompt": "Câu nào **đúng**?",
-        "options": ["我们应该帮助互相。", "我们应该互相帮助。", "我们帮助应该互相。"],
-        "answer": 1,
+        "prompt": "「家长会」 là gì?",
+        "options": [
+          "Cuộc họp phụ huynh",
+          "Hội những người gia trưởng",
+          "Bữa tiệc gia đình",
+          "Cuộc họp họ hàng"
+        ],
+        "answer": 0,
         "optionNotes": {
-          "0": "互相 không đứng sau động từ.",
-          "2": "Trật tự sai hoàn toàn: 应该 và 互相 đều phải đứng trước động từ 帮助."
+          "1": "家长 không mang nghĩa \"gia trưởng, độc đoán\".",
+          "2": "Tiệc gia đình là 家庭聚会.",
+          "3": "Họ hàng là 亲戚."
         },
-        "explanation": "互相 là phó từ, đứng **ngay trước động từ**: 应该 + 互相 + 帮助.",
-        "theoryTags": ["ZH-VO-L01"]
+        "explanation": "**家长** = phụ huynh học sinh.",
+        "theoryTags": [
+          "ZH-VO-L01"
+        ]
       }
     ]
   },
   {
-    "id": "ZH-SK-READ-P1",
+    "id": "ZH-SK-READ-P1-L01",
     "lessonId": "l01-family",
     "kind": "skill",
     "group": "Kỹ năng Đọc",
-    "title": "Chiến thuật Đọc Phần 1 — chọn từ điền chỗ trống",
+    "title": "Đọc phần 1: chọn từ điền chỗ trống",
     "anchor": "doc-p1-chon-tu",
-    "summary": "Đọc P1 (10 câu): chọn từ trong ngân hàng 5–6 từ điền vào câu đơn/hội thoại. Ba bước: **xác định từ loại chỗ trống → dựa vào kết hợp từ → loại trừ**, mỗi từ chỉ dùng một lần.",
-    "intro": "Trong HSK 3.0 cấp 4, **Đọc Phần 1** có 10 câu: mỗi nhóm câu dùng chung một **ngân hàng từ**, mỗi từ chỉ điền vào một câu. Phần này kiểm tra **từ vựng + ngữ pháp** (hư từ, liên từ, kết hợp từ). Làm nhanh và chắc phần này sẽ để dành thời gian cho Phần 2, Phần 3.",
+    "summary": "Câu 33–42: mỗi nhóm 5 câu dùng ngân hàng **6 từ, thừa 1 từ**. Làm theo: **từ loại → kết hợp từ → loại trừ**.",
+    "intro": "Đọc phần 1 gồm hai nhóm: câu 33–37 là **câu đơn**, câu 38–42 là **đối thoại A / B**. Mỗi nhóm có 6 từ cho 5 chỗ trống nên **một từ gây nhiễu**.",
     "forms": [
-      { "label": "Bước 1", "pattern": "Đọc lướt ngân hàng từ → ghi từ loại bên cạnh mỗi từ (n / v / adj / adv / liên từ / lượng từ)" },
-      { "label": "Bước 2", "pattern": "Nhìn 2–3 chữ **trước và sau** chỗ trống → đoán từ loại cần điền" },
-      { "label": "Bước 3", "pattern": "Dựa vào **kết hợp từ** + nghĩa cả câu → chọn; gạch từ đã dùng" },
-      { "label": "Bước 4", "pattern": "Câu khó → bỏ qua, làm câu khác trước, cuối cùng **loại trừ**" }
+      {
+        "label": "Bước 1",
+        "pattern": "Đọc 6 từ, ghi nhanh từ loại cạnh mỗi từ"
+      },
+      {
+        "label": "Bước 2",
+        "pattern": "Nhìn chữ ngay trước và sau chỗ trống để đoán từ loại"
+      },
+      {
+        "label": "Bước 3",
+        "pattern": "Tìm kết hợp từ và liên từ đi cặp, chọn rồi gạch từ đã dùng"
+      },
+      {
+        "label": "Bước 4",
+        "pattern": "Câu khó làm sau cùng, loại trừ; đọc lại cả câu"
+      }
     ],
     "usage": [
-      "**Dấu hiệu từ loại**: sau 很/非常/特别/比较 → thường là **tính từ** (hoặc động từ tâm lý như 羡慕, 关心); sau 的 → **danh từ**; trước tân ngữ → **động từ**; sau 地 → động từ; giữa chủ ngữ và động từ → **phó từ / trạng ngữ**.",
-      "**Kết hợp từ (搭配)** là chìa khóa: 保持 + 联系, 发 + 脾气, 性格 + 开朗, 互相 + V, 对 + người + 热情. Nhiều câu chỉ cần nhận ra cụm cố định là chọn được ngay.",
-      "**Liên từ đi theo cặp**: thấy 而且 ở vế sau → chỗ trống có thể là 不但; thấy 又 → 既; thấy 但是 → 虽然.",
-      "Khi hai từ cùng từ loại, xét **nghĩa chi tiết** và **đối tượng**: 陪 (đi cùng) vs 照顾 (chăm sóc); 关心 (quan tâm) vs 关系 (mối quan hệ).",
-      "Câu hội thoại (A: … B: …): đọc **cả hai lượt lời**, vì manh mối thường nằm ở câu đáp."
+      "**Dấu hiệu từ loại**: sau số + lượng từ hoặc sau 的 → danh từ; sau 很, 十分 → tính từ; trước 一下, 着, 了 → động từ; giữa chủ ngữ và động từ → phó từ.",
+      "**Khuôn của bài**: 互相 + V; 稍微 + … + 一点儿; 尤其是 + N; 既…又…; 不仅…还…; 让 + người + cảm xúc.",
+      "Với đối thoại, **đọc cả hai lượt lời**: manh mối thường nằm ở câu còn lại.",
+      "Từ gây nhiễu thường **cùng từ loại** và gần nghĩa với một đáp án; đừng dừng ở nghĩa tiếng Việt, hãy kiểm tra khuôn đi kèm."
     ],
     "examples": [
       {
-        "text": "毕业以后，我们一直保持___。（联系）",
-        "pinyin": "Bìyè yǐhòu, wǒmen yìzhí bǎochí ___. (liánxì)",
-        "translation": "Sau khi tốt nghiệp, chúng tôi vẫn luôn giữ ___. (liên lạc)",
-        "note": "保持 cần một danh từ/động từ trừu tượng làm tân ngữ; cụm cố định **保持联系**."
+        "text": "我们应该___帮助。（互相）",
+        "pinyin": "Wǒmen yīnggāi ___ bāngzhù. (hùxiāng)",
+        "translation": "Chúng ta nên giúp đỡ ___. (lẫn nhau)",
+        "note": "Giữa chủ ngữ số nhiều và động từ → phó từ."
       },
       {
-        "text": "他的___不太好，一点儿小事就生气。（脾气）",
-        "pinyin": "Tā de ___ bú tài hǎo, yìdiǎnr xiǎo shì jiù shēngqì. (píqi)",
-        "translation": "___ của anh ấy không tốt lắm, chuyện nhỏ cũng nổi giận. (tính khí)",
-        "note": "Sau 的 → danh từ; manh mối 生气 → 脾气."
+        "text": "你能___大点儿声吗？（稍微）",
+        "pinyin": "Nǐ néng ___ dà diǎnr shēng ma? (shāowēi)",
+        "translation": "Bạn nói to hơn ___ được không? (một chút)",
+        "note": "Sau chỗ trống có 点儿 → 稍微."
+      },
+      {
+        "text": "A：昨天的___怎么样？B：很热闹，老同学差不多都来了。（聚会）",
+        "pinyin": "A: Zuótiān de ___ zěnmeyàng? B: Hěn rènao, lǎo tóngxué chàbuduō dōu lái le. (jùhuì)",
+        "translation": "A: ___ hôm qua thế nào? B: Vui lắm, bạn học cũ đến gần đủ. (buổi họp mặt)",
+        "note": "Sau 的 → danh từ; manh mối 都来了 ở lượt đáp."
       }
     ],
     "contrasts": [
       {
-        "title": "Đọc P1 vs Đọc P3",
-        "text": "P1 điền **một từ** vào câu đơn/hội thoại ngắn → dựa vào từ loại và kết hợp từ. P3 điền **cả một câu** vào bài văn → dựa vào liên từ, chủ ngữ và mạch ý của cả đoạn."
+        "title": "Đọc phần 1 và Đọc phần 3",
+        "text": "Phần 1 điền **một từ**, dựa vào từ loại và kết hợp từ. Phần 3 điền **cả câu** vào bài văn, dựa vào liên từ, chủ ngữ và mạch ý."
       }
     ],
     "commonErrors": [
       {
-        "wrong": "Chỉ dịch nghĩa từng từ sang tiếng Việt rồi chọn từ \"nghe hợp\".",
-        "right": "Xác định từ loại và cụm cố định trước, rồi mới xét nghĩa.",
-        "explain": "Nhiều từ dịch sang tiếng Việt đều \"nghe hợp\" (陪 / 照顾 đều có thể dịch \"ở bên chăm\"), nhưng chỉ một từ đúng **kết hợp từ** trong tiếng Trung."
+        "wrong": "Dịch từng từ sang tiếng Việt rồi chọn từ \"nghe hợp\".",
+        "right": "Xác định từ loại và khuôn đi kèm trước, rồi mới xét nghĩa.",
+        "explain": "Nhiều từ dịch ra đều nghe xuôi (使 / 被 / 让), nhưng chỉ một từ đúng cấu trúc."
       },
       {
-        "wrong": "Chọn theo âm Hán Việt (ví dụ thấy 照顾 \"chiếu cố\" nên nghĩ là \"nhân nhượng\").",
-        "right": "Học nghĩa thật trong tiếng Trung hiện đại: 照顾 = chăm sóc.",
-        "explain": "Âm Hán Việt giúp nhớ từ nhưng nghĩa có thể đã khác. Gặp từ Hán Việt quen thuộc hãy kiểm tra lại nghĩa."
+        "wrong": "Nghĩ rằng cả 6 từ đều phải dùng.",
+        "right": "Mỗi nhóm chỉ có 5 chỗ trống, luôn thừa 1 từ.",
+        "explain": "Cố nhét từ gây nhiễu sẽ làm sai dây chuyền."
       }
     ],
-    "examTip": "Phân bổ khoảng **8–10 phút** cho 10 câu Đọc P1. Mỗi từ chỉ dùng một lần → làm câu chắc chắn trước, gạch từ đã dùng, câu còn lại dùng loại trừ. Không bỏ trống câu nào vì sai không bị trừ điểm.",
+    "examTip": "Làm câu chắc trước để ngân hàng từ ngắn lại, rồi mới quay lại câu khó. Câu chưa chắc vẫn nên chọn một đáp án, đừng để trống.",
     "quiz": [
       {
-        "id": "l01-tq11",
+        "id": "l01-tq-16",
         "type": "single_choice",
-        "skill": "reading",
-        "difficulty": 2,
-        "prompt": "Trong câu 「我的邻居对人非常___。」, chỗ trống nhiều khả năng cần từ loại nào?",
-        "options": ["Danh từ", "Tính từ", "Lượng từ", "Liên từ"],
-        "answer": 1,
-        "explanation": "Sau phó từ mức độ **非常** và mẫu **对 + người + adj** → cần **tính từ** (ví dụ 热情).",
-        "theoryTags": ["ZH-SK-READ-P1"]
-      },
-      {
-        "id": "l01-tq12",
-        "type": "single_choice",
-        "skill": "reading",
-        "difficulty": 2,
-        "prompt": "Từ nào kết hợp đúng với 保持 trong câu 「虽然我们不在一个城市，但是一直保持___。」?",
-        "options": ["关心", "联系", "陪", "互相"],
-        "answer": 1,
-        "explanation": "**保持联系** (giữ liên lạc) là cụm cố định. 关心, 陪 cần tân ngữ chỉ người; 互相 là phó từ, phải đứng trước động từ.",
-        "theoryTags": ["ZH-SK-READ-P1", "ZH-VO-L01"]
-      },
-      {
-        "id": "l01-tq13",
-        "type": "true_false",
         "skill": "reading",
         "difficulty": 1,
-        "statement": "Ở Đọc P1, khi thấy 而且 ở vế sau và chỗ trống nằm ngay sau chủ ngữ ở vế trước, nên nghĩ ngay đến 不但.",
-        "answer": true,
-        "explanation": "Liên từ đi theo cặp: **不但…而且…**. Nhận ra từ đi cặp giúp chọn nhanh.",
-        "theoryTags": ["ZH-SK-READ-P1", "ZH-GR-BUDAN-ERQIE"]
+        "prompt": "Một nhóm ở Đọc phần 1 cho 6 từ. Có mấy chỗ trống?",
+        "options": [
+          "4",
+          "6",
+          "5",
+          "7"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Mỗi nhóm nhiều hơn 4 câu.",
+          "1": "Không phải từ nào cũng được dùng.",
+          "3": "Số chỗ trống không thể nhiều hơn số từ cho sẵn."
+        },
+        "explanation": "Mỗi nhóm **5 câu, 6 từ**, thừa một từ gây nhiễu.",
+        "theoryTags": [
+          "ZH-SK-READ-P1-L01"
+        ]
+      },
+      {
+        "id": "l01-tq-17",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Trong câu 「她唱歌唱得___好听啊！」, từ nào hợp nhất?",
+        "options": [
+          "故意",
+          "多么",
+          "互相",
+          "稍微"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "故意 (cố ý) không bổ nghĩa cho 好听 theo kiểu cảm thán.",
+          "2": "互相 cần chủ thể hai bên và đi với động từ.",
+          "3": "稍微 cần 一点儿 và không đi với câu cảm thán 啊."
+        },
+        "explanation": "Câu kết thúc bằng **啊！** và có tính từ → **多么**.",
+        "theoryTags": [
+          "ZH-SK-READ-P1-L01"
+        ]
       }
     ]
   }

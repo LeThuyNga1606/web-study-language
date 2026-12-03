@@ -12,6 +12,8 @@ import { pickSet } from "@/lib/content/load";
 import { PartGuideView } from "@/components/part-guide";
 import { WritingPractice } from "@/components/writing-room";
 import { SpeakingPractice } from "@/components/speaking/speaking-session";
+import { SentencePractice, type SentenceTask } from "@/components/sentence-practice";
+import { isSpeakingTask } from "@/lib/speech/segments";
 import type { Question } from "@/schemas/question";
 
 export async function generateStaticParams({ params }: { params: { course: string } }) {
@@ -23,8 +25,7 @@ export const metadata: Metadata = { title: "Luyện thi theo kỹ năng" };
 
 type WritingTask = Extract<Question, { type: "letter" | "essay" | "short_writing" }>;
 const isWriting = (q: Question): q is WritingTask => q.type === "letter" || q.type === "essay" || q.type === "short_writing";
-type SpeakingTask = Extract<Question, { type: "open_speaking" }>;
-const isSpeaking = (q: Question): q is SpeakingTask => q.type === "open_speaking";
+const isSentence = (q: Question): q is SentenceTask => q.type === "sentence_with_word";
 
 /** F13 — Luyện một phần thi: chiến thuật + bài luyện (Học / Thi) hoặc phòng viết. */
 export default function PracticePartPage(props: PageProps<"/[course]/practice/[part]">) {
@@ -50,10 +51,11 @@ async function PracticePartPageContent({ params }: PageProps<"/[course]/practice
     .reduce((n, p) => n + p.part.questions, 0);
   const minutes = info.part.minutes ?? Math.max(3, Math.round((info.sectionMinutes * info.part.questions) / sectionQuestions));
   const writingTasks = bank.filter(isWriting);
-  const speakingTasks = bank.filter(isSpeaking);
+  const speakingTasks = bank.filter(isSpeakingTask);
+  const sentenceTasks = bank.filter(isSentence);
   // Nghe/Đọc: chia ngân hàng thành các bộ đúng cỡ phần thi
   const sets: Question[][] = [];
-  for (let i = 0; writingTasks.length === 0 && speakingTasks.length === 0 && bank.length > 0; i++) {
+  for (let i = 0; writingTasks.length === 0 && speakingTasks.length === 0 && sentenceTasks.length === 0 && bank.length > 0; i++) {
     const set = pickSet(bank, info.part.questions, i);
     if (i > 0 && set[0] === sets[0][0]) break; // đã vòng lại bộ đầu
     sets.push(set);
@@ -71,7 +73,7 @@ async function PracticePartPageContent({ params }: PageProps<"/[course]/practice
         <h1 className="text-2xl font-bold">{info.part.name}</h1>
         <p className="mt-1 text-white/90">
           {info.part.desc} ·{" "}
-          {writingTasks.length || speakingTasks.length ? `${writingTasks.length + speakingTasks.length} đề` : `${info.count} câu${sets.length > 1 ? ` (${sets.length} bộ)` : ""} · chế độ Thi ${minutes} phút/bộ`}
+          {writingTasks.length || speakingTasks.length || sentenceTasks.length ? `${writingTasks.length + speakingTasks.length + sentenceTasks.length} đề` : `${info.count} câu${sets.length > 1 ? ` (${sets.length} bộ)` : ""} · chế độ Thi ${minutes} phút/bộ`}
         </p>
       </div>
       <div className="flex flex-col gap-6">
@@ -82,6 +84,8 @@ async function PracticePartPageContent({ params }: PageProps<"/[course]/practice
             <p className="rounded-2xl border border-dashed border-accent/40 bg-card p-6 text-center text-muted">
               Phần này đang được soạn câu luyện.
             </p>
+          ) : sentenceTasks.length ? (
+            <SentencePractice tasks={sentenceTasks} examPart={examPart} />
           ) : speakingTasks.length ? (
             <SpeakingPractice tasks={speakingTasks} partLabel={`${info.examName} · ${info.part.name}`} />
           ) : writingTasks.length ? (

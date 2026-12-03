@@ -27,7 +27,8 @@ const LESSONS = [
 
 for (const L of LESSONS) {
   test(`${L.lesson}: làm đúng hết (chấm từng câu) → 100%, đạt, lưu tiến độ`, async ({ page }) => {
-    const questions = loadExercises(L.dir, L.lesson);
+    // câu đặt câu / viết đoạn không chấm tự động (hiện thành mục riêng, không nằm trong thẻ bài tập)
+    const questions = loadExercises(L.dir, L.lesson).filter((q) => q.type !== "sentence_with_word" && q.type !== "short_writing");
     await page.goto(`/${L.course}`);
     await markLessonsDone(page, L.courseId, L.previous);
     await page.goto(`/${L.course}/learn/${L.lesson}/exercises`);

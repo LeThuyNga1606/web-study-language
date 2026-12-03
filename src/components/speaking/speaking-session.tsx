@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import { Loader2, Mic, Play, Sparkles, Square, Volume2, VolumeX } from "lucide-react";
-import type { Question } from "@/schemas/question";
+import { playPrompt, segmentsFor, taskTitle, type SpeakingTask } from "@/lib/speech/segments";
 import { requestSpeakingGrade } from "@/lib/ai/client";
 import { useRecorder } from "@/lib/speech/recorder";
 import { saveClip } from "@/lib/speech/audio-store";
@@ -11,35 +11,6 @@ import { useCourseData } from "@/lib/store/store";
 import { useLesson } from "../lesson-context";
 import { RichText } from "../rich-text";
 import { SpeakingFeedbackView } from "./speaking-feedback";
-
-type SpeakingTask = Extract<Question, { type: "open_speaking" }>;
-type Segment = { question: string; say: string; prep: number; seconds: number };
-
-/**
- * Chia đề nói thành các lượt hỏi–đáp giống phòng thi VSTEP:
- *  - Part 1: giám khảo giới thiệu chủ đề rồi hỏi lần lượt 3 câu (mỗi câu ~45 giây).
- *  - Part 2: đọc tình huống + 3 phương án → 1 phút chuẩn bị → nói liền mạch.
- *  - Part 3: chủ đề + sơ đồ ý → 1 phút chuẩn bị → nói → giám khảo hỏi thêm (mỗi câu ~40 giây).
- */
-export function segmentsFor(task: SpeakingTask): Segment[] {
-  const part = task.examPart?.split(".").pop();
-  const spoken = task.prompt.replace(/^\s*Situation:\s*/i, ""); // không đọc to nhãn "Situation:"
-  if (part === "S1")
-    return task.cues.map((q, i) => ({ question: q, say: i === 0 ? `${task.prompt} ${q}` : q, prep: 0, seconds: 45 }));
-  if (part === "S2")
-    return [
-      {
-        question: task.prompt,
-        say: `${spoken} The options are: ${task.cues.join("; ")}. You have one minute to prepare.`,
-        prep: task.prepSeconds,
-        seconds: task.speakSeconds,
-      },
-    ];
-  return [
-    { question: task.prompt, say: `${spoken} You have one minute to prepare.`, prep: task.prepSeconds, seconds: task.speakSeconds },
-    ...task.followUps.map((q) => ({ question: q, say: q, prep: 0, seconds: 40 })),
-  ];
-}
 
 type Phase = "ready" | "say" | "prep" | "record" | "review";
 
@@ -50,6 +21,7 @@ export function SpeakingSession({ task, partLabel }: { task: SpeakingTask; partL
   const data = useCourseData(courseId);
   const latest = speakingsFor(data, task.id)[0]?.feedback;
   const segs = segmentsFor(task);
+  const cues = task.type === "open_speaking" ? task.cues : [];
 
   const [phase, setPhase] = useState<Phase>("ready");
   const [idx, setIdx] = useState(0);
@@ -104,23 +76,9 @@ export function SpeakingSession({ task, partLabel }: { task: SpeakingTask; partL
     setIdx(i);
     const seg = segs[i];
     const afterSay = () => (seg.prep > 0 ? (setPhase("prep"), countdownThen(seg.prep, () => startRecording(i))) : startRecording(i));
-    if (voice && typeof window !== "undefined" && "speechSynthesis" in window) {
+    if (voice || seg.audio) {
       setPhase("say");
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(seg.say);
-      u.lang = lang === "zh" ? "zh-CN" : "en-GB";
-      u.rate = 0.95;
-      let done = false;
-      const next = () => {
-        if (done) return;
-        done = true;
-        afterSay();
-      };
-      u.onend = next;
-      u.onerror = next;
-      window.speechSynthesis.speak(u);
-      // Phòng khi trình duyệt không báo onend
-      setTimeout(next, Math.max(4000, seg.say.length * 90));
+      playPrompt(seg, lang === "zh" ? "zh" : "en", afterSay);
     } else afterSay();
   }
 
@@ -148,9 +106,9 @@ export function SpeakingSession({ task, partLabel }: { task: SpeakingTask; partL
           course: course === "hsk4" ? "hsk4" : "vstep",
           mode: "answer",
           partLabel,
-          prompt: task.prompt,
-          cues: task.cues,
-          questions: segs.map((s) => s.question),
+          prompt: taskTitle(task),
+          cues,
+          questions: segs.map((s) => s.gradeText),
           theory: Object.values(theory)
             .slice(0, 80)
             .map((t) => ({ id: t.id, title: t.title })),
@@ -180,17 +138,22 @@ export function SpeakingSession({ task, partLabel }: { task: SpeakingTask; partL
 
   const seg = segs[idx];
   const zh = lang === "zh" ? "zh" : "";
+  const picture = segs.find((s) => s.image);
 
   return (
     <div className="space-y-5">
       <section className="rounded-2xl border border-border bg-card p-5 shadow-sm">
         <p className="text-xs font-semibold uppercase tracking-wide text-accent">{partLabel}</p>
         <p lang={lang} className={`mt-2 whitespace-pre-line rounded-xl border-l-4 border-accent bg-accent-soft/50 p-4 font-medium ${zh}`}>
-          {task.prompt}
+          {taskTitle(task)}
         </p>
-        {task.cues.length > 0 && (
+        {picture && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={`/${picture.image}`} alt="Tranh đề bài" className="mx-auto mt-3 w-full max-w-md rounded-xl border border-border bg-white" />
+        )}
+        {cues.length > 0 && (
           <ul className="mt-3 grid gap-2 sm:grid-cols-2">
-            {task.cues.map((c, i) => (
+            {cues.map((c, i) => (
               <li key={i} lang={lang} className={`rounded-lg bg-accent-soft/40 px-3 py-2 text-sm ${zh}`}>
                 {c}
               </li>
@@ -295,7 +258,17 @@ export function SpeakingSession({ task, partLabel }: { task: SpeakingTask; partL
         {latest && phase !== "say" && phase !== "prep" && phase !== "record" && <SpeakingFeedbackView feedback={latest} />}
       </section>
 
-      {(task.outline.length > 0 || task.sampleAnswer) && (
+      {task.type === "repeat_after" && phase === "review" && (
+        <section className="rounded-2xl border border-border bg-card p-5 shadow-sm">
+          <h3 className="font-semibold">Câu gốc</h3>
+          <p lang={lang} className={`mt-2 rounded-xl bg-success-soft/40 p-4 text-lg ${zh}`}>
+            {task.text}
+          </p>
+          {task.pinyin && <p className="pinyin mt-1 text-sm text-accent">{task.pinyin}</p>}
+        </section>
+      )}
+
+      {task.type !== "repeat_after" && (task.outline.length > 0 || task.sampleAnswer) && (
         <section className="rounded-2xl border border-border bg-card p-5 shadow-sm">
           {task.outline.length > 0 && (
             <>
@@ -367,7 +340,7 @@ export function SpeakingPractice({ tasks, partLabel }: { tasks: SpeakingTask[]; 
               <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-accent">
                 <Mic size={14} /> {partLabel}
               </span>
-              <span className="line-clamp-3 text-sm">{t.prompt}</span>
+              <span className="line-clamp-3 text-sm">{t.type === "repeat_after" ? `${taskTitle(t)} · câu ${tasks.indexOf(t) + 1}` : t.type === "picture_talk" ? `${taskTitle(t)} · tranh ${tasks.indexOf(t) + 1}` : t.prompt}</span>
               <span className="mt-auto text-xs text-muted">{last ? `Lần chấm gần nhất: ${last.overall}/10` : "Chưa luyện"}</span>
             </button>
           </li>

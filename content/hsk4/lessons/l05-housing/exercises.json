@@ -1,0 +1,732 @@
+[
+  {
+    "id": "l05-q01",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 1,
+    "statement": "Câu 「我的钥匙叫拿走了。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "Sau 叫 / 让 **bắt buộc** có người gây ra. Nói: 我的钥匙叫人拿走了。",
+    "theoryTags": [
+      "ZH-GR-BEI-JIAO-RANG-L05"
+    ]
+  },
+  {
+    "id": "l05-q02",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「晚饭由我来做，你休息吧。」 đúng ngữ pháp.",
+    "answer": true,
+    "explanation": "**由** nêu người phụ trách: việc (晚饭) + 由 + người (我) + 来 + động từ. Nghĩa: Bữa tối để tôi nấu, bạn nghỉ đi.",
+    "theoryTags": [
+      "ZH-GR-JIANG-YOU-L05"
+    ]
+  },
+  {
+    "id": "l05-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "弟弟在院子里玩儿了一下午，回家的时候弄了一___泥。",
+    "options": [
+      "手",
+      "个",
+      "盒",
+      "张"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "一个泥 sai: 泥 không đếm bằng 个.",
+      "2": "Bùn không đựng trong hộp ở tình huống chơi ngoài sân.",
+      "3": "张 dùng cho vật phẳng."
+    },
+    "explanation": "**一手泥** = tay lấm đầy bùn (danh từ 手 mượn làm lượng từ).",
+    "theoryTags": [
+      "ZH-GR-BORROWED-MW-L05"
+    ]
+  },
+  {
+    "id": "l05-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "房间里的电灯坏了，___房东负责找人修理。",
+    "options": [
+      "将",
+      "把",
+      "由",
+      "对"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "将 đưa vật chịu tác động lên trước, không nêu người có trách nhiệm.",
+      "1": "把房东 biến chủ nhà thành vật bị xử lý.",
+      "3": "对房东负责 nghĩa là \"chịu trách nhiệm trước chủ nhà\", đổi hẳn ý câu."
+    },
+    "explanation": "Nêu ai phụ trách → **由 + người + 负责**.",
+    "theoryTags": [
+      "ZH-GR-JIANG-YOU-L05"
+    ]
+  },
+  {
+    "id": "l05-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "离开厨房以前，请___火关好。",
+    "options": [
+      "由",
+      "将",
+      "让",
+      "叫"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "由 dẫn người phụ trách, không dẫn 火.",
+      "2": "让火关好 biến lửa thành người thực hiện.",
+      "3": "叫 dẫn người gây ra trong câu bị động, không hợp lời dặn này."
+    },
+    "explanation": "Lời dặn trang trọng **请将…关好** = 请把…关好.",
+    "theoryTags": [
+      "ZH-GR-JIANG-YOU-L05"
+    ]
+  },
+  {
+    "id": "l05-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子是正确的？",
+    "options": [
+      "我的镜子让打破了弟弟。",
+      "弟弟让我的镜子打破了。",
+      "我的镜子弟弟让打破了。",
+      "我的镜子让弟弟打破了。"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Người gây ra phải đứng ngay sau 让, không đứng cuối câu.",
+      "1": "Đảo vai: em trai trở thành vật bị vỡ.",
+      "2": "让 phải đứng trước người gây ra."
+    },
+    "explanation": "**Vật chịu tác động + 让 + người gây ra + V + 了**.",
+    "theoryTags": [
+      "ZH-GR-BEI-JIAO-RANG-L05"
+    ]
+  },
+  {
+    "id": "l05-q07",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "冰箱太旧了，师傅看了半天，说已经___了。",
+    "options": [
+      "修得了",
+      "修不了",
+      "不修了得",
+      "修了不"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Tủ quá cũ, thợ xem mãi → khó có chuyện \"sửa được\", và 已经…了 báo hiệu hết cách.",
+      "2": "Trật tự vô nghĩa.",
+      "3": "Sai trật tự bổ ngữ khả năng."
+    },
+    "explanation": "**修不了** = không sửa được nữa.",
+    "theoryTags": [
+      "ZH-GR-DE-BU-LIAO-L05"
+    ]
+  },
+  {
+    "id": "l05-q08",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "A：走路去超市要二十分钟呢。\nB：___，正好锻炼身体。",
+    "options": [
+      "二十分钟就二十分钟吧",
+      "二十分钟吧就二十分钟",
+      "二十分钟就很多分钟吧",
+      "就二十分钟二十分钟吧"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "吧 phải đứng cuối cấu trúc.",
+      "2": "Hai phần quanh 就 phải giống nhau.",
+      "3": "就 phải nằm giữa hai X."
+    },
+    "explanation": "**X就X吧**: chấp nhận; lý do bù lại là 正好锻炼身体.",
+    "theoryTags": [
+      "ZH-GR-X-JIU-X-BA-L05"
+    ]
+  },
+  {
+    "id": "l05-q09",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "如果你周末有___，欢迎来我的新家坐坐。",
+    "options": [
+      "底",
+      "满",
+      "空",
+      "力气"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "底 là đáy / cuối tháng.",
+      "1": "满 là đầy.",
+      "3": "有力气 là có sức, không hợp với lời mời."
+    },
+    "explanation": "**有空** (yǒu kòng) = rảnh.",
+    "theoryTags": [
+      "ZH-VO-L05"
+    ]
+  },
+  {
+    "id": "l05-q10",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "这些东西已经不能用了，你把它们___了吧。",
+    "options": [
+      "掉",
+      "扔",
+      "落",
+      "剩"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "把…掉了 là làm rơi mất ngoài ý muốn, không dùng để bảo ai vứt đi (muốn vứt: 扔掉).",
+      "2": "落 là rơi, lặn.",
+      "3": "剩 là còn thừa."
+    },
+    "explanation": "Người chủ động vứt đi → **扔**.",
+    "theoryTags": [
+      "ZH-VO-L05"
+    ]
+  },
+  {
+    "id": "l05-q11",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "这根绳子太___，挂这么重的东西一定会断。",
+    "options": [
+      "厚",
+      "粗",
+      "轻",
+      "细"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "厚 nói độ dày vật phẳng.",
+      "1": "Dây to thì chắc, không dễ đứt.",
+      "2": "轻 là nhẹ, không phải lý do khiến dây đứt."
+    },
+    "explanation": "Dây **细** (mảnh) nên dễ đứt khi treo đồ nặng.",
+    "theoryTags": [
+      "ZH-VO-L05"
+    ]
+  },
+  {
+    "id": "l05-q12",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "为了欢迎新邻居，妈妈做了___菜。",
+    "options": [
+      "一桌子个",
+      "一大桌子",
+      "大一桌子",
+      "一个桌子"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Đã có lượng từ 桌子 thì không thêm 个.",
+      "2": "大 phải đứng sau 一.",
+      "3": "一个桌子菜 chồng lượng từ 个 và biến 桌子 thành danh từ, câu sai."
+    },
+    "explanation": "**一大桌子菜** = cả một bàn lớn đầy món.",
+    "theoryTags": [
+      "ZH-GR-BORROWED-MW-L05"
+    ]
+  },
+  {
+    "id": "l05-q13",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "这张床太重，我一个人搬不了。",
+      "我把这张床搬不了。",
+      "我的自行车让人骑走了。",
+      "房子小就小点儿吧，干净就行。",
+      "很贵就很贵点儿吧。"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Đúng: 搬不了 (bổ ngữ khả năng); 让人骑走了 (bị động, không rõ ai thì dùng 人); 小就小点儿吧 (chấp nhận). Sai: bổ ngữ khả năng không đi với câu 把; cấu trúc X就X không thêm 很.",
+    "theoryTags": [
+      "ZH-GR-DE-BU-LIAO-L05",
+      "ZH-GR-BEI-JIAO-RANG-L05",
+      "ZH-GR-X-JIU-X-BA-L05"
+    ]
+  },
+  {
+    "id": "l05-q14",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "这么多菜，我们两个人肯定吃___了。（không hết nổi）",
+    "accepted": [
+      "不",
+      "不了"
+    ],
+    "explanation": "**吃不了** (chī bu liǎo) = ăn không hết. Điền 不了 (吃不了了: không ăn hết nổi nữa) cũng đúng.",
+    "theoryTags": [
+      "ZH-GR-DE-BU-LIAO-L05"
+    ]
+  },
+  {
+    "id": "l05-q15",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "房子旧就旧___吧，只要离公司近就行。",
+    "accepted": [
+      "点儿",
+      "一点儿",
+      "点",
+      "一点"
+    ],
+    "explanation": "Với tính từ: **旧就旧点儿吧**.",
+    "theoryTags": [
+      "ZH-GR-X-JIU-X-BA-L05"
+    ]
+  },
+  {
+    "id": "l05-q16",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "搬完家具以后，他热得一___都是汗，快拿毛巾给他擦擦吧。（bộ phận cơ thể）",
+    "accepted": [
+      "脸",
+      "头",
+      "身"
+    ],
+    "explanation": "**一脸 / 一头 / 一身都是汗**: danh từ chỉ cơ thể mượn làm lượng từ, nghĩa \"đầy khắp\".",
+    "theoryTags": [
+      "ZH-GR-BORROWED-MW-L05"
+    ]
+  },
+  {
+    "id": "l05-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "交给房东",
+      "离开时",
+      "将钥匙",
+      "请"
+    ],
+    "accepted": [
+      [
+        "离开时",
+        "请",
+        "将钥匙",
+        "交给房东"
+      ],
+      [
+        "请",
+        "离开时",
+        "将钥匙",
+        "交给房东"
+      ]
+    ],
+    "explanation": "**请 + 将 + vật + V + người**. Trạng ngữ thời gian 离开时 đứng trước hoặc sau 请 đều được.",
+    "theoryTags": [
+      "ZH-GR-JIANG-YOU-L05"
+    ]
+  },
+  {
+    "id": "l05-q18",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "打破了",
+      "弟弟",
+      "我的镜子",
+      "叫"
+    ],
+    "accepted": [
+      [
+        "我的镜子",
+        "叫",
+        "弟弟",
+        "打破了"
+      ]
+    ],
+    "explanation": "**Vật chịu tác động + 叫 + người gây ra + V + 了**.",
+    "theoryTags": [
+      "ZH-GR-BEI-JIAO-RANG-L05"
+    ]
+  },
+  {
+    "id": "l05-q19",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "抬不了",
+      "这张桌子太重了，",
+      "一个人",
+      "我"
+    ],
+    "accepted": [
+      [
+        "这张桌子太重了，",
+        "我",
+        "一个人",
+        "抬不了"
+      ]
+    ],
+    "explanation": "Nêu nguyên nhân trước, rồi **chủ ngữ + 一个人 + V不了**.",
+    "theoryTags": [
+      "ZH-GR-DE-BU-LIAO-L05"
+    ]
+  },
+  {
+    "id": "l05-q20",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "一桌子菜",
+      "为客人",
+      "妈妈",
+      "做了"
+    ],
+    "accepted": [
+      [
+        "妈妈",
+        "为客人",
+        "做了",
+        "一桌子菜"
+      ],
+      [
+        "为客人",
+        "妈妈",
+        "做了",
+        "一桌子菜"
+      ]
+    ],
+    "explanation": "**Chủ ngữ + 为…(trạng ngữ) + V了 + 一桌子 + N**.",
+    "theoryTags": [
+      "ZH-GR-BORROWED-MW-L05"
+    ]
+  },
+  {
+    "id": "l05-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "修理",
+      "力气",
+      "周围",
+      "钥匙",
+      "房租",
+      "收拾"
+    ],
+    "prompt": "糟糕，我出门的时候忘了带___，现在进不去了。",
+    "answer": 3,
+    "explanation": "Không vào được nhà → quên **钥匙** (chìa khóa).",
+    "theoryTags": [
+      "ZH-VO-L05"
+    ]
+  },
+  {
+    "id": "l05-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "修理",
+      "力气",
+      "周围",
+      "钥匙",
+      "房租",
+      "收拾"
+    ],
+    "prompt": "房间里的东西太乱了，周末我得好好儿___一下。",
+    "answer": 5,
+    "explanation": "Đồ đạc bừa bộn → **收拾** (dọn dẹp). 修理 là sửa đồ hỏng.",
+    "theoryTags": [
+      "ZH-VO-L05"
+    ]
+  },
+  {
+    "id": "l05-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "修理",
+      "力气",
+      "周围",
+      "钥匙",
+      "房租",
+      "收拾"
+    ],
+    "prompt": "A：请问这套房子的___是多少？\nB：每个月两千五，水电费另外算。",
+    "answer": 4,
+    "explanation": "Câu đáp nêu số tiền hằng tháng → hỏi **房租** (tiền thuê nhà).",
+    "theoryTags": [
+      "ZH-VO-L05"
+    ]
+  },
+  {
+    "id": "l05-q24",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "修理",
+      "力气",
+      "周围",
+      "钥匙",
+      "房租",
+      "收拾"
+    ],
+    "prompt": "我家___的环境很好，有公园，也有超市。",
+    "answer": 2,
+    "explanation": "**周围的环境** = môi trường xung quanh.",
+    "theoryTags": [
+      "ZH-VO-L05"
+    ]
+  },
+  {
+    "id": "l05-q25",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "修理",
+      "力气",
+      "周围",
+      "钥匙",
+      "房租",
+      "收拾"
+    ],
+    "prompt": "A：厨房的灯坏了，你会不会___？\nB：我试试，不行就请房东找人来。",
+    "answer": 0,
+    "explanation": "Đèn hỏng → **修理** (sửa). 收拾 là dọn dẹp, không làm đèn sáng lại.",
+    "theoryTags": [
+      "ZH-VO-L05"
+    ]
+  },
+  {
+    "id": "l05-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "passage": "很多大学生毕业后第一件事就是租房子。大家常常只注意房租高不高，却忘了看看周围的环境。其实，如果房子离公司太远，每天要花很多时间在路上，人会非常累。所以租房以前，最好先算一算上班需要多长时间。",
+    "questions": [
+      {
+        "id": "l05-q26-1",
+        "prompt": "★ 这段话主要想告诉我们，租房时：",
+        "options": [
+          "房租越低越好",
+          "应该考虑到公司的距离",
+          "最好跟同学一起住",
+          "不用看周围的环境"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đoạn văn nói nhiều người chỉ để ý tiền thuê, và coi đó là thiếu sót.",
+          "2": "Không nhắc đến ở cùng bạn học.",
+          "3": "Ngược lại: tác giả phê bình việc quên xem môi trường xung quanh."
+        },
+        "explanation": "Câu kết sau 所以: trước khi thuê nên tính xem đi làm mất bao lâu → cần tính **khoảng cách đến công ty**.",
+        "theoryTags": [
+          "ZH-VO-L05"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l05-q27",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "passage": "家里着火的时候，千万不要为了拿东西而留在房间里。烟比火更危险，应该用湿毛巾捂住嘴，低着身子，赶快离开。另外，这时候不能坐电梯，要走楼梯。",
+    "questions": [
+      {
+        "id": "l05-q27-1",
+        "prompt": "★ 根据这段话，着火时应该：",
+        "options": [
+          "先把重要的东西收拾好",
+          "坐电梯下楼",
+          "尽快离开房间",
+          "打开所有的窗户等人来"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn văn dặn tuyệt đối không ở lại để lấy đồ.",
+          "1": "Đoạn văn nói không được đi thang máy.",
+          "3": "Không hề khuyên mở cửa sổ rồi chờ."
+        },
+        "explanation": "赶快离开 = 尽快离开房间.",
+        "theoryTags": [
+          "ZH-VO-L05"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l05-q28",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "passage": "上个月，我在学校附近租了一间屋子。房子不大，家具也比较旧，可是窗户很大，屋子里特别亮。房东是一位六十多岁的阿姨，住在楼下。搬家那天，我的箱子太重，一个人搬不了，阿姨马上叫她儿子上来帮忙。晚上，她还邀请我去她家吃饭，做了一大桌子菜。住了一个月，我发现这里也有缺点：楼下有一家饭店，晚上有点儿吵。不过，吵就吵点儿吧，这么好的房东可不容易找到。",
+    "questions": [
+      {
+        "id": "l05-q28-1",
+        "prompt": "★ \"我\"租的屋子有什么优点？",
+        "options": [
+          "面积很大",
+          "家具很新",
+          "离公司很近",
+          "光线很好"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "房子不大 → không rộng.",
+          "1": "家具也比较旧 → đồ đạc cũ.",
+          "2": "Phòng ở gần trường, không nói gần công ty."
+        },
+        "explanation": "窗户很大，屋子里特别亮 → ánh sáng tốt.",
+        "theoryTags": [
+          "ZH-VO-L05"
+        ]
+      },
+      {
+        "id": "l05-q28-2",
+        "prompt": "★ 搬家那天发生了什么？",
+        "options": [
+          "房东的儿子帮\"我\"搬箱子",
+          "\"我\"一个人把箱子搬上楼",
+          "\"我\"请阿姨吃饭",
+          "\"我\"的箱子让人拿走了"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "一个人搬不了 → một mình không chuyển nổi.",
+          "2": "Người mời ăn là bà chủ nhà.",
+          "3": "Không có chuyện mất đồ."
+        },
+        "explanation": "阿姨马上叫她儿子上来帮忙.",
+        "theoryTags": [
+          "ZH-GR-DE-BU-LIAO-L05"
+        ]
+      },
+      {
+        "id": "l05-q28-3",
+        "prompt": "★ 对晚上有点儿吵这个问题，\"我\"的态度是：",
+        "options": [
+          "打算马上搬走",
+          "要求房东降低房租",
+          "可以接受",
+          "觉得一点儿也不吵"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "吵就吵点儿吧 là chấp nhận, không phải muốn dọn đi.",
+          "1": "Không nhắc đến giảm tiền nhà.",
+          "3": "Tác giả công nhận là hơi ồn."
+        },
+        "explanation": "**吵就吵点儿吧** = ồn thì ồn vậy, chấp nhận được vì chủ nhà rất tốt.",
+        "theoryTags": [
+          "ZH-GR-X-JIU-X-BA-L05"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l05-q29",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "周末，爸爸妈妈要出门，家里由我来收拾。我先擦窗户，然后整理书房。书架太重了，[1]，只好打电话请邻居小王来帮忙。我们正抬着书架的时候，[2]，水洒得到处都是。小王笑着说没关系。等一切都收拾好了，[3]。妈妈回来一看，高兴地说：\"今天的家真干净！\"",
+    "options": [
+      "桌子上的一杯水让我们碰倒了",
+      "我一个人根本搬不了",
+      "我已经累得一脸汗了"
+    ],
+    "answers": [
+      1,
+      0,
+      2
+    ],
+    "explanation": "[1]: sau 书架太重了 là hệ quả **一个人搬不了**, dẫn tới việc gọi hàng xóm. [2]: vế sau 水洒得到处都是 cho biết cốc nước bị đụng đổ (câu bị động với **让**). [3]: dọn xong mọi thứ thì **累得一脸汗**. Câu \"quyết định không dọn nữa\" mâu thuẫn với kết quả nhà sạch; câu về tiền nhà không liên quan đến đoạn.",
+    "theoryTags": [
+      "ZH-GR-DE-BU-LIAO-L05",
+      "ZH-GR-BEI-JIAO-RANG-L05",
+      "ZH-GR-BORROWED-MW-L05"
+    ]
+  },
+  {
+    "id": "l05-q30",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "挂",
+    "imageAlt": "Một người đàn ông đang treo một bức ảnh gia đình lên tường phòng khách.",
+    "sampleAnswers": [
+      "他正在把照片挂在墙上。",
+      "他在客厅的墙上挂了一张全家的照片。"
+    ],
+    "explanation": "Tình huống: một người đang treo ảnh lên tường. Khung an toàn: **S + 把 + O + 挂在 + nơi chốn**.",
+    "theoryTags": [
+      "ZH-SK-WRITE-P1-L05",
+      "ZH-VO-L05"
+    ]
+  },
+  {
+    "id": "l05-q31",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "收拾",
+    "imageAlt": "Một cô gái đang dọn dẹp căn phòng bừa bộn, quần áo và sách nằm khắp sàn.",
+    "sampleAnswers": [
+      "她正在收拾房间呢。",
+      "房间太乱了，她得好好儿收拾一下。"
+    ],
+    "explanation": "Tình huống: một cô gái dọn căn phòng bừa. **正在收拾** diễn tả hành động đang làm; 收拾一下 là \"dọn một chút\".",
+    "theoryTags": [
+      "ZH-SK-WRITE-P1-L05",
+      "ZH-VO-L05"
+    ]
+  }
+]

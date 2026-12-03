@@ -1,0 +1,663 @@
+[
+  {
+    "id": "ZH-GR-NOUN-MEASURE-L04",
+    "lessonId": "l04-shopping",
+    "kind": "grammar",
+    "group": "Lượng từ (量词)",
+    "title": "Lượng từ chuyên dùng: 打, 袋, 棵, 台, 幅",
+    "anchor": "luong-tu-da-dai-ke-tai-fu",
+    "summary": "**打** (tá, 12), **袋** (túi, bao), **棵** (cây), **台** (máy móc, thiết bị), **幅** (bức tranh, bản đồ). Trật tự: **số / 这 / 那 + lượng từ + danh từ**.",
+    "intro": "Bạn đã biết 个, 件, 本, 张… Khi đi mua sắm, bạn sẽ gặp thêm năm lượng từ mỗi cái gắn với một nhóm đồ vật. Chọn đúng lượng từ là điểm hay được kiểm tra trong phần điền từ.",
+    "forms": [
+      { "label": "Cấu trúc chung", "pattern": "Số từ / 这 / 那 / 几 + Lượng từ + (Tính từ + 的) + Danh từ" },
+      { "label": "打 (dá)", "pattern": "一打 + 袜子 / 毛巾 / 鸡蛋 (= 12)" },
+      { "label": "袋 (dài)", "pattern": "一袋 + 纸巾 / 米 / 糖" },
+      { "label": "棵 (kē)", "pattern": "一棵 + 树 / 白菜" },
+      { "label": "台 (tái)", "pattern": "一台 + 电视 / 电脑 / 冰箱 / 洗衣机" },
+      { "label": "幅 (fú)", "pattern": "一幅 + 画儿 / 地图" }
+    ],
+    "usage": [
+      "**打** khi làm lượng từ đọc là **dá** (khác động từ 打 dǎ trong 打折, 打电话). 一打 = mười hai đơn vị.",
+      "**袋** dùng cho thứ được **đựng trong túi, bao**. 袋子 là danh từ \"cái túi\": 一**个**袋子, nhưng 一**袋**米.",
+      "**棵** dùng cho **cây còn nguyên cả thân/gốc**: cây to, cây rau (白菜).",
+      "**台** dùng cho **máy móc, thiết bị**. Điện thoại thường dùng 部 hoặc 个, không cần ép dùng 台.",
+      "**幅** dùng cho vật **trải phẳng để ngắm, xem**: tranh, bản đồ. Ảnh, giấy, vé thường dùng 张."
+    ],
+    "examples": [
+      { "text": "我买了一打袜子，才三十块钱。", "pinyin": "Wǒ mǎile yì dá wàzi, cái sānshí kuài qián.", "translation": "Tôi mua một tá tất mà chỉ 30 tệ." },
+      { "text": "请帮我拿两袋纸巾。", "pinyin": "Qǐng bāng wǒ ná liǎng dài zhǐjīn.", "translation": "Làm ơn lấy giúp tôi hai túi khăn giấy." },
+      { "text": "商场门口有一棵很高的树。", "pinyin": "Shāngchǎng ménkǒu yǒu yì kē hěn gāo de shù.", "translation": "Trước cửa trung tâm thương mại có một cái cây rất cao." },
+      { "text": "这台冰箱现在打八折。", "pinyin": "Zhè tái bīngxiāng xiànzài dǎ bā zhé.", "translation": "Chiếc tủ lạnh này hiện đang giảm 20%." },
+      { "text": "客厅里挂着一幅很漂亮的画儿。", "pinyin": "Kètīng li guàzhe yì fú hěn piàoliang de huàr.", "translation": "Trong phòng khách treo một bức tranh rất đẹp." }
+    ],
+    "contrasts": [
+      { "title": "棵 (kē) vs 颗 (kē)", "text": "Hai chữ đọc giống nhau. **棵** (bộ mộc 木) dùng cho **cây cối**; **颗** dùng cho vật nhỏ, tròn (một ngôi sao, một trái tim). Trên máy tính cần chọn đúng chữ." },
+      { "title": "袋 (lượng từ) vs 袋子 (danh từ)", "text": "一**袋**纸巾 = một túi khăn giấy (đếm đồ bên trong theo túi). 一**个**袋子 = một cái túi (đếm chính cái túi)." },
+      { "title": "幅 vs 张", "text": "画儿 dùng được cả 幅 và 张; **幅** nghe trang trọng, nhấn mạnh là tác phẩm. Vé, giường, bàn thì chỉ dùng 张, không dùng 幅." }
+    ],
+    "commonErrors": [
+      { "wrong": "我家有一个电视和一棵电脑。", "right": "我家有一台电视和一台电脑。", "explain": "棵 chỉ dùng cho cây cối. Máy móc dùng **台**." },
+      { "wrong": "他买了一打的袜子。", "right": "他买了一打袜子。", "explain": "Giữa lượng từ và danh từ **không thêm 的**." },
+      { "wrong": "我要两个袋米。", "right": "我要两袋米。", "explain": "**袋** đã là lượng từ nên không thêm 个 trước nó." }
+    ],
+    "examTip": "**Đọc P1**: chỗ trống đứng ngay sau số từ hoặc 这/那 → cần lượng từ; nhìn **danh từ phía sau** để chọn. **Viết P1**: tranh vẽ đồ điện thì viết 一台…, tranh treo tường thì 一幅画儿.",
+    "scoringPhrases": ["我买了一台……", "墙上挂着一幅……"],
+    "quiz": [
+      {
+        "id": "l04-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "我们公司新买了三___电脑。",
+        "options": ["棵", "幅", "台", "袋"],
+        "answer": 2,
+        "optionNotes": {
+          "0": "棵 dùng cho cây cối.",
+          "1": "幅 dùng cho tranh, bản đồ.",
+          "3": "袋 dùng cho đồ đựng trong túi, bao."
+        },
+        "explanation": "Máy tính là thiết bị → **台**.",
+        "theoryTags": ["ZH-GR-NOUN-MEASURE-L04"]
+      },
+      {
+        "id": "l04-tq-02",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "“一打毛巾”是几条毛巾？",
+        "options": ["十条", "十二条", "两条", "二十条"],
+        "answer": 1,
+        "optionNotes": {
+          "0": "打 không phải chục (mười).",
+          "2": "Hai chiếc là 两条.",
+          "3": "二十 là hai chục, không liên quan đến 打."
+        },
+        "explanation": "**打** (dá) = tá = 12.",
+        "theoryTags": ["ZH-GR-NOUN-MEASURE-L04"]
+      },
+      {
+        "id": "l04-tq-03",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 1,
+        "statement": "Câu 「公园里种了很多棵树。」 dùng lượng từ đúng.",
+        "answer": true,
+        "explanation": "Cây dùng **棵**.",
+        "theoryTags": ["ZH-GR-NOUN-MEASURE-L04"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-SCOPE-ADV-L04",
+    "lessonId": "l04-shopping",
+    "kind": "grammar",
+    "group": "Phó từ (副词)",
+    "title": "Phó từ phạm vi: 共, 全, 光, 仅, 仅仅, 至少",
+    "anchor": "pho-tu-pham-vi",
+    "summary": "**共** = tổng cộng; **全** = đều, hết; **光 / 仅 / 仅仅** = chỉ; **至少** = ít nhất. Chúng cho biết phạm vi hoặc số lượng được nói đến.",
+    "intro": "Khi tính tiền và nói số lượng, người Trung dùng nhiều phó từ phạm vi. Bạn đã biết 都, 只, 一共; đây là các từ ở cấp 4, trong đó có từ khẩu ngữ (光) và từ văn viết (仅).",
+    "forms": [
+      { "label": "Tổng số", "pattern": "(Chủ ngữ) + 共 + (Động từ) + Số lượng" },
+      { "label": "Đều, hết", "pattern": "Chủ ngữ (số nhiều) + 全 + Động từ / Tính từ" },
+      { "label": "Chỉ (khẩu ngữ)", "pattern": "光 + Động từ / Danh từ" },
+      { "label": "Chỉ (văn viết)", "pattern": "仅 / 仅仅 + (Động từ) + Số lượng" },
+      { "label": "Ít nhất", "pattern": "至少 + (要 / 得 / 有) + Số lượng" }
+    ],
+    "usage": [
+      "**共** thường đứng trước số lượng: 共三百元, 共有五个人. Khẩu ngữ hay nói 一共.",
+      "**全** gom **toàn bộ** những thứ đã nhắc ở **trước** nó: 帽子全卖完了. Có thể nói **全都** để nhấn mạnh.",
+      "**光** = 只, khẩu ngữ, hay gặp trong ý chê trách hoặc nhấn mạnh: 别光看手机; 光房费就要两千. Sau động từ, 光 lại có nghĩa **hết sạch**: 钱花光了.",
+      "**仅** trang trọng hơn 只, hay gặp trong quảng cáo, bài đọc: 仅需十元. **仅仅** nhấn mạnh \"ít, ngắn\" hơn nữa: 仅仅一天就卖完了.",
+      "**至少** nêu mức thấp nhất; phía sau là con số hoặc việc tối thiểu nên làm: 至少要三天."
+    ],
+    "examples": [
+      { "text": "这些东西共二百五十元。", "pinyin": "Zhèxiē dōngxi gòng èrbǎi wǔshí yuán.", "translation": "Số đồ này tổng cộng 250 tệ." },
+      { "text": "店里的帽子全卖完了。", "pinyin": "Diàn li de màozi quán màiwán le.", "translation": "Mũ trong tiệm bán hết sạch rồi." },
+      { "text": "你别光看价钱，也要看看质量。", "pinyin": "Nǐ bié guāng kàn jiàqián, yě yào kànkan zhìliàng.", "translation": "Bạn đừng chỉ nhìn giá, cũng phải xem chất lượng." },
+      { "text": "现在办会员卡，仅需十元。", "pinyin": "Xiànzài bàn huìyuánkǎ, jǐn xū shí yuán.", "translation": "Làm thẻ thành viên lúc này chỉ cần 10 tệ." },
+      { "text": "仅仅两个小时，这批货就全都卖出去了。", "pinyin": "Jǐnjǐn liǎng ge xiǎoshí, zhè pī huò jiù quándōu mài chūqu le.", "translation": "Mới chỉ hai tiếng mà lô hàng này đã bán hết." },
+      { "text": "买一双好皮鞋至少要三百块。", "pinyin": "Mǎi yì shuāng hǎo píxié zhìshǎo yào sānbǎi kuài.", "translation": "Mua một đôi giày da tốt ít nhất phải 300 tệ." }
+    ],
+    "contrasts": [
+      { "title": "光 / 仅 / 只", "text": "Ba từ đều có nghĩa \"chỉ\". **只** trung tính; **光** khẩu ngữ, đứng được trước cả danh từ (光这件外套就一千元); **仅** văn viết, trang trọng." },
+      { "title": "全 vs 全部", "text": "**全** là phó từ đứng trước động từ (全卖完了). **全部** là danh từ, làm định ngữ được (全部商品) và cũng hay đứng trước động từ (全部卖完了)." },
+      { "title": "至少 vs 最少", "text": "Trong câu nói mức tối thiểu hai từ gần giống nhau; **至少** còn dùng để nói \"ít ra thì\": 虽然不便宜，但是至少质量很好." }
+    ],
+    "commonErrors": [
+      { "wrong": "全帽子卖完了。", "right": "帽子全卖完了。", "explain": "Phó từ **全** phải đứng **sau chủ ngữ, trước động từ**, không đứng trước danh từ theo kiểu tiếng Việt \"toàn bộ mũ\"." },
+      { "wrong": "买这台电脑要五千元至少。", "right": "买这台电脑至少要五千元。", "explain": "**至少** là phó từ, đứng **trước** động từ hoặc con số, không đặt cuối câu." },
+      { "wrong": "我光了五十块钱买书。", "right": "我光买书就花了五十块钱。", "explain": "Phó từ **光** (chỉ) không phải động từ nên không mang 了 để thay cho 花." }
+    ],
+    "examTip": "**Nghe**: 共, 仅, 至少 quyết định đáp án các câu hỏi giá tiền, số lượng; nghe được 至少 thì con số thật có thể **lớn hơn**. **Đọc**: 仅 hay xuất hiện trong đoạn quảng cáo.",
+    "scoringPhrases": ["……至少要……", "别光……，也要……"],
+    "quiz": [
+      {
+        "id": "l04-tq-04",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "两件毛衣和一条裤子，___四百元。",
+        "options": ["光", "全", "至少不", "共"],
+        "answer": 3,
+        "optionNotes": {
+          "0": "光 = chỉ, thường cần một vế so sánh thêm; không dùng để cộng tổng nhiều món.",
+          "1": "全 = đều, hết; không dùng để báo tổng tiền.",
+          "2": "至少不 không phải cách nói đúng."
+        },
+        "explanation": "Cộng giá nhiều món → **共** (tổng cộng).",
+        "theoryTags": ["ZH-GR-SCOPE-ADV-L04"]
+      },
+      {
+        "id": "l04-tq-05",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu 「这个月的工资我已经花光了。」, 光 có nghĩa là \"chỉ\".",
+        "answer": false,
+        "explanation": "Đứng **sau động từ**, 光 là bổ ngữ kết quả nghĩa **hết sạch**: 花光了 = tiêu hết.",
+        "theoryTags": ["ZH-GR-SCOPE-ADV-L04"]
+      },
+      {
+        "id": "l04-tq-06",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "坐飞机太贵了，一张票___要两千块，有时候要三千多。（ít nhất, 2 chữ）",
+        "accepted": ["至少", "最少"],
+        "explanation": "Hai nghìn là mức thấp nhất → **至少**.",
+        "theoryTags": ["ZH-GR-SCOPE-ADV-L04"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-BA-MEASURE-COMPLEMENT-L04",
+    "lessonId": "l04-shopping",
+    "kind": "grammar",
+    "group": "Câu chữ 把",
+    "title": "Câu chữ 把 (3): 把 + O + V + bổ ngữ động lượng / thời lượng",
+    "anchor": "ba-bo-ngu-dong-luong-thoi-luong",
+    "summary": "**S + 把 + O + V + (了) + 一下 / 两遍 / 半天**: nói đã xử lý một đối tượng **xác định** bao nhiêu lần hoặc trong bao lâu.",
+    "intro": "Câu 把 không được kết thúc bằng một động từ trơ trọi. Ngoài bổ ngữ kết quả, hướng bạn đã gặp, phần đi sau động từ còn có thể là **số lần** (一次, 两遍, 一下) hoặc **thời gian** (半天, 一个小时).",
+    "forms": [
+      { "label": "Động lượng", "pattern": "S + 把 + O + V + 了 + 一下 / 一次 / 两遍" },
+      { "label": "Thời lượng", "pattern": "S + 把 + O + V + 了 + 半个小时 / 半天 / 三天" },
+      { "label": "Đề nghị", "pattern": "请 / 你 + 把 + O + V + 一下" },
+      { "label": "Phủ định", "pattern": "S + 没 / 别 + 把 + O + V + …" }
+    ],
+    "usage": [
+      "Tân ngữ sau 把 phải **xác định**: 这件毛衣, 那张广告, 价格… (người nghe biết là cái nào).",
+      "Bổ ngữ lượng đứng **sau động từ**; 了 đứng giữa động từ và bổ ngữ: 看**了**两遍.",
+      "**下 / 次 / 遍 / 趟** đếm số lần; **遍** nhấn mạnh làm trọn từ đầu đến cuối.",
+      "Phó từ phủ định, động từ năng nguyện (没, 别, 应该, 想) đứng **trước 把**."
+    ],
+    "examples": [
+      { "text": "我把价格看了两遍。", "pinyin": "Wǒ bǎ jiàgé kànle liǎng biàn.", "translation": "Tôi đã xem giá hai lượt." },
+      { "text": "请您把这件外套试一下。", "pinyin": "Qǐng nín bǎ zhè jiàn wàitào shì yíxià.", "translation": "Mời anh/chị thử chiếc áo khoác này một chút." },
+      { "text": "他把那台电脑检查了半个小时。", "pinyin": "Tā bǎ nà tái diànnǎo jiǎnchále bàn ge xiǎoshí.", "translation": "Anh ấy kiểm tra chiếc máy tính đó nửa tiếng." },
+      { "text": "售票员把时间又说了一次。", "pinyin": "Shòupiàoyuán bǎ shíjiān yòu shuōle yí cì.", "translation": "Nhân viên bán vé nói lại thời gian một lần nữa." },
+      { "text": "妈妈把那些袜子洗了两次。", "pinyin": "Māma bǎ nàxiē wàzi xǐle liǎng cì.", "translation": "Mẹ giặt chỗ tất đó hai lần." }
+    ],
+    "contrasts": [
+      { "title": "Câu thường vs câu 把", "text": "我看了两遍广告 chỉ kể mình làm gì. 我把那个广告看了两遍 nhấn mạnh **cách xử lý** một quảng cáo cụ thể." },
+      { "title": "Bổ ngữ lượng trong câu 把 và câu thường", "text": "Câu thường: 我看了两遍**这本书** (tân ngữ đứng sau bổ ngữ). Câu 把: 我**把这本书**看了两遍 (tân ngữ chuyển lên trước, sau bổ ngữ không còn gì)." }
+    ],
+    "commonErrors": [
+      { "wrong": "我把价格两遍看了。", "right": "我把价格看了两遍。", "explain": "Số lần đứng **sau động từ**. Người Việt nói \"xem hai lần\" nên trật tự này phải giữ, không đảo lên trước." },
+      { "wrong": "你把这件衣服试。", "right": "你把这件衣服试一下。", "explain": "Câu 把 không được kết thúc bằng động từ một âm tiết trơ trọi; phải có thành phần đi kèm." },
+      { "wrong": "他把说明没看一遍就开始用了。", "right": "他没把说明看一遍就开始用了。", "explain": "**没** đứng trước 把, không đứng trước động từ." }
+    ],
+    "examTip": "**Viết P1**: cho từ 把, công thức an toàn là _他把 + đồ vật trong tranh + V + 了 + 一下 / 两遍_. **Nghe**: chú ý số lần, thời gian ở cuối câu, đó thường là đáp án.",
+    "scoringPhrases": ["我把……看了好几遍。", "请把……检查一下。"],
+    "quiz": [
+      {
+        "id": "l04-tq-07",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Chọn câu **đúng**:",
+        "options": [
+          "他把那双皮鞋试了两次。",
+          "他把那双皮鞋两次试了。",
+          "他试了把那双皮鞋两次。",
+          "他把两次那双皮鞋试了。"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "两次 phải đứng sau động từ 试.",
+          "2": "把 + tân ngữ phải đứng trước động từ.",
+          "3": "Sau 把 là tân ngữ, không chen số lần vào đó."
+        },
+        "explanation": "**S + 把 + O + V + 了 + số lần**.",
+        "theoryTags": ["ZH-GR-BA-MEASURE-COMPLEMENT-L04"]
+      },
+      {
+        "id": "l04-tq-08",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「他没把说明看一遍就开始用了。」 đặt 没 đúng vị trí.",
+        "answer": true,
+        "explanation": "Phủ định đứng **trước 把**.",
+        "theoryTags": ["ZH-GR-BA-MEASURE-COMPLEMENT-L04"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-BA-ADVERBIAL-L04",
+    "lessonId": "l04-shopping",
+    "kind": "grammar",
+    "group": "Câu chữ 把",
+    "title": "Câu chữ 把 (4): 把 + O + trạng ngữ + V",
+    "anchor": "ba-trang-ngu-dong-tu",
+    "summary": "**S + 把 + O + 状语 + V**: trạng ngữ (到处, 乱, 往……, 一……) đứng **giữa tân ngữ và động từ**, cho biết xử lý đối tượng bằng cách nào.",
+    "intro": "Ở mẫu này, thành phần làm câu 把 đầy đủ nằm **trước** động từ. Hay gặp khi nhắc nhở (đừng vứt lung tung) hoặc tả động tác nhanh gọn.",
+    "forms": [
+      { "label": "Cách thức", "pattern": "S + 别 + 把 + O + 乱 / 到处 + V" },
+      { "label": "Hướng", "pattern": "S + 把 + O + 往 + nơi chốn + 一 + V" },
+      { "label": "Động tác nhanh gọn", "pattern": "S + 把 + O + 一 + V，(就) + …" },
+      { "label": "Đối tượng", "pattern": "S + 把 + O + 对着 / 跟…… + V" }
+    ],
+    "usage": [
+      "Trạng ngữ hay gặp: **乱** (bừa), **到处** (khắp nơi), **往** + nơi chốn, **对着** + vật, **一** + động từ.",
+      "**一 + V** diễn tả một động tác làm dứt khoát, thường có hành động tiếp theo: 把帽子一戴就走了.",
+      "**别 / 不要** đứng **trước 把** khi nhắc nhở: 别把纸巾乱扔.",
+      "Tân ngữ vẫn phải xác định."
+    ],
+    "examples": [
+      { "text": "你别把纸巾到处扔。", "pinyin": "Nǐ bié bǎ zhǐjīn dàochù rēng.", "translation": "Bạn đừng vứt khăn giấy khắp nơi." },
+      { "text": "他把钱往包里一放，就走了。", "pinyin": "Tā bǎ qián wǎng bāo li yí fàng, jiù zǒu le.", "translation": "Anh ấy nhét tiền vào túi rồi đi luôn." },
+      { "text": "请把手机对着这儿扫一下。", "pinyin": "Qǐng bǎ shǒujī duìzhe zhèr sǎo yíxià.", "translation": "Mời đưa điện thoại vào đây quét một cái." },
+      { "text": "他把外套一脱，就去帮忙了。", "pinyin": "Tā bǎ wàitào yì tuō, jiù qù bāngmáng le.", "translation": "Anh ấy cởi phắt áo khoác rồi đi giúp." },
+      { "text": "不要把用过的袋子乱放。", "pinyin": "Búyào bǎ yòngguo de dàizi luàn fàng.", "translation": "Đừng để bừa những cái túi đã dùng." }
+    ],
+    "contrasts": [
+      { "title": "把 (3) vs 把 (4)", "text": "Mẫu (3): thành phần bổ sung đứng **sau** động từ (把房间看了一遍). Mẫu (4): thành phần bổ sung đứng **trước** động từ (别把东西乱放)." },
+      { "title": "乱 vs 到处", "text": "**乱** nhấn mạnh làm **không theo trật tự**; **到处** nhấn mạnh **ở nhiều nơi**. Có thể dùng liền: 到处乱扔." }
+    ],
+    "commonErrors": [
+      { "wrong": "你别把东西扔到处。", "right": "你别把东西到处扔。", "explain": "**到处** là trạng ngữ, đứng **trước** động từ. Người Việt dễ nói theo trật tự \"vứt khắp nơi\"." },
+      { "wrong": "你把别纸巾乱扔。", "right": "你别把纸巾乱扔。", "explain": "**别** đứng trước 把." },
+      { "wrong": "他把钱一放往包里。", "right": "他把钱往包里一放。", "explain": "Trạng ngữ chỉ hướng đứng **sau tân ngữ của 把**, trước động từ, không đặt cuối câu." }
+    ],
+    "examTip": "**Viết P1** và câu sắp xếp từ: thứ tự cố định là **S → 别/没 → 把 + O → trạng ngữ → V**. Xếp theo đúng chuỗi này.",
+    "scoringPhrases": ["请不要把……到处乱扔。", "他把……一放，就……"],
+    "quiz": [
+      {
+        "id": "l04-tq-09",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Chọn câu **đúng**:",
+        "options": [
+          "别乱把衣服放。",
+          "把衣服别乱放。",
+          "别把衣服放到处。",
+          "别把衣服乱放。"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "乱 phải đứng sau tân ngữ, ngay trước 放.",
+          "1": "别 phải đứng trước 把.",
+          "2": "到处 là trạng ngữ, phải đứng trước động từ."
+        },
+        "explanation": "**别 + 把 + O + trạng ngữ + V**.",
+        "theoryTags": ["ZH-GR-BA-ADVERBIAL-L04"]
+      },
+      {
+        "id": "l04-tq-10",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "他把帽子___桌子上一放，就坐下休息了。（về phía, lên: 1 chữ）",
+        "accepted": ["往"],
+        "explanation": "**往 + nơi chốn + 一 + V**: 往桌子上一放.",
+        "theoryTags": ["ZH-GR-BA-ADVERBIAL-L04"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-GOU-DE-L04",
+    "lessonId": "l04-shopping",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định",
+    "title": "够……的 — … ghê, khá là …",
+    "anchor": "gou-de",
+    "summary": "**够 + tính từ + 的**: nhấn mạnh mức độ **khá cao**, mang cảm xúc (than, trêu, ngạc nhiên). 够贵的 = đắt ghê.",
+    "intro": "Đây là cách nói khẩu ngữ rất tự nhiên khi bạn xem giá và thốt lên \"đắt ghê!\", \"bận dữ!\".",
+    "forms": [
+      { "label": "Cảm thán", "pattern": "Chủ ngữ + (可) 够 + Tính từ + 的" },
+      { "label": "Cụm tâm lý", "pattern": "Chủ ngữ + 够 + 让人 + V + 的" }
+    ],
+    "usage": [
+      "**够** ở đây là phó từ, nghĩa \"khá, thật là\"; **的** ở cuối câu thường không bỏ.",
+      "Không thêm 很, 非常, 太 trước tính từ.",
+      "Hay dùng khi than phiền hoặc cảm thán: 够贵的, 够忙的, 够远的, 够麻烦的.",
+      "Dùng trong văn nói; bài viết trang trọng nên dùng 相当, 非常."
+    ],
+    "examples": [
+      { "text": "这双皮鞋够贵的！", "pinyin": "Zhè shuāng píxié gòu guì de!", "translation": "Đôi giày da này đắt ghê!" },
+      { "text": "今天市场里的人够多的。", "pinyin": "Jīntiān shìchǎng li de rén gòu duō de.", "translation": "Hôm nay người trong chợ đông ghê." },
+      { "text": "你一天逛了六个商店，够累的吧？", "pinyin": "Nǐ yì tiān guàngle liù ge shāngdiàn, gòu lèi de ba?", "translation": "Một ngày bạn dạo sáu cửa hàng, chắc mệt lắm nhỉ?" },
+      { "text": "退货要填这么多表，够麻烦的。", "pinyin": "Tuìhuò yào tián zhème duō biǎo, gòu máfan de.", "translation": "Trả hàng phải điền nhiều biểu mẫu thế này, phiền thật." }
+    ],
+    "contrasts": [
+      { "title": "够……的 vs 不够…… / ……不够", "text": "**够贵的** = đắt ghê (nhấn mạnh). **不够大** = chưa đủ to. **钱不够** = tiền không đủ. Nhìn có 的 ở cuối và giọng cảm thán để phân biệt." },
+      { "title": "够……的 vs 太……了", "text": "**太贵了** thường là \"đắt quá (mức chấp nhận được)\". **够贵的** là \"đắt đấy, đắt ghê\", thiên về nhận xét có cảm xúc." }
+    ],
+    "commonErrors": [
+      { "wrong": "这件毛衣够很贵的。", "right": "这件毛衣够贵的。", "explain": "够 đã chỉ mức độ, không thêm **很**." },
+      { "wrong": "这件外套贵够的。", "right": "这件外套够贵的。", "explain": "**够** đứng trước tính từ khi nhấn mạnh mức độ, không đặt sau." }
+    ],
+    "examTip": "**Nghe**: nghe 够……的 là người nói đang **chê hoặc than**, không phải nói \"đủ\". Câu hỏi thái độ thường dựa vào đây.",
+    "scoringPhrases": ["……够贵的！"],
+    "quiz": [
+      {
+        "id": "l04-tq-11",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "“一个帽子八百块，够贵的！” 说话人是什么意思？",
+        "options": ["钱够了", "帽子很贵", "帽子不贵", "钱不够买两个"],
+        "answer": 1,
+        "optionNotes": {
+          "0": "够 ở đây không nói tiền đủ.",
+          "2": "Ngược với ý cảm thán.",
+          "3": "Câu không nhắc đến việc mua hai cái."
+        },
+        "explanation": "**够贵的** = đắt ghê.",
+        "theoryTags": ["ZH-GR-GOU-DE-L04"]
+      },
+      {
+        "id": "l04-tq-12",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「超市里的人够非常多的。」 đúng ngữ pháp.",
+        "answer": false,
+        "explanation": "Không dùng 够 cùng 非常. Đúng: 超市里的人够多的。",
+        "theoryTags": ["ZH-GR-GOU-DE-L04"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-BU-ZENME-L04",
+    "lessonId": "l04-shopping",
+    "kind": "grammar",
+    "group": "Cụm cố định",
+    "title": "不怎么 — không … lắm, ít khi",
+    "anchor": "bu-zenme",
+    "summary": "**不怎么 + tính từ / động từ** làm nhẹ ý phủ định: không … lắm, không mấy khi.",
+    "intro": "Khi không muốn nói thẳng \"không thích\", \"không tốt\", người Trung dùng 不怎么 cho mềm hơn. Ở đây 怎么 **không** mang nghĩa hỏi \"thế nào\".",
+    "forms": [
+      { "label": "Mức độ", "pattern": "S + 不怎么 + Tính từ" },
+      { "label": "Tâm lý", "pattern": "S + 不怎么 + 喜欢 / 想 / 愿意 + …" },
+      { "label": "Tần suất", "pattern": "S + 不怎么 + Động từ (ít khi)" }
+    ],
+    "usage": [
+      "Với tính từ và động từ tâm lý: nghĩa là **không … lắm** (不怎么贵, 不怎么喜欢).",
+      "Với động từ hành động: thường là **ít khi** (我不怎么网购).",
+      "Không thêm 很, 太 sau 不怎么.",
+      "Với sự việc đã qua dùng **没怎么**: 昨天我没怎么花钱."
+    ],
+    "examples": [
+      { "text": "这个牌子的价格不怎么高。", "pinyin": "Zhège páizi de jiàgé bù zěnme gāo.", "translation": "Giá của hiệu này không cao lắm." },
+      { "text": "我爸爸不怎么喜欢逛街。", "pinyin": "Wǒ bàba bù zěnme xǐhuan guàngjiē.", "translation": "Bố tôi không thích dạo phố lắm." },
+      { "text": "我现在不怎么用现金了。", "pinyin": "Wǒ xiànzài bù zěnme yòng xiànjīn le.", "translation": "Bây giờ tôi ít dùng tiền mặt rồi." },
+      { "text": "那家店的东西质量不怎么好。", "pinyin": "Nà jiā diàn de dōngxi zhìliàng bù zěnme hǎo.", "translation": "Chất lượng đồ của tiệm đó không tốt lắm." }
+    ],
+    "contrasts": [
+      { "title": "不怎么 vs 怎么不", "text": "**不怎么贵** = không đắt lắm. **怎么不买？** = sao lại không mua? (câu hỏi)." },
+      { "title": "不怎么 vs 不太", "text": "Gần nghĩa với tính từ (不太贵 = 不怎么贵). 不怎么 khẩu ngữ hơn và còn diễn đạt được **tần suất** (不怎么去 = ít đi)." }
+    ],
+    "commonErrors": [
+      { "wrong": "这件衣服不怎么很好看。", "right": "这件衣服不怎么好看。", "explain": "Sau 不怎么 không thêm **很**." },
+      { "wrong": "我怎么不喜欢网购。（想说“không thích lắm”）", "right": "我不怎么喜欢网购。", "explain": "Đảo thành 怎么不 là đổi nghĩa thành câu hỏi \"sao lại không\"." }
+    ],
+    "examTip": "**Nghe / Đọc**: 不怎么 = ý **phủ định nhẹ**. Nghe 价格不怎么高 thì đáp án đúng là \"rẻ vừa phải / không đắt\", đừng chọn \"đắt\".",
+    "scoringPhrases": ["我平时不怎么……"],
+    "quiz": [
+      {
+        "id": "l04-tq-13",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "“我不怎么看广告。” 的意思是：",
+        "options": ["我不知道怎么看广告", "我为什么不看广告", "我很少看广告", "我从来都看广告"],
+        "answer": 2,
+        "optionNotes": {
+          "0": "怎么 ở đây không mang nghĩa \"làm thế nào\".",
+          "1": "Đó là nghĩa của 我怎么不看广告.",
+          "3": "Ngược nghĩa."
+        },
+        "explanation": "**不怎么 + động từ** = ít khi.",
+        "theoryTags": ["ZH-GR-BU-ZENME-L04"]
+      },
+      {
+        "id": "l04-tq-14",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "这家商店东西少，样子也旧，所以顾客___多。（không … lắm, 3 chữ）",
+        "accepted": ["不怎么"],
+        "explanation": "**不怎么多** = không đông lắm.",
+        "theoryTags": ["ZH-GR-BU-ZENME-L04"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-BUSHI-JIUSHI-L04",
+    "lessonId": "l04-shopping",
+    "kind": "grammar",
+    "group": "Liên từ (关联词)",
+    "title": "不是……，就是…… — không … thì …",
+    "anchor": "bu-shi-jiu-shi",
+    "summary": "Câu phức **lựa chọn**: **不是 A，就是 B** = chỉ có một trong hai, không A thì B.",
+    "intro": "Dùng khi nói về hai khả năng thay nhau: cuối tuần nếu không đi dạo phố thì cũng mua hàng online.",
+    "forms": [
+      { "label": "Cùng chủ ngữ", "pattern": "S + 不是 + A，就是 + B" },
+      { "label": "Khác chủ ngữ", "pattern": "不是 + S1 + …，就是 + S2 + …" }
+    ],
+    "usage": [
+      "A và B nên **cùng loại** (động từ với động từ, danh từ với danh từ).",
+      "Ý của câu: **ngoài A và B gần như không có khả năng khác**; cũng dùng để than một việc lặp đi lặp lại.",
+      "Cùng chủ ngữ → chủ ngữ đứng trước 不是. Khác chủ ngữ → 不是 đứng trước chủ ngữ thứ nhất.",
+      "就是 ở đây đi cặp với 不是, không thay bằng 而是."
+    ],
+    "examples": [
+      { "text": "周末她不是逛街，就是网购。", "pinyin": "Zhōumò tā búshì guàngjiē, jiùshì wǎnggòu.", "translation": "Cuối tuần cô ấy không dạo phố thì cũng mua hàng online." },
+      { "text": "他每次送的礼物不是帽子，就是袜子。", "pinyin": "Tā měi cì sòng de lǐwù búshì màozi, jiùshì wàzi.", "translation": "Lần nào quà anh ấy tặng không phải mũ thì cũng là tất." },
+      { "text": "不是你付钱，就是我付钱，别客气了。", "pinyin": "Búshì nǐ fù qián, jiùshì wǒ fù qián, bié kèqi le.", "translation": "Không bạn trả thì mình trả, đừng khách sáo nữa." },
+      { "text": "这家店不是太贵，就是质量不好。", "pinyin": "Zhè jiā diàn búshì tài guì, jiùshì zhìliàng bù hǎo.", "translation": "Tiệm này không đắt quá thì cũng chất lượng kém." }
+    ],
+    "contrasts": [
+      { "title": "不是…就是… vs 不是…而是…", "text": "**不是 A，就是 B**: đúng một trong hai (A hoặc B). **不是 A，而是 B**: phủ định A, khẳng định B (không phải A mà là B)." },
+      { "title": "不是…就是… vs 还是 / 或者", "text": "**还是** dùng trong câu hỏi lựa chọn; **或者** là \"hoặc\" thông thường; **不是…就是…** nhấn mạnh chỉ quanh quẩn hai khả năng đó." }
+    ],
+    "commonErrors": [
+      { "wrong": "周末我不是逛街，还是看电视。", "right": "周末我不是逛街，就是看电视。", "explain": "Cặp đúng là **不是…就是…**; 还是 dùng để hỏi." },
+      { "wrong": "不是他逛街，就是看电影。", "right": "他不是逛街，就是看电影。", "explain": "Cùng chủ ngữ → chủ ngữ đứng **trước** 不是." }
+    ],
+    "examTip": "**Đọc P3**: một vế bắt đầu bằng **就是…** thì vế trước nó phải có 不是. **Đọc P2**: đừng chọn đáp án khẳng định chắc chắn A, vì câu chỉ nói A hoặc B.",
+    "scoringPhrases": ["周末我不是……，就是……"],
+    "quiz": [
+      {
+        "id": "l04-tq-15",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "下班以后他很少出去玩儿，不是在超市买菜，___在家做饭。",
+        "options": ["就是", "而是", "还是", "但是"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "不是…而是… phủ định vế trước; câu này muốn nói anh ấy ít đi chơi vì quanh quẩn một trong hai việc, không phải phủ định việc mua thức ăn.",
+          "2": "还是 dùng trong câu hỏi lựa chọn.",
+          "3": "但是 chỉ ý ngược lại, không đi cặp với 不是."
+        },
+        "explanation": "Hai việc thay nhau → **不是…就是…**.",
+        "theoryTags": ["ZH-GR-BUSHI-JIUSHI-L04"]
+      },
+      {
+        "id": "l04-tq-16",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "「我买的不是毛衣，而是外套。」 có nghĩa là người nói mua một trong hai món, chưa chắc là món nào.",
+        "answer": false,
+        "explanation": "**不是…而是…** khẳng định vế sau: người nói mua **áo khoác**, không mua áo len.",
+        "theoryTags": ["ZH-GR-BUSHI-JIUSHI-L04"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-VO-L04",
+    "lessonId": "l04-shopping",
+    "kind": "vocabulary",
+    "group": "Từ vựng theo chủ đề",
+    "title": "Từ vựng: mua sắm, giá cả, thanh toán",
+    "anchor": "tu-vung-mua-sam",
+    "summary": "Học theo nhóm: **giá cả, thanh toán, nơi và người bán mua, quần áo đồ dùng**. Chú ý 打折, 费 / 费用 / 收费, 价格 / 价钱, 穿 / 戴 / 脱.",
+    "intro": "Danh sách đầy đủ nằm ở phần **Từ mới** của bài. Phần này nhóm lại và chỉ ra các từ dễ nhầm.",
+    "forms": [
+      { "label": "Giá cả", "pattern": "价格 · 价钱 · 低价 · 高价 · 打折 · 降价 · 免费 · 收费 · 费 · 费用" },
+      { "label": "Thanh toán", "pattern": "付 · 支付 · 结账 · 现金 · 零钱 · 扫码" },
+      { "label": "Mua bán", "pattern": "购物 · 购买 · 网购 · 逛 · 市场 · 顾客 · 售票员 · 商品 · 货 · 广告 · 推出 · 牌子 · 质量" },
+      { "label": "Quần áo, đồ dùng", "pattern": "毛衣 · 外套 · 皮鞋 · 袜子 · 帽子 · 眼镜 · 毛巾 · 纸巾 · 袋子 · 盒子" }
+    ],
+    "usage": [
+      "**Mặc, đội, cởi**: 穿 (毛衣, 外套, 皮鞋, 袜子); 戴 (帽子, 眼镜); 脱 (cởi quần áo, giày, tất).",
+      "**购物** là động từ không mang tân ngữ (去商场购物); **购买** mang tân ngữ (购买商品).",
+      "**付** dùng hằng ngày (付钱); **支付** trang trọng (支付费用, 手机支付); **结账** là tính tiền lúc xong, không mang tân ngữ chỉ tiền.",
+      "**适合** là động từ, mang tân ngữ: 这件外套适合你. Khác tính từ **合适**: 这件外套很合适.",
+      "**打折**: 打八折 = trả 80%; 打五折 = nửa giá."
+    ],
+    "examples": [
+      { "text": "你戴眼镜的样子很好看。", "pinyin": "Nǐ dài yǎnjìng de yàngzi hěn hǎokàn.", "translation": "Dáng bạn đeo kính trông rất đẹp." },
+      { "text": "商场推出了免费送货的活动。", "pinyin": "Shāngchǎng tuīchūle miǎnfèi sònghuò de huódòng.", "translation": "Trung tâm thương mại tung ra chương trình giao hàng miễn phí." },
+      { "text": "现在很多人用手机支付，不带现金。", "pinyin": "Xiànzài hěn duō rén yòng shǒujī zhīfù, bú dài xiànjīn.", "translation": "Bây giờ nhiều người thanh toán bằng điện thoại, không mang tiền mặt." },
+      { "text": "这个颜色很适合你。", "pinyin": "Zhège yánsè hěn shìhé nǐ.", "translation": "Màu này rất hợp với bạn." }
+    ],
+    "contrasts": [
+      { "title": "价格 vs 价钱", "text": "Cùng nghĩa \"giá\". **价格** dùng nhiều trong văn viết (商品价格); **价钱** khẩu ngữ (价钱不贵)." },
+      { "title": "费 / 费用 / 收费", "text": "**费** thường ghép sau danh từ (电话费, 送货费); **费用** là chi phí nói chung (生活费用); **收费** là động từ \"thu phí\"." },
+      { "title": "Bẫy Hán Việt", "text": "**质量** (chất lượng) khi nói hàng hóa đúng là chất lượng. **结账** (kết trướng) là **tính tiền**. **打折** không phải \"giảm bấy nhiêu phần\": 打九折 chỉ giảm 10%. **顾客** (cố khách) là **khách hàng** nói chung, không phải \"khách quen cũ\" (老顾客)." }
+    ],
+    "commonErrors": [
+      { "wrong": "天气很冷，你穿帽子吧。", "right": "天气很冷，你戴帽子吧。", "explain": "Tiếng Việt cũng phân biệt \"đội\"; mũ và kính dùng **戴**, không dùng 穿." },
+      { "wrong": "这件衣服很适合。", "right": "这件衣服很适合你。 / 这件衣服很合适。", "explain": "**适合** cần tân ngữ; không có tân ngữ thì dùng **合适**." },
+      { "wrong": "原价一百元，打八折以后是二十元。", "right": "原价一百元，打八折以后是八十元。", "explain": "打八折 = **trả 80%**, không phải giảm 80%." }
+    ],
+    "examTip": "**Đọc P1** hay kiểm tra cụm: 打折, 免费送货, 扫码支付, 质量好, 适合 + người. Học cả cụm.",
+    "quiz": [
+      {
+        "id": "l04-tq-17",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "一件毛衣原价二百元，现在打九折，应该付多少钱？",
+        "options": ["二十元", "九十元", "一百一十元", "一百八十元"],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đó là số tiền được giảm, không phải số phải trả.",
+          "1": "90 không phải 90% của 200.",
+          "2": "200 − 90 không phải cách tính giảm giá."
+        },
+        "explanation": "打九折 = trả 90% → 200 × 0,9 = 180.",
+        "theoryTags": ["ZH-VO-L04"]
+      },
+      {
+        "id": "l04-tq-18",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "进屋以后，他把外套___下来了。",
+        "options": ["戴", "脱", "逛", "付"],
+        "answer": 1,
+        "optionNotes": {
+          "0": "戴 là đeo, đội.",
+          "2": "逛 là đi dạo.",
+          "3": "付 là trả tiền."
+        },
+        "explanation": "Cởi áo → **脱**.",
+        "theoryTags": ["ZH-VO-L04"]
+      },
+      {
+        "id": "l04-tq-19",
+        "type": "true_false",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "statement": "Câu 「周末我们去商场购物衣服。」 đúng ngữ pháp.",
+        "answer": false,
+        "explanation": "**购物** không mang thêm tân ngữ. Nói 去商场购物 hoặc 去商场购买衣服.",
+        "theoryTags": ["ZH-VO-L04"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-LISTEN-P1-L04",
+    "lessonId": "l04-shopping",
+    "kind": "skill",
+    "group": "Kỹ năng Nghe",
+    "title": "Chiến thuật Nghe Phần 1 — hội thoại mua sắm, giá tiền",
+    "anchor": "nghe-p1-mua-sam",
+    "summary": "Nghe P1: hội thoại ngắn + 1 câu hỏi, chọn A–D. **Đọc trước phương án**, đoán loại câu hỏi, ghi con số và để ý lượt lời cuối.",
+    "intro": "Nghe Phần 1 gồm câu 1–14: câu 1–7 là hội thoại 2 lượt lời, câu 8–14 là 4 lượt lời, mỗi đoạn một câu hỏi. Chủ đề mua sắm thường xoay quanh giá, giảm giá, chất lượng, cách trả tiền và địa điểm.",
+    "forms": [
+      { "label": "Trước khi nghe", "pattern": "Đọc 4 phương án → đoán hỏi về giá / nơi chốn / hành động / thái độ" },
+      { "label": "Khi nghe", "pattern": "Ghi con số + từ khóa: 打折, 便宜, 贵, 共, 找, 至少" },
+      { "label": "Khi chọn", "pattern": "Trả lời đúng câu được hỏi: giá gốc hay giá phải trả, ai làm việc gì" }
+    ],
+    "usage": [
+      "Phương án toàn là **con số** → ghi mọi số nghe được kèm đơn vị; đáp án thường phải **tính một bước** (cộng, trừ, giảm giá).",
+      "Phương án là **địa điểm** → bắt từ khóa: 试一下, 结账, 售票员, 市场.",
+      "Phương án là **thái độ / nhận xét** → chú ý 够……的, 不怎么, 可是.",
+      "Thông tin có thể bị **sửa lại** ở lượt sau (可是, 不过, 还是) → lấy ý cuối cùng.",
+      "Không kịp thì chọn một đáp án rồi chuyển ngay sang câu sau."
+    ],
+    "examples": [
+      { "text": "女：这双鞋多少钱？男：原价三百，现在打八折。", "pinyin": "Nǚ: Zhè shuāng xié duōshao qián? Nán: Yuánjià sānbǎi, xiànzài dǎ bā zhé.", "translation": "Nữ: Đôi giày này bao nhiêu? Nam: Giá gốc 300, giờ còn 80%.", "note": "Hỏi giá hiện tại thì đáp án là 240, không phải 300." },
+      { "text": "男：我们去逛逛吧。女：我够累的，下次吧。", "pinyin": "Nán: Wǒmen qù guàngguang ba. Nǚ: Wǒ gòu lèi de, xià cì ba.", "translation": "Nam: Mình đi dạo đi. Nữ: Em mệt lắm rồi, để lần sau.", "note": "够累的 + 下次吧 = từ chối." }
+    ],
+    "contrasts": [
+      { "title": "买 (mǎi) vs 卖 (mài)", "text": "Khác nhau chỉ ở **thanh điệu**: 买 thanh 3 = mua, 卖 thanh 4 = bán. Nghe nhầm sẽ đảo ngược vai người nói." }
+    ],
+    "commonErrors": [
+      { "wrong": "Nghe thấy con số nào xuất hiện trong phương án thì chọn ngay.", "right": "Nghe hết, xem câu hỏi hỏi gì rồi mới chọn.", "explain": "Con số nghe thấy đầu tiên thường là **bẫy** (giá gốc, giá ở cửa hàng khác)." },
+      { "wrong": "Hiểu 打七折 là giảm 70%.", "right": "打七折 = trả 70%, tức giảm 30%.", "explain": "Thói quen nói \"giảm 70%\" của tiếng Việt dễ khiến tính ngược." }
+    ],
+    "examTip": "Trong lúc chờ câu tiếp theo, đọc trước phương án của câu sau. Với giá tiền, nhẩm phép tính ngay khi nghe, đừng đợi hết đoạn mới nhớ lại các con số.",
+    "quiz": [
+      {
+        "id": "l04-tq-20",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 3,
+        "prompt": "(Đọc như đang nghe) 男：这两条毛巾多少钱？女：一条十五，买两条少收五块。问：男的买两条要付多少钱？",
+        "options": ["二十五元", "三十元", "十五元", "三十五元"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "30 là giá trước khi bớt.",
+          "2": "15 là giá một chiếc.",
+          "3": "Phải trừ 5 chứ không cộng."
+        },
+        "explanation": "15 × 2 − 5 = **25**.",
+        "theoryTags": ["ZH-SK-LISTEN-P1-L04"]
+      },
+      {
+        "id": "l04-tq-21",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "(Đọc như đang nghe) 女：您好，一共九十八元。您付现金还是扫码？男：扫码吧。问：他们最可能在做什么？",
+        "options": ["看广告", "结账", "试衣服", "换零钱"],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Không có thông tin quảng cáo.",
+          "2": "Không nhắc việc mặc thử.",
+          "3": "Người nam chọn quét mã, không đổi tiền lẻ."
+        },
+        "explanation": "一共九十八元 + hỏi cách trả tiền → đang **tính tiền**.",
+        "theoryTags": ["ZH-SK-LISTEN-P1-L04", "ZH-VO-L04"]
+      }
+    ]
+  }
+]

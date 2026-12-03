@@ -1,0 +1,755 @@
+{
+  "id": "l15-money",
+  "objectives": [
+    "Dùng được **45 từ** của bài để nói về thu nhập, chi tiêu, làm ăn và đọc số liệu.",
+    "Dùng **既然……，就……** để nêu một sự thật đã rõ rồi đưa ra đề nghị hoặc quyết định.",
+    "Dùng **X也得X，不X也得X** (không muốn cũng phải làm) và **X就是了** (cứ … là được) đúng ngữ cảnh, đúng giọng điệu.",
+    "Phân biệt **增加 / 增长**, **减少 / 降低 / 下降**, **缺 / 缺少**, **值 / 值得**; đọc đúng **增加了 (thêm bao nhiêu)** và **增加到 (lên đến bao nhiêu)**.",
+    "Làm **Đọc phần 2** với đoạn có số liệu: đọc câu hỏi trước, so sánh con số, loại phương án nói quá.",
+    "Viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về cách tiêu tiền, tiết kiệm."
+  ],
+  "warmUp": "Mỗi tháng bạn tiêu tiền vào những việc gì nhiều nhất? Có khoản nào **không muốn cũng phải trả** không? Nếu bạn của bạn than \"hết tiền rồi\", bạn khuyên gì? Thử trả lời bằng tiếng Việt trước, cuối bài bạn sẽ nói lại bằng tiếng Trung với **既然…就…** và **…就是了**.",
+  "vocab": [
+    {
+      "id": "l15-v01",
+      "word": "经济",
+      "pos": "n/adj",
+      "pinyin": "jīngjì",
+      "hanViet": "kinh tế",
+      "meaning": "kinh tế; (tính từ) tiết kiệm, đỡ tốn",
+      "example": "这几年，我家乡的经济发展得很快。",
+      "exampleTranslation": "Mấy năm nay kinh tế quê tôi phát triển rất nhanh.",
+      "collocations": [
+        "经济发展",
+        "经济问题"
+      ]
+    },
+    {
+      "id": "l15-v02",
+      "word": "生意",
+      "pos": "n",
+      "pinyin": "shēngyi",
+      "hanViet": "sinh ý",
+      "meaning": "việc buôn bán, làm ăn (KHÔNG phải \"sinh ý, ý tưởng\")",
+      "example": "天气热了，那家商店的生意好极了。",
+      "exampleTranslation": "Trời nóng lên, việc buôn bán của cửa hàng ấy tốt cực kỳ.",
+      "collocations": [
+        "做生意",
+        "生意很好"
+      ]
+    },
+    {
+      "id": "l15-v03",
+      "word": "竞争",
+      "pos": "v/n",
+      "pinyin": "jìngzhēng",
+      "hanViet": "cạnh tranh",
+      "meaning": "cạnh tranh; sự cạnh tranh",
+      "example": "现在卖手机的公司很多，竞争很厉害。",
+      "exampleTranslation": "Hiện nay nhiều công ty bán điện thoại, cạnh tranh rất gay gắt.",
+      "collocations": [
+        "互相竞争",
+        "竞争很大"
+      ]
+    },
+    {
+      "id": "l15-v04",
+      "word": "赚",
+      "pos": "v",
+      "pinyin": "zhuàn",
+      "hanViet": "trám",
+      "meaning": "kiếm (tiền), lãi",
+      "example": "哥哥暑假去打工，赚了不少钱。",
+      "exampleTranslation": "Anh trai đi làm thêm dịp hè, kiếm được khá nhiều tiền.",
+      "collocations": [
+        "赚钱",
+        "赚了不少"
+      ]
+    },
+    {
+      "id": "l15-v05",
+      "word": "收入",
+      "pos": "n/v",
+      "pinyin": "shōurù",
+      "hanViet": "thu nhập",
+      "meaning": "thu nhập; thu vào",
+      "example": "换了工作以后，他的收入比以前高了。",
+      "exampleTranslation": "Sau khi đổi việc, thu nhập của anh ấy cao hơn trước.",
+      "collocations": [
+        "收入很高",
+        "增加收入"
+      ]
+    },
+    {
+      "id": "l15-v06",
+      "word": "零花钱",
+      "pos": "n",
+      "pinyin": "línghuāqián",
+      "hanViet": "linh hoa tiền",
+      "meaning": "tiền tiêu vặt",
+      "example": "父母每个月给我三百块零花钱。",
+      "exampleTranslation": "Mỗi tháng bố mẹ cho tôi ba trăm tệ tiền tiêu vặt.",
+      "collocations": [
+        "给零花钱",
+        "省零花钱"
+      ]
+    },
+    {
+      "id": "l15-v07",
+      "word": "积累",
+      "pos": "v/n",
+      "pinyin": "jīlěi",
+      "hanViet": "tích lũy",
+      "meaning": "tích lũy; vốn tích lũy",
+      "example": "他在这家公司积累了很多经验。",
+      "exampleTranslation": "Anh ấy đã tích lũy được nhiều kinh nghiệm ở công ty này.",
+      "collocations": [
+        "积累经验",
+        "积累知识"
+      ]
+    },
+    {
+      "id": "l15-v08",
+      "word": "增加",
+      "pos": "v",
+      "pinyin": "zēngjiā",
+      "hanViet": "tăng gia",
+      "meaning": "tăng thêm, gia tăng (số lượng); KHÔNG phải \"tăng gia sản xuất\"",
+      "example": "今年来我们这儿旅游的人增加了很多。",
+      "exampleTranslation": "Năm nay khách đến chỗ chúng tôi du lịch tăng lên nhiều.",
+      "collocations": [
+        "增加收入",
+        "人数增加"
+      ]
+    },
+    {
+      "id": "l15-v09",
+      "word": "增长",
+      "pos": "v",
+      "pinyin": "zēngzhǎng",
+      "hanViet": "tăng trưởng",
+      "meaning": "tăng trưởng, tăng lên",
+      "example": "今年公司的收入增长得很快。",
+      "exampleTranslation": "Thu nhập của công ty năm nay tăng rất nhanh.",
+      "collocations": [
+        "经济增长",
+        "增长知识"
+      ]
+    },
+    {
+      "id": "l15-v10",
+      "word": "减",
+      "pos": "v",
+      "pinyin": "jiǎn",
+      "hanViet": "giảm",
+      "meaning": "trừ; giảm, bớt",
+      "example": "十减三等于七。",
+      "exampleTranslation": "Mười trừ ba bằng bảy.",
+      "collocations": [
+        "减价",
+        "减一半"
+      ]
+    },
+    {
+      "id": "l15-v11",
+      "word": "减少",
+      "pos": "v",
+      "pinyin": "jiǎnshǎo",
+      "hanViet": "giảm thiểu",
+      "meaning": "giảm bớt, giảm đi (số lượng)",
+      "example": "为了省钱，我减少了在外面吃饭的次数。",
+      "exampleTranslation": "Để tiết kiệm, tôi đã giảm số lần ăn ngoài.",
+      "collocations": [
+        "减少花钱",
+        "减少污染"
+      ]
+    },
+    {
+      "id": "l15-v12",
+      "word": "降低",
+      "pos": "v",
+      "pinyin": "jiàngdī",
+      "hanViet": "giáng đê",
+      "meaning": "hạ thấp, làm giảm (giá, mức, yêu cầu)",
+      "example": "为了让更多人买得起，商店降低了价格。",
+      "exampleTranslation": "Để nhiều người mua nổi hơn, cửa hàng đã hạ giá.",
+      "collocations": [
+        "降低价格",
+        "降低要求"
+      ]
+    },
+    {
+      "id": "l15-v13",
+      "word": "下降",
+      "pos": "v",
+      "pinyin": "xiàjiàng",
+      "hanViet": "hạ giáng",
+      "meaning": "giảm xuống, tụt xuống",
+      "example": "这个月水果的价格下降了。",
+      "exampleTranslation": "Giá hoa quả tháng này đã giảm.",
+      "collocations": [
+        "价格下降",
+        "人数下降"
+      ]
+    },
+    {
+      "id": "l15-v14",
+      "word": "大大",
+      "pos": "adv",
+      "pinyin": "dàdà",
+      "hanViet": "đại đại",
+      "meaning": "rất nhiều, đáng kể (bổ nghĩa động từ)",
+      "example": "网上购物大大方便了我们的生活。",
+      "exampleTranslation": "Mua sắm trên mạng làm cuộc sống của chúng ta tiện lợi hơn rất nhiều.",
+      "collocations": [
+        "大大提高",
+        "大大减少"
+      ]
+    },
+    {
+      "id": "l15-v15",
+      "word": "加快",
+      "pos": "v",
+      "pinyin": "jiākuài",
+      "hanViet": "gia khoái",
+      "meaning": "đẩy nhanh, tăng tốc",
+      "example": "时间不多了，我们得加快速度。",
+      "exampleTranslation": "Không còn nhiều thời gian, chúng ta phải tăng tốc.",
+      "collocations": [
+        "加快速度",
+        "加快发展"
+      ]
+    },
+    {
+      "id": "l15-v16",
+      "word": "加强",
+      "pos": "v",
+      "pinyin": "jiāqiáng",
+      "hanViet": "gia cường",
+      "meaning": "tăng cường, đẩy mạnh",
+      "example": "公司打算加强对新人的管理。",
+      "exampleTranslation": "Công ty định tăng cường quản lý nhân viên mới.",
+      "collocations": [
+        "加强管理",
+        "加强锻炼"
+      ]
+    },
+    {
+      "id": "l15-v17",
+      "word": "数",
+      "pos": "n",
+      "pinyin": "shù",
+      "hanViet": "số",
+      "meaning": "con số, số (khi làm động từ đọc shǔ: đếm)",
+      "example": "请把参加活动的人数写在这儿，这个数很重要。",
+      "exampleTranslation": "Hãy ghi số người tham gia vào đây, con số này rất quan trọng.",
+      "collocations": [
+        "一个数",
+        "人数"
+      ]
+    },
+    {
+      "id": "l15-v18",
+      "word": "数字",
+      "pos": "n",
+      "pinyin": "shùzì",
+      "hanViet": "số tự",
+      "meaning": "chữ số, con số",
+      "example": "中国人很喜欢“八”这个数字。",
+      "exampleTranslation": "Người Trung Quốc rất thích con số \"tám\".",
+      "collocations": [
+        "电话号码的数字",
+        "一个数字"
+      ]
+    },
+    {
+      "id": "l15-v19",
+      "word": "数量",
+      "pos": "n",
+      "pinyin": "shùliàng",
+      "hanViet": "số lượng",
+      "meaning": "số lượng",
+      "example": "我们不但要看数量，还要看质量。",
+      "exampleTranslation": "Chúng ta không chỉ phải xem số lượng mà còn phải xem chất lượng.",
+      "collocations": [
+        "数量很大",
+        "增加数量"
+      ]
+    },
+    {
+      "id": "l15-v20",
+      "word": "人数",
+      "pos": "n",
+      "pinyin": "rénshù",
+      "hanViet": "nhân số",
+      "meaning": "số người",
+      "example": "报名的人数比去年多。",
+      "exampleTranslation": "Số người đăng ký đông hơn năm ngoái.",
+      "collocations": [
+        "报名人数",
+        "人数有限"
+      ]
+    },
+    {
+      "id": "l15-v21",
+      "word": "大量",
+      "pos": "adj",
+      "pinyin": "dàliàng",
+      "hanViet": "đại lượng",
+      "meaning": "số lượng lớn, rất nhiều (KHÔNG phải \"đại lượng\" trong toán)",
+      "example": "做这个调查需要大量的时间。",
+      "exampleTranslation": "Làm cuộc khảo sát này cần rất nhiều thời gian.",
+      "collocations": [
+        "大量的钱",
+        "大量增加"
+      ]
+    },
+    {
+      "id": "l15-v22",
+      "word": "少量",
+      "pos": "adj",
+      "pinyin": "shǎoliàng",
+      "hanViet": "thiểu lượng",
+      "meaning": "số lượng ít, một ít",
+      "example": "做菜的时候，只需要放少量的盐。",
+      "exampleTranslation": "Khi nấu ăn chỉ cần cho một ít muối.",
+      "collocations": [
+        "少量的水",
+        "少量现金"
+      ]
+    },
+    {
+      "id": "l15-v23",
+      "word": "多数",
+      "pos": "n",
+      "pinyin": "duōshù",
+      "hanViet": "đa số",
+      "meaning": "đa số, phần lớn",
+      "example": "多数学生每个月都有零花钱。",
+      "exampleTranslation": "Đa số học sinh tháng nào cũng có tiền tiêu vặt.",
+      "collocations": [
+        "大多数",
+        "多数人"
+      ]
+    },
+    {
+      "id": "l15-v24",
+      "word": "少数",
+      "pos": "n",
+      "pinyin": "shǎoshù",
+      "hanViet": "thiểu số",
+      "meaning": "số ít, thiểu số",
+      "example": "只有少数人不同意这个计划。",
+      "exampleTranslation": "Chỉ có số ít người không đồng ý kế hoạch này.",
+      "collocations": [
+        "少数人",
+        "极少数"
+      ]
+    },
+    {
+      "id": "l15-v25",
+      "word": "许多",
+      "pos": "num",
+      "pinyin": "xǔduō",
+      "hanViet": "hứa đa",
+      "meaning": "nhiều, rất nhiều",
+      "example": "许多年轻人喜欢用手机付钱。",
+      "exampleTranslation": "Nhiều người trẻ thích trả tiền bằng điện thoại.",
+      "collocations": [
+        "许多人",
+        "许多问题"
+      ]
+    },
+    {
+      "id": "l15-v26",
+      "word": "日期",
+      "pos": "n",
+      "pinyin": "rìqī",
+      "hanViet": "nhật kỳ",
+      "meaning": "ngày tháng (cụ thể)",
+      "example": "请在表上写好今天的日期。",
+      "exampleTranslation": "Vui lòng ghi ngày hôm nay vào biểu mẫu.",
+      "collocations": [
+        "出发日期",
+        "生产日期"
+      ]
+    },
+    {
+      "id": "l15-v27",
+      "word": "月份",
+      "pos": "n",
+      "pinyin": "yuèfèn",
+      "hanViet": "nguyệt phần",
+      "meaning": "tháng (nói về một tháng nào đó)",
+      "example": "七八月份来这儿旅游的人最多。",
+      "exampleTranslation": "Khoảng tháng bảy, tháng tám là lúc đông khách du lịch nhất.",
+      "collocations": [
+        "几月份",
+        "十二月份"
+      ]
+    },
+    {
+      "id": "l15-v28",
+      "word": "年底",
+      "pos": "n",
+      "pinyin": "niándǐ",
+      "hanViet": "niên để",
+      "meaning": "cuối năm",
+      "example": "年底的时候，商场常常打折。",
+      "exampleTranslation": "Dịp cuối năm các trung tâm thương mại thường giảm giá.",
+      "collocations": [
+        "今年年底",
+        "年底以前"
+      ]
+    },
+    {
+      "id": "l15-v29",
+      "word": "期",
+      "pos": "m",
+      "pinyin": "qī",
+      "hanViet": "kỳ",
+      "meaning": "kỳ, khóa, số (lượng từ cho thứ chia theo đợt)",
+      "example": "这个汉语班的第三期下个月开始。",
+      "exampleTranslation": "Khóa thứ ba của lớp tiếng Trung này bắt đầu tháng sau.",
+      "collocations": [
+        "第一期",
+        "学期"
+      ]
+    },
+    {
+      "id": "l15-v30",
+      "word": "标准",
+      "pos": "n/adj",
+      "pinyin": "biāozhǔn",
+      "hanViet": "tiêu chuẩn",
+      "meaning": "tiêu chuẩn; (tính từ) chuẩn",
+      "example": "每个人买东西的标准都不一样。",
+      "exampleTranslation": "Tiêu chuẩn mua đồ của mỗi người đều khác nhau.",
+      "collocations": [
+        "生活标准",
+        "发音很标准"
+      ]
+    },
+    {
+      "id": "l15-v31",
+      "word": "基本",
+      "pos": "adj/adv",
+      "pinyin": "jīběn",
+      "hanViet": "cơ bản",
+      "meaning": "cơ bản; về cơ bản",
+      "example": "吃饭和住房是生活中最基本的花费。",
+      "exampleTranslation": "Ăn và ở là những khoản chi cơ bản nhất trong cuộc sống.",
+      "collocations": [
+        "基本要求",
+        "基本工资"
+      ]
+    },
+    {
+      "id": "l15-v32",
+      "word": "基本上",
+      "pos": "adv",
+      "pinyin": "jīběnshàng",
+      "hanViet": "cơ bản thượng",
+      "meaning": "về cơ bản, hầu như",
+      "example": "我每个月的工资基本上都花完了。",
+      "exampleTranslation": "Lương hằng tháng của tôi hầu như tiêu hết.",
+      "collocations": [
+        "基本上都",
+        "基本上没有"
+      ]
+    },
+    {
+      "id": "l15-v33",
+      "word": "实际",
+      "pos": "adj/n",
+      "pinyin": "shíjì",
+      "hanViet": "thực tế",
+      "meaning": "thực tế, có thật; sát thực tế",
+      "example": "买东西以前，要想想自己的实际需要。",
+      "exampleTranslation": "Trước khi mua đồ, nên nghĩ xem mình thực sự cần gì.",
+      "collocations": [
+        "实际情况",
+        "实际收入"
+      ]
+    },
+    {
+      "id": "l15-v34",
+      "word": "实际上",
+      "pos": "adv",
+      "pinyin": "shíjìshàng",
+      "hanViet": "thực tế thượng",
+      "meaning": "trên thực tế, thật ra",
+      "example": "这件衣服看起来很贵，实际上很便宜。",
+      "exampleTranslation": "Chiếc áo này trông có vẻ đắt, thật ra rất rẻ.",
+      "collocations": [
+        "实际上并不",
+        "实际上是"
+      ]
+    },
+    {
+      "id": "l15-v35",
+      "word": "结果",
+      "pos": "n/conj",
+      "pinyin": "jiéguǒ",
+      "hanViet": "kết quả",
+      "meaning": "kết quả; (liên từ) rốt cuộc, thế là",
+      "example": "他不听别人的话，结果钱都没了。",
+      "exampleTranslation": "Anh ấy không nghe lời người khác, rốt cuộc mất hết tiền.",
+      "collocations": [
+        "考试结果",
+        "调查结果"
+      ]
+    },
+    {
+      "id": "l15-v36",
+      "word": "总结",
+      "pos": "v/n",
+      "pinyin": "zǒngjié",
+      "hanViet": "tổng kết",
+      "meaning": "tổng kết; bản tổng kết",
+      "example": "年底了，经理让大家总结一下今年的工作。",
+      "exampleTranslation": "Cuối năm rồi, giám đốc bảo mọi người tổng kết công việc năm nay.",
+      "collocations": [
+        "工作总结",
+        "总结经验"
+      ]
+    },
+    {
+      "id": "l15-v37",
+      "word": "值",
+      "pos": "v/adj",
+      "pinyin": "zhí",
+      "hanViet": "trị",
+      "meaning": "trị giá; đáng (giá)",
+      "example": "这双鞋才五十块，买得真值！",
+      "exampleTranslation": "Đôi giày này có năm mươi tệ, mua thật đáng!",
+      "collocations": [
+        "值多少钱",
+        "很值"
+      ]
+    },
+    {
+      "id": "l15-v38",
+      "word": "值得",
+      "pos": "v",
+      "pinyin": "zhídé",
+      "hanViet": "trị đắc",
+      "meaning": "đáng, xứng đáng (+ động từ)",
+      "example": "这本书很便宜，内容也好，值得买。",
+      "exampleTranslation": "Cuốn sách này rẻ, nội dung lại hay, đáng mua.",
+      "collocations": [
+        "值得买",
+        "值得学习"
+      ]
+    },
+    {
+      "id": "l15-v39",
+      "word": "缺",
+      "pos": "v",
+      "pinyin": "quē",
+      "hanViet": "khuyết",
+      "meaning": "thiếu",
+      "example": "我想买那台电脑，可是还缺五百块钱。",
+      "exampleTranslation": "Tôi muốn mua chiếc máy tính đó nhưng còn thiếu năm trăm tệ.",
+      "collocations": [
+        "缺钱",
+        "缺人"
+      ]
+    },
+    {
+      "id": "l15-v40",
+      "word": "缺少",
+      "pos": "v",
+      "pinyin": "quēshǎo",
+      "hanViet": "khuyết thiểu",
+      "meaning": "thiếu, thiếu hụt (thường là thứ cần thiết, trừu tượng)",
+      "example": "他刚开始做生意，还缺少经验。",
+      "exampleTranslation": "Anh ấy mới bắt đầu làm ăn, còn thiếu kinh nghiệm.",
+      "collocations": [
+        "缺少经验",
+        "缺少锻炼"
+      ]
+    },
+    {
+      "id": "l15-v41",
+      "word": "允许",
+      "pos": "v",
+      "pinyin": "yǔnxǔ",
+      "hanViet": "doãn hứa",
+      "meaning": "cho phép",
+      "example": "妈妈不允许我乱花钱。",
+      "exampleTranslation": "Mẹ không cho phép tôi tiêu tiền bừa bãi.",
+      "collocations": [
+        "不允许",
+        "得到允许"
+      ]
+    },
+    {
+      "id": "l15-v42",
+      "word": "列",
+      "pos": "v/m",
+      "pinyin": "liè",
+      "hanViet": "liệt",
+      "meaning": "liệt kê; lượng từ cho đoàn tàu, hàng dãy",
+      "example": "出门买东西以前，我会先列一个单子。",
+      "exampleTranslation": "Trước khi đi mua đồ, tôi thường liệt kê trước một danh sách.",
+      "collocations": [
+        "列计划",
+        "一列火车"
+      ]
+    },
+    {
+      "id": "l15-v43",
+      "word": "项",
+      "pos": "m",
+      "pinyin": "xiàng",
+      "hanViet": "hạng",
+      "meaning": "lượng từ: khoản, hạng mục, việc",
+      "example": "公司今年有一项重要的工作要做。",
+      "exampleTranslation": "Năm nay công ty có một công việc quan trọng phải làm.",
+      "collocations": [
+        "一项工作",
+        "一项调查"
+      ]
+    },
+    {
+      "id": "l15-v44",
+      "word": "片",
+      "pos": "m/n",
+      "pinyin": "piàn",
+      "hanViet": "phiến",
+      "meaning": "lượng từ: lát, miếng, viên (mỏng); vùng, khoảng",
+      "example": "早饭我只吃了两片面包，省了不少钱。",
+      "exampleTranslation": "Bữa sáng tôi chỉ ăn hai lát bánh mì, tiết kiệm được kha khá.",
+      "collocations": [
+        "一片面包",
+        "一片药"
+      ]
+    },
+    {
+      "id": "l15-v45",
+      "word": "既然",
+      "pos": "conj",
+      "pinyin": "jìrán",
+      "hanViet": "ký nhiên",
+      "meaning": "đã … (thì …), một khi đã",
+      "example": "既然你没带钱，今天就我请客吧。",
+      "exampleTranslation": "Bạn đã không mang tiền thì hôm nay để tôi mời nhé.",
+      "collocations": [
+        "既然……就……",
+        "既然如此"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l15-apply-1",
+      "title": "Viết đoạn văn về cách tiêu tiền của bạn (Viết phần 2)",
+      "mode": "writing",
+      "situation": "Câu lạc bộ tiếng Trung đang làm chuyên mục \"Tiền của bạn đi đâu?\". Bạn gửi một đoạn ngắn kể mình có tiền từ đâu, tiêu thế nào và định thay đổi gì.",
+      "prompt": "请以“我怎么花钱”为题写一段话：你的钱从哪儿来，主要花在哪些方面，以后打算怎么做。要求：不少于80字。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "既然……就……",
+        "基本上",
+        "减少 / 增加"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Nói rõ tiền đến từ đâu (工资, 零花钱, 打工…).",
+        "Nêu ít nhất **hai khoản chi**, có thể dùng **基本上** hoặc **多数**.",
+        "Có một câu **既然……，就……** nối một sự thật với quyết định của bạn.",
+        "Có kế hoạch cụ thể với **减少**, **增加** hoặc **积累**.",
+        "Dùng ít nhất 4 từ mới của bài."
+      ],
+      "modelAnswer": "我现在一边上学，一边打工，每个月的收入不太高。我的钱基本上花在吃饭、住房和买书上。以前我很喜欢在网上买东西，结果月底常常缺钱。既然收入不多，就应该好好计划。现在买东西以前，我会先列一个单子，只买实际需要的东西。我还打算减少在外面吃饭的次数，每个月存一点儿钱。虽然数量不大，但是慢慢积累，年底就能去旅游了。",
+      "modelNotes": "Bố cục: **nguồn tiền → khoản chi → vấn đề cũ → giải pháp → kết quả mong muốn**. Câu **既然收入不多，就应该好好计划** là bản lề chuyển từ vấn đề sang giải pháp. Chủ ngữ chung được lược ở vế sau nên câu gọn.",
+      "theoryTags": [
+        "ZH-GR-JIRAN-JIU-L15",
+        "ZH-VO-L15"
+      ]
+    },
+    {
+      "id": "l15-apply-2",
+      "title": "Trả lời câu hỏi về tiền tiêu vặt (đề nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Phần cuối đề nói yêu cầu trả lời câu hỏi. Đề cho mỗi câu chuẩn bị 3,5 phút, mỗi câu nói trong 2 phút. Hãy luyện một câu: ghi vài từ khóa rồi nói.",
+      "prompt": "你认为父母应该给孩子零花钱吗？为什么？请说说你的看法。",
+      "register": "informal",
+      "mustUse": [
+        "既然……就……",
+        "值得",
+        "……就是了"
+      ],
+      "checklist": [
+        "Câu đầu trả lời thẳng: **我认为应该 / 不应该……**",
+        "Nêu ít nhất **hai** lý do, nối bằng **首先……，其次……**.",
+        "Có **một ví dụ** của bản thân hoặc người quen.",
+        "Có câu **既然……，就……**.",
+        "Có lời khuyên với **……就是了** hoặc đánh giá với **值得**, rồi kết lại ý chính."
+      ],
+      "modelAnswer": "我认为父母应该给孩子零花钱，但是数量不要太多。首先，孩子有了自己的钱，才能学会怎么花钱。买什么、不买什么，他得自己决定。其次，这样可以让孩子知道赚钱不容易。比如说，我小时候每个星期有二十块零花钱。有一次我两天就花完了，结果后面几天什么都买不了。妈妈对我说：“钱既然花完了，就等下个星期吧。”从那以后，我买东西以前都会想一想值不值得。有的父母担心孩子乱花钱，我觉得多跟孩子聊一聊就是了。所以，给零花钱是一个很好的学习机会。",
+      "modelNotes": "Khung: **quan điểm → 首先 / 其次 → 比如说 + chuyện thật → trả lời ý lo ngại → 所以 kết luận**. Đoạn xử lý ý kiến trái chiều bằng **……就是了** nghe tự nhiên, nhẹ nhàng.",
+      "theoryTags": [
+        "ZH-GR-JIRAN-JIU-L15",
+        "ZH-GR-JIUSHILE-L15",
+        "ZH-VO-L15"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**既然……，就……**: vế đầu là sự thật **đã biết**, vế sau là đề nghị, quyết định hoặc câu hỏi vặn. Hai chủ ngữ khác nhau: **既然** đứng trước chủ ngữ 1, **就** đứng sau chủ ngữ 2.",
+      "**X也得X，不X也得X** (得 đọc **děi**): muốn hay không cũng phải làm; giọng cứng, không dùng để nhờ vả.",
+      "**……就是了**: cứ làm thế là xong, đừng lo; đặt cuối câu.",
+      "**增加了 / 减少了 + số** = phần chênh lệch; **增加到 / 下降到 + số** = mức đạt được.",
+      "**降低** thường có người làm giảm (降低价格); **下降** tự giảm, không mang tân ngữ chỉ vật (价格下降了).",
+      "**缺** hay đi với tiền, người, số tiền cụ thể; **缺少** hay đi với thứ cần thiết, trừu tượng (经验, 锻炼).",
+      "Bẫy Hán Việt: **生意** = việc buôn bán, **大量** = số lượng lớn, **增加** = tăng thêm.",
+      "Đọc đoạn số liệu: **câu hỏi trước → khoanh mốc thời gian và con số → xét chiều tăng giảm**."
+    ],
+    "phrases": [
+      {
+        "text": "既然买了，就别后悔了。",
+        "pinyin": "Jìrán mǎi le, jiù bié hòuhuǐ le.",
+        "translation": "Đã mua rồi thì đừng tiếc nữa."
+      },
+      {
+        "text": "这笔钱你交也得交，不交也得交。",
+        "pinyin": "Zhè bǐ qián nǐ jiāo yě děi jiāo, bù jiāo yě děi jiāo.",
+        "translation": "Khoản tiền này bạn muốn hay không cũng phải nộp."
+      },
+      {
+        "text": "钱不够的话，下次再买就是了。",
+        "pinyin": "Qián bú gòu de huà, xià cì zài mǎi jiùshì le.",
+        "translation": "Nếu không đủ tiền thì lần sau mua là được."
+      },
+      {
+        "text": "今年的收入比去年增加了百分之十。",
+        "pinyin": "Jīnnián de shōurù bǐ qùnián zēngjiāle bǎi fēn zhī shí.",
+        "translation": "Thu nhập năm nay tăng 10% so với năm ngoái."
+      },
+      {
+        "text": "我每个月的钱基本上够用。",
+        "pinyin": "Wǒ měi ge yuè de qián jīběnshàng gòu yòng.",
+        "translation": "Tiền hằng tháng của tôi về cơ bản đủ dùng."
+      },
+      {
+        "text": "这个价格很值，值得买。",
+        "pinyin": "Zhège jiàgé hěn zhí, zhídé mǎi.",
+        "translation": "Giá này rất hời, đáng mua."
+      },
+      {
+        "text": "做生意不能缺少经验。",
+        "pinyin": "Zuò shēngyi bù néng quēshǎo jīngyàn.",
+        "translation": "Làm ăn không thể thiếu kinh nghiệm."
+      },
+      {
+        "text": "看起来很多，实际上并不多。",
+        "pinyin": "Kàn qǐlái hěn duō, shíjìshàng bìng bù duō.",
+        "translation": "Trông thì nhiều, thật ra chẳng nhiều."
+      }
+    ]
+  }
+}

@@ -1,0 +1,586 @@
+[
+  {
+    "id": "s3-q01",
+    "type": "single_choice",
+    "skill": "writing",
+    "difficulty": 1,
+    "prompt": "Từ cho sẵn: **舒服**. Tranh: một người ngồi thoải mái trên ghế sofa. Câu nào đúng?",
+    "options": [
+      "这个沙发是很舒服。",
+      "这个沙发舒服很。",
+      "这个沙发坐着很舒服。",
+      "很舒服这个沙发坐着。"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Tính từ làm vị ngữ không cần 是.",
+      "1": "Phó từ mức độ 很 đứng trước tính từ.",
+      "3": "Chủ ngữ phải đứng đầu câu trong câu trần thuật này."
+    },
+    "explanation": "**S + V着 + 很 + Adj**: ngồi thấy rất thoải mái.",
+    "theoryTags": [
+      "ZH-ST-WRITE-SENTENCE-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W1"
+  },
+  {
+    "id": "s3-q02",
+    "type": "single_choice",
+    "skill": "writing",
+    "difficulty": 2,
+    "prompt": "Từ cho sẵn: **台**. Câu nào dùng đúng?",
+    "options": [
+      "我昨天看了一台电影。",
+      "他穿着一台新衬衫。",
+      "门口停着一台自行车。",
+      "办公室里新买了一台电脑。"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Phim đi với lượng từ 部 hoặc 场.",
+      "1": "Áo đi với 件.",
+      "2": "Xe đạp đi với lượng từ 辆, không dùng 台."
+    },
+    "explanation": "**台** dùng cho máy móc: 一台电脑, 一台冰箱.",
+    "theoryTags": [
+      "ZH-ST-WRITE-SENTENCE-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W1"
+  },
+  {
+    "id": "s3-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "Câu **我把钥匙忘。** cần sửa thế nào?",
+    "options": [
+      "我把钥匙忘在家里了。",
+      "我忘把钥匙。",
+      "我把忘钥匙了。",
+      "钥匙我把忘。"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "把 + tân ngữ phải đứng trước động từ, và động từ vẫn cần thành phần sau.",
+      "2": "Ngay sau 把 phải là tân ngữ.",
+      "3": "Động từ vẫn đứng trơ."
+    },
+    "explanation": "Sau động từ của câu 把 cần thành phần khác, ở đây là **在家里了**.",
+    "theoryTags": [
+      "ZH-GR-WRITE-BA-BEI-BI-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W1"
+  },
+  {
+    "id": "s3-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子是对的？",
+    "options": [
+      "弟弟的个子比去年很高。",
+      "弟弟的个子比去年高了很多。",
+      "弟弟的个子比去年非常高了。",
+      "弟弟的个子高了很多比去年。"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Câu 比 không dùng 很 trước tính từ.",
+      "2": "非常 cũng không dùng trong câu 比.",
+      "3": "比去年 phải đứng trước tính từ."
+    },
+    "explanation": "**A 比 B + Adj + 了 + 很多**: mức chênh lệch đặt sau tính từ.",
+    "theoryTags": [
+      "ZH-GR-WRITE-BA-BEI-BI-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W1"
+  },
+  {
+    "id": "s3-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Chuyển câu **风把我的帽子刮走了。** sang câu 被:",
+    "options": [
+      "风被我的帽子刮走了。",
+      "我的帽子被刮走了风。",
+      "我的帽子被风刮走了。",
+      "我的帽子被风刮。"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Đảo ngược bên chịu tác động và bên gây ra.",
+      "1": "Tác nhân 风 phải đứng ngay sau 被.",
+      "3": "Động từ cần bổ ngữ và 了 như câu gốc."
+    },
+    "explanation": "**Vật chịu tác động + 被 + tác nhân + V + bổ ngữ + 了**.",
+    "theoryTags": [
+      "ZH-GR-WRITE-BA-BEI-BI-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W1"
+  },
+  {
+    "id": "s3-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "Câu **他结婚了一个护士。** nên sửa thành:",
+    "options": [
+      "他结婚一个护士了。",
+      "他结婚跟一个护士了。",
+      "他把一个护士结婚了。",
+      "他跟一个护士结婚了。"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "结婚 là từ ly hợp, không mang tân ngữ.",
+      "1": "Cụm 跟… phải đứng trước động từ.",
+      "2": "结婚 không dùng trong câu 把."
+    },
+    "explanation": "**跟 + người + 结婚**.",
+    "theoryTags": [
+      "ZH-ST-WRITE-VIET-ERRORS-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W1"
+  },
+  {
+    "id": "s3-q07",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "下面哪个句子**没有**错误？",
+    "options": [
+      "我们高兴地唱起歌来。",
+      "我们高兴得唱起歌来了地。",
+      "他每天都起床得很早了。",
+      "她写汉字写的很漂亮地。"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "地 không đứng cuối câu; trạng ngữ nối với động từ bằng 地 ở trước.",
+      "2": "起床 là từ ly hợp, không gắn 得 trực tiếp (nói 起得很早); thói quen cũng không cần 了.",
+      "3": "Sau động từ dùng 得 và không có 地 cuối câu."
+    },
+    "explanation": "**Adj + 地 + V** diễn tả cách làm hành động.",
+    "theoryTags": [
+      "ZH-ST-WRITE-VIET-ERRORS-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W1"
+  },
+  {
+    "id": "s3-q08",
+    "type": "single_choice",
+    "skill": "writing",
+    "difficulty": 3,
+    "prompt": "Đề: **我的爱好**. Đoạn đã có: 我的爱好是游泳。我每个星期去两次游泳馆。Câu nào phát triển đoạn tốt nhất?",
+    "options": [
+      "我弟弟的爱好是看电视。",
+      "游泳不但让我身体更健康，而且让我认识了很多朋友。",
+      "我的爱好是游泳，我很喜欢游泳这个爱好。",
+      "游泳馆旁边有一个超市。"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Chuyển sang người khác, lạc khỏi chủ đề.",
+      "2": "Chỉ lặp lại câu mở đầu, không thêm ý.",
+      "3": "Chi tiết không liên quan đến sở thích."
+    },
+    "explanation": "Sau khi nêu sở thích và tần suất, thêm **ích lợi** bằng 不但…而且….",
+    "theoryTags": [
+      "ZH-ST-WRITE-OUTLINE-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W2"
+  },
+  {
+    "id": "s3-q09",
+    "type": "single_choice",
+    "skill": "writing",
+    "difficulty": 2,
+    "prompt": "Câu nào dùng dấu câu đúng?",
+    "options": [
+      "超市里有面包，牛奶，和水果。",
+      "超市里有面包、牛奶、和水果。",
+      "超市里有面包、牛奶和水果。",
+      "超市里有面包。牛奶。和水果。"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Mục liệt kê dùng 、 và không đặt dấu trước 和.",
+      "1": "Không đặt 、 ngay trước 和.",
+      "3": "Dấu 。 cắt câu thành mảnh vụn."
+    },
+    "explanation": "Liệt kê ngang hàng: **A、B 和 C**.",
+    "theoryTags": [
+      "ZH-ST-WRITE-PUNCT-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W2"
+  },
+  {
+    "id": "s3-q10",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "Câu nào gõ đúng tất cả các chữ?",
+    "options": [
+      "我已经再这儿等你半天了。",
+      "我以经在这儿等你半天了。",
+      "我已经在这儿等你半天乐。",
+      "我已经在这儿等你半天了。"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Chỉ nơi chốn dùng 在, không dùng 再.",
+      "1": "已经 viết bằng 已, không phải 以.",
+      "2": "Trợ từ cuối câu là 了."
+    },
+    "explanation": "Ba chỗ dễ nhầm khi gõ pinyin: **已经, 在, 了**.",
+    "theoryTags": [
+      "ZH-ST-WRITE-CHECK-TYPING-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W2"
+  },
+  {
+    "id": "s3-q11",
+    "type": "multi_choice",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.writing.W1",
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "请把你的名字写在这儿。",
+      "我很喜欢把这本书。",
+      "他的汉语说得比我流利得多。",
+      "虽然下雨了，所以我们没带伞。",
+      "昨天我没看见他。"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Câu đúng: 把…写在这儿 có nơi chốn sau động từ; 比我流利得多 đặt mức độ sau tính từ; 没看见 không thêm 了. Câu \"我很喜欢把这本书\" sai vì 喜欢 không tạo câu 把 như vậy. Câu \"虽然…所以…\" ghép sai cặp từ nối.",
+    "theoryTags": [
+      "ZH-GR-WRITE-BA-BEI-BI-S3",
+      "ZH-ST-WRITE-LINKERS-S3",
+      "ZH-ST-WRITE-VIET-ERRORS-S3"
+    ]
+  },
+  {
+    "id": "s3-q12",
+    "type": "true_false",
+    "skill": "writing",
+    "difficulty": 2,
+    "statement": "Trong đoạn 80 chữ, có thể viết cả đoạn bằng dấu phẩy và chỉ đặt một dấu 。 ở cuối cũng không sao.",
+    "answer": false,
+    "explanation": "Hết một ý phải dùng **。**; một chuỗi dấu phẩy làm đoạn rối và mất điểm.",
+    "theoryTags": [
+      "ZH-ST-WRITE-OUTLINE-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W2"
+  },
+  {
+    "id": "s3-q13",
+    "type": "true_false",
+    "skill": "writing",
+    "difficulty": 2,
+    "statement": "Câu cho 看图，用词造句 phải có đúng từ cho sẵn; viết câu hay nhưng thay bằng từ đồng nghĩa là không đạt yêu cầu.",
+    "answer": true,
+    "explanation": "Đề yêu cầu **dùng từ cho sẵn** để đặt câu.",
+    "theoryTags": [
+      "ZH-ST-WRITE-SENTENCE-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W1"
+  },
+  {
+    "id": "s3-q14",
+    "type": "word_bank_fill",
+    "skill": "writing",
+    "difficulty": 2,
+    "bank": [
+      "首先",
+      "虽然",
+      "因此",
+      "可是",
+      "只要",
+      "比如"
+    ],
+    "prompt": "这家饭馆的菜很好吃，价格也不贵，___每天都有很多客人。",
+    "answer": 2,
+    "explanation": "Vế trước là lý do, vế sau là kết quả → **因此**.",
+    "theoryTags": [
+      "ZH-ST-WRITE-LINKERS-S3"
+    ]
+  },
+  {
+    "id": "s3-q15",
+    "type": "word_bank_fill",
+    "skill": "writing",
+    "difficulty": 2,
+    "bank": [
+      "总之",
+      "于是",
+      "不但",
+      "比如",
+      "可是",
+      "如果"
+    ],
+    "prompt": "我有很多爱好，___打羽毛球、弹钢琴和看小说。",
+    "answer": 3,
+    "explanation": "Sau đó là các ví dụ cụ thể → **比如**.",
+    "theoryTags": [
+      "ZH-ST-WRITE-LINKERS-S3"
+    ]
+  },
+  {
+    "id": "s3-q16",
+    "type": "word_bank_fill",
+    "skill": "writing",
+    "difficulty": 2,
+    "bank": [
+      "本",
+      "棵",
+      "台",
+      "张",
+      "件",
+      "双"
+    ],
+    "prompt": "妈妈给我买了一___很舒服的鞋。",
+    "answer": 5,
+    "explanation": "Giày tính theo đôi → **双**.",
+    "theoryTags": [
+      "ZH-ST-WRITE-SENTENCE-S3"
+    ]
+  },
+  {
+    "id": "s3-q17",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "Sửa chữ sai trong câu 他跑地比我快。 Chữ đúng thay cho 地 là ___。",
+    "accepted": [
+      "得"
+    ],
+    "explanation": "Sau động từ, trước bổ ngữ chỉ mức độ / trạng thái dùng **得**.",
+    "theoryTags": [
+      "ZH-ST-WRITE-VIET-ERRORS-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W1"
+  },
+  {
+    "id": "s3-q18",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "Sửa chữ gõ nhầm: 上课的时候，他带着帽子。 Chữ đúng thay cho 带 là ___。",
+    "accepted": [
+      "戴"
+    ],
+    "explanation": "Đội mũ, đeo kính dùng **戴**; 带 là mang theo.",
+    "theoryTags": [
+      "ZH-ST-WRITE-CHECK-TYPING-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W2"
+  },
+  {
+    "id": "s3-q19",
+    "type": "reorder",
+    "skill": "writing",
+    "difficulty": 2,
+    "tokens": [
+      "把",
+      "放在",
+      "他",
+      "行李箱",
+      "门口了"
+    ],
+    "accepted": [
+      [
+        "他",
+        "把",
+        "行李箱",
+        "放在",
+        "门口了"
+      ]
+    ],
+    "explanation": "**S + 把 + O + V在 + nơi chốn + 了**.",
+    "theoryTags": [
+      "ZH-GR-WRITE-BA-BEI-BI-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W1"
+  },
+  {
+    "id": "s3-q20",
+    "type": "reorder",
+    "skill": "writing",
+    "difficulty": 3,
+    "tokens": [
+      "比",
+      "那个房间",
+      "一点儿",
+      "大",
+      "这个房间"
+    ],
+    "accepted": [
+      [
+        "这个房间",
+        "比",
+        "那个房间",
+        "大",
+        "一点儿"
+      ],
+      [
+        "那个房间",
+        "比",
+        "这个房间",
+        "大",
+        "一点儿"
+      ]
+    ],
+    "explanation": "**A 比 B + Adj + 一点儿**; chỉ khác nhau phòng nào được coi là lớn hơn.",
+    "theoryTags": [
+      "ZH-GR-WRITE-BA-BEI-BI-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W1"
+  },
+  {
+    "id": "s3-q21",
+    "type": "reorder",
+    "skill": "writing",
+    "difficulty": 2,
+    "tokens": [
+      "打羽毛球",
+      "常常",
+      "跟同事",
+      "我周末"
+    ],
+    "accepted": [
+      [
+        "我周末",
+        "常常",
+        "跟同事",
+        "打羽毛球"
+      ],
+      [
+        "我周末",
+        "跟同事",
+        "常常",
+        "打羽毛球"
+      ]
+    ],
+    "explanation": "**Thời gian → phó từ → 跟 + người → V + O**.",
+    "theoryTags": [
+      "ZH-ST-WRITE-VIET-ERRORS-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W1"
+  },
+  {
+    "id": "s3-q22",
+    "type": "reorder",
+    "skill": "writing",
+    "difficulty": 3,
+    "tokens": [
+      "但是",
+      "虽然",
+      "还是坚持跑步",
+      "他很忙，"
+    ],
+    "accepted": [
+      [
+        "虽然",
+        "他很忙，",
+        "但是",
+        "还是坚持跑步"
+      ]
+    ],
+    "explanation": "**虽然 + vế nhượng bộ，但是 + vế chính**.",
+    "theoryTags": [
+      "ZH-ST-WRITE-LINKERS-S3"
+    ],
+    "examPart": "hsk4-v3.writing.W2"
+  },
+  {
+    "id": "s3-q23",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.writing.W1",
+    "word": "收拾",
+    "imageAlt": "Một cô gái đang gấp quần áo cho vào vali, chuẩn bị đi xa.",
+    "sampleAnswers": [
+      "她正在收拾行李，准备去旅行。",
+      "她把衣服都收拾好了。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh). Động từ: **S + 正在 + V + O**, hoặc 把 + O + 收拾好了.",
+    "theoryTags": [
+      "ZH-ST-WRITE-SENTENCE-S3",
+      "ZH-GR-WRITE-BA-BEI-BI-S3"
+    ]
+  },
+  {
+    "id": "s3-q24",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.writing.W1",
+    "word": "干净",
+    "imageAlt": "Một chàng trai lau xong cửa sổ, kính sáng bóng, anh mỉm cười.",
+    "sampleAnswers": [
+      "他把窗户擦得很干净。",
+      "窗户擦完了，现在干净极了。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh). Tính từ có thể làm bổ ngữ: **V + 得 + 很干净**.",
+    "theoryTags": [
+      "ZH-ST-WRITE-SENTENCE-S3",
+      "ZH-GR-WRITE-BA-BEI-BI-S3"
+    ]
+  },
+  {
+    "id": "s3-q25",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.writing.W1",
+    "word": "眼镜",
+    "imageAlt": "Một ông cụ đeo kính đang đọc báo trong công viên.",
+    "sampleAnswers": [
+      "爷爷戴着眼镜在公园里看报纸。",
+      "爷爷每次看报纸都要戴眼镜。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh). Danh từ 眼镜 đi với động từ **戴** (không phải 带); nơi chốn đứng trước 看.",
+    "theoryTags": [
+      "ZH-ST-WRITE-SENTENCE-S3",
+      "ZH-ST-WRITE-CHECK-TYPING-S3"
+    ]
+  },
+  {
+    "id": "s3-q26",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.writing.W2",
+    "prompt": "请以“我的一个好习惯”为题，写一段话，不少于80字。",
+    "minChars": 80,
+    "requiredPoints": [
+      "Nêu đó là thói quen gì và bắt đầu từ khi nào",
+      "Kể cụ thể bạn thực hiện thế nào",
+      "Nêu ích lợi hoặc cảm nghĩ, dùng ít nhất 2 từ nối"
+    ],
+    "modelAnswers": [
+      {
+        "band": 8.5,
+        "text": "我有一个好习惯，就是每天早起锻炼身体。这个习惯是从大学一年级开始的。每天早上六点半，我先去公园跑步，然后回家吃早饭。刚开始的时候，我觉得很累，常常不想起床，但是我还是坚持下来了。现在，我不但身体比以前健康，而且上课的时候也更有精神。总之，早起锻炼给我带来了很多好处。",
+        "notes": "Đủ ba ý, bố cục giới thiệu – cách làm – khó khăn – ích lợi; dùng 先…然后, 但是, 不但…而且, 总之; câu 比 đúng; dấu câu rõ ràng."
+      },
+      {
+        "band": 6,
+        "text": "我的好习惯是看书。我每天晚上看书半个小时。看书很好，我可以学很多东西。我喜欢看小说，也喜欢看杂志。看书以后我睡觉。我觉得这个习惯很好，我要每天看书。大家也应该看书，因为看书很有意思，对我们很好。",
+        "notes": "Đúng chủ đề và đủ chữ nhưng câu ngắn rời rạc, ít từ nối, lặp 很好 và 看书; chưa nói bắt đầu từ khi nào. 看书半个小时 nên sửa thành 看半个小时书."
+      }
+    ],
+    "theoryTags": [
+      "ZH-ST-WRITE-OUTLINE-S3",
+      "ZH-ST-WRITE-LINKERS-S3",
+      "ZH-ST-WRITE-PUNCT-S3"
+    ]
+  }
+]

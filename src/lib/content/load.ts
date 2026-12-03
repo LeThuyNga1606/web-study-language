@@ -140,7 +140,12 @@ export async function loadMockDefs(slug: CourseSlug): Promise<MockDef[]> {
   return (await exists(file)) ? parseFile(file, z.array(MockDefSchema)) : [];
 }
 
-const SINGLE_PICK_TYPES = new Set(["letter", "essay", "short_writing", "open_speaking"]);
+/** Một mục trong ngân hàng tính là mấy câu trên đề: nhóm → số câu con; bài chọn câu điền chỗ trống → số chỗ trống. */
+export function questionCount(q: object): number {
+  if ("questions" in q) return (q.questions as unknown[]).length;
+  if ("type" in q && q.type === "passage_sentence_fill" && "answers" in q) return (q.answers as unknown[]).length;
+  return 1;
+}
 
 /**
  * Chia ngân hàng Nghe/Đọc của một phần thành các BỘ đủ `size` câu (câu con tính riêng), theo thứ tự trong file,
@@ -152,7 +157,7 @@ export function pickSet<T extends object>(items: T[], size: number, index: numbe
   let n = 0;
   for (const q of items) {
     current.push(q);
-    n += "questions" in q ? (q.questions as unknown[]).length : 1;
+    n += questionCount(q);
     if (n >= size) {
       sets.push(current);
       current = [];
@@ -174,8 +179,8 @@ export async function loadMock(slug: CourseSlug, mockId: string): Promise<MockBu
       const examPart = `${def.examId}.${s.id}.${p.id}`;
       let qs = await loadBank(slug, examPart);
       if (!qs.length) continue;
-      if (SINGLE_PICK_TYPES.has(p.type)) qs = [qs[(def.pick[p.id] ?? 0) % qs.length]];
-      else qs = pickSet(qs, p.questions, def.pick[p.id] ?? 0);
+      // phần 1 bài (Viết/Nói VSTEP) → pickSet(…, 1, k) = đề thứ k
+      qs = pickSet(qs, p.questions, def.pick[p.id] ?? 0);
       parts.push({ id: p.id, name: p.name, examPart, type: p.type, questions: qs });
     }
     if (parts.length)
@@ -305,7 +310,7 @@ export async function loadPracticeParts(slug: CourseSlug): Promise<PracticePart[
           sectionName: s.nameVi,
           part: p,
           sectionMinutes: s.minutes,
-          count: qs.reduce((n, q) => n + ("questions" in q ? q.questions.length : 1), 0),
+          count: qs.reduce((n, q) => n + questionCount(q), 0),
           guide: guides.find((g) => g.examPart === examPart),
         });
       }
@@ -528,6 +533,10 @@ export async function validateAllContent(): Promise<{ errors: string[]; checked:
             if (q.examPart !== examPart) errors.push(`${q.id}: examPart phải là "${examPart}"`);
             const want = examParts.get(examPart);
             if (want && q.type !== want) errors.push(`${q.id}: phần ${examPart} cần dạng "${want}", đang là "${q.type}"`);
+            const needsImage = q.type === "picture_talk" || q.type === "sentence_with_word" ? q.image : undefined;
+            if (needsImage && !(await exists(path.join(process.cwd(), "public", needsImage)))) errors.push(`${q.id}: chưa có tranh public/${needsImage}`);
+            if (q.type === "repeat_after" && !(await exists(path.join(process.cwd(), "public", q.audio))))
+              errors.push(`${q.id}: chưa có file public/${q.audio} — chạy: python scripts/generate_audio.py`);
             if (q.type === "listening_group") {
               if (!/^audio\/[a-z0-9/_-]+\.mp3$/.test(q.audio)) errors.push(`${q.id}: audio phải dạng "audio/<khóa>/<id>.mp3"`);
               else if (!(await exists(path.join(process.cwd(), "public", q.audio))))

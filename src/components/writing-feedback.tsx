@@ -189,7 +189,7 @@ export function AiGradePanel({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const count = lang === "zh" ? (text.match(/\p{Script=Han}/gu) ?? []).length : text.trim() ? text.trim().split(/\s+/).length : 0;
-  const tooShort = count < Math.max(10, Math.round(minRequired * 0.5));
+  const tooShort = count < (minRequired > 0 && minRequired < 10 ? 4 : Math.max(10, Math.round(minRequired * 0.5))); // <10 = đặt 1 câu
 
   async function grade() {
     setBusy(true);

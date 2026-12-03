@@ -1,0 +1,1009 @@
+[
+  {
+    "id": "ZH-GR-GAN-L02",
+    "lessonId": "l02-school",
+    "kind": "grammar",
+    "group": "Động từ năng nguyện (能愿动词)",
+    "title": "敢 — dám",
+    "anchor": "gan-dam",
+    "summary": "**敢** đứng trước động từ, nói về việc **có đủ can đảm / tự tin** để làm gì. Phủ định **不敢**, câu hỏi **敢不敢**.",
+    "source": "Đại cương HSK 3.0 cấp 4 — 能愿动词: 敢.",
+    "intro": "Bạn đã biết 能, 会, 可以, 想. **敢** cũng là động từ năng nguyện, tương đương \"dám\". Nó nói về **tâm lý** (có gan hay không), không nói về khả năng hay sự cho phép.",
+    "forms": [
+      {
+        "label": "Khẳng định",
+        "pattern": "Chủ ngữ + 敢 + V (+ O)"
+      },
+      {
+        "label": "Phủ định",
+        "pattern": "Chủ ngữ + 不敢 / 没敢 + V (+ O)"
+      },
+      {
+        "label": "Câu hỏi",
+        "pattern": "Chủ ngữ + 敢不敢 + V？ / 敢 + V + 吗？"
+      }
+    ],
+    "usage": [
+      "**敢** luôn đứng **trước động từ chính**, phó từ phủ định đứng trước 敢.",
+      "**不敢** nói chung hoặc ở hiện tại, tương lai; **没敢** nói một lần cụ thể đã qua (昨天我没敢问他).",
+      "Có thể thêm phó từ trước 不敢: 一直不敢, 从来不敢.",
+      "Khi người hỏi đã nhắc đến hành động, có thể trả lời ngắn: 敢 / 不敢.",
+      "**不敢相信** là cách nói rất hay gặp: không dám tin (vì quá bất ngờ)."
+    ],
+    "examples": [
+      {
+        "text": "他敢一个人去国外上学。",
+        "pinyin": "Tā gǎn yí gè rén qù guówài shàngxué.",
+        "translation": "Cậu ấy dám một mình ra nước ngoài học."
+      },
+      {
+        "text": "我汉语说得不好，不敢跟中国人聊天。",
+        "pinyin": "Wǒ Hànyǔ shuō de bù hǎo, bù gǎn gēn Zhōngguórén liáotiān.",
+        "translation": "Tôi nói tiếng Hán chưa tốt, không dám trò chuyện với người Trung Quốc."
+      },
+      {
+        "text": "你敢不敢在全班同学面前唱歌？",
+        "pinyin": "Nǐ gǎn bu gǎn zài quán bān tóngxué miànqián chànggē?",
+        "translation": "Cậu có dám hát trước cả lớp không?"
+      },
+      {
+        "text": "昨天考得不好，我没敢告诉妈妈。",
+        "pinyin": "Zuótiān kǎo de bù hǎo, wǒ méi gǎn gàosu māma.",
+        "translation": "Hôm qua thi không tốt, tôi đã không dám nói với mẹ.",
+        "note": "没敢: một lần cụ thể trong quá khứ."
+      },
+      {
+        "text": "看到这么高的分数，我简直不敢相信。",
+        "pinyin": "Kàndào zhème gāo de fēnshù, wǒ jiǎnzhí bù gǎn xiāngxìn.",
+        "translation": "Thấy điểm cao như vậy, tôi thật không dám tin."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "敢 vs 能",
+        "text": "**能** nói về năng lực hoặc điều kiện (我能游一千米). **敢** nói về can đảm (水太深，我不敢下去)."
+      },
+      {
+        "title": "不敢 vs 敢不",
+        "text": "**不敢说** = không dám nói. **敢不说** nghĩa là \"dám không nói\" (thách thức): 你敢不来！ = Cậu mà dám không đến à!"
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "老师问问题的时候，我敢不回答，因为我怕错。",
+        "right": "老师问问题的时候，我不敢回答，因为我怕错。",
+        "explain": "\"Không dám\" là **不敢**; 敢不 lại thành \"dám không\"."
+      },
+      {
+        "wrong": "你敢不敢一个人去吗？",
+        "right": "你敢不敢一个人去？",
+        "explain": "Đã dùng dạng chính phản **敢不敢** thì không thêm 吗."
+      },
+      {
+        "wrong": "他不敢了说汉语。",
+        "right": "他不敢说汉语了。",
+        "explain": "了 đứng cuối câu, không chen giữa 敢 và động từ."
+      }
+    ],
+    "examTip": "**Đọc P1**: chỗ trống nằm giữa **不** và một động từ, văn cảnh nói về sợ, lo, xấu hổ (怕, 紧张) → nghĩ đến **敢**. **Viết P1**: tranh một người sợ, rụt rè → viết _他怕……，不敢……_.",
+    "scoringPhrases": [
+      "刚开始我不敢……，后来……",
+      "我现在敢……了。"
+    ],
+    "quiz": [
+      {
+        "id": "l02-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "这只狗太大了，弟弟很害怕，不___走过去。",
+        "options": [
+          "敢",
+          "该",
+          "必须",
+          "应"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "不该 = không nên, không khớp với nỗi sợ.",
+          "2": "不必须 không phải cách nói đúng.",
+          "3": "不应 = không nên, không nói về can đảm."
+        },
+        "explanation": "Vì sợ nên **không dám** → 不敢.",
+        "theoryTags": [
+          "ZH-GR-GAN-L02"
+        ]
+      },
+      {
+        "id": "l02-tq-02",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「你敢不敢参加这次比赛吗？」 đúng ngữ pháp.",
+        "answer": false,
+        "explanation": "Đã có dạng chính phản 敢不敢 thì không thêm 吗.",
+        "theoryTags": [
+          "ZH-GR-GAN-L02"
+        ]
+      },
+      {
+        "id": "l02-tq-03",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "（\"Tôi không dám hỏi thầy.\"）我不___问老师。",
+        "accepted": [
+          "敢"
+        ],
+        "explanation": "\"Không dám\" = **不敢**.",
+        "theoryTags": [
+          "ZH-GR-GAN-L02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-DEMONSTRATIVE-L02",
+    "lessonId": "l02-school",
+    "kind": "grammar",
+    "group": "Đại từ chỉ thị (指示代词)",
+    "title": "各、各位、各种、任何、此",
+    "anchor": "ge-renhe-ci",
+    "summary": "**各** (mỗi bên, các), **各位** (quý vị), **各种** (đủ loại), **任何** (bất kỳ, hay đi với 都/也), **此** (này, văn viết).",
+    "source": "Đại cương HSK 3.0 cấp 4 — 指示代词: 各、各位、各种、任何、此.",
+    "intro": "Ngoài 这, 那, 每, cấp 4 có thêm nhóm đại từ trang trọng hơn, xuất hiện nhiều trong thông báo, bài phát biểu và bài đọc ở trường học.",
+    "forms": [
+      {
+        "label": "各",
+        "pattern": "各 + 班 / 国 / 地；各个 + N"
+      },
+      {
+        "label": "各位",
+        "pattern": "各位 + danh từ chỉ người"
+      },
+      {
+        "label": "各种",
+        "pattern": "各种 (+ 各样的) + N"
+      },
+      {
+        "label": "任何",
+        "pattern": "任何 (+ 一个) + N + 都 / 也 + V"
+      },
+      {
+        "label": "此",
+        "pattern": "此 + 时 / 次 / 后；因此、从此"
+      }
+    ],
+    "usage": [
+      "**各** chỉ từng thành viên trong một nhóm, nhấn mạnh mỗi bên một khác: 各班有各班的特点. Đứng trước một số danh từ, lượng từ (各班, 各国, 各个学校).",
+      "**各位** là cách gọi lịch sự một nhóm người; không thêm 个 và không thêm 们.",
+      "**各种** = các loại: 各种书, 各种活动.",
+      "**任何** = bất kỳ; trong câu trần thuật thường có **都** hoặc **也** (任何人都可以……), câu phủ định: 没有任何问题.",
+      "**此** = 这 nhưng văn viết, đi liền danh từ ngắn hoặc trong từ cố định: 此次考试, 此时, 因此, 从此. Không thêm lượng từ 个 sau 此."
+    ],
+    "examples": [
+      {
+        "text": "各班的老师都来开会了。",
+        "pinyin": "Gè bān de lǎoshī dōu lái kāihuì le.",
+        "translation": "Giáo viên các lớp đều đến họp."
+      },
+      {
+        "text": "各位考生，考试马上开始。",
+        "pinyin": "Gè wèi kǎoshēng, kǎoshì mǎshàng kāishǐ.",
+        "translation": "Các thí sinh chú ý, bài thi sắp bắt đầu."
+      },
+      {
+        "text": "我们学校每年都举行各种活动。",
+        "pinyin": "Wǒmen xuéxiào měi nián dōu jǔxíng gè zhǒng huódòng.",
+        "translation": "Trường tôi năm nào cũng tổ chức đủ loại hoạt động."
+      },
+      {
+        "text": "任何学生都不能迟到。",
+        "pinyin": "Rènhé xuésheng dōu bù néng chídào.",
+        "translation": "Bất kỳ học sinh nào cũng không được đi muộn."
+      },
+      {
+        "text": "此次考试的时间是两个小时。",
+        "pinyin": "Cǐ cì kǎoshì de shíjiān shì liǎng gè xiǎoshí.",
+        "translation": "Thời gian của kỳ thi lần này là hai tiếng.",
+        "note": "此次 = 这次, dùng trong thông báo."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "各 vs 每",
+        "text": "**每** nhấn mạnh quy luật chung, lặp lại (每天, 每个学生都……). **各** nhấn mạnh các bên khác nhau (各国, 各班). Không nói 各天."
+      },
+      {
+        "title": "任何 vs 什么",
+        "text": "任何问题都可以问 ≈ 什么问题都可以问. 任何 trang trọng hơn và đứng trước danh từ; nó không dùng để hỏi \"cái gì\"."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "各位同学们，大家好！",
+        "right": "各位同学，大家好！",
+        "explain": "**各位** đã mang nghĩa số nhiều, không thêm 们."
+      },
+      {
+        "wrong": "任何学生们都可以参加这个活动。",
+        "right": "任何学生都可以参加这个活动。",
+        "explain": "Danh từ sau 任何 không thêm **们**; 任何 đã bao quát mọi thành viên."
+      },
+      {
+        "wrong": "各天我都去图书馆自习。",
+        "right": "每天我都去图书馆自习。",
+        "explain": "Nói việc lặp lại theo thời gian dùng **每**, không dùng 各."
+      },
+      {
+        "wrong": "此个问题很难回答。",
+        "right": "这个问题很难回答。",
+        "explain": "此 không đi với lượng từ 个; khẩu ngữ dùng **这个**."
+      }
+    ],
+    "examTip": "**Đọc P1**: sau chỗ trống có danh từ trần rồi đến **都** → nghĩ đến **任何**; trước danh từ chỉ người trong lời chào, thông báo → **各位**. **Đọc P2**: thông báo hay dùng **此次, 此后** — hiểu là \"lần này, sau đó\".",
+    "scoringPhrases": [
+      "各位老师、各位同学，大家好！",
+      "任何困难都……"
+    ],
+    "quiz": [
+      {
+        "id": "l02-tq-04",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "超市里有___水果，你想吃什么就买什么。",
+        "options": [
+          "任何",
+          "各种",
+          "各位",
+          "此"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "任何 là \"bất kỳ\", không dùng để nói \"có đủ loại\".",
+          "2": "各位 chỉ dùng cho người.",
+          "3": "此 = cái này, không nói về nhiều loại."
+        },
+        "explanation": "Nhiều loại hoa quả → **各种水果**.",
+        "theoryTags": [
+          "ZH-GR-DEMONSTRATIVE-L02"
+        ]
+      },
+      {
+        "id": "l02-tq-05",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「任何问题都可以问我。」 đúng ngữ pháp.",
+        "answer": true,
+        "explanation": "任何 + danh từ + 都 + 可以 + V là mẫu chuẩn.",
+        "theoryTags": [
+          "ZH-GR-DEMONSTRATIVE-L02"
+        ]
+      },
+      {
+        "id": "l02-tq-06",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Chọn câu **đúng**:",
+        "options": [
+          "各位老师们辛苦了！",
+          "各天他都很忙。",
+          "各位老师辛苦了！",
+          "此个学校很大。"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "各位 không đi với 们.",
+          "1": "Phải dùng 每天.",
+          "3": "Phải dùng 这个学校."
+        },
+        "explanation": "**各位 + danh từ chỉ người**, không thêm 们.",
+        "theoryTags": [
+          "ZH-GR-DEMONSTRATIVE-L02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-FREQUENCY-L02",
+    "lessonId": "l02-school",
+    "kind": "grammar",
+    "group": "Phó từ tần suất (频率副词)",
+    "title": "重新、往往、偶尔、再次、老（是）",
+    "anchor": "pho-tu-tan-suat",
+    "summary": "**重新** làm lại; **再次** thêm lần nữa (trang trọng); **往往** thường theo quy luật; **偶尔** thỉnh thoảng; **老（是）** cứ… mãi (hay có ý phàn nàn).",
+    "source": "Đại cương HSK 3.0 cấp 4 — 频率副词: 重新、往往、偶尔、再次、老.",
+    "intro": "Bạn đã biết 常常, 有时候, 又, 再. Cấp 4 phân biệt kỹ hơn: **làm lại** khác với **thêm một lần**, và **thường theo quy luật** khác với **thường** nói chung.",
+    "forms": [
+      {
+        "label": "Làm lại",
+        "pattern": "重新 / 重 + V (+ 一遍)"
+      },
+      {
+        "label": "Thêm lần nữa",
+        "pattern": "再次 + V"
+      },
+      {
+        "label": "Quy luật",
+        "pattern": "(điều kiện / hoàn cảnh)，往往 + V"
+      },
+      {
+        "label": "Thỉnh thoảng",
+        "pattern": "偶尔 + V"
+      },
+      {
+        "label": "Cứ… mãi",
+        "pattern": "老（是）+ V"
+      }
+    ],
+    "usage": [
+      "Các phó từ này đứng **trước động từ** (hoặc trước cụm giới từ, trạng ngữ đi kèm động từ).",
+      "**重新** = làm lại từ đầu, thường vì lần trước chưa được. **重** gọn hơn, hay đi với động từ một âm tiết: 重写, 重做.",
+      "**再次** = lại một lần nữa, dùng trong văn viết, phát biểu: 再次感谢.",
+      "**往往** tổng kết điều **thường xảy ra trong một điều kiện nhất định**; câu cần nêu rõ điều kiện, không dùng cho mong muốn, mệnh lệnh hay kế hoạch tương lai.",
+      "**偶尔** = đôi khi mới có, tần suất thấp.",
+      "**老是 / 老** = lúc nào cũng, thường kèm ý chê trách: 你老是忘."
+    ],
+    "examples": [
+      {
+        "text": "这次作业做得不好，请重新做一遍。",
+        "pinyin": "Zhè cì zuòyè zuò de bù hǎo, qǐng chóngxīn zuò yí biàn.",
+        "translation": "Bài tập lần này làm chưa tốt, hãy làm lại một lượt."
+      },
+      {
+        "text": "他再次得到了奖学金。",
+        "pinyin": "Tā zàicì dédào le jiǎngxuéjīn.",
+        "translation": "Cậu ấy lại một lần nữa nhận được học bổng."
+      },
+      {
+        "text": "考试的时候一紧张，往往会看错题目。",
+        "pinyin": "Kǎoshì de shíhou yì jǐnzhāng, wǎngwǎng huì kàncuò tímù.",
+        "translation": "Khi thi mà căng thẳng thì thường hay đọc nhầm đề.",
+        "note": "Có điều kiện: 一紧张."
+      },
+      {
+        "text": "我一般在宿舍学习，偶尔去图书馆。",
+        "pinyin": "Wǒ yìbān zài sùshè xuéxí, ǒu’ěr qù túshūguǎn.",
+        "translation": "Tôi thường học ở ký túc xá, thỉnh thoảng mới đến thư viện."
+      },
+      {
+        "text": "这个孩子老是不吃早饭。",
+        "pinyin": "Zhège háizi lǎoshì bù chī zǎofàn.",
+        "translation": "Đứa bé này cứ không chịu ăn sáng."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "往往 vs 常常",
+        "text": "**常常** chỉ cần nói việc xảy ra nhiều lần, dùng được cho lời khuyên (你要常常练习). **往往** là nhận xét về quy luật từ việc đã quan sát, cần có hoàn cảnh đi kèm."
+      },
+      {
+        "title": "重新 vs 再",
+        "text": "**再** = thêm lần nữa (请再说一遍). **重新** = bỏ cái cũ, làm lại từ đầu (重新开始, 重新安排)."
+      },
+      {
+        "title": "老是 vs 总是",
+        "text": "Nghĩa gần nhau; **老是** khẩu ngữ hơn và dễ mang ý phàn nàn."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "以后我要往往去图书馆学习。",
+        "right": "以后我要常常去图书馆学习。",
+        "explain": "**往往** không dùng cho dự định tương lai."
+      },
+      {
+        "wrong": "这个字写错了，你写重新吧。",
+        "right": "这个字写错了，你重新写吧。",
+        "explain": "Phó từ đứng **trước** động từ; người Việt hay đặt \"lại\" sau động từ."
+      },
+      {
+        "wrong": "他老是很迟到。",
+        "right": "他老是迟到。",
+        "explain": "迟到 là động từ, không thêm 很."
+      }
+    ],
+    "examTip": "**Đọc P1**: có điều kiện kiểu **一……就 / ……的时候** rồi đến chỗ trống → cân nhắc **往往**; vế trước nói làm hỏng, làm sai → **重新**. **Nghe**: nghe **老是** thường là người nói đang phàn nàn.",
+    "scoringPhrases": [
+      "……的时候，往往会……",
+      "虽然很难，但是我愿意重新开始。"
+    ],
+    "quiz": [
+      {
+        "id": "l02-tq-07",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "电脑出了问题，我写的作文没有了，只好___写。",
+        "options": [
+          "往往",
+          "偶尔",
+          "老是",
+          "重新"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "往往 nói quy luật, không nói việc làm lại.",
+          "1": "偶尔 = thỉnh thoảng, không hợp với 只好.",
+          "2": "老是 = cứ mãi, không mang nghĩa làm lại từ đầu."
+        },
+        "explanation": "Bài bị mất → **viết lại từ đầu** → 重新写.",
+        "theoryTags": [
+          "ZH-GR-FREQUENCY-L02"
+        ]
+      },
+      {
+        "id": "l02-tq-08",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 3,
+        "statement": "Câu 「请你明天往往来我家玩。」 đúng ngữ pháp.",
+        "answer": false,
+        "explanation": "往往 không dùng trong lời mời, mong muốn hay việc tương lai.",
+        "theoryTags": [
+          "ZH-GR-FREQUENCY-L02"
+        ]
+      },
+      {
+        "id": "l02-tq-09",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "他___忘带钥匙，妈妈已经说过他很多次了。",
+        "options": [
+          "再次",
+          "各",
+          "重新",
+          "老是"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "再次 chỉ thêm một lần, không diễn tả thói quen bị trách.",
+          "1": "各 không phải phó từ tần suất.",
+          "2": "重新 = làm lại, vô nghĩa với 忘."
+        },
+        "explanation": "Thói quen bị phàn nàn → **老是**.",
+        "theoryTags": [
+          "ZH-GR-FREQUENCY-L02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-SHOUXIAN-L02",
+    "lessonId": "l02-school",
+    "kind": "grammar",
+    "group": "Liên từ (关联词)",
+    "title": "首先…其次… / 首先…然后… — trước hết… tiếp đó…",
+    "anchor": "shouxian-qici-ranhou",
+    "summary": "**首先……，其次……** liệt kê ý theo thứ tự; **首先……，然后……** kể các hành động theo **trình tự thời gian**. Có thể kết bằng **最后**.",
+    "source": "Đại cương HSK 3.0 cấp 4 — 承接复句: 首先……，其次……; 首先……，然后…….",
+    "intro": "Bạn đã biết 先……然后……. Cấp 4 dùng **首先** trang trọng hơn và tách rõ hai kiểu: **trình bày ý** (其次) và **kể việc làm** (然后).",
+    "forms": [
+      {
+        "label": "Liệt kê lý do, khía cạnh",
+        "pattern": "首先，A；其次，B；(最后，C)"
+      },
+      {
+        "label": "Trình tự hành động",
+        "pattern": "(Chủ ngữ +) 首先 + V1，然后 (再) + V2"
+      }
+    ],
+    "usage": [
+      "**首先……其次……**: dùng khi nêu lý do, yêu cầu, lợi ích; ý quan trọng thường nêu trước.",
+      "**首先……然后……**: việc trước làm xong mới đến việc sau.",
+      "Sau 首先, 其次 ở đầu vế có thể có dấu phẩy.",
+      "Cùng chủ ngữ thì chỉ cần nói chủ ngữ một lần.",
+      "Muốn nêu ý cuối cùng dùng **最后**."
+    ],
+    "examples": [
+      {
+        "text": "我喜欢这个学院，首先是老师好，其次是学费不高。",
+        "pinyin": "Wǒ xǐhuan zhège xuéyuàn, shǒuxiān shì lǎoshī hǎo, qícì shì xuéfèi bù gāo.",
+        "translation": "Tôi thích học viện này, trước hết vì giáo viên giỏi, thứ đến là học phí không cao."
+      },
+      {
+        "text": "学好语言，首先要多听，其次要敢开口说。",
+        "pinyin": "Xuéhǎo yǔyán, shǒuxiān yào duō tīng, qícì yào gǎn kāikǒu shuō.",
+        "translation": "Muốn học tốt ngoại ngữ, trước hết phải nghe nhiều, sau đó là phải dám nói."
+      },
+      {
+        "text": "考试时首先写上名字，然后再回答问题。",
+        "pinyin": "Kǎoshì shí shǒuxiān xiěshang míngzi, ránhòu zài huídá wèntí.",
+        "translation": "Khi thi, trước tiên ghi tên, sau đó mới trả lời câu hỏi."
+      },
+      {
+        "text": "报考时首先在网上报名，然后交钱。",
+        "pinyin": "Bàokǎo shí shǒuxiān zài wǎngshàng bàomíng, ránhòu jiāo qián.",
+        "translation": "Khi đăng ký thi, trước hết ghi danh trên mạng, rồi nộp tiền."
+      },
+      {
+        "text": "首先，感谢各位老师；其次，感谢我的同学们。",
+        "pinyin": "Shǒuxiān, gǎnxiè gè wèi lǎoshī; qícì, gǎnxiè wǒ de tóngxuémen.",
+        "translation": "Trước hết xin cảm ơn các thầy cô; tiếp theo cảm ơn các bạn."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "其次 vs 然后",
+        "text": "**其次** = điểm thứ hai (trong danh sách ý). **然后** = sau đó (về thời gian). Kể việc buổi sáng thì dùng 然后."
+      },
+      {
+        "title": "首先 vs 先",
+        "text": "**先** khẩu ngữ, đi sát động từ (你先走). **首先** trang trọng, có thể đứng đầu cả câu để mở một chuỗi ý."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "早上我首先起床，其次洗脸。",
+        "right": "早上我首先起床，然后洗脸。",
+        "explain": "Đây là trình tự hành động → dùng **然后**."
+      },
+      {
+        "wrong": "首先我们要预习，然后其次要复习。",
+        "right": "首先我们要预习，其次要复习。",
+        "explain": "Chỉ chọn một từ nối: 其次 **hoặc** 然后."
+      },
+      {
+        "wrong": "我首先做完功课，然后看电视了以后。",
+        "right": "我首先做完功课，然后看电视。",
+        "explain": "然后 đã mang nghĩa \"sau đó\", không thêm 以后 ở cuối câu."
+      }
+    ],
+    "examTip": "**Đọc P3**: thấy câu trong bài mở bằng **首先** thì chỗ trống phía sau rất có thể là câu bắt đầu bằng **其次 / 然后**. **Viết P2** và **回答问题**: hai cặp này giúp bài có bố cục rõ ngay.",
+    "scoringPhrases": [
+      "首先……，其次……，最后……",
+      "首先……，然后再……"
+    ],
+    "quiz": [
+      {
+        "id": "l02-tq-10",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "我每天回到宿舍，首先洗澡，___开始做功课。",
+        "options": [
+          "其次",
+          "然后",
+          "首先",
+          "其中"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "其次 dùng để liệt kê ý, không kể trình tự hành động.",
+          "2": "首先 đã dùng ở vế trước.",
+          "3": "其中 = trong đó."
+        },
+        "explanation": "Trình tự việc làm → **然后**.",
+        "theoryTags": [
+          "ZH-GR-SHOUXIAN-L02"
+        ]
+      },
+      {
+        "id": "l02-tq-11",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "（Điền từ đi cặp với 首先）选大学的时候，首先要看专业，___要看学费。",
+        "accepted": [
+          "其次"
+        ],
+        "explanation": "Liệt kê khía cạnh với 首先 → **其次**.",
+        "theoryTags": [
+          "ZH-GR-SHOUXIAN-L02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-BIAOYANG-L02",
+    "lessonId": "l02-school",
+    "kind": "grammar",
+    "group": "Câu kiêm ngữ (兼语句)",
+    "title": "表扬 / 批评 + người + việc — khen / phê bình ai vì làm gì",
+    "anchor": "kiem-ngu-bieu-duong-phe-binh",
+    "summary": "**Chủ ngữ + 表扬/批评 + người + V + O**: người đứng giữa vừa là tân ngữ của 表扬/批评, vừa là chủ thể của hành động phía sau. Không cần từ \"vì\".",
+    "source": "Đại cương HSK 3.0 cấp 4 — 兼语句 (表爱憎义): 主语+表扬/批评+宾语1+动词+宾语2.",
+    "intro": "Tiếng Việt nói \"Cô khen em ấy **vì** giúp bạn\". Tiếng Trung chỉ cần xếp liền: **老师表扬他帮助同学**. Phần đứng sau người chính là **lý do** được khen hoặc bị phê bình.",
+    "forms": [
+      {
+        "label": "Cơ bản",
+        "pattern": "S + 表扬 / 批评 + người + V + O"
+      },
+      {
+        "label": "Đã xảy ra",
+        "pattern": "S + 表扬了 / 批评了 + người + V + O"
+      },
+      {
+        "label": "Nói từ phía người nhận",
+        "pattern": "người + 受到(了) + S + 的 + 表扬 / 批评"
+      }
+    ],
+    "usage": [
+      "Người được khen đứng **ngay sau** 表扬 / 批评.",
+      "Trong mẫu này không chen 因为, 对, 给 vào giữa.",
+      "**了** nếu có thì đặt ngay sau 表扬 / 批评.",
+      "Phần lý do có thể có trạng ngữ: 常常迟到, 主动打扫教室, 没做功课.",
+      "Cấu trúc này diễn đạt thái độ yêu ghét: các động từ như 喜欢, 讨厌 cũng dùng tương tự."
+    ],
+    "examples": [
+      {
+        "text": "老师表扬他帮助同学。",
+        "pinyin": "Lǎoshī biǎoyáng tā bāngzhù tóngxué.",
+        "translation": "Thầy khen cậu ấy giúp đỡ bạn học."
+      },
+      {
+        "text": "妈妈批评弟弟老是玩儿游戏。",
+        "pinyin": "Māma pīpíng dìdi lǎoshì wánr yóuxì.",
+        "translation": "Mẹ mắng em trai suốt ngày chơi game."
+      },
+      {
+        "text": "院长表扬了那位教师工作认真。",
+        "pinyin": "Yuànzhǎng biǎoyáng le nà wèi jiàoshī gōngzuò rènzhēn.",
+        "translation": "Viện trưởng khen vị giáo viên đó làm việc nghiêm túc."
+      },
+      {
+        "text": "经理批评我没按时完成工作。",
+        "pinyin": "Jīnglǐ pīpíng wǒ méi ànshí wánchéng gōngzuò.",
+        "translation": "Giám đốc phê bình tôi không hoàn thành công việc đúng hạn."
+      },
+      {
+        "text": "他因为进步很快，受到了老师的表扬。",
+        "pinyin": "Tā yīnwèi jìnbù hěn kuài, shòudào le lǎoshī de biǎoyáng.",
+        "translation": "Vì tiến bộ nhanh, cậu ấy được thầy khen.",
+        "note": "Cách nói khác: 受到……的表扬."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "表扬 vs 称赞",
+        "text": "**表扬** thường là khen công khai một việc làm tốt (thầy với trò, lãnh đạo với nhân viên). **称赞** là khen ngợi nói chung."
+      },
+      {
+        "title": "批评 người vs 批评 sự việc",
+        "text": "**批评他迟到** (phê bình người + lỗi). Cũng có thể phê bình một sự việc: 批评这种做法 (phê bình cách làm này)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "老师表扬他因为帮助同学。",
+        "right": "老师表扬他帮助同学。",
+        "explain": "Trong mẫu kiêm ngữ, lý do đặt **thẳng sau người**, không chen 因为."
+      },
+      {
+        "wrong": "老师给他批评上课说话。",
+        "right": "老师批评他上课说话。",
+        "explain": "批评 mang tân ngữ trực tiếp; không thêm 给 theo kiểu \"đưa ra phê bình cho ai\"."
+      },
+      {
+        "wrong": "妈妈对我表扬学习努力。",
+        "right": "妈妈表扬我学习努力。",
+        "explain": "Không dùng 对 để dẫn người được khen."
+      }
+    ],
+    "examTip": "**Viết P1**: đề cho từ **表扬** hoặc **批评** → viết an toàn _老师表扬/批评 + người + việc_. **Nghe / Đọc**: xác định **ai** khen **ai**, tránh nhầm hai người.",
+    "scoringPhrases": [
+      "老师表扬我……",
+      "他受到了大家的表扬。"
+    ],
+    "quiz": [
+      {
+        "id": "l02-tq-12",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Chọn câu **đúng**:",
+        "options": [
+          "老师批评对他迟到。",
+          "老师批评迟到他。",
+          "老师批评他迟到。",
+          "老师他批评迟到。"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Không dùng 对 sau 批评.",
+          "1": "Người phải đứng ngay sau 批评, trước hành động.",
+          "3": "Tân ngữ không đứng trước động từ như vậy."
+        },
+        "explanation": "**批评 + người + việc**.",
+        "theoryTags": [
+          "ZH-GR-BIAOYANG-L02"
+        ]
+      },
+      {
+        "id": "l02-tq-13",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu 「院长表扬王老师教学认真。」, người dạy học nghiêm túc là 王老师.",
+        "answer": true,
+        "explanation": "王老师 là kiêm ngữ: tân ngữ của 表扬 và chủ thể của 教学认真.",
+        "theoryTags": [
+          "ZH-GR-BIAOYANG-L02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-VO-L02",
+    "lessonId": "l02-school",
+    "kind": "vocabulary",
+    "group": "Từ vựng theo chủ đề",
+    "title": "Từ vựng: trường học & thi cử",
+    "anchor": "tu-vung-truong-hoc-thi-cu",
+    "summary": "Nhóm từ về **thi cử, bậc học, con người và sinh hoạt ở trường**. Chú ý **博士 / 教师 / 教授**, **自习 / 自学**, **报名 / 报考** và từ ly hợp **毕业**.",
+    "intro": "Danh sách đầy đủ nằm ở phần **Từ mới**. Ở đây ta gom thành nhóm để nhớ nhanh và chỉ ra những cặp dễ nhầm.",
+    "forms": [
+      {
+        "label": "Thi cử",
+        "pattern": "报名 · 报考 · 高考 · 笔试 · 口语 · 听力 · 作文 · 试题 · 答 · 答案 · 分数 · 合格 · 考生 · 期中 · 期末"
+      },
+      {
+        "label": "Bậc học",
+        "pattern": "入学 · 本科 · 研究生 · 硕士 · 博士 · 毕业 · 毕业生"
+      },
+      {
+        "label": "Con người, đơn vị",
+        "pattern": "教师 · 教授 · 院长 · 师生 · 学院"
+      },
+      {
+        "label": "Học tập",
+        "pattern": "课程 · 课堂 · 功课 · 语法 · 词语 · 预习 · 自习 · 自学 · 教学 · 教育"
+      },
+      {
+        "label": "Đời sống ở trường",
+        "pattern": "点名 · 操场 · 食堂 · 学费 · 奖学金 · 寒假 · 暑假"
+      }
+    ],
+    "usage": [
+      "Cụm cố định: 报名参加考试, 参加高考, 交学费, 拿奖学金, 放寒假 / 暑假, 上自习, 做功课.",
+      "**报名** = ghi danh (报名参加比赛); **报考** + trường, ngành, kỳ thi (报考大学, 报考研究生). 报名 không mang tên trường làm tân ngữ.",
+      "**自习** = tự ôn bài trong giờ hoặc ở phòng tự học; **自学** = tự học không có người dạy.",
+      "**毕业** là từ ly hợp: nói 大学毕业 hoặc 从大学毕业, không nói 毕业大学.",
+      "**重** đọc **chóng** khi nghĩa là \"lại\" (重写), đọc **zhòng** khi nghĩa là \"nặng\" (很重)."
+    ],
+    "examples": [
+      {
+        "text": "我已经报名参加汉语考试了。",
+        "pinyin": "Wǒ yǐjīng bàomíng cānjiā Hànyǔ kǎoshì le.",
+        "translation": "Tôi đã đăng ký thi tiếng Hán rồi."
+      },
+      {
+        "text": "他打算本科毕业以后读硕士。",
+        "pinyin": "Tā dǎsuàn běnkē bìyè yǐhòu dú shuòshì.",
+        "translation": "Anh ấy định tốt nghiệp đại học xong thì học thạc sĩ."
+      },
+      {
+        "text": "晚上我们在教室上自习。",
+        "pinyin": "Wǎnshang wǒmen zài jiàoshì shàng zìxí.",
+        "translation": "Buổi tối chúng tôi tự ôn bài trong phòng học."
+      },
+      {
+        "text": "这个学期的奖学金够我交学费了。",
+        "pinyin": "Zhège xuéqī de jiǎngxuéjīn gòu wǒ jiāo xuéfèi le.",
+        "translation": "Học bổng kỳ này đủ cho tôi đóng học phí."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Bẫy Hán Việt",
+        "text": "**博士** (âm Hán Việt: bác sĩ) = _tiến sĩ_; bác sĩ chữa bệnh là **医生**. **教师** (âm: giáo sư) = _giáo viên_; giáo sư là **教授**. **研究生** = học viên sau đại học nói chung, không chỉ nghiên cứu sinh tiến sĩ."
+      },
+      {
+        "title": "课程 / 课堂 / 功课",
+        "text": "**课程** = môn học, chương trình; **课堂** = lớp học trong giờ (课堂上); **功课** = bài vở phải học, phải làm."
+      },
+      {
+        "title": "分数 / 合格",
+        "text": "**分数** là danh từ (điểm số: 分数很高); **合格** là tính từ (đạt yêu cầu: 考试合格)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我去年毕业大学。",
+        "right": "我去年大学毕业。",
+        "explain": "**毕业** không mang tân ngữ."
+      },
+      {
+        "wrong": "我头很疼，想去医院看博士。",
+        "right": "我头很疼，想去医院看医生。",
+        "explain": "\"Đi khám bác sĩ\" là **看医生**; 博士 là học vị tiến sĩ."
+      },
+      {
+        "wrong": "我没上过汉语课，是自习汉语的。",
+        "right": "我没上过汉语课，是自学汉语的。",
+        "explain": "Học không có thầy là **自学**."
+      }
+    ],
+    "examTip": "**Đọc P1**: học theo cụm động từ + danh từ: 交学费, 拿奖学金, 对答案, 放暑假. **Nghe**: hội thoại ở trường hay có manh mối địa điểm — nghe 食堂, 操场, 教室, 图书馆 để đoán.",
+    "quiz": [
+      {
+        "id": "l02-tq-14",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "你把钱准备好，下个星期要交___了。",
+        "options": [
+          "学费",
+          "分数",
+          "答案",
+          "课堂"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Điểm số không phải thứ chuẩn bị tiền để nộp.",
+          "2": "交答案 không liên quan đến chuẩn bị tiền.",
+          "3": "课堂 là lớp học, không \"nộp\" được."
+        },
+        "explanation": "Chuẩn bị tiền để nộp → **学费**.",
+        "theoryTags": [
+          "ZH-VO-L02"
+        ]
+      },
+      {
+        "id": "l02-tq-15",
+        "type": "true_false",
+        "skill": "vocabulary",
+        "difficulty": 1,
+        "statement": "Từ 博士 trong tiếng Trung có nghĩa là bác sĩ chữa bệnh.",
+        "answer": false,
+        "explanation": "博士 = **tiến sĩ** (học vị). Bác sĩ chữa bệnh là 医生 / 大夫.",
+        "theoryTags": [
+          "ZH-VO-L02"
+        ]
+      },
+      {
+        "id": "l02-tq-16",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 3,
+        "prompt": "Chọn câu **đúng**:",
+        "options": [
+          "他毕业北京大学了。",
+          "他北京大学毕业了。",
+          "他毕业了北京大学。"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "毕业 không mang tân ngữ phía sau.",
+          "2": "毕业了 cũng không mang tân ngữ."
+        },
+        "explanation": "Tên trường đứng **trước** 毕业.",
+        "theoryTags": [
+          "ZH-VO-L02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-WRITE-P2-L02",
+    "lessonId": "l02-school",
+    "kind": "skill",
+    "group": "Kỹ năng Viết",
+    "title": "Chiến thuật Viết Phần 2 — đoạn văn ≥80 chữ có bố cục",
+    "anchor": "viet-p2-bo-cuc",
+    "summary": "Viết P2 (câu 70): viết đoạn **≥80 chữ** theo đề. Cách an toàn: **mở đầu 1 câu → 2–3 ý nối bằng 首先 / 其次 / 然后 → 1 câu kết**.",
+    "intro": "Câu 70 yêu cầu viết một đoạn theo đề cho trước, ít nhất 80 chữ. Một khung cố định giúp bạn không bí ý và không viết lạc đề.",
+    "forms": [
+      {
+        "label": "Mở đầu",
+        "pattern": "Nêu chủ đề: 对我来说，…… / 每到……，我都……"
+      },
+      {
+        "label": "Thân đoạn",
+        "pattern": "首先，……；其次，……（hoặc 首先……，然后……）"
+      },
+      {
+        "label": "Kết",
+        "pattern": "Nói cảm nghĩ hoặc kết quả: 我觉得…… / 所以……"
+      }
+    ],
+    "usage": [
+      "Đọc đề, xác định **chủ đề** và mọi yêu cầu phải có.",
+      "Nghĩ dàn ý 2–3 ý trước khi viết; mỗi ý 1–2 câu.",
+      "Nhắm khoảng **90–110 chữ** để chắc chắn vượt 80 mà vẫn kịp giờ.",
+      "Dùng cấu trúc mình chắc đúng; câu ngắn mà rõ tốt hơn câu dài mà sai.",
+      "Chữ chưa chắc cách gõ hay cách dùng thì đổi sang cách nói khác.",
+      "Còn thời gian thì soát lại: lượng từ, vị trí phó từ, 了 và dấu câu."
+    ],
+    "examples": [
+      {
+        "text": "对我来说，学汉语最难的是听力。",
+        "pinyin": "Duì wǒ lái shuō, xué Hànyǔ zuì nán de shì tīnglì.",
+        "translation": "Đối với tôi, khó nhất khi học tiếng Hán là nghe.",
+        "note": "Câu mở đầu nêu thẳng chủ đề."
+      },
+      {
+        "text": "首先，我每天听一个小时的汉语广播。",
+        "pinyin": "Shǒuxiān, wǒ měi tiān tīng yí gè xiǎoshí de Hànyǔ guǎngbō.",
+        "translation": "Trước hết, mỗi ngày tôi nghe đài tiếng Hán một tiếng."
+      },
+      {
+        "text": "其次，我常常跟中国朋友聊天。",
+        "pinyin": "Qícì, wǒ chángcháng gēn Zhōngguó péngyou liáotiān.",
+        "translation": "Thứ hai, tôi thường trò chuyện với bạn Trung Quốc."
+      },
+      {
+        "text": "我相信只要不放弃，听力一定会提高。",
+        "pinyin": "Wǒ xiāngxìn zhǐyào bú fàngqì, tīnglì yídìng huì tígāo.",
+        "translation": "Tôi tin chỉ cần không bỏ cuộc thì kỹ năng nghe nhất định sẽ tiến bộ.",
+        "note": "Câu kết nêu cảm nghĩ."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Viết P2 vs Viết P1",
+        "text": "P1 chỉ cần **một câu** theo tranh và từ cho sẵn; P2 cần **một đoạn** có mở, thân, kết."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "首先我预习其次我听课最后我复习。",
+        "right": "首先，我预习；其次，我认真听课；最后，我复习。",
+        "explain": "Thiếu dấu câu thành một câu dính liền; tách mỗi ý bằng dấu phẩy, chấm phẩy hoặc chấm."
+      },
+      {
+        "wrong": "我很喜欢我的学校，因为很大的操场有。",
+        "right": "我很喜欢我的学校，因为学校有很大的操场。",
+        "explain": "Trật tự đúng: chủ ngữ + 有 + định ngữ + danh từ."
+      }
+    ],
+    "examTip": "**Viết P2**: nhớ sẵn khung _对我来说……。首先……其次……最后……。我觉得……_. Viết đủ **80 chữ** là yêu cầu của đề, đừng dừng sớm.",
+    "scoringPhrases": [
+      "对我来说，最重要的是……",
+      "首先……，其次……",
+      "我相信只要……，就一定……"
+    ],
+    "quiz": [
+      {
+        "id": "l02-tq-17",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 1,
+        "prompt": "Yêu cầu độ dài của Viết phần 2 (câu 70) là gì?",
+        "options": [
+          "Ít nhất 50 chữ",
+          "Một câu duy nhất",
+          "Ít nhất 80 chữ",
+          "Đúng 40 chữ"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Thấp hơn yêu cầu của đề.",
+          "1": "Đó là dạng Viết phần 1.",
+          "3": "Không đúng với dạng đề."
+        },
+        "explanation": "Câu 70: viết đoạn **≥ 80 chữ**.",
+        "theoryTags": [
+          "ZH-SK-WRITE-P2-L02"
+        ]
+      },
+      {
+        "id": "l02-tq-18",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Câu nào thích hợp nhất để **mở đầu** đoạn văn đề 「我的学校生活」?",
+        "options": [
+          "我的学校生活很丰富，也很有意思。",
+          "所以我很喜欢这样的生活。",
+          "其次，我常常去图书馆。",
+          "最后，我想谢谢老师。"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "所以 là câu kết, cần có ý phía trước.",
+          "2": "其次 là ý thứ hai.",
+          "3": "最后 dùng ở phần cuối."
+        },
+        "explanation": "Mở đầu nêu thẳng chủ đề, chưa dùng từ nối của ý sau.",
+        "theoryTags": [
+          "ZH-SK-WRITE-P2-L02"
+        ]
+      }
+    ]
+  }
+]

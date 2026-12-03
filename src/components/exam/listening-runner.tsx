@@ -6,6 +6,7 @@ import type { MockSection } from "@/lib/content/load";
 import type { Response } from "@/lib/grading/objective";
 import { AudioPlayer } from "../audio-player";
 import { SubQuestions } from "../questions/question-card";
+import { useLesson } from "../lesson-context";
 
 type Group = { partName: string; q: Extract<MockSection["parts"][number]["questions"][number], { type: "listening_group" }> };
 
@@ -44,6 +45,7 @@ export function ListeningRunner(props: Props) {
 }
 
 function AutoListening({ groups, start, answers, onAnswer, onFinish }: Props & { groups: Group[]; start: number }) {
+  const { lang } = useLesson();
   const [gi, setGi] = useState(start);
   const [phase, setPhase] = useState<"read" | "listen" | "answer">("read");
   const [left, setLeft] = useState(0);
@@ -133,6 +135,7 @@ function AutoListening({ groups, start, answers, onAnswer, onFinish }: Props & {
           value={value}
           onChange={(v) => onAnswer(g.q.id, v)}
           revealed={false}
+          hidePrompts={lang === "zh"}
         />
       </div>
       <p className="text-center text-sm text-muted">Bài nghe chỉ phát một lần. Không thể quay lại nhóm trước.</p>

@@ -1,0 +1,954 @@
+[
+  {
+    "id": "ZH-ST-SPEAK-REPEAT-S4",
+    "lessonId": "s4-speaking",
+    "kind": "strategy",
+    "group": "Chiến thuật Nói",
+    "title": "Phần 1 听后复述: nhớ ý và cụm rồi nhắc lại",
+    "anchor": "nghe-nhac-lai",
+    "summary": "Đừng cố nhét từng chữ rời vào đầu. Bắt khung **ai – khi nào / ở đâu – làm gì – kết quả**, nhớ theo cụm, rồi nói lại trọn ý theo đúng thứ tự.",
+    "source": "Đề nói mẫu HSK 3.0 cấp 4: phần 1 gồm 2 câu, 40 giây mỗi câu; cách ghi nhớ là gợi ý luyện tập",
+    "intro": "Phần đầu của đề Nói yêu cầu **nghe rồi nhắc lại** (2 câu, 40 giây mỗi câu). Trí nhớ ngắn hạn giữ vài **cụm có nghĩa** dễ hơn nhiều so với một chuỗi chữ rời. Vì vậy hãy nghe để **hiểu**, chia thành cụm, rồi dựng lại.",
+    "forms": [
+      {
+        "label": "Khung nhớ",
+        "pattern": "Ai → khi nào / ở đâu → làm gì → thế nào / kết quả"
+      },
+      {
+        "label": "Chia cụm",
+        "pattern": "上个周末 / 我和同事 / 去郊区爬山 / 虽然很累 / 但是很开心"
+      },
+      {
+        "label": "Tín hiệu lô-gic",
+        "pattern": "因为…所以… / 虽然…但是… / 本来…后来… / 先…再…"
+      }
+    ],
+    "usage": [
+      "Trong lúc nghe, **hình dung cảnh** trong đầu như một đoạn phim ngắn; nhớ hình giúp nhớ thứ tự.",
+      "Chú ý **con số, thời gian, địa điểm, tên người** và **từ nối** (虽然, 因为, 结果): đây là xương sống của câu.",
+      "Quên một từ thì thay bằng từ **cùng nghĩa** (开心 thay cho 高兴) và nói tiếp. Không dừng lại xin lỗi, không bỏ dở.",
+      "Nói theo **đúng thứ tự** đã nghe, giữ nguyên người và thời gian; không thêm ý kiến riêng.",
+      "Luyện hằng ngày: nghe một đoạn 2–4 vế, tạm dừng, nhắc lại, rồi so với bản gốc xem mình hay rơi loại thông tin nào."
+    ],
+    "examples": [
+      {
+        "text": "昨天下班以后，我去超市买了一些水果。",
+        "pinyin": "Zuótiān xià bān yǐhòu, wǒ qù chāoshì mǎile yìxiē shuǐguǒ.",
+        "translation": "Hôm qua tan làm, tôi đi siêu thị mua một ít trái cây.",
+        "note": "Cụm: 昨天下班以后 / 我去超市 / 买了一些水果"
+      },
+      {
+        "text": "本来我打算坐地铁，可是人太多了，只好打车。",
+        "pinyin": "Běnlái wǒ dǎsuàn zuò dìtiě, kěshì rén tài duō le, zhǐhǎo dǎ chē.",
+        "translation": "Vốn tôi định đi tàu điện ngầm, nhưng đông quá nên đành bắt taxi.",
+        "note": "Khung: 本来 → 可是 → 只好"
+      },
+      {
+        "text": "这家饭店虽然不大，但是菜很好吃，价格也不贵。",
+        "pinyin": "Zhè jiā fàndiàn suīrán bú dà, dànshì cài hěn hǎochī, jiàgé yě bú guì.",
+        "translation": "Quán này tuy không lớn nhưng món ngon, giá cũng không đắt.",
+        "note": "Nhớ 3 ý: quy mô, món ăn, giá"
+      },
+      {
+        "text": "经理让我们星期五以前把计划写完。",
+        "pinyin": "Jīnglǐ ràng wǒmen xīngqīwǔ yǐqián bǎ jìhuà xiě wán.",
+        "translation": "Quản lý bảo chúng tôi viết xong kế hoạch trước thứ Sáu.",
+        "note": "Ai bảo ai, hạn nào, làm gì"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Nhắc lại khác trả lời câu hỏi",
+        "text": "Nhắc lại cần **trung thành** với nội dung nghe được; phần trả lời câu hỏi mới là nơi nêu ý kiến riêng. Đừng thêm “我觉得” khi nhắc lại."
+      },
+      {
+        "title": "Giữ ý khác đọc thuộc từng chữ",
+        "text": "Cố nhớ từng chữ dễ tắc ở một từ và mất cả đoạn sau. Giữ ý và cụm giúp bạn vẫn đi hết câu dù đổi một vài chữ; nhưng càng sát nguyên văn càng tốt."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我昨天超市去买水果。",
+        "right": "我昨天去超市买水果。",
+        "explain": "Dựng lại câu theo trật tự tiếng Trung: 去 + nơi chốn + làm gì."
+      },
+      {
+        "wrong": "虽然很累，所以很开心。",
+        "right": "虽然很累，但是很开心。",
+        "explain": "Nhớ từ nối theo cặp: 虽然 đi với 但是 / 可是, không đi với 所以."
+      },
+      {
+        "wrong": "经理让我们把计划写。",
+        "right": "经理让我们把计划写完。",
+        "explain": "Câu 把 cần thành phần sau động từ (完, 好, 了…); đây cũng là phần hay bị rơi khi nhắc lại."
+      }
+    ],
+    "examTip": "Nếu chỉ nhớ được một nửa, hãy nói **trọn vẹn nửa đó** thành câu đúng, rồi thêm kết quả bạn còn nhớ. Sang câu sau thì dồn chú ý vào câu mới, đừng tiếc câu cũ.",
+    "scoringPhrases": [
+      "本来……，可是……",
+      "虽然……，但是……",
+      "因为……，所以……"
+    ],
+    "quiz": [
+      {
+        "id": "s4-tq-01-1",
+        "type": "single_choice",
+        "skill": "speaking",
+        "difficulty": 2,
+        "prompt": "Nghe một câu dài, cách ghi nhớ hiệu quả nhất là:",
+        "options": [
+          "Cố lặp thầm từng chữ ngay khi đang nghe tiếp",
+          "Chia thành cụm theo khung ai – khi nào – làm gì – kết quả",
+          "Chỉ nhớ từ cuối cùng của câu",
+          "Dịch cả câu sang tiếng Việt rồi mới nhớ"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Lặp thầm từng chữ khiến bạn lỡ phần đang phát.",
+          "2": "Một từ cuối không dựng lại được câu.",
+          "3": "Dịch qua lại mất thời gian và dễ đổi trật tự."
+        },
+        "explanation": "Nhớ theo **cụm có nghĩa** và quan hệ lô-gic giữa các cụm.",
+        "theoryTags": [
+          "ZH-ST-SPEAK-REPEAT-S4"
+        ]
+      },
+      {
+        "id": "s4-tq-01-2",
+        "type": "true_false",
+        "skill": "speaking",
+        "difficulty": 2,
+        "statement": "Khi quên một từ trong lúc nhắc lại, có thể dùng từ cùng nghĩa và tiếp tục nói hết ý.",
+        "answer": true,
+        "explanation": "Đúng: giữ trọn ý và nói tiếp tốt hơn là dừng hẳn.",
+        "theoryTags": [
+          "ZH-ST-SPEAK-REPEAT-S4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-SPEAK-PICTURE-S4",
+    "lessonId": "s4-speaking",
+    "kind": "strategy",
+    "group": "Chiến thuật Nói",
+    "title": "Phần 2 看图说话: kể chuyện theo tranh với từ nối thời gian",
+    "anchor": "ke-chuyen-theo-tranh",
+    "summary": "Dựng câu chuyện **mở đầu → biến cố → kết thúc + cảm nghĩ**, mỗi tranh có hành động, cảm xúc, lời thoại; nối bằng 有一天, 然后, 突然, 这时候, 最后.",
+    "source": "Đề nói mẫu HSK 3.0 cấp 4: phần 2 chuẩn bị 3 phút, nói 2 phút; khung kể là gợi ý luyện tập",
+    "intro": "Bạn có **3 phút chuẩn bị và 2 phút nói**. Bài này luyện dạng chuỗi 3 tranh: mục tiêu là kể **một câu chuyện liền mạch**, không phải tả ba bức ảnh rời nhau. Hãy xem cả ba tranh trước, tìm xem chuyện bắt đầu thế nào, trục trặc ở đâu và kết ra sao.",
+    "forms": [
+      {
+        "label": "Tranh 1: mở",
+        "pattern": "有一天 / 一个周末的早上，+ nhân vật + 打算 / 决定……"
+      },
+      {
+        "label": "Tranh 2: biến cố",
+        "pattern": "可是 / 没想到 / 突然 / 就在这时候，……"
+      },
+      {
+        "label": "Tranh 3: kết",
+        "pattern": "后来 / 于是……，最后 / 终于……"
+      },
+      {
+        "label": "Cảm nghĩ",
+        "pattern": "这个故事告诉我们……"
+      }
+    ],
+    "usage": [
+      "Đặt **tên cho nhân vật** (小明, 小李) và giữ nguyên suốt bài để không lẫn 他 / 她.",
+      "Mỗi tranh trả lời: **ai làm gì? cảm thấy thế nào? nói gì hoặc nghĩ gì?** Ba câu hỏi này cho ít nhất 3–4 câu.",
+      "**然后** nối hai việc liên tiếp; **后来** chỉ một thời điểm về sau của chuyện **đã qua**; **最后** đánh dấu kết thúc.",
+      "Việc đã hoàn thành dùng **了** đúng chỗ (他发现了问题); trạng thái, cảm xúc với 很 thì không thêm 了 để chỉ quá khứ (他很着急).",
+      "Chi tiết không chắc trong tranh thì dùng **好像, 看起来, 可能** để suy đoán tự nhiên."
+    ],
+    "examples": [
+      {
+        "text": "有一天早上，小李起得很晚。",
+        "pinyin": "Yǒu yì tiān zǎoshang, Xiǎo Lǐ qǐ de hěn wǎn.",
+        "translation": "Một buổi sáng nọ, Tiểu Lý dậy rất muộn.",
+        "note": "Mở đầu"
+      },
+      {
+        "text": "他跑到车站的时候，公共汽车刚刚开走。",
+        "pinyin": "Tā pǎo dào chēzhàn de shíhou, gōnggòng qìchē gānggāng kāi zǒu.",
+        "translation": "Khi anh chạy tới bến thì xe buýt vừa chạy mất.",
+        "note": "Biến cố"
+      },
+      {
+        "text": "就在这时候，一位同事开车经过，看见了他。",
+        "pinyin": "Jiù zài zhè shíhou, yí wèi tóngshì kāi chē jīngguò, kànjiànle tā.",
+        "translation": "Đúng lúc đó, một đồng nghiệp lái xe ngang qua và nhìn thấy anh.",
+        "note": "Chuyển ngoặt"
+      },
+      {
+        "text": "最后，他终于按时到了公司。",
+        "pinyin": "Zuìhòu, tā zhōngyú ànshí dàole gōngsī.",
+        "translation": "Cuối cùng anh cũng đến công ty đúng giờ.",
+        "note": "Kết"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "然后 · 后来",
+        "text": "**然后** dùng được cho cả chuyện đã qua và việc sắp làm (我们先吃饭，然后看电影). **后来** chỉ dùng cho quá khứ."
+      },
+      {
+        "title": "最后 · 终于",
+        "text": "**最后** chỉ vị trí cuối trong trình tự. **终于** nhấn rằng điều mong đợi sau nhiều cố gắng đã đến (终于找到了)."
+      },
+      {
+        "title": "Tả tranh · Kể chuyện",
+        "text": "“图片上有一个人，有一辆车” chỉ liệt kê. Kể chuyện nói được **nguyên nhân – hành động – kết quả**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我打算先做作业，后来看电视。",
+        "right": "我打算先做作业，然后看电视。",
+        "explain": "后来 không dùng cho việc chưa xảy ra."
+      },
+      {
+        "wrong": "他突然很高兴看见朋友。",
+        "right": "看见朋友，他突然高兴起来。",
+        "explain": "Nguyên nhân (看见朋友) nói trước; đổi trạng thái dùng tính từ + 起来."
+      },
+      {
+        "wrong": "他昨天很着急了。",
+        "right": "他昨天很着急。",
+        "explain": "Câu tả cảm xúc với 很 không thêm 了 để chỉ quá khứ."
+      }
+    ],
+    "examTip": "Trong 3 phút chuẩn bị, ghi cho mỗi tranh **2–3 từ khóa** và một từ nối. Đừng viết cả bài: không đủ giờ và khi đọc lại sẽ mất giọng kể.",
+    "scoringPhrases": [
+      "有一天……",
+      "就在这时候……",
+      "没想到……",
+      "这个故事告诉我们……"
+    ],
+    "quiz": [
+      {
+        "id": "s4-tq-02-1",
+        "type": "single_choice",
+        "skill": "speaking",
+        "difficulty": 2,
+        "prompt": "Chọn từ phù hợp: 昨天我先去了银行，____又去了超市。",
+        "options": [
+          "总之",
+          "比如",
+          "然后",
+          "首先"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "总之 dùng để tóm lại.",
+          "1": "比如 dùng để nêu ví dụ.",
+          "3": "首先 đánh dấu việc đầu tiên, không phải việc tiếp theo."
+        },
+        "explanation": "Hai việc nối tiếp nhau: 先……，然后……",
+        "theoryTags": [
+          "ZH-ST-SPEAK-PICTURE-S4"
+        ]
+      },
+      {
+        "id": "s4-tq-02-2",
+        "type": "single_choice",
+        "skill": "speaking",
+        "difficulty": 2,
+        "prompt": "Câu nào KỂ CHUYỆN tốt nhất cho một tranh vẽ cô gái đứng dưới mưa?",
+        "options": [
+          "她出门的时候忘了带伞，没想到突然下起大雨来，她着急极了。",
+          "图片上有一个女孩儿，有雨，有路。",
+          "这是一张图片，图片很好看。",
+          "下雨是一种很常见的天气。"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chỉ liệt kê vật trong tranh.",
+          "2": "Nhận xét tranh, không có chuyện.",
+          "3": "Nói chung về thời tiết, lạc đề."
+        },
+        "explanation": "Câu đúng có nguyên nhân, biến cố và cảm xúc của nhân vật.",
+        "theoryTags": [
+          "ZH-ST-SPEAK-PICTURE-S4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-SPEAK-OPINION-S4",
+    "lessonId": "s4-speaking",
+    "kind": "strategy",
+    "group": "Chiến thuật Nói",
+    "title": "Phần 3 回答问题: dàn ý cho câu hỏi quan điểm và tình huống",
+    "anchor": "dan-y-quan-diem",
+    "summary": "Khung **trả lời thẳng → 2 lý do (hoặc 2–3 cách làm) → ví dụ → điều kiện hoặc mặt khác → kết luận** dùng được cho đa số câu hỏi “bạn nghĩ gì”, “bạn sẽ làm gì”.",
+    "source": "Đề nói mẫu HSK 3.0 cấp 4: phần 3 gồm 2 câu, mỗi câu chuẩn bị 3,5 phút, nói 2 phút; khung dàn ý là gợi ý luyện tập",
+    "intro": "Mỗi câu hỏi có **3,5 phút chuẩn bị và 2 phút trả lời**. Câu hỏi thường gắn với đời sống, học tập, công việc: hỏi quan điểm hoặc hỏi bạn sẽ làm thế nào. Một dàn ý cố định giúp bạn dồn sức vào nội dung.",
+    "forms": [
+      {
+        "label": "Quan điểm",
+        "pattern": "关于这个问题，我认为 / 在我看来……"
+      },
+      {
+        "label": "Hai ý",
+        "pattern": "首先……；其次……"
+      },
+      {
+        "label": "Ví dụ",
+        "pattern": "比如说…… / 拿我来说……"
+      },
+      {
+        "label": "Mặt khác",
+        "pattern": "不过…… / 当然，……也很重要"
+      },
+      {
+        "label": "Kết",
+        "pattern": "总之……。以上就是我的看法。"
+      }
+    ],
+    "usage": [
+      "**Hỏi quan điểm** (你认为……吗？为什么？): nêu lập trường ngay câu đầu rồi đưa 2 lý do.",
+      "**Hỏi tình huống** (如果……，你会怎么做？): mở bằng 如果……的话，我会……, rồi 2–3 việc theo trình tự 先 → 然后 → 另外.",
+      "**Hỏi lựa chọn** (A 还是 B？): chọn **một**, nói lý do; có thể thêm một câu về mặt tốt của bên kia với 虽然.",
+      "Xác định **từ để hỏi** (为什么, 怎么做, 怎么安排) và trả lời đúng việc được hỏi trước khi mở rộng.",
+      "Không cần tìm ý “đúng nhất”; chọn ý mà bạn **đủ từ để nói**."
+    ],
+    "examples": [
+      {
+        "text": "在我看来，养成运动的习惯非常重要。",
+        "pinyin": "Zài wǒ kàn lái, yǎngchéng yùndòng de xíguàn fēicháng zhòngyào.",
+        "translation": "Theo tôi, hình thành thói quen vận động rất quan trọng."
+      },
+      {
+        "text": "首先，运动可以让身体更健康。",
+        "pinyin": "Shǒuxiān, yùndòng kěyǐ ràng shēntǐ gèng jiànkāng.",
+        "translation": "Trước hết, vận động giúp cơ thể khỏe hơn."
+      },
+      {
+        "text": "如果考试没考好的话，我会先找出原因。",
+        "pinyin": "Rúguǒ kǎoshì méi kǎo hǎo dehuà, wǒ huì xiān zhǎochū yuányīn.",
+        "translation": "Nếu thi không tốt, trước tiên tôi sẽ tìm nguyên nhân."
+      },
+      {
+        "text": "总之，我认为做事有计划非常重要。",
+        "pinyin": "Zǒngzhī, wǒ rènwéi zuò shì yǒu jìhuà fēicháng zhòngyào.",
+        "translation": "Tóm lại, tôi cho rằng làm việc có kế hoạch rất quan trọng."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "认为 · 以为",
+        "text": "**认为** là quan điểm của mình (我认为……). **以为** thường chỉ điều **tưởng lầm** (我以为今天是星期六). Đừng mở bài bằng 我以为."
+      },
+      {
+        "title": "首先 · 第一次",
+        "text": "**首先** dùng để xếp ý (trước hết). **第一次** là “lần đầu tiên” trong trải nghiệm."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我以为大学生应该多运动。（ý muốn nói: tôi cho rằng）",
+        "right": "我认为大学生应该多运动。",
+        "explain": "以为 mang nghĩa tưởng lầm."
+      },
+      {
+        "wrong": "对我看来，健康最重要。",
+        "right": "在我看来，健康最重要。",
+        "explain": "Cụm đúng là 在……看来 hoặc 对……来说."
+      },
+      {
+        "wrong": "如果我有时间，我就会去学习的话。",
+        "right": "如果我有时间的话，我就会去学习。",
+        "explain": "的话 đứng cuối vế điều kiện, không đứng cuối cả câu."
+      }
+    ],
+    "examTip": "Ghi dàn ý dạng cột: **观点 / 原因1 + 例子 / 原因2 + 例子 / 总之**, chỉ ghi từ khóa. Khi còn khoảng 15–20 giây thì chuyển sang 总之.",
+    "scoringPhrases": [
+      "关于这个问题，我是这么看的。",
+      "我主要有两个原因。",
+      "拿我来说，……",
+      "以上就是我的看法。"
+    ],
+    "quiz": [
+      {
+        "id": "s4-tq-03-1",
+        "type": "single_choice",
+        "skill": "speaking",
+        "difficulty": 2,
+        "prompt": "Câu mở đầu nào tốt nhất cho câu hỏi “你认为学生应该用手机学习吗？”",
+        "options": [
+          "手机是一种很常见的东西。",
+          "这个问题很难，我不知道。",
+          "你认为学生应该用手机学习吗？这是一个问题。",
+          "我认为可以用，但是要注意时间。我有两个原因。"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Nói chung chung về điện thoại, chưa trả lời.",
+          "1": "Bỏ cuộc, không có nội dung.",
+          "2": "Chỉ lặp lại câu hỏi."
+        },
+        "explanation": "Trả lời thẳng, nêu điều kiện và báo trước số lý do.",
+        "theoryTags": [
+          "ZH-ST-SPEAK-OPINION-S4"
+        ]
+      },
+      {
+        "id": "s4-tq-03-2",
+        "type": "single_choice",
+        "skill": "speaking",
+        "difficulty": 1,
+        "prompt": "Chọn từ đúng: ____我看来，学语言最重要的是坚持。",
+        "options": [
+          "把",
+          "在",
+          "被",
+          "从"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "把 dùng để đưa tân ngữ lên trước động từ.",
+          "2": "被 dùng trong câu bị động.",
+          "3": "从 chỉ điểm bắt đầu; cụm này không dùng 从 + 我看来."
+        },
+        "explanation": "Cụm cố định: **在我看来** (theo tôi thấy).",
+        "theoryTags": [
+          "ZH-ST-SPEAK-OPINION-S4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-PR-SPEAK-TONES-S4",
+    "lessonId": "s4-speaking",
+    "kind": "pronunciation",
+    "group": "Chiến thuật Nói",
+    "title": "Phát âm: thanh điệu và âm người Việt hay đọc sai",
+    "anchor": "thanh-dieu-nguoi-viet",
+    "summary": "Thanh 1 phải **cao và ngang**, thanh 4 **rơi từ cao**, thanh 3 trong câu thường đọc **thấp**; nhớ biến điệu 3 + 3, 一, 不 và phân biệt zh/ch/sh với z/c/s, j/q/x.",
+    "source": "Đặc điểm ngữ âm tiếng Hán phổ thông; các lỗi nêu ra là xu hướng thường gặp ở người Việt",
+    "intro": "Tiếng Việt có thanh điệu nên người Việt dễ “mượn” thanh Việt cho gần giống: thanh 1 đọc thành thanh ngang (hơi thấp), thanh 4 đọc thành thanh huyền hay thanh nặng. Nghe thì na ná, nhưng người nghe có thể hiểu sai.",
+    "forms": [
+      {
+        "label": "Thanh 1 (55)",
+        "pattern": "cao, giữ ngang đến hết: mā, tiān"
+      },
+      {
+        "label": "Thanh 2 (35)",
+        "pattern": "từ giữa đi lên cao: lái, xué"
+      },
+      {
+        "label": "Thanh 3 (214; trong câu thường 21)",
+        "pattern": "xuống thấp: hǎo, wǒ"
+      },
+      {
+        "label": "Thanh 4 (51)",
+        "pattern": "từ cao rơi dứt khoát: qù, kàn"
+      },
+      {
+        "label": "Biến điệu",
+        "pattern": "3 + 3 → 2 + 3; 一 và 不 đổi thanh theo chữ đứng sau"
+      }
+    ],
+    "usage": [
+      "**Hai thanh 3 liền nhau**: chữ trước đọc như thanh 2 (你好 đọc ní hǎo), pinyin viết vẫn giữ thanh 3.",
+      "**不** đọc bú trước thanh 4 (不是 bú shì). **一** đọc yí trước thanh 4 (一样 yíyàng), đọc yì trước thanh 1, 2, 3 (一天 yì tiān).",
+      "**Thanh nhẹ** đọc ngắn và nhẹ: 喜欢 xǐhuan, 东西 dōngxi (đồ vật), 的, 了, 吗.",
+      "**zh ch sh r** cong đầu lưỡi; **z c s** lưỡi phẳng; **j q x** mặt lưỡi nâng, môi dẹt. Chú ý bật hơi ở p, t, k, q, ch, c.",
+      "**ü** (女 nǚ; 去 qù viết u sau j, q, x, y): giữ lưỡi như i và tròn môi.",
+      "Phân biệt **-n** và **-ng**: 山 shān / 上 shàng, 心 xīn / 星 xīng."
+    ],
+    "examples": [
+      {
+        "text": "今天天气很好。",
+        "pinyin": "Jīntiān tiānqì hěn hǎo.",
+        "translation": "Hôm nay thời tiết rất đẹp.",
+        "note": "Nhiều thanh 1: giữ cao; 很好 biến điệu 3 + 3"
+      },
+      {
+        "text": "我想买两本书。",
+        "pinyin": "Wǒ xiǎng mǎi liǎng běn shū.",
+        "translation": "Tôi muốn mua hai cuốn sách.",
+        "note": "Chuỗi nhiều thanh 3: chia cụm 我想 / 买两本书"
+      },
+      {
+        "text": "现在不要去睡觉。",
+        "pinyin": "Xiànzài búyào qù shuìjiào.",
+        "translation": "Bây giờ đừng đi ngủ.",
+        "note": "Nhiều thanh 4: rơi từ cao, không đọc nặng"
+      },
+      {
+        "text": "请问，这个词是什么意思？",
+        "pinyin": "Qǐngwèn, zhège cí shì shénme yìsi?",
+        "translation": "Xin hỏi từ này nghĩa là gì?",
+        "note": "词 cí khác 是 shì: lưỡi phẳng và cong lưỡi"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "问 wèn · 吻 wěn",
+        "text": "问 (thanh 4) là hỏi; 吻 (thanh 3) là hôn. Sai thanh là đổi nghĩa."
+      },
+      {
+        "title": "买 mǎi · 卖 mài",
+        "text": "买 là mua (thanh 3), 卖 là bán (thanh 4)."
+      },
+      {
+        "title": "四 sì · 是 shì · 十 shí",
+        "text": "四 khác 是 ở đầu lưỡi (s / sh); 是 khác 十 ở thanh điệu (4 / 2)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "大家 đọc thành “tà cha” (thanh huyền + thanh ngang thấp)",
+        "right": "dàjiā",
+        "explain": "Thanh 4 không phải thanh huyền; thanh 1 cao hơn thanh ngang tiếng Việt."
+      },
+      {
+        "wrong": "不是 đọc là bù shì",
+        "right": "bú shì",
+        "explain": "不 đổi sang thanh 2 trước thanh 4."
+      },
+      {
+        "wrong": "知道 đọc thành zīdào (không cong lưỡi)",
+        "right": "zhīdào",
+        "explain": "zh phải cong đầu lưỡi."
+      },
+      {
+        "wrong": "旅行 đọc thành lǔxíng",
+        "right": "lǚxíng",
+        "explain": "Âm ü khác u."
+      }
+    ],
+    "examTip": "Chọn 10 từ mình hay dùng khi nói (因为, 所以, 认为, 首先, 其次, 然后, 最后, 比如, 健康, 经验), nghe mẫu, ghi âm và so thanh điệu từng chữ.",
+    "quiz": [
+      {
+        "id": "s4-tq-04-1",
+        "type": "single_choice",
+        "skill": "speaking",
+        "difficulty": 2,
+        "prompt": "Cụm 很好 được đọc thế nào?",
+        "options": [
+          "hěn háo",
+          "hén hǎo",
+          "hèn hǎo",
+          "hēn hāo"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Chữ sau không đổi sang thanh 2.",
+          "2": "很 không đổi sang thanh 4.",
+          "3": "Đây không phải thanh gốc cũng không phải biến điệu."
+        },
+        "explanation": "Hai thanh 3 liền nhau: chữ trước đọc thanh 2.",
+        "theoryTags": [
+          "ZH-PR-SPEAK-TONES-S4"
+        ]
+      },
+      {
+        "id": "s4-tq-04-2",
+        "type": "single_choice",
+        "skill": "speaking",
+        "difficulty": 2,
+        "prompt": "Cách đọc đúng của 一样 là:",
+        "options": [
+          "yīyàng",
+          "yìyàng",
+          "yíyàng",
+          "yǐyàng"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Thanh 1 chỉ giữ khi đếm số hoặc đứng cuối.",
+          "1": "yì dùng trước thanh 1, 2, 3.",
+          "3": "一 không đọc thanh 3."
+        },
+        "explanation": "样 là thanh 4 nên 一 đọc thanh 2.",
+        "theoryTags": [
+          "ZH-PR-SPEAK-TONES-S4"
+        ]
+      },
+      {
+        "id": "s4-tq-04-3",
+        "type": "true_false",
+        "skill": "speaking",
+        "difficulty": 2,
+        "statement": "Thanh 4 trong tiếng Trung đọc giống hệt thanh nặng tiếng Việt.",
+        "answer": false,
+        "explanation": "Sai: thanh 4 rơi dứt khoát từ cao xuống thấp, không bị nghẹn cổ họng như thanh nặng.",
+        "theoryTags": [
+          "ZH-PR-SPEAK-TONES-S4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-SPEAK-FILLERS-S4",
+    "lessonId": "s4-speaking",
+    "kind": "skill",
+    "group": "Chiến thuật Nói",
+    "title": "Câu đệm và tự sửa lời khi bí",
+    "anchor": "cau-dem-tu-sua",
+    "summary": "Dùng câu đệm tiếng Trung ngắn (这个嘛, 怎么说呢, 让我想一想) thay cho im lặng hoặc “ờ, à” tiếng Việt; lỡ lời thì sửa gọn bằng **不对，应该是……** rồi đi tiếp.",
+    "source": "Gợi ý luyện tập",
+    "intro": "Ai cũng có lúc quên từ. Điều quan trọng là **dòng nói không đứt**. Vài câu đệm quen miệng cho bạn một hai giây để nghĩ; nhưng chỉ dùng khi cần, không chèn vào mọi câu.",
+    "forms": [
+      {
+        "label": "Câu giờ",
+        "pattern": "这个嘛…… / 怎么说呢…… / 让我想一想……"
+      },
+      {
+        "label": "Diễn đạt lại",
+        "pattern": "也就是说…… / 我的意思是……"
+      },
+      {
+        "label": "Tự sửa",
+        "pattern": "……，不对，应该是……"
+      },
+      {
+        "label": "Quên từ",
+        "pattern": "就是那种 + công dụng hoặc đặc điểm + 的东西"
+      }
+    ],
+    "usage": [
+      "Mỗi lần chỉ dùng **một** câu đệm, sau đó vào nội dung ngay.",
+      "Quên danh từ thì **giải thích vòng**: quên 冰箱 → 就是放在厨房里，让食物不容易坏的东西.",
+      "Chỉ tự sửa lỗi **rõ ràng** (sai số, sai người, sai từ làm đổi nghĩa); sửa một lần rồi nói tiếp.",
+      "Không nói “对不起，我不会说” rồi dừng; hãy đổi sang ý mình nói được."
+    ],
+    "examples": [
+      {
+        "text": "这个嘛，让我想一想。",
+        "pinyin": "Zhège ma, ràng wǒ xiǎng yi xiǎng.",
+        "translation": "Chuyện này à, để tôi nghĩ một chút."
+      },
+      {
+        "text": "他每天工作十个小时，不对，应该是八个小时。",
+        "pinyin": "Tā měi tiān gōngzuò shí ge xiǎoshí, búduì, yīnggāi shì bā ge xiǎoshí.",
+        "translation": "Mỗi ngày anh ấy làm 10 tiếng, à không, phải là 8 tiếng."
+      },
+      {
+        "text": "就是那种下雨的时候用的东西。",
+        "pinyin": "Jiù shì nà zhǒng xià yǔ de shíhou yòng de dōngxi.",
+        "translation": "Là cái thứ dùng khi trời mưa ấy.",
+        "note": "Quên từ 雨伞"
+      },
+      {
+        "text": "我的意思是，身体健康才能好好工作。",
+        "pinyin": "Wǒ de yìsi shì, shēntǐ jiànkāng cái néng hǎohǎo gōngzuò.",
+        "translation": "Ý tôi là có khỏe mạnh mới làm việc tốt được."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "也就是说 · 比如说",
+        "text": "**也就是说** nói lại cùng một ý cho rõ. **比如说** đưa ra một trường hợp cụ thể."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "怎么说吗……",
+        "right": "怎么说呢……",
+        "explain": "Cụm cố định dùng trợ từ 呢, không dùng 吗."
+      },
+      {
+        "wrong": "让我想一个想。",
+        "right": "让我想一想。",
+        "explain": "Động từ lặp lại theo dạng A一A."
+      },
+      {
+        "wrong": "我的意思就是说是……",
+        "right": "我的意思是……",
+        "explain": "Chồng nhiều câu đệm làm câu rối."
+      }
+    ],
+    "examTip": "Chọn sẵn **2 câu đệm và 1 cách tự sửa** của riêng bạn, tập đến khi bật ra tự nhiên.",
+    "scoringPhrases": [
+      "这个嘛……",
+      "怎么说呢……",
+      "也就是说……"
+    ],
+    "quiz": [
+      {
+        "id": "s4-tq-05-1",
+        "type": "single_choice",
+        "skill": "speaking",
+        "difficulty": 1,
+        "prompt": "Đang nói thì chưa nghĩ ra ý tiếp theo, cách nào tốt nhất?",
+        "options": [
+          "Im lặng đến khi nghĩ ra",
+          "Nói “ờ… thì… là…” bằng tiếng Việt",
+          "Nói “怎么说呢……” rồi đưa một ví dụ",
+          "Dừng ghi âm và xin lỗi"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Im lặng lâu làm bài đứt đoạn.",
+          "1": "Từ đệm tiếng Việt không nên xuất hiện trong bài thi.",
+          "3": "Bỏ dở làm mất phần nội dung còn lại."
+        },
+        "explanation": "Câu đệm ngắn bằng tiếng Trung giữ mạch nói.",
+        "theoryTags": [
+          "ZH-SK-SPEAK-FILLERS-S4"
+        ]
+      },
+      {
+        "id": "s4-tq-05-2",
+        "type": "true_false",
+        "skill": "speaking",
+        "difficulty": 2,
+        "statement": "Cứ mỗi câu đều nên mở đầu bằng 怎么说呢 để nghe tự nhiên hơn.",
+        "answer": false,
+        "explanation": "Sai: lạm dụng câu đệm làm bài rời rạc.",
+        "theoryTags": [
+          "ZH-SK-SPEAK-FILLERS-S4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-SPEAK-EXPAND-S4",
+    "lessonId": "s4-speaking",
+    "kind": "strategy",
+    "group": "Chiến thuật Nói",
+    "title": "Kéo dài nội dung: từ một ý thành một đoạn",
+    "anchor": "keo-dai-noi-dung",
+    "summary": "Mỗi ý đi theo chuỗi **ý → 为什么 → 比如 → 结果 → 感受**; thêm so sánh trước / sau, hai mặt của vấn đề, giả định. Không lặp lại câu cũ.",
+    "source": "Gợi ý luyện tập",
+    "intro": "Nói 2 phút dài hơn bạn tưởng: câu trả lời kiểu “喜欢，因为很好” hết sau vài giây. Hãy **tự hỏi tiếp** sau mỗi câu.",
+    "forms": [
+      {
+        "label": "Chuỗi mở rộng",
+        "pattern": "观点 → 为什么 → 比如说 → 所以 / 结果 → 我的感受"
+      },
+      {
+        "label": "So sánh",
+        "pattern": "以前……，现在……"
+      },
+      {
+        "label": "Hai mặt",
+        "pattern": "一方面……，另一方面……"
+      },
+      {
+        "label": "Giả định",
+        "pattern": "如果没有……，就……"
+      }
+    ],
+    "usage": [
+      "Ví dụ cụ thể cần ít nhất **ai, khi nào, làm gì, kết quả**.",
+      "Dùng **以前 / 现在** để biến một ý thành hai vế đối chiếu.",
+      "Dùng **如果……就……** để nói điều gì xảy ra nếu không làm vậy.",
+      "Thêm định ngữ và trạng ngữ vừa sức: 一个**对我很重要的**习惯, **认真地**准备.",
+      "Không đọc đoạn văn học thuộc không đúng câu hỏi."
+    ],
+    "examples": [
+      {
+        "text": "我喜欢看书，因为看书可以让我知道很多新的东西。",
+        "pinyin": "Wǒ xǐhuan kàn shū, yīnwèi kàn shū kěyǐ ràng wǒ zhīdào hěn duō xīn de dōngxi.",
+        "translation": "Tôi thích đọc sách vì nó cho tôi biết nhiều điều mới.",
+        "note": "Ý + lý do"
+      },
+      {
+        "text": "比如说，上个月我看了一本关于健康的书。",
+        "pinyin": "Bǐrú shuō, shàng ge yuè wǒ kànle yì běn guānyú jiànkāng de shū.",
+        "translation": "Chẳng hạn, tháng trước tôi đọc một cuốn sách về sức khỏe.",
+        "note": "Ví dụ"
+      },
+      {
+        "text": "从那以后，我每天早睡早起，精神比以前好多了。",
+        "pinyin": "Cóng nà yǐhòu, wǒ měi tiān zǎo shuì zǎo qǐ, jīngshén bǐ yǐqián hǎo duō le.",
+        "translation": "Từ đó tôi ngủ sớm dậy sớm, tinh thần tốt hơn trước nhiều.",
+        "note": "Kết quả"
+      },
+      {
+        "text": "如果没有这个习惯，我可能还常常感冒。",
+        "pinyin": "Rúguǒ méiyǒu zhège xíguàn, wǒ kěnéng hái chángcháng gǎnmào.",
+        "translation": "Nếu không có thói quen này, có lẽ tôi vẫn hay bị cảm.",
+        "note": "Giả định"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Mở rộng · Lặp lại",
+        "text": "“很好，真的很好，非常好” không thêm thông tin. Mở rộng phải thêm **lý do, chi tiết, kết quả hoặc so sánh**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "现在我的身体很好比以前。",
+        "right": "现在我的身体比以前好。",
+        "explain": "Câu so sánh: A 比 B + tính từ."
+      },
+      {
+        "wrong": "我现在比以前很健康。",
+        "right": "我现在比以前健康多了。",
+        "explain": "Trong câu 比 không dùng 很 trước tính từ; dùng 多了 hoặc 得多."
+      },
+      {
+        "wrong": "看书让我很多知识。",
+        "right": "看书让我学到很多知识。",
+        "explain": "让 + người + động từ; không thể thiếu động từ."
+      }
+    ],
+    "examTip": "Khi đã nói hết ý mà còn thời gian, kể thêm **một trải nghiệm** rồi nêu cảm nhận, sau đó mới 总之.",
+    "scoringPhrases": [
+      "为什么这么说呢？",
+      "从那以后，……",
+      "如果没有……，就……"
+    ],
+    "quiz": [
+      {
+        "id": "s4-tq-06-1",
+        "type": "single_choice",
+        "skill": "speaking",
+        "difficulty": 2,
+        "prompt": "Sau câu “我喜欢跑步”, câu nào mở rộng tốt nhất?",
+        "options": [
+          "因为跑步不用花很多钱，而且让我睡得更好。",
+          "对，我很喜欢，真的很喜欢。",
+          "跑步就是跑步。",
+          "我喜欢跑步。"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chỉ nhấn lại, không thêm thông tin.",
+          "2": "Câu rỗng nghĩa.",
+          "3": "Lặp nguyên văn."
+        },
+        "explanation": "Câu đúng đưa thêm hai lý do cụ thể.",
+        "theoryTags": [
+          "ZH-ST-SPEAK-EXPAND-S4"
+        ]
+      },
+      {
+        "id": "s4-tq-06-2",
+        "type": "single_choice",
+        "skill": "speaking",
+        "difficulty": 2,
+        "prompt": "Câu so sánh trước và sau nào đúng ngữ pháp?",
+        "options": [
+          "现在我比以前很健康。",
+          "现在我很健康比以前。",
+          "现在我比以前健康很。",
+          "现在我比以前健康多了。"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Câu 比 không dùng 很 trước tính từ.",
+          "1": "Cụm 比以前 phải đứng trước tính từ.",
+          "2": "很 không đứng sau tính từ như vậy."
+        },
+        "explanation": "A 比 B + tính từ + 多了.",
+        "theoryTags": [
+          "ZH-ST-SPEAK-EXPAND-S4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-SPEAK-PREP-S4",
+    "lessonId": "s4-speaking",
+    "kind": "strategy",
+    "group": "Chiến thuật Nói",
+    "title": "Quản lý thời gian chuẩn bị và thời gian nói",
+    "anchor": "quan-ly-thoi-gian",
+    "summary": "Khi chuẩn bị: hiểu đề, chọn ý, ghi từ khóa, nhẩm câu mở và câu kết. Khi nói: tốc độ vừa phải, còn khoảng 15–20 giây thì kết bài.",
+    "source": "Thời lượng theo đề nói mẫu HSK 3.0 cấp 4; cách chia thời gian là gợi ý luyện tập",
+    "intro": "Toàn bài Nói khoảng **20 phút, gồm 10 phút chuẩn bị**: 3 phút cho phần kể tranh và 3,5 phút cho mỗi câu hỏi ở phần 3. Dùng thời gian này có kế hoạch thì lúc nói sẽ bình tĩnh hơn nhiều.",
+    "forms": [
+      {
+        "label": "Kể tranh (3 phút, gợi ý)",
+        "pattern": "1 phút hiểu cả chuyện → 1,5 phút ghi từ khóa từng tranh → 30 giây nhẩm câu mở và kết"
+      },
+      {
+        "label": "Câu hỏi (3,5 phút, gợi ý)",
+        "pattern": "30 giây hiểu câu hỏi → 2 phút lập dàn ý và ví dụ → 1 phút nhẩm"
+      },
+      {
+        "label": "Khi nói (2 phút, gợi ý)",
+        "pattern": "Mở 15 giây → thân bài khoảng 85–90 giây → kết 15–20 giây"
+      }
+    ],
+    "usage": [
+      "Ghi **từ khóa**, không viết câu dài.",
+      "Ưu tiên từ mà bạn **chắc cách đọc**; từ chưa chắc thì đổi sang từ đơn giản hơn.",
+      "Nói tốc độ vừa, ngắt hơi theo cụm; nói quá nhanh dễ nhòe thanh điệu.",
+      "Phần 1 là nghe xong nhắc lại, không có vài phút chuẩn bị như hai phần sau, nên cần luyện phản xạ."
+    ],
+    "examples": [
+      {
+        "text": "我先说一下我的看法，然后讲两个原因。",
+        "pinyin": "Wǒ xiān shuō yíxià wǒ de kànfǎ, ránhòu jiǎng liǎng ge yuányīn.",
+        "translation": "Tôi nói quan điểm trước, rồi nêu hai lý do.",
+        "note": "Mở bài báo trước bố cục"
+      },
+      {
+        "text": "时间有限，我最后总结一下。",
+        "pinyin": "Shíjiān yǒuxiàn, wǒ zuìhòu zǒngjié yíxià.",
+        "translation": "Thời gian có hạn, cuối cùng tôi tóm tắt lại.",
+        "note": "Khi sắp hết giờ"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Từ khóa · Bài viết sẵn",
+        "text": "Từ khóa giúp nhớ mạch và nói tự nhiên. Viết sẵn cả bài thì không kịp, và khi đọc giọng sẽ đều đều."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我先说我的看法一下。",
+        "right": "我先说一下我的看法。",
+        "explain": "一下 đứng ngay sau động từ, trước tân ngữ."
+      },
+      {
+        "wrong": "最后我总结总结一下。",
+        "right": "最后我总结一下。",
+        "explain": "Đã lặp động từ thì không thêm 一下."
+      }
+    ],
+    "examTip": "Khi tập ở nhà, luôn **bấm giờ đúng** 3 phút / 3,5 phút / 2 phút và ghi âm để biết mình thường thiếu hay thừa giờ.",
+    "scoringPhrases": [
+      "我先……，然后……",
+      "最后我总结一下。"
+    ],
+    "quiz": [
+      {
+        "id": "s4-tq-07-1",
+        "type": "single_choice",
+        "skill": "speaking",
+        "difficulty": 1,
+        "prompt": "Thời gian chuẩn bị và nói của phần kể tranh (看图说话) là:",
+        "options": [
+          "Chuẩn bị 2 phút, nói 3 phút",
+          "Chuẩn bị 3,5 phút, nói 40 giây",
+          "Không chuẩn bị, nói 2 phút",
+          "Chuẩn bị 3 phút, nói 2 phút"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đảo ngược hai con số.",
+          "1": "3,5 phút là của phần trả lời câu hỏi; 40 giây là của phần nhắc lại.",
+          "2": "Phần này có thời gian chuẩn bị."
+        },
+        "explanation": "Đề mẫu: 看图说话 chuẩn bị 3 phút, trả lời 2 phút.",
+        "theoryTags": [
+          "ZH-ST-SPEAK-PREP-S4"
+        ]
+      },
+      {
+        "id": "s4-tq-07-2",
+        "type": "true_false",
+        "skill": "speaking",
+        "difficulty": 2,
+        "statement": "Trong thời gian chuẩn bị, nên cố viết trọn cả bài nói rồi đọc lại.",
+        "answer": false,
+        "explanation": "Sai: chỉ nên ghi từ khóa và dàn ý.",
+        "theoryTags": [
+          "ZH-ST-SPEAK-PREP-S4"
+        ]
+      }
+    ]
+  }
+]

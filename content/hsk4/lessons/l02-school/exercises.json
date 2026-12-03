@@ -1,0 +1,740 @@
+[
+  {
+    "id": "l02-q01",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 1,
+    "statement": "Câu 「各位同学们，请安静一下。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "**各位** đã mang nghĩa số nhiều nên không thêm 们: 各位同学，请安静一下。",
+    "theoryTags": [
+      "ZH-GR-DEMONSTRATIVE-L02"
+    ]
+  },
+  {
+    "id": "l02-q02",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「王老师批评小明常常不做功课。」 đúng ngữ pháp.",
+    "answer": true,
+    "explanation": "Mẫu kiêm ngữ **批评 + người + việc**: người không làm bài tập là 小明.",
+    "theoryTags": [
+      "ZH-GR-BIAOYANG-L02"
+    ]
+  },
+  {
+    "id": "l02-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "晚会开始了，院长说：“欢迎___老师参加今天的晚会！”",
+    "options": [
+      "任何",
+      "每",
+      "各位",
+      "此"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "任何 = bất kỳ, không dùng trong lời chào mừng.",
+      "1": "每 cần lượng từ (每位老师) và không dùng để chào mừng.",
+      "3": "此 = này, không đi thẳng với 老师 trong lời nói."
+    },
+    "explanation": "Lời chào trang trọng với một nhóm người → **各位老师**.",
+    "theoryTags": [
+      "ZH-GR-DEMONSTRATIVE-L02"
+    ]
+  },
+  {
+    "id": "l02-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "考试以前没有好好复习的学生，考试时___会很紧张。",
+    "options": [
+      "重新",
+      "往往",
+      "再次",
+      "各"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "重新 = làm lại từ đầu, không hợp nghĩa.",
+      "2": "再次 = một lần nữa, câu không nói đến lần trước.",
+      "3": "各 không dùng để chỉ tần suất."
+    },
+    "explanation": "Nhận xét quy luật trong một điều kiện (không ôn kỹ → hay căng thẳng) → **往往**.",
+    "theoryTags": [
+      "ZH-GR-FREQUENCY-L02"
+    ]
+  },
+  {
+    "id": "l02-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "做这种试题的时候，首先要看清楚问题，___再选答案。",
+    "options": [
+      "其实",
+      "重新",
+      "往往",
+      "然后"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "其实 = thực ra, không nối trình tự.",
+      "1": "重新 = làm lại, trong khi chưa chọn lần nào.",
+      "2": "往往 nói quy luật, không nối hai bước."
+    },
+    "explanation": "Hai bước theo trình tự: **首先……然后再……**.",
+    "theoryTags": [
+      "ZH-GR-SHOUXIAN-L02"
+    ]
+  },
+  {
+    "id": "l02-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子是正确的？",
+    "options": [
+      "老师表扬他主动帮助新同学。",
+      "老师表扬他因为主动帮助新同学。",
+      "老师对他表扬主动帮助新同学。",
+      "老师表扬主动帮助新同学他。"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Mẫu kiêm ngữ không chen 因为 sau người.",
+      "2": "表扬 mang tân ngữ trực tiếp, không dùng 对.",
+      "3": "Người phải đứng ngay sau 表扬."
+    },
+    "explanation": "**表扬 + người + việc tốt**.",
+    "theoryTags": [
+      "ZH-GR-BIAOYANG-L02"
+    ]
+  },
+  {
+    "id": "l02-q07",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "我选择这个学院有两个原因：首先，这里的老师很好；___，学费不太高。",
+    "options": [
+      "其中",
+      "重新",
+      "其次",
+      "往往"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "其中 = trong đó, không dùng để chuyển sang ý thứ hai.",
+      "1": "重新 = làm lại.",
+      "3": "往往 là phó từ tần suất, không đánh số ý."
+    },
+    "explanation": "Liệt kê lý do: **首先……其次……**.",
+    "theoryTags": [
+      "ZH-GR-SHOUXIAN-L02"
+    ]
+  },
+  {
+    "id": "l02-q08",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "他从来没上过汉语课，汉语完全是___的。",
+    "options": [
+      "自习",
+      "预习",
+      "复习",
+      "自学"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "自习 = tự ôn bài trong giờ, người học vẫn đang theo lớp.",
+      "1": "预习 = chuẩn bị bài trước khi lên lớp.",
+      "2": "复习 = ôn lại điều đã học, không nói được cách học khi chưa có lớp."
+    },
+    "explanation": "Không có thầy dạy → **自学**.",
+    "theoryTags": [
+      "ZH-VO-L02"
+    ]
+  },
+  {
+    "id": "l02-q09",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "（\"lúc nào cũng\", điền một chữ）他上课___是玩手机，老师已经批评他好几次了。",
+    "accepted": [
+      "老",
+      "总"
+    ],
+    "explanation": "Thói quen đáng phàn nàn → **老是** (cũng có thể nói 总是).",
+    "theoryTags": [
+      "ZH-GR-FREQUENCY-L02"
+    ]
+  },
+  {
+    "id": "l02-q10",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "（Lời gọi lịch sự cả lớp \"các em\", điền một chữ）___位同学，请把手机关上。",
+    "accepted": [
+      "各"
+    ],
+    "explanation": "Gọi lịch sự cả nhóm → **各位**同学.",
+    "theoryTags": [
+      "ZH-GR-DEMONSTRATIVE-L02"
+    ]
+  },
+  {
+    "id": "l02-q11",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "任何人都可以报名。",
+      "以后请你往往来看我。",
+      "这个题我做错了，得重新做。",
+      "我不敢一个人坐飞机。",
+      "各天他都去操场跑步。"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Đúng: 「任何人都可以报名。」 (任何……都), 「这个题我做错了，得重新做。」 (làm lại), 「我不敢一个人坐飞机。」 (不敢 + V). Sai: 往往 không dùng trong lời mời cho tương lai (nói 常来看我); việc lặp lại hằng ngày dùng 每天, không dùng 各天.",
+    "theoryTags": [
+      "ZH-GR-DEMONSTRATIVE-L02",
+      "ZH-GR-FREQUENCY-L02",
+      "ZH-GR-GAN-L02"
+    ]
+  },
+  {
+    "id": "l02-q12",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "表扬了",
+      "主动打扫教室",
+      "王老师",
+      "自己班的学生"
+    ],
+    "accepted": [
+      [
+        "王老师",
+        "表扬了",
+        "自己班的学生",
+        "主动打扫教室"
+      ]
+    ],
+    "explanation": "**S + 表扬了 + người + việc**: thầy Vương khen học sinh lớp mình chủ động dọn lớp.",
+    "theoryTags": [
+      "ZH-GR-BIAOYANG-L02"
+    ]
+  },
+  {
+    "id": "l02-q13",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "用汉语",
+      "他",
+      "回答问题",
+      "不敢",
+      "在课堂上"
+    ],
+    "accepted": [
+      [
+        "他",
+        "不敢",
+        "在课堂上",
+        "用汉语",
+        "回答问题"
+      ],
+      [
+        "他",
+        "在课堂上",
+        "不敢",
+        "用汉语",
+        "回答问题"
+      ],
+      [
+        "在课堂上",
+        "他",
+        "不敢",
+        "用汉语",
+        "回答问题"
+      ],
+      [
+        "他",
+        "不敢",
+        "用汉语",
+        "在课堂上",
+        "回答问题"
+      ]
+    ],
+    "explanation": "**不敢** đứng trước cụm động từ; 用汉语 đứng ngay trước 回答问题.",
+    "theoryTags": [
+      "ZH-GR-GAN-L02"
+    ]
+  },
+  {
+    "id": "l02-q14",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "学生",
+      "报名参加",
+      "任何",
+      "这个活动",
+      "都可以"
+    ],
+    "accepted": [
+      [
+        "任何",
+        "学生",
+        "都可以",
+        "报名参加",
+        "这个活动"
+      ],
+      [
+        "这个活动",
+        "任何",
+        "学生",
+        "都可以",
+        "报名参加"
+      ]
+    ],
+    "explanation": "**任何 + danh từ + 都 + 可以 + V**.",
+    "theoryTags": [
+      "ZH-GR-DEMONSTRATIVE-L02"
+    ]
+  },
+  {
+    "id": "l02-q15",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 4,
+    "tokens": [
+      "写一遍",
+      "让我",
+      "重新",
+      "老师",
+      "把作文"
+    ],
+    "accepted": [
+      [
+        "老师",
+        "让我",
+        "把作文",
+        "重新",
+        "写一遍"
+      ],
+      [
+        "老师",
+        "让我",
+        "重新",
+        "把作文",
+        "写一遍"
+      ]
+    ],
+    "explanation": "**让 + người + 把 + tân ngữ + 重新 + V**: phó từ 重新 đứng trước động từ.",
+    "theoryTags": [
+      "ZH-GR-FREQUENCY-L02"
+    ]
+  },
+  {
+    "id": "l02-q16",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "预习",
+      "合格",
+      "分数",
+      "报名",
+      "偶尔",
+      "任何"
+    ],
+    "prompt": "想参加这次口语考试的同学，请在星期五以前到办公室___。",
+    "answer": 3,
+    "explanation": "Muốn dự thi thì phải **报名** (đăng ký) trước hạn.",
+    "theoryTags": [
+      "ZH-VO-L02"
+    ]
+  },
+  {
+    "id": "l02-q17",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "预习",
+      "合格",
+      "分数",
+      "报名",
+      "偶尔",
+      "任何"
+    ],
+    "prompt": "上课以前先___一下新课，听老师讲的时候就容易多了。",
+    "answer": 0,
+    "explanation": "Làm **trước khi lên lớp** với bài mới → **预习**.",
+    "theoryTags": [
+      "ZH-VO-L02"
+    ]
+  },
+  {
+    "id": "l02-q18",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "预习",
+      "合格",
+      "分数",
+      "报名",
+      "偶尔",
+      "任何"
+    ],
+    "prompt": "这次考试他只差两分就___了，真可惜。",
+    "answer": 1,
+    "explanation": "**差两分就合格了** = chỉ thiếu hai điểm là đạt. 分数 là danh từ, không đứng sau 就 làm vị ngữ.",
+    "theoryTags": [
+      "ZH-VO-L02"
+    ]
+  },
+  {
+    "id": "l02-q19",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "预习",
+      "合格",
+      "分数",
+      "报名",
+      "偶尔",
+      "任何"
+    ],
+    "prompt": "我平时都自己做饭，只是___去食堂吃一次。",
+    "answer": 4,
+    "explanation": "Đối lập với 平时 (bình thường) → **偶尔** (thỉnh thoảng).",
+    "theoryTags": [
+      "ZH-GR-FREQUENCY-L02",
+      "ZH-VO-L02"
+    ]
+  },
+  {
+    "id": "l02-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "预习",
+      "合格",
+      "分数",
+      "报名",
+      "偶尔",
+      "任何"
+    ],
+    "prompt": "考试的时候，不能跟___人说话。",
+    "answer": 5,
+    "explanation": "**任何人** = bất kỳ ai.",
+    "theoryTags": [
+      "ZH-GR-DEMONSTRATIVE-L02"
+    ]
+  },
+  {
+    "id": "l02-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "重新",
+      "往往",
+      "敢",
+      "批评",
+      "奖学金",
+      "暑假"
+    ],
+    "prompt": "A：你的作文老师看过了吗？\nB：看过了，他说内容太简单，让我___写一篇。",
+    "answer": 0,
+    "explanation": "Bài chưa đạt nên **viết lại** → 重新. 往往 không dùng cho việc được yêu cầu làm.",
+    "theoryTags": [
+      "ZH-GR-FREQUENCY-L02"
+    ]
+  },
+  {
+    "id": "l02-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "重新",
+      "往往",
+      "敢",
+      "批评",
+      "奖学金",
+      "暑假"
+    ],
+    "prompt": "A：听说你拿到___了？\nB：是啊，下个学期的学费不用父母担心了。",
+    "answer": 4,
+    "explanation": "Cụm **拿到奖学金** (nhận học bổng); nhờ đó không lo học phí.",
+    "theoryTags": [
+      "ZH-VO-L02"
+    ]
+  },
+  {
+    "id": "l02-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "重新",
+      "往往",
+      "敢",
+      "批评",
+      "奖学金",
+      "暑假"
+    ],
+    "prompt": "A：你知道答案，怎么不举手？\nB：我怕说错，不___。",
+    "answer": 2,
+    "explanation": "Sợ nói sai → **不敢**.",
+    "theoryTags": [
+      "ZH-GR-GAN-L02"
+    ]
+  },
+  {
+    "id": "l02-q24",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "重新",
+      "往往",
+      "敢",
+      "批评",
+      "奖学金",
+      "暑假"
+    ],
+    "prompt": "A：小王怎么看起来不太高兴？\nB：他又迟到了，刚被老师___了。",
+    "answer": 3,
+    "explanation": "Đi muộn → bị **批评** (phê bình).",
+    "theoryTags": [
+      "ZH-GR-BIAOYANG-L02",
+      "ZH-VO-L02"
+    ]
+  },
+  {
+    "id": "l02-q25",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "重新",
+      "往往",
+      "敢",
+      "批评",
+      "奖学金",
+      "暑假"
+    ],
+    "prompt": "A：马上就要放___了，你打算做什么？\nB：天气这么热，我想去海边玩儿几天。",
+    "answer": 5,
+    "explanation": "Trời nóng, sắp được nghỉ dài → **放暑假** (nghỉ hè).",
+    "theoryTags": [
+      "ZH-VO-L02"
+    ]
+  },
+  {
+    "id": "l02-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "预习的好处",
+    "passage": "很多学生认为，上课认真听就够了。其实，课前预习也很重要。花十几分钟看看新课的词语和语法，就能知道自己哪儿不懂。这样上课的时候，可以特别注意这些地方，学习效果往往更好。",
+    "questions": [
+      {
+        "id": "l02-q26-1",
+        "prompt": "★ 根据这段话，预习可以让学生：",
+        "options": [
+          "上课时不用听老师讲",
+          "少做一些功课",
+          "考试时不紧张",
+          "知道自己哪儿不懂"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đoạn văn nói ngược lại: lên lớp cần chú ý hơn vào chỗ chưa hiểu.",
+          "1": "Không nhắc đến lượng bài tập.",
+          "2": "Không nói về tâm lý khi thi."
+        },
+        "explanation": "Câu 就能知道自己哪儿不懂 → biết mình chưa hiểu chỗ nào.",
+        "theoryTags": [
+          "ZH-VO-L02",
+          "ZH-GR-FREQUENCY-L02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l02-q27",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "报名通知",
+    "passage": "各位同学：本学院的汉语口语班下周开始上课。任何专业的学生都可以参加，不用交学费，但是只收三十人。想参加的同学请先在网上报名，然后在星期三下午到办公室参加一个简单的考试。",
+    "questions": [
+      {
+        "id": "l02-q27-1",
+        "prompt": "★ 关于这个口语班，可以知道：",
+        "options": [
+          "只收中文专业的学生",
+          "参加以前要考试",
+          "需要交很多学费",
+          "人数没有限制"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "任何专业的学生都可以参加: mọi ngành đều được.",
+          "2": "不用交学费: không phải đóng học phí.",
+          "3": "只收三十人: chỉ nhận 30 người."
+        },
+        "explanation": "Ghi danh trên mạng rồi 参加一个简单的考试 → phải thi trước khi vào học.",
+        "theoryTags": [
+          "ZH-GR-DEMONSTRATIVE-L02",
+          "ZH-GR-SHOUXIAN-L02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l02-q28",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "一次表扬",
+    "passage": "我上中学的时候数学很差，每次考试分数都很低，所以很怕上数学课。有一次期中考试，我虽然只得了七十分，可是比上次高了二十分。老师没有批评我分数低，反而在全班同学面前表扬我进步大。从那天起，我开始敢问问题了，每天回家还主动做练习。到了期末，我的数学考了九十分。现在我也当了教师，常常想起那次表扬。",
+    "questions": [
+      {
+        "id": "l02-q28-1",
+        "prompt": "★ 期中考试以后，老师为什么表扬“我”？",
+        "options": [
+          "“我”比以前进步很大",
+          "“我”考了全班第一",
+          "“我”常常问问题",
+          "“我”帮助了同学"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chỉ được 70 điểm, không nói đứng đầu lớp.",
+          "2": "Việc dám hỏi xảy ra sau lời khen.",
+          "3": "Không nhắc đến việc giúp bạn."
+        },
+        "explanation": "表扬我进步大 → khen vì tiến bộ nhiều.",
+        "theoryTags": [
+          "ZH-GR-BIAOYANG-L02"
+        ]
+      },
+      {
+        "id": "l02-q28-2",
+        "prompt": "★ 那次表扬以后，“我”有什么变化？",
+        "options": [
+          "更害怕上数学课了",
+          "不再做练习了",
+          "敢问问题了",
+          "马上当了教师"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Trái nghĩa với đoạn văn.",
+          "1": "Ngược lại, ngày nào cũng chủ động làm bài tập.",
+          "3": "Làm giáo viên là chuyện hiện tại, sau này nhiều năm."
+        },
+        "explanation": "从那天起，我开始敢问问题了.",
+        "theoryTags": [
+          "ZH-GR-GAN-L02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l02-q29",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "很多考生问我怎样准备汉语考试。我觉得，首先要有一个清楚的计划，[1]。很多人刚开始很努力，可是几天以后就放弃了，这样当然不行。其次，[2]。做错的题不要看一下答案就算了，应该想想为什么错，过几天再重新做一遍。最后，考试以前要好好休息，[3]。身体太累的时候，会做的题往往也会做错。",
+    "options": [
+      "别老是学习到很晚才睡",
+      "要多做练习，还要认真对待做错的题",
+      "并且每天按照计划去学习"
+    ],
+    "answers": [
+      2,
+      1,
+      0
+    ],
+    "explanation": "Chỗ [1] nối tiếp ý \"có kế hoạch\" bằng việc học theo kế hoạch mỗi ngày; câu sau nói nhiều người bỏ cuộc sau vài ngày. Chỗ [2] đứng sau 其次 nên là ý lớn thứ hai, câu sau nói về câu làm sai → làm nhiều bài tập và coi trọng câu sai. Chỗ [3] cụ thể hóa 好好休息: đừng thức khuya học; câu sau nói cơ thể mệt thì dễ làm sai. Hai phương án \"thức trắng đêm\" và \"không cần làm bài tập\" trái với nội dung cả bài.",
+    "theoryTags": [
+      "ZH-GR-SHOUXIAN-L02",
+      "ZH-GR-FREQUENCY-L02",
+      "ZH-VO-L02"
+    ]
+  },
+  {
+    "id": "l02-q30",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 2,
+    "examPart": "hsk4.writing.W1",
+    "word": "敢",
+    "sampleAnswers": [
+      "他不敢在大家面前唱歌。",
+      "这么高的地方，我不敢往下看。",
+      "你敢不敢参加这次比赛？"
+    ],
+    "explanation": "**敢** đứng trước động từ: 敢 / 不敢 + V. Viết một câu đầy đủ chủ ngữ và vị ngữ.",
+    "theoryTags": [
+      "ZH-GR-GAN-L02"
+    ]
+  },
+  {
+    "id": "l02-q31",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "表扬",
+    "sampleAnswers": [
+      "老师表扬她学习很认真。",
+      "经理表扬了小王按时完成工作。",
+      "他帮助了同学，受到了老师的表扬。"
+    ],
+    "explanation": "Mẫu an toàn: **S + 表扬 + người + việc tốt**. Không chen 因为 hay 对.",
+    "theoryTags": [
+      "ZH-GR-BIAOYANG-L02"
+    ]
+  }
+]

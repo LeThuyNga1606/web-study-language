@@ -65,6 +65,12 @@ Chấm **Nói** luôn dùng Gemini (cần `GEMINI_API_KEY`) vì Claude không ng
 - **Cài đặt**: đặt ngày thi, số phút/ngày, ngày nghỉ → mục **Kế hoạch** lập lịch từng ngày và tự điều chỉnh theo tiến độ.
 - **Cài đặt → Xóa dữ liệu khóa này**: xóa tiến độ trên máy (nên tải file sao lưu trước).
 
+## Nội dung 2 khóa
+
+- VSTEP B2 (`/vstep`): 20 bài, 3 đề thi thử. Nguồn định dạng: `content/vstep-b2/SOURCES.md`.
+- HSK 4 (`/hsk4`): 25 bài theo đại cương chính thức, 2 đề thi thử (viết + nói). Nguồn: `content/hsk4/SOURCES.md`.
+- Toàn bộ nội dung do AI soạn và soát chéo, đang ở trạng thái nháp — chưa có giáo viên duyệt.
+
 ## Cấu trúc chính
 
 - `content/vstep-b2/`, `content/hsk4/` — nội dung 2 khóa (tách biệt): `course.json`, `exams/*.json`, `lessons/<id>/`

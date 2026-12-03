@@ -1,0 +1,754 @@
+[
+  {
+    "id": "l17-q01",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "A：你知道经理今天为什么不高兴吗？\nB：我___知道？我刚进办公室。",
+    "options": [
+      "什么",
+      "谁",
+      "哪儿",
+      "几"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "什么 không đứng giữa chủ ngữ và 知道 để phản vấn.",
+      "1": "Đã có chủ ngữ 我, không thể thêm 谁.",
+      "3": "几 hỏi số lượng."
+    },
+    "explanation": "**我哪儿知道？** = tôi đâu biết.",
+    "theoryTags": [
+      "ZH-GR-RHETORICAL-QW-L17"
+    ]
+  },
+  {
+    "id": "l17-q02",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "「这么好的机会，谁愿意放弃呢？」这句话的意思是：",
+    "options": [
+      "没有人愿意放弃",
+      "大家都想放弃",
+      "说话人不知道谁要放弃",
+      "这个机会不太好"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Ngược hẳn ý câu.",
+      "2": "Đây không phải câu hỏi thật.",
+      "3": "Câu nói rõ cơ hội rất tốt (这么好)."
+    },
+    "explanation": "Phản vấn dạng khẳng định **谁愿意…呢** = **không ai** muốn.",
+    "theoryTags": [
+      "ZH-GR-RHETORICAL-QW-L17"
+    ]
+  },
+  {
+    "id": "l17-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "这是爷爷八十岁的生日，工作再忙，我___回去。",
+    "options": [
+      "说什么也不",
+      "说什么也得",
+      "什么也没",
+      "怎么也没"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Nghĩa \"nhất quyết không về\" trái với sự quan trọng của dịp này.",
+      "2": "什么也没 là \"không… gì cả\", nói về việc đã không xảy ra.",
+      "3": "怎么也没 là \"mãi vẫn không\", dùng cho việc đã qua."
+    },
+    "explanation": "Dịp quan trọng, dù bận vẫn quyết phải về: **说什么也得**.",
+    "theoryTags": [
+      "ZH-GR-ZENME-YE-DEI-L17"
+    ]
+  },
+  {
+    "id": "l17-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "他一进门就笑个不停，不问___知道有好事。",
+    "options": [
+      "却",
+      "才",
+      "又",
+      "也"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "却 diễn tả sự trái ngược và không nối được 不问 với 知道 theo cách này.",
+      "1": "才 diễn tả điều kiện cần, không hợp.",
+      "2": "又 là \"lại\", không nối hai vế."
+    },
+    "explanation": "Khuôn **不 + V + 也 + 知道**.",
+    "theoryTags": [
+      "ZH-GR-BU-YE-L17"
+    ]
+  },
+  {
+    "id": "l17-q05",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "他做事太___了，发邮件的时候常常忘记写题目。",
+    "options": [
+      "细心",
+      "粗心",
+      "耐心",
+      "冷静"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "细心 là cẩn thận, trái với việc hay quên.",
+      "2": "耐心 là kiên nhẫn.",
+      "3": "冷静 là bình tĩnh, là lời khen."
+    },
+    "explanation": "Hay quên chi tiết → **粗心** (cẩu thả).",
+    "theoryTags": [
+      "ZH-VO-L17"
+    ]
+  },
+  {
+    "id": "l17-q06",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "面对记者的问题，她回答得很___，一点儿也不紧张。",
+    "options": [
+      "害羞",
+      "可惜",
+      "自信",
+      "不满"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "害羞 (e thẹn) trái với 一点儿也不紧张.",
+      "1": "可惜 là đáng tiếc, không tả cách trả lời.",
+      "3": "不满 là bất mãn, không liên quan đến sự bình thản."
+    },
+    "explanation": "Không hề căng thẳng → trả lời rất **自信**.",
+    "theoryTags": [
+      "ZH-VO-L17"
+    ]
+  },
+  {
+    "id": "l17-q07",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "医生告诉我，病不严重，___太担心。",
+    "options": [
+      "不必",
+      "不得不",
+      "专门",
+      "随便"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "不得不 là đành phải, ngược nghĩa.",
+      "2": "专门 là riêng để làm gì.",
+      "3": "随便 là tùy ý, không đứng trước 太担心."
+    },
+    "explanation": "Bệnh không nặng nên **不必** (không cần) lo quá.",
+    "theoryTags": [
+      "ZH-VO-L17"
+    ]
+  },
+  {
+    "id": "l17-q08",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "为了欢迎新同事，我们___准备了一个小礼物。",
+    "options": [
+      "准确",
+      "详细",
+      "正确",
+      "专门"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "准确 là chính xác.",
+      "1": "详细 là chi tiết, tả nội dung.",
+      "2": "正确 là đúng đắn, không diễn tả việc cất công chuẩn bị."
+    },
+    "explanation": "**专门** + V = cất công, làm riêng cho mục đích nào đó.",
+    "theoryTags": [
+      "ZH-VO-L17"
+    ]
+  },
+  {
+    "id": "l17-q09",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下列哪一句的意思是“这件事我一定要做”？",
+    "options": [
+      "这件事我哪儿能做啊？",
+      "这件事我不做也行。",
+      "这件事我说什么也得做。",
+      "这件事有什么好做的？"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Phản vấn 哪儿能 = tôi không làm nổi / không được làm.",
+      "1": "不做也行 = không làm cũng được.",
+      "3": "有什么好做的 = chẳng có gì đáng làm."
+    },
+    "explanation": "Chỉ **说什么也得** diễn tả quyết tâm phải làm.",
+    "theoryTags": [
+      "ZH-GR-RHETORICAL-QW-L17",
+      "ZH-GR-ZENME-YE-DEI-L17"
+    ]
+  },
+  {
+    "id": "l17-q10",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "下面哪些句子的意思是肯定的，也就是“他很诚实”？（多选）",
+    "options": [
+      "谁不知道他很诚实？",
+      "他哪儿诚实啊？",
+      "他怎么会说假话呢？",
+      "谁说他诚实？",
+      "像他这样的人，怎么会不诚实呢？"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "「谁不知道他很诚实」: ai cũng biết anh ấy trung thực. 「他怎么会说假话呢」: anh ấy không thể nói dối. 「怎么会不诚实呢」: chắc chắn trung thực. Ngược lại, 「他哪儿诚实啊」 và 「谁说他诚实」 đều phủ nhận rằng anh ấy trung thực.",
+    "theoryTags": [
+      "ZH-GR-RHETORICAL-QW-L17"
+    ]
+  },
+  {
+    "id": "l17-q11",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「你不想吃药也得吃。」 nghĩa là người nghe được phép không uống thuốc.",
+    "answer": false,
+    "explanation": "**不想……也得……** nghĩa là dù không muốn vẫn **bắt buộc** phải uống.",
+    "theoryTags": [
+      "ZH-GR-BU-YE-L17"
+    ]
+  },
+  {
+    "id": "l17-q12",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "从我家到公司很远，坐地铁怎么也___四十分钟。（một chữ, nghĩa: ít nhất phải mất）",
+    "accepted": [
+      "得",
+      "要"
+    ],
+    "explanation": "**怎么也得 / 怎么也要 + thời gian** = ít nhất cũng phải mất chừng đó.",
+    "theoryTags": [
+      "ZH-GR-ZENME-YE-DEI-L17"
+    ]
+  },
+  {
+    "id": "l17-q13",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "大家都是朋友，帮个小忙，有___好客气的？（hai chữ）",
+    "accepted": [
+      "什么"
+    ],
+    "explanation": "**有什么好 + V / Adj + 的** = có gì mà phải khách sáo.",
+    "theoryTags": [
+      "ZH-GR-RHETORICAL-QW-L17"
+    ]
+  },
+  {
+    "id": "l17-q14",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "缺点",
+      "呢",
+      "没有",
+      "谁"
+    ],
+    "accepted": [
+      [
+        "谁",
+        "没有",
+        "缺点",
+        "呢"
+      ]
+    ],
+    "explanation": "**谁 + 没有 + N + 呢**: 谁没有缺点呢？",
+    "theoryTags": [
+      "ZH-GR-RHETORICAL-QW-L17"
+    ]
+  },
+  {
+    "id": "l17-q15",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "也得",
+      "这次",
+      "向她道歉",
+      "说什么",
+      "我"
+    ],
+    "accepted": [
+      [
+        "这次",
+        "我",
+        "说什么",
+        "也得",
+        "向她道歉"
+      ],
+      [
+        "这次",
+        "说什么",
+        "我",
+        "也得",
+        "向她道歉"
+      ],
+      [
+        "我",
+        "这次",
+        "说什么",
+        "也得",
+        "向她道歉"
+      ],
+      [
+        "说什么",
+        "这次",
+        "我",
+        "也得",
+        "向她道歉"
+      ],
+      [
+        "说什么",
+        "我",
+        "这次",
+        "也得",
+        "向她道歉"
+      ]
+    ],
+    "explanation": "Chủ ngữ đứng trước **也得**: 这次我说什么也得向她道歉。",
+    "theoryTags": [
+      "ZH-GR-ZENME-YE-DEI-L17"
+    ]
+  },
+  {
+    "id": "l17-q16",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "也知道",
+      "不用问",
+      "看他的表情",
+      "他对结果不满"
+    ],
+    "accepted": [
+      [
+        "看他的表情",
+        "不用问",
+        "也知道",
+        "他对结果不满"
+      ]
+    ],
+    "explanation": "**不 + V + 也知道 + điều biết được**: 看他的表情，不用问也知道他对结果不满。",
+    "theoryTags": [
+      "ZH-GR-BU-YE-L17"
+    ]
+  },
+  {
+    "id": "l17-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "这么重要的事",
+      "决定呢",
+      "怎么能",
+      "随便",
+      "你"
+    ],
+    "accepted": [
+      [
+        "这么重要的事",
+        "你",
+        "怎么能",
+        "随便",
+        "决定呢"
+      ],
+      [
+        "你",
+        "这么重要的事",
+        "怎么能",
+        "随便",
+        "决定呢"
+      ]
+    ],
+    "explanation": "**S + 怎么能 + trạng ngữ + V + 呢**: 这么重要的事，你怎么能随便决定呢？",
+    "theoryTags": [
+      "ZH-GR-RHETORICAL-QW-L17"
+    ]
+  },
+  {
+    "id": "l17-q18",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "脾气",
+      "耐心",
+      "仔细",
+      "害羞",
+      "可惜",
+      "态度"
+    ],
+    "prompt": "教小孩子画画儿需要很大的___，不能着急。",
+    "answer": 1,
+    "explanation": "**需要很大的耐心**; 不能着急 là gợi ý cho sự kiên nhẫn.",
+    "theoryTags": [
+      "ZH-VO-L17"
+    ]
+  },
+  {
+    "id": "l17-q19",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "脾气",
+      "耐心",
+      "仔细",
+      "害羞",
+      "可惜",
+      "态度"
+    ],
+    "prompt": "请你___看看这张表，上面有没有写错的地方。",
+    "answer": 2,
+    "explanation": "Chỗ trống đứng trước động từ 看看 và mục đích là tìm lỗi → **仔细** (kỹ càng).",
+    "theoryTags": [
+      "ZH-VO-L17"
+    ]
+  },
+  {
+    "id": "l17-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "脾气",
+      "耐心",
+      "仔细",
+      "害羞",
+      "可惜",
+      "态度"
+    ],
+    "prompt": "虽然他不同意我的看法，但是说话的___一直很友好。",
+    "answer": 5,
+    "explanation": "**说话的态度** = thái độ khi nói; 友好 tả thái độ.",
+    "theoryTags": [
+      "ZH-VO-L17"
+    ]
+  },
+  {
+    "id": "l17-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "脾气",
+      "耐心",
+      "仔细",
+      "害羞",
+      "可惜",
+      "态度"
+    ],
+    "prompt": "A：昨天的演出太精彩了，你怎么没来？\nB：我临时要加班，真___！",
+    "answer": 4,
+    "explanation": "Bỏ lỡ buổi diễn hay → **真可惜** (tiếc thật).",
+    "theoryTags": [
+      "ZH-VO-L17"
+    ]
+  },
+  {
+    "id": "l17-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "脾气",
+      "耐心",
+      "仔细",
+      "害羞",
+      "可惜",
+      "态度"
+    ],
+    "prompt": "A：你弟弟怎么一直站在你后面，也不说话？\nB：他第一次见到这么多人，有点儿___。",
+    "answer": 3,
+    "explanation": "Gặp đông người lần đầu, đứng nép phía sau, không nói → **害羞**. Từ còn lại trong ngân hàng (脾气) là từ gây nhiễu của cả nhóm.",
+    "theoryTags": [
+      "ZH-VO-L17"
+    ]
+  },
+  {
+    "id": "l17-q23",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文一",
+    "passage": "很多人以为，性格活泼的人才容易交到朋友。其实，不太爱说话的人也有自己的优点：他们常常愿意认真听别人说话。当朋友心里难过的时候，一个有耐心的听众，比一个很会讲笑话的人更重要。",
+    "questions": [
+      {
+        "id": "l17-q23-1",
+        "prompt": "★ 这段话主要想说明：",
+        "options": [
+          "只有活泼的人才有朋友",
+          "不爱说话的人也有长处",
+          "讲笑话是最好的办法",
+          "难过的时候不应该见朋友"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đó là suy nghĩ của nhiều người mà đoạn văn bác lại bằng 其实.",
+          "2": "Đoạn văn cho rằng biết lắng nghe quan trọng hơn.",
+          "3": "Đoạn văn không khuyên như vậy."
+        },
+        "explanation": "Sau **其实** là ý chính: người ít nói cũng có ưu điểm.",
+        "theoryTags": [
+          "ZH-VO-L17"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l17-q24",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文二",
+    "passage": "小周刚工作的时候非常害羞，开会时从来不敢发表意见。经理鼓励他说：“说错了有什么关系？谁一开始就什么都会呢？”后来，小周每次开会以前都认真准备，说什么也得提一个问题。半年以后，他像变了一个人似的，自信多了。",
+    "questions": [
+      {
+        "id": "l17-q24-1",
+        "prompt": "★ 经理的话是什么意思？",
+        "options": [
+          "小周不应该说错话",
+          "有的人一开始就什么都会",
+          "说错了没关系，谁都需要学习",
+          "经理不知道谁会开会"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "有什么关系 là phản vấn, nghĩa là không sao cả.",
+          "1": "谁一开始就什么都会呢 nghĩa là không ai như vậy.",
+          "3": "Đây không phải câu hỏi thật về người nào đó."
+        },
+        "explanation": "Hai câu phản vấn: nói sai **không sao**, và **không ai** ngay từ đầu đã biết hết.",
+        "theoryTags": [
+          "ZH-GR-RHETORICAL-QW-L17"
+        ]
+      },
+      {
+        "id": "l17-q24-2",
+        "prompt": "★ 关于小周，下面哪一项是对的？",
+        "options": [
+          "现在比以前自信",
+          "还是不敢在会上说话",
+          "半年以后换了工作",
+          "开会以前从来不准备"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Về sau lần họp nào anh cũng cố nêu một câu hỏi.",
+          "2": "像变了一个人 là thay đổi con người, không phải đổi việc.",
+          "3": "Đoạn văn nói anh chuẩn bị nghiêm túc trước mỗi cuộc họp."
+        },
+        "explanation": "Câu cuối: **自信多了**.",
+        "theoryTags": [
+          "ZH-VO-L17",
+          "ZH-GR-ZENME-YE-DEI-L17"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l17-q25",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文三",
+    "passage": "有些父母对孩子要求很严格，孩子做对了，他们觉得是应该的；做错了，马上就批评。时间长了，孩子容易失去信心，甚至为了不被批评而说假话。严格并不是坏事，但是父母也应该看到孩子的进步，该表扬的时候就表扬。",
+    "questions": [
+      {
+        "id": "l17-q25-1",
+        "prompt": "★ 一直受批评的孩子可能会：",
+        "options": [
+          "变得很骄傲",
+          "更喜欢学习",
+          "对父母要求严格",
+          "不说实话"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đoạn văn nói trẻ mất tự tin, không phải kiêu.",
+          "1": "Không có thông tin này.",
+          "2": "Người nghiêm khắc là bố mẹ, không phải trẻ."
+        },
+        "explanation": "为了不被批评而**说假话** = không nói thật.",
+        "theoryTags": [
+          "ZH-VO-L17"
+        ]
+      },
+      {
+        "id": "l17-q25-2",
+        "prompt": "★ 作者认为父母应该：",
+        "options": [
+          "对孩子完全没有要求",
+          "在要求严格的同时也表扬孩子",
+          "只表扬，不批评",
+          "不用管孩子的错误"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Tác giả nói nghiêm khắc không phải việc xấu.",
+          "2": "Tác giả chỉ nói khi đáng khen thì khen, không bảo bỏ phê bình.",
+          "3": "Không có ý này trong đoạn."
+        },
+        "explanation": "**严格并不是坏事，但是……该表扬的时候就表扬**.",
+        "theoryTags": [
+          "ZH-VO-L17"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l17-q26",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "我的同事老张是出了名的好脾气。有一次，一位客人很不满，对他大声喊叫。老张没有生气，[1]。他先请客人坐下喝杯水，[2]。问题解决以后，客人很不好意思地向他道歉。我问老张怎么能这么冷静，他笑着说：“客人着急的时候，[3]。”",
+    "options": [
+      "然后详细地问清楚了事情的经过",
+      "态度还是跟平时一样客气",
+      "我要是也着急，问题就更难解决了"
+    ],
+    "answers": [
+      1,
+      0,
+      2
+    ],
+    "explanation": "Chỗ [1] nối tiếp ý 没有生气 nên là thái độ vẫn lịch sự như thường. Chỗ [2] sau **先** cần vế bắt đầu bằng **然后**. Chỗ [3] là lời lão Trương giải thích vì sao giữ bình tĩnh.",
+    "theoryTags": [
+      "ZH-VO-L17"
+    ]
+  },
+  {
+    "id": "l17-q27",
+    "type": "single_choice",
+    "skill": "reading",
+    "difficulty": 3,
+    "prompt": "A：听说小王很懒，是真的吗？\nB：谁说的？他周末还主动来公司帮忙呢。\n问：B认为小王怎么样？",
+    "options": [
+      "很懒",
+      "不喜欢帮忙",
+      "周末总在家",
+      "一点儿也不懒"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "谁说的 là phản bác, không phải xác nhận.",
+      "1": "Trái với 主动来公司帮忙.",
+      "2": "Cuối tuần anh ấy đến công ty."
+    },
+    "explanation": "**谁说的？** = không đúng đâu; kèm bằng chứng là cuối tuần vẫn đến giúp.",
+    "theoryTags": [
+      "ZH-SK-LISTEN-ATTITUDE-L17",
+      "ZH-GR-RHETORICAL-QW-L17"
+    ]
+  },
+  {
+    "id": "l17-q28",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 2,
+    "examPart": "hsk4.writing.W1",
+    "word": "点头",
+    "imageAlt": "Một thầy giáo mỉm cười gật đầu khi nghe học sinh trả lời.",
+    "sampleAnswers": [
+      "老师笑着点头，表示同意。",
+      "听了学生的回答，老师满意地点了点头。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): thầy giáo mỉm cười gật đầu. **点头** là động từ ly hợp: nói 点了点头 hoặc 点点头, không thêm tân ngữ phía sau.",
+    "theoryTags": [
+      "ZH-VO-L17"
+    ]
+  },
+  {
+    "id": "l17-q29",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "乱",
+    "imageAlt": "Một căn phòng có quần áo và sách vở vứt khắp nơi.",
+    "sampleAnswers": [
+      "他的房间太乱了，应该收拾一下。",
+      "你别把衣服和书到处乱放。"
+    ],
+    "explanation": "Tình huống gợi ý: phòng bừa bộn. Dùng **房间很乱** (tính từ) hoặc **乱放** (trạng ngữ đứng trước động từ).",
+    "theoryTags": [
+      "ZH-VO-L17"
+    ]
+  },
+  {
+    "id": "l17-q30",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "hsk4.writing.W2",
+    "prompt": "请以“对我影响很大的一个人”为题，写一段话，不少于80字。",
+    "minChars": 80,
+    "requiredPoints": [
+      "Người đó là ai, quan hệ với bạn",
+      "Hai nét tính cách kèm một việc cụ thể",
+      "Bạn học được gì (nên dùng 说什么也得, 不…也… hoặc một câu phản vấn)"
+    ],
+    "modelAnswers": [
+      {
+        "band": 8,
+        "text": "对我影响很大的人是我的中学老师王老师。她对学生很严格，但是又非常耐心。有一次，我因为粗心考得很差，难过得不敢抬头。她没有批评我，而是陪我仔细检查了每一个错误，还说：“谁没有错的时候呢？”她的话让我重新有了信心。从那以后，做完作业我说什么也得再看一遍。",
+        "notes": "Đủ ba ý, có chi tiết cụ thể, dùng tự nhiên một câu phản vấn và **说什么也得**; trên 100 chữ."
+      }
+    ],
+    "theoryTags": [
+      "ZH-VO-L17",
+      "ZH-GR-RHETORICAL-QW-L17",
+      "ZH-GR-ZENME-YE-DEI-L17"
+    ]
+  }
+]

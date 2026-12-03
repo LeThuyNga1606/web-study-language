@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect width="400" height="300" fill="#eaf7ff"/>
+<rect y="236" width="400" height="64" fill="#e2c49a"/>
+<!-- boxes -->
+<rect x="222" y="126" width="130" height="112" rx="4" fill="#d99a4e" stroke="#8a5a2b" stroke-width="4"/>
+<rect x="277" y="126" width="20" height="112" fill="#f2d29b"/>
+<rect x="248" y="76" width="80" height="50" rx="4" fill="#e8b063" stroke="#8a5a2b" stroke-width="4"/>
+<rect x="281" y="76" width="14" height="50" fill="#f7deb0"/>
+<!-- legs -->
+<path d="M122 178 L92 208 L66 240" fill="none" stroke="#34495e" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130 178 L158 206 L148 240" fill="none" stroke="#3f5a73" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="66" cy="245" rx="18" ry="9" fill="#2d2a45"/>
+<ellipse cx="156" cy="245" rx="18" ry="9" fill="#2d2a45"/>
+<!-- body leaning forward -->
+<path d="M126 176 L168 118" stroke="#2f8fe8" stroke-width="44" stroke-linecap="round"/>
+<path d="M162 120 L190 152 L218 148" fill="none" stroke="#1f73c4" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170 112 L200 132 L218 124" fill="none" stroke="#2f8fe8" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="220" cy="148" r="9" fill="#ffd3ad"/>
+<circle cx="220" cy="124" r="9" fill="#ffd3ad"/>
+<!-- head -->
+<circle cx="184" cy="82" r="29" fill="#ffd3ad"/>
+<path d="M155 82 Q154 50 186 51 Q214 52 213 76 Q190 64 170 70 Q166 84 155 82 Z" fill="#3b2a22"/>
+<path d="M188 77 L198 80 M214 80 L204 82" stroke="#3b2a22" stroke-width="3" stroke-linecap="round"/>
+<circle cx="193" cy="86" r="3" fill="#2d2a45"/><circle cx="208" cy="87" r="3" fill="#2d2a45"/>
+<path d="M192 99 L206 99" stroke="#2d2a45" stroke-width="3" stroke-linecap="round"/>
+<!-- sweat and motion -->
+<path d="M146 58 q-7 10 0 13 q7 -3 0 -13 Z M134 80 q-6 9 0 12 q6 -3 0 -12 Z" fill="#3ea6ff"/>
+<path d="M360 190 H388 M362 210 H394 M358 230 H384" stroke="#7aa7c7" stroke-width="5" stroke-linecap="round"/>
+</svg>

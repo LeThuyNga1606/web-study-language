@@ -46,8 +46,10 @@ export function buildWritingPrompt(r: GradeWritingRequest): { system: string; us
       ? `VSTEP Writing Task 1 — thư/email${r.letterType ? ` (${r.letterType})` : ""}${r.register ? `, giọng văn ${r.register === "formal" ? "TRANG TRỌNG" : "THÂN MẬT"}` : ""}`
       : r.kind === "essay"
         ? `VSTEP Writing Task 2 — bài luận${r.essayType ? ` (${r.essayType})` : ""}`
-        : r.course === "hsk4"
-          ? "HSK 4 写作 — đoạn văn ngắn"
+        : r.kind === "sentence_with_word"
+          ? "HSK 4 写作第一部分 (看图，用词造句) — CHỈ MỘT CÂU. Chấm câu đó: dùng đúng từ cho sẵn, ngữ pháp, tự nhiên, hợp nội dung tranh (theo mô tả). KHÔNG trừ điểm vì ngắn; tiêu chí tổ chức bài = trật tự & liên kết trong câu"
+          : r.course === "hsk4"
+          ? "HSK 4 写作第二部分 — đoạn văn ngắn ≥80 chữ"
           : "Đoạn văn ngắn";
   const min = r.minChars ? `tối thiểu ${r.minChars} chữ Hán` : r.minWords ? `tối thiểu ${r.minWords} từ` : "không quy định";
 

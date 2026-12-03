@@ -1,0 +1,768 @@
+[
+  {
+    "id": "l12-q01",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "我常在网上看新闻、听音乐、学外语___。",
+    "options": [
+      "之",
+      "者",
+      "就是",
+      "等"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "之 không dùng để kết thúc phần liệt kê.",
+      "1": "者 chỉ người.",
+      "2": "就是 không đóng phần liệt kê."
+    },
+    "explanation": "Sau một chuỗi việc được liệt kê → **等** (vân vân).",
+    "theoryTags": [
+      "ZH-GR-PARTICLES-L12"
+    ]
+  },
+  {
+    "id": "l12-q02",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "这个网站受到了很多读___的欢迎。",
+    "options": [
+      "者",
+      "等",
+      "之",
+      "众"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "读等 không phải từ.",
+      "2": "之 không tạo danh từ chỉ người.",
+      "3": "Nói 听众, 观众; không nói 读众."
+    },
+    "explanation": "**读者** = người đọc.",
+    "theoryTags": [
+      "ZH-GR-PARTICLES-L12",
+      "ZH-VO-L12"
+    ]
+  },
+  {
+    "id": "l12-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "办公室的电脑坏了，不过没关系，用我的___。",
+    "options": [
+      "之一",
+      "就是了",
+      "等等",
+      "并且"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "之一 nghĩa là “một trong những”.",
+      "2": "等等 dùng để liệt kê.",
+      "3": "并且 phải nối với một vế sau."
+    },
+    "explanation": "**…就是了** = cứ… là được, nói giải pháp một cách nhẹ nhàng.",
+    "theoryTags": [
+      "ZH-GR-PARTICLES-L12"
+    ]
+  },
+  {
+    "id": "l12-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "上网购物很方便，___，价格也常常比较便宜。",
+    "options": [
+      "无论",
+      "之外",
+      "另外",
+      "不仅"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "无论 cần từ để hỏi hoặc 还是.",
+      "1": "之外 không đứng một mình đầu vế.",
+      "3": "不仅 phải đứng ở vế đầu."
+    },
+    "explanation": "Bổ sung thêm một ưu điểm ở vế sau → **另外**.",
+    "theoryTags": [
+      "ZH-GR-SUPPLEMENT-L12"
+    ]
+  },
+  {
+    "id": "l12-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "___是学生还是老师，进图书馆上网都要输入密码。",
+    "options": [
+      "虽然",
+      "无论",
+      "并且",
+      "加上"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "虽然 đi với 但是, không đi với 还是…都.",
+      "2": "并且 không mở đầu câu điều kiện.",
+      "3": "加上 dùng để thêm nguyên nhân."
+    },
+    "explanation": "**无论是 A 还是 B，都…**.",
+    "theoryTags": [
+      "ZH-GR-WULUN-BUGUAN-L12"
+    ]
+  },
+  {
+    "id": "l12-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "手机丢了，里面的照片也没有了，我___重新照。",
+    "options": [
+      "不是不",
+      "没有不",
+      "不会不",
+      "不得不"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "不是不 là cách nói giảm, cần vế 是… theo sau.",
+      "1": "没有不 không dùng cho một hành động đành phải làm.",
+      "2": "不会不 là phỏng đoán."
+    },
+    "explanation": "Hoàn cảnh ép buộc → **不得不** (đành phải).",
+    "theoryTags": [
+      "ZH-GR-DOUBLE-NEGATION-L12"
+    ]
+  },
+  {
+    "id": "l12-q07",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "山上手机___不好，电话常常打不通。",
+    "options": [
+      "信号",
+      "信息",
+      "消息",
+      "号码"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "信息 là thông tin, không nói 信息不好 khi gọi không được.",
+      "2": "消息 là tin tức.",
+      "3": "号码 là con số, không quyết định có sóng hay không."
+    },
+    "explanation": "Sóng điện thoại = **手机信号**.",
+    "theoryTags": [
+      "ZH-VO-L12"
+    ]
+  },
+  {
+    "id": "l12-q08",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "我昨天给经理发了邮件，可是他到现在还没___。",
+    "options": [
+      "回忆",
+      "收听",
+      "回复",
+      "播放"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "回忆 là nhớ lại.",
+      "1": "收听 là nghe đài.",
+      "3": "播放 là phát video, nhạc."
+    },
+    "explanation": "Thư đã gửi, chờ người nhận **回复** (trả lời).",
+    "theoryTags": [
+      "ZH-VO-L12"
+    ]
+  },
+  {
+    "id": "l12-q09",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "「现在没有一个年轻人不会上网。」这句话的意思是：",
+    "options": [
+      "现在年轻人都不会上网",
+      "现在只有一个年轻人会上网",
+      "现在年轻人都会上网",
+      "现在有的年轻人不会上网"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Bỏ sót một lần phủ định nên hiểu ngược.",
+      "1": "Câu không giới hạn một người.",
+      "3": "Câu gốc khẳng định không có ngoại lệ."
+    },
+    "explanation": "**没有一个…不…** = tất cả đều….",
+    "theoryTags": [
+      "ZH-GR-DOUBLE-NEGATION-L12"
+    ]
+  },
+  {
+    "id": "l12-q10",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "___天气好不好，她每天早上都听广播。（填两个字）",
+    "accepted": [
+      "不管",
+      "无论",
+      "不论"
+    ],
+    "explanation": "Sau chỗ trống có dạng **A不A** (好不好) và vế sau có **都** → 不管 / 无论 / 不论.",
+    "theoryTags": [
+      "ZH-GR-WULUN-BUGUAN-L12"
+    ]
+  },
+  {
+    "id": "l12-q11",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "上网是现代人获取信息的主要方法___一。（填一个字）",
+    "accepted": [
+      "之"
+    ],
+    "explanation": "Khuôn **…之一** = một trong những….",
+    "theoryTags": [
+      "ZH-GR-PARTICLES-L12"
+    ]
+  },
+  {
+    "id": "l12-q12",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "最近我工作很忙，再___家里又不能上网，所以没回复你。（填两个字）",
+    "accepted": [
+      "加上"
+    ],
+    "explanation": "**再加上** chồng thêm nguyên nhân thứ hai trước 所以.",
+    "theoryTags": [
+      "ZH-GR-SUPPLEMENT-L12"
+    ]
+  },
+  {
+    "id": "l12-q13",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「不管工作很忙，他都给父母打电话。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "很忙 là sự việc đã xác định. Sau 不管 phải nói **多忙** (hoặc 忙不忙).",
+    "theoryTags": [
+      "ZH-GR-WULUN-BUGUAN-L12"
+    ]
+  },
+  {
+    "id": "l12-q14",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "Câu 「他看完了通知，并且告诉了同屋。」 đúng ngữ pháp.",
+    "answer": true,
+    "explanation": "**并且** nối hai hành động của cùng một chủ ngữ.",
+    "theoryTags": [
+      "ZH-GR-BINGQIE-L12"
+    ]
+  },
+  {
+    "id": "l12-q15",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "无论你问谁，他都会这么回答。",
+      "我昨天买了电脑并且手机。",
+      "这个视频内容丰富，并且很有意思。",
+      "无论下雨，我们都去。",
+      "不管多贵，他也要买。"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "“无论你问谁…” có từ để hỏi 谁 và 都; “内容丰富，并且很有意思” nối hai ý cùng chiều; “不管多贵…也” đúng khuôn. Câu “电脑并且手机” sai vì hai danh từ phải nối bằng 和. Câu “无论下雨” sai vì cần 下不下雨 hoặc 下雨还是不下雨.",
+    "theoryTags": [
+      "ZH-GR-WULUN-BUGUAN-L12",
+      "ZH-GR-BINGQIE-L12"
+    ]
+  },
+  {
+    "id": "l12-q16",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "此外一个问题是信号不好。",
+      "北京、上海等城市我都去过。",
+      "他不能不承认自己错了。",
+      "这是之一我常看的网页。",
+      "请带上证件，另外，别忘了带照片。"
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "“北京、上海等城市” dùng 等 đúng; “不能不承认” là phủ định kép đúng; “另外，别忘了…” bổ sung đúng. “此外一个问题” sai vì phải nói 另外一个问题. “之一我常看的网页” sai vì 之一 đứng cuối: 我常看的网页之一.",
+    "theoryTags": [
+      "ZH-GR-SUPPLEMENT-L12",
+      "ZH-GR-PARTICLES-L12",
+      "ZH-GR-DOUBLE-NEGATION-L12"
+    ]
+  },
+  {
+    "id": "l12-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "之一",
+      "互联网",
+      "是",
+      "最重要的发明"
+    ],
+    "accepted": [
+      [
+        "互联网",
+        "是",
+        "最重要的发明",
+        "之一"
+      ],
+      [
+        "最重要的发明",
+        "之一",
+        "是",
+        "互联网"
+      ]
+    ],
+    "explanation": "**Chủ ngữ + 是 + cụm danh từ + 之一**.",
+    "theoryTags": [
+      "ZH-GR-PARTICLES-L12"
+    ]
+  },
+  {
+    "id": "l12-q18",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "都",
+      "不管多忙，",
+      "回复我的短信",
+      "她",
+      "会"
+    ],
+    "accepted": [
+      [
+        "不管多忙，",
+        "她",
+        "都",
+        "会",
+        "回复我的短信"
+      ],
+      [
+        "她",
+        "不管多忙，",
+        "都",
+        "会",
+        "回复我的短信"
+      ]
+    ],
+    "explanation": "**不管…，chủ ngữ + 都 + 会 + V**.",
+    "theoryTags": [
+      "ZH-GR-WULUN-BUGUAN-L12"
+    ]
+  },
+  {
+    "id": "l12-q19",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "不得不",
+      "我",
+      "暂停工作",
+      "因为停电了，"
+    ],
+    "accepted": [
+      [
+        "因为停电了，",
+        "我",
+        "不得不",
+        "暂停工作"
+      ],
+      [
+        "我",
+        "因为停电了，",
+        "不得不",
+        "暂停工作"
+      ]
+    ],
+    "explanation": "Nguyên nhân đứng trước, rồi **chủ ngữ + 不得不 + V**.",
+    "theoryTags": [
+      "ZH-GR-DOUBLE-NEGATION-L12"
+    ]
+  },
+  {
+    "id": "l12-q20",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "并且",
+      "大家",
+      "这个办法",
+      "同意",
+      "支持"
+    ],
+    "accepted": [
+      [
+        "大家",
+        "同意",
+        "并且",
+        "支持",
+        "这个办法"
+      ],
+      [
+        "大家",
+        "支持",
+        "并且",
+        "同意",
+        "这个办法"
+      ],
+      [
+        "这个办法",
+        "大家",
+        "同意",
+        "并且",
+        "支持"
+      ],
+      [
+        "这个办法",
+        "大家",
+        "支持",
+        "并且",
+        "同意"
+      ]
+    ],
+    "explanation": "**Chủ ngữ + V1 + 并且 + V2 + tân ngữ chung**.",
+    "theoryTags": [
+      "ZH-GR-BINGQIE-L12"
+    ]
+  },
+  {
+    "id": "l12-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "密码",
+      "信号",
+      "转发",
+      "提供",
+      "暂停",
+      "资料"
+    ],
+    "prompt": "为了安全，你的银行卡___最好不要太简单。",
+    "answer": 0,
+    "explanation": "Thứ của thẻ ngân hàng không nên đặt quá đơn giản → **密码** (mật khẩu).",
+    "theoryTags": [
+      "ZH-VO-L12"
+    ]
+  },
+  {
+    "id": "l12-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "密码",
+      "信号",
+      "转发",
+      "提供",
+      "暂停",
+      "资料"
+    ],
+    "prompt": "地铁里___不太好，视频总是看不了。",
+    "answer": 1,
+    "explanation": "Xem video không được vì **sóng** kém → **信号**.",
+    "theoryTags": [
+      "ZH-VO-L12"
+    ]
+  },
+  {
+    "id": "l12-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "密码",
+      "信号",
+      "转发",
+      "提供",
+      "暂停",
+      "资料"
+    ],
+    "prompt": "A：这条消息是真的吗？\nB：还不知道，你先别___给别人。",
+    "answer": 2,
+    "explanation": "Khuôn **转发给 + người**: chuyển tiếp tin cho người khác.",
+    "theoryTags": [
+      "ZH-VO-L12"
+    ]
+  },
+  {
+    "id": "l12-q24",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "密码",
+      "信号",
+      "转发",
+      "提供",
+      "暂停",
+      "资料"
+    ],
+    "prompt": "A：这家宾馆可以免费上网吗？\nB：可以，他们为客人___免费的上网服务。",
+    "answer": 3,
+    "explanation": "Khuôn **为 + người + 提供 + … 服务**.",
+    "theoryTags": [
+      "ZH-VO-L12"
+    ]
+  },
+  {
+    "id": "l12-q25",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "密码",
+      "信号",
+      "转发",
+      "提供",
+      "暂停",
+      "资料"
+    ],
+    "prompt": "A：快来吃饭吧，别看了。\nB：好，我先把视频___一下，吃完再看。",
+    "answer": 4,
+    "explanation": "Muốn xem tiếp sau bữa cơm → **暂停一下** (tạm dừng). Từ 资料 không dùng trong nhóm này.",
+    "theoryTags": [
+      "ZH-VO-L12"
+    ]
+  },
+  {
+    "id": "l12-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文一",
+    "passage": "很多人早上醒来的第一件事就是查看手机，晚上睡觉以前最后一件事也是看手机。手机给我们的生活带来了方便，可是看的时间太长，不但对眼睛不好，而且会影响睡觉。所以睡觉以前最好把手机放得远一点儿。",
+    "questions": [
+      {
+        "id": "l12-q26-1",
+        "prompt": "★ 这段话建议人们：",
+        "options": [
+          "早上起床后马上看手机",
+          "不要再用手机",
+          "睡前让手机离自己远一些",
+          "睡前看手机帮助休息"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đó là thói quen được mô tả, không phải lời khuyên.",
+          "1": "Đoạn văn vẫn công nhận điện thoại đem lại tiện lợi.",
+          "3": "Ngược lại: xem nhiều ảnh hưởng giấc ngủ."
+        },
+        "explanation": "Câu cuối: 睡觉以前最好把手机放得远一点儿.",
+        "theoryTags": [
+          "ZH-VO-L12"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l12-q27",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文二",
+    "passage": "听众朋友们，大家好！因为今晚有足球比赛，原来八点播放的《汉语时间》改到九点半。节目的内容没有变化。如果您当时没有时间收听，也可以明天上我们的网页查找。",
+    "questions": [
+      {
+        "id": "l12-q27-1",
+        "prompt": "★ 根据这段话，可以知道《汉语时间》：",
+        "options": [
+          "今天不播放了",
+          "比原来晚播放",
+          "内容跟原来不一样",
+          "只能在今晚收听"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Chương trình chỉ đổi giờ.",
+          "2": "节目的内容没有变化.",
+          "3": "Có thể tìm trên trang web vào ngày mai."
+        },
+        "explanation": "八点 đổi thành 九点半 → phát **muộn hơn**.",
+        "theoryTags": [
+          "ZH-VO-L12"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l12-q28",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文三",
+    "passage": "我是在网上认识小林的。我们都喜欢做饭，常常在同一个网页上发菜的图片，慢慢就成了网友。一开始只是互相回复几句话，后来无论遇到什么问题，我们都愿意跟对方说一说。有人说网上的朋友不可靠，我不完全同意。去年我生病的时候，小林知道了，坐了两个小时的车来看我。那是我们第一次在线下见面。我明白了，是不是真朋友，不在于怎么认识的，而在于能不能真心对待对方。",
+    "questions": [
+      {
+        "id": "l12-q28-1",
+        "prompt": "★ “我”和小林是怎么认识的？",
+        "options": [
+          "因为住得很近",
+          "在医院看病时认识的",
+          "在饭馆一起工作",
+          "因为共同的爱好在网上认识"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Tiểu Lâm phải đi xe hai tiếng mới đến thăm được.",
+          "1": "Lúc ốm là lần đầu gặp trực tiếp, không phải lúc quen.",
+          "2": "Đoạn văn không nói hai người làm chung."
+        },
+        "explanation": "Cả hai thích nấu ăn, cùng đăng ảnh món ăn trên một trang → quen trên mạng.",
+        "theoryTags": [
+          "ZH-VO-L12"
+        ]
+      },
+      {
+        "id": "l12-q28-2",
+        "prompt": "★ “我”认为什么样的人是真朋友？",
+        "options": [
+          "真心对待对方的人",
+          "在线下认识的人",
+          "每天回复消息的人",
+          "做饭做得好的人"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "不在于怎么认识的: cách quen biết không quyết định.",
+          "2": "Đoạn văn không đặt yêu cầu này.",
+          "3": "Nấu ăn chỉ là lý do quen nhau."
+        },
+        "explanation": "Câu cuối: 而在于能不能真心对待对方.",
+        "theoryTags": [
+          "ZH-VO-L12",
+          "ZH-GR-WULUN-BUGUAN-L12"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l12-q29",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "现在，很多老年人也开始学习上网了。学会上网以后，他们可以看新闻、买东西，此外，[1]。有些老人刚开始很担心，觉得自己年龄大了，学不会。其实，[2]，都能慢慢学会。不过，网上的消息不一定都是真的，[3]。",
+    "options": [
+      "只要有耐心，无论年龄多大",
+      "所以转发以前一定要看清楚",
+      "还能跟远处的孩子视频聊天儿"
+    ],
+    "answers": [
+      2,
+      0,
+      1
+    ],
+    "explanation": "Chỗ [1]: sau **此外** là thêm một công dụng nữa → 还能跟远处的孩子视频聊天儿. Chỗ [2]: vế sau có **都** → cần vế **无论…**. Chỗ [3]: tin chưa chắc đúng → rút ra lời khuyên với **所以**. Câu “因为他们从来不喜欢新东西” trái với việc người già đang học lên mạng.",
+    "theoryTags": [
+      "ZH-SK-READ-P3-L12",
+      "ZH-GR-SUPPLEMENT-L12",
+      "ZH-GR-WULUN-BUGUAN-L12"
+    ]
+  },
+  {
+    "id": "l12-q30",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 2,
+    "word": "密码",
+    "imageAlt": "Một người đang ngồi trước máy tính, gãi đầu vì không nhớ mật khẩu.",
+    "sampleAnswers": [
+      "他忘了电脑的密码。",
+      "他想了很长时间，也没想起来密码是什么。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): một người ngồi trước máy tính, không nhớ mật khẩu. Mẫu an toàn: **Chủ ngữ + 忘了 + … 的密码**.",
+    "theoryTags": [
+      "ZH-VO-L12"
+    ]
+  },
+  {
+    "id": "l12-q31",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "word": "视频",
+    "imageAlt": "Một cô gái đang vẫy tay gọi video với bố mẹ trên điện thoại.",
+    "sampleAnswers": [
+      "她正在跟父母视频聊天儿。",
+      "不管多忙，她每个周末都跟家人视频。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): cô gái gọi video về nhà. Có thể dùng **正在 + 跟 + người + 视频** để tả việc đang diễn ra.",
+    "theoryTags": [
+      "ZH-VO-L12",
+      "ZH-GR-WULUN-BUGUAN-L12"
+    ]
+  },
+  {
+    "id": "l12-q32",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "prompt": "请以“没有手机的一天”为题，写一段话，不少于80字。",
+    "minChars": 80,
+    "requiredPoints": [
+      "Nói rõ vì sao hôm đó không có điện thoại",
+      "Kể một – hai việc bất tiện và cách bạn giải quyết",
+      "Nêu cảm nghĩ (nên dùng 不得不, 无论…都… hoặc 不仅…并且…)"
+    ],
+    "modelAnswers": [
+      {
+        "band": 8,
+        "text": "上个星期六，我出门时忘了带手机。到了车站，我才发现不能用手机付钱，不得不走路回家取钱。下午跟朋友约会，我不知道她的号码，加上路也不熟，找了半天才找到地方。那一天虽然很不便，但是我看了很多以前没注意的风景。我发现，手机很重要，不过无论多忙，我们都应该给自己一点儿离开手机的时间。",
+        "notes": "Đủ ba ý, có **不得不**, **加上**, **虽然…但是…**, **无论多忙…都…**; hơn 100 chữ, kể theo thứ tự thời gian."
+      }
+    ],
+    "theoryTags": [
+      "ZH-GR-DOUBLE-NEGATION-L12",
+      "ZH-GR-WULUN-BUGUAN-L12",
+      "ZH-GR-SUPPLEMENT-L12"
+    ]
+  }
+]

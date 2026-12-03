@@ -1,0 +1,983 @@
+[
+  {
+    "id": "ZH-ST-LISTEN-PREDICT-S1",
+    "lessonId": "s1-listening",
+    "kind": "strategy",
+    "group": "Chiến thuật Nghe",
+    "title": "Đoán trước từ bốn phương án",
+    "anchor": "doan-truoc-tu-phuong-an",
+    "summary": "Đề Nghe **chỉ in phương án**, câu hỏi nằm trong phần nghe. Đọc trước bốn phương án để đoán người ta sẽ hỏi gì.",
+    "source": "Chiến thuật làm bài Nghe HSK 4 (HSK 3.0)",
+    "intro": "Trên đề Nghe HSK 4 bạn không thấy câu hỏi, chỉ thấy **bốn phương án A–D**. Đừng coi đó là thiếu thông tin: bốn phương án thường **cùng một loại** (nơi chốn, nghề nghiệp, hành động, cảm xúc…), và loại đó chính là câu hỏi đang giấu. Đoán được loại thông tin trước khi nghe thì tai chỉ cần chờ đúng thứ đó.",
+    "forms": [
+      {
+        "label": "Bốn nơi chốn",
+        "pattern": "银行 / 医院 / 机场 / 商店 → hỏi 他们在哪儿？"
+      },
+      {
+        "label": "Bốn nghề / quan hệ",
+        "pattern": "老师和学生 / 医生和病人 → hỏi 他们是什么关系？ / 男的是做什么的？"
+      },
+      {
+        "label": "Bốn hành động",
+        "pattern": "去买药 / 回家休息 / 打电话 → hỏi 男的打算做什么？ / 女的建议什么？"
+      },
+      {
+        "label": "Bốn tính từ, cảm xúc",
+        "pattern": "高兴 / 失望 / 担心 / 生气 → hỏi 女的心情怎么样？"
+      },
+      {
+        "label": "Bốn giờ, số, tiền",
+        "pattern": "八点 / 八点一刻 / 八点半 → hỏi 几点？ (thường phải đổi hoặc tính)"
+      },
+      {
+        "label": "Bốn câu dài",
+        "pattern": "đọc phần khác nhau giữa các câu → hỏi 根据这段话，下列哪个正确？ / 主要意思是什么？"
+      }
+    ],
+    "usage": [
+      "Đọc **dọc bốn phương án**, tìm điểm chung để đặt tên loại câu hỏi (nơi? ai? làm gì? thế nào? bao nhiêu?).",
+      "Với phương án dài, chỉ gạch trong đầu **1–2 chữ khác nhau** giữa chúng; không cần dịch cả câu.",
+      "Khi đang làm câu hiện tại mà đã chọn xong, **chuyển mắt ngay sang phương án câu kế tiếp**.",
+      "Dự đoán để **định hướng tai**, không phải để chọn trước: chỉ chọn sau khi nghe đủ câu hỏi.",
+      "Hội thoại có hai giọng: nhìn phương án và tự hỏi sẽ cần nhớ thông tin của **男的** hay **女的**."
+    ],
+    "examples": [
+      {
+        "text": "男：你好，我想换一些钱。女：好的，请给我看一下您的护照。",
+        "pinyin": "Nán: Nǐ hǎo, wǒ xiǎng huàn yìxiē qián. Nǚ: Hǎo de, qǐng gěi wǒ kàn yíxià nín de hùzhào.",
+        "translation": "Nam: Chào chị, tôi muốn đổi ít tiền. Nữ: Vâng, anh cho tôi xem hộ chiếu.",
+        "note": "Phương án toàn nơi chốn → chờ từ gợi nơi: 换钱, 护照 → 银行."
+      },
+      {
+        "text": "女：你的脸色不太好，下午别去踢球了，回家休息吧。",
+        "pinyin": "Nǚ: Nǐ de liǎnsè bú tài hǎo, xiàwǔ bié qù tī qiú le, huí jiā xiūxi ba.",
+        "translation": "Nữ: Sắc mặt bạn không tốt, chiều đừng đi đá bóng nữa, về nhà nghỉ đi.",
+        "note": "Phương án toàn hành động → chú ý lời khuyên: 别…了, …吧."
+      },
+      {
+        "text": "问：男的是什么意思？",
+        "pinyin": "Wèn: Nán de shì shénme yìsi?",
+        "translation": "Hỏi: Người nam có ý gì?",
+        "note": "Gặp phương án là cả câu / thái độ, câu hỏi thường ở dạng này."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Đoán trước và chọn trước",
+        "text": "Đoán trước là đoán **loại thông tin**. Chọn trước là đoán **đáp án** theo hiểu biết thường ngày; bài nghe có thể nói ngược lại hoàn toàn."
+      },
+      {
+        "title": "Phương án ngắn và phương án dài",
+        "text": "Phương án ngắn (2–4 chữ): đọc hết cả bốn. Phương án dài: chỉ tìm chỗ khác nhau, đọc hết sẽ không kịp."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Chờ nghe xong câu hỏi rồi mới bắt đầu đọc phương án.",
+        "right": "Đọc phương án trước khi đoạn nghe bắt đầu.",
+        "explain": "Khi nghe xong mới đọc, bạn phải nhớ lại toàn bộ hội thoại và dễ lấn sang câu sau."
+      },
+      {
+        "wrong": "Thấy phương án nào hợp lẽ thường thì chọn ngay, không nghe tiếp.",
+        "right": "Nghe đến hết câu hỏi rồi mới chọn.",
+        "explain": "Lượt lời cuối hay đảo ý, và câu hỏi có thể hỏi về người kia."
+      }
+    ],
+    "examTip": "Câu 1–14 là hội thoại có một câu hỏi, câu 15–32 là độc thoại; ở cả hai bạn đều chỉ nhìn thấy phương án, nên thói quen **đọc phương án trước** dùng được cho toàn bộ phần Nghe.",
+    "scoringPhrases": [
+      "他们在哪儿？",
+      "他们是什么关系？",
+      "男的打算做什么？",
+      "女的是什么意思？",
+      "根据这段话，下列哪个正确？"
+    ],
+    "quiz": [
+      {
+        "id": "s1-tq-01",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 1,
+        "prompt": "Bốn phương án là: 机场 / 银行 / 医院 / 图书馆. Câu hỏi nhiều khả năng nhất là gì?",
+        "options": [
+          "现在几点了？",
+          "女的心情怎么样？",
+          "他们现在在哪儿？",
+          "这本书多少钱？"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Không phương án nào là giờ.",
+          "1": "Không phương án nào chỉ cảm xúc.",
+          "3": "Không phương án nào là giá tiền."
+        },
+        "explanation": "Bốn phương án đều là **nơi chốn** → câu hỏi về địa điểm.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-PREDICT-S1"
+        ]
+      },
+      {
+        "id": "s1-tq-02",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "Bốn phương án là: 很满意 / 有点儿失望 / 十分担心 / 非常生气. Khi nghe cần chú ý nhất điều gì?",
+        "options": [
+          "Giọng điệu và từ chỉ cảm xúc, thái độ",
+          "Các con số được nhắc đến",
+          "Tên các địa điểm",
+          "Nghề nghiệp của hai người"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Phương án không liên quan đến số.",
+          "2": "Phương án không có nơi chốn.",
+          "3": "Phương án chỉ cảm xúc, không chỉ nghề."
+        },
+        "explanation": "Phương án toàn cảm xúc → đón **thái độ**: 可惜, 太好了, 怎么能这样, 放心…",
+        "theoryTags": [
+          "ZH-ST-LISTEN-PREDICT-S1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-LISTEN-KEYWORDS-S1",
+    "lessonId": "s1-listening",
+    "kind": "strategy",
+    "group": "Chiến thuật Nghe",
+    "title": "Bắt từ khóa và cách nói thay thế",
+    "anchor": "tu-khoa-va-dong-nghia",
+    "summary": "Đáp án đúng thường **diễn đạt lại** điều nghe được; phương án lặp nguyên từ trong bài chưa chắc đúng.",
+    "source": "Chiến thuật làm bài Nghe HSK 4 (HSK 3.0)",
+    "intro": "Nhiều người nghe thấy một từ có trong phương án là chọn ngay. Đó là cách mắc bẫy dễ nhất. Đáp án đúng hay **đổi cách nói**: nghe 太贵了 nhưng phương án viết 价格高; nghe 坐飞机 nhưng phương án viết 机场. Vì vậy hãy nghe **ý**, dùng từ khóa làm mốc.",
+    "forms": [
+      {
+        "label": "Nói giá",
+        "pattern": "太贵了 → 价格高；打折 / 便宜了 → 价格低了"
+      },
+      {
+        "label": "Nói thời gian",
+        "pattern": "来不及了 → 时间不够；不着急 → 还有时间"
+      },
+      {
+        "label": "Nói sức khỏe",
+        "pattern": "头疼、发烧 → 不舒服 / 生病了"
+      },
+      {
+        "label": "Từ khóa → nơi chốn",
+        "pattern": "菜单、服务员、买单 → 饭店；护照、航班、起飞 → 机场"
+      },
+      {
+        "label": "Từ khóa → quan hệ, nghề",
+        "pattern": "作业、考试、下课 → 老师和学生；打针、吃药 → 医生和病人"
+      }
+    ],
+    "usage": [
+      "Với câu hỏi nơi chốn, nghề, quan hệ: **gom 2 từ khóa trở lên** rồi mới kết luận.",
+      "Từ khóa thường **không phải** là chính đáp án: bài không nói 饭店 mà nói 菜单, 服务员.",
+      "Phương án lặp một từ trong bài nhưng đổi chủ ngữ, thời gian hoặc ghép thêm ý khác → **cẩn thận**.",
+      "Học từ theo **cặp đồng nghĩa / trái nghĩa** để nhận ra cách nói lại."
+    ],
+    "examples": [
+      {
+        "text": "男：这件衣服是不是太贵了？女：价格是高了点儿，可是质量很好。",
+        "pinyin": "Nán: Zhè jiàn yīfu shì bu shì tài guì le? Nǚ: Jiàgé shì gāole diǎnr, kěshì zhìliàng hěn hǎo.",
+        "translation": "Nam: Cái áo này có đắt quá không? Nữ: Giá hơi cao thật, nhưng chất lượng tốt.",
+        "note": "太贵 = 价格高."
+      },
+      {
+        "text": "女：请问可以点菜了吗？男：等一下，我们再看看菜单。",
+        "pinyin": "Nǚ: Qǐngwèn kěyǐ diǎn cài le ma? Nán: Děng yíxià, wǒmen zài kànkan càidān.",
+        "translation": "Nữ: Xin hỏi đã gọi món được chưa ạ? Nam: Chờ chút, chúng tôi xem thực đơn đã.",
+        "note": "点菜, 菜单 → 饭店, dù không ai nói từ 饭店."
+      },
+      {
+        "text": "男：快点儿吧，要不就赶不上航班了。",
+        "pinyin": "Nán: Kuài diǎnr ba, yàobù jiù gǎn bu shàng hángbān le.",
+        "translation": "Nam: Nhanh lên đi, không thì lỡ chuyến bay mất.",
+        "note": "赶不上 = 来不及; phương án có thể viết 时间很紧."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Từ khóa chỉ nơi chốn và từ gây nhiễu",
+        "text": "**药** có thể xuất hiện ở 医院 hoặc 药店; phải xem còn **看病, 打针** (bệnh viện) hay **买, 多少钱** (hiệu thuốc)."
+      },
+      {
+        "title": "Nghe thấy và được hỏi",
+        "text": "Một từ nghe rất rõ vẫn có thể không liên quan đến câu hỏi. Luôn đối chiếu với **câu hỏi cuối đoạn**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Nghe 本来想坐地铁，后来打车了 rồi chọn 坐地铁 vì nghe thấy từ đó.",
+        "right": "Chọn 打车.",
+        "explain": "本来 báo kế hoạch cũ; việc thật sự xảy ra nằm sau 后来."
+      },
+      {
+        "wrong": "Chờ đúng chữ 饭店 mới chọn nơi chốn là nhà hàng.",
+        "right": "Suy ra từ 菜单, 服务员, 点菜, 买单.",
+        "explain": "Hội thoại tự nhiên ít khi gọi tên nơi mình đang đứng."
+      }
+    ],
+    "examTip": "Hai phương án đều có từ bạn vừa nghe thì hãy xét **ai làm** và **đã làm hay mới định làm**.",
+    "scoringPhrases": [
+      "来不及了",
+      "不舒服",
+      "价格高",
+      "服务员，买单",
+      "请出示护照"
+    ],
+    "quiz": [
+      {
+        "id": "s1-tq-03",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 1,
+        "prompt": "Nghe được các từ: 起飞, 护照, 行李. Người nói rất có thể đang ở đâu?",
+        "options": [
+          "图书馆",
+          "银行",
+          "医院",
+          "机场"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Thư viện không liên quan đến cất cánh, hành lý.",
+          "1": "Ngân hàng có thể cần hộ chiếu nhưng không có chuyện cất cánh.",
+          "2": "Bệnh viện không liên quan đến cất cánh."
+        },
+        "explanation": "**起飞 + 护照 + 行李** cùng chỉ sân bay. Gom nhiều từ khóa rồi mới kết luận.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-KEYWORDS-S1"
+        ]
+      },
+      {
+        "id": "s1-tq-04",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "Nghe: “这个房子哪儿都好，就是离公司太远。” Phương án nào nói lại đúng nhược điểm?",
+        "options": [
+          "房子的价格太高",
+          "上班路上要花很长时间",
+          "房子面积太小",
+          "公司的环境不好"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bài không nhắc giá.",
+          "2": "Bài không nhắc diện tích.",
+          "3": "公司 chỉ được nhắc để nói khoảng cách."
+        },
+        "explanation": "**离公司太远** được nói lại là đi làm mất nhiều thời gian.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-KEYWORDS-S1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-LISTEN-TRAPS-S1",
+    "lessonId": "s1-listening",
+    "kind": "strategy",
+    "group": "Chiến thuật Nghe",
+    "title": "Bẫy đính chính, phủ định và chuyển ý",
+    "anchor": "bay-dinh-chinh-phu-dinh",
+    "summary": "Thông tin chốt thường nằm sau **不过、但是、其实、后来**; chú ý 不、没、别 và câu hỏi ngược 难道、不是……吗.",
+    "source": "Chiến thuật làm bài Nghe HSK 4 (HSK 3.0)",
+    "intro": "Người ra đề thường cho bạn nghe **thông tin cũ trước, thông tin đúng sau**. Ngoài ra, một chữ 不 hoặc một câu hỏi ngược có thể đảo hẳn nghĩa. Đây là nhóm bẫy cần luyện kỹ nhất.",
+    "forms": [
+      {
+        "label": "Kế hoạch bị đổi",
+        "pattern": "本来 / 原来 + kế hoạch cũ，后来 / 结果 + việc thật"
+      },
+      {
+        "label": "Chuyển ý",
+        "pattern": "……，不过 / 但是 / 可是 / 只是 + ý chính"
+      },
+      {
+        "label": "Đính chính",
+        "pattern": "其实…… / 不是 A，是 B / 不对，应该是……"
+      },
+      {
+        "label": "Câu hỏi ngược = khẳng định ngược lại",
+        "pattern": "难道你不知道吗？(= bạn phải biết) / 我不是告诉过你吗？(= tôi đã bảo rồi)"
+      },
+      {
+        "label": "Phủ định của phủ định = khẳng định",
+        "pattern": "不能不去 (= phải đi) / 没有人不喜欢 (= ai cũng thích)"
+      },
+      {
+        "label": "Phủ định một phần",
+        "pattern": "不一定 (chưa chắc) / 不太 (không… lắm) / 并不 (hoàn toàn không phải như tưởng)"
+      }
+    ],
+    "usage": [
+      "Nghe thấy **本来、原来** thì đừng chọn vội: phần sau mới là điều xảy ra.",
+      "Nghe thấy **不过、但是、其实** thì tập trung cao nhất: trọng tâm sắp đến.",
+      "Gặp **难道……吗 / 不是……吗**, đổi ngay thành câu khẳng định ngược lại trong đầu.",
+      "**还是……吧** đặt cuối lượt lời thường là quyết định cuối cùng hoặc lời đề nghị thay thế.",
+      "Từ chối lịch sự hiếm khi dùng 不: nghe **我很想去，可是…… / 恐怕不行 / 下次吧**."
+    ],
+    "examples": [
+      {
+        "text": "男：我本来打算坐火车去，后来发现飞机票更便宜，就买了飞机票。",
+        "pinyin": "Nán: Wǒ běnlái dǎsuàn zuò huǒchē qù, hòulái fāxiàn fēijīpiào gèng piányi, jiù mǎile fēijīpiào.",
+        "translation": "Nam: Tôi vốn định đi tàu hỏa, sau thấy vé máy bay rẻ hơn nên mua vé máy bay.",
+        "note": "Đáp án phương tiện: 飞机, không phải 火车."
+      },
+      {
+        "text": "女：难道你没收到通知吗？考试推迟到下周了。",
+        "pinyin": "Nǚ: Nándào nǐ méi shōudào tōngzhī ma? Kǎoshì tuīchí dào xià zhōu le.",
+        "translation": "Nữ: Chẳng lẽ bạn chưa nhận được thông báo à? Kỳ thi lùi sang tuần sau rồi.",
+        "note": "Người nữ cho rằng đáng lẽ bạn đã biết."
+      },
+      {
+        "text": "男：周末一起去爬山吧？女：我很想去，不过周末得加班。",
+        "pinyin": "Nán: Zhōumò yìqǐ qù pá shān ba? Nǚ: Wǒ hěn xiǎng qù, búguò zhōumò děi jiābān.",
+        "translation": "Nam: Cuối tuần cùng đi leo núi nhé? Nữ: Mình muốn đi lắm, nhưng cuối tuần phải làm thêm.",
+        "note": "Không có chữ 不去 nhưng là lời từ chối."
+      },
+      {
+        "text": "这个办法并不难，不过也不一定对每个人都合适。",
+        "pinyin": "Zhège bànfǎ bìng bù nán, búguò yě bù yídìng duì měi ge rén dōu héshì.",
+        "translation": "Cách này không hề khó, nhưng cũng chưa chắc hợp với mọi người.",
+        "note": "不一定 không có nghĩa là 一定不."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "不一定 và 一定不",
+        "text": "**不一定** = chưa chắc (có thể có, có thể không). **一定不** = chắc chắn không."
+      },
+      {
+        "title": "本来 và 原来",
+        "text": "**本来** thường mở đầu kế hoạch, tình trạng ban đầu đã bị đổi. **原来** còn dùng khi **vỡ lẽ**: 原来是你！ (hóa ra là bạn)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Hiểu 难道你不知道吗？ là người nói đang hỏi để biết thông tin.",
+        "right": "Hiểu là: đáng lẽ bạn phải biết.",
+        "explain": "Câu hỏi ngược không cần trả lời, nó nhấn mạnh ý khẳng định."
+      },
+      {
+        "wrong": "Hiểu 他不一定来 là anh ấy chắc chắn không đến.",
+        "right": "Anh ấy chưa chắc đến.",
+        "explain": "不一定 phủ định sự chắc chắn, không phủ định hành động."
+      }
+    ],
+    "examTip": "Ở hội thoại bốn lượt lời (câu 8–14), thông tin ở lượt 1–2 thường bị **sửa hoặc bác** ở lượt 3–4. Đừng chốt trước khi nghe câu hỏi.",
+    "scoringPhrases": [
+      "本来……后来……",
+      "不过 / 其实",
+      "难道……吗？",
+      "不是……吗？",
+      "恐怕不行",
+      "还是……吧"
+    ],
+    "quiz": [
+      {
+        "id": "s1-tq-05",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "Nghe: “我本来想点一杯咖啡，可是晚上怕睡不着，还是喝果汁吧。” Người nói sẽ uống gì?",
+        "options": [
+          "咖啡",
+          "果汁",
+          "啤酒",
+          "茶"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đây là ý định ban đầu (本来) đã bị bỏ.",
+          "2": "Không được nhắc đến.",
+          "3": "Không được nhắc đến."
+        },
+        "explanation": "**本来…可是…还是…吧** → quyết định cuối cùng là 果汁.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-TRAPS-S1"
+        ]
+      },
+      {
+        "id": "s1-tq-06",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 3,
+        "prompt": "Nghe: “这么好看的电影，谁不想看呢？” Người nói có ý gì?",
+        "options": [
+          "没有人想看这部电影",
+          "说话人不知道谁想看",
+          "大家都想看这部电影",
+          "说话人自己不想看"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Câu hỏi ngược mang ý ngược lại với phủ định bề mặt.",
+          "1": "Người nói không hỏi để lấy thông tin.",
+          "3": "Câu đang khen phim hay."
+        },
+        "explanation": "**谁不…呢？** = ai cũng…",
+        "theoryTags": [
+          "ZH-ST-LISTEN-TRAPS-S1"
+        ]
+      },
+      {
+        "id": "s1-tq-07",
+        "type": "true_false",
+        "skill": "listening",
+        "difficulty": 2,
+        "statement": "“你不能不参加这次会议” có nghĩa là bạn được phép không dự họp.",
+        "answer": false,
+        "explanation": "**Sai.** 不能不 là phủ định hai lần = **bắt buộc phải** tham dự.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-TRAPS-S1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-LISTEN-NUMBERS-S1",
+    "lessonId": "s1-listening",
+    "kind": "skill",
+    "group": "Chiến thuật Nghe",
+    "title": "Số, giờ, ngày và tiền",
+    "anchor": "so-gio-tien",
+    "summary": "Ghi nhãn cho từng con số và nghe kỹ yêu cầu: giờ hẹn hay giờ đến, giá gốc hay giá sau giảm.",
+    "source": "Chiến thuật làm bài Nghe HSK 4 (HSK 3.0)",
+    "intro": "Khi bốn phương án là số, bài nghe thường **không nói thẳng đáp án** mà bắt bạn cộng trừ một bước, hoặc đưa nhiều số rồi chỉ hỏi một. Nắm vững cách nói giờ và giảm giá kiểu Trung là điều kiện đầu tiên.",
+    "forms": [
+      {
+        "label": "Giờ",
+        "pattern": "八点一刻 = 8:15；八点半 = 8:30；八点三刻 = 8:45；差五分九点 = 8:55"
+      },
+      {
+        "label": "Khoảng thời gian",
+        "pattern": "半个小时 = 30 phút；一个半小时 = 90 phút；两刻钟 = 30 phút"
+      },
+      {
+        "label": "Giảm giá",
+        "pattern": "打八折 = trả 80%；打五折 = trả 50% (nửa giá)"
+      },
+      {
+        "label": "Số xấp xỉ",
+        "pattern": "二十左右 / 大约二十 / 二十来个 = khoảng 20；三四天 = ba bốn ngày"
+      },
+      {
+        "label": "Giới hạn",
+        "pattern": "至少 (ít nhất)；超过 (vượt quá)；不到 (chưa tới)"
+      },
+      {
+        "label": "Phần trăm",
+        "pattern": "百分之三十 = 30%；一半 = một nửa"
+      }
+    ],
+    "usage": [
+      "Nghe thấy số nào, ghi kèm **nhãn** thật ngắn: 开 9:00 / 到 8:40; 原 200 / 现 160.",
+      "Giờ hỏi thường phải tính: **提前** (sớm hơn → trừ), **推迟 / 晚** (muộn hơn → cộng).",
+      "**打几折** nói phần **phải trả**, không phải phần được giảm: 打八折 là giảm 20%.",
+      "Phân biệt **两** (dùng trước lượng từ) và **二**; chú ý **四 sì** và **十 shí**: 十四 shísì ≠ 四十 sìshí.",
+      "Sau khi nghe câu hỏi mới chọn: hỏi **原来** hay **现在**, **开始** hay **到达**."
+    ],
+    "examples": [
+      {
+        "text": "电影七点半开始，我们提前一刻钟到吧。",
+        "pinyin": "Diànyǐng qī diǎn bàn kāishǐ, wǒmen tíqián yí kè zhōng dào ba.",
+        "translation": "Phim bắt đầu lúc 7 giờ rưỡi, mình đến sớm 15 phút nhé.",
+        "note": "Giờ đến: 7:15."
+      },
+      {
+        "text": "这双鞋原价三百元，现在打八折。",
+        "pinyin": "Zhè shuāng xié yuánjià sānbǎi yuán, xiànzài dǎ bā zhé.",
+        "translation": "Đôi giày này giá gốc 300 tệ, giờ giảm còn 80%.",
+        "note": "Phải trả 240 tệ."
+      },
+      {
+        "text": "从这儿到车站大约要二十分钟，不过堵车的话至少得半个小时。",
+        "pinyin": "Cóng zhèr dào chēzhàn dàyuē yào èrshí fēnzhōng, búguò dǔchē dehuà zhìshǎo děi bàn ge xiǎoshí.",
+        "translation": "Từ đây ra ga khoảng 20 phút, nhưng tắc đường thì ít nhất phải nửa tiếng.",
+        "note": "Hai số, hai điều kiện khác nhau."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "打八折 và 减八元",
+        "text": "**打八折** = trả 80% giá. **减八元 / 便宜八块** = bớt đúng 8 tệ."
+      },
+      {
+        "title": "以前 và 左右",
+        "text": "**八点以前** = trước 8 giờ (không muộn hơn). **八点左右** = khoảng 8 giờ (sớm hay muộn một chút đều được)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Hiểu 打八折 là giảm giá 80%.",
+        "right": "打八折 là giảm 20%, còn phải trả 80%.",
+        "explain": "Cách nói của tiếng Trung ngược với thói quen nói phần trăm được giảm của người Việt."
+      },
+      {
+        "wrong": "Hiểu 差五分九点 là 9 giờ 5 phút.",
+        "right": "Là 8 giờ 55 (còn thiếu 5 phút nữa tới 9 giờ).",
+        "explain": "差 nghĩa là còn thiếu."
+      }
+    ],
+    "examTip": "Con số nghe thấy **y nguyên** trong phương án rất hay là số gây nhiễu khi câu hỏi yêu cầu tính.",
+    "scoringPhrases": [
+      "打……折",
+      "提前……分钟",
+      "推迟到……",
+      "……左右",
+      "至少 / 超过 / 不到"
+    ],
+    "quiz": [
+      {
+        "id": "s1-tq-08",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "原价一百元的书打七折，现在多少钱？",
+        "options": [
+          "三十元",
+          "九十三元",
+          "七十元",
+          "一百零七元"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "30 tệ là số tiền được giảm, không phải số phải trả.",
+          "1": "打七折 không phải là bớt 7 tệ.",
+          "3": "Giảm giá không làm giá tăng."
+        },
+        "explanation": "**打七折** = trả 70% → 70 tệ.",
+        "theoryTags": [
+          "ZH-SK-LISTEN-NUMBERS-S1"
+        ]
+      },
+      {
+        "id": "s1-tq-09",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "会议九点开始，他晚到了一刻钟。他几点到的？",
+        "options": [
+          "九点十五分",
+          "八点四十五分",
+          "九点半",
+          "九点零一分"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "8:45 là đến sớm 15 phút, ngược với 晚.",
+          "2": "半 là 30 phút, không phải một khắc.",
+          "3": "一刻 là 15 phút, không phải 1 phút."
+        },
+        "explanation": "**一刻钟** = 15 phút, **晚** → cộng: 9:15.",
+        "theoryTags": [
+          "ZH-SK-LISTEN-NUMBERS-S1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-LISTEN-ATTITUDE-S1",
+    "lessonId": "s1-listening",
+    "kind": "skill",
+    "group": "Chiến thuật Nghe",
+    "title": "Suy luận thái độ, quan hệ và hàm ý",
+    "anchor": "suy-luan-thai-do",
+    "summary": "Nhiều câu không nói thẳng cảm xúc; dựa vào từ ngữ khí **竟然、可惜、恐怕、看来、怎么** và cách đáp lại lời đề nghị.",
+    "source": "Chiến thuật làm bài Nghe HSK 4 (HSK 3.0)",
+    "intro": "Câu hỏi kiểu **女的是什么意思？ / 男的态度怎么样？** không có đáp án nằm nguyên trong lời thoại. Bạn phải suy ra từ **từ ngữ khí** và từ việc người sau **đồng ý, từ chối, phàn nàn hay an ủi** người trước.",
+    "forms": [
+      {
+        "label": "Ngạc nhiên",
+        "pattern": "竟然…… / 没想到…… / 怎么这么……"
+      },
+      {
+        "label": "Tiếc, thất vọng",
+        "pattern": "太可惜了 / 本来以为…… / 要是……就好了"
+      },
+      {
+        "label": "Phỏng đoán, e ngại",
+        "pattern": "恐怕…… / 看来…… / 说不好"
+      },
+      {
+        "label": "Trách, phàn nàn",
+        "pattern": "怎么又…… / 都……了，还…… / 你也太……了"
+      },
+      {
+        "label": "Đồng ý",
+        "pattern": "没问题 / 就这么办 / 那当然 / 谁说不是呢"
+      },
+      {
+        "label": "Từ chối, không tán thành",
+        "pattern": "还是算了吧 / 我看不一定 / 恐怕不行"
+      }
+    ],
+    "usage": [
+      "Xác định **ai bị hỏi** (男的 hay 女的), vì hai người thường có thái độ khác nhau.",
+      "**怎么** trong 你怎么现在才来 là **trách**, không phải hỏi cách thức.",
+      "Một câu trả lời lạc đề thường là hàm ý: hỏi đi xem phim không, đáp 我明天有考试 = không đi.",
+      "Suy quan hệ từ **cách xưng hô và việc đang nói**: 经理, 作业, 房租, 挂号…",
+      "Không suy diễn quá bài: chọn đáp án **gần nhất với điều đã nói**."
+    ],
+    "examples": [
+      {
+        "text": "男：你看，我只用了十分钟就做完了。女：这么难的题，你竟然做得这么快！",
+        "pinyin": "Nán: Nǐ kàn, wǒ zhǐ yòngle shí fēnzhōng jiù zuòwán le. Nǚ: Zhème nán de tí, nǐ jìngrán zuò de zhème kuài!",
+        "translation": "Nam: Xem này, tớ làm 10 phút là xong. Nữ: Bài khó thế mà cậu lại làm nhanh vậy!",
+        "note": "竟然 → người nữ ngạc nhiên."
+      },
+      {
+        "text": "女：都十一点了，你怎么还在玩儿游戏？",
+        "pinyin": "Nǚ: Dōu shíyī diǎn le, nǐ zěnme hái zài wánr yóuxì?",
+        "translation": "Nữ: 11 giờ rồi, sao con còn chơi game?",
+        "note": "都…了 + 怎么还 → trách."
+      },
+      {
+        "text": "男：今天晚上一起吃饭吧？女：我最近正在减肥呢。",
+        "pinyin": "Nán: Jīntiān wǎnshang yìqǐ chī fàn ba? Nǚ: Wǒ zuìjìn zhèngzài jiǎnféi ne.",
+        "translation": "Nam: Tối nay cùng ăn cơm nhé? Nữ: Dạo này em đang giảm cân.",
+        "note": "Hàm ý từ chối."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "可惜 và 抱歉",
+        "text": "**可惜** = tiếc cho một việc không được như mong muốn. **抱歉** = xin lỗi, thấy mình có lỗi với người khác."
+      },
+      {
+        "title": "恐怕 và 害怕",
+        "text": "**恐怕** = e rằng (phỏng đoán điều không hay). **害怕** = sợ hãi."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Hiểu 恐怕他不会来了 là có người đang sợ anh ấy.",
+        "right": "E rằng anh ấy sẽ không đến nữa.",
+        "explain": "恐怕 là phó từ phỏng đoán, không phải động từ 害怕."
+      },
+      {
+        "wrong": "Chỉ chọn lời đồng ý / từ chối khi nghe thấy 好 hoặc 不.",
+        "right": "Xét cả lý do người ta đưa ra sau lời đề nghị.",
+        "explain": "Người Trung cũng hay từ chối gián tiếp bằng cách nêu việc bận."
+      }
+    ],
+    "examTip": "Gặp hai phương án thái độ gần nhau (担心 / 生气), xem người nói **lo cho** đối phương hay **trách** đối phương.",
+    "scoringPhrases": [
+      "竟然",
+      "太可惜了",
+      "恐怕不行",
+      "看来……",
+      "还是算了吧",
+      "没问题"
+    ],
+    "quiz": [
+      {
+        "id": "s1-tq-10",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "男：周末去唱歌怎么样？女：我嗓子疼了好几天了。女的是什么意思？",
+        "options": [
+          "她很喜欢唱歌",
+          "她想让男的唱歌",
+          "她周末要去上班",
+          "她不想去唱歌"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Câu đáp không nói về sở thích.",
+          "1": "Không có lời đề nghị nào như vậy.",
+          "2": "Lý do được nêu là đau họng."
+        },
+        "explanation": "Nêu việc **đau họng** để từ chối gián tiếp.",
+        "theoryTags": [
+          "ZH-SK-LISTEN-ATTITUDE-S1"
+        ]
+      },
+      {
+        "id": "s1-tq-11",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "Nghe: “比赛只差一分就赢了，太可惜了！” Người nói cảm thấy thế nào?",
+        "options": [
+          "非常高兴",
+          "觉得很遗憾",
+          "十分害怕",
+          "一点儿也不关心"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đội đã không thắng.",
+          "2": "Không có yếu tố sợ hãi.",
+          "3": "Câu cảm thán cho thấy rất quan tâm."
+        },
+        "explanation": "**可惜** = đáng tiếc (遗憾).",
+        "theoryTags": [
+          "ZH-SK-LISTEN-ATTITUDE-S1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-LISTEN-LONG-S1",
+    "lessonId": "s1-listening",
+    "kind": "strategy",
+    "group": "Chiến thuật Nghe",
+    "title": "Đoạn dài nhiều câu hỏi (câu 20–32)",
+    "anchor": "doan-dai-nhieu-cau",
+    "summary": "Đọc trước phương án của **cả nhóm câu**, nghe theo thứ tự ý, để ý câu mở đầu và câu kết.",
+    "source": "Chiến thuật làm bài Nghe HSK 4 (HSK 3.0)",
+    "intro": "Câu 15–19 mỗi đoạn một câu hỏi. Câu 20–32 là đoạn **dài hơn, hai câu hỏi trở lên**: bạn phải theo được nhiều ý cùng lúc. Chìa khóa là coi phương án của cả nhóm như **dàn ý** của bài nói.",
+    "forms": [
+      {
+        "label": "Mở đầu",
+        "pattern": "各位…… / 很多人认为…… / 你知道吗？ → báo đề tài"
+      },
+      {
+        "label": "Liệt kê",
+        "pattern": "首先……其次…… / 第一……第二…… / 另外 / 还有"
+      },
+      {
+        "label": "Chuyển trọng tâm",
+        "pattern": "但是 / 其实 / 研究发现…… → ý người nói muốn nhấn"
+      },
+      {
+        "label": "Nguyên nhân, kết quả",
+        "pattern": "因为……所以 / 由于…… / 因此"
+      },
+      {
+        "label": "Kết luận",
+        "pattern": "所以 / 总之 / 因此我们应该……"
+      }
+    ],
+    "usage": [
+      "Trước khi nghe, lướt **toàn bộ phương án của nhóm** để biết đề tài và thứ cần bắt.",
+      "Câu hỏi chi tiết thường đi **theo thứ tự bài**; câu hỏi ý chính thường dựa vào **câu đầu và câu cuối**.",
+      "Nghe đến đâu **đánh dấu tạm** đến đó (hoặc nhớ 1 từ khóa), không đợi hết bài mới nghĩ.",
+      "Câu **下列哪个正确** phải đối chiếu từng phương án: loại phương án bài không nhắc và phương án nói ngược.",
+      "Phương án chứa **都、一定、只、从来** cần được bài nói rõ mới chọn."
+    ],
+    "examples": [
+      {
+        "text": "各位乘客，由于天气不好，本次航班推迟起飞。",
+        "pinyin": "Gèwèi chéngkè, yóuyú tiānqì bù hǎo, běn cì hángbān tuīchí qǐfēi.",
+        "translation": "Kính thưa quý khách, do thời tiết xấu, chuyến bay này cất cánh muộn.",
+        "note": "Mở đầu cho biết người nghe, nguyên nhân và việc xảy ra."
+      },
+      {
+        "text": "很多人认为运动时间越长越好，其实并不是这样。",
+        "pinyin": "Hěn duō rén rènwéi yùndòng shíjiān yuè cháng yuè hǎo, qíshí bìng bú shì zhèyàng.",
+        "translation": "Nhiều người cho rằng tập càng lâu càng tốt, thật ra không phải vậy.",
+        "note": "Sau 很多人认为 thường là quan điểm sẽ bị bác."
+      },
+      {
+        "text": "因此，我们应该养成按时睡觉的习惯。",
+        "pinyin": "Yīncǐ, wǒmen yīnggāi yǎngchéng ànshí shuìjiào de xíguàn.",
+        "translation": "Vì vậy, chúng ta nên tạo thói quen ngủ đúng giờ.",
+        "note": "Câu kết dùng cho câu hỏi ý chính."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Chi tiết và ý chính",
+        "text": "Câu chi tiết hỏi **một thông tin** nằm ở một câu. Câu ý chính (这段话主要谈什么) đòi phương án **bao được cả đoạn**; phương án đúng một chi tiết vẫn là sai."
+      },
+      {
+        "title": "Câu 15–19 và câu 20–32",
+        "text": "15–19: nghe một đoạn, trả lời một câu. 20–32: một đoạn dùng cho nhiều câu, nên phải đọc trước cả nhóm."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Dừng lại suy nghĩ câu thứ nhất khi đoạn văn vẫn đang chạy.",
+        "right": "Đánh dấu tạm rồi nghe tiếp.",
+        "explain": "Thông tin của câu sau thường đến ngay trong lúc bạn còn đang do dự."
+      },
+      {
+        "wrong": "Chọn ý chính là chi tiết nghe được rõ nhất.",
+        "right": "Chọn phương án khái quát được mở đầu và kết luận.",
+        "explain": "Chi tiết rõ nhất thường chỉ là ví dụ minh họa."
+      }
+    ],
+    "examTip": "Phần cuối đoạn hay có **所以 / 因此 / 应该** — đó là chỗ dựa cho câu hỏi ý chính và câu hỏi lời khuyên.",
+    "scoringPhrases": [
+      "根据这段话",
+      "这段话主要谈什么？",
+      "首先……其次……",
+      "研究发现",
+      "由此可见"
+    ],
+    "quiz": [
+      {
+        "id": "s1-tq-12",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "Trước khi nghe một đoạn dùng cho hai câu hỏi, nên làm gì?",
+        "options": [
+          "Lướt phương án của cả hai câu để đoán đề tài và thông tin cần bắt",
+          "Chỉ đọc phương án câu đầu, câu sau tính sau",
+          "Không đọc gì, tập trung nghe",
+          "Dịch từng phương án sang tiếng Việt"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Thông tin câu sau có thể đến trước khi bạn kịp đọc.",
+          "2": "Bỏ mất manh mối duy nhất được in trên đề.",
+          "3": "Tốn thời gian, không kịp đọc hết."
+        },
+        "explanation": "Phương án của cả nhóm là **dàn ý** giúp bạn nghe đúng chỗ.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-LONG-S1"
+        ]
+      },
+      {
+        "id": "s1-tq-13",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "Câu hỏi “这段话主要想告诉我们什么？” nên dựa chủ yếu vào đâu?",
+        "options": [
+          "Con số đầu tiên nghe được",
+          "Ví dụ dài nhất trong bài",
+          "Ý được nhấn ở câu mở đầu, chỗ chuyển ý và câu kết",
+          "Phương án có nhiều từ nghe thấy nhất"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Con số là chi tiết, không phải ý chính.",
+          "1": "Ví dụ chỉ minh họa cho ý chính.",
+          "3": "Lặp từ không bảo đảm khái quát đúng."
+        },
+        "explanation": "Ý chính phải **bao được cả đoạn**; người nói thường nêu nó ở đầu, sau 其实 hoặc ở câu 所以.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-LONG-S1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-LISTEN-RECOVER-S1",
+    "lessonId": "s1-listening",
+    "kind": "strategy",
+    "group": "Chiến thuật Nghe",
+    "title": "Xử lý khi nghe lỡ",
+    "anchor": "xu-ly-khi-nghe-lo",
+    "summary": "Lỡ một câu thì chọn tạm theo manh mối rồi **chuyển ngay**; đừng để một câu kéo theo nhiều câu.",
+    "source": "Chiến thuật làm bài Nghe HSK 4 (HSK 3.0)",
+    "intro": "Ai cũng có lúc nghe không kịp. Thiệt hại thật sự không phải là một câu bị lỡ, mà là **hai ba câu tiếp theo** bị mất vì còn tiếc câu cũ. Hãy chuẩn bị sẵn cách xử lý để không phải nghĩ lúc đang thi.",
+    "forms": [
+      {
+        "label": "Bước 1",
+        "pattern": "Chọn ngay phương án khớp với manh mối nghe được"
+      },
+      {
+        "label": "Bước 2",
+        "pattern": "Bỏ câu đó khỏi đầu, nhìn phương án câu kế tiếp"
+      },
+      {
+        "label": "Bước 3",
+        "pattern": "Nghe lại nhịp ở câu mới; không đếm số câu đã sai"
+      },
+      {
+        "label": "Không hiểu một từ",
+        "pattern": "bỏ qua từ đó, nghe tiếp đến câu hỏi"
+      }
+    ],
+    "usage": [
+      "Một từ lạ **không đáng** để dừng lại: câu hỏi có thể không liên quan đến nó.",
+      "Nghe được **câu hỏi cuối** thì vẫn còn cơ hội: dùng nó để loại phương án.",
+      "Loại trước phương án **bài hoàn toàn không nhắc** và phương án trái thái độ chung.",
+      "Chưa chắc vẫn chọn một đáp án, đừng bỏ trống.",
+      "Không tính toán rằng mình sẽ được nghe lại: hãy làm bài như chỉ có một cơ hội cho mỗi câu."
+    ],
+    "examples": [
+      {
+        "text": "刚才那个词我没听懂，没关系，接着听下面的。",
+        "pinyin": "Gāngcái nàge cí wǒ méi tīngdǒng, méi guānxi, jiēzhe tīng xiàmian de.",
+        "translation": "Từ vừa rồi mình chưa hiểu, không sao, nghe tiếp phần sau.",
+        "note": "Câu tự nhắc khi làm bài."
+      },
+      {
+        "text": "虽然没听清时间，但是我知道他们在说看病的事。",
+        "pinyin": "Suīrán méi tīngqīng shíjiān, dànshì wǒ zhīdào tāmen zài shuō kànbìng de shì.",
+        "translation": "Dù không nghe rõ giờ, mình biết họ đang nói chuyện khám bệnh.",
+        "note": "Biết đề tài vẫn giúp loại phương án."
+      },
+      {
+        "text": "别着急，下一个问题更重要。",
+        "pinyin": "Bié zháojí, xià yí ge wèntí gèng zhòngyào.",
+        "translation": "Đừng cuống, câu tiếp theo quan trọng hơn.",
+        "note": "Mỗi câu mới là một cơ hội mới."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Đoán có căn cứ và đoán bừa",
+        "text": "Đoán có căn cứ: dùng đề tài, thái độ, từ khóa để **loại 1–2 phương án** trước khi chọn."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Cố nhớ lại câu vừa lỡ trong khi câu mới đã bắt đầu.",
+        "right": "Chọn tạm rồi chuyển sang câu mới ngay.",
+        "explain": "Cố cứu một câu thường làm mất thêm vài câu."
+      },
+      {
+        "wrong": "Để trống câu không nghe được, định lát nữa tính.",
+        "right": "Chọn một đáp án ngay lúc đó.",
+        "explain": "Lúc sau bạn không còn nhớ gì về đoạn nghe, và dễ quên mất câu bỏ trống."
+      }
+    ],
+    "examTip": "Khi luyện ở nhà, tập **không bấm dừng** giữa chừng để quen cảm giác lỡ rồi bắt lại.",
+    "scoringPhrases": [
+      "没听清楚",
+      "没关系",
+      "接着听",
+      "别着急"
+    ],
+    "quiz": [
+      {
+        "id": "s1-tq-14",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 1,
+        "prompt": "Bạn không nghe được câu 9 và đoạn của câu 10 sắp bắt đầu. Nên làm gì?",
+        "options": [
+          "Tiếp tục nhớ lại câu 9",
+          "Bỏ trống cả câu 9 và câu 10",
+          "Đoán đáp án câu 10 trước khi nghe",
+          "Chọn một đáp án cho câu 9 rồi đọc phương án câu 10"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bạn sẽ mất luôn câu 10.",
+          "1": "Câu 10 vẫn hoàn toàn làm được.",
+          "2": "Dự đoán loại thông tin thì được, chọn trước thì không."
+        },
+        "explanation": "Cắt lỗ nhanh để giữ câu sau.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-RECOVER-S1"
+        ]
+      },
+      {
+        "id": "s1-tq-15",
+        "type": "true_false",
+        "skill": "listening",
+        "difficulty": 1,
+        "statement": "Gặp một từ không hiểu trong đoạn nghe thì chắc chắn không làm được câu đó.",
+        "answer": false,
+        "explanation": "**Sai.** Câu hỏi thường dựa vào ý chung hoặc chi tiết khác; nghe tiếp đến hết.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-RECOVER-S1"
+        ]
+      }
+    ]
+  }
+]

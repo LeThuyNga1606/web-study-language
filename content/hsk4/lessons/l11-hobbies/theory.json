@@ -1,0 +1,1099 @@
+[
+  {
+    "id": "ZH-GR-CAI-JIU-L11",
+    "lessonId": "l11-hobbies",
+    "kind": "grammar",
+    "group": "Phó từ ngữ khí (语气副词)",
+    "title": "Phó từ ngữ khí 才 và 就: khẳng định, chối, kiên quyết",
+    "anchor": "pho-tu-cai-jiu",
+    "summary": "**才** nhấn khẳng định hoặc chối, thường có **呢** (我才不去呢). **就** tỏ ý kiên quyết hoặc xác nhận \"chính là\" (我就不信).",
+    "intro": "Bạn đã biết 才 và 就 chỉ thời gian muộn / sớm. Trong khẩu ngữ chúng còn **bộc lộ thái độ**, giống \"mới là\", \"đâu có\", \"cứ… đấy\" của tiếng Việt.",
+    "forms": [
+      {
+        "label": "Khẳng định \"mới là\"",
+        "pattern": "X + 才 + (是) + … + 呢！"
+      },
+      {
+        "label": "Chối mạnh",
+        "pattern": "S + 才 + 不 / 没 + V + 呢！"
+      },
+      {
+        "label": "Kiên quyết",
+        "pattern": "S + 就 + V / 就 + 不 + V"
+      },
+      {
+        "label": "Xác nhận",
+        "pattern": "S + 就 + 是 / 在 …"
+      },
+      {
+        "label": "Mặc kệ",
+        "pattern": "不 V 就不 V"
+      }
+    ],
+    "usage": [
+      "**才…呢** ngầm so sánh: cái này mới đúng, cái kia thì không: 这样的比赛才精彩呢！",
+      "**才不 / 才没…呢** là cách chối hoặc phản đối thân mật: 我才不紧张呢！",
+      "**就** nhấn ý chí, thường ngược với lời khuyên can: 你不让我参赛，我就要参加。",
+      "**就是 / 就在** xác nhận đúng người, đúng chỗ: 他就是我们的队长。",
+      "**不去就不去** = không đi thì thôi (tỏ ý không bận tâm hoặc hơi dỗi)."
+    ],
+    "examples": [
+      {
+        "text": "这样的比赛才精彩呢！",
+        "pinyin": "Zhèyàng de bǐsài cái jīngcǎi ne!",
+        "translation": "Trận đấu thế này mới gọi là hay chứ!"
+      },
+      {
+        "text": "我才不怕输呢！",
+        "pinyin": "Wǒ cái bú pà shū ne!",
+        "translation": "Tôi đâu có sợ thua!"
+      },
+      {
+        "text": "我就不信我学不会这个动作。",
+        "pinyin": "Wǒ jiù bú xìn wǒ xué bu huì zhège dòngzuò.",
+        "translation": "Tôi không tin là mình không học được động tác này."
+      },
+      {
+        "text": "站在前面的那个人就是我们的教练。",
+        "pinyin": "Zhàn zài qiánmiàn de nàge rén jiù shì wǒmen de jiàoliàn.",
+        "translation": "Người đứng phía trước chính là huấn luyện viên của chúng tôi."
+      },
+      {
+        "text": "他不来就不来吧，我们自己练。",
+        "pinyin": "Tā bù lái jiù bù lái ba, wǒmen zìjǐ liàn.",
+        "translation": "Anh ấy không đến thì thôi, chúng ta tự tập."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "才 ngữ khí và 才 thời gian",
+        "text": "_他八点才来_ (tám giờ **mới** đến, muộn). _他才是队长呢_ (**anh ấy mới** là đội trưởng, nhấn khẳng định)."
+      },
+      {
+        "title": "就 và 才",
+        "text": "**就** = cứ thế, chính là thế (kiên quyết, xác nhận). **才** = cái này mới đúng, ngầm phủ nhận cái khác."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我不才去呢！",
+        "right": "我才不去呢！",
+        "explain": "Phó từ ngữ khí **才** đứng **trước** 不, không đứng sau."
+      },
+      {
+        "wrong": "弹钢琴才有意思了！",
+        "right": "弹钢琴才有意思呢！",
+        "explain": "Câu khẳng định với **才** ngữ khí đi với trợ từ **呢**, không dùng 了."
+      },
+      {
+        "wrong": "不是他，我就是队长！（muốn nói \"tôi mới là\"）",
+        "right": "不是他，我才是队长！",
+        "explain": "Muốn đính chính \"tôi **mới** là\" thì dùng **才是**; 就是 chỉ xác nhận \"chính là\"."
+      }
+    ],
+    "examTip": "**Nghe**: câu **才…呢** thường **trái ngược** với lời trước đó. A: 你紧张了吧？ B: 我才没紧张呢！ Ý của B là mình **không** hồi hộp.",
+    "scoringPhrases": [
+      "这才是真正的比赛呢！",
+      "我就喜欢这个球队。"
+    ],
+    "quiz": [
+      {
+        "id": "l11-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "A：你是不是怕输，所以不想参加？\nB：我___不怕呢！",
+        "options": [
+          "并",
+          "才",
+          "还",
+          "都"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "并不怕 dùng để đính chính bình thản, không đi với 呢 để cãi lại.",
+          "2": "还不怕 nghĩa là \"vẫn chưa sợ\", không dùng để chối.",
+          "3": "都不怕 cần đối tượng đứng trước (什么都不怕)."
+        },
+        "explanation": "Cãi lại thân mật: **才不 + V + 呢**.",
+        "theoryTags": [
+          "ZH-GR-CAI-JIU-L11"
+        ]
+      },
+      {
+        "id": "l11-tq-02",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu 「他不让我报名，我就要报名。」, 就 cho thấy người nói kiên quyết làm theo ý mình.",
+        "answer": true,
+        "explanation": "**就** ở đây là phó từ ngữ khí tỏ ý **kiên quyết**, làm ngược lời ngăn cản.",
+        "theoryTags": [
+          "ZH-GR-CAI-JIU-L11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-BING-HAI-L11",
+    "lessonId": "l11-hobbies",
+    "kind": "grammar",
+    "group": "Phó từ ngữ khí (语气副词)",
+    "title": "Phó từ ngữ khí 并 và 还: đính chính, bất ngờ, hỏi vặn",
+    "anchor": "pho-tu-bing-hai",
+    "summary": "**并 + 不 / 没** nghĩa là \"không hề\", đính chính điều người ta tưởng. **还** ngữ khí tỏ bất ngờ (还真…) hoặc hỏi vặn, trách (这还用问？).",
+    "intro": "Khi muốn nói \"**không hề** như bạn nghĩ\" hay \"**ai ngờ** lại giỏi thế\", tiếng Trung dùng **并** và **还**. Hai từ này rất hay gặp trong hội thoại.",
+    "forms": [
+      {
+        "label": "Không hề",
+        "pattern": "S + 并 + 不 / 没(有) + …"
+      },
+      {
+        "label": "Bất ngờ",
+        "pattern": "S + V + 得 + 还 + 真 + tính từ"
+      },
+      {
+        "label": "Hỏi vặn",
+        "pattern": "这 + 还 + 用 + V + 吗？"
+      },
+      {
+        "label": "Trách móc",
+        "pattern": "(đã thế này) + 还 + V + 呢？"
+      }
+    ],
+    "usage": [
+      "**并** đứng ngay trước **不 / 没**: 他并不喜欢唱歌. Ngữ cảnh thường có điều người ta tưởng là đúng.",
+      "Hay đi với **其实 / 但是**: 看起来很难，其实并不难。",
+      "**还真** diễn tả việc ngoài dự đoán: 你唱得还真不错！",
+      "**这还用说吗？** = chuyện đó còn phải nói (đương nhiên).",
+      "**还** trách móc: 比赛马上开始了，你还在睡觉！"
+    ],
+    "examples": [
+      {
+        "text": "我虽然输了，但是并不难过。",
+        "pinyin": "Wǒ suīrán shū le, dànshì bìng bù nánguò.",
+        "translation": "Tôi tuy thua nhưng không hề buồn."
+      },
+      {
+        "text": "他并没有放弃弹琴。",
+        "pinyin": "Tā bìng méiyǒu fàngqì tán qín.",
+        "translation": "Anh ấy không hề bỏ chơi đàn."
+      },
+      {
+        "text": "你的歌声还真好听！",
+        "pinyin": "Nǐ de gēshēng hái zhēn hǎotīng!",
+        "translation": "Giọng hát của bạn hay thật đấy!"
+      },
+      {
+        "text": "他是球队队长，打得好这还用问吗？",
+        "pinyin": "Tā shì qiúduì duìzhǎng, dǎ de hǎo zhè hái yòng wèn ma?",
+        "translation": "Anh ấy là đội trưởng, chơi giỏi thì còn phải hỏi sao?"
+      },
+      {
+        "text": "都十二点了，你还看球呢？",
+        "pinyin": "Dōu shí'èr diǎn le, nǐ hái kàn qiú ne?",
+        "translation": "12 giờ rồi mà con còn xem bóng à?"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "并不 và 不",
+        "text": "**不** chỉ phủ định. **并不** vừa phủ định vừa **đính chính**: _这个节目并不无聊_ (không chán như bạn tưởng đâu)."
+      },
+      {
+        "title": "并 (phó từ) và 并 (liên từ)",
+        "text": "Liên từ **并** = \"và, đồng thời\", nối hai động tác: _他参加了大赛，并获得了第一名。_"
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "这个游戏并很有趣。",
+        "right": "这个游戏确实很有趣。",
+        "explain": "**并** nghĩa \"không hề\" chỉ đứng trước phủ định (并不, 并没有), không đứng trước 很."
+      },
+      {
+        "wrong": "他不并喜欢运动。",
+        "right": "他并不喜欢运动。",
+        "explain": "Trật tự là **并不**, không phải 不并."
+      },
+      {
+        "wrong": "我们并没有赢了比赛。",
+        "right": "我们并没有赢得比赛。",
+        "explain": "Sau **没有** không dùng 了."
+      }
+    ],
+    "examTip": "**Đọc phần 2**: câu có **并不是…，而是…** thường chứa ý chính; ý tác giả nằm sau **而是**, còn phần sau 并不是 hay bị dùng làm bẫy.",
+    "scoringPhrases": [
+      "其实并没有那么难。",
+      "你还真行！"
+    ],
+    "quiz": [
+      {
+        "id": "l11-tq-03",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "很多人觉得学功夫很无聊，其实___不是这样。",
+        "options": [
+          "就",
+          "才",
+          "并",
+          "还"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "就不是 không dùng để đính chính sau 其实 theo nghĩa này.",
+          "1": "才不是 thường là lời cãi thân mật, đi với 呢, không hợp giọng giải thích.",
+          "3": "还不是 mang nghĩa \"vẫn chưa phải\" hoặc hỏi vặn."
+        },
+        "explanation": "Đính chính điều người ta tưởng: **并不是**.",
+        "theoryTags": [
+          "ZH-GR-BING-HAI-L11"
+        ]
+      },
+      {
+        "id": "l11-tq-04",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Câu 「你踢得还真不错！」 cho thấy người nói:",
+        "options": [
+          "chê người kia đá chưa tốt",
+          "muốn người kia đá thêm",
+          "đã biết chắc từ trước là người kia đá giỏi",
+          "hơi bất ngờ vì người kia đá hay"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "不错 là lời khen, không phải chê.",
+          "1": "Câu không đề nghị làm gì thêm.",
+          "2": "还真 hàm ý ngoài dự đoán, không phải đã biết trước."
+        },
+        "explanation": "**还真** diễn tả sự việc **ngoài dự đoán**.",
+        "theoryTags": [
+          "ZH-GR-BING-HAI-L11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-ZENME-YE-L11",
+    "lessonId": "l11-hobbies",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định (固定格式)",
+    "title": "怎么都 / 也 + 不 / 没……: làm cách nào cũng không",
+    "anchor": "zenme-ye-bu",
+    "summary": "**怎么 + (V) + 都 / 也 + 不 / 没…**: dù thử cách nào kết quả vẫn không đạt được.",
+    "intro": "Tương đương \"**làm thế nào cũng không…**, **mãi mà không…**\". Ở đây **怎么** không dùng để hỏi mà chỉ **mọi cách**.",
+    "forms": [
+      {
+        "label": "Với bổ ngữ khả năng",
+        "pattern": "怎么 + V + 都 / 也 + V + 不 + bổ ngữ"
+      },
+      {
+        "label": "Việc đã qua",
+        "pattern": "怎么 + V + 都 / 也 + 没 + V + 到 / 出来"
+      },
+      {
+        "label": "Rút gọn",
+        "pattern": "怎么也 / 怎么都 + 不 / 没 + V"
+      }
+    ],
+    "usage": [
+      "**都** và **也** thay nhau được: 怎么练都练不好 = 怎么练也练不好.",
+      "Vế sau là **phủ định**: 不 / 没 hoặc bổ ngữ khả năng (睡不着, 想不起来).",
+      "Dùng **没** cho kết quả của việc đã làm (怎么找也没找到); dùng **不** cho khả năng hoặc ý muốn (怎么劝他也不听).",
+      "**怎么也没想到** = hoàn toàn không ngờ.",
+      "Chủ ngữ hoặc đối tượng được nêu **trước 怎么**: 这首歌我怎么学也学不会."
+    ],
+    "examples": [
+      {
+        "text": "这个动作我怎么练也练不好。",
+        "pinyin": "Zhège dòngzuò wǒ zěnme liàn yě liàn bu hǎo.",
+        "translation": "Động tác này tôi tập thế nào cũng không tốt."
+      },
+      {
+        "text": "比赛前一天，他怎么也睡不着。",
+        "pinyin": "Bǐsài qián yì tiān, tā zěnme yě shuì bu zháo.",
+        "translation": "Hôm trước ngày thi đấu, anh ấy làm thế nào cũng không ngủ được."
+      },
+      {
+        "text": "那个歌手叫什么，我怎么都想不起来了。",
+        "pinyin": "Nàge gēshǒu jiào shénme, wǒ zěnme dōu xiǎng bu qǐlái le.",
+        "translation": "Ca sĩ đó tên gì, tôi nghĩ mãi không ra."
+      },
+      {
+        "text": "我怎么找也没找到那张票。",
+        "pinyin": "Wǒ zěnme zhǎo yě méi zhǎodào nà zhāng piào.",
+        "translation": "Tôi tìm thế nào cũng không thấy tấm vé ấy."
+      },
+      {
+        "text": "我怎么也没想到我们队会赢。",
+        "pinyin": "Wǒ zěnme yě méi xiǎngdào wǒmen duì huì yíng.",
+        "translation": "Tôi hoàn toàn không ngờ đội mình lại thắng."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "怎么…也不… và 怎么不…",
+        "text": "_你怎么不参加？_ là **câu hỏi** (sao không tham gia?). _我怎么劝他，他也不参加_ là \"khuyên thế nào anh ấy cũng không tham gia\"."
+      },
+      {
+        "title": "怎么也没 và 一直没",
+        "text": "**一直没** chỉ nói tình trạng kéo dài; **怎么也没** nhấn đã **thử nhiều cách** mà vẫn không."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "这首歌我怎么学会不了。",
+        "right": "这首歌我怎么学也学不会。",
+        "explain": "Thiếu **都 / 也**; \"không học được\" nói **学不会**, không nói 学会不了."
+      },
+      {
+        "wrong": "我昨天怎么找也不找到。",
+        "right": "我昨天怎么找也没找到。",
+        "explain": "Việc đã xảy ra, kết quả không đạt dùng **没**; không nói 不找到."
+      },
+      {
+        "wrong": "怎么我想也想不起来。",
+        "right": "我怎么想也想不起来。",
+        "explain": "Trong mẫu \"nghĩ mãi không ra\", chủ ngữ đứng trước **怎么**, còn 怎么 liền trước động từ. Đặt 怎么 trước 我 dễ bị hiểu thành câu hỏi \"sao tôi lại…\"."
+      }
+    ],
+    "examTip": "**Viết**: một câu **怎么…也…** tả khó khăn rồi nối với **但是我并没有放弃** là cách triển khai gọn cho đề kể về việc học một kỹ năng.",
+    "scoringPhrases": [
+      "我怎么练也练不好。",
+      "我怎么也没想到。"
+    ],
+    "quiz": [
+      {
+        "id": "l11-tq-05",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "昨天太兴奋了，我躺在床上怎么___睡不着。",
+        "options": [
+          "就",
+          "也",
+          "才",
+          "并"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "就 không đi cặp với 怎么 trong cấu trúc này.",
+          "2": "才 không dùng trong mẫu \"làm cách nào cũng không\".",
+          "3": "并 không đứng giữa 怎么 và động từ."
+        },
+        "explanation": "Cấu trúc **怎么 + 也 / 都 + V不C**.",
+        "theoryTags": [
+          "ZH-GR-ZENME-YE-L11"
+        ]
+      },
+      {
+        "id": "l11-tq-06",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu 「这个问题我怎么想也想不出来。」, người nói đang hỏi cách để nghĩ ra câu trả lời.",
+        "answer": false,
+        "explanation": "Đây không phải câu hỏi. **怎么…也…** nghĩa là \"nghĩ thế nào cũng không ra\".",
+        "theoryTags": [
+          "ZH-GR-ZENME-YE-L11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-YI-SHI-YI-L11",
+    "lessonId": "l11-hobbies",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định (固定格式)",
+    "title": "动词 + 一X是一X: được chừng nào hay chừng nấy",
+    "anchor": "v-yi-x-shi-yi-x",
+    "summary": "**V + 一 + lượng từ + 是 + 一 + lượng từ**: mỗi chút làm được đều đáng kể, hoặc \"tới đâu hay tới đó\".",
+    "intro": "Tiếng Việt nói \"**được ngày nào hay ngày ấy**\", \"**tới đâu hay tới đó**\". Tiếng Trung lặp lại **cùng một lượng từ** ở hai bên chữ 是.",
+    "forms": [
+      {
+        "label": "Được chút nào hay chút ấy",
+        "pattern": "(能 / 多) + V + 一X + 是 + 一X"
+      },
+      {
+        "label": "Không tính xa",
+        "pattern": "走一步是一步 / 过一天是一天"
+      }
+    ],
+    "usage": [
+      "**X** là lượng từ hoặc đơn vị: 场, 首, 个, 天, 步, 分.",
+      "Hai chữ **X phải giống nhau**: 赢一场是一场.",
+      "Sắc thái tích cực: tích được chút nào quý chút ấy (多学一首是一首).",
+      "Sắc thái bất lực hoặc buông xuôi: không có kế hoạch, đến đâu hay đến đó (过一天是一天).",
+      "Thường đứng riêng thành một vế, hay đi sau 能 hoặc 多."
+    ],
+    "examples": [
+      {
+        "text": "我们球队不太强，能赢一场是一场。",
+        "pinyin": "Wǒmen qiúduì bú tài qiáng, néng yíng yì chǎng shì yì chǎng.",
+        "translation": "Đội chúng tôi không mạnh lắm, thắng được trận nào hay trận ấy."
+      },
+      {
+        "text": "学琴不用着急，多会一首是一首。",
+        "pinyin": "Xué qín búyòng zháojí, duō huì yì shǒu shì yì shǒu.",
+        "translation": "Học đàn không cần vội, biết thêm bài nào hay bài ấy."
+      },
+      {
+        "text": "现在想那么多没有用，走一步是一步吧。",
+        "pinyin": "Xiànzài xiǎng nàme duō méiyǒu yòng, zǒu yí bù shì yí bù ba.",
+        "translation": "Giờ nghĩ nhiều cũng vô ích, tới đâu hay tới đó."
+      },
+      {
+        "text": "他对什么都没兴趣，过一天是一天。",
+        "pinyin": "Tā duì shénme dōu méi xìngqù, guò yì tiān shì yì tiān.",
+        "translation": "Anh ta chẳng hứng thú gì, sống được ngày nào hay ngày ấy."
+      },
+      {
+        "text": "时间不多了，能多得一分是一分。",
+        "pinyin": "Shíjiān bù duō le, néng duō dé yì fēn shì yì fēn.",
+        "translation": "Không còn nhiều thời gian, kiếm thêm được điểm nào hay điểm ấy."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "V一X是一X và 一X一X地V",
+        "text": "_一个动作一个动作地教_ = dạy **lần lượt từng cái**. _学会一个是一个_ = học được cái nào **hay** cái ấy."
+      },
+      {
+        "title": "V一X是一X và 一是一，二是二",
+        "text": "**一是一，二是二** là thành ngữ \"rõ ràng đâu ra đó\", không phải cấu trúc này."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "能赢一场是一次。",
+        "right": "能赢一场是一场。",
+        "explain": "Hai vế phải dùng **cùng một lượng từ**."
+      },
+      {
+        "wrong": "多学一首就一首。",
+        "right": "多学一首是一首。",
+        "explain": "Khuôn cố định dùng **是**, không thay bằng 就."
+      },
+      {
+        "wrong": "走步是步吧。",
+        "right": "走一步是一步吧。",
+        "explain": "Không được bỏ số từ **一**."
+      }
+    ],
+    "examTip": "**Nghe**: **走一步是一步** cho biết người nói **chưa có kế hoạch rõ ràng**; **能…一X是一X** cho biết họ không đòi hỏi nhiều.",
+    "scoringPhrases": [
+      "能多练一天是一天。"
+    ],
+    "quiz": [
+      {
+        "id": "l11-tq-07",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "我年纪大了，学钢琴不要求弹得多好，多会一首是___。",
+        "options": [
+          "一个",
+          "一次",
+          "一首",
+          "很多"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Lượng từ ở vế sau phải trùng với 首.",
+          "1": "次 đếm số lần, không trùng lượng từ vế trước.",
+          "3": "很多 phá vỡ khuôn lặp lại."
+        },
+        "explanation": "Khuôn **V + 一首 + 是 + 一首**.",
+        "theoryTags": [
+          "ZH-GR-YI-SHI-YI-L11"
+        ]
+      },
+      {
+        "id": "l11-tq-08",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "A：毕业以后你打算做什么？\nB：还没想好，走一步是一步吧。\nB có ý gì?",
+        "options": [
+          "Chưa có kế hoạch, đến đâu hay đến đó",
+          "Đã tính kỹ từng bước",
+          "Muốn đi bộ cho khỏe",
+          "Quyết định không đi làm"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "B nói rõ là chưa nghĩ xong.",
+          "2": "走 ở đây dùng theo nghĩa bóng.",
+          "3": "B chỉ chưa quyết định, không nói sẽ không đi làm."
+        },
+        "explanation": "**走一步是一步** = tới đâu hay tới đó.",
+        "theoryTags": [
+          "ZH-GR-YI-SHI-YI-L11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-HAI-NE-L11",
+    "lessonId": "l11-hobbies",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định (固定格式)",
+    "title": "还X呢: \"X cái gì mà X\" (chê, không công nhận)",
+    "anchor": "hai-x-ne",
+    "summary": "**还 + X + 呢**: nhắc lại một danh xưng hay lời vừa nói để cho rằng thực tế **không đúng như vậy**.",
+    "intro": "Giống tiếng Việt \"**fan cái gì mà fan**\", \"**đội trưởng gì chứ**\". Giọng có thể trêu đùa hoặc trách, nên chỉ dùng với người thân quen.",
+    "forms": [
+      {
+        "label": "Phủ nhận danh xưng",
+        "pattern": "还 + N + 呢，+ sự thật trái ngược"
+      },
+      {
+        "label": "Bác lại lời vừa nói",
+        "pattern": "还 + tính từ / cụm vừa nghe + 呢，…"
+      }
+    ],
+    "usage": [
+      "X thường là **danh xưng** của người bị chê hoặc **từ vừa được nhắc**: 还球迷呢！",
+      "Vế còn lại nêu **bằng chứng**: 连…都…, 一…也….",
+      "Có thể đặt bằng chứng trước: 连这个都不会，还教练呢！",
+      "Mang giọng chê bai, trêu chọc; tránh dùng với người trên.",
+      "Phân biệt: **还早呢** (còn sớm mà) chỉ nhấn \"vẫn còn\", không phải chê."
+    ],
+    "examples": [
+      {
+        "text": "还球迷呢，连这个队员都不认识！",
+        "pinyin": "Hái qiúmí ne, lián zhège duìyuán dōu bú rènshi!",
+        "translation": "Fan bóng cái gì, đến cầu thủ này cũng không biết!"
+      },
+      {
+        "text": "你天天迟到，还队长呢！",
+        "pinyin": "Nǐ tiāntiān chídào, hái duìzhǎng ne!",
+        "translation": "Ngày nào cũng đến muộn, đội trưởng gì chứ!"
+      },
+      {
+        "text": "还歌手呢，一首歌都唱不完。",
+        "pinyin": "Hái gēshǒu ne, yì shǒu gē dōu chàng bu wán.",
+        "translation": "Ca sĩ cái nỗi gì, một bài cũng hát không hết."
+      },
+      {
+        "text": "A：这个游戏很简单。B：还简单呢，我怎么也赢不了！",
+        "pinyin": "A: Zhège yóuxì hěn jiǎndān. B: Hái jiǎndān ne, wǒ zěnme yě yíng bu liǎo!",
+        "translation": "A: Trò này dễ mà. B: Dễ cái gì, tôi chơi thế nào cũng không thắng được!"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "还X呢 và 还在…呢",
+        "text": "_他还在练球呢_ = anh ấy **vẫn đang** tập. _还运动员呢_ = **vận động viên cái gì** (chê)."
+      },
+      {
+        "title": "还X呢 và 才X呢",
+        "text": "_他才是教练呢_ = anh ấy **mới** là huấn luyện viên (khẳng định). _还教练呢_ = chê, không công nhận."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "球迷还呢，连比赛时间都不知道。",
+        "right": "还球迷呢，连比赛时间都不知道。",
+        "explain": "**还** đứng trước X, **呢** đứng sau X."
+      },
+      {
+        "wrong": "（nói với thầy giáo）还老师呢，您写错了。",
+        "right": "老师，这个字好像写错了。",
+        "explain": "Cấu trúc này mang giọng chê, **không dùng với thầy cô, cấp trên**."
+      },
+      {
+        "wrong": "还好朋友吗，他的生日你都忘了！",
+        "right": "还好朋友呢，他的生日你都忘了！",
+        "explain": "Trợ từ cố định là **呢**, không dùng 吗."
+      }
+    ],
+    "examTip": "**Nghe**: **还X呢** nghĩa là người nói cho rằng đối phương **không phải / không xứng là X**. Đáp án thường diễn đạt lại thành 他不像…… hoặc 他对……不了解.",
+    "scoringPhrases": [
+      "还好朋友呢，这件事你都不告诉我！"
+    ],
+    "quiz": [
+      {
+        "id": "l11-tq-09",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "A：我是个老球迷了。\nB：还老球迷呢，昨天哪个队赢了你都不知道！\nB có ý gì?",
+        "options": [
+          "A đúng là fan lâu năm",
+          "A đã quá già để xem bóng",
+          "B muốn biết đội thắng để chúc mừng",
+          "A không đáng gọi là fan lâu năm"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "B đang phản bác chứ không đồng tình.",
+          "1": "老球迷 nghĩa là fan lâu năm, không nói về tuổi.",
+          "2": "Câu không có ý chúc mừng."
+        },
+        "explanation": "**还X呢** phủ nhận danh xưng, kèm bằng chứng ở vế sau.",
+        "theoryTags": [
+          "ZH-GR-HAI-NE-L11"
+        ]
+      },
+      {
+        "id": "l11-tq-10",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu 「别着急，时间还早呢。」, 还…呢 dùng để chê bai.",
+        "answer": false,
+        "explanation": "**还早呢** chỉ có nghĩa \"vẫn còn sớm\", không phải cấu trúc chê **还X呢**.",
+        "theoryTags": [
+          "ZH-GR-HAI-NE-L11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-SHRINK-L11",
+    "lessonId": "l11-hobbies",
+    "kind": "grammar",
+    "group": "Câu phức (复句)",
+    "title": "Câu phức rút gọn không dùng từ nối (紧缩复句)",
+    "anchor": "cau-phuc-rut-gon",
+    "summary": "Hai vế được ép sát thành một câu ngắn, **không có từ nối**; quan hệ giả thiết, điều kiện hay nhân quả phải hiểu từ ngữ cảnh.",
+    "intro": "Khẩu ngữ tiếng Trung rất thích nói gọn: 你不去我去. Tiếng Việt cũng có \"**anh không đi tôi đi**\". Câu ngắn nhưng bên trong là **hai mệnh đề**.",
+    "forms": [
+      {
+        "label": "Giả thiết",
+        "pattern": "(如果) A，(就) B → 你不去我去"
+      },
+      {
+        "label": "Nhân quả",
+        "pattern": "(因为) A，(所以) B → 天太热不想动"
+      },
+      {
+        "label": "Điều kiện",
+        "pattern": "(只要) A，(就) B → 人多热闹"
+      },
+      {
+        "label": "Tùy ý",
+        "pattern": "爱 + V + 不 + V → 你爱来不来"
+      }
+    ],
+    "usage": [
+      "Giữa hai vế thường **không có dấu phẩy**, đọc liền hơi.",
+      "Hai vế có thể **khác chủ ngữ** (你不去我去) hoặc cùng chủ ngữ (你有事先走).",
+      "Để hiểu, thử chèn **如果…就…**, **因为…所以…** hoặc **只要…就…** xem cặp nào hợp nghĩa.",
+      "Nhiều câu đã thành lối nói quen: 有事打电话, 下雨不去了, 信不信由你.",
+      "Bài này tập trung loại **无标记** (không có 就, 也, 都 làm dấu hiệu); loại có dấu hiệu như 一学就会, 不懂就问 dễ nhận ra hơn."
+    ],
+    "examples": [
+      {
+        "text": "你不参加我参加。",
+        "pinyin": "Nǐ bù cānjiā wǒ cānjiā.",
+        "translation": "Bạn không tham gia thì tôi tham gia.",
+        "note": "Giả thiết"
+      },
+      {
+        "text": "下雨不打球了。",
+        "pinyin": "Xià yǔ bù dǎ qiú le.",
+        "translation": "Trời mưa thì không chơi bóng nữa.",
+        "note": "Giả thiết / nhân quả"
+      },
+      {
+        "text": "你累了休息一会儿吧。",
+        "pinyin": "Nǐ lèi le xiūxi yíhuìr ba.",
+        "translation": "Bạn mệt thì nghỉ một lát đi.",
+        "note": "Giả thiết"
+      },
+      {
+        "text": "人多热闹，一起去吧。",
+        "pinyin": "Rén duō rènao, yìqǐ qù ba.",
+        "translation": "Đông người mới vui, cùng đi đi.",
+        "note": "Điều kiện"
+      },
+      {
+        "text": "天太热我不想出门。",
+        "pinyin": "Tiān tài rè wǒ bù xiǎng chūmén.",
+        "translation": "Trời nóng quá nên tôi không muốn ra ngoài.",
+        "note": "Nhân quả"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Rút gọn có và không có dấu hiệu",
+        "text": "**有标记**: 一学就会, 再忙也去 (có 一…就…, 再…也…). **无标记**: 有空儿来玩儿 (không có từ nào nối)."
+      },
+      {
+        "title": "Câu rút gọn và câu đơn",
+        "text": "_下雨不去了_ có **hai ý** (trời mưa; không đi). _今天的雨很大_ chỉ có một mệnh đề."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "如果你不去，所以我去。",
+        "right": "你不去我去。",
+        "explain": "Quan hệ giả thiết không đi với **所以**; nói gọn thì bỏ hết từ nối, nói đủ thì 如果…，我就…."
+      },
+      {
+        "wrong": "你有事走先吧。",
+        "right": "你有事先走吧。",
+        "explain": "Phó từ **先** đứng **trước** động từ (先走), không đặt sau như 走先 (lối nói phương ngữ)."
+      },
+      {
+        "wrong": "你想去不想去就。",
+        "right": "你想去就去。",
+        "explain": "Muốn nói \"muốn đi thì đi\" phải đặt **就** giữa hai động từ."
+      }
+    ],
+    "examTip": "**Nghe**: gặp câu rất ngắn có **hai động từ, hai ý**, hãy tự thêm \"nếu… thì\" hoặc \"vì… nên\" để hiểu việc nào là điều kiện, việc nào là kết quả.",
+    "scoringPhrases": [
+      "有问题问教练。",
+      "你有事先走吧。"
+    ],
+    "quiz": [
+      {
+        "id": "l11-tq-11",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "「你喜欢拿走吧。」 Câu này có nghĩa là:",
+        "options": [
+          "Vì bạn thích nên đã lấy đi rồi",
+          "Bạn thích nhưng không được lấy",
+          "Nếu bạn thích thì cứ lấy đi",
+          "Bạn có thích lấy đi không?"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "吧 là đề nghị, việc chưa xảy ra.",
+          "1": "Câu không có ý cấm.",
+          "3": "Cuối câu là 吧, không phải câu hỏi."
+        },
+        "explanation": "Câu rút gọn giả thiết: **(如果) 你喜欢，(就) 拿走吧**.",
+        "theoryTags": [
+          "ZH-GR-SHRINK-L11"
+        ]
+      },
+      {
+        "id": "l11-tq-12",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "「天黑看不见球了。」 Quan hệ giữa hai ý là:",
+        "options": [
+          "tăng tiến",
+          "lựa chọn",
+          "mục đích",
+          "nhân quả"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Ý sau không đẩy mức độ cao hơn ý trước.",
+          "1": "Không có hai khả năng để chọn.",
+          "2": "Trời tối không phải việc làm để đạt điều gì."
+        },
+        "explanation": "Trời tối **nên** không nhìn thấy bóng: nhân quả.",
+        "theoryTags": [
+          "ZH-GR-SHRINK-L11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-VO-L11",
+    "lessonId": "l11-hobbies",
+    "kind": "vocabulary",
+    "group": "Từ vựng theo chủ đề",
+    "title": "Từ vựng: thể thao, biểu diễn, cảm xúc và các cặp dễ nhầm",
+    "anchor": "tu-vung-the-thao-so-thich",
+    "summary": "Học theo nhóm: **đội và thi đấu, kết quả, âm nhạc, cảm xúc**. Phân biệt 赢 / 赢得 / 打败, 获得 / 取得 và cẩn thận bẫy Hán Việt 紧张, 激动, 功夫.",
+    "intro": "Danh sách đầy đủ (pinyin, Hán Việt, nghĩa, ví dụ) nằm ở phần **Từ mới**. Ở đây gom nhóm cho dễ nhớ và chỉ ra những chỗ hay nhầm.",
+    "forms": [
+      {
+        "label": "Người, tổ chức",
+        "pattern": "队 · 球队 · 队员 · 队长 · 教练 · 球迷 · 观众 · 歌手 · 组 · 小组"
+      },
+      {
+        "label": "Môn và hoạt động",
+        "pattern": "排球 · 乒乓球 · 功夫 · 钢琴 · 琴 · 弹 · 演唱 · 歌声 · 活动 · 动作"
+      },
+      {
+        "label": "Thi đấu, kết quả",
+        "pattern": "大赛 · 参赛 · 加入 · 赢 · 输 · 打败 · 赢得 · 获得 · 取得 · 达到 · 成功 · 失败 · 放弃"
+      },
+      {
+        "label": "Giải thưởng, cổ vũ",
+        "pattern": "奖 · 奖金 · 获奖 · 举 · 喊 · 加油 · 观看"
+      },
+      {
+        "label": "Nhận xét, cảm xúc",
+        "pattern": "棒 · 精彩 · 有趣 · 无聊 · 轻松 · 紧张 · 激动 · 兴奋 · 并"
+      }
+    ],
+    "usage": [
+      "**赢** + trận / đối thủ (赢球, 赢了他们); **输给** + đối thủ thắng mình (输给了对方).",
+      "**打败** + đối thủ (打败了对方). Cẩn thận: A打败了B nghĩa là **A thắng**.",
+      "**取得** + 成绩 / 进步 / 成功; **获得** + 奖 / 第一名 / 机会 / 成功; **赢得** + 比赛 / 掌声 / 尊重.",
+      "**获奖** đã chứa tân ngữ 奖, không nói 获奖一个奖.",
+      "**弹** đi với đàn phím, đàn gảy: 弹钢琴, 弹琴."
+    ],
+    "examples": [
+      {
+        "text": "我们队三比一赢了他们。",
+        "pinyin": "Wǒmen duì sān bǐ yī yíngle tāmen.",
+        "translation": "Đội chúng tôi thắng họ 3-1."
+      },
+      {
+        "text": "他们输给了一支新球队。",
+        "pinyin": "Tāmen shū gěile yì zhī xīn qiúduì.",
+        "translation": "Họ thua một đội bóng mới."
+      },
+      {
+        "text": "她这次大赛取得了很好的成绩。",
+        "pinyin": "Tā zhè cì dàsài qǔdéle hěn hǎo de chéngjì.",
+        "translation": "Cô ấy đạt thành tích rất tốt ở giải lần này."
+      },
+      {
+        "text": "他的演唱赢得了观众的喜爱。",
+        "pinyin": "Tā de yǎnchàng yíngdéle guānzhòng de xǐ'ài.",
+        "translation": "Phần hát của anh ấy được khán giả yêu mến."
+      },
+      {
+        "text": "看到球进了，球迷兴奋地喊了起来。",
+        "pinyin": "Kàndào qiú jìn le, qiúmí xīngfèn de hǎnle qǐlái.",
+        "translation": "Thấy bóng vào lưới, người hâm mộ phấn khích hò reo."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "激动 / 兴奋 / 紧张",
+        "text": "**激动**: cảm xúc dâng mạnh (cảm động, mừng, tức). **兴奋**: hào hứng, phấn khích. **紧张**: hồi hộp, lo lắng."
+      },
+      {
+        "title": "观看 / 看",
+        "text": "**观看** trang trọng, dùng cho trận đấu, biểu diễn: 观看比赛. Không nói 观看书."
+      },
+      {
+        "title": "组 / 小组 / 队",
+        "text": "**组, 小组**: nhóm chia ra để học, làm việc. **队**: đội, nhất là thi đấu thể thao."
+      },
+      {
+        "title": "功夫",
+        "text": "**功夫** vừa là **kung fu**, vừa là **công sức, thời gian** (花功夫). Không dùng như tính từ \"công phu\" của tiếng Việt."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "快开始了，我们紧张一点儿走吧。（muốn nói \"khẩn trương lên\"）",
+        "right": "快开始了，我们快一点儿走吧。",
+        "explain": "**紧张** là hồi hộp, căng thẳng, không phải \"nhanh lên\"."
+      },
+      {
+        "wrong": "我们赢了第一名。（muốn nói \"chúng tôi giành hạng nhất\"）",
+        "right": "我们获得了第一名。",
+        "explain": "Giành thứ hạng, giải thưởng dùng **获得 / 得**. 赢了第一名 lại có nghĩa là **thắng người (đội) đứng đầu**."
+      },
+      {
+        "wrong": "我很喜欢打钢琴。",
+        "right": "我很喜欢弹钢琴。",
+        "explain": "Chơi đàn dùng **弹**; **打** dùng cho bóng (打排球)."
+      },
+      {
+        "wrong": "我们队输了他们队。（muốn nói thua đội họ）",
+        "right": "我们队输给了他们队。",
+        "explain": "Chỉ đối thủ thắng mình phải dùng **输给**."
+      }
+    ],
+    "examTip": "**Đọc phần 1**: nhìn tân ngữ để chọn động từ: 成绩 / 进步 → 取得; 奖 → 获得; 掌声 → 赢得; 要求 / 水平 → 达到.",
+    "scoringPhrases": [
+      "取得好成绩",
+      "赢得观众的掌声"
+    ],
+    "quiz": [
+      {
+        "id": "l11-tq-13",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "经过一年的练习，他的汉语取得了很大的___。",
+        "options": [
+          "奖金",
+          "进步",
+          "动作",
+          "活动"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "奖金 là tiền thưởng, không nói về trình độ tiếng Hán.",
+          "2": "动作 là động tác.",
+          "3": "活动 là hoạt động, không \"đạt được\"."
+        },
+        "explanation": "Kết hợp **取得进步**.",
+        "theoryTags": [
+          "ZH-VO-L11"
+        ]
+      },
+      {
+        "id": "l11-tq-14",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "「一班打败了二班。」 Lớp nào thắng?",
+        "options": [
+          "Lớp 2",
+          "Hai lớp hòa",
+          "Lớp 1",
+          "Chưa biết được"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "二班 là đối tượng bị đánh bại.",
+          "1": "打败 cho biết rõ có bên thua.",
+          "3": "Câu đã nói rõ kết quả."
+        },
+        "explanation": "**A 打败 B** → A thắng.",
+        "theoryTags": [
+          "ZH-VO-L11"
+        ]
+      },
+      {
+        "id": "l11-tq-15",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "A：马上就轮到你演唱了，感觉怎么样？\nB：手一直在动，心跳得很快，太___了。",
+        "options": [
+          "紧张",
+          "无聊",
+          "轻松",
+          "有趣"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "无聊 là buồn chán, không làm tim đập nhanh.",
+          "2": "轻松 là thoải mái, trái với tình huống.",
+          "3": "有趣 là thú vị, không tả trạng thái cơ thể này."
+        },
+        "explanation": "Tim đập nhanh trước khi diễn → **紧张**.",
+        "theoryTags": [
+          "ZH-VO-L11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-LISTEN-P1-L11",
+    "lessonId": "l11-hobbies",
+    "kind": "skill",
+    "group": "Kỹ năng Nghe",
+    "title": "Nghe phần 1: đoán thái độ qua phó từ và cấu trúc khẩu ngữ",
+    "anchor": "nghe-p1-thai-do",
+    "summary": "Câu 1–14 là hội thoại + 1 câu hỏi. Đọc trước 4 đáp án, rồi bắt các dấu hiệu thái độ: **才…呢, 并不, 还X呢, 还真**.",
+    "intro": "Nghe phần 1 có hội thoại **2 lượt lời** (câu 1–7) và **4 lượt lời** (câu 8–14), mỗi đoạn một câu hỏi, chọn A–D. Đáp án đúng thường **diễn đạt lại ý** chứ không chép nguyên chữ trong bài.",
+    "forms": [
+      {
+        "label": "Bước 1",
+        "pattern": "Trước khi nghe, lướt 4 đáp án: hỏi về việc gì, người nào, cảm xúc nào?"
+      },
+      {
+        "label": "Bước 2",
+        "pattern": "Nghe lượt đáp, chú ý phó từ ngữ khí và 但是 / 其实"
+      },
+      {
+        "label": "Bước 3",
+        "pattern": "Đổi câu hỏi vặn, câu chê thành ý thật (khẳng định / phủ định)"
+      },
+      {
+        "label": "Bước 4",
+        "pattern": "Chọn ngay rồi chuyển mắt sang câu sau"
+      }
+    ],
+    "usage": [
+      "**才没…呢 / 并不** → ý là **không**.",
+      "**这还用问吗？** → đương nhiên là vậy.",
+      "**还X呢** → không công nhận X.",
+      "**怎么…也没…** → đã cố nhưng không được.",
+      "Đáp án chứa đúng từ nghe được chưa chắc đúng: kiểm tra xem từ đó có bị phủ định không."
+    ],
+    "examples": [
+      {
+        "text": "A：你很喜欢看排球吧？B：我才不喜欢呢，是陪我爸看的。",
+        "pinyin": "A: Nǐ hěn xǐhuan kàn páiqiú ba? B: Wǒ cái bù xǐhuan ne, shì péi wǒ bà kàn de.",
+        "translation": "A: Bạn thích xem bóng chuyền lắm nhỉ? B: Đâu có, tôi xem cùng bố thôi.",
+        "note": "Ý thật: B không thích."
+      },
+      {
+        "text": "A：他唱得好吗？B：这还用问吗？他是得过奖的歌手。",
+        "pinyin": "A: Tā chàng de hǎo ma? B: Zhè hái yòng wèn ma? Tā shì déguo jiǎng de gēshǒu.",
+        "translation": "A: Anh ấy hát hay không? B: Còn phải hỏi sao? Ca sĩ từng đoạt giải đấy.",
+        "note": "Ý thật: hát rất hay."
+      },
+      {
+        "text": "A：昨天的票买到了吗？B：别提了，我怎么买也没买到。",
+        "pinyin": "A: Zuótiān de piào mǎidào le ma? B: Bié tí le, wǒ zěnme mǎi yě méi mǎidào.",
+        "translation": "A: Mua được vé hôm qua chưa? B: Đừng nhắc nữa, mua thế nào cũng không được.",
+        "note": "Ý thật: không có vé."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Nghe phần 1 và Nghe phần 2",
+        "text": "Phần 1 là **hội thoại**, một câu hỏi; phần 2 là **độc thoại / đoạn dài**, có đoạn kèm từ 2 câu hỏi trở lên."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Nghe thấy chữ 喜欢 là chọn ngay đáp án có 喜欢.",
+        "right": "Kiểm tra có 不, 并不, 才不 đứng trước hay không.",
+        "explain": "Từ khóa có thể nằm trong câu **phủ định**."
+      },
+      {
+        "wrong": "Nghe 这还用问吗 thì hiểu là người nói không biết.",
+        "right": "Hiểu là: đương nhiên rồi.",
+        "explain": "Câu hỏi vặn **không cần trả lời**, nó khẳng định mạnh."
+      }
+    ],
+    "examTip": "Tranh thủ lúc đọc hướng dẫn và các khoảng nghỉ để **đọc trước đáp án** của câu tiếp theo.",
+    "scoringPhrases": [
+      "先看选项，再听对话。"
+    ],
+    "quiz": [
+      {
+        "id": "l11-tq-16",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 3,
+        "prompt": "(Đọc hội thoại như lời nghe)\nA：你是不是不想学琴了？\nB：我才没这么想呢，只是今天太累了。\n问：B是什么意思？",
+        "options": [
+          "他还想继续学琴",
+          "他决定不学了",
+          "他今天一点儿也不累",
+          "他从来没学过琴"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "才没这么想 là phủ nhận chuyện không muốn học.",
+          "2": "B nói rõ hôm nay rất mệt.",
+          "3": "Câu hỏi của A cho thấy B đang học đàn."
+        },
+        "explanation": "**才没…呢** phủ nhận điều A đoán, tức B vẫn muốn học.",
+        "theoryTags": [
+          "ZH-SK-LISTEN-P1-L11"
+        ]
+      },
+      {
+        "id": "l11-tq-17",
+        "type": "true_false",
+        "skill": "listening",
+        "difficulty": 2,
+        "statement": "Nếu người đáp nói 「这还用问吗？」, có thể hiểu họ cho rằng câu trả lời đã quá rõ ràng.",
+        "answer": true,
+        "explanation": "Đây là câu hỏi vặn mang nghĩa **đương nhiên**.",
+        "theoryTags": [
+          "ZH-SK-LISTEN-P1-L11"
+        ]
+      }
+    ]
+  }
+]

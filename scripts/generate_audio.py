@@ -38,6 +38,8 @@ def find_listening(obj, out):
     if isinstance(obj, dict):
         if obj.get("type") == "listening_group" and "audio" in obj and "transcript" in obj:
             out.append(obj)
+        elif obj.get("type") == "repeat_after" and "audio" in obj and "text" in obj:
+            out.append({"audio": obj["audio"], "transcript": f"W: {obj['text']}"})  # câu nghe rồi nhắc lại (thi nói)
         for v in obj.values():
             find_listening(v, out)
     elif isinstance(obj, list):

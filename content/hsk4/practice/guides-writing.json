@@ -1,0 +1,125 @@
+[
+  {
+    "id": "ZH-SK-HSK4-W1",
+    "examPart": "hsk4-v3.writing.W1",
+    "title": "Viết phần 1 — Nhìn tranh, dùng từ đặt câu (câu 65–69)",
+    "summary": "5 câu: mỗi câu một bức tranh và một từ cho sẵn (看图，用词造句). Viết một câu đúng ngữ pháp, dùng đúng từ đó và khớp với tranh.",
+    "intro": "Từ cho sẵn có thể là động từ, tính từ, danh từ hoặc lượng từ. Câu cần: **có từ cho sẵn**, **khớp nội dung tranh**, **đúng ngữ pháp và đúng chữ**. Một câu ngắn mà đúng an toàn hơn câu dài nhiều lỗi.\nThi trên máy: bạn gõ chữ Hán bằng pinyin. Phần Viết có 25 phút cho cả hai phần. Tiêu chí điểm chi tiết chưa được công bố.",
+    "steps": [
+      "**Xác định từ loại** của từ cho sẵn, vì nó quyết định mẫu câu.",
+      "**Nhìn tranh, trả lời:** ai (谁), ở đâu (哪儿), đang làm gì hoặc thế nào (做什么 / 怎么样).",
+      "**Chọn khung câu quen thuộc** (xem mẫu câu bên dưới) rồi đặt từ vào đúng vị trí.",
+      "**Gõ pinyin theo cả từ hoặc cụm** để bộ gõ chọn đúng chữ hơn; **ü** thường gõ bằng **v** (女 = nv, 旅 = lv).",
+      "**Soát:** đúng chữ đồng âm, đủ lượng từ, trật tự trạng ngữ, có dấu câu cuối (。？！)."
+    ],
+    "traps": [
+      {
+        "trap": "Chọn nhầm chữ đồng âm khi gõ: **在/再**, **的/得/地**, **做/作**, **以/已**, **哪/那**.",
+        "avoid": "Đọc lại từng chữ sau khi gõ, đừng chỉ đọc theo âm. **正在 (zhèngzài)**, **再见 (zàijiàn)**; **跑得很快**, **认真地听**."
+      },
+      {
+        "trap": "Thiếu lượng từ hoặc dùng sai: **一书**, **一个衣服**.",
+        "avoid": "Thuộc cặp: **一本书、一件衣服、一张照片、一辆车、一双鞋、一台电脑**."
+      },
+      {
+        "trap": "Trật tự theo tiếng Việt: **他学习在图书馆。**",
+        "avoid": "Thời gian và nơi chốn đứng trước động từ: **他下午在图书馆学习。** (Tā xiàwǔ zài túshūguǎn xuéxí.)"
+      },
+      {
+        "trap": "Tính từ làm vị ngữ mà thêm **是**: **房间是很干净。**",
+        "avoid": "Viết **房间很干净。** (Fángjiān hěn gānjìng.)"
+      },
+      {
+        "trap": "Động từ ly hợp mang tân ngữ: **见面朋友**, **睡觉一个小时**.",
+        "avoid": "Viết **跟朋友见面**, **睡了一个小时的觉**."
+      },
+      {
+        "trap": "Câu đúng ngữ pháp nhưng không liên quan tới tranh, hoặc quên dùng từ cho sẵn.",
+        "avoid": "Trước khi sang câu sau, kiểm hai điều: từ đã có trong câu chưa, người xem tranh có thấy câu này hợp không."
+      }
+    ],
+    "timing": "Khoảng **8–10 phút** cho 5 câu (dưới 2 phút mỗi câu, gồm soát chữ). Để lại khoảng 15 phút cho bài viết đoạn.",
+    "tips": [
+      "Bí ý thì dùng khung an toàn: **主语 + 正在 + 动词 + 宾语**, hoặc **这 + lượng từ + danh từ + 很 + tính từ**.",
+      "Không cần viết câu phức. Chỉ dùng **把、被** khi bạn chắc: câu **把** cần có thành phần sau động từ (**把窗户打开**).",
+      "Luyện gõ pinyin trên máy tính hằng ngày để không mất thời gian chọn chữ trong phòng thi."
+    ],
+    "phrases": [
+      "Đang làm gì: **她正在打扫房间呢。** (Tā zhèngzài dǎsǎo fángjiān ne.)",
+      "Miêu tả: **这条街道又干净又安静。** (Zhè tiáo jiēdào yòu gānjìng yòu ānjìng.)",
+      "Bổ ngữ trạng thái: **他唱歌唱得很好听。** (Tā chànggē chàng de hěn hǎotīng.)",
+      "Câu 把: **请把护照交给我。** (Qǐng bǎ hùzhào jiāo gěi wǒ.)",
+      "Câu 被: **我的雨伞被同事拿走了。** (Wǒ de yǔsǎn bèi tóngshì názǒu le.)",
+      "So sánh: **今天比昨天凉快多了。** (Jīntiān bǐ zuótiān liángkuai duō le.)",
+      "Đề nghị, hỏi: **麻烦你帮我照一张相，好吗？** (Máfan nǐ bāng wǒ zhào yì zhāng xiàng, hǎo ma?)"
+    ]
+  },
+  {
+    "id": "ZH-SK-HSK4-W2",
+    "examPart": "hsk4-v3.writing.W2",
+    "title": "Viết phần 2 — Viết đoạn văn từ 80 chữ (câu 70)",
+    "summary": "Viết một đoạn không ít hơn 80 chữ theo đề cho sẵn. Nên nhắm 90–120 chữ, đúng đề, mạch rõ.",
+    "intro": "Đề thường có dạng **请写一篇不少于80字的短文，……** (Qǐng xiě yì piān bù shǎo yú bāshí zì de duǎnwén – viết bài không dưới 80 chữ), yêu cầu giới thiệu, kể hoặc nêu ý kiến về một chuyện gần gũi: con người, thói quen, nơi chốn, kỷ niệm, kế hoạch.\nThi trên máy, gõ bằng pinyin. Tiêu chí chấm chi tiết, và việc dấu câu có được tính vào số chữ hay không, **chưa được xác nhận**; hãy viết dư để chắc đủ 80 chữ Hán.",
+    "steps": [
+      "**Đọc đề 2 lần**, xác định phải kể gì, giới thiệu gì hay nêu ý kiến gì; mấy ý bắt buộc.",
+      "**Lập dàn ý 2–3 phút** theo mở – thân – kết; mỗi phần ghi vài từ khóa tiếng Trung.",
+      "**Chọn thì và mạch:** chuyện đã qua dùng mốc thời gian (**去年、那天、后来**); ý kiến dùng **首先、其次**.",
+      "**Viết câu ngắn, chắc**, mỗi câu một ý, nối bằng liên từ quen thuộc. Cài 2–3 cấu trúc HSK 4 mà bạn chắc chắn đúng.",
+      "**Đếm chữ và soát:** chữ đồng âm, lượng từ, **了/过**, dấu câu tiếng Trung (，。), đúng đề."
+    ],
+    "traps": [
+      {
+        "trap": "Dưới 80 chữ.",
+        "avoid": "Viết đủ ba phần, mỗi ý thêm một lý do hoặc một chi tiết; nhắm 90–120 chữ."
+      },
+      {
+        "trap": "Lạc đề vì viết thuộc lòng một bài mẫu.",
+        "avoid": "Câu đầu và câu cuối phải nhắc lại từ khóa của đề; chỉ mượn mẫu câu, không mượn cả bài."
+      },
+      {
+        "trap": "Nghĩ bằng tiếng Việt rồi dịch từng chữ, sinh ra câu quá dài và sai trật tự.",
+        "avoid": "Chỉ viết điều bạn biết cách nói bằng tiếng Trung; ý khó thì đổi sang ý đơn giản hơn."
+      },
+      {
+        "trap": "Lạm dụng **了**: **我以前每天都去了公园。**",
+        "avoid": "Thói quen lặp lại không dùng **了**: **我以前每天都去公园。**"
+      },
+      {
+        "trap": "Chỉ dùng dấu phẩy từ đầu tới cuối, hoặc lẫn dấu câu tiếng Anh.",
+        "avoid": "Hết một ý thì dùng **。**; giữ bộ gõ ở chế độ dấu câu tiếng Trung."
+      }
+    ],
+    "timing": "Khoảng **15 phút**: đọc đề và dàn ý 3 phút → viết 9 phút → đếm chữ, soát lỗi 3 phút.",
+    "tips": [
+      "Được tự đặt chi tiết, không cần kể đúng sự thật; ưu tiên chuyện bạn có đủ từ để viết.",
+      "Bố cục dễ kiểm soát: mở 20 chữ, thân 55–75 chữ, kết 20 chữ.",
+      "Ví dụ đoạn ngắn về thói quen: **我有一个很好的习惯，就是每天早上跑步。刚开始的时候，我觉得很累，经常想放弃。后来，我请邻居和我一起跑，慢慢就习惯了。现在我的身体比以前好多了，工作时也更有精神。我认为，只要坚持下去，就一定能看到变化。**",
+      "Học thuộc vài câu kết linh hoạt, thay từ khóa theo đề."
+    ],
+    "phrases": [
+      "Mở bài: **我想给大家介绍一下……** (Wǒ xiǎng gěi dàjiā jièshào yíxià…)",
+      "Mở bài: **对我来说，……非常重要。** (Duì wǒ lái shuō, … fēicháng zhòngyào.)",
+      "Trình tự: **刚开始……，后来……，现在……** (gāng kāishǐ…, hòulái…, xiànzài…)",
+      "Nguyên nhân: **之所以……，是因为……** (zhīsuǒyǐ…, shì yīnwèi…)",
+      "Bổ sung: **不但……，而且……** (búdàn…, érqiě…)",
+      "Nhượng bộ: **虽然……，但是……** (suīrán…, dànshì…)",
+      "Điều kiện: **只要……，就……** (zhǐyào…, jiù…)",
+      "Cảm nhận: **通过这件事，我明白了……** (Tōngguò zhè jiàn shì, wǒ míngbai le…)",
+      "Kết bài: **总之，……给我留下了很深的印象。** (Zǒngzhī, … gěi wǒ liúxià le hěn shēn de yìnxiàng.)"
+    ],
+    "outline": [
+      {
+        "label": "1. Mở bài (1–2 câu, khoảng 20 chữ)",
+        "hint": "Nói thẳng chủ đề của đề: người, việc hay nơi nào; có từ khóa của đề."
+      },
+      {
+        "label": "2. Thân bài (3–5 câu, khoảng 55–75 chữ)",
+        "hint": "Kể theo trình tự (刚开始 → 后来 → 现在) hoặc nêu 2 lý do (首先 → 其次), mỗi ý một chi tiết cụ thể."
+      },
+      {
+        "label": "3. Kết bài (1–2 câu, khoảng 20 chữ)",
+        "hint": "Cảm nhận, bài học hoặc mong muốn: 通过……我明白了…… / 我希望……"
+      }
+    ]
+  }
+]

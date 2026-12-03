@@ -1,0 +1,702 @@
+[
+  {
+    "id": "s1-q01",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 1,
+    "examPart": "hsk4.listening.L1",
+    "prompt": "【听力原文】\n女：您好，这是我的药单。\n男：好的，这种药一天吃三次，饭后吃。\n问：他们最可能在哪儿？",
+    "options": [
+      "饭店",
+      "银行",
+      "药店",
+      "学校"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "饭后 chỉ nói thời điểm uống thuốc, không phải đang ăn ở nhà hàng.",
+      "1": "Không có gì liên quan đến tiền gửi, đổi tiền.",
+      "3": "Không có từ khóa về lớp học."
+    },
+    "explanation": "**药单** và **一天吃三次** là lời dặn khi lấy thuốc → 药店. Phương án bẫy 饭店 dựa vào chữ 饭.",
+    "theoryTags": [
+      "ZH-ST-LISTEN-KEYWORDS-S1",
+      "ZH-ST-LISTEN-PREDICT-S1"
+    ]
+  },
+  {
+    "id": "s1-q02",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4.listening.L1",
+    "prompt": "【听力原文】\n男：你今天是开车来的吗？\n女：本来想开车，可是怕路上堵车，就坐地铁了。\n问：女的是怎么来的？",
+    "options": [
+      "开车",
+      "坐地铁",
+      "打车",
+      "骑自行车"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "本来想开车 chỉ là ý định ban đầu.",
+      "2": "Không được nhắc đến.",
+      "3": "Không được nhắc đến."
+    },
+    "explanation": "**本来想…可是…就…** → việc thật sự xảy ra nằm sau 就: 坐地铁.",
+    "theoryTags": [
+      "ZH-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q03",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4.listening.L1",
+    "prompt": "【听力原文】\n男：今晚有一场足球比赛，到我家一起看吧？\n女：我明天早上有考试，今天得好好复习。\n问：女的是什么意思？",
+    "options": [
+      "她想请男的来她家",
+      "她对考试一点儿也不担心",
+      "她已经复习完了",
+      "她不能去看比赛"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Cô ấy không mời ai.",
+      "1": "Cô ấy nói phải ôn kỹ, tức là có lo.",
+      "2": "今天得好好复习: hôm nay còn phải ôn."
+    },
+    "explanation": "Nêu việc bận để **từ chối gián tiếp**, không cần nói chữ 不.",
+    "theoryTags": [
+      "ZH-SK-LISTEN-ATTITUDE-S1"
+    ]
+  },
+  {
+    "id": "s1-q04",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4.listening.L1",
+    "prompt": "【听力原文】\n女：这套房子怎么样？\n男：房间又大又干净，就是离地铁站太远了。\n问：男的觉得这套房子有什么缺点？",
+    "options": [
+      "交通不太方便",
+      "房间太小",
+      "房间不干净",
+      "房租太贵"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Anh ấy khen 又大.",
+      "2": "Anh ấy khen 又干净.",
+      "3": "Không nhắc đến tiền thuê."
+    },
+    "explanation": "**离地铁站太远** được nói lại là 交通不太方便. Sau **就是** là điểm chê.",
+    "theoryTags": [
+      "ZH-ST-LISTEN-KEYWORDS-S1"
+    ]
+  },
+  {
+    "id": "s1-q05",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4.listening.L1",
+    "prompt": "【听力原文】\n男：我们几点出发？\n女：火车九点半开，我们至少要提前一个小时从家里走。\n问：他们最晚几点从家里出发？",
+    "options": [
+      "九点半",
+      "九点",
+      "八点半",
+      "十点半"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Đó là giờ tàu chạy.",
+      "1": "Chỉ sớm nửa tiếng, chưa đủ một tiếng.",
+      "3": "提前 là sớm hơn, phải trừ chứ không cộng."
+    },
+    "explanation": "9:30 trừ **ít nhất một tiếng** → muộn nhất 8:30.",
+    "theoryTags": [
+      "ZH-SK-LISTEN-NUMBERS-S1"
+    ]
+  },
+  {
+    "id": "s1-q06",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4.listening.L1",
+    "prompt": "【听力原文】\n女：你怎么没带雨伞？\n男：难道今天要下雨吗？\n问：男的是什么意思？",
+    "options": [
+      "他知道今天一定下雨",
+      "他没想到今天会下雨",
+      "他想把雨伞借给女的",
+      "他不喜欢下雨天"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Nếu biết chắc thì đã không hỏi lại như vậy.",
+      "2": "Anh ấy không mang ô.",
+      "3": "Không nói gì về sở thích."
+    },
+    "explanation": "**难道…吗？** thể hiện sự bất ngờ: anh ấy không hề nghĩ trời sẽ mưa.",
+    "theoryTags": [
+      "ZH-ST-LISTEN-TRAPS-S1",
+      "ZH-SK-LISTEN-ATTITUDE-S1"
+    ]
+  },
+  {
+    "id": "s1-q07",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4.listening.L1",
+    "prompt": "【听力原文】\n男：老师，我的作业能不能晚一天交？\n女：可以，不过下次要早点儿告诉我。\n问：他们是什么关系？",
+    "options": [
+      "老师和学生",
+      "医生和病人",
+      "经理和顾客",
+      "父亲和女儿"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Không có từ khóa khám bệnh.",
+      "2": "Không có chuyện mua bán.",
+      "3": "Người nam gọi người nữ là 老师."
+    },
+    "explanation": "Từ khóa **老师** và **作业** cho biết quan hệ thầy trò.",
+    "theoryTags": [
+      "ZH-ST-LISTEN-PREDICT-S1",
+      "ZH-ST-LISTEN-KEYWORDS-S1"
+    ]
+  },
+  {
+    "id": "s1-q08",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4.listening.L1",
+    "prompt": "【听力原文】\n男：明天的会议是下午两点吧？\n女：原来是两点，后来改了。\n男：改到几点了？\n女：推迟了一个小时，别忘了。\n问：会议几点开始？",
+    "options": [
+      "下午两点",
+      "下午一点",
+      "下午四点",
+      "下午三点"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Giờ cũ, đã bị đổi.",
+      "1": "推迟 là lùi muộn hơn, không phải sớm hơn.",
+      "2": "Chỉ lùi một tiếng, không phải hai."
+    },
+    "explanation": "**原来…后来改了** + **推迟一个小时**: 2 giờ + 1 = 3 giờ chiều.",
+    "theoryTags": [
+      "ZH-ST-LISTEN-TRAPS-S1",
+      "ZH-SK-LISTEN-NUMBERS-S1"
+    ]
+  },
+  {
+    "id": "s1-q09",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4.listening.L1",
+    "prompt": "【听力原文】\n女：这条裤子多少钱？\n男：原价两百块，今天打八折。\n女：那我买两条，还能再便宜点儿吗？\n男：对不起，已经是最低价了。\n问：女的买两条裤子要花多少钱？",
+    "options": [
+      "三百二十块",
+      "四百块",
+      "一百六十块",
+      "八十块"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Đó là giá gốc hai chiếc, chưa giảm.",
+      "2": "Đó mới là giá một chiếc.",
+      "3": "打八折 không có nghĩa là giảm còn 80 tệ."
+    },
+    "explanation": "200 × 80% = 160 một chiếc; hai chiếc là **320**. Người bán không giảm thêm.",
+    "theoryTags": [
+      "ZH-SK-LISTEN-NUMBERS-S1"
+    ]
+  },
+  {
+    "id": "s1-q10",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4.listening.L1",
+    "prompt": "【听力原文】\n男：周末我们去爬山吧。\n女：天气预报说周末有大风。\n男：那去看电影怎么样？\n女：最近没什么好电影，还是去博物馆吧。\n问：女的建议周末做什么？",
+    "options": [
+      "去爬山",
+      "去看电影",
+      "参观博物馆",
+      "在家休息"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Bị bác vì trời gió to.",
+      "1": "Cô ấy nói gần đây không có phim hay.",
+      "3": "Không ai đề nghị ở nhà."
+    },
+    "explanation": "Hai đề xuất đầu đều bị bác; **还是…吧** mới là đề nghị của cô ấy.",
+    "theoryTags": [
+      "ZH-ST-LISTEN-TRAPS-S1",
+      "ZH-ST-LISTEN-KEYWORDS-S1"
+    ]
+  },
+  {
+    "id": "s1-q11",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4.listening.L1",
+    "prompt": "【听力原文】\n女：你的应聘结果出来了吗？\n男：出来了，他们没要我。\n女：别难过，以后还有很多机会。\n男：是啊，我打算继续找。\n问：关于男的，可以知道什么？",
+    "options": [
+      "他找到了满意的工作",
+      "他没有放弃找工作",
+      "他不想再工作了",
+      "他拒绝了那家公司"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "他们没要我: anh ấy bị từ chối.",
+      "2": "Anh ấy nói sẽ tiếp tục tìm.",
+      "3": "Công ty không nhận anh ấy, không phải anh ấy từ chối."
+    },
+    "explanation": "**他们没要我** (không được nhận) nhưng **打算继续找** → chưa bỏ cuộc.",
+    "theoryTags": [
+      "ZH-SK-LISTEN-ATTITUDE-S1"
+    ]
+  },
+  {
+    "id": "s1-q12",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4.listening.L1",
+    "prompt": "【听力原文】\n男：请问，我的行李可以带上去吗？\n女：您的箱子太大了，需要办理托运。\n男：那登机牌在这儿办吗？\n女：对，请给我您的护照。\n问：女的最可能是做什么的？",
+    "options": [
+      "出租车司机",
+      "宾馆服务员",
+      "商店售货员",
+      "机场工作人员"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Tài xế không làm thẻ lên máy bay.",
+      "1": "Có 行李 và 护照 nhưng khách sạn không có 登机牌.",
+      "2": "Không có chuyện mua bán."
+    },
+    "explanation": "**托运 + 登机牌 + 护照** → nhân viên sân bay.",
+    "theoryTags": [
+      "ZH-ST-LISTEN-KEYWORDS-S1",
+      "ZH-ST-LISTEN-PREDICT-S1"
+    ]
+  },
+  {
+    "id": "s1-q13",
+    "skill": "listening",
+    "type": "multi_choice",
+    "difficulty": 3,
+    "prompt": "【听力原文】\n女：下个星期的活动，大家需要带学生证和一瓶水。午饭由学校提供，不用自己准备。照相机想带就带，不带也可以。\n问：哪些东西是必须带的？",
+    "options": [
+      "学生证",
+      "午饭",
+      "水",
+      "照相机"
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "explanation": "Bắt buộc: **学生证** và **一瓶水** (需要带). Cơm trưa **不用自己准备**; máy ảnh **想带就带** (tùy ý).",
+    "theoryTags": [
+      "ZH-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q14",
+    "skill": "listening",
+    "type": "true_false",
+    "difficulty": 2,
+    "statement": "【听力原文】\n男：这家饭店的菜好吃是好吃，不过不一定适合老人。\n判断：男的认为这家饭店的菜一定不适合老人。",
+    "answer": false,
+    "explanation": "**Sai.** 不一定适合 = **chưa chắc** hợp, khác với 一定不适合 (chắc chắn không hợp).",
+    "theoryTags": [
+      "ZH-ST-LISTEN-TRAPS-S1"
+    ]
+  },
+  {
+    "id": "s1-q15",
+    "skill": "listening",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "prompt": "【听力原文】\n女：银行下午五点关门，现在差一刻五点，你快去吧。\n现在是四点___分。（填数字）",
+    "accepted": [
+      "45",
+      "四十五"
+    ],
+    "explanation": "**差一刻五点** = còn thiếu 15 phút nữa đến 5 giờ → 4 giờ **45**.",
+    "theoryTags": [
+      "ZH-SK-LISTEN-NUMBERS-S1"
+    ]
+  },
+  {
+    "id": "s1-q16",
+    "skill": "listening",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "prompt": "【听力原文】\n男：门票五十块一张，学生半价。我们是两个学生和一个大人。\n他们买门票一共要花___块钱。（填数字）",
+    "accepted": [
+      "100",
+      "一百"
+    ],
+    "explanation": "Hai sinh viên nửa giá: 25 × 2 = 50; một người lớn: 50. Tổng **100** tệ.",
+    "theoryTags": [
+      "ZH-SK-LISTEN-NUMBERS-S1"
+    ]
+  },
+  {
+    "id": "s1-q17",
+    "skill": "listening",
+    "type": "word_bank_fill",
+    "difficulty": 2,
+    "bank": [
+      "可惜",
+      "恐怕",
+      "竟然",
+      "故意",
+      "按时",
+      "顺便"
+    ],
+    "prompt": "（听到的对话）男：现在已经六点了，路上又堵车，我们___赶不上电影了。",
+    "answer": 1,
+    "explanation": "Phỏng đoán điều không hay → **恐怕** (e rằng). 竟然 dùng cho việc đã xảy ra ngoài dự tính; 可惜 không đặt giữa chủ ngữ và động từ ở đây.",
+    "theoryTags": [
+      "ZH-SK-LISTEN-ATTITUDE-S1"
+    ]
+  },
+  {
+    "id": "s1-q18",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "prompt": "Trên đề chỉ in: 他迟到了 / 他生病了 / 他忘带钱包了 / 他的手机坏了. Trước khi nghe, nên chuẩn bị gì?",
+    "options": [
+      "Chờ nghe xem người đàn ông gặp chuyện gì, chú ý các từ liên quan đến giờ giấc, sức khỏe, ví tiền, điện thoại",
+      "Chọn ngay chuyện hay gặp nhất trong đời sống",
+      "Chỉ chờ nghe đúng nguyên câu giống trên đề",
+      "Ghi lại mọi con số"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Đáp án phải dựa vào bài nghe.",
+      "2": "Bài thường diễn đạt cách khác.",
+      "3": "Bốn phương án không hỏi số."
+    },
+    "explanation": "Bốn phương án đều là **sự cố của một người** → đoán câu hỏi 男的怎么了 và chuẩn bị từ khóa cho từng khả năng, kể cả cách nói thay thế (发烧, 没钱付, 打不通…).",
+    "theoryTags": [
+      "ZH-ST-LISTEN-PREDICT-S1"
+    ]
+  },
+  {
+    "id": "s1-q19",
+    "skill": "listening",
+    "type": "true_false",
+    "difficulty": 1,
+    "statement": "Khi lỡ một câu nghe, nên dành thêm thời gian nghĩ cho ra rồi mới đọc phương án của câu tiếp theo.",
+    "answer": false,
+    "explanation": "**Sai.** Chọn tạm một đáp án rồi chuyển ngay sang câu sau, nếu không sẽ mất thêm câu.",
+    "theoryTags": [
+      "ZH-ST-LISTEN-RECOVER-S1"
+    ]
+  },
+  {
+    "id": "s1-q20",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4.listening.L2",
+    "prompt": "【听力原文】\n各位顾客，本店今天晚上九点关门。还没付钱的顾客，请您抓紧时间到一层付款。欢迎您下次光临。\n问：这段话最可能在哪儿听到？",
+    "options": [
+      "电影院",
+      "图书馆",
+      "商店",
+      "火车站"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Không nhắc đến phim hay vé.",
+      "1": "Thư viện không gọi người đến là 顾客 để trả tiền.",
+      "3": "Không nhắc đến chuyến tàu."
+    },
+    "explanation": "**顾客、付款、本店** → cửa hàng.",
+    "theoryTags": [
+      "ZH-ST-LISTEN-KEYWORDS-S1",
+      "ZH-ST-LISTEN-LONG-S1"
+    ]
+  },
+  {
+    "id": "s1-q21",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4.listening.L2",
+    "prompt": "【听力原文】\n很多人觉得，只有周末长时间锻炼，身体才会好。其实，每天坚持运动半个小时，比一个星期只运动一次效果更好。\n问：说话人认为怎样锻炼更好？",
+    "options": [
+      "周末锻炼一整天",
+      "一个星期锻炼一次",
+      "每次锻炼时间越长越好",
+      "每天坚持锻炼一会儿"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Đây là quan niệm bị bác bằng 其实.",
+      "1": "Cách này bị đem ra so sánh là kém hơn.",
+      "2": "Người nói không khẳng định như vậy."
+    },
+    "explanation": "**很多人觉得…其实…** → quan điểm của người nói nằm sau 其实.",
+    "theoryTags": [
+      "ZH-ST-LISTEN-TRAPS-S1",
+      "ZH-ST-LISTEN-LONG-S1"
+    ]
+  },
+  {
+    "id": "s1-q22",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4.listening.L2",
+    "questions": [
+      {
+        "id": "s1-q22-1",
+        "prompt": "★ 航班现在几点起飞？",
+        "options": [
+          "下午三点",
+          "下午五点",
+          "下午八点",
+          "下午两点"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Giờ dự định ban đầu (原定).",
+          "2": "八 là số cửa chờ (八号门).",
+          "3": "推迟 là muộn hơn, không thể sớm hơn 3 giờ."
+        },
+        "explanation": "**原定三点…推迟到五点**.",
+        "theoryTags": [
+          "ZH-SK-LISTEN-NUMBERS-S1",
+          "ZH-ST-LISTEN-TRAPS-S1"
+        ]
+      },
+      {
+        "id": "s1-q22-2",
+        "prompt": "★ 根据这段话，乘客可以：",
+        "options": [
+          "先离开机场回家",
+          "马上上飞机休息",
+          "免费喝饮料",
+          "花钱买点心"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài yêu cầu 不要离开机场.",
+          "1": "Chuyến bay chưa cất cánh; chỗ nghỉ là gần cửa số 8.",
+          "3": "Bánh được phát miễn phí."
+        },
+        "explanation": "**免费的饮料和点心**.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-LONG-S1",
+          "ZH-ST-LISTEN-KEYWORDS-S1"
+        ]
+      }
+    ],
+    "audio": "audio/hsk4/lesson-s1-01.mp3",
+    "transcript": "W: 各位乘客请注意：由于天气原因，原定下午三点起飞的航班推迟到五点。请大家不要离开机场，在八号门附近休息。我们为每位乘客准备了免费的饮料和点心。对您造成的不便，我们十分抱歉。",
+    "plays": 2
+  },
+  {
+    "id": "s1-q23",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4.listening.L2",
+    "questions": [
+      {
+        "id": "s1-q23-1",
+        "prompt": "★ 说话人以前有什么问题？",
+        "options": [
+          "工作太多，没时间看书",
+          "身体不好，经常生病",
+          "跟朋友关系不好",
+          "睡得晚，上班常迟到"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài không nói công việc quá nhiều.",
+          "1": "Không nhắc đến bệnh.",
+          "2": "Bạn là người cho lời khuyên."
+        },
+        "explanation": "Câu mở đầu: **很晚才睡觉…常常迟到**.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-KEYWORDS-S1",
+          "ZH-ST-LISTEN-LONG-S1"
+        ]
+      },
+      {
+        "id": "s1-q23-2",
+        "prompt": "★ 朋友建议他睡觉前做什么？",
+        "options": [
+          "看一会儿书",
+          "看一会儿手机",
+          "出去运动",
+          "喝一杯牛奶"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Lời khuyên là **不要**看手机.",
+          "2": "Không được nhắc đến.",
+          "3": "Không được nhắc đến."
+        },
+        "explanation": "**不要看手机，可以看一会儿书**.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-LONG-S1"
+        ]
+      }
+    ],
+    "audio": "audio/hsk4/lesson-s1-02.mp3",
+    "transcript": "W: 我以前每天很晚才睡觉，早上起不来，上班常常迟到。后来朋友建议我睡觉前不要看手机，可以看一会儿书。我试了一个月，发现自己睡得比以前早多了，白天工作也更有精神了。现在，这已经成了我的习惯。",
+    "plays": 2
+  },
+  {
+    "id": "s1-q24",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "hsk4.listening.L2",
+    "questions": [
+      {
+        "id": "s1-q24-1",
+        "prompt": "★ 很多人看到打折时会怎么样？",
+        "options": [
+          "先写购物单",
+          "很想马上买",
+          "怀疑东西的质量",
+          "觉得价格还是太高"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đó là lời khuyên, không phải phản ứng thường thấy.",
+          "2": "Bài không nhắc chất lượng.",
+          "3": "Trái với việc hào hứng vì giảm giá."
+        },
+        "explanation": "**很兴奋，觉得不买就吃亏了** → muốn mua ngay.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-LONG-S1",
+          "ZH-ST-LISTEN-KEYWORDS-S1"
+        ]
+      },
+      {
+        "id": "s1-q24-2",
+        "prompt": "★ 说话人认为，买了便宜东西却不用：",
+        "options": [
+          "也算节约",
+          "可以送给别人",
+          "同样是浪费钱",
+          "以后一定用得着"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Ngược với ý bài.",
+          "1": "Bài không đề cập.",
+          "3": "Bài nói nhiều thứ 根本用不着."
+        },
+        "explanation": "**其实也是浪费钱**.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-TRAPS-S1"
+        ]
+      },
+      {
+        "id": "s1-q24-3",
+        "prompt": "★ 这段话主要想告诉我们什么？",
+        "options": [
+          "打折的东西质量都不好",
+          "最好不要去商店购物",
+          "写购物单会花很多时间",
+          "买东西要考虑自己是否需要"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Không nói về chất lượng, và 都 quá tuyệt đối.",
+          "1": "Bài không khuyên ngừng mua sắm.",
+          "2": "Bài khuyên viết danh sách, không chê tốn thời gian."
+        },
+        "explanation": "Câu kết sau **所以** nêu ý chính; 购物单 chỉ là một cách thực hiện.",
+        "theoryTags": [
+          "ZH-ST-LISTEN-LONG-S1"
+        ]
+      }
+    ],
+    "audio": "audio/hsk4/lesson-s1-03.mp3",
+    "transcript": "W: 买东西的时候，很多人一看到打折就很兴奋，觉得不买就吃亏了。可是回到家以后才发现，不少东西自己根本用不着。便宜的东西如果买来不用，其实也是浪费钱。所以，购物以前最好先想一想：我真的需要它吗？也可以写一张购物单，按照单子上的内容买。",
+    "plays": 2
+  },
+  {
+    "id": "s1-q25",
+    "skill": "listening",
+    "type": "reorder",
+    "difficulty": 2,
+    "tokens": [
+      "推迟到",
+      "由于天气不好，",
+      "比赛",
+      "下个星期",
+      "了"
+    ],
+    "accepted": [
+      [
+        "由于天气不好，",
+        "比赛",
+        "推迟到",
+        "下个星期",
+        "了"
+      ],
+      [
+        "比赛",
+        "由于天气不好，",
+        "推迟到",
+        "下个星期",
+        "了"
+      ]
+    ],
+    "explanation": "Câu thông báo hay nghe: **由于 + nguyên nhân，+ việc + 推迟到 + thời gian + 了**.",
+    "theoryTags": [
+      "ZH-ST-LISTEN-LONG-S1",
+      "ZH-ST-LISTEN-KEYWORDS-S1"
+    ]
+  },
+  {
+    "id": "s1-q26",
+    "type": "single_choice",
+    "skill": "listening",
+    "difficulty": 2,
+    "prompt": "Một đoạn nghe có hai câu hỏi. Phương án câu 1 là bốn mốc giờ; phương án câu 2 là bốn lời khuyên. Cách nghe hợp lý nhất là:",
+    "options": [
+      "Chỉ nghe giờ, lời khuyên chắc đoán được",
+      "Chờ mốc giờ và ghi nhãn cho từng giờ, sau đó đón các từ như 最好、应该、请",
+      "Chờ hết đoạn rồi mới xem phương án",
+      "Chép lại nguyên văn cả đoạn"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Câu hỏi thứ hai cũng phải dựa vào bài.",
+      "2": "Lúc đó khó nhớ lại các mốc giờ.",
+      "3": "Không thể kịp và làm mất ý."
+    },
+    "explanation": "Đọc phương án cả nhóm để biết **hai đích nghe** và thứ tự xuất hiện của chúng.",
+    "theoryTags": [
+      "ZH-ST-LISTEN-LONG-S1",
+      "ZH-ST-LISTEN-PREDICT-S1"
+    ]
+  }
+]

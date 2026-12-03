@@ -1,0 +1,986 @@
+[
+  {
+    "id": "hsk-m1-l2-01",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m1-l2-01.mp3",
+    "plays": 1,
+    "transcript": "W: 各位同学请注意，因为图书馆要修理空调，本周六和周日暂时不开门。需要借书或者还书的同学，请在周五晚上九点以前办理。\nN: 问：要还书的同学应该怎么做？",
+    "questions": [
+      {
+        "id": "hsk-m1-l2-01-1",
+        "prompt": "要还书的同学应该怎么做？",
+        "options": [
+          "把书交给老师",
+          "周六上午再去",
+          "下个月再去办",
+          "周五晚上去办"
+        ],
+        "answer": 3,
+        "explanation": "Thông báo yêu cầu mượn trả sách “请在周五晚上九点以前办理” (làm trước 9 giờ tối thứ Sáu).",
+        "optionNotes": {
+          "0": "Thông báo không bảo nộp sách cho giáo viên.",
+          "1": "Thứ Bảy và Chủ nhật thư viện không mở cửa.",
+          "2": "Hạn được nêu là trước 9 giờ tối thứ Sáu tuần này."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l2-02",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m1-l2-02.mp3",
+    "plays": 1,
+    "transcript": "M: 亲爱的顾客，欢迎光临。今天是我们超市开业五周年，晚上八点以后，所有面包和蛋糕一律半价，数量有限，欢迎大家购买。\nN: 问：晚上八点以后，什么东西会便宜？",
+    "questions": [
+      {
+        "id": "hsk-m1-l2-02-1",
+        "prompt": "晚上八点以后，什么东西会便宜？",
+        "options": [
+          "面包和蛋糕",
+          "牛奶和果汁",
+          "毛巾和牙膏",
+          "水果和蔬菜"
+        ],
+        "answer": 0,
+        "explanation": "Loa siêu thị thông báo “所有面包和蛋糕一律半价” (toàn bộ bánh mì và bánh ngọt giảm nửa giá).",
+        "optionNotes": {
+          "1": "Thông báo không nhắc đến đồ uống.",
+          "2": "Thông báo không nhắc đến đồ dùng hằng ngày.",
+          "3": "Thông báo không nhắc đến rau quả."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l2-03",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m1-l2-03.mp3",
+    "plays": 1,
+    "transcript": "W: 很多人一忙起来就忘了喝水，等到口渴了才想起来。其实，感到口渴说明身体已经缺水了。所以医生建议，即使不渴，也应该经常喝一点儿。\nN: 问：医生建议人们怎么做？",
+    "questions": [
+      {
+        "id": "hsk-m1-l2-03-1",
+        "prompt": "医生建议人们怎么做？",
+        "options": [
+          "一次多喝一些",
+          "多喝各种饮料",
+          "不渴也要喝水",
+          "渴了再喝水"
+        ],
+        "answer": 2,
+        "explanation": "Bác sĩ khuyên “即使不渴，也应该经常喝一点儿” (dù không khát cũng nên thường xuyên uống một ít).",
+        "optionNotes": {
+          "0": "Lời khuyên là uống một ít nhưng thường xuyên.",
+          "1": "Đoạn văn chỉ nói về uống nước, không khuyên uống đồ ngọt hay nước giải khát.",
+          "3": "Đoạn văn nói khi đã khát là cơ thể đã thiếu nước, nên không đợi đến lúc đó."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l2-04",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m1-l2-04.mp3",
+    "plays": 1,
+    "transcript": "M: 小张刚来公司的时候，一见客户就紧张，常常说不出话。可是他每天下班后都向老同事请教，半年以后，他成了部门里卖得最多的人。\nN: 问：小张是怎么进步的？",
+    "questions": [
+      {
+        "id": "hsk-m1-l2-04-1",
+        "prompt": "小张是怎么进步的？",
+        "options": [
+          "经理天天教他",
+          "换了一个部门",
+          "自己上网学习",
+          "向老同事学习"
+        ],
+        "answer": 3,
+        "explanation": "Anh ấy “每天下班后都向老同事请教” (ngày nào tan làm cũng xin đồng nghiệp lâu năm chỉ bảo).",
+        "optionNotes": {
+          "0": "Người anh hỏi là đồng nghiệp lâu năm, không phải quản lý.",
+          "1": "Anh vẫn ở bộ phận cũ và trở thành người bán được nhiều nhất ở đó.",
+          "2": "Đoạn văn không nhắc đến việc tự học trên mạng; anh học bằng cách hỏi đồng nghiệp."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l2-05",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m1-l2-05.mp3",
+    "plays": 1,
+    "transcript": "M: 我妻子每次逛街以前都说只买一样东西，可是回来的时候总是拿着大包小包。她说，看到打折的东西不买，就像丢了钱一样。\nN: 问：关于说话人的妻子，可以知道什么？",
+    "questions": [
+      {
+        "id": "hsk-m1-l2-05-1",
+        "prompt": "关于说话人的妻子，可以知道什么？",
+        "options": [
+          "爱买打折的东西",
+          "经常丢掉钱包",
+          "不太喜欢逛街",
+          "每次只买一样"
+        ],
+        "answer": 0,
+        "explanation": "Cô ấy cho rằng “看到打折的东西不买，就像丢了钱一样” (thấy đồ giảm giá mà không mua thì như mất tiền).",
+        "optionNotes": {
+          "1": "“丢了钱” chỉ là cách ví von, không phải cô thật sự mất tiền.",
+          "2": "Cô đi mua sắm và lần nào cũng mang về rất nhiều đồ.",
+          "3": "Cô nói chỉ mua một món, nhưng thực tế về nhà tay xách nhiều túi."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l2-06",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m1-l2-06.mp3",
+    "plays": 1,
+    "transcript": "W: 下个月就要举行招聘会了，很多同学问我面试时应该注意什么。我觉得，首先要穿得干净、正式，给别人留下好印象。其次，回答问题时要诚实，不会的就说不会，千万不要骗人。最后，别忘了提前了解一下那家公司，这能说明你很重视这次机会。\nN: 问：遇到不会的问题应该怎么办？\nN: 问：提前了解公司能说明什么？",
+    "questions": [
+      {
+        "id": "hsk-m1-l2-06-1",
+        "prompt": "遇到不会的问题应该怎么办？",
+        "options": [
+          "请别人帮忙回答",
+          "老实地说不会",
+          "马上换个话题",
+          "随便回答几句"
+        ],
+        "answer": 1,
+        "explanation": "Người nói khuyên “回答问题时要诚实，不会的就说不会” (trả lời trung thực, không biết thì nói không biết).",
+        "optionNotes": {
+          "0": "Đoạn văn không nhắc đến việc nhờ người khác trả lời.",
+          "2": "Đoạn văn không khuyên lảng sang chuyện khác.",
+          "3": "Người nói yêu cầu trung thực, không trả lời qua loa."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m1-l2-06-2",
+        "prompt": "提前了解公司能说明什么？",
+        "options": [
+          "很重视这次机会",
+          "性格非常活泼",
+          "专业水平很高",
+          "工作经验丰富"
+        ],
+        "answer": 0,
+        "explanation": "Câu cuối: “这能说明你很重视这次机会” (điều đó cho thấy bạn rất coi trọng cơ hội này).",
+        "optionNotes": {
+          "1": "Đoạn văn không liên hệ việc tìm hiểu công ty với tính cách.",
+          "2": "Đoạn văn không nói đến trình độ chuyên môn.",
+          "3": "Tìm hiểu trước không chứng tỏ đã có nhiều kinh nghiệm."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l2-07",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m1-l2-07.mp3",
+    "plays": 1,
+    "transcript": "M: 我以前身体很差，天气一变就感冒。去年，大夫建议我多运动。一开始我选择了跑步，可是觉得太没意思，没几天就放弃了。后来邻居叫我一起打羽毛球，我发现打球很有趣，每个周末都去。现在我很少生病，还认识了不少新朋友。\nN: 问：他为什么不再跑步了？\nN: 问：打羽毛球给他带来了什么变化？",
+    "questions": [
+      {
+        "id": "hsk-m1-l2-07-1",
+        "prompt": "他为什么不再跑步了？",
+        "options": [
+          "大夫不同意",
+          "身体受不了",
+          "觉得很无聊",
+          "工作太忙了"
+        ],
+        "answer": 2,
+        "explanation": "Anh nói chạy bộ “觉得太没意思” (thấy chán quá) nên vài ngày đã bỏ.",
+        "optionNotes": {
+          "0": "Bác sĩ khuyên anh vận động nhiều, không cấm chạy.",
+          "1": "Anh không nói chạy bộ quá sức.",
+          "3": "Đoạn văn không nhắc đến công việc bận."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m1-l2-07-2",
+        "prompt": "打羽毛球给他带来了什么变化？",
+        "options": [
+          "很少见到邻居",
+          "工作更顺利了",
+          "身体好了很多",
+          "比以前胖多了"
+        ],
+        "answer": 2,
+        "explanation": "Anh nói “现在我很少生病” (bây giờ rất ít khi ốm), tức là sức khỏe tốt lên nhiều.",
+        "optionNotes": {
+          "0": "Ngược lại, anh chơi cầu cùng hàng xóm và còn quen thêm bạn mới.",
+          "1": "Đoạn văn không nói gì về công việc.",
+          "3": "Cân nặng không được nhắc đến."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l2-08",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m1-l2-08.mp3",
+    "plays": 1,
+    "transcript": "W: 我女儿今年六岁，有一天她问我：“妈妈，你小时候也要上这么多课吗？”原来，她每个周末都要学画画、学弹钢琴，几乎没有时间玩儿。我和丈夫商量以后，决定让她只学自己最喜欢的那一个。女儿想了想，选了画画。现在她周末能跟小朋友一起玩儿了，笑得也比以前多了。\nN: 问：父母最后决定怎么做？\nN: 问：女儿现在怎么样？",
+    "questions": [
+      {
+        "id": "hsk-m1-l2-08-1",
+        "prompt": "父母最后决定怎么做？",
+        "options": [
+          "给女儿换老师",
+          "什么课都不上了",
+          "让女儿只学一样",
+          "再增加一门课"
+        ],
+        "answer": 2,
+        "explanation": "Bố mẹ “决定让她只学自己最喜欢的那一个” (cho con chỉ học một môn con thích nhất).",
+        "optionNotes": {
+          "0": "Đoạn văn không nhắc đến việc đổi giáo viên.",
+          "1": "Con gái vẫn học vẽ.",
+          "3": "Họ giảm bớt môn học chứ không thêm."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m1-l2-08-2",
+        "prompt": "女儿现在怎么样？",
+        "options": [
+          "没有时间玩儿",
+          "比以前开心",
+          "不想学画画了",
+          "天天都弹钢琴"
+        ],
+        "answer": 1,
+        "explanation": "Câu cuối: “笑得也比以前多了” (cười cũng nhiều hơn trước), tức là vui hơn.",
+        "optionNotes": {
+          "0": "Đó là tình trạng trước đây, giờ cuối tuần bé được chơi cùng bạn.",
+          "2": "Vẽ là môn chính bé tự chọn, không có ý nói bé chán.",
+          "3": "Bé đã chọn học vẽ, không chọn đàn piano."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l2-09",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m1-l2-09.mp3",
+    "plays": 1,
+    "transcript": "M: 现在很多人喜欢在网上买东西，因为方便，而且常常比商店便宜。但是网上购物也有缺点：顾客看不到真正的东西，有时候收到以后才发现跟照片完全不一样。所以，购买以前最好仔细看看别人的评价，尤其是那些带照片的，它们往往更能说明问题。\nN: 问：网上购物有什么缺点？\nN: 问：说话人建议购买以前做什么？",
+    "questions": [
+      {
+        "id": "hsk-m1-l2-09-1",
+        "prompt": "网上购物有什么缺点？",
+        "options": [
+          "看不到真东西",
+          "送货速度太慢",
+          "价格比商店高",
+          "买起来不方便"
+        ],
+        "answer": 0,
+        "explanation": "Đoạn văn nêu nhược điểm: “顾客看不到真正的东西” (khách không nhìn thấy hàng thật).",
+        "optionNotes": {
+          "1": "Tốc độ giao hàng không được nhắc đến.",
+          "2": "Đoạn văn nói mua trên mạng thường rẻ hơn ở cửa hàng.",
+          "3": "Sự tiện lợi được nêu là ưu điểm."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m1-l2-09-2",
+        "prompt": "说话人建议购买以前做什么？",
+        "options": [
+          "自己多照些照片",
+          "看别人的评价",
+          "问问家人的意见",
+          "先去商店试试"
+        ],
+        "answer": 1,
+        "explanation": "Người nói khuyên “购买以前最好仔细看看别人的评价” (trước khi mua nên xem kỹ đánh giá của người khác).",
+        "optionNotes": {
+          "0": "“带照片的” là những đánh giá có ảnh của người mua khác, không phải mình tự chụp.",
+          "2": "Đoạn văn không nhắc đến việc hỏi người nhà.",
+          "3": "Đoạn văn không khuyên ra cửa hàng thử trước."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l2-10",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m1-l2-10.mp3",
+    "plays": 1,
+    "transcript": "W: 同学们，下周三下午，学校要举办一场读书交流会。每个班请选两位同学参加，介绍一本自己最近读过的书，每个人的时间不超过五分钟。想报名的同学，请在本周五以前把书的名字发到班长的电子邮箱。表现好的同学，还能得到学校送的小礼物。\nN: 问：参加交流会的同学要做什么？\nN: 问：想报名的同学应该怎么做？",
+    "questions": [
+      {
+        "id": "hsk-m1-l2-10-1",
+        "prompt": "参加交流会的同学要做什么？",
+        "options": [
+          "写一篇长文章",
+          "介绍一本书",
+          "给学校送书",
+          "表演一个节目"
+        ],
+        "answer": 1,
+        "explanation": "Người dự cần “介绍一本自己最近读过的书” (giới thiệu một cuốn sách mới đọc gần đây).",
+        "optionNotes": {
+          "0": "Thông báo không yêu cầu viết bài.",
+          "2": "Trường tặng quà cho người thể hiện tốt, học sinh không phải tặng sách.",
+          "3": "Đây là buổi trao đổi về đọc sách, không phải biểu diễn."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m1-l2-10-2",
+        "prompt": "想报名的同学应该怎么做？",
+        "options": [
+          "去办公室填表",
+          "发邮件给班长",
+          "打电话给老师",
+          "星期三直接参加"
+        ],
+        "answer": 1,
+        "explanation": "Cần “把书的名字发到班长的电子邮箱” (gửi tên sách vào hộp thư điện tử của lớp trưởng).",
+        "optionNotes": {
+          "0": "Không có việc điền đơn ở văn phòng.",
+          "2": "Thông báo không yêu cầu gọi cho giáo viên.",
+          "3": "Phải đăng ký trước thứ Sáu tuần này, mỗi lớp chỉ chọn hai người."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l2-11",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 5,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m1-l2-11.mp3",
+    "plays": 1,
+    "transcript": "M: 刘师傅开了二十年出租车。他在车里放了一个小盒子，里面有雨伞、纸巾和几种常用药。有一次，一位乘客在车上突然肚子疼得厉害，刘师傅一边把车开往医院，一边安慰她。后来，那位乘客专门写信感谢他。有人问他为什么这样做，他笑着说：“坐我的车，就是我的客人。把客人照顾好，我心里也高兴。”\nN: 问：刘师傅的小盒子里有什么？\nN: 问：乘客肚子疼时，刘师傅做了什么？\nN: 问：刘师傅为什么这样做？",
+    "questions": [
+      {
+        "id": "hsk-m1-l2-11-1",
+        "prompt": "刘师傅的小盒子里有什么？",
+        "options": [
+          "雨伞和药",
+          "毛巾和衣服",
+          "地图和报纸",
+          "饼干和果汁"
+        ],
+        "answer": 0,
+        "explanation": "Trong hộp có “雨伞、纸巾和几种常用药” (ô, khăn giấy và vài loại thuốc thông dụng).",
+        "optionNotes": {
+          "1": "Trong hộp là khăn giấy (纸巾), không phải khăn mặt hay quần áo.",
+          "2": "Đoạn văn không nhắc đến bản đồ hay báo.",
+          "3": "Đoạn văn không nhắc đến đồ ăn thức uống."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m1-l2-11-2",
+        "prompt": "乘客肚子疼时，刘师傅做了什么？",
+        "options": [
+          "下车给她买药",
+          "联系她的家人",
+          "送她去医院",
+          "让她下车休息"
+        ],
+        "answer": 2,
+        "explanation": "Ông “一边把车开往医院，一边安慰她” (vừa lái xe đến bệnh viện vừa an ủi cô).",
+        "optionNotes": {
+          "0": "Hộp có sẵn thuốc, và việc ông làm là chở cô đến bệnh viện.",
+          "1": "Đoạn văn không nói ông liên lạc với người nhà.",
+          "3": "Ông tiếp tục chở cô đi, không để cô xuống xe."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m1-l2-11-3",
+        "prompt": "刘师傅为什么这样做？",
+        "options": [
+          "希望收到感谢信",
+          "公司要求这样做",
+          "把乘客当客人",
+          "想多挣一些钱"
+        ],
+        "answer": 2,
+        "explanation": "Ông giải thích “坐我的车，就是我的客人” (ngồi xe tôi thì là khách của tôi).",
+        "optionNotes": {
+          "0": "Thư cảm ơn là việc xảy ra sau đó, không phải mục đích.",
+          "1": "Đoạn văn không nói công ty có yêu cầu.",
+          "3": "Ông nói làm vậy vì thấy vui, không nói đến tiền."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l2-01",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m2-l2-01.mp3",
+    "transcript": "W: 现在很多人出门不带钱包，只带手机。买东西、坐公共汽车、看病交钱，用手机都能完成。不过一定要保护好自己的密码，以免带来麻烦。\nN: 问：说话人提醒大家什么？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l2-01-1",
+        "prompt": "说话人提醒大家什么？",
+        "options": [
+          "保护好密码",
+          "少玩儿手机",
+          "出门带上钱包",
+          "按时去交钱"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không khuyên hạn chế dùng điện thoại.",
+          "2": "Đoạn nói nhiều người không mang ví, nhưng không khuyên phải mang.",
+          "3": "交钱 chỉ là một ví dụ về việc làm được bằng điện thoại."
+        },
+        "explanation": "Câu cuối 一定要保护好自己的密码: nhất định phải giữ kỹ mật khẩu.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l2-02",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m2-l2-02.mp3",
+    "transcript": "W: 各位乘客请注意，由于北京正在下大雪，您乘坐的八零六次航班不能按时起飞。请大家耐心等候，我们将为您免费提供饮料和午饭。\nN: 问：航班为什么不能按时起飞？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l2-02-1",
+        "prompt": "航班为什么不能按时起飞？",
+        "options": [
+          "乘客没到齐",
+          "天气不好",
+          "机场人太多",
+          "飞机出了问题"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Không nói còn thiếu hành khách.",
+          "2": "Không nhắc đến việc sân bay đông người.",
+          "3": "Không nói máy bay trục trặc."
+        },
+        "explanation": "Thông báo nêu nguyên nhân 由于北京正在下大雪: Bắc Kinh đang có tuyết lớn, tức là thời tiết xấu.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l2-03",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m2-l2-03.mp3",
+    "transcript": "M: 各位邻居，本周日上午，我们将组织大家到小区南边的河边收拾垃圾。手套和垃圾袋都已经准备好了，欢迎大家带着孩子一起参加。\nN: 问：周日上午要组织什么活动？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l2-03-1",
+        "prompt": "周日上午要组织什么活动？",
+        "options": [
+          "儿童运动会",
+          "参观公园",
+          "到河边种树",
+          "清理河边垃圾"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Trẻ em chỉ được mời tham gia cùng, không phải hội thao.",
+          "1": "Địa điểm là bờ sông và mục đích là nhặt rác, không phải tham quan.",
+          "2": "Đúng là ở bờ sông nhưng không trồng cây."
+        },
+        "explanation": "Thông báo nói 到小区南边的河边收拾垃圾: ra bờ sông phía nam khu nhà để dọn rác.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l2-04",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m2-l2-04.mp3",
+    "transcript": "W: 我爷爷退休以后喜欢上了书法。他每天早上都要写一个小时，写得好的就送给亲戚朋友。他说写字能让他心里安静，身体也比以前好了。\nN: 问：爷爷现在有什么爱好？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l2-04-1",
+        "prompt": "爷爷现在有什么爱好？",
+        "options": [
+          "钓鱼",
+          "练书法",
+          "唱京剧",
+          "画画儿"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Không nhắc đến câu cá.",
+          "2": "Không nhắc đến kinh kịch.",
+          "3": "Đoạn nói ông viết chữ, không vẽ tranh."
+        },
+        "explanation": "Câu đầu 我爷爷退休以后喜欢上了书法: nghỉ hưu xong ông mê thư pháp.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l2-05",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m2-l2-05.mp3",
+    "transcript": "M: 喂，小李，我是王经理。明天的会议改到上午十点了，地点还是三层的会议室。你来的时候，别忘了把上个月的调查材料带来。\nN: 问：说话人让小李带什么？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l2-05-1",
+        "prompt": "说话人让小李带什么？",
+        "options": [
+          "调查材料",
+          "两张机票",
+          "请假条",
+          "笔记本电脑"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không nhắc đến vé máy bay.",
+          "2": "Đây là lời dặn đi họp, không liên quan đến đơn xin nghỉ.",
+          "3": "Cuộc gọi không nhắc đến máy tính xách tay."
+        },
+        "explanation": "Người nói dặn 别忘了把上个月的调查材料带来: nhớ mang tài liệu khảo sát tháng trước.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l2-06",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m2-l2-06.mp3",
+    "transcript": "W: 很多人旅游时喜欢去有名的景点，结果到处都是人，排队就要花很长时间。我的习惯不一样，每到一个地方，我先去当地卖菜的市场走走。在那儿可以看到当地人是怎么生活的，还能吃到又便宜又好吃的东西。有时跟卖菜的人聊聊天儿，他们还会告诉你一些地图上找不到的好地方。\nN: 问：说话人每到一个地方，习惯先去哪儿？\nN: 问：跟卖菜的人聊天儿有什么好处？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l2-06-1",
+        "prompt": "说话人每到一个地方，习惯先去哪儿？",
+        "options": [
+          "大商场",
+          "卖菜的市场",
+          "当地的博物馆",
+          "有名的景点"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Nơi được nhắc là chợ bán rau, không phải trung tâm thương mại.",
+          "2": "Không nhắc đến bảo tàng.",
+          "3": "Đó là thói quen của nhiều người khác; người nói bảo mình khác (我的习惯不一样)."
+        },
+        "explanation": "Người nói cho biết 每到一个地方，我先去当地卖菜的市场走走.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m2-l2-06-2",
+        "prompt": "跟卖菜的人聊天儿有什么好处？",
+        "options": [
+          "能免费吃东西",
+          "能得到一张地图",
+          "能知道一些好地方",
+          "能学会做菜"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn chỉ nói đồ ăn rẻ và ngon, không nói miễn phí.",
+          "1": "Câu có 地图 nhưng ý là những nơi không tìm thấy trên bản đồ.",
+          "3": "Không nhắc đến việc học nấu ăn."
+        },
+        "explanation": "Câu cuối: 他们还会告诉你一些地图上找不到的好地方.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l2-07",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m2-l2-07.mp3",
+    "transcript": "M: 最近几年，骑自行车上下班的人越来越多。小王以前每天开车，路上经常堵车，到公司时已经很累了。从今年春天起，他改成骑车，虽然要花四十分钟，但是时间很准，不用担心迟到。半年下来，他瘦了八斤，睡觉也比以前香了。他打算冬天也坚持下去。\nN: 问：小王以前开车时有什么烦恼？\nN: 问：关于小王，下面哪个是对的？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l2-07-1",
+        "prompt": "小王以前开车时有什么烦恼？",
+        "options": [
+          "汽车常出问题",
+          "经常找不到路",
+          "停车费太高",
+          "路上经常堵车"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Không nói xe hay hỏng.",
+          "1": "Không nói anh bị lạc đường.",
+          "2": "Không nhắc đến phí đỗ xe."
+        },
+        "explanation": "Đoạn nói 小王以前每天开车，路上经常堵车.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m2-l2-07-2",
+        "prompt": "关于小王，下面哪个是对的？",
+        "options": [
+          "身体比以前好了",
+          "现在常常迟到",
+          "冬天打算开车",
+          "骑车只要十分钟"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Thời gian đạp xe ổn định nên 不用担心迟到.",
+          "2": "Trái với câu 他打算冬天也坚持下去: mùa đông vẫn đạp xe.",
+          "3": "Đạp xe mất bốn mươi phút (四十分钟)."
+        },
+        "explanation": "Anh gầy đi tám cân Trung Quốc và ngủ ngon hơn (睡觉也比以前香了), tức là sức khỏe tốt hơn.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l2-08",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m2-l2-08.mp3",
+    "transcript": "W: 网上购物方便是方便，但是也容易让人花很多不该花的钱。看到“打折”两个字，不少人不管需要不需要，先买了再说。结果东西到了家，用一两次就放到一边了。我建议大家，看上一样东西时不要马上付钱，先等两三天。如果过了几天还觉得需要，再买也不晚。\nN: 问：很多人看到打折时会怎么做？\nN: 问：说话人建议大家怎么做？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l2-08-1",
+        "prompt": "很多人看到打折时会怎么做？",
+        "options": [
+          "担心质量不好",
+          "介绍给朋友",
+          "马上就买下来",
+          "仔细比较价格"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Không nhắc đến lo ngại chất lượng.",
+          "1": "Không nhắc đến việc giới thiệu cho bạn bè.",
+          "3": "Đoạn nói họ mua trước đã (先买了再说), không so sánh giá."
+        },
+        "explanation": "Đoạn nói 不少人不管需要不需要，先买了再说: cần hay không cũng mua luôn.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m2-l2-08-2",
+        "prompt": "说话人建议大家怎么做？",
+        "options": [
+          "只买打折的东西",
+          "让家人帮忙付钱",
+          "去商店里购买",
+          "过几天再决定"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Người nói cảnh báo việc mua theo giảm giá, không khuyên như vậy.",
+          "1": "Không nhắc đến người nhà trả tiền.",
+          "2": "Không khuyên bỏ mua trên mạng để ra cửa hàng."
+        },
+        "explanation": "Lời khuyên là 不要马上付钱，先等两三天: đợi vài hôm rồi mới quyết định.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l2-09",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m2-l2-09.mp3",
+    "transcript": "M: 大家好，欢迎来到森林公园。这里的树大多有一百多年的历史了，还生活着很多种鸟和小动物。为了保护它们，请大家不要抽烟，不要摘花，也不要给小动物喂食物，因为人吃的东西对它们的健康不好。参观结束后，请把垃圾带到出口处扔掉。谢谢大家！\nN: 问：说话人最可能是做什么的？\nN: 问：为什么不能给小动物喂食物？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l2-09-1",
+        "prompt": "说话人最可能是做什么的？",
+        "options": [
+          "导游",
+          "司机",
+          "记者",
+          "售票员"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không nhắc đến lái xe.",
+          "2": "Người nói đang đón và dặn dò khách tham quan, không phải đưa tin.",
+          "3": "Không có việc bán vé; lời nói là hướng dẫn tham quan."
+        },
+        "explanation": "Lời chào 欢迎来到森林公园 kèm giới thiệu và dặn dò khi tham quan cho thấy đây là hướng dẫn viên.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m2-l2-09-2",
+        "prompt": "为什么不能给小动物喂食物？",
+        "options": [
+          "会把地面弄脏",
+          "动物可能会咬人",
+          "会引来很多游客",
+          "对它们健康不好"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Rác được nhắc ở ý khác, không phải lý do cấm cho ăn.",
+          "1": "Không nhắc đến việc động vật cắn người.",
+          "2": "Đoạn không nói đến việc thu hút khách."
+        },
+        "explanation": "Đoạn giải thích 因为人吃的东西对它们的健康不好.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l2-10",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m2-l2-10.mp3",
+    "transcript": "W: 我刚搬到现在住的地方时，跟邻居们都不认识。有一天晚上，厨房的水管突然坏了，水流得到处都是，我急得不知道怎么办。住在对面的阿姨听见声音，马上过来帮忙，还让她丈夫帮我修好了水管。从那以后，我们两家经常来往。我这才明白，远处的亲戚有时真不如身边的邻居。\nN: 问：那天晚上发生了什么事？\nN: 问：这段话主要想告诉我们什么？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l2-10-1",
+        "prompt": "那天晚上发生了什么事？",
+        "options": [
+          "厨房着火了",
+          "钥匙丢了",
+          "家里停电了",
+          "水管坏了"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Sự cố ở bếp nhưng là nước chảy, không phải cháy.",
+          "1": "Không nhắc đến chìa khóa.",
+          "2": "Sự cố là ống nước, không phải mất điện."
+        },
+        "explanation": "Đoạn nói 厨房的水管突然坏了，水流得到处都是.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m2-l2-10-2",
+        "prompt": "这段话主要想告诉我们什么？",
+        "options": [
+          "要学会自己修东西",
+          "租房要看周围环境",
+          "应该常联系亲戚",
+          "邻居关系很重要"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Người nói được hàng xóm giúp sửa, không rút ra bài học tự sửa.",
+          "1": "Đoạn không bàn về việc chọn nơi thuê.",
+          "2": "亲戚 chỉ được dùng để so sánh nhằm đề cao hàng xóm."
+        },
+        "explanation": "Câu kết 远处的亲戚有时真不如身边的邻居: bà con xa có khi không bằng láng giềng gần.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l2-11",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 5,
+    "examPart": "hsk4-v3.listening.L2",
+    "audio": "audio/hsk4/hsk-m2-l2-11.mp3",
+    "transcript": "M: 我是一名银行职员。三年前，我开始利用周末学做面包。刚开始做得很差，不是太硬就是太甜，连我自己都不想吃。后来我在网上看别人的做法，一次一次地试，水平慢慢提高了。朋友们建议我把做面包的过程拍下来放到网上，现在已经有两万多人关注我了。有人问我要不要开店，我觉得还是只把它当爱好更快乐。\nN: 问：说话人的工作是什么？\nN: 问：朋友们建议他做什么？\nN: 问：对于开店，说话人是怎么想的？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l2-11-1",
+        "prompt": "说话人的工作是什么？",
+        "options": [
+          "面包店老板",
+          "做饭老师",
+          "银行职员",
+          "网站记者"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Anh chưa mở tiệm; làm bánh chỉ là sở thích cuối tuần.",
+          "1": "Anh tự học làm bánh, không dạy nấu ăn.",
+          "3": "Anh đăng video lên mạng nhưng không làm nhà báo."
+        },
+        "explanation": "Câu mở đầu 我是一名银行职员.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m2-l2-11-2",
+        "prompt": "朋友们建议他做什么？",
+        "options": [
+          "教大家做面包",
+          "参加做饭比赛",
+          "开一家面包店",
+          "把过程放到网上"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bạn bè khuyên ghi hình quá trình làm, không khuyên mở lớp.",
+          "1": "Không nhắc đến cuộc thi.",
+          "2": "Chuyện mở tiệm là do 有人问, không phải lời khuyên của bạn bè được nêu."
+        },
+        "explanation": "Đoạn nói 朋友们建议我把做面包的过程拍下来放到网上.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      },
+      {
+        "id": "hsk-m2-l2-11-3",
+        "prompt": "对于开店，说话人是怎么想的？",
+        "options": [
+          "准备马上就开",
+          "只想当作爱好",
+          "钱够了就开",
+          "想跟朋友合开"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Anh cho rằng giữ làm sở thích vui hơn, không định mở ngay.",
+          "2": "Không nhắc đến chuyện vốn.",
+          "3": "Không nhắc đến việc hùn vốn với bạn."
+        },
+        "explanation": "Câu cuối 我觉得还是只把它当爱好更快乐: anh chỉ muốn xem làm bánh là sở thích.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L2"
+        ]
+      }
+    ]
+  }
+]

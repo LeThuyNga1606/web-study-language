@@ -1,0 +1,995 @@
+[
+  {
+    "lessonId": "l08-food",
+    "id": "ZH-GR-NUM-ADJ-MW-L08",
+    "kind": "grammar",
+    "group": "Cụm từ (短语)",
+    "anchor": "so-tu-tinh-tu-luong-tu",
+    "title": "数词 + 形容词 + 量词 — 一大碗汤",
+    "summary": "Chèn tính từ (大, 小, 长, 整…) vào **giữa số từ và lượng từ** để nhấn mạnh lượng nhiều hay ít: 一大碗, 一小口.",
+    "source": "Đại cương thi HSK 3.0, ngữ pháp cấp 4: 短语 — 数词+形容词+量词.",
+    "intro": "Tiếng Việt nói \"một bát canh **to**\" (tính từ đứng cuối). Tiếng Trung có thể đặt tính từ **ngay trước lượng từ**: **一大碗汤**. Cách nói này nhấn mạnh **lượng** (cả một bát đầy, chỉ một miếng nhỏ), rất hay gặp khi kể chuyện ăn uống.",
+    "forms": [
+      {
+        "label": "Cấu trúc",
+        "pattern": "Số từ + 大 / 小 / 长 / 整 + Lượng từ + (Danh từ)"
+      },
+      {
+        "label": "Có chỉ từ",
+        "pattern": "这 / 那 + (số từ) + 大 / 小 + Lượng từ + Danh từ"
+      },
+      {
+        "label": "So sánh",
+        "pattern": "一大碗汤 (lượng nhiều) ↔ 一碗热汤 (tính chất của canh)"
+      }
+    ],
+    "usage": [
+      "Tính từ dùng được rất hạn chế, chủ yếu là **大, 小**, và trong một số cụm là **长, 整, 满, 厚**.",
+      "Lượng từ thường là vật chứa hoặc đơn vị có thể \"to, nhỏ\": 碗, 杯, 瓶, 盒, 块, 口, 张, 排, 群.",
+      "**Không thêm 很, 非常** trước tính từ: nói 一大杯, không nói 一很大杯.",
+      "Không cần 的 giữa tính từ và lượng từ: 一大盒巧克力.",
+      "**大 / 小** ở vị trí này nói về lượng của phần đó; tính chất của đồ ăn (热, 甜, 新鲜) vẫn đứng trước **danh từ**: 一大碗热汤."
+    ],
+    "examples": [
+      {
+        "text": "他一口气喝了一大杯果汁。",
+        "pinyin": "Tā yìkǒuqì hēle yí dà bēi guǒzhī.",
+        "translation": "Anh ấy uống một hơi hết cả một ly nước ép to.",
+        "note": "大 nhấn mạnh uống nhiều."
+      },
+      {
+        "text": "我只尝了一小口白酒。",
+        "pinyin": "Wǒ zhǐ chángle yì xiǎo kǒu báijiǔ.",
+        "translation": "Tôi chỉ nếm một ngụm nhỏ rượu trắng.",
+        "note": "小 đi với 只 → lượng rất ít."
+      },
+      {
+        "text": "妈妈做了一大桌子菜。",
+        "pinyin": "Māma zuòle yí dà zhuōzi cài.",
+        "translation": "Mẹ nấu cả một bàn đầy thức ăn.",
+        "note": "桌子 được mượn làm lượng từ."
+      },
+      {
+        "text": "餐厅门口站着一长排人。",
+        "pinyin": "Cāntīng ménkǒu zhànzhe yì cháng pái rén.",
+        "translation": "Trước cửa nhà hàng có một hàng người dài.",
+        "note": "排 là lượng từ chỉ hàng, dãy."
+      },
+      {
+        "text": "早上喝一大碗热汤，很舒服。",
+        "pinyin": "Zǎoshang hē yí dà wǎn rè tāng, hěn shūfu.",
+        "translation": "Buổi sáng uống một bát canh nóng to rất dễ chịu.",
+        "note": "大 trước lượng từ, 热 trước danh từ."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "一大碗汤 vs 一个大碗",
+        "text": "**一大碗汤**: nói về **canh** (lượng canh nhiều, đầy một bát to). **一个大碗**: nói về **cái bát** (bát cỡ to), 碗 lúc này là danh từ."
+      },
+      {
+        "title": "一大块蛋糕 vs 一块大蛋糕",
+        "text": "一大块蛋糕 là một **miếng to** cắt ra từ bánh. 一块大蛋糕 dễ hiểu là nói đặc điểm của **bánh** (loại bánh to); khi nói về phần ăn, hãy dùng 一大块."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "请给我一很大杯水。",
+        "right": "请给我一大杯水。",
+        "explain": "Trong cụm này tính từ đứng trần, **không** thêm 很."
+      },
+      {
+        "wrong": "他吃了大一碗面条。",
+        "right": "他吃了一大碗面条。",
+        "explain": "Số từ phải đứng đầu: **số + 大 + lượng từ**."
+      },
+      {
+        "wrong": "桌子上有一大的盒巧克力。",
+        "right": "桌子上有一大盒巧克力。",
+        "explain": "Không chèn 的 giữa tính từ và lượng từ."
+      }
+    ],
+    "examTip": "**Viết phần 1** và câu sắp xếp từ: gặp 一, 大, 碗, 汤 thì thứ tự là 一 → 大 → 碗 → 汤. **Nghe**: 一大杯 và 一小口 cho biết ăn uống nhiều hay ít, đây có thể là chỗ để bẫy đáp án.",
+    "scoringPhrases": [
+      "一大桌子菜",
+      "一小口",
+      "一长排人"
+    ],
+    "quiz": [
+      {
+        "id": "l08-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Cụm nào đúng ngữ pháp?",
+        "options": [
+          "一碗大的汤饭很",
+          "大一碗米饭",
+          "一大碗米饭",
+          "一很大碗米饭"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Trật tự từ rối, 很 không có chỗ đứng.",
+          "1": "Số từ phải đứng trước tính từ.",
+          "3": "Không thêm 很 trước tính từ trong cụm này."
+        },
+        "explanation": "Thứ tự đúng: số từ + 大 + lượng từ + danh từ.",
+        "theoryTags": [
+          "ZH-GR-NUM-ADJ-MW-L08"
+        ]
+      },
+      {
+        "id": "l08-tq-02",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「他买了一大盒饼干。」 đúng ngữ pháp.",
+        "answer": true,
+        "explanation": "大 đứng giữa số từ 一 và lượng từ 盒, không cần 的.",
+        "theoryTags": [
+          "ZH-GR-NUM-ADJ-MW-L08"
+        ]
+      },
+      {
+        "id": "l08-tq-03",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "天气太热了，他一口气喝了一___瓶汽水。(chai lớn)",
+        "accepted": [
+          "大"
+        ],
+        "explanation": "Tính từ **大** đặt giữa 一 và lượng từ 瓶: 一大瓶汽水.",
+        "theoryTags": [
+          "ZH-GR-NUM-ADJ-MW-L08"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "l08-food",
+    "id": "ZH-GR-YOUDESHI-L08",
+    "kind": "grammar",
+    "group": "Cụm cố định (固定短语)",
+    "anchor": "you-de-shi",
+    "title": "有的是 — có thừa, không thiếu",
+    "summary": "**有的是** nhấn mạnh số lượng rất nhiều, không phải lo thiếu: 好吃的有的是 = đồ ngon thì thiếu gì.",
+    "source": "Đại cương thi HSK 3.0, ngữ pháp cấp 4: 固定短语 — 有的是.",
+    "intro": "Khi muốn nói \"thiếu gì\", \"đầy ra\", \"khối\" như trong khẩu ngữ tiếng Việt, tiếng Trung dùng **有的是**. Cụm này đọc liền **yǒudeshì** và thường để trấn an hoặc phản bác sự lo lắng.",
+    "forms": [
+      {
+        "label": "Trước danh từ",
+        "pattern": "(Chủ ngữ / Nơi chốn) + 有的是 + Danh từ"
+      },
+      {
+        "label": "Sau danh từ",
+        "pattern": "Danh từ + 有的是"
+      }
+    ],
+    "usage": [
+      "Nghĩa: **有很多**, không thiếu. Giọng khẩu ngữ, thường kèm ý \"đừng lo\" hoặc \"có gì lạ đâu\".",
+      "Danh từ có thể đứng sau (**有的是时间**) hoặc được đưa lên đầu câu (**时间有的是**).",
+      "Đã mang nghĩa \"rất nhiều\" nên **không thêm** 很, 很多 hay số lượng cụ thể.",
+      "Phủ định ý này thì nói 没有多少…… hoặc ……不多, không nói 没有的是."
+    ],
+    "examples": [
+      {
+        "text": "别着急，我们有的是时间。",
+        "pinyin": "Bié zháojí, wǒmen yǒudeshì shíjiān.",
+        "translation": "Đừng vội, chúng ta có thừa thời gian."
+      },
+      {
+        "text": "这条街上好吃的小吃有的是。",
+        "pinyin": "Zhè tiáo jiē shang hǎochī de xiǎochī yǒudeshì.",
+        "translation": "Trên phố này món ăn vặt ngon thiếu gì.",
+        "note": "Danh từ đưa lên trước."
+      },
+      {
+        "text": "这家不行就换一家，饭馆有的是。",
+        "pinyin": "Zhè jiā bù xíng jiù huàn yì jiā, fànguǎn yǒudeshì.",
+        "translation": "Quán này không được thì đổi quán khác, quán ăn đầy ra."
+      },
+      {
+        "text": "冰箱里有的是水果，你随便吃。",
+        "pinyin": "Bīngxiāng li yǒudeshì shuǐguǒ, nǐ suíbiàn chī.",
+        "translation": "Trong tủ lạnh có khối trái cây, cậu cứ ăn thoải mái."
+      },
+      {
+        "text": "想减肥，办法有的是。",
+        "pinyin": "Xiǎng jiǎnféi, bànfǎ yǒudeshì.",
+        "translation": "Muốn giảm cân thì cách thiếu gì."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "有的是 vs 有的……有的……",
+        "text": "**有的是**时间 = có rất nhiều thời gian. **有的**菜是甜的，**有的**是辣的 = **có món** thì ngọt, **có món** thì cay: ở đây 有的 là \"một số\", 是 là động từ \"là\"."
+      },
+      {
+        "title": "有的是 vs 有很多",
+        "text": "Nghĩa lượng giống nhau; **有很多** trung tính, **有的是** nhấn mạnh \"không phải lo\", mang giọng nói chuyện."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我们有的是很多时间。",
+        "right": "我们有的是时间。",
+        "explain": "有的是 đã là \"rất nhiều\", thêm 很多 bị lặp."
+      },
+      {
+        "wrong": "这儿很有的是饭馆。",
+        "right": "这儿有的是饭馆。",
+        "explain": "Không dùng 很 trước 有的是."
+      },
+      {
+        "wrong": "放心吧，菜是有的多。",
+        "right": "放心吧，菜有的是。",
+        "explain": "Trật tự cố định là **有的是**, không đảo hay thay chữ."
+      }
+    ],
+    "examTip": "**Nghe**: sau câu lo lắng (来不及了 / 卖完了怎么办) mà người kia đáp ……有的是 thì ý là **không cần lo**. **Đọc**: câu hỏi diễn đạt lại thành 很多 hoặc 不用担心.",
+    "scoringPhrases": [
+      "……有的是，不用担心",
+      "有的是机会"
+    ],
+    "quiz": [
+      {
+        "id": "l08-tq-04",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "A: 这个蛋糕卖完了，怎么办？ B: 别担心，好吃的蛋糕___。",
+        "options": [
+          "没有多少",
+          "很有的是",
+          "有的是",
+          "是有的"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "没有多少 (không còn mấy) trái với lời trấn an 别担心.",
+          "1": "Không dùng 很 trước 有的是.",
+          "3": "是有的 nghĩa là \"cũng có chuyện đó\", không chỉ số nhiều."
+        },
+        "explanation": "Trấn an \"bánh ngon thiếu gì\" → **有的是**.",
+        "theoryTags": [
+          "ZH-GR-YOUDESHI-L08"
+        ]
+      },
+      {
+        "id": "l08-tq-05",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "「周末我有的是时间。」 có nghĩa là cuối tuần tôi rất rảnh, thời gian nhiều.",
+        "answer": true,
+        "explanation": "有的是时间 = có rất nhiều thời gian.",
+        "theoryTags": [
+          "ZH-GR-YOUDESHI-L08"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "l08-food",
+    "id": "ZH-GR-LIAN-GENG-L08",
+    "kind": "grammar",
+    "group": "Câu phức (复句)",
+    "anchor": "lian-dou-geng",
+    "title": "连……也/都……，……更…… — đến … còn …, huống chi …",
+    "summary": "Câu tăng tiến: **连** đưa ra trường hợp khó ngờ nhất, vế sau với **更** nói trường hợp khác càng như thế.",
+    "source": "Đại cương thi HSK 3.0, ngữ pháp cấp 4: 递进复句 — 连……也/都……，……更……",
+    "intro": "Tiếng Việt nói \"**đến** đầu bếp **còn** không làm được, tôi **càng** chịu\". Tiếng Trung dùng **连 A 都/也……，B 更……**. Điểm cần nhớ: A đứng ngay sau 连, và **都/也** đứng **trước động từ**.",
+    "forms": [
+      {
+        "label": "Nhấn mạnh chủ ngữ",
+        "pattern": "连 + A + 都/也 + V，B + 更 + V"
+      },
+      {
+        "label": "Nhấn mạnh tân ngữ",
+        "pattern": "Chủ ngữ + 连 + Tân ngữ + 都/也 + (没/不) + V"
+      },
+      {
+        "label": "Vế sau phủ định mạnh",
+        "pattern": "连……都……，……就更不用说了"
+      }
+    ],
+    "usage": [
+      "Sau **连** là thành phần **bất ngờ nhất**: người giỏi nhất cũng chịu, việc dễ nhất cũng không làm.",
+      "**都 / 也** là bắt buộc và đứng sau thành phần được nhấn mạnh, trước động từ (và trước 不/没).",
+      "Vế sau dùng **更** đặt **sau chủ ngữ**: 我更……, không đặt 更 trước chủ ngữ.",
+      "Hai vế phải có quan hệ suy ra: A còn thế → B (kém hơn, dễ xảy ra hơn) **càng** thế.",
+      "Có thể chỉ dùng nửa đầu: 他忙得连午餐都没吃。"
+    ],
+    "examples": [
+      {
+        "text": "这个菜连四川人都觉得辣，我更吃不了了。",
+        "pinyin": "Zhège cài lián Sìchuānrén dōu juéde là, wǒ gèng chī bu liǎo le.",
+        "translation": "Món này đến người Tứ Xuyên còn thấy cay, tôi càng ăn không nổi.",
+        "note": "Người Tứ Xuyên vốn quen ăn cay."
+      },
+      {
+        "text": "连厨师都做不好这道菜，我更做不好了。",
+        "pinyin": "Lián chúshī dōu zuò bu hǎo zhè dào cài, wǒ gèng zuò bu hǎo le.",
+        "translation": "Đến đầu bếp còn làm không ngon món này, tôi càng chịu."
+      },
+      {
+        "text": "他忙得连早餐也没吃。",
+        "pinyin": "Tā máng de lián zǎocān yě méi chī.",
+        "translation": "Anh ấy bận đến mức bữa sáng cũng chưa ăn.",
+        "note": "Nhấn mạnh tân ngữ."
+      },
+      {
+        "text": "这种汤连不爱喝汤的人都喜欢，爱喝汤的人就更喜欢了。",
+        "pinyin": "Zhè zhǒng tāng lián bú ài hē tāng de rén dōu xǐhuan, ài hē tāng de rén jiù gèng xǐhuan le.",
+        "translation": "Loại canh này người không thích canh còn mê, người thích canh càng mê."
+      },
+      {
+        "text": "平时连座位都找不到，节日的时候人更多。",
+        "pinyin": "Píngshí lián zuòwèi dōu zhǎo bu dào, jiérì de shíhou rén gèng duō.",
+        "translation": "Ngày thường chỗ ngồi còn không có, ngày lễ người càng đông."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "连……都…… vs 都 (tất cả)",
+        "text": "他们都吃了 = **tất cả** đã ăn. 连他都吃了 = **đến cả anh ấy** (người ít ngờ nhất) cũng ăn."
+      },
+      {
+        "title": "更 vs 还 ở vế sau",
+        "text": "**更** nói mức độ tăng thêm. **还** thường dùng cho câu hỏi ngược kiểu \"nói gì đến\"; khi dùng khung này, hãy chọn **更**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "他连午餐没吃。",
+        "right": "他连午餐都没吃。",
+        "explain": "Có 连 thì phải có **都** hoặc **也**."
+      },
+      {
+        "wrong": "连老师都不会，更我不会。",
+        "right": "连老师都不会，我更不会。",
+        "explain": "更 đứng **sau chủ ngữ**."
+      },
+      {
+        "wrong": "他连都早餐不吃。",
+        "right": "他连早餐都不吃。",
+        "explain": "Thành phần nhấn mạnh nằm **giữa** 连 và 都."
+      }
+    ],
+    "examTip": "**Đọc phần 3**: câu điền bắt đầu bằng \"……更……\" cần một vế trước có 连……都……. **Đọc hiểu**: 连……都…… cho thấy thái độ ngạc nhiên hoặc mức độ cao, hay được hỏi bằng 这句话的意思是.",
+    "scoringPhrases": [
+      "连……都知道，……更……",
+      "忙得连……都没……"
+    ],
+    "quiz": [
+      {
+        "id": "l08-tq-06",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "这道题连老师___不会，我更不会了。",
+        "options": [
+          "才",
+          "就",
+          "又",
+          "都"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "才 không đi với 连.",
+          "1": "就 không tạo khung nhấn mạnh với 连.",
+          "2": "又 chỉ sự lặp lại hoặc song song."
+        },
+        "explanation": "Khung cố định **连……都……**.",
+        "theoryTags": [
+          "ZH-GR-LIAN-GENG-L08"
+        ]
+      },
+      {
+        "id": "l08-tq-07",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「连小孩子都会做这个菜，更大人会做。」 đúng ngữ pháp.",
+        "answer": false,
+        "explanation": "更 phải đứng sau chủ ngữ: 大人**更**会做了.",
+        "theoryTags": [
+          "ZH-GR-LIAN-GENG-L08"
+        ]
+      },
+      {
+        "id": "l08-tq-08",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "他最近太忙了，___吃饭的时间都没有。(ngay cả)",
+        "accepted": [
+          "连"
+        ],
+        "explanation": "**连** + thành phần nhấn mạnh + 都 + V.",
+        "theoryTags": [
+          "ZH-GR-LIAN-GENG-L08"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "l08-food",
+    "id": "ZH-GR-X-SHI-X-L08",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định (固定格式)",
+    "anchor": "x-shi-x",
+    "title": "X是X — X ra X, X vẫn là X",
+    "summary": "Lặp X hai bên 是 để khẳng định bản chất không đổi hoặc tách bạch: **规定是规定**; **朋友是朋友，钱是钱**.",
+    "source": "Đại cương thi HSK 3.0, ngữ pháp cấp 4: 固定格式 — X是X (và X是X，Y是Y).",
+    "intro": "Tiếng Việt có \"**luật là luật**\", \"**bạn ra bạn, tiền ra tiền**\". Tiếng Trung cũng lặp lại cùng một từ ở hai bên **是**. Nghĩa không phải một định nghĩa vô ích mà là: **đừng lẫn lộn, đừng vì lý do khác mà đổi**.",
+    "forms": [
+      {
+        "label": "Khẳng định",
+        "pattern": "X + 是 + X (，……)"
+      },
+      {
+        "label": "Tách bạch hai thứ",
+        "pattern": "X是X，Y是Y"
+      },
+      {
+        "label": "Không đổi",
+        "pattern": "X还是X / X总是X"
+      }
+    ],
+    "usage": [
+      "Hai chữ X phải **giống hệt nhau**.",
+      "**X是X** đứng một mình thường được giải thích bằng vế sau: 规定是规定，谁都不能浪费。",
+      "**X是X，Y是Y**: hai việc khác nhau, không được lẫn: 工作是工作，吃饭是吃饭。",
+      "X thường là danh từ hoặc cụm động từ ngắn.",
+      "Khi vế sau là 就是 / 不过 + điểm trừ thì đó là cấu trúc **nhượng bộ** (điểm lý thuyết tiếp theo)."
+    ],
+    "examples": [
+      {
+        "text": "朋友是朋友，钱是钱，这顿饭我们还是自己付自己的吧。",
+        "pinyin": "Péngyou shì péngyou, qián shì qián, zhè dùn fàn wǒmen háishi zìjǐ fù zìjǐ de ba.",
+        "translation": "Bạn ra bạn, tiền ra tiền, bữa này mình cứ ai trả phần nấy."
+      },
+      {
+        "text": "规定是规定，餐厅里不能抽烟。",
+        "pinyin": "Guīdìng shì guīdìng, cāntīng li bù néng chōuyān.",
+        "translation": "Quy định là quy định, trong nhà hàng không được hút thuốc."
+      },
+      {
+        "text": "零食是零食，饭是饭，零食不能当饭吃。",
+        "pinyin": "Língshí shì língshí, fàn shì fàn, língshí bù néng dàng fàn chī.",
+        "translation": "Quà vặt ra quà vặt, cơm ra cơm, không thể ăn vặt thay cơm."
+      },
+      {
+        "text": "工作是工作，吃饭的时候就别想工作了。",
+        "pinyin": "Gōngzuò shì gōngzuò, chīfàn de shíhou jiù bié xiǎng gōngzuò le.",
+        "translation": "Công việc là công việc, lúc ăn thì đừng nghĩ đến nó nữa."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "X是X (tách bạch) vs X是Y (định nghĩa)",
+        "text": "零食是零食 nhấn mạnh \"đã là quà vặt thì chỉ là quà vặt\". 饼干是零食 chỉ đơn giản phân loại: bánh quy là đồ ăn vặt."
+      },
+      {
+        "title": "X是X vs X是X，就是……",
+        "text": "朋友是朋友，钱是钱: **tách hai thứ**. 便宜是便宜，就是不好吃: **công nhận rồi chê**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "朋友是朋友，钱是。",
+        "right": "朋友是朋友，钱是钱。",
+        "explain": "Mỗi vế đều phải lặp đủ hai lần: **Y是Y**, không bỏ chữ Y thứ hai."
+      },
+      {
+        "wrong": "规定就规定，大家都要排队。",
+        "right": "规定就是规定，大家都要排队。",
+        "explain": "Phải có **是** giữa hai X (có thể thêm 就 trước 是)."
+      },
+      {
+        "wrong": "朋友和朋友，钱和钱，应该分开。",
+        "right": "朋友是朋友，钱是钱，应该分开。",
+        "explain": "Cấu trúc dùng **是** giữa hai chữ giống nhau, không dùng 和."
+      }
+    ],
+    "examTip": "**Nghe / Đọc**: X是X，Y是Y thường được hỏi dưới dạng \"hai việc này **不能放在一起** / 应该分开\". Đừng chọn đáp án hiểu theo nghĩa đen.",
+    "scoringPhrases": [
+      "朋友是朋友，钱是钱",
+      "规定就是规定"
+    ],
+    "quiz": [
+      {
+        "id": "l08-tq-09",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "「朋友是朋友，生意是生意。」 muốn nói gì?",
+        "options": [
+          "Bạn bè cũng là một kiểu làm ăn",
+          "Không nên có bạn trong giới làm ăn",
+          "Chuyện tình bạn và chuyện làm ăn phải tách bạch",
+          "Làm ăn với bạn thì được giảm giá"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Cấu trúc này tách hai thứ chứ không đồng nhất chúng.",
+          "1": "Câu không cấm kết bạn.",
+          "3": "Ý ngược lại: không vì là bạn mà ưu đãi."
+        },
+        "explanation": "**X是X，Y是Y** = X ra X, Y ra Y.",
+        "theoryTags": [
+          "ZH-GR-X-SHI-X-L08"
+        ]
+      },
+      {
+        "id": "l08-tq-10",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "规定是___，谁来了都得排队。(quy định là quy định)",
+        "accepted": [
+          "规定"
+        ],
+        "explanation": "Hai bên 是 lặp lại đúng một từ: **规定是规定**.",
+        "theoryTags": [
+          "ZH-GR-X-SHI-X-L08"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "l08-food",
+    "id": "ZH-GR-SHI-JIUSHI-L08",
+    "kind": "grammar",
+    "group": "Câu phức (复句)",
+    "anchor": "x-shi-x-jiushi",
+    "title": "X是X，就是/不过…… — X thì X thật, nhưng…",
+    "summary": "Công nhận điều X rồi chuyển ý: **好吃是好吃，就是太辣了**.",
+    "source": "Đại cương thi HSK 3.0, ngữ pháp cấp 4: 转折复句 — ……X是X，就是/不过……",
+    "intro": "Khi nhận xét lịch sự, người ta thường khen một nửa rồi mới chê: \"**Ngon thì ngon**, **mỗi tội** đắt\". Tiếng Trung dùng **X是X，就是……** hoặc **X是X，不过……**. 是 ở đây đọc nhấn, mang nghĩa \"đúng là có\".",
+    "forms": [
+      {
+        "label": "Tính từ",
+        "pattern": "Adj + 是 + Adj，就是 / 不过 + điểm trừ"
+      },
+      {
+        "label": "Có chủ đề phía trước",
+        "pattern": "Chủ đề + Adj是Adj，就是……"
+      },
+      {
+        "label": "Động từ + tân ngữ",
+        "pattern": "V + O + 是 + V + O，不过……"
+      },
+      {
+        "label": "Đã xảy ra",
+        "pattern": "V是V了，不过……"
+      }
+    ],
+    "usage": [
+      "Hai X **giống nhau**; vế đầu công nhận, vế sau mới là ý chính.",
+      "**就是** thiên về một **điểm trừ duy nhất** đáng tiếc: 就是太贵了.",
+      "**不过** là chuyển ý nhẹ, trung tính, vế sau có thể là bất cứ thông tin trái chiều nào.",
+      "Chủ đề đứng **trước** cả cụm: 这家餐厅的菜好吃是好吃…….",
+      "Trợ từ 了 nếu có đặt ở X **thứ hai**: 吃是吃了，不过没吃饱。"
+    ],
+    "examples": [
+      {
+        "text": "这个菜好吃是好吃，就是太辣了。",
+        "pinyin": "Zhège cài hǎochī shì hǎochī, jiùshì tài là le.",
+        "translation": "Món này ngon thì ngon, mỗi tội cay quá."
+      },
+      {
+        "text": "快餐方便是方便，不过对身体没什么好处。",
+        "pinyin": "Kuàicān fāngbiàn shì fāngbiàn, búguò duì shēntǐ méi shénme hǎochù.",
+        "translation": "Đồ ăn nhanh tiện thì tiện, nhưng chẳng bổ ích gì cho sức khỏe."
+      },
+      {
+        "text": "那家餐厅环境好是好，就是价格太高。",
+        "pinyin": "Nà jiā cāntīng huánjìng hǎo shì hǎo, jiùshì jiàgé tài gāo.",
+        "translation": "Không gian nhà hàng đó đẹp thì đẹp, chỉ tội giá cao."
+      },
+      {
+        "text": "早餐我吃是吃了，不过没吃饱。",
+        "pinyin": "Zǎocān wǒ chī shì chī le, búguò méi chī bǎo.",
+        "translation": "Bữa sáng ăn thì có ăn, nhưng chưa no."
+      },
+      {
+        "text": "我喜欢喝汽水是喜欢喝汽水，不过现在很少喝了。",
+        "pinyin": "Wǒ xǐhuan hē qìshuǐ shì xǐhuan hē qìshuǐ, búguò xiànzài hěn shǎo hē le.",
+        "translation": "Thích uống nước ngọt thì đúng là thích, nhưng giờ ít uống rồi."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "X是X，就是…… vs 虽然……但是……",
+        "text": "Cùng nghĩa nhượng bộ. **虽然……但是……** dùng được cả văn viết trang trọng; **X是X，就是……** mang giọng trò chuyện, thường đáp lại ý kiến người khác."
+      },
+      {
+        "title": "就是 vs 不过",
+        "text": "**就是** + điểm chưa ưng (贵, 远, 辣). **不过** rộng hơn, có thể đưa thông tin bổ sung không hẳn là chê."
+      },
+      {
+        "title": "就是 (nhưng) vs 就是 (chính là)",
+        "text": "好是好，**就是**贵 = nhưng đắt. 他**就是**那位厨师 = anh ấy **chính là** vị đầu bếp đó."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "这个菜好吃是好吃，所以太咸了。",
+        "right": "这个菜好吃是好吃，就是太咸了。",
+        "explain": "Quan hệ là **chuyển ý**, không phải nguyên nhân – kết quả."
+      },
+      {
+        "wrong": "便宜是贵，就是质量不好。",
+        "right": "便宜是便宜，就是质量不好。",
+        "explain": "Hai X phải **giống nhau**; đổi X thứ hai làm câu vô nghĩa."
+      },
+      {
+        "wrong": "是好喝好喝，不过有点儿甜。",
+        "right": "好喝是好喝，不过有点儿甜。",
+        "explain": "**是** đứng giữa hai X."
+      }
+    ],
+    "examTip": "**Nghe**: đáp án thường nằm **sau 就是 / 不过**. Nghe thấy 好是好 thì đừng vội chọn \"người nói rất hài lòng\".",
+    "scoringPhrases": [
+      "好是好，就是……",
+      "方便是方便，不过……"
+    ],
+    "quiz": [
+      {
+        "id": "l08-tq-11",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "这种饼干好吃是好吃，___太甜了。",
+        "options": [
+          "所以",
+          "就是",
+          "因此",
+          "既然"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "所以 chỉ kết quả, không dùng để chuyển ý.",
+          "2": "因此 chỉ kết quả.",
+          "3": "既然 mở đầu vế nguyên nhân đã biết."
+        },
+        "explanation": "Khung **X是X，就是……** nêu điểm trừ.",
+        "theoryTags": [
+          "ZH-GR-SHI-JIUSHI-L08"
+        ]
+      },
+      {
+        "id": "l08-tq-12",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "A: 那家店怎么样？ B: 便宜是便宜，不过人太多了。 Ý của B là gì?",
+        "options": [
+          "Quán đắt nhưng vắng",
+          "Quán không rẻ",
+          "Quán rẻ, song quá đông",
+          "Vì rẻ nên B không thích"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "便宜 là rẻ, không phải đắt; 人太多 là đông.",
+          "1": "便宜是便宜 là công nhận quán rẻ.",
+          "3": "Điều B không ưng là đông người."
+        },
+        "explanation": "Công nhận **rẻ**, rồi nêu điểm trừ **đông**.",
+        "theoryTags": [
+          "ZH-GR-SHI-JIUSHI-L08"
+        ]
+      },
+      {
+        "id": "l08-tq-13",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong 「喜欢是喜欢，就是没时间做。」 người nói thật sự có thích.",
+        "answer": true,
+        "explanation": "喜欢是喜欢 = thích thì có thích; trở ngại là không có thời gian.",
+        "theoryTags": [
+          "ZH-GR-SHI-JIUSHI-L08"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "l08-food",
+    "id": "ZH-VO-L08",
+    "kind": "vocabulary",
+    "group": "Từ vựng theo chủ đề",
+    "anchor": "tu-vung-an-uong",
+    "title": "Từ vựng ăn uống: nhóm từ, cặp dễ nhầm và bẫy Hán Việt",
+    "summary": "Học theo nhóm (bữa ăn, vị, đồ uống, hành động) và cẩn thận **食物, 汤, 闻, 零食 / 小吃, 味 / 味道**.",
+    "source": "Đại cương thi HSK 3.0, từ vựng cấp 4.",
+    "intro": "Bài này có 55 từ. Học theo **nhóm** sẽ nhớ nhanh hơn: nhiều từ dùng chung một chữ (**餐** = bữa ăn, **食** = đồ ăn, **酒** = rượu). Vài từ có âm Hán Việt dễ làm người Việt hiểu sai.",
+    "forms": [
+      {
+        "label": "Bữa ăn",
+        "pattern": "早餐 · 午餐 · 晚餐 · 中餐 · 快餐 · 聚餐 · 餐厅"
+      },
+      {
+        "label": "Mùi vị",
+        "pattern": "酸 · 苦 · 辣 · 咸 · 香 · 鲜 · 味 · 味道"
+      },
+      {
+        "label": "Đồ uống",
+        "pattern": "白酒 · 葡萄酒 · 果汁 · 汽水 · 酸奶 · 茶叶"
+      },
+      {
+        "label": "Ở quán",
+        "pattern": "订座位 → 排队 → 点菜 → 干杯 → 节约，别浪费"
+      }
+    ],
+    "usage": [
+      "**食物**: đồ ăn nói chung (浪费食物). **食品**: thực phẩm như một loại hàng hóa (食品安全, 食品公司).",
+      "**味道**: hương vị của món (味道很好). **味** thường đi trong từ ghép (香味, 甜味) hoặc khẩu ngữ 什么味儿.",
+      "**零食**: đồ ăn vặt ngoài bữa (饼干, 巧克力). **小吃**: món ăn nhỏ đặc sản bán ở quán, phố (当地小吃).",
+      "**座位** là chỗ ngồi. **座** chủ yếu làm lượng từ cho vật lớn, đứng yên: 一座山, 一座楼.",
+      "**排队** là động từ ly hợp: 排了半个小时队, 排长队. **排** còn là lượng từ: 一排椅子.",
+      "**熟** vừa là \"chín\" (肉熟了) vừa là \"quen\" (我跟他很熟)."
+    ],
+    "examples": [
+      {
+        "text": "我们不应该浪费食物。",
+        "pinyin": "Wǒmen bù yīnggāi làngfèi shíwù.",
+        "translation": "Chúng ta không nên lãng phí đồ ăn."
+      },
+      {
+        "text": "大家都很关心食品安全。",
+        "pinyin": "Dàjiā dōu hěn guānxīn shípǐn ānquán.",
+        "translation": "Mọi người đều rất quan tâm đến an toàn thực phẩm."
+      },
+      {
+        "text": "你闻一闻，这是什么味儿？",
+        "pinyin": "Nǐ wén yi wén, zhè shì shénme wèir?",
+        "translation": "Bạn ngửi thử xem, đây là mùi gì?"
+      },
+      {
+        "text": "这座城市的小吃很有名。",
+        "pinyin": "Zhè zuò chéngshì de xiǎochī hěn yǒumíng.",
+        "translation": "Món ăn vặt của thành phố này rất nổi tiếng."
+      },
+      {
+        "text": "鸡蛋还没熟，再煮一会儿。",
+        "pinyin": "Jīdàn hái méi shú, zài zhǔ yíhuìr.",
+        "translation": "Trứng chưa chín, luộc thêm một lúc."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "食物 vs 食品",
+        "text": "Cả hai đều là thứ ăn được. 食物 nhìn từ góc độ **ăn** (cho no, bổ); 食品 nhìn từ góc độ **sản xuất, mua bán**."
+      },
+      {
+        "title": "香 vs 鲜",
+        "text": "**香**: mùi thơm (hoặc ăn ngon miệng). **鲜**: tươi, vị ngọt tự nhiên của cá, thịt, canh."
+      },
+      {
+        "title": "好处 / 坏处",
+        "text": "Đi với **对……有**: 对身体有好处 / 有坏处. Không nói 对身体很好处."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "这种药很苦味。",
+        "right": "这种药很苦。",
+        "explain": "**苦** đã là tính từ \"đắng\", đứng trực tiếp sau 很; **苦味** là danh từ (vị đắng)."
+      },
+      {
+        "wrong": "请你听一听，这个菜很香。",
+        "right": "请你闻一闻，这个菜很香。",
+        "explain": "**闻** trong khẩu ngữ hiện đại là **ngửi**; âm Hán Việt \"văn\" (nghe) dễ gây nhầm, còn nghe là 听."
+      },
+      {
+        "wrong": "我很喜欢研究花草树木这些食物。",
+        "right": "我很喜欢研究花草树木这些植物。",
+        "explain": "**食物** (thực vật theo âm Hán Việt) là **thức ăn**; cây cỏ là 植物."
+      },
+      {
+        "wrong": "多喝水对身体很好处。",
+        "right": "多喝水对身体很有好处。",
+        "explain": "好处 là **danh từ**, cần 有."
+      }
+    ],
+    "examTip": "**Đọc phần 1**: xác định từ loại trước. Sau 很 chọn tính từ (丰富, 咸, 辣); sau 对……有 chọn 好处 / 坏处; trước 座位 thường là 订 / 找.",
+    "scoringPhrases": [
+      "对身体有好处",
+      "又香又好吃",
+      "浪费食物"
+    ],
+    "quiz": [
+      {
+        "id": "l08-tq-14",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "超市里卖的___都应该写清楚生产日期。",
+        "options": [
+          "食品",
+          "味道",
+          "座位",
+          "好处"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "味道 là hương vị, không sản xuất và dán ngày được.",
+          "2": "座位 là chỗ ngồi.",
+          "3": "好处 là lợi ích."
+        },
+        "explanation": "Hàng hóa ăn được bán ở siêu thị → **食品**.",
+        "theoryTags": [
+          "ZH-VO-L08"
+        ]
+      },
+      {
+        "id": "l08-tq-15",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "这是什么味儿？你用鼻子___一___。",
+        "options": [
+          "听",
+          "问",
+          "看",
+          "闻"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Mùi thì không nghe được.",
+          "1": "问 là hỏi.",
+          "2": "看 là nhìn, không cảm nhận được mùi."
+        },
+        "explanation": "Mùi → **闻** (ngửi).",
+        "theoryTags": [
+          "ZH-VO-L08"
+        ]
+      },
+      {
+        "id": "l08-tq-16",
+        "type": "true_false",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "statement": "「这个座山很高。」 là câu đúng.",
+        "answer": false,
+        "explanation": "座 đã là lượng từ nên không thêm 个: **这座山很高**.",
+        "theoryTags": [
+          "ZH-VO-L08"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "l08-food",
+    "id": "ZH-SK-WRITE-P1-L08",
+    "kind": "skill",
+    "group": "Kỹ năng Viết",
+    "anchor": "viet-p1-nhin-tranh-dat-cau",
+    "title": "Chiến thuật Viết phần 1 — nhìn tranh, dùng từ đặt câu",
+    "summary": "Xác định từ loại của từ cho sẵn, nhìn tranh tìm **ai – làm gì – thế nào**, viết một câu ngắn, đúng, khớp tranh.",
+    "source": "content/hsk4/SOURCES.md: Viết phần 1, câu 65–69, 看图，用词造句.",
+    "intro": "**Viết phần 1** (câu 65–69) cho mỗi câu một bức tranh và một từ; bạn viết một câu dùng từ đó, phù hợp với tranh. Không cần câu dài. Mục tiêu là **không sai**: đúng từ loại, đủ thành phần, có dấu câu.",
+    "forms": [
+      {
+        "label": "Bước 1",
+        "pattern": "Từ cho sẵn là danh từ / động từ / tính từ / lượng từ?"
+      },
+      {
+        "label": "Bước 2",
+        "pattern": "Tranh: ai, đang làm gì, ở đâu, cảm giác ra sao?"
+      },
+      {
+        "label": "Bước 3",
+        "pattern": "Chọn khung an toàn: S + 在 + V + O / S + 很 + Adj / 把-câu"
+      },
+      {
+        "label": "Bước 4",
+        "pattern": "Soát: chữ Hán, trật tự từ, lượng từ, dấu câu"
+      }
+    ],
+    "usage": [
+      "Từ là **động từ** (排队): người + (在) + V, thêm mục đích: 他们在排队买早餐。",
+      "Từ là **tính từ** (辣): sự vật + 太/很 + Adj + (了): 这碗面太辣了。",
+      "Từ là **danh từ** (汤): người + V + 一 + lượng từ + danh từ.",
+      "Từ là **động từ ly hợp** (干杯, 聚餐, 排队): không thêm tân ngữ trực tiếp phía sau (không nói 干杯酒).",
+      "Chỉ viết chữ mình chắc; nếu quên một chữ, đổi sang cách nói khác đơn giản hơn."
+    ],
+    "examples": [
+      {
+        "text": "很多人在排队买早餐。",
+        "pinyin": "Hěn duō rén zài páiduì mǎi zǎocān.",
+        "translation": "Nhiều người đang xếp hàng mua bữa sáng.",
+        "note": "Từ cho sẵn: 排队."
+      },
+      {
+        "text": "这个菜太辣了，她吃不了。",
+        "pinyin": "Zhège cài tài là le, tā chī bu liǎo.",
+        "translation": "Món này cay quá, cô ấy ăn không nổi.",
+        "note": "Từ cho sẵn: 辣."
+      },
+      {
+        "text": "大家正在为他的生日干杯。",
+        "pinyin": "Dàjiā zhèngzài wèi tā de shēngrì gānbēi.",
+        "translation": "Mọi người đang cạn ly mừng sinh nhật anh ấy.",
+        "note": "Từ cho sẵn: 干杯."
+      },
+      {
+        "text": "厨师正在用刀切西红柿。",
+        "pinyin": "Chúshī zhèngzài yòng dāo qiē xīhóngshì.",
+        "translation": "Đầu bếp đang dùng dao thái cà chua.",
+        "note": "Từ cho sẵn: 刀."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Viết phần 1 vs phần 2",
+        "text": "Phần 1: **một câu** mỗi tranh, cần chính xác. Phần 2: một **đoạn ≥80 chữ**, cần có bố cục và liên kết."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "他们干杯葡萄酒。",
+        "right": "他们用葡萄酒干杯。",
+        "explain": "干杯 là động từ ly hợp, **không** mang tân ngữ phía sau."
+      },
+      {
+        "wrong": "她闻闻到很香。",
+        "right": "她闻到了一股香味。",
+        "explain": "Chọn **một** dạng: 闻一闻 / 闻闻, hoặc 闻到; không trộn."
+      },
+      {
+        "wrong": "很多人排队着买小吃。",
+        "right": "很多人在排队买小吃。",
+        "explain": "着 không đặt sau cả cụm ly hợp 排队; dùng 在排队 hoặc 排着队."
+      }
+    ],
+    "examTip": "Dành khoảng 1–2 phút mỗi câu. Câu 7–12 chữ là đủ; câu càng dài càng dễ sai. Câu phải **khớp tranh** và **có đúng từ đề cho**.",
+    "scoringPhrases": [
+      "他们正在……",
+      "这个……太……了"
+    ],
+    "quiz": [
+      {
+        "id": "l08-tq-17",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Từ cho sẵn: 排队. Tranh: nhiều người đứng thành hàng trước quán. Câu nào phù hợp nhất?",
+        "options": [
+          "他们排队了小吃。",
+          "很多人在排队买小吃。",
+          "排队很多人着小吃。",
+          "小吃在排队很多人。"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "排队 không mang tân ngữ trực tiếp.",
+          "2": "Trật tự từ sai.",
+          "3": "Món ăn không thể xếp hàng, chủ ngữ phải là người."
+        },
+        "explanation": "Khung: **người + 在 + 排队 + mục đích**.",
+        "theoryTags": [
+          "ZH-SK-WRITE-P1-L08"
+        ]
+      },
+      {
+        "id": "l08-tq-18",
+        "type": "true_false",
+        "skill": "writing",
+        "difficulty": 1,
+        "statement": "Ở Viết phần 1, câu càng dài và nhiều cấu trúc khó thì càng chắc ăn.",
+        "answer": false,
+        "explanation": "Câu ngắn, đúng và khớp tranh an toàn hơn; câu dài dễ phát sinh lỗi.",
+        "theoryTags": [
+          "ZH-SK-WRITE-P1-L08"
+        ]
+      }
+    ]
+  }
+]

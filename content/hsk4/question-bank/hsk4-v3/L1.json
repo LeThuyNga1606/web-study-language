@@ -1,0 +1,898 @@
+[
+  {
+    "id": "hsk-m1-l1-01",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 1,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-01.mp3",
+    "plays": 1,
+    "transcript": "W: 经理让我们下午三点开会，你别忘了。\nM: 糟糕，我三点要去机场接一位客户，你能帮我跟经理说一下吗？\nN: 问：男的下午三点要做什么？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-01-1",
+        "prompt": "男的下午三点要做什么？",
+        "options": [
+          "去机场接人",
+          "去见经理",
+          "回家休息",
+          "参加会议"
+        ],
+        "answer": 0,
+        "explanation": "Người nam nói “我三点要去机场接一位客户” (ba giờ phải ra sân bay đón một khách hàng).",
+        "optionNotes": {
+          "1": "Anh chỉ nhờ người nữ nói lại với quản lý, không nói mình đi gặp quản lý.",
+          "2": "Hội thoại không nhắc đến việc về nhà nghỉ.",
+          "3": "Cuộc họp lúc ba giờ là điều người nữ nhắc, người nam không dự được vì phải ra sân bay."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l1-02",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 1,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-02.mp3",
+    "plays": 1,
+    "transcript": "M: 这件衬衫挺适合你的，怎么不买呢？\nW: 样子和颜色我都喜欢，就是价格太高了，等打折的时候再说吧。\nN: 问：女的为什么现在不买那件衬衫？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-02-1",
+        "prompt": "女的为什么现在不买那件衬衫？",
+        "options": [
+          "颜色不好看",
+          "价格太贵",
+          "样子太旧了",
+          "大小不合适"
+        ],
+        "answer": 1,
+        "explanation": "Người nữ nói “就是价格太高了” (chỉ là giá cao quá) và muốn đợi giảm giá.",
+        "optionNotes": {
+          "0": "Cô nói “样子和颜色我都喜欢”, tức là thích cả kiểu lẫn màu.",
+          "2": "Cô thích kiểu dáng của áo, không chê là cũ.",
+          "3": "Người nam khen áo rất hợp, không ai nói về cỡ áo."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l1-03",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-03.mp3",
+    "plays": 1,
+    "transcript": "W: 你脸色不太好，是不是感冒了？\nM: 没有，昨天为了写报告，半夜两点多才睡，现在头有点儿疼。\nN: 问：男的为什么头疼？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-03-1",
+        "prompt": "男的为什么头疼？",
+        "options": [
+          "喝酒太多",
+          "感冒发烧",
+          "天气太热",
+          "睡得太晚"
+        ],
+        "answer": 3,
+        "explanation": "Anh nói “没有” (không bị cảm), rồi giải thích “半夜两点多才睡” (hơn hai giờ đêm mới ngủ).",
+        "optionNotes": {
+          "0": "Hội thoại không nhắc đến rượu.",
+          "1": "Người nữ đoán anh bị cảm, nhưng anh phủ nhận bằng “没有”.",
+          "2": "Hội thoại không nhắc đến thời tiết."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l1-04",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-04.mp3",
+    "plays": 1,
+    "transcript": "M: 老师，我的电脑突然坏了，作业能不能明天再交？\nW: 可以，不过最晚明天中午，不能再推迟了。\nN: 问：女的是什么意思？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-04-1",
+        "prompt": "女的是什么意思？",
+        "options": [
+          "今天必须交",
+          "作业不用交了",
+          "帮他修电脑",
+          "可以晚点儿交"
+        ],
+        "answer": 3,
+        "explanation": "Cô giáo đáp “可以” (được), kèm hạn chót “最晚明天中午”.",
+        "optionNotes": {
+          "0": "Cô đồng ý cho nộp vào ngày mai, hạn muộn nhất là trưa mai.",
+          "1": "Vẫn phải nộp, chỉ được lùi đến trưa mai.",
+          "2": "Máy tính hỏng là lý do của học sinh, cô không nói sẽ sửa giúp."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l1-05",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-05.mp3",
+    "plays": 1,
+    "transcript": "W: 儿子的房间乱得很，你也不管管他。\nM: 他这个星期有考试，等考完了，让他自己收拾吧。\nN: 问：男的是什么意思？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-05-1",
+        "prompt": "男的是什么意思？",
+        "options": [
+          "房间并不乱",
+          "考完试再收拾",
+          "马上批评儿子",
+          "帮儿子打扫"
+        ],
+        "answer": 1,
+        "explanation": "Người nam nói “等考完了，让他自己收拾吧” (đợi thi xong rồi để con tự dọn).",
+        "optionNotes": {
+          "0": "Anh không phản đối việc phòng bừa bộn, chỉ đề nghị dọn sau.",
+          "2": "Anh không định mắng con, mà muốn đợi con thi xong.",
+          "3": "Anh nói “让他自己收拾”, tức là để con tự dọn."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l1-06",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-06.mp3",
+    "plays": 1,
+    "transcript": "M: 听说你换工作了，新公司怎么样？\nW: 收入跟以前差不多，不过离家近多了，走十分钟就到。\nN: 问：女的觉得新工作有什么好处？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-06-1",
+        "prompt": "女的觉得新工作有什么好处？",
+        "options": [
+          "工资高多了",
+          "同事很热情",
+          "工作很轻松",
+          "上班很方便"
+        ],
+        "answer": 3,
+        "explanation": "Cô nói “离家近多了，走十分钟就到” (gần nhà hơn nhiều, đi bộ mười phút là tới), tức là đi làm tiện.",
+        "optionNotes": {
+          "0": "Cô nói thu nhập “跟以前差不多”, gần như trước.",
+          "1": "Hội thoại không nhắc đến đồng nghiệp.",
+          "2": "Cô không nói công việc nhẹ hay nặng."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l1-07",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-07.mp3",
+    "plays": 1,
+    "transcript": "W: 你好，我昨天在这儿买的杯子是破的，能给我换一个吗？\nM: 实在对不起，请把购物小票给我看一下。\nN: 问：女的想做什么？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-07-1",
+        "prompt": "女的想做什么？",
+        "options": [
+          "换一个杯子",
+          "再买几个杯子",
+          "请人修杯子",
+          "把杯子退掉"
+        ],
+        "answer": 0,
+        "explanation": "Người nữ hỏi “能给我换一个吗？” (đổi cho tôi cái khác được không).",
+        "optionNotes": {
+          "1": "Cô quay lại vì cốc bị vỡ, không phải để mua thêm.",
+          "2": "Không ai nói đến việc sửa cốc.",
+          "3": "Cô xin đổi cái khác, không đòi trả hàng lấy lại tiền."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l1-08",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-08.mp3",
+    "plays": 1,
+    "transcript": "M: 你最近怎么瘦了这么多？\nW: 我每天下班以后都去跑步，已经坚持两个月了。\nM: 那你是不是连晚饭也不吃了？\nW: 吃啊，只是少吃肉，多吃青菜和水果。\nN: 问：关于女的，可以知道什么？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-08-1",
+        "prompt": "关于女的，可以知道什么？",
+        "options": [
+          "特别爱吃肉",
+          "从来不吃晚饭",
+          "经常锻炼身体",
+          "最近生病了"
+        ],
+        "answer": 2,
+        "explanation": "Cô nói “每天下班以后都去跑步，已经坚持两个月了” (ngày nào tan làm cũng chạy bộ, đã hai tháng).",
+        "optionNotes": {
+          "0": "Cô nói “少吃肉” (ăn ít thịt).",
+          "1": "Cô đáp “吃啊”, tức là vẫn ăn tối.",
+          "3": "Cô gầy đi do tập luyện và ăn uống điều độ, không phải do bệnh."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l1-09",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-09.mp3",
+    "plays": 1,
+    "transcript": "W: 毕业以后你有什么打算？\nM: 我本来想马上找工作，后来改主意了。\nW: 难道你要出国留学？\nM: 不，我想继续在本校读硕士，下个月就要考试了。\nN: 问：男的现在打算做什么？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-09-1",
+        "prompt": "男的现在打算做什么？",
+        "options": [
+          "马上找工作",
+          "去国外留学",
+          "在本校读硕士",
+          "留在学校工作"
+        ],
+        "answer": 2,
+        "explanation": "Anh nói “我想继续在本校读硕士” (muốn học tiếp thạc sĩ tại trường mình).",
+        "optionNotes": {
+          "0": "Đó là dự định ban đầu, sau anh đã “改主意了” (đổi ý).",
+          "1": "Anh trả lời “不” khi được hỏi có đi du học không.",
+          "3": "Anh ở lại trường để học tiếp, không phải để làm việc."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l1-10",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-10.mp3",
+    "plays": 1,
+    "transcript": "M: 周末咱们带爸妈去公园走走吧。\nW: 天气预报说周末有大雨。\nM: 那就在家陪他们好好儿吃顿饭？\nW: 好，我来做爸爸最爱吃的鱼。\nN: 问：周末他们最可能做什么？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-10-1",
+        "prompt": "周末他们最可能做什么？",
+        "options": [
+          "请父母去饭店",
+          "在家陪父母吃饭",
+          "去公园散步",
+          "陪父母买东西"
+        ],
+        "answer": 1,
+        "explanation": "Vì trời mưa to, người nam đề nghị “在家陪他们好好儿吃顿饭”, người nữ đồng ý bằng “好”.",
+        "optionNotes": {
+          "0": "Họ ăn ở nhà, người nữ tự nấu cá.",
+          "2": "Kế hoạch đi công viên bị bỏ vì dự báo cuối tuần mưa to.",
+          "3": "Hội thoại không nhắc đến việc mua sắm."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l1-11",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-11.mp3",
+    "plays": 1,
+    "transcript": "W: 开会用的材料打印好了吗？\nM: 还没呢，咱们的打印机出问题了。\nW: 离开会只有半个小时了，怎么办？\nM: 别着急，我这就去楼下的办公室，借他们的用一下。\nN: 问：男的接下来要做什么？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-11-1",
+        "prompt": "男的接下来要做什么？",
+        "options": [
+          "推迟开会时间",
+          "重新写材料",
+          "修理打印机",
+          "去楼下打印材料"
+        ],
+        "answer": 3,
+        "explanation": "Anh nói “我这就去楼下的办公室，借他们的用一下” (xuống văn phòng tầng dưới mượn máy in).",
+        "optionNotes": {
+          "0": "Không ai đề nghị lùi giờ họp.",
+          "1": "Tài liệu chỉ chưa in được, không cần viết lại.",
+          "2": "Máy in hỏng nhưng anh không sửa mà đi mượn máy khác."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l1-12",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-12.mp3",
+    "plays": 1,
+    "transcript": "M: 你网上买的那双鞋到了吗？\nW: 到了，可是有点儿小，穿着脚疼。\nM: 那你打算退了吗？\nW: 不退，我很喜欢这个样子，已经让他们给我寄一双大一号的了。\nN: 问：女的怎么处理那双鞋？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-12-1",
+        "prompt": "女的怎么处理那双鞋？",
+        "options": [
+          "换一双大点儿的",
+          "送给别人穿",
+          "留着慢慢穿",
+          "退货拿回钱"
+        ],
+        "answer": 0,
+        "explanation": "Cô nói “让他们给我寄一双大一号的” (bảo bên bán gửi đôi lớn hơn một cỡ), tức là đổi cỡ.",
+        "optionNotes": {
+          "1": "Cô thích kiểu giày này, không nói sẽ tặng ai.",
+          "2": "Giày chật làm đau chân nên cô đã xin đổi đôi khác.",
+          "3": "Cô nói rõ “不退” (không trả hàng)."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l1-13",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-13.mp3",
+    "plays": 1,
+    "transcript": "W: 大夫，我这几天晚上总是睡不着。\nM: 是不是工作压力太大了？\nW: 工作倒还可以，只是我最近习惯睡觉前喝杯咖啡。\nM: 问题就在这儿，以后下午最好就别喝了。\nN: 问：大夫认为女的为什么睡不着？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-13-1",
+        "prompt": "大夫认为女的为什么睡不着？",
+        "options": [
+          "晚饭吃得太多",
+          "工作压力太大",
+          "睡前喝咖啡",
+          "下午睡得太久"
+        ],
+        "answer": 2,
+        "explanation": "Nghe cô nói thói quen “睡觉前喝杯咖啡”, bác sĩ kết luận “问题就在这儿” (vấn đề chính là ở đó).",
+        "optionNotes": {
+          "0": "Hội thoại không nhắc đến bữa tối.",
+          "1": "Bác sĩ hỏi thử, nhưng cô đáp công việc “倒还可以” (vẫn ổn).",
+          "3": "“下午” xuất hiện trong lời khuyên đừng uống cà phê, không nói về ngủ trưa."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-l1-14",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m1-l1-14.mp3",
+    "plays": 1,
+    "transcript": "M: 听说公司打算让你去上海工作一年，你答应了吗？\nW: 我还在考虑呢。\nM: 这可是个好机会，你还犹豫什么？\nW: 机会是不错，可是孩子刚上小学，我实在不放心。\nN: 问：女的为什么还没决定？",
+    "questions": [
+      {
+        "id": "hsk-m1-l1-14-1",
+        "prompt": "女的为什么还没决定？",
+        "options": [
+          "不喜欢上海",
+          "丈夫不太同意",
+          "放心不下孩子",
+          "觉得机会不好"
+        ],
+        "answer": 2,
+        "explanation": "Cô nói “孩子刚上小学，我实在不放心” (con vừa vào tiểu học, thật không yên tâm).",
+        "optionNotes": {
+          "0": "Cô không nhận xét gì về Thượng Hải.",
+          "1": "Hội thoại không nhắc đến chồng.",
+          "3": "Cô thừa nhận “机会是不错” (cơ hội đúng là tốt)."
+        },
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-01",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 1,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-01.mp3",
+    "transcript": "W: 师傅，我要去火车站，大概多长时间能到？\nM: 平时二十分钟就够了，不过现在路上车多，恐怕要四十分钟。\nN: 问：现在去火车站大概需要多长时间？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-01-1",
+        "prompt": "现在去火车站大概需要多长时间？",
+        "options": [
+          "两个小时",
+          "四十分钟",
+          "二十分钟",
+          "一个小时"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Hội thoại không nhắc đến hai tiếng.",
+          "2": "二十分钟 là thời gian lúc bình thường (平时二十分钟就够了), không phải lúc này.",
+          "3": "Hội thoại không nhắc đến một tiếng."
+        },
+        "explanation": "Người đàn ông nói 现在路上车多，恐怕要四十分钟: hiện giờ đường đông nên mất khoảng bốn mươi phút.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-02",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-02.mp3",
+    "transcript": "M: 这套房子怎么样？离你公司很近，走路十分钟就到。\nW: 近是挺近的，可是窗户外边就是大马路，晚上肯定睡不好。\nN: 问：女的觉得这套房子有什么问题？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-02-1",
+        "prompt": "女的觉得这套房子有什么问题？",
+        "options": [
+          "房间太小",
+          "房租太贵",
+          "离公司远",
+          "太吵了"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Hội thoại không nhắc đến diện tích phòng.",
+          "1": "Hội thoại không nhắc đến tiền thuê nhà.",
+          "2": "Ngược lại, nhà gần công ty (走路十分钟就到) và người nữ cũng đồng ý là gần."
+        },
+        "explanation": "Người nữ nói 窗户外边就是大马路，晚上肯定睡不好: ngoài cửa sổ là đường lớn, tối sẽ ngủ không ngon, tức là nhà ồn.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-03",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-03.mp3",
+    "transcript": "W: 你怎么把电脑关了又开，开了又关？\nM: 这个网页半天打不开，我想重新试试，看看是不是网络的问题。\nN: 问：男的遇到了什么问题？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-03-1",
+        "prompt": "男的遇到了什么问题？",
+        "options": [
+          "忘了密码",
+          "网页打不开",
+          "电脑坏了",
+          "手机没电了"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Không nhắc đến mật khẩu.",
+          "2": "Anh ấy chỉ khởi động lại để thử, nghi là do mạng chứ không nói máy tính hỏng.",
+          "3": "Đang nói về máy tính, không phải điện thoại hết pin."
+        },
+        "explanation": "Người đàn ông nói 这个网页半天打不开: trang web mãi không mở được.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-04",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-04.mp3",
+    "transcript": "M: 你最近周末总去公园，是去锻炼身体吗？\nW: 不是，我最近喜欢上了照相，公园里的花和鸟都很漂亮。\nN: 问：女的最近喜欢上了什么？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-04-1",
+        "prompt": "女的最近喜欢上了什么？",
+        "options": [
+          "画画儿",
+          "跑步",
+          "养鸟",
+          "照相"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Không nhắc đến vẽ tranh.",
+          "1": "Người nam đoán cô đi tập thể dục nhưng cô trả lời 不是.",
+          "2": "Chim là đối tượng cô chụp ảnh, cô không nuôi chim."
+        },
+        "explanation": "Người nữ nói 我最近喜欢上了照相: gần đây cô mê chụp ảnh.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-05",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-05.mp3",
+    "transcript": "W: 先生，您的行李箱超重了五公斤。\nM: 那我拿出几本书，放到随身带的包里吧。\nN: 问：他们最可能在哪儿？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-05-1",
+        "prompt": "他们最可能在哪儿？",
+        "options": [
+          "宾馆",
+          "机场",
+          "书店",
+          "商场"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Khách sạn không cân hành lý và báo quá cân.",
+          "2": "Sách chỉ là đồ lấy ra khỏi vali, không phải đang mua sách.",
+          "3": "Trong trung tâm thương mại không có chuyện vali quá cân."
+        },
+        "explanation": "Vali quá cân (行李箱超重了) và chuyển bớt đồ sang túi xách tay là tình huống làm thủ tục ở sân bay.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-06",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-06.mp3",
+    "transcript": "M: 超市的塑料袋也就几毛钱，买一个吧。\nW: 不用了，我包里带着布袋子呢，这样能少一些污染。\nN: 问：关于女的，可以知道什么？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-06-1",
+        "prompt": "关于女的，可以知道什么？",
+        "options": [
+          "想买个新包",
+          "自己带了袋子",
+          "在超市工作",
+          "忘了带钱"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "包 ở đây là túi cô đang mang theo, không phải muốn mua mới.",
+          "2": "Không có thông tin nào cho thấy cô làm ở siêu thị.",
+          "3": "Không nói cô quên tiền; cô không mua vì đã có túi."
+        },
+        "explanation": "Người nữ nói 我包里带着布袋子呢: trong túi cô đã mang sẵn túi vải.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-07",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-07.mp3",
+    "transcript": "W: 你不是说今天开车来吗？怎么坐地铁了？\nM: 别提了，我的车昨天被邻居借走了，要到周末才能还给我。\nN: 问：男的今天为什么没开车？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-07-1",
+        "prompt": "男的今天为什么没开车？",
+        "options": [
+          "车借给别人了",
+          "没地方停车",
+          "路上堵车",
+          "车出了问题"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không nhắc đến chỗ đỗ xe.",
+          "2": "Không nhắc đến tắc đường.",
+          "3": "Xe không hỏng, chỉ là đã cho mượn."
+        },
+        "explanation": "Người đàn ông nói 我的车昨天被邻居借走了: xe bị hàng xóm mượn từ hôm qua.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-08",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-08.mp3",
+    "transcript": "W: 喂，您好，我在网上看到您有一套房子要出租。\nM: 对，就是学校东门旁边那套，有两个房间。\nW: 房租能便宜点儿吗？我还是个学生。\nM: 如果你能一次交半年的钱，每个月可以少收两百。\nN: 问：怎样才能让房租便宜一些？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-08-1",
+        "prompt": "怎样才能让房租便宜一些？",
+        "options": [
+          "出示学生证",
+          "找人一起住",
+          "自己打扫房间",
+          "一次交半年钱"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Cô nói mình là sinh viên, nhưng chủ nhà không lấy đó làm điều kiện giảm giá.",
+          "1": "Không nhắc đến việc ở ghép.",
+          "2": "Không nhắc đến việc dọn phòng."
+        },
+        "explanation": "Chủ nhà nói 如果你能一次交半年的钱，每个月可以少收两百: trả một lần nửa năm thì mỗi tháng bớt hai trăm.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-09",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-09.mp3",
+    "transcript": "M: 放假去哪儿玩儿，你想好了吗？\nW: 本来想去海边，可是机票太贵了。\nM: 那咱们坐火车去爬山怎么样？又省钱，风景又好。\nW: 行，我这就上网看看火车票。\nN: 问：女的接下来要做什么？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-09-1",
+        "prompt": "女的接下来要做什么？",
+        "options": [
+          "预订飞机票",
+          "去买爬山鞋",
+          "上网查火车票",
+          "联系旅行社"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Cô thấy vé máy bay quá đắt nên đã bỏ ý định đi biển.",
+          "1": "Không nhắc đến việc mua giày leo núi.",
+          "3": "Không nhắc đến công ty du lịch."
+        },
+        "explanation": "Người nữ nói 我这就上网看看火车票: cô lên mạng xem vé tàu ngay.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-10",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-10.mp3",
+    "transcript": "W: 小刘，听说你羽毛球打得很不错。\nM: 一般吧，上大学的时候经常打。\nW: 公司下个月有场比赛，我们正好少一个人，你来吧。\nM: 好久没打了，那我得先好好儿练习练习。\nN: 问：男的是什么意思？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-10-1",
+        "prompt": "男的是什么意思？",
+        "options": [
+          "只想去看比赛",
+          "对打球没兴趣",
+          "下个月要出差",
+          "愿意参加比赛"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Anh định luyện tập để thi đấu, không phải chỉ đến xem.",
+          "1": "Anh không từ chối vì thiếu hứng thú; anh còn định luyện tập.",
+          "2": "Không nhắc đến việc đi công tác."
+        },
+        "explanation": "Câu 那我得先好好儿练习练习 cho thấy anh nhận lời, chỉ cần luyện tập trước.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-11",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-11.mp3",
+    "transcript": "M: 妈，您看什么呢？这么认真。\nW: 网上的做菜节目，一个师傅在教怎么做鱼。\nM: 您以前不是总说上网浪费时间吗？\nW: 那是以前，现在我发现网上能学到不少东西。\nN: 问：女的现在觉得上网怎么样？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-11-1",
+        "prompt": "女的现在觉得上网怎么样？",
+        "options": [
+          "对眼睛不好",
+          "学起来很难",
+          "很有用处",
+          "浪费时间"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Không nhắc đến ảnh hưởng tới mắt.",
+          "1": "Bà không nói việc lên mạng khó học.",
+          "3": "Đó là suy nghĩ trước đây của bà (以前), không phải hiện tại."
+        },
+        "explanation": "Người mẹ nói 现在我发现网上能学到不少东西: giờ bà thấy trên mạng học được nhiều điều, tức là có ích.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-12",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-12.mp3",
+    "transcript": "W: 你拿着这些旧电池，要扔到哪儿去？\nM: 楼下的垃圾桶啊。\nW: 别，旧电池会污染环境，小区门口有专门回收的地方。\nM: 原来是这样，那我一会儿出门的时候带过去。\nN: 问：男的打算怎么处理旧电池？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-12-1",
+        "prompt": "男的打算怎么处理旧电池？",
+        "options": [
+          "交给女的处理",
+          "送到回收的地方",
+          "扔进楼下垃圾桶",
+          "先留着继续用"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Anh nói tự mình mang đi, không nhờ cô.",
+          "2": "Đó là ý định ban đầu, người nữ đã ngăn lại và anh đã đổi ý.",
+          "3": "Pin đã cũ và sắp được đem bỏ, không nói dùng tiếp."
+        },
+        "explanation": "Người nữ cho biết cổng khu nhà có chỗ thu gom, người đàn ông đáp 我一会儿出门的时候带过去: lát nữa ra ngoài sẽ mang đến đó.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-13",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-13.mp3",
+    "transcript": "M: 麻烦您，前面路口能停一下吗？\nW: 路口不让停车，过了红绿灯，我给您停在银行门口吧。\nM: 好的，一共多少钱？\nW: 三十二块，您用手机付就行。\nN: 问：他们最可能是什么关系？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-13-1",
+        "prompt": "他们最可能是什么关系？",
+        "options": [
+          "房东和房客",
+          "导游和游客",
+          "职员和顾客",
+          "司机和乘客"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Không liên quan đến thuê nhà.",
+          "1": "Người nữ là người dừng xe và thu tiền cuốc xe, không phải hướng dẫn viên.",
+          "2": "银行 chỉ là mốc để dừng xe, họ không giao dịch tại ngân hàng."
+        },
+        "explanation": "Yêu cầu dừng xe (能停一下吗), trả lời 我给您停在银行门口 rồi tính tiền: đây là tài xế và hành khách.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-l1-14",
+    "type": "listening_group",
+    "skill": "listening",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.listening.L1",
+    "audio": "audio/hsk4/hsk-m2-l1-14.mp3",
+    "transcript": "W: 您好，我昨晚住在你们宾馆，好像把东西忘在房间里了。\nM: 请问您住几号房间？忘了什么东西？\nW: 五零八房间，是一副眼镜。\nM: 服务员打扫房间时发现了，您来一层取就可以了。\nN: 问：关于女的，可以知道什么？",
+    "plays": 1,
+    "questions": [
+      {
+        "id": "hsk-m2-l1-14-1",
+        "prompt": "关于女的，可以知道什么？",
+        "options": [
+          "把钱包丢了",
+          "想换一个房间",
+          "眼镜忘在宾馆了",
+          "打算多住一天"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đồ cô để quên là kính, không phải ví.",
+          "1": "Cô đã ở từ tối qua và gọi lại để hỏi đồ bỏ quên, không xin đổi phòng.",
+          "3": "Không nhắc đến việc ở thêm."
+        },
+        "explanation": "Cô nói 把东西忘在房间里了 và đó là 一副眼镜: cô để quên kính ở khách sạn.",
+        "theoryTags": [
+          "ZH-SK-HSK4-L1"
+        ]
+      }
+    ]
+  }
+]

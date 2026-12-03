@@ -1,0 +1,977 @@
+{
+  "id": "l02-school",
+  "objectives": [
+    "Dùng **敢 / 不敢 / 敢不敢** để nói dám hay không dám làm gì.",
+    "Chọn đúng đại từ **各、各位、各种、任何、此** và các phó từ tần suất **重新、往往、偶尔、再次、老（是）**.",
+    "Sắp xếp ý mạch lạc bằng **首先……，其次……** (liệt kê) và **首先……，然后……** (trình tự hành động).",
+    "Nói câu khen / phê bình theo mẫu **表扬 / 批评 + người + việc người đó làm**.",
+    "Nắm 61 từ về **trường học và thi cử**, tránh bẫy Hán Việt (博士, 教师, 分数).",
+    "Viết đoạn văn **≥ 80 chữ** (Viết P2) và trả lời câu hỏi nói (回答问题) về việc học."
+  ],
+  "warmUp": "Hãy nhớ lại một kỳ thi quan trọng của bạn: **trước hết** bạn làm gì để chuẩn bị, **sau đó** làm gì? Có lần nào thầy cô **khen** hoặc **phê bình** bạn không? Thử nghĩ xem câu \"Mình **không dám** nói tiếng Trung\" nói thế nào.",
+  "vocab": [
+    {
+      "id": "l02-v01",
+      "word": "高考",
+      "pos": "n",
+      "pinyin": "gāokǎo",
+      "hanViet": "cao khảo",
+      "meaning": "kỳ thi đại học (ở Trung Quốc)",
+      "example": "为了准备高考，他每天学习到很晚。",
+      "exampleTranslation": "Để chuẩn bị thi đại học, ngày nào cậu ấy cũng học đến rất muộn.",
+      "collocations": [
+        "参加高考",
+        "高考成绩"
+      ]
+    },
+    {
+      "id": "l02-v02",
+      "word": "报名",
+      "pos": "v",
+      "pinyin": "bàomíng",
+      "hanViet": "báo danh",
+      "meaning": "đăng ký, ghi danh (tham gia)",
+      "example": "我已经报名参加下个月的汉语考试了。",
+      "exampleTranslation": "Tôi đã đăng ký tham gia kỳ thi tiếng Hán tháng sau rồi.",
+      "collocations": [
+        "报名参加",
+        "网上报名"
+      ]
+    },
+    {
+      "id": "l02-v03",
+      "word": "报考",
+      "pos": "v",
+      "pinyin": "bàokǎo",
+      "hanViet": "báo khảo",
+      "meaning": "đăng ký dự thi (vào trường, ngành, kỳ thi)",
+      "example": "我打算报考北京的一所大学。",
+      "exampleTranslation": "Tôi định đăng ký thi vào một trường đại học ở Bắc Kinh.",
+      "collocations": [
+        "报考大学",
+        "报考研究生"
+      ]
+    },
+    {
+      "id": "l02-v04",
+      "word": "考生",
+      "pos": "n",
+      "pinyin": "kǎoshēng",
+      "hanViet": "khảo sinh",
+      "meaning": "thí sinh",
+      "example": "请各位考生把手机关上。",
+      "exampleTranslation": "Đề nghị các thí sinh tắt điện thoại.",
+      "collocations": [
+        "各位考生",
+        "很多考生"
+      ]
+    },
+    {
+      "id": "l02-v05",
+      "word": "笔试",
+      "pos": "n",
+      "pinyin": "bǐshì",
+      "hanViet": "bút thí",
+      "meaning": "thi viết",
+      "example": "笔试通过以后，还要参加口语考试。",
+      "exampleTranslation": "Sau khi qua phần thi viết, còn phải dự thi nói.",
+      "collocations": [
+        "参加笔试",
+        "笔试成绩"
+      ]
+    },
+    {
+      "id": "l02-v06",
+      "word": "口语",
+      "pos": "n",
+      "pinyin": "kǒuyǔ",
+      "hanViet": "khẩu ngữ",
+      "meaning": "khẩu ngữ, kỹ năng nói",
+      "example": "多跟中国朋友聊天可以提高口语。",
+      "exampleTranslation": "Trò chuyện nhiều với bạn Trung Quốc có thể nâng cao khả năng nói.",
+      "collocations": [
+        "口语考试",
+        "练习口语"
+      ]
+    },
+    {
+      "id": "l02-v07",
+      "word": "听力",
+      "pos": "n",
+      "pinyin": "tīnglì",
+      "hanViet": "thính lực",
+      "meaning": "kỹ năng nghe; phần thi nghe; thính lực",
+      "example": "我的听力不太好，所以每天都听汉语广播。",
+      "exampleTranslation": "Kỹ năng nghe của tôi chưa tốt nên ngày nào cũng nghe đài tiếng Hán.",
+      "collocations": [
+        "听力考试",
+        "提高听力"
+      ]
+    },
+    {
+      "id": "l02-v08",
+      "word": "语法",
+      "pos": "n",
+      "pinyin": "yǔfǎ",
+      "hanViet": "ngữ pháp",
+      "meaning": "ngữ pháp",
+      "example": "这本书里的语法讲得很清楚。",
+      "exampleTranslation": "Ngữ pháp trong cuốn sách này được giảng rất rõ ràng.",
+      "collocations": [
+        "语法问题",
+        "学习语法"
+      ]
+    },
+    {
+      "id": "l02-v09",
+      "word": "词语",
+      "pos": "n",
+      "pinyin": "cíyǔ",
+      "hanViet": "từ ngữ",
+      "meaning": "từ ngữ",
+      "example": "考试以前，我把学过的词语又复习了一遍。",
+      "exampleTranslation": "Trước khi thi, tôi ôn lại một lượt các từ ngữ đã học.",
+      "collocations": [
+        "常用词语",
+        "解释词语"
+      ]
+    },
+    {
+      "id": "l02-v10",
+      "word": "作文",
+      "pos": "n",
+      "pinyin": "zuòwén",
+      "hanViet": "tác văn",
+      "meaning": "bài tập làm văn, bài viết",
+      "example": "老师让我们写一篇关于学校生活的作文。",
+      "exampleTranslation": "Thầy giáo bảo chúng tôi viết một bài văn về cuộc sống ở trường.",
+      "collocations": [
+        "写作文",
+        "一篇作文"
+      ]
+    },
+    {
+      "id": "l02-v11",
+      "word": "试题",
+      "pos": "n",
+      "pinyin": "shìtí",
+      "hanViet": "thí đề",
+      "meaning": "đề thi, câu hỏi thi",
+      "example": "这次的试题比上次难一些。",
+      "exampleTranslation": "Đề thi lần này khó hơn lần trước một chút.",
+      "collocations": [
+        "考试试题",
+        "一道试题"
+      ]
+    },
+    {
+      "id": "l02-v12",
+      "word": "答",
+      "pos": "v",
+      "pinyin": "dá",
+      "hanViet": "đáp",
+      "meaning": "trả lời, làm (bài thi)",
+      "example": "时间快到了，我还有两个题没答完。",
+      "exampleTranslation": "Sắp hết giờ rồi mà tôi còn hai câu chưa làm xong.",
+      "collocations": [
+        "回答问题",
+        "答对了"
+      ]
+    },
+    {
+      "id": "l02-v13",
+      "word": "答案",
+      "pos": "n",
+      "pinyin": "dá’àn",
+      "hanViet": "đáp án",
+      "meaning": "đáp án, câu trả lời",
+      "example": "做完以后，请对一下答案。",
+      "exampleTranslation": "Làm xong, hãy đối chiếu đáp án.",
+      "collocations": [
+        "正确答案",
+        "找到答案"
+      ]
+    },
+    {
+      "id": "l02-v14",
+      "word": "分数",
+      "pos": "n",
+      "pinyin": "fēnshù",
+      "hanViet": "phân số",
+      "meaning": "điểm số (trong toán còn nghĩa là phân số)",
+      "example": "分数不是最重要的，学到知识才重要。",
+      "exampleTranslation": "Điểm số không phải quan trọng nhất, học được kiến thức mới quan trọng.",
+      "collocations": [
+        "考试分数",
+        "分数很高"
+      ]
+    },
+    {
+      "id": "l02-v15",
+      "word": "合格",
+      "pos": "adj",
+      "pinyin": "hégé",
+      "hanViet": "hợp cách",
+      "meaning": "đạt yêu cầu, đạt (thi đỗ)",
+      "example": "他认真准备了两个月，考试终于合格了。",
+      "exampleTranslation": "Cậu ấy chuẩn bị nghiêm túc hai tháng, cuối cùng đã thi đạt.",
+      "collocations": [
+        "成绩合格",
+        "不合格"
+      ]
+    },
+    {
+      "id": "l02-v16",
+      "word": "期中",
+      "pos": "n",
+      "pinyin": "qīzhōng",
+      "hanViet": "kỳ trung",
+      "meaning": "giữa học kỳ",
+      "example": "期中考试以后，学校开了一次家长会。",
+      "exampleTranslation": "Sau kỳ thi giữa kỳ, trường tổ chức một buổi họp phụ huynh.",
+      "collocations": [
+        "期中考试",
+        "期中成绩"
+      ]
+    },
+    {
+      "id": "l02-v17",
+      "word": "期末",
+      "pos": "n",
+      "pinyin": "qīmò",
+      "hanViet": "kỳ mạt",
+      "meaning": "cuối học kỳ",
+      "example": "快到期末了，图书馆里的人越来越多。",
+      "exampleTranslation": "Sắp đến cuối kỳ, người trong thư viện ngày càng đông.",
+      "collocations": [
+        "期末考试",
+        "期末成绩"
+      ]
+    },
+    {
+      "id": "l02-v18",
+      "word": "入学",
+      "pos": "v",
+      "pinyin": "rùxué",
+      "hanViet": "nhập học",
+      "meaning": "nhập học, vào trường",
+      "example": "新生入学那天，学校里特别热闹。",
+      "exampleTranslation": "Hôm tân sinh viên nhập học, trong trường đặc biệt náo nhiệt.",
+      "collocations": [
+        "入学考试",
+        "办理入学"
+      ]
+    },
+    {
+      "id": "l02-v19",
+      "word": "毕业",
+      "pos": "v",
+      "pinyin": "bìyè",
+      "hanViet": "tất nghiệp",
+      "meaning": "tốt nghiệp",
+      "example": "我哥哥大学毕业以后当了老师。",
+      "exampleTranslation": "Anh tôi tốt nghiệp đại học xong thì làm giáo viên.",
+      "collocations": [
+        "大学毕业",
+        "毕业以后"
+      ]
+    },
+    {
+      "id": "l02-v20",
+      "word": "毕业生",
+      "pos": "n",
+      "pinyin": "bìyèshēng",
+      "hanViet": "tất nghiệp sinh",
+      "meaning": "sinh viên/học sinh tốt nghiệp",
+      "example": "很多公司来我们学校找毕业生。",
+      "exampleTranslation": "Nhiều công ty đến trường tôi tuyển sinh viên tốt nghiệp.",
+      "collocations": [
+        "大学毕业生",
+        "应届毕业生"
+      ]
+    },
+    {
+      "id": "l02-v21",
+      "word": "本科",
+      "pos": "n",
+      "pinyin": "běnkē",
+      "hanViet": "bản khoa",
+      "meaning": "hệ đại học (chính quy, cử nhân)",
+      "example": "他本科学的是历史，现在想换一个专业。",
+      "exampleTranslation": "Bậc đại học anh ấy học lịch sử, giờ muốn đổi chuyên ngành.",
+      "collocations": [
+        "本科生",
+        "本科毕业"
+      ]
+    },
+    {
+      "id": "l02-v22",
+      "word": "研究生",
+      "pos": "n",
+      "pinyin": "yánjiūshēng",
+      "hanViet": "nghiên cứu sinh",
+      "meaning": "học viên sau đại học (thạc sĩ, tiến sĩ)",
+      "example": "姐姐正在准备研究生考试。",
+      "exampleTranslation": "Chị tôi đang chuẩn bị thi cao học.",
+      "collocations": [
+        "读研究生",
+        "考研究生"
+      ]
+    },
+    {
+      "id": "l02-v23",
+      "word": "硕士",
+      "pos": "n",
+      "pinyin": "shuòshì",
+      "hanViet": "thạc sĩ",
+      "meaning": "thạc sĩ",
+      "example": "她打算毕业以后继续读硕士。",
+      "exampleTranslation": "Cô ấy định tốt nghiệp xong sẽ học tiếp thạc sĩ.",
+      "collocations": [
+        "硕士研究生",
+        "读硕士"
+      ]
+    },
+    {
+      "id": "l02-v24",
+      "word": "博士",
+      "pos": "n",
+      "pinyin": "bóshì",
+      "hanViet": "bác sĩ",
+      "meaning": "tiến sĩ (KHÔNG phải bác sĩ chữa bệnh)",
+      "example": "王老师是经济学博士。",
+      "exampleTranslation": "Thầy Vương là tiến sĩ kinh tế học.",
+      "collocations": [
+        "读博士",
+        "博士研究生"
+      ]
+    },
+    {
+      "id": "l02-v25",
+      "word": "学院",
+      "pos": "n",
+      "pinyin": "xuéyuàn",
+      "hanViet": "học viện",
+      "meaning": "học viện, trường/khoa trực thuộc đại học",
+      "example": "我们学院有很多留学生。",
+      "exampleTranslation": "Học viện chúng tôi có nhiều lưu học sinh.",
+      "collocations": [
+        "语言学院",
+        "学院图书馆"
+      ]
+    },
+    {
+      "id": "l02-v26",
+      "word": "院长",
+      "pos": "n",
+      "pinyin": "yuànzhǎng",
+      "hanViet": "viện trưởng",
+      "meaning": "viện trưởng, trưởng khoa; giám đốc (bệnh viện)",
+      "example": "开学那天，院长对新同学表示欢迎。",
+      "exampleTranslation": "Ngày khai giảng, viện trưởng bày tỏ lời chào mừng các bạn mới.",
+      "collocations": [
+        "学院院长",
+        "医院院长"
+      ]
+    },
+    {
+      "id": "l02-v27",
+      "word": "教授",
+      "pos": "n",
+      "pinyin": "jiàoshòu",
+      "hanViet": "giáo thụ",
+      "meaning": "giáo sư",
+      "example": "这位教授的课很受学生欢迎。",
+      "exampleTranslation": "Giờ học của vị giáo sư này rất được sinh viên yêu thích.",
+      "collocations": [
+        "大学教授",
+        "张教授"
+      ]
+    },
+    {
+      "id": "l02-v28",
+      "word": "教师",
+      "pos": "n",
+      "pinyin": "jiàoshī",
+      "hanViet": "giáo sư",
+      "meaning": "giáo viên, nhà giáo (KHÔNG phải \"giáo sư\")",
+      "example": "我母亲是一名中学教师。",
+      "exampleTranslation": "Mẹ tôi là một giáo viên trung học.",
+      "collocations": [
+        "一名教师",
+        "教师节"
+      ]
+    },
+    {
+      "id": "l02-v29",
+      "word": "师生",
+      "pos": "n",
+      "pinyin": "shīshēng",
+      "hanViet": "sư sinh",
+      "meaning": "thầy và trò",
+      "example": "运动会那天，全校师生都来到了操场。",
+      "exampleTranslation": "Hôm hội thao, thầy trò toàn trường đều ra sân vận động.",
+      "collocations": [
+        "全校师生",
+        "师生关系"
+      ]
+    },
+    {
+      "id": "l02-v30",
+      "word": "教学",
+      "pos": "n",
+      "pinyin": "jiàoxué",
+      "hanViet": "giáo học",
+      "meaning": "việc dạy học, giảng dạy",
+      "example": "这位老师的教学方法很特别。",
+      "exampleTranslation": "Phương pháp giảng dạy của thầy này rất đặc biệt.",
+      "collocations": [
+        "教学方法",
+        "教学楼"
+      ]
+    },
+    {
+      "id": "l02-v31",
+      "word": "教育",
+      "pos": "n/v",
+      "pinyin": "jiàoyù",
+      "hanViet": "giáo dục",
+      "meaning": "giáo dục; dạy dỗ",
+      "example": "父母都很重视孩子的教育。",
+      "exampleTranslation": "Cha mẹ đều rất coi trọng việc giáo dục con cái.",
+      "collocations": [
+        "接受教育",
+        "教育孩子"
+      ]
+    },
+    {
+      "id": "l02-v32",
+      "word": "课程",
+      "pos": "n",
+      "pinyin": "kèchéng",
+      "hanViet": "khóa trình",
+      "meaning": "môn học, chương trình học",
+      "example": "这个学期的课程安排得很满。",
+      "exampleTranslation": "Chương trình học kỳ này xếp rất kín.",
+      "collocations": [
+        "选课程",
+        "课程安排"
+      ]
+    },
+    {
+      "id": "l02-v33",
+      "word": "课堂",
+      "pos": "n",
+      "pinyin": "kètáng",
+      "hanViet": "khóa đường",
+      "meaning": "lớp học, giờ học trên lớp",
+      "example": "他在课堂上总是积极回答问题。",
+      "exampleTranslation": "Cậu ấy luôn tích cực trả lời câu hỏi trong giờ học.",
+      "collocations": [
+        "课堂上",
+        "课堂练习"
+      ]
+    },
+    {
+      "id": "l02-v34",
+      "word": "功课",
+      "pos": "n",
+      "pinyin": "gōngkè",
+      "hanViet": "công khóa",
+      "meaning": "bài vở, bài học; bài tập",
+      "example": "做完功课以后，我才可以看电视。",
+      "exampleTranslation": "Làm xong bài vở tôi mới được xem tivi.",
+      "collocations": [
+        "做功课",
+        "功课很多"
+      ]
+    },
+    {
+      "id": "l02-v35",
+      "word": "预习",
+      "pos": "v",
+      "pinyin": "yùxí",
+      "hanViet": "dự tập",
+      "meaning": "chuẩn bị bài trước",
+      "example": "每天晚上我都预习第二天的生词。",
+      "exampleTranslation": "Tối nào tôi cũng xem trước từ mới của hôm sau.",
+      "collocations": [
+        "预习生词",
+        "预习课文"
+      ]
+    },
+    {
+      "id": "l02-v36",
+      "word": "自习",
+      "pos": "v",
+      "pinyin": "zìxí",
+      "hanViet": "tự tập",
+      "meaning": "tự ôn, tự học bài (trong giờ, tại trường)",
+      "example": "吃完晚饭，我们常去教室自习。",
+      "exampleTranslation": "Ăn tối xong, chúng tôi thường đến phòng học tự ôn bài.",
+      "collocations": [
+        "上自习",
+        "自习室"
+      ]
+    },
+    {
+      "id": "l02-v37",
+      "word": "自学",
+      "pos": "v",
+      "pinyin": "zìxué",
+      "hanViet": "tự học",
+      "meaning": "tự học (không có thầy dạy)",
+      "example": "他自学了两年汉语，现在说得很流利。",
+      "exampleTranslation": "Anh ấy tự học tiếng Hán hai năm, giờ nói rất lưu loát.",
+      "collocations": [
+        "自学汉语",
+        "自学能力"
+      ]
+    },
+    {
+      "id": "l02-v38",
+      "word": "点名",
+      "pos": "v",
+      "pinyin": "diǎnmíng",
+      "hanViet": "điểm danh",
+      "meaning": "điểm danh; gọi đích danh",
+      "example": "上课以前，老师先点名。",
+      "exampleTranslation": "Trước khi vào bài, thầy giáo điểm danh trước.",
+      "collocations": [
+        "上课点名",
+        "被点名"
+      ]
+    },
+    {
+      "id": "l02-v39",
+      "word": "操场",
+      "pos": "n",
+      "pinyin": "cāochǎng",
+      "hanViet": "thao trường",
+      "meaning": "sân tập, sân thể dục của trường",
+      "example": "下课以后，很多学生在操场上跑步。",
+      "exampleTranslation": "Tan học, nhiều học sinh chạy bộ trên sân thể dục.",
+      "collocations": [
+        "在操场上",
+        "学校操场"
+      ]
+    },
+    {
+      "id": "l02-v40",
+      "word": "食堂",
+      "pos": "n",
+      "pinyin": "shítáng",
+      "hanViet": "thực đường",
+      "meaning": "nhà ăn, căng tin",
+      "example": "我们学校食堂的菜又便宜又好吃。",
+      "exampleTranslation": "Món ăn ở nhà ăn trường tôi vừa rẻ vừa ngon.",
+      "collocations": [
+        "学校食堂",
+        "去食堂吃饭"
+      ]
+    },
+    {
+      "id": "l02-v41",
+      "word": "学费",
+      "pos": "n",
+      "pinyin": "xuéfèi",
+      "hanViet": "học phí",
+      "meaning": "học phí",
+      "example": "这所大学的学费不太高。",
+      "exampleTranslation": "Học phí của trường đại học này không cao lắm.",
+      "collocations": [
+        "交学费",
+        "学费很贵"
+      ]
+    },
+    {
+      "id": "l02-v42",
+      "word": "奖学金",
+      "pos": "n",
+      "pinyin": "jiǎngxuéjīn",
+      "hanViet": "tưởng học kim",
+      "meaning": "học bổng",
+      "example": "他成绩很好，每年都能拿到奖学金。",
+      "exampleTranslation": "Thành tích cậu ấy rất tốt, năm nào cũng được học bổng.",
+      "collocations": [
+        "拿奖学金",
+        "申请奖学金"
+      ]
+    },
+    {
+      "id": "l02-v43",
+      "word": "寒假",
+      "pos": "n",
+      "pinyin": "hánjià",
+      "hanViet": "hàn giả",
+      "meaning": "kỳ nghỉ đông",
+      "example": "寒假的时候，我回家陪父母过春节。",
+      "exampleTranslation": "Kỳ nghỉ đông, tôi về nhà đón Tết cùng bố mẹ.",
+      "collocations": [
+        "放寒假",
+        "寒假生活"
+      ]
+    },
+    {
+      "id": "l02-v44",
+      "word": "暑假",
+      "pos": "n",
+      "pinyin": "shǔjià",
+      "hanViet": "thử giả",
+      "meaning": "kỳ nghỉ hè",
+      "example": "这个暑假我想去南方旅游。",
+      "exampleTranslation": "Nghỉ hè này tôi muốn đi du lịch miền Nam.",
+      "collocations": [
+        "放暑假",
+        "暑假计划"
+      ]
+    },
+    {
+      "id": "l02-v45",
+      "word": "表扬",
+      "pos": "v",
+      "pinyin": "biǎoyáng",
+      "hanViet": "biểu dương",
+      "meaning": "khen ngợi, biểu dương",
+      "example": "老师表扬他主动帮助同学。",
+      "exampleTranslation": "Thầy giáo khen cậu ấy chủ động giúp đỡ bạn học.",
+      "collocations": [
+        "受到表扬",
+        "表扬学生"
+      ]
+    },
+    {
+      "id": "l02-v46",
+      "word": "批评",
+      "pos": "v",
+      "pinyin": "pīpíng",
+      "hanViet": "phê bình",
+      "meaning": "phê bình, la mắng",
+      "example": "经理批评他上班常常迟到。",
+      "exampleTranslation": "Giám đốc phê bình anh ấy đi làm hay muộn.",
+      "collocations": [
+        "受到批评",
+        "批评学生"
+      ]
+    },
+    {
+      "id": "l02-v47",
+      "word": "敢",
+      "pos": "v",
+      "pinyin": "gǎn",
+      "hanViet": "cảm",
+      "meaning": "dám",
+      "example": "刚来中国的时候，我不敢开口说汉语。",
+      "exampleTranslation": "Hồi mới đến Trung Quốc, tôi không dám mở miệng nói tiếng Hán.",
+      "collocations": [
+        "不敢说",
+        "敢不敢"
+      ]
+    },
+    {
+      "id": "l02-v48",
+      "word": "各",
+      "pos": "pron",
+      "pinyin": "gè",
+      "hanViet": "các",
+      "meaning": "mỗi (từng cái khác nhau), các",
+      "example": "各班的成绩都不错。",
+      "exampleTranslation": "Thành tích của các lớp đều khá tốt.",
+      "collocations": [
+        "各班",
+        "各国"
+      ]
+    },
+    {
+      "id": "l02-v49",
+      "word": "各个",
+      "pos": "pron",
+      "pinyin": "gègè",
+      "hanViet": "các cá",
+      "meaning": "từng cái một, mọi (cái)",
+      "example": "学校的各个地方都很干净。",
+      "exampleTranslation": "Mọi nơi trong trường đều rất sạch.",
+      "collocations": [
+        "各个国家",
+        "各个方面"
+      ]
+    },
+    {
+      "id": "l02-v50",
+      "word": "各位",
+      "pos": "pron",
+      "pinyin": "gèwèi",
+      "hanViet": "các vị",
+      "meaning": "các vị, quý vị (lịch sự)",
+      "example": "各位老师，大家好！",
+      "exampleTranslation": "Chào các thầy cô!",
+      "collocations": [
+        "各位同学",
+        "各位来宾"
+      ]
+    },
+    {
+      "id": "l02-v51",
+      "word": "各种",
+      "pos": "pron",
+      "pinyin": "gèzhǒng",
+      "hanViet": "các chủng",
+      "meaning": "các loại, đủ loại",
+      "example": "图书馆里有各种杂志。",
+      "exampleTranslation": "Trong thư viện có đủ loại tạp chí.",
+      "collocations": [
+        "各种活动",
+        "各种各样"
+      ]
+    },
+    {
+      "id": "l02-v52",
+      "word": "任何",
+      "pos": "pron",
+      "pinyin": "rènhé",
+      "hanViet": "nhậm hà",
+      "meaning": "bất kỳ, bất cứ",
+      "example": "考试时不能用任何词典。",
+      "exampleTranslation": "Khi thi không được dùng bất kỳ từ điển nào.",
+      "collocations": [
+        "任何人",
+        "任何问题"
+      ]
+    },
+    {
+      "id": "l02-v53",
+      "word": "此",
+      "pos": "pron",
+      "pinyin": "cǐ",
+      "hanViet": "thử",
+      "meaning": "này, đây (văn viết)",
+      "example": "他去年来过这里，此后再没回来。",
+      "exampleTranslation": "Năm ngoái anh ấy từng đến đây, từ đó về sau không trở lại nữa.",
+      "collocations": [
+        "因此",
+        "从此"
+      ]
+    },
+    {
+      "id": "l02-v54",
+      "word": "重",
+      "pos": "adv",
+      "pinyin": "chóng",
+      "hanViet": "trùng",
+      "meaning": "(làm) lại, lần nữa",
+      "example": "这个字写错了，请重写一遍。",
+      "exampleTranslation": "Chữ này viết sai rồi, hãy viết lại một lần.",
+      "collocations": [
+        "重写",
+        "重做"
+      ]
+    },
+    {
+      "id": "l02-v55",
+      "word": "重新",
+      "pos": "adv",
+      "pinyin": "chóngxīn",
+      "hanViet": "trùng tân",
+      "meaning": "lại từ đầu, làm lại (theo cách mới)",
+      "example": "电脑坏了，我只好重新写那篇作文。",
+      "exampleTranslation": "Máy tính hỏng, tôi đành viết lại bài văn đó từ đầu.",
+      "collocations": [
+        "重新开始",
+        "重新考虑"
+      ]
+    },
+    {
+      "id": "l02-v56",
+      "word": "再次",
+      "pos": "adv",
+      "pinyin": "zàicì",
+      "hanViet": "tái thứ",
+      "meaning": "một lần nữa (trang trọng)",
+      "example": "院长再次对大家表示感谢。",
+      "exampleTranslation": "Viện trưởng một lần nữa cảm ơn mọi người.",
+      "collocations": [
+        "再次感谢",
+        "再次出现"
+      ]
+    },
+    {
+      "id": "l02-v57",
+      "word": "往往",
+      "pos": "adv",
+      "pinyin": "wǎngwǎng",
+      "hanViet": "vãng vãng",
+      "meaning": "thường, thường hay (theo quy luật)",
+      "example": "周末的时候，图书馆往往坐满了人。",
+      "exampleTranslation": "Cuối tuần, thư viện thường chật kín người.",
+      "collocations": [
+        "往往会",
+        "往往是"
+      ]
+    },
+    {
+      "id": "l02-v58",
+      "word": "偶尔",
+      "pos": "adv",
+      "pinyin": "ǒu’ěr",
+      "hanViet": "ngẫu nhĩ",
+      "meaning": "thỉnh thoảng, đôi khi",
+      "example": "我平时在食堂吃饭，偶尔也自己做。",
+      "exampleTranslation": "Bình thường tôi ăn ở nhà ăn, thỉnh thoảng cũng tự nấu.",
+      "collocations": [
+        "偶尔去",
+        "偶尔一次"
+      ]
+    },
+    {
+      "id": "l02-v59",
+      "word": "老是",
+      "pos": "adv",
+      "pinyin": "lǎoshì",
+      "hanViet": "lão thị",
+      "meaning": "cứ, lúc nào cũng (thường có ý phàn nàn)",
+      "example": "你怎么老是忘带课本？",
+      "exampleTranslation": "Sao cậu cứ quên mang sách giáo khoa thế?",
+      "collocations": [
+        "老是迟到",
+        "老是忘记"
+      ]
+    },
+    {
+      "id": "l02-v60",
+      "word": "首先",
+      "pos": "adv",
+      "pinyin": "shǒuxiān",
+      "hanViet": "thủ tiên",
+      "meaning": "trước hết, đầu tiên",
+      "example": "首先，请允许我介绍一下我们学院。",
+      "exampleTranslation": "Trước hết, cho phép tôi giới thiệu về học viện chúng tôi.",
+      "collocations": [
+        "首先要",
+        "首先是"
+      ]
+    },
+    {
+      "id": "l02-v61",
+      "word": "其次",
+      "pos": "pron",
+      "pinyin": "qícì",
+      "hanViet": "kỳ thứ",
+      "meaning": "tiếp theo, thứ đến",
+      "example": "学汉语首先要多听，其次要多说。",
+      "exampleTranslation": "Học tiếng Hán trước hết phải nghe nhiều, sau đó là phải nói nhiều.",
+      "collocations": [
+        "其次是",
+        "首先……其次……"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l02-apply-1",
+      "title": "Viết đoạn văn về cách chuẩn bị thi (Viết P2)",
+      "mode": "writing",
+      "situation": "Một bạn khóa dưới sắp thi cuối kỳ và nhờ bạn chia sẻ kinh nghiệm trên diễn đàn của lớp.",
+      "prompt": "请以\"我是怎么准备考试的\"为题，写一段话。要求：不少于80字，用上\"首先……，其次……\"或\"首先……，然后……\"。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "首先…其次… / 首先…然后…",
+        "往往 / 偶尔"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Câu mở đầu nêu rõ bạn chuẩn bị cho kỳ thi nào.",
+        "Dùng **首先** rồi **其次 / 然后** (có thể thêm **最后**), mỗi bước một việc cụ thể.",
+        "Dùng ít nhất một phó từ tần suất đúng nghĩa (往往, 偶尔, 重新, 老是).",
+        "Dùng ít nhất 4 từ mới của bài (预习, 语法, 词语, 试题, 答案, 分数, 合格…).",
+        "Có câu kết nói kết quả hoặc lời khuyên."
+      ],
+      "modelAnswer": "每到期末，我都会认真准备考试。首先，我把课本里的词语和语法复习一遍，不懂的地方就去问老师。其次，我找一些以前的试题来做，做完以后对一下答案，做错的题要重新做。最后，考试前一天我不会看书看到很晚，有时间就去操场走一走，晚上早点儿睡觉。这样考试的时候就不紧张，分数往往也不错。",
+      "modelNotes": "**Bố cục**: câu mở đầu nêu tình huống → ba bước **首先 / 其次 / 最后** → câu kết nêu kết quả. Bài dùng **重新** (làm lại câu sai) và **往往** (kết quả thường thấy). Mỗi bước chỉ nói một ý chính nên dễ viết đúng và đủ trên 80 chữ.",
+      "theoryTags": [
+        "ZH-GR-SHOUXIAN-L02",
+        "ZH-GR-FREQUENCY-L02",
+        "ZH-SK-WRITE-P2-L02"
+      ]
+    },
+    {
+      "id": "l02-apply-2",
+      "title": "Trả lời câu hỏi (回答问题) về giáo viên và lời khen",
+      "mode": "speaking",
+      "situation": "Luyện phần Nói 回答问题: chuẩn bị khoảng 3 phút 30 giây, sau đó nói tối đa 2 phút.",
+      "prompt": "上学的时候，老师表扬过你或者批评过你吗？请说一说那件事，以及它对你有什么影响。",
+      "register": "informal",
+      "mustUse": [
+        "表扬 / 批评 + 人 + 动词短语",
+        "敢 / 不敢"
+      ],
+      "checklist": [
+        "Trả lời thẳng câu hỏi ngay câu đầu: được khen hay bị phê bình.",
+        "Kể sự việc theo trình tự (首先…然后…, 后来).",
+        "Dùng đúng mẫu **老师表扬 / 批评我 + việc đã làm**.",
+        "Dùng **敢** hoặc **不敢** để nói sự thay đổi của bản thân.",
+        "Có phần nói **ảnh hưởng** của sự việc đối với bạn.",
+        "Nói liền mạch, cố gắng trên 1 phút, không đọc từng chữ."
+      ],
+      "modelAnswer": "老师表扬过我，也批评过我，我印象最深的是一次表扬。刚开始学汉语的时候，我很怕说错，在课堂上从来不敢举手。有一天，老师点名让我回答问题。我很紧张，声音很小，还说错了两个词语。可是老师没有批评我，她首先表扬我敢开口说汉语，然后帮我改了错的地方。同学们也为我鼓掌。从那以后，我不那么害怕了，上课常常主动回答问题，下课还偶尔跟中国朋友聊天。现在我的口语比以前好多了。我觉得老师的一句表扬往往能让学生更有信心。如果以后我当老师，我也要多鼓励我的学生。",
+      "modelNotes": "Cấu trúc **trả lời trực tiếp → hoàn cảnh → sự việc → thay đổi → suy nghĩ**. Có mẫu kiêm ngữ **表扬我敢开口说汉语**, trình tự **首先…然后…**, phó từ **常常 / 偶尔 / 往往**. Khi chuẩn bị chỉ cần ghi từ khóa cho từng phần, không viết cả bài.",
+      "theoryTags": [
+        "ZH-GR-BIAOYANG-L02",
+        "ZH-GR-GAN-L02"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**敢** + động từ = dám; phủ định **不敢** (quá khứ: **没敢**); câu hỏi **敢不敢** không thêm 吗.",
+      "**各位** + người (không thêm 个 hay 们); **各种** = đủ loại; **任何** + danh từ thường đi với **都 / 也**; **此** = 这 (văn viết).",
+      "**重新** làm lại; **再次** thêm một lần nữa; **往往** thường theo quy luật (không nói về mong muốn tương lai); **偶尔** thỉnh thoảng; **老（是）** cứ… mãi.",
+      "**首先…其次…** liệt kê lý do, khía cạnh; **首先…然后…** trình tự hành động.",
+      "**表扬 / 批评 + người + việc người đó làm**: 老师表扬他帮助同学.",
+      "Từ dễ nhầm: **博士** = tiến sĩ, **教师** = giáo viên, **教授** = giáo sư; **毕业** không mang tân ngữ.",
+      "Viết P2: mở đầu → 2–3 ý có từ nối → câu kết, đủ **80 chữ**."
+    ],
+    "phrases": [
+      {
+        "text": "我刚学汉语的时候，不敢开口说话。",
+        "pinyin": "Wǒ gāng xué Hànyǔ de shíhou, bù gǎn kāikǒu shuōhuà.",
+        "translation": "Hồi mới học tiếng Hán, tôi không dám mở miệng nói."
+      },
+      {
+        "text": "各位老师、各位同学，大家好！",
+        "pinyin": "Gè wèi lǎoshī, gè wèi tóngxué, dàjiā hǎo!",
+        "translation": "Kính chào các thầy cô và các bạn!"
+      },
+      {
+        "text": "任何问题都可以问老师。",
+        "pinyin": "Rènhé wèntí dōu kěyǐ wèn lǎoshī.",
+        "translation": "Bất cứ vấn đề gì cũng có thể hỏi thầy cô."
+      },
+      {
+        "text": "这篇作文我得重新写一遍。",
+        "pinyin": "Zhè piān zuòwén wǒ děi chóngxīn xiě yí biàn.",
+        "translation": "Bài văn này tôi phải viết lại một lần."
+      },
+      {
+        "text": "首先要预习，其次要认真听课。",
+        "pinyin": "Shǒuxiān yào yùxí, qícì yào rènzhēn tīngkè.",
+        "translation": "Trước hết phải chuẩn bị bài, tiếp đó phải chăm chú nghe giảng."
+      },
+      {
+        "text": "我首先做听力练习，然后复习语法。",
+        "pinyin": "Wǒ shǒuxiān zuò tīnglì liànxí, ránhòu fùxí yǔfǎ.",
+        "translation": "Tôi làm bài luyện nghe trước, sau đó ôn ngữ pháp."
+      },
+      {
+        "text": "老师表扬他主动帮助同学。",
+        "pinyin": "Lǎoshī biǎoyáng tā zhǔdòng bāngzhù tóngxué.",
+        "translation": "Thầy giáo khen cậu ấy chủ động giúp đỡ bạn học."
+      },
+      {
+        "text": "他老是迟到，所以老师批评了他。",
+        "pinyin": "Tā lǎoshì chídào, suǒyǐ lǎoshī pīpíng le tā.",
+        "translation": "Cậu ấy cứ đi muộn nên thầy giáo đã phê bình."
+      }
+    ]
+  }
+}

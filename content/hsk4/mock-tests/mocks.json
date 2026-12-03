@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mock-01",
+    "name": "Đề thi thử HSK 4 số 1",
+    "description": "Đúng cấu trúc HSK 3.0 cấp 4: Nghe 32 câu, Đọc 32 câu, Viết 6 câu; Nói 5 câu.",
+    "examId": "hsk4-v3",
+    "pick": {
+      "L1": 0,
+      "L2": 0,
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "W1": 0,
+      "W2": 0,
+      "S1": 0,
+      "S2": 0,
+      "S3": 0
+    }
+  },
+  {
+    "id": "mock-02",
+    "name": "Đề thi thử HSK 4 số 2",
+    "description": "Đúng cấu trúc HSK 3.0 cấp 4: Nghe 32 câu, Đọc 32 câu, Viết 6 câu; Nói 5 câu.",
+    "examId": "hsk4-v3",
+    "pick": {
+      "L1": 1,
+      "L2": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1,
+      "W1": 1,
+      "W2": 1,
+      "S1": 1,
+      "S2": 1,
+      "S3": 1
+    }
+  }
+]

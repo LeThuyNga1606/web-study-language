@@ -1,0 +1,885 @@
+{
+  "id": "l09-travel",
+  "objectives": [
+    "Nói con số ước chừng bằng **số tròn chục + 来 + lượng từ** (十来天, 二十来个人).",
+    "Dùng **说不定** để đoán một khả năng và **……，于是……** để kể việc này dẫn đến hành động tiếp theo.",
+    "Bác một ý rồi đưa ra ý đúng bằng **不是……，而是……**, và dùng **（没）有什么（好）X的** để nói \"có gì đáng… đâu\".",
+    "Nắm 55 từ về du lịch: giấy tờ, sân bay, chỗ ở, cảnh đẹp, gửi và nhận đồ.",
+    "Nghe hiểu thông báo, lời kể về chuyến đi (**Nghe**) và viết, nói đoạn ngắn kể về một lần du lịch."
+  ],
+  "warmUp": "Bạn nhớ nhất chuyến đi nào? Hãy thử trả lời bằng tiếng Trung: bạn đi **khoảng bao nhiêu ngày**, ở đó có **gì đáng xem**, và có chuyện gì bất ngờ khiến bạn phải **đổi kế hoạch**?",
+  "vocab": [
+    {
+      "id": "l09-v01",
+      "word": "安检",
+      "pos": "v/n",
+      "pinyin": "ānjiǎn",
+      "hanViet": "an kiểm",
+      "meaning": "kiểm tra an ninh",
+      "example": "上飞机以前，每个人都要过安检。",
+      "exampleTranslation": "Trước khi lên máy bay, ai cũng phải qua kiểm tra an ninh.",
+      "collocations": [
+        "过安检",
+        "安检口"
+      ]
+    },
+    {
+      "id": "l09-v02",
+      "word": "背",
+      "pos": "v",
+      "pinyin": "bēi",
+      "hanViet": "bối",
+      "meaning": "đeo, vác trên lưng; cõng (đọc bēi; đọc bèi là học thuộc)",
+      "example": "他背着一个很大的包去爬山。",
+      "exampleTranslation": "Anh ấy đeo một cái túi rất to đi leo núi.",
+      "collocations": [
+        "背着包",
+        "背孩子"
+      ]
+    },
+    {
+      "id": "l09-v03",
+      "word": "背包",
+      "pos": "n",
+      "pinyin": "bēibāo",
+      "hanViet": "bối bao",
+      "meaning": "ba lô",
+      "example": "我的护照放在背包里了。",
+      "exampleTranslation": "Hộ chiếu của tôi để trong ba lô rồi.",
+      "collocations": [
+        "背着背包",
+        "旅行背包"
+      ]
+    },
+    {
+      "id": "l09-v04",
+      "word": "参观",
+      "pos": "v",
+      "pinyin": "cānguān",
+      "hanViet": "tham quan",
+      "meaning": "tham quan, đi xem (nơi chốn, triển lãm)",
+      "example": "明天上午我们去参观博物馆。",
+      "exampleTranslation": "Sáng mai chúng tôi đi tham quan viện bảo tàng.",
+      "collocations": [
+        "参观博物馆",
+        "参观学校"
+      ]
+    },
+    {
+      "id": "l09-v05",
+      "word": "城",
+      "pos": "n",
+      "pinyin": "chéng",
+      "hanViet": "thành",
+      "meaning": "thành phố, khu đô thị; thành (có tường bao)",
+      "example": "这座城不大，但是很有意思。",
+      "exampleTranslation": "Thành phố này không lớn nhưng rất thú vị.",
+      "collocations": [
+        "一座城",
+        "城里城外"
+      ]
+    },
+    {
+      "id": "l09-v06",
+      "word": "错过",
+      "pos": "v",
+      "pinyin": "cuòguò",
+      "hanViet": "thác quá",
+      "meaning": "bỏ lỡ, lỡ mất (chuyến, cơ hội)",
+      "example": "因为路上堵车，我们错过了航班。",
+      "exampleTranslation": "Vì tắc đường, chúng tôi đã lỡ chuyến bay.",
+      "collocations": [
+        "错过机会",
+        "错过航班"
+      ]
+    },
+    {
+      "id": "l09-v07",
+      "word": "打扰",
+      "pos": "v",
+      "pinyin": "dǎrǎo",
+      "hanViet": "đả nhiễu",
+      "meaning": "làm phiền, quấy rầy",
+      "example": "打扰一下，请问去火车站怎么走？",
+      "exampleTranslation": "Làm phiền một chút, xin hỏi đi ga tàu thế nào ạ?",
+      "collocations": [
+        "打扰一下",
+        "打扰别人休息"
+      ]
+    },
+    {
+      "id": "l09-v08",
+      "word": "大厅",
+      "pos": "n",
+      "pinyin": "dàtīng",
+      "hanViet": "đại sảnh",
+      "meaning": "sảnh lớn, đại sảnh",
+      "example": "导游让我们八点在旅馆大厅见面。",
+      "exampleTranslation": "Hướng dẫn viên bảo chúng tôi 8 giờ gặp ở sảnh nhà nghỉ.",
+      "collocations": [
+        "机场大厅",
+        "在大厅等"
+      ]
+    },
+    {
+      "id": "l09-v09",
+      "word": "导游",
+      "pos": "n/v",
+      "pinyin": "dǎoyóu",
+      "hanViet": "đạo du",
+      "meaning": "hướng dẫn viên du lịch; hướng dẫn tham quan",
+      "example": "这位导游对这里的历史很了解。",
+      "exampleTranslation": "Hướng dẫn viên này rất hiểu lịch sử nơi đây.",
+      "collocations": [
+        "当导游",
+        "一位导游"
+      ]
+    },
+    {
+      "id": "l09-v10",
+      "word": "登机",
+      "pos": "v",
+      "pinyin": "dēngjī",
+      "hanViet": "đăng cơ",
+      "meaning": "lên máy bay",
+      "example": "请旅客们准备好证件，马上开始登机。",
+      "exampleTranslation": "Mời hành khách chuẩn bị sẵn giấy tờ, sắp bắt đầu lên máy bay.",
+      "collocations": [
+        "开始登机",
+        "登机口"
+      ]
+    },
+    {
+      "id": "l09-v11",
+      "word": "度假",
+      "pos": "v",
+      "pinyin": "dùjià",
+      "hanViet": "độ giả",
+      "meaning": "đi nghỉ, nghỉ dưỡng",
+      "example": "我们打算今年夏天去海边度假。",
+      "exampleTranslation": "Chúng tôi định hè này ra biển nghỉ.",
+      "collocations": [
+        "去海边度假",
+        "出国度假"
+      ]
+    },
+    {
+      "id": "l09-v12",
+      "word": "风景",
+      "pos": "n",
+      "pinyin": "fēngjǐng",
+      "hanViet": "phong cảnh",
+      "meaning": "phong cảnh",
+      "example": "山上的风景特别好。",
+      "exampleTranslation": "Phong cảnh trên núi đặc biệt đẹp.",
+      "collocations": [
+        "风景很美",
+        "看风景"
+      ]
+    },
+    {
+      "id": "l09-v13",
+      "word": "各地",
+      "pos": "n",
+      "pinyin": "gèdì",
+      "hanViet": "các địa",
+      "meaning": "các nơi, khắp nơi",
+      "example": "每年都有来自世界各地的人到这里游玩。",
+      "exampleTranslation": "Năm nào cũng có người từ khắp nơi trên thế giới đến đây chơi.",
+      "collocations": [
+        "世界各地",
+        "全国各地"
+      ]
+    },
+    {
+      "id": "l09-v14",
+      "word": "国籍",
+      "pos": "n",
+      "pinyin": "guójí",
+      "hanViet": "quốc tịch",
+      "meaning": "quốc tịch",
+      "example": "请在这里写上你的姓名和国籍。",
+      "exampleTranslation": "Xin ghi họ tên và quốc tịch của bạn vào đây.",
+      "collocations": [
+        "中国国籍",
+        "你的国籍"
+      ]
+    },
+    {
+      "id": "l09-v15",
+      "word": "国际",
+      "pos": "adj/n",
+      "pinyin": "guójì",
+      "hanViet": "quốc tế",
+      "meaning": "quốc tế",
+      "example": "国际航班要提前两个小时到机场。",
+      "exampleTranslation": "Chuyến bay quốc tế phải đến sân bay trước hai tiếng.",
+      "collocations": [
+        "国际航班",
+        "国际机场"
+      ]
+    },
+    {
+      "id": "l09-v16",
+      "word": "航班",
+      "pos": "n",
+      "pinyin": "hángbān",
+      "hanViet": "hàng ban",
+      "meaning": "chuyến bay",
+      "example": "由于天气不好，这个航班晚了一个小时。",
+      "exampleTranslation": "Do thời tiết xấu, chuyến bay này trễ một tiếng.",
+      "collocations": [
+        "国际航班",
+        "下一个航班"
+      ]
+    },
+    {
+      "id": "l09-v17",
+      "word": "寄",
+      "pos": "v",
+      "pinyin": "jì",
+      "hanViet": "ký",
+      "meaning": "gửi (qua bưu điện, chuyển phát)",
+      "example": "我想给父母寄一张明信片。",
+      "exampleTranslation": "Tôi muốn gửi cho bố mẹ một tấm bưu thiếp.",
+      "collocations": [
+        "寄东西",
+        "寄给朋友"
+      ]
+    },
+    {
+      "id": "l09-v18",
+      "word": "假日",
+      "pos": "n",
+      "pinyin": "jiàrì",
+      "hanViet": "giả nhật",
+      "meaning": "ngày nghỉ, ngày lễ",
+      "example": "假日里，公园的人特别多。",
+      "exampleTranslation": "Ngày nghỉ, công viên đặc biệt đông người.",
+      "collocations": [
+        "假日旅行",
+        "愉快的假日"
+      ]
+    },
+    {
+      "id": "l09-v19",
+      "word": "降落",
+      "pos": "v",
+      "pinyin": "jiàngluò",
+      "hanViet": "giáng lạc",
+      "meaning": "hạ cánh, đáp xuống",
+      "example": "飞机已经安全降落了。",
+      "exampleTranslation": "Máy bay đã hạ cánh an toàn.",
+      "collocations": [
+        "安全降落",
+        "飞机降落"
+      ]
+    },
+    {
+      "id": "l09-v20",
+      "word": "节假日",
+      "pos": "n",
+      "pinyin": "jiéjiàrì",
+      "hanViet": "tiết giả nhật",
+      "meaning": "ngày lễ và ngày nghỉ (nói chung)",
+      "example": "节假日的时候，火车票很难买。",
+      "exampleTranslation": "Vào dịp lễ và ngày nghỉ, vé tàu rất khó mua.",
+      "collocations": [
+        "节假日期间",
+        "每个节假日"
+      ]
+    },
+    {
+      "id": "l09-v21",
+      "word": "景点",
+      "pos": "n",
+      "pinyin": "jǐngdiǎn",
+      "hanViet": "cảnh điểm",
+      "meaning": "điểm tham quan",
+      "example": "这个城市有很多著名的景点。",
+      "exampleTranslation": "Thành phố này có nhiều điểm tham quan nổi tiếng.",
+      "collocations": [
+        "旅游景点",
+        "著名景点"
+      ]
+    },
+    {
+      "id": "l09-v22",
+      "word": "景区",
+      "pos": "n",
+      "pinyin": "jǐngqū",
+      "hanViet": "cảnh khu",
+      "meaning": "khu du lịch, khu danh thắng (cả một khu vực)",
+      "example": "进景区以前要先买门票。",
+      "exampleTranslation": "Trước khi vào khu du lịch phải mua vé vào cửa.",
+      "collocations": [
+        "进入景区",
+        "景区门口"
+      ]
+    },
+    {
+      "id": "l09-v23",
+      "word": "景色",
+      "pos": "n",
+      "pinyin": "jǐngsè",
+      "hanViet": "cảnh sắc",
+      "meaning": "cảnh sắc (theo mùa, theo thời điểm)",
+      "example": "这里秋天的景色最美。",
+      "exampleTranslation": "Cảnh sắc nơi đây vào mùa thu là đẹp nhất.",
+      "collocations": [
+        "秋天的景色",
+        "景色迷人"
+      ]
+    },
+    {
+      "id": "l09-v24",
+      "word": "快递",
+      "pos": "n",
+      "pinyin": "kuàidì",
+      "hanViet": "khoái đệ",
+      "meaning": "chuyển phát nhanh; bưu kiện chuyển phát",
+      "example": "东西太重了，我们用快递寄回家吧。",
+      "exampleTranslation": "Đồ nặng quá, chúng ta gửi chuyển phát nhanh về nhà đi.",
+      "collocations": [
+        "寄快递",
+        "取快递"
+      ]
+    },
+    {
+      "id": "l09-v25",
+      "word": "旅馆",
+      "pos": "n",
+      "pinyin": "lǚguǎn",
+      "hanViet": "lữ quán",
+      "meaning": "nhà nghỉ, khách sạn nhỏ",
+      "example": "这家旅馆不大，但是很干净。",
+      "exampleTranslation": "Nhà nghỉ này không lớn nhưng rất sạch sẽ.",
+      "collocations": [
+        "一家旅馆",
+        "住旅馆"
+      ]
+    },
+    {
+      "id": "l09-v26",
+      "word": "旅客",
+      "pos": "n",
+      "pinyin": "lǚkè",
+      "hanViet": "lữ khách",
+      "meaning": "hành khách, khách đi đường, khách trọ",
+      "example": "机场大厅里坐着很多旅客。",
+      "exampleTranslation": "Trong sảnh sân bay có rất nhiều hành khách đang ngồi.",
+      "collocations": [
+        "各位旅客",
+        "外国旅客"
+      ]
+    },
+    {
+      "id": "l09-v27",
+      "word": "旅行",
+      "pos": "v",
+      "pinyin": "lǚxíng",
+      "hanViet": "lữ hành",
+      "meaning": "đi du lịch, đi xa",
+      "example": "我喜欢一个人旅行。",
+      "exampleTranslation": "Tôi thích đi du lịch một mình.",
+      "collocations": [
+        "去旅行",
+        "旅行计划"
+      ]
+    },
+    {
+      "id": "l09-v28",
+      "word": "美",
+      "pos": "adj",
+      "pinyin": "měi",
+      "hanViet": "mỹ",
+      "meaning": "đẹp",
+      "example": "海边的夜晚真美！",
+      "exampleTranslation": "Đêm ở bờ biển đẹp thật!",
+      "collocations": [
+        "风景很美",
+        "美极了"
+      ]
+    },
+    {
+      "id": "l09-v29",
+      "word": "美好",
+      "pos": "adj",
+      "pinyin": "měihǎo",
+      "hanViet": "mỹ hảo",
+      "meaning": "tốt đẹp (kỷ niệm, cuộc sống, tương lai)",
+      "example": "这次旅行给我留下了美好的回忆。",
+      "exampleTranslation": "Chuyến đi này để lại cho tôi kỷ niệm tốt đẹp.",
+      "collocations": [
+        "美好的回忆",
+        "美好的生活"
+      ]
+    },
+    {
+      "id": "l09-v30",
+      "word": "美景",
+      "pos": "n",
+      "pinyin": "měijǐng",
+      "hanViet": "mỹ cảnh",
+      "meaning": "cảnh đẹp",
+      "example": "站在山上，可以看到全城的美景。",
+      "exampleTranslation": "Đứng trên núi có thể thấy cảnh đẹp của cả thành phố.",
+      "collocations": [
+        "欣赏美景",
+        "眼前的美景"
+      ]
+    },
+    {
+      "id": "l09-v31",
+      "word": "美丽",
+      "pos": "adj",
+      "pinyin": "měilì",
+      "hanViet": "mỹ lệ",
+      "meaning": "xinh đẹp, tươi đẹp (văn viết)",
+      "example": "这是一个美丽的海边小城。",
+      "exampleTranslation": "Đây là một thành phố nhỏ ven biển xinh đẹp.",
+      "collocations": [
+        "美丽的城市",
+        "美丽的风景"
+      ]
+    },
+    {
+      "id": "l09-v32",
+      "word": "目的地",
+      "pos": "n",
+      "pinyin": "mùdìdì",
+      "hanViet": "mục đích địa",
+      "meaning": "điểm đến",
+      "example": "坐了十来个小时的车，我们终于到了目的地。",
+      "exampleTranslation": "Ngồi xe hơn chục tiếng, cuối cùng chúng tôi đã đến nơi.",
+      "collocations": [
+        "到达目的地",
+        "旅行目的地"
+      ]
+    },
+    {
+      "id": "l09-v33",
+      "word": "拍",
+      "pos": "v/n",
+      "pinyin": "pāi",
+      "hanViet": "phách",
+      "meaning": "chụp (ảnh), quay (phim); vỗ",
+      "example": "你能帮我们拍一张照片吗？",
+      "exampleTranslation": "Bạn chụp giúp chúng tôi một tấm ảnh được không?",
+      "collocations": [
+        "拍照片",
+        "拍一下"
+      ]
+    },
+    {
+      "id": "l09-v34",
+      "word": "签证",
+      "pos": "n/v",
+      "pinyin": "qiānzhèng",
+      "hanViet": "thiêm chứng",
+      "meaning": "thị thực, visa",
+      "example": "去那个国家旅行需要办签证。",
+      "exampleTranslation": "Đi du lịch nước đó cần làm visa.",
+      "collocations": [
+        "办签证",
+        "旅游签证"
+      ]
+    },
+    {
+      "id": "l09-v35",
+      "word": "取",
+      "pos": "v",
+      "pinyin": "qǔ",
+      "hanViet": "thủ",
+      "meaning": "lấy, nhận (đồ gửi, tiền, vé)",
+      "example": "下飞机以后，我们先去取行李。",
+      "exampleTranslation": "Xuống máy bay, chúng tôi đi lấy hành lý trước.",
+      "collocations": [
+        "取行李",
+        "取钱"
+      ]
+    },
+    {
+      "id": "l09-v36",
+      "word": "全球",
+      "pos": "n",
+      "pinyin": "quánqiú",
+      "hanViet": "toàn cầu",
+      "meaning": "toàn cầu, khắp thế giới",
+      "example": "这个景点在全球都很有名。",
+      "exampleTranslation": "Điểm tham quan này nổi tiếng khắp thế giới.",
+      "collocations": [
+        "全球各地",
+        "全球著名"
+      ]
+    },
+    {
+      "id": "l09-v37",
+      "word": "入住",
+      "pos": "v",
+      "pinyin": "rùzhù",
+      "hanViet": "nhập trú",
+      "meaning": "nhận phòng, vào ở",
+      "example": "下午两点以后才能办理入住。",
+      "exampleTranslation": "Sau 2 giờ chiều mới làm thủ tục nhận phòng được.",
+      "collocations": [
+        "办理入住",
+        "入住旅馆"
+      ]
+    },
+    {
+      "id": "l09-v38",
+      "word": "散步",
+      "pos": "v",
+      "pinyin": "sànbù",
+      "hanViet": "tản bộ",
+      "meaning": "đi dạo, tản bộ",
+      "example": "吃完晚饭，我们去海边散步。",
+      "exampleTranslation": "Ăn tối xong, chúng tôi ra bờ biển đi dạo.",
+      "collocations": [
+        "散一会儿步",
+        "去公园散步"
+      ]
+    },
+    {
+      "id": "l09-v39",
+      "word": "身份证",
+      "pos": "n",
+      "pinyin": "shēnfènzhèng",
+      "hanViet": "thân phận chứng",
+      "meaning": "chứng minh thư, thẻ căn cước",
+      "example": "住旅馆的时候要带身份证。",
+      "exampleTranslation": "Khi ở nhà nghỉ phải mang theo căn cước.",
+      "collocations": [
+        "带身份证",
+        "身份证号码"
+      ]
+    },
+    {
+      "id": "l09-v40",
+      "word": "使馆",
+      "pos": "n",
+      "pinyin": "shǐguǎn",
+      "hanViet": "sứ quán",
+      "meaning": "đại sứ quán",
+      "example": "护照丢了，应该马上联系使馆。",
+      "exampleTranslation": "Mất hộ chiếu thì nên liên hệ ngay với đại sứ quán.",
+      "collocations": [
+        "中国使馆",
+        "去使馆办签证"
+      ]
+    },
+    {
+      "id": "l09-v41",
+      "word": "首都",
+      "pos": "n",
+      "pinyin": "shǒudū",
+      "hanViet": "thủ đô",
+      "meaning": "thủ đô",
+      "example": "北京是中国的首都。",
+      "exampleTranslation": "Bắc Kinh là thủ đô của Trung Quốc.",
+      "collocations": [
+        "一个国家的首都",
+        "首都机场"
+      ]
+    },
+    {
+      "id": "l09-v42",
+      "word": "顺便",
+      "pos": "adv",
+      "pinyin": "shùnbiàn",
+      "hanViet": "thuận tiện",
+      "meaning": "tiện thể, nhân tiện (KHÔNG phải \"thuận tiện\" = 方便)",
+      "example": "你去超市的时候，顺便帮我买瓶水吧。",
+      "exampleTranslation": "Lúc bạn đi siêu thị, tiện thể mua giúp tôi chai nước nhé.",
+      "collocations": [
+        "顺便问一下",
+        "顺便看看"
+      ]
+    },
+    {
+      "id": "l09-v43",
+      "word": "顺利",
+      "pos": "adj",
+      "pinyin": "shùnlì",
+      "hanViet": "thuận lợi",
+      "meaning": "thuận lợi, suôn sẻ",
+      "example": "祝你旅行顺利！",
+      "exampleTranslation": "Chúc bạn đi đường thuận lợi!",
+      "collocations": [
+        "一切顺利",
+        "顺利到达"
+      ]
+    },
+    {
+      "id": "l09-v44",
+      "word": "外出",
+      "pos": "v",
+      "pinyin": "wàichū",
+      "hanViet": "ngoại xuất",
+      "meaning": "đi ra ngoài, đi xa (khỏi nhà, cơ quan)",
+      "example": "外出旅行时，要注意安全。",
+      "exampleTranslation": "Khi đi du lịch xa nhà, cần chú ý an toàn.",
+      "collocations": [
+        "外出旅行",
+        "外出办事"
+      ]
+    },
+    {
+      "id": "l09-v45",
+      "word": "晚安",
+      "pos": "v",
+      "pinyin": "wǎn’ān",
+      "hanViet": "vãn an",
+      "meaning": "chúc ngủ ngon",
+      "example": "时间不早了，晚安！",
+      "exampleTranslation": "Muộn rồi, chúc ngủ ngon!",
+      "collocations": [
+        "说晚安",
+        "道一声晚安"
+      ]
+    },
+    {
+      "id": "l09-v46",
+      "word": "亚洲",
+      "pos": "n",
+      "pinyin": "Yàzhōu",
+      "hanViet": "Á châu",
+      "meaning": "châu Á",
+      "example": "他去过亚洲的很多国家。",
+      "exampleTranslation": "Anh ấy đã đi nhiều nước ở châu Á.",
+      "collocations": [
+        "亚洲国家",
+        "亚洲各国"
+      ]
+    },
+    {
+      "id": "l09-v47",
+      "word": "夜",
+      "pos": "n/mw",
+      "pinyin": "yè",
+      "hanViet": "dạ",
+      "meaning": "đêm; (lượng từ) một đêm",
+      "example": "我们在山上住了一夜。",
+      "exampleTranslation": "Chúng tôi ở trên núi một đêm.",
+      "collocations": [
+        "住一夜",
+        "一天一夜"
+      ]
+    },
+    {
+      "id": "l09-v48",
+      "word": "夜晚",
+      "pos": "n",
+      "pinyin": "yèwǎn",
+      "hanViet": "dạ vãn",
+      "meaning": "ban đêm, buổi tối",
+      "example": "这座城市的夜晚很热闹。",
+      "exampleTranslation": "Ban đêm thành phố này rất nhộn nhịp.",
+      "collocations": [
+        "夏天的夜晚",
+        "安静的夜晚"
+      ]
+    },
+    {
+      "id": "l09-v49",
+      "word": "游玩",
+      "pos": "v",
+      "pinyin": "yóuwán",
+      "hanViet": "du ngoạn",
+      "meaning": "đi chơi, dạo chơi, tham quan vui chơi",
+      "example": "我们在景区游玩了一整天。",
+      "exampleTranslation": "Chúng tôi vui chơi trong khu du lịch cả ngày.",
+      "collocations": [
+        "外出游玩",
+        "到各地游玩"
+      ]
+    },
+    {
+      "id": "l09-v50",
+      "word": "于是",
+      "pos": "conj",
+      "pinyin": "yúshì",
+      "hanViet": "vu thị",
+      "meaning": "thế là, bèn",
+      "example": "天气很好，于是我们决定去爬山。",
+      "exampleTranslation": "Trời rất đẹp, thế là chúng tôi quyết định đi leo núi.",
+      "collocations": [
+        "……，于是……"
+      ]
+    },
+    {
+      "id": "l09-v51",
+      "word": "早晨",
+      "pos": "n",
+      "pinyin": "zǎochen",
+      "hanViet": "tảo thần",
+      "meaning": "buổi sáng sớm",
+      "example": "早晨的空气很新鲜。",
+      "exampleTranslation": "Không khí sáng sớm rất trong lành.",
+      "collocations": [
+        "一天早晨",
+        "早晨的阳光"
+      ]
+    },
+    {
+      "id": "l09-v52",
+      "word": "证",
+      "pos": "n",
+      "pinyin": "zhèng",
+      "hanViet": "chứng",
+      "meaning": "giấy chứng nhận, thẻ",
+      "example": "买学生票要看学生证。",
+      "exampleTranslation": "Mua vé sinh viên phải xuất trình thẻ sinh viên.",
+      "collocations": [
+        "学生证",
+        "工作证"
+      ]
+    },
+    {
+      "id": "l09-v53",
+      "word": "证件",
+      "pos": "n",
+      "pinyin": "zhèngjiàn",
+      "hanViet": "chứng kiện",
+      "meaning": "giấy tờ (tùy thân)",
+      "example": "请出示您的有效证件。",
+      "exampleTranslation": "Xin xuất trình giấy tờ còn hiệu lực của quý khách.",
+      "collocations": [
+        "检查证件",
+        "有效证件"
+      ]
+    },
+    {
+      "id": "l09-v54",
+      "word": "著名",
+      "pos": "adj",
+      "pinyin": "zhùmíng",
+      "hanViet": "trứ danh",
+      "meaning": "nổi tiếng (văn viết)",
+      "example": "长城是中国著名的景点。",
+      "exampleTranslation": "Trường Thành là điểm tham quan nổi tiếng của Trung Quốc.",
+      "collocations": [
+        "著名景点",
+        "著名作家"
+      ]
+    },
+    {
+      "id": "l09-v55",
+      "word": "转机",
+      "pos": "v",
+      "pinyin": "zhuǎnjī",
+      "hanViet": "chuyển cơ",
+      "meaning": "quá cảnh, nối chuyến bay",
+      "example": "没有直接到那儿的航班，要在上海转机。",
+      "exampleTranslation": "Không có chuyến bay thẳng đến đó, phải nối chuyến ở Thượng Hải.",
+      "collocations": [
+        "在北京转机",
+        "转机时间"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l09-apply-1",
+      "title": "Viết đoạn văn kể về một lần du lịch (Viết P2)",
+      "mode": "writing",
+      "situation": "Câu lạc bộ du lịch của trường đang thu bài chia sẻ \"Chuyến đi tôi nhớ nhất\". Bạn muốn gửi một đoạn văn ngắn.",
+      "prompt": "请以“一次难忘的旅行”为题，写一段话：你去了哪儿，玩儿了多长时间，发生了什么事，你有什么感受。要求：不少于80字，用上“于是”和“不是……，而是……”。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "于是",
+        "不是…而是…"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Nói rõ **đi đâu, đi bao lâu** (thử dùng 十来天 nếu hợp).",
+        "Dùng **于是** đúng chỗ: vế trước là tình huống, vế sau là việc **đã xảy ra** sau đó.",
+        "Dùng **不是……，而是……** để bác một ý và nêu ý đúng.",
+        "Dùng ít nhất 4 từ mới của bài (景点, 景色, 导游, 旅馆, 顺利, 美好…).",
+        "Có câu kết nêu cảm nghĩ."
+      ],
+      "modelAnswer": "去年夏天，我和两个朋友去一个海边小城旅行，一共玩儿了十来天。有一天早晨，我们本来打算去参观一个著名的景点，可是外边下起了大雨，于是我们决定留在旅馆附近散步。没想到，雨停以后的景色特别美，我们拍了很多照片。这次旅行让我明白：旅行中最重要的不是去了多少地方，而是和谁在一起。那是一段美好的回忆。",
+      "modelNotes": "**Bố cục**: (1) đi đâu, với ai, bao lâu (十来天); (2) một sự việc có biến đổi, nối bằng **于是**; (3) bài học rút ra bằng **不是……，而是……** và câu kết. Từ của bài: 旅行, 参观, 著名, 景点, 旅馆, 散步, 景色, 拍, 美好. Độ dài khoảng 130 chữ, vượt mức 80 chữ một cách an toàn.",
+      "theoryTags": [
+        "ZH-GR-YUSHI-L09",
+        "ZH-GR-BUSHI-ERSHI-L09"
+      ]
+    },
+    {
+      "id": "l09-apply-2",
+      "title": "Trả lời câu hỏi về du lịch (dạng 回答问题)",
+      "mode": "speaking",
+      "situation": "Trong phần thi nói, bạn nhận một câu hỏi về thói quen du lịch. Chuẩn bị dàn ý rồi nói liền mạch khoảng 2 phút, ghi âm lại để tự nghe.",
+      "prompt": "节假日的时候，有的人喜欢去著名的景点，有的人喜欢去人少的地方。你呢？为什么？请说一说你的看法。",
+      "mustUse": [
+        "不是…而是…",
+        "说不定",
+        "没有什么好…的"
+      ],
+      "checklist": [
+        "Câu đầu **trả lời thẳng**: bạn thích loại nơi nào.",
+        "Nêu ít nhất **hai lý do**, có thứ tự (首先……，其次…… nếu bạn biết dùng).",
+        "Kể **một ví dụ** từ trải nghiệm của bạn.",
+        "Dùng ít nhất hai trong ba mẫu: 不是……而是……, 说不定, 没有什么好……的.",
+        "Nói liền mạch, không dừng quá lâu; có câu kết tóm lại ý kiến."
+      ],
+      "modelAnswer": "节假日的时候，我更喜欢去人少的地方。首先，著名景点的人实在太多了，买票要排队，吃饭要排队，拍照的时候看到的也不是风景，而是别人的背包。其次，我旅行的目的不是看很多地方，而是好好休息。比如去年的假日，我没有去大城市，而是去了一个安静的小城。我在那里住了三天，早晨去散步，夜晚跟旅馆的老板聊天儿，过得特别舒服。有的朋友说：“那种小地方没有什么好看的。”可是我觉得，只要慢慢走，说不定就能发现很多美景。当然，著名的景点也值得去，不过最好不要在节假日去。总之，对我来说，轻松愉快的旅行才是最好的旅行。",
+      "modelNotes": "Trả lời ngay câu đầu, hai lý do có đánh dấu (**首先 / 其次**), một ví dụ cụ thể, một câu **nhường ý** (当然……不过……) rồi kết bằng **总之**. Đủ ba mẫu của bài: **不是……而是……**, **没有什么好看的**, **说不定**. Nếu chưa nói được dài như vậy, hãy giữ khung: ý kiến, lý do, ví dụ, kết luận.",
+      "theoryTags": [
+        "ZH-GR-BUSHI-ERSHI-L09",
+        "ZH-GR-SHUOBUDING-L09",
+        "ZH-GR-YOU-SHENME-HAO-L09"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**Số tròn chục + 来 + lượng từ** = khoảng chừng: 十来个人, 二十来天, 一百来公里. Không nói 三来天.",
+      "**说不定** = có khi, biết đâu: đứng trước phần được đoán hoặc cuối câu; không dùng trong câu hỏi 吗.",
+      "**……，于是……**: vì tình huống trước nên **đã** làm việc sau. Lời khuyên, việc chưa xảy ra → dùng 所以.",
+      "**不是 A，而是 B**: bỏ A, chọn B. Khác **不是 A，就是 B** (không A thì B).",
+      "**（没）有什么（好）X的**: 没什么好担心的 = chẳng có gì phải lo; cuối mẫu là **的**.",
+      "Phân biệt **景点** (điểm tham quan), **景区** (khu du lịch), **风景 / 景色** (cảnh), **美景** (cảnh đẹp).",
+      "**顺便** = tiện thể, không phải \"thuận tiện\" (方便)."
+    ],
+    "phrases": [
+      {
+        "text": "我们在那儿玩儿了十来天。",
+        "pinyin": "Wǒmen zài nàr wánr le shí lái tiān.",
+        "translation": "Chúng tôi chơi ở đó khoảng mười ngày."
+      },
+      {
+        "text": "早点儿去，说不定还能买到票。",
+        "pinyin": "Zǎo diǎnr qù, shuōbudìng hái néng mǎidào piào.",
+        "translation": "Đi sớm một chút, biết đâu còn mua được vé."
+      },
+      {
+        "text": "天气不好，于是我们改变了计划。",
+        "pinyin": "Tiānqì bù hǎo, yúshì wǒmen gǎibiàn le jìhuà.",
+        "translation": "Thời tiết xấu, thế là chúng tôi đổi kế hoạch."
+      },
+      {
+        "text": "我不是不想去，而是没有时间。",
+        "pinyin": "Wǒ bú shì bù xiǎng qù, ér shì méiyǒu shíjiān.",
+        "translation": "Không phải tôi không muốn đi mà là không có thời gian."
+      },
+      {
+        "text": "别紧张，没什么好担心的。",
+        "pinyin": "Bié jǐnzhāng, méi shénme hǎo dānxīn de.",
+        "translation": "Đừng căng thẳng, chẳng có gì phải lo cả."
+      },
+      {
+        "text": "打扰一下，请问在哪儿办理入住？",
+        "pinyin": "Dǎrǎo yíxià, qǐngwèn zài nǎr bànlǐ rùzhù?",
+        "translation": "Làm phiền một chút, cho hỏi làm thủ tục nhận phòng ở đâu ạ?"
+      },
+      {
+        "text": "祝你旅行顺利！",
+        "pinyin": "Zhù nǐ lǚxíng shùnlì!",
+        "translation": "Chúc bạn đi du lịch thuận lợi!"
+      }
+    ]
+  }
+}

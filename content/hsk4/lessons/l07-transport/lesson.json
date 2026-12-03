@@ -1,0 +1,950 @@
+{
+  "id": "l07-transport",
+  "objectives": [
+    "Nói được thời điểm, nơi xuất phát và hướng đi bằng **自 / 由**, đặt bối cảnh bằng **当……的时候 / 随着…… / 等……**.",
+    "Diễn đạt số ước lượng đúng vị trí: **大约** đứng trước số, **左右** đứng sau số lượng, **前后** đứng sau thời điểm.",
+    "Dùng đúng **来得及 / 来不及** và các phó từ ngữ khí **正好, 千万, 只好, 差点儿**.",
+    "Nắm 59 từ về giao thông và chỉ đường: phương tiện, đường sá, đổi tuyến, đỗ xe, tắc đường.",
+    "Luyện **Nghe Phần 1**: bắt thông tin giờ giấc, phương tiện, hướng đi trong hội thoại ngắn.",
+    "Viết đoạn **≥ 80 chữ** kể một chuyến đi và trả lời câu hỏi nói (回答问题) về giao thông."
+  ],
+  "warmUp": "Một người bạn Trung Quốc hỏi bạn đường từ nhà bạn đến trung tâm thành phố. Bạn sẽ chỉ thế nào: đi xe gì, **rẽ** ở đâu, mất **khoảng** bao lâu? Và nếu sắp muộn giờ, bạn nói \"**không kịp** rồi\" bằng tiếng Trung ra sao?",
+  "vocab": [
+    {
+      "id": "l07-v01",
+      "word": "交通",
+      "pos": "n",
+      "pinyin": "jiāotōng",
+      "hanViet": "giao thông",
+      "meaning": "giao thông",
+      "example": "这个城市的交通很方便。",
+      "exampleTranslation": "Giao thông của thành phố này rất thuận tiện.",
+      "collocations": [
+        "交通工具",
+        "交通安全"
+      ]
+    },
+    {
+      "id": "l07-v02",
+      "word": "道路",
+      "pos": "n",
+      "pinyin": "dàolù",
+      "hanViet": "đạo lộ",
+      "meaning": "đường sá, con đường (nói chung, văn viết)",
+      "example": "下雪以后，道路很不好走。",
+      "exampleTranslation": "Sau khi tuyết rơi, đường rất khó đi.",
+      "collocations": [
+        "道路交通",
+        "宽宽的道路"
+      ]
+    },
+    {
+      "id": "l07-v03",
+      "word": "道",
+      "pos": "n/m",
+      "pinyin": "dào",
+      "hanViet": "đạo",
+      "meaning": "con đường; lượng từ cho câu hỏi, món ăn, cửa, vạch",
+      "example": "过了这道门，就是停车场。",
+      "exampleTranslation": "Qua cánh cửa này là bãi đỗ xe.",
+      "collocations": [
+        "一道门",
+        "一道题"
+      ]
+    },
+    {
+      "id": "l07-v04",
+      "word": "公路",
+      "pos": "n",
+      "pinyin": "gōnglù",
+      "hanViet": "công lộ",
+      "meaning": "đường cái, đường bộ nối giữa các nơi",
+      "example": "这条公路是去年修好的。",
+      "exampleTranslation": "Con đường bộ này được làm xong năm ngoái.",
+      "collocations": [
+        "高速公路",
+        "修公路"
+      ]
+    },
+    {
+      "id": "l07-v05",
+      "word": "街道",
+      "pos": "n",
+      "pinyin": "jiēdào",
+      "hanViet": "nhai đạo",
+      "meaning": "đường phố",
+      "example": "春节前后，街道两边都很热闹。",
+      "exampleTranslation": "Quanh Tết, hai bên đường phố đều rất náo nhiệt.",
+      "collocations": [
+        "干净的街道",
+        "街道两边"
+      ]
+    },
+    {
+      "id": "l07-v06",
+      "word": "桥",
+      "pos": "n",
+      "pinyin": "qiáo",
+      "hanViet": "kiều",
+      "meaning": "cây cầu",
+      "example": "过了前面那座桥，往右走就到了。",
+      "exampleTranslation": "Qua cây cầu phía trước, đi về bên phải là tới.",
+      "collocations": [
+        "过桥",
+        "一座桥"
+      ]
+    },
+    {
+      "id": "l07-v07",
+      "word": "十字路口",
+      "pos": "n",
+      "pinyin": "shízì lùkǒu",
+      "hanViet": "thập tự lộ khẩu",
+      "meaning": "ngã tư",
+      "example": "到了十字路口，你往左转。",
+      "exampleTranslation": "Đến ngã tư thì bạn rẽ trái.",
+      "collocations": [
+        "下一个十字路口",
+        "过十字路口"
+      ]
+    },
+    {
+      "id": "l07-v08",
+      "word": "对面",
+      "pos": "n",
+      "pinyin": "duìmiàn",
+      "hanViet": "đối diện",
+      "meaning": "phía đối diện, bên kia đường",
+      "example": "银行就在超市对面。",
+      "exampleTranslation": "Ngân hàng ở ngay đối diện siêu thị.",
+      "collocations": [
+        "马路对面",
+        "对面的楼"
+      ]
+    },
+    {
+      "id": "l07-v09",
+      "word": "前方",
+      "pos": "n",
+      "pinyin": "qiánfāng",
+      "hanViet": "tiền phương",
+      "meaning": "phía trước",
+      "example": "前方正在修路，请您慢行。",
+      "exampleTranslation": "Phía trước đang sửa đường, xin quý vị đi chậm.",
+      "collocations": [
+        "前方一公里",
+        "注意前方"
+      ]
+    },
+    {
+      "id": "l07-v10",
+      "word": "出口",
+      "pos": "n/v",
+      "pinyin": "chūkǒu",
+      "hanViet": "xuất khẩu",
+      "meaning": "lối ra; (động từ) xuất khẩu",
+      "example": "我在地铁站的二号出口等你。",
+      "exampleTranslation": "Mình đợi bạn ở cửa ra số 2 của ga tàu điện ngầm.",
+      "collocations": [
+        "安全出口",
+        "出口处"
+      ]
+    },
+    {
+      "id": "l07-v11",
+      "word": "入口",
+      "pos": "n",
+      "pinyin": "rùkǒu",
+      "hanViet": "nhập khẩu",
+      "meaning": "lối vào, cửa vào (KHÔNG phải \"nhập khẩu hàng hóa\" = 进口)",
+      "example": "停车场的入口在大楼后面。",
+      "exampleTranslation": "Lối vào bãi đỗ xe ở phía sau tòa nhà.",
+      "collocations": [
+        "地铁入口",
+        "入口处"
+      ]
+    },
+    {
+      "id": "l07-v12",
+      "word": "北部",
+      "pos": "n",
+      "pinyin": "běibù",
+      "hanViet": "bắc bộ",
+      "meaning": "miền bắc, phần phía bắc",
+      "example": "这个城市的北部有很多山。",
+      "exampleTranslation": "Phía bắc thành phố này có rất nhiều núi.",
+      "collocations": [
+        "北部地区",
+        "中国北部"
+      ]
+    },
+    {
+      "id": "l07-v13",
+      "word": "南部",
+      "pos": "n",
+      "pinyin": "nánbù",
+      "hanViet": "nam bộ",
+      "meaning": "miền nam, phần phía nam",
+      "example": "越南南部一年四季都很热。",
+      "exampleTranslation": "Miền Nam Việt Nam nóng quanh năm.",
+      "collocations": [
+        "南部地区",
+        "南部城市"
+      ]
+    },
+    {
+      "id": "l07-v14",
+      "word": "东部",
+      "pos": "n",
+      "pinyin": "dōngbù",
+      "hanViet": "đông bộ",
+      "meaning": "miền đông, phần phía đông",
+      "example": "中国东部的交通非常发达。",
+      "exampleTranslation": "Giao thông ở miền đông Trung Quốc rất phát triển.",
+      "collocations": [
+        "东部地区",
+        "东部城市"
+      ]
+    },
+    {
+      "id": "l07-v15",
+      "word": "西部",
+      "pos": "n",
+      "pinyin": "xībù",
+      "hanViet": "tây bộ",
+      "meaning": "miền tây, phần phía tây",
+      "example": "我打算明年去中国西部旅游。",
+      "exampleTranslation": "Tôi định sang năm đi du lịch miền tây Trung Quốc.",
+      "collocations": [
+        "西部地区",
+        "西部发展"
+      ]
+    },
+    {
+      "id": "l07-v16",
+      "word": "公共",
+      "pos": "adj",
+      "pinyin": "gōnggòng",
+      "hanViet": "công cộng",
+      "meaning": "công cộng (đứng trước danh từ)",
+      "example": "坐公共汽车去学校很方便。",
+      "exampleTranslation": "Đi xe buýt đến trường rất tiện.",
+      "collocations": [
+        "公共交通",
+        "公共汽车"
+      ]
+    },
+    {
+      "id": "l07-v17",
+      "word": "大巴",
+      "pos": "n",
+      "pinyin": "dàbā",
+      "hanViet": "đại ba",
+      "meaning": "xe khách cỡ lớn",
+      "example": "从机场到市中心可以坐大巴。",
+      "exampleTranslation": "Từ sân bay về trung tâm thành phố có thể đi xe khách.",
+      "collocations": [
+        "机场大巴",
+        "旅游大巴"
+      ]
+    },
+    {
+      "id": "l07-v18",
+      "word": "动车",
+      "pos": "n",
+      "pinyin": "dòngchē",
+      "hanViet": "động xa",
+      "meaning": "tàu cao tốc loại D (EMU)",
+      "example": "坐动车去那儿只要两个小时。",
+      "exampleTranslation": "Đi tàu cao tốc đến đó chỉ mất hai tiếng.",
+      "collocations": [
+        "动车票",
+        "动车站"
+      ]
+    },
+    {
+      "id": "l07-v19",
+      "word": "电动车",
+      "pos": "n",
+      "pinyin": "diàndòngchē",
+      "hanViet": "điện động xa",
+      "meaning": "xe điện (thường là xe đạp điện, xe máy điện)",
+      "example": "他每天骑电动车上下班。",
+      "exampleTranslation": "Hằng ngày anh ấy đi xe điện đi làm và về nhà.",
+      "collocations": [
+        "骑电动车",
+        "一辆电动车"
+      ]
+    },
+    {
+      "id": "l07-v20",
+      "word": "乘客",
+      "pos": "n",
+      "pinyin": "chéngkè",
+      "hanViet": "thừa khách",
+      "meaning": "hành khách",
+      "example": "请各位乘客拿好自己的行李。",
+      "exampleTranslation": "Xin quý hành khách cầm đủ hành lý của mình.",
+      "collocations": [
+        "车上的乘客",
+        "各位乘客"
+      ]
+    },
+    {
+      "id": "l07-v21",
+      "word": "交警",
+      "pos": "n",
+      "pinyin": "jiāojǐng",
+      "hanViet": "giao cảnh",
+      "meaning": "cảnh sát giao thông",
+      "example": "不认识路的时候，可以问问交警。",
+      "exampleTranslation": "Khi không biết đường, có thể hỏi cảnh sát giao thông.",
+      "collocations": [
+        "交警同志",
+        "一位交警"
+      ]
+    },
+    {
+      "id": "l07-v22",
+      "word": "加油站",
+      "pos": "n",
+      "pinyin": "jiāyóuzhàn",
+      "hanViet": "gia du trạm",
+      "meaning": "trạm xăng",
+      "example": "车快没油了，我们找个加油站吧。",
+      "exampleTranslation": "Xe sắp hết xăng rồi, mình tìm trạm xăng đi.",
+      "collocations": [
+        "高速公路加油站",
+        "去加油站"
+      ]
+    },
+    {
+      "id": "l07-v23",
+      "word": "停车场",
+      "pos": "n",
+      "pinyin": "tíngchēchǎng",
+      "hanViet": "đình xa trường",
+      "meaning": "bãi đỗ xe",
+      "example": "超市旁边有一个很大的停车场。",
+      "exampleTranslation": "Cạnh siêu thị có một bãi đỗ xe rất lớn.",
+      "collocations": [
+        "地下停车场",
+        "停车场入口"
+      ]
+    },
+    {
+      "id": "l07-v24",
+      "word": "车位",
+      "pos": "n",
+      "pinyin": "chēwèi",
+      "hanViet": "xa vị",
+      "meaning": "chỗ đỗ xe",
+      "example": "周末来这里的人很多，车位很难找。",
+      "exampleTranslation": "Cuối tuần người đến đây đông, rất khó tìm chỗ đỗ xe.",
+      "collocations": [
+        "找车位",
+        "空车位"
+      ]
+    },
+    {
+      "id": "l07-v25",
+      "word": "乘",
+      "pos": "v",
+      "pinyin": "chéng",
+      "hanViet": "thừa",
+      "meaning": "đi, đáp (tàu, xe, máy bay…), văn viết hơn 坐",
+      "example": "我们乘飞机去，早上出发。",
+      "exampleTranslation": "Chúng tôi đi máy bay, xuất phát buổi sáng.",
+      "collocations": [
+        "乘车",
+        "乘电梯"
+      ]
+    },
+    {
+      "id": "l07-v26",
+      "word": "乘坐",
+      "pos": "v",
+      "pinyin": "chéngzuò",
+      "hanViet": "thừa tọa",
+      "meaning": "đi, đáp phương tiện (trang trọng)",
+      "example": "欢迎您乘坐本次列车。",
+      "exampleTranslation": "Chào mừng quý khách đi chuyến tàu này.",
+      "collocations": [
+        "乘坐地铁",
+        "乘坐飞机"
+      ]
+    },
+    {
+      "id": "l07-v27",
+      "word": "换乘",
+      "pos": "v",
+      "pinyin": "huànchéng",
+      "hanViet": "hoán thừa",
+      "meaning": "đổi chuyến, chuyển tuyến",
+      "example": "您可以在下一站换乘二号线。",
+      "exampleTranslation": "Quý khách có thể đổi sang tuyến số 2 ở ga tiếp theo.",
+      "collocations": [
+        "换乘地铁",
+        "换乘站"
+      ]
+    },
+    {
+      "id": "l07-v28",
+      "word": "出行",
+      "pos": "v",
+      "pinyin": "chūxíng",
+      "hanViet": "xuất hành",
+      "meaning": "đi lại, ra ngoài đi đâu đó (văn viết)",
+      "example": "天气不好，请大家注意出行安全。",
+      "exampleTranslation": "Thời tiết xấu, xin mọi người chú ý an toàn khi đi lại.",
+      "collocations": [
+        "出行方式",
+        "绿色出行"
+      ]
+    },
+    {
+      "id": "l07-v29",
+      "word": "转",
+      "pos": "v",
+      "pinyin": "zhuǎn",
+      "hanViet": "chuyển",
+      "meaning": "rẽ, quay; chuyển",
+      "example": "走到银行那儿往右转。",
+      "exampleTranslation": "Đi đến chỗ ngân hàng thì rẽ phải.",
+      "collocations": [
+        "往左转",
+        "转车"
+      ]
+    },
+    {
+      "id": "l07-v30",
+      "word": "路过",
+      "pos": "v",
+      "pinyin": "lùguò",
+      "hanViet": "lộ quá",
+      "meaning": "đi ngang qua",
+      "example": "我下班路过书店，就进去看了看。",
+      "exampleTranslation": "Tan làm đi ngang qua hiệu sách, tôi liền vào xem một chút.",
+      "collocations": [
+        "路过学校",
+        "路过这里"
+      ]
+    },
+    {
+      "id": "l07-v31",
+      "word": "进入",
+      "pos": "v",
+      "pinyin": "jìnrù",
+      "hanViet": "tiến nhập",
+      "meaning": "đi vào, bước vào (khu vực, giai đoạn)",
+      "example": "进入车站以前要先检查行李。",
+      "exampleTranslation": "Trước khi vào ga phải kiểm tra hành lý.",
+      "collocations": [
+        "进入市中心",
+        "进入大学"
+      ]
+    },
+    {
+      "id": "l07-v32",
+      "word": "入",
+      "pos": "v",
+      "pinyin": "rù",
+      "hanViet": "nhập",
+      "meaning": "vào (văn viết, hay gặp trên biển báo)",
+      "example": "此门只出不入，请走南门。",
+      "exampleTranslation": "Cửa này chỉ ra không vào, xin đi cửa nam.",
+      "collocations": [
+        "由此入内",
+        "禁止车辆驶入"
+      ]
+    },
+    {
+      "id": "l07-v33",
+      "word": "停",
+      "pos": "v",
+      "pinyin": "tíng",
+      "hanViet": "đình",
+      "meaning": "dừng lại; đỗ; ngừng",
+      "example": "出租车停在了学校门口。",
+      "exampleTranslation": "Taxi dừng ở cổng trường.",
+      "collocations": [
+        "停在路边",
+        "雨停了"
+      ]
+    },
+    {
+      "id": "l07-v34",
+      "word": "停车",
+      "pos": "v",
+      "pinyin": "tíngchē",
+      "hanViet": "đình xa",
+      "meaning": "đỗ xe, dừng xe",
+      "example": "这儿不能停车，请开到前面去。",
+      "exampleTranslation": "Chỗ này không được đỗ xe, xin lái lên phía trước.",
+      "collocations": [
+        "停车费",
+        "禁止停车"
+      ]
+    },
+    {
+      "id": "l07-v35",
+      "word": "停止",
+      "pos": "v",
+      "pinyin": "tíngzhǐ",
+      "hanViet": "đình chỉ",
+      "meaning": "ngừng, dừng hẳn (hoạt động)",
+      "example": "因为大雨，公园里的活动停止了。",
+      "exampleTranslation": "Vì mưa to, hoạt động trong công viên đã ngừng.",
+      "collocations": [
+        "停止工作",
+        "停止服务"
+      ]
+    },
+    {
+      "id": "l07-v36",
+      "word": "远离",
+      "pos": "v",
+      "pinyin": "yuǎnlí",
+      "hanViet": "viễn ly",
+      "meaning": "tránh xa, rời xa",
+      "example": "他喜欢住在远离市中心的地方。",
+      "exampleTranslation": "Anh ấy thích sống ở nơi xa trung tâm thành phố.",
+      "collocations": [
+        "远离危险",
+        "远离城市"
+      ]
+    },
+    {
+      "id": "l07-v37",
+      "word": "赶",
+      "pos": "v",
+      "pinyin": "gǎn",
+      "hanViet": "cản",
+      "meaning": "vội cho kịp; đuổi theo",
+      "example": "快点儿，我们还要赶火车呢！",
+      "exampleTranslation": "Nhanh lên, mình còn phải kịp tàu hỏa đấy!",
+      "collocations": [
+        "赶时间",
+        "赶火车"
+      ]
+    },
+    {
+      "id": "l07-v38",
+      "word": "赶上",
+      "pos": "v",
+      "pinyin": "gǎnshàng",
+      "hanViet": "cản thượng",
+      "meaning": "đuổi kịp, bắt kịp (xe, thời điểm)",
+      "example": "我跑得很快，终于赶上了最后一班车。",
+      "exampleTranslation": "Tôi chạy rất nhanh, cuối cùng cũng kịp chuyến xe cuối.",
+      "collocations": [
+        "赶上末班车",
+        "没赶上"
+      ]
+    },
+    {
+      "id": "l07-v39",
+      "word": "车速",
+      "pos": "n",
+      "pinyin": "chēsù",
+      "hanViet": "xa tốc",
+      "meaning": "tốc độ xe",
+      "example": "下雨天应该放慢车速。",
+      "exampleTranslation": "Trời mưa nên giảm tốc độ xe.",
+      "collocations": [
+        "控制车速",
+        "车速太快"
+      ]
+    },
+    {
+      "id": "l07-v40",
+      "word": "高速",
+      "pos": "adj",
+      "pinyin": "gāosù",
+      "hanViet": "cao tốc",
+      "meaning": "cao tốc, tốc độ cao",
+      "example": "走高速公路比走普通公路快多了。",
+      "exampleTranslation": "Đi đường cao tốc nhanh hơn đường thường nhiều.",
+      "collocations": [
+        "高速公路",
+        "高速发展"
+      ]
+    },
+    {
+      "id": "l07-v41",
+      "word": "公里",
+      "pos": "m",
+      "pinyin": "gōnglǐ",
+      "hanViet": "công lý",
+      "meaning": "ki-lô-mét",
+      "example": "从我家到公司大约有十公里。",
+      "exampleTranslation": "Từ nhà tôi đến công ty khoảng 10 km.",
+      "collocations": [
+        "一公里",
+        "每小时六十公里"
+      ]
+    },
+    {
+      "id": "l07-v42",
+      "word": "距离",
+      "pos": "n/v",
+      "pinyin": "jùlí",
+      "hanViet": "cự ly",
+      "meaning": "khoảng cách; cách (một nơi, một lúc)",
+      "example": "学校距离车站只有五百米。",
+      "exampleTranslation": "Trường cách bến xe chỉ 500 mét.",
+      "collocations": [
+        "距离很远",
+        "保持距离"
+      ]
+    },
+    {
+      "id": "l07-v43",
+      "word": "超过",
+      "pos": "v",
+      "pinyin": "chāoguò",
+      "hanViet": "siêu quá",
+      "meaning": "vượt, vượt quá",
+      "example": "这条路上的车速不能超过四十公里。",
+      "exampleTranslation": "Tốc độ xe trên đường này không được quá 40 km (một giờ).",
+      "collocations": [
+        "超过一个小时",
+        "超过别人"
+      ]
+    },
+    {
+      "id": "l07-v44",
+      "word": "堵车",
+      "pos": "v",
+      "pinyin": "dǔchē",
+      "hanViet": "đổ xa",
+      "meaning": "tắc đường, kẹt xe",
+      "example": "早上这条路经常堵车。",
+      "exampleTranslation": "Buổi sáng đường này thường tắc.",
+      "collocations": [
+        "路上堵车",
+        "堵车很严重"
+      ]
+    },
+    {
+      "id": "l07-v45",
+      "word": "迟",
+      "pos": "adj",
+      "pinyin": "chí",
+      "hanViet": "trì",
+      "meaning": "muộn, trễ",
+      "example": "对不起，因为堵车，我来迟了。",
+      "exampleTranslation": "Xin lỗi, vì tắc đường nên tôi đến muộn.",
+      "collocations": [
+        "来迟了",
+        "迟到"
+      ]
+    },
+    {
+      "id": "l07-v46",
+      "word": "准时",
+      "pos": "adj",
+      "pinyin": "zhǔnshí",
+      "hanViet": "chuẩn thời",
+      "meaning": "đúng giờ",
+      "example": "这里的地铁很准时。",
+      "exampleTranslation": "Tàu điện ngầm ở đây rất đúng giờ.",
+      "collocations": [
+        "准时到达",
+        "准时出发"
+      ]
+    },
+    {
+      "id": "l07-v47",
+      "word": "自",
+      "pos": "prep",
+      "pinyin": "zì",
+      "hanViet": "tự",
+      "meaning": "từ (văn viết)",
+      "example": "本次列车自北京开往上海。",
+      "exampleTranslation": "Chuyến tàu này chạy từ Bắc Kinh đi Thượng Hải.",
+      "collocations": [
+        "来自",
+        "自……以来"
+      ]
+    },
+    {
+      "id": "l07-v48",
+      "word": "当",
+      "pos": "prep/v",
+      "pinyin": "dāng",
+      "hanViet": "đương",
+      "meaning": "khi, lúc (当……的时候); làm (nghề)",
+      "example": "当我走到车站的时候，车刚开走。",
+      "exampleTranslation": "Khi tôi đi đến bến thì xe vừa chạy mất.",
+      "collocations": [
+        "当……的时候",
+        "当……时"
+      ]
+    },
+    {
+      "id": "l07-v49",
+      "word": "随着",
+      "pos": "prep",
+      "pinyin": "suízhe",
+      "hanViet": "tùy trước",
+      "meaning": "cùng với, theo đà",
+      "example": "随着经济的发展，买车的人越来越多。",
+      "exampleTranslation": "Cùng với sự phát triển kinh tế, người mua ô tô ngày càng nhiều.",
+      "collocations": [
+        "随着时间的变化",
+        "随着……的发展"
+      ]
+    },
+    {
+      "id": "l07-v50",
+      "word": "等到",
+      "pos": "prep",
+      "pinyin": "děngdào",
+      "hanViet": "đẳng đáo",
+      "meaning": "đợi đến khi, đến lúc",
+      "example": "等到天黑了，街上的车才少一些。",
+      "exampleTranslation": "Đợi đến khi trời tối, xe trên phố mới bớt đi.",
+      "collocations": [
+        "等到下班",
+        "等到周末"
+      ]
+    },
+    {
+      "id": "l07-v51",
+      "word": "大约",
+      "pos": "adv",
+      "pinyin": "dàyuē",
+      "hanViet": "đại ước",
+      "meaning": "khoảng chừng; có lẽ",
+      "example": "走路去地铁站大约需要十分钟。",
+      "exampleTranslation": "Đi bộ ra ga tàu điện mất khoảng 10 phút.",
+      "collocations": [
+        "大约十分钟",
+        "大约三公里"
+      ]
+    },
+    {
+      "id": "l07-v52",
+      "word": "左右",
+      "pos": "n",
+      "pinyin": "zuǒyòu",
+      "hanViet": "tả hữu",
+      "meaning": "khoảng, chừng (đứng SAU số lượng)",
+      "example": "从这儿到机场要四十分钟左右。",
+      "exampleTranslation": "Từ đây ra sân bay mất khoảng 40 phút.",
+      "collocations": [
+        "一个小时左右",
+        "三十岁左右"
+      ]
+    },
+    {
+      "id": "l07-v53",
+      "word": "前后",
+      "pos": "n",
+      "pinyin": "qiánhòu",
+      "hanViet": "tiền hậu",
+      "meaning": "trước sau, quanh (một thời điểm); từ đầu đến cuối",
+      "example": "国庆节前后，火车票很难买。",
+      "exampleTranslation": "Quanh dịp Quốc khánh, vé tàu rất khó mua.",
+      "collocations": [
+        "春节前后",
+        "八点前后"
+      ]
+    },
+    {
+      "id": "l07-v54",
+      "word": "来不及",
+      "pos": "v",
+      "pinyin": "láibují",
+      "hanViet": "lai bất cập",
+      "meaning": "không kịp (làm gì)",
+      "example": "快迟到了，我来不及吃早饭了。",
+      "exampleTranslation": "Sắp muộn rồi, tôi không kịp ăn sáng nữa.",
+      "collocations": [
+        "来不及吃饭",
+        "时间来不及了"
+      ]
+    },
+    {
+      "id": "l07-v55",
+      "word": "来得及",
+      "pos": "v",
+      "pinyin": "láidejí",
+      "hanViet": "lai đắc cập",
+      "meaning": "còn kịp (làm gì)",
+      "example": "现在出发还来得及。",
+      "exampleTranslation": "Bây giờ xuất phát vẫn còn kịp.",
+      "collocations": [
+        "还来得及",
+        "来得及吗"
+      ]
+    },
+    {
+      "id": "l07-v56",
+      "word": "正好",
+      "pos": "adj/adv",
+      "pinyin": "zhènghǎo",
+      "hanViet": "chính hảo",
+      "meaning": "vừa đúng, vừa khéo; đúng lúc",
+      "example": "我到车站的时候，正好来了一辆车。",
+      "exampleTranslation": "Lúc tôi tới bến thì vừa khéo có một chiếc xe đến.",
+      "collocations": [
+        "时间正好",
+        "正好路过"
+      ]
+    },
+    {
+      "id": "l07-v57",
+      "word": "千万",
+      "pos": "adv",
+      "pinyin": "qiānwàn",
+      "hanViet": "thiên vạn",
+      "meaning": "nhất định (phải / đừng) — dùng khi dặn dò",
+      "example": "开车的时候千万不要看手机。",
+      "exampleTranslation": "Khi lái xe tuyệt đối đừng xem điện thoại.",
+      "collocations": [
+        "千万别忘了",
+        "千万要小心"
+      ]
+    },
+    {
+      "id": "l07-v58",
+      "word": "只好",
+      "pos": "adv",
+      "pinyin": "zhǐhǎo",
+      "hanViet": "chỉ hảo",
+      "meaning": "đành, đành phải",
+      "example": "最后一班车开走了，我们只好打车回家。",
+      "exampleTranslation": "Chuyến xe cuối đã chạy mất, chúng tôi đành bắt taxi về.",
+      "collocations": [
+        "只好走路",
+        "只好等下去"
+      ]
+    },
+    {
+      "id": "l07-v59",
+      "word": "差点儿",
+      "pos": "adv/adj",
+      "pinyin": "chàdiǎnr",
+      "hanViet": "sai điểm nhi",
+      "meaning": "suýt, suýt nữa",
+      "example": "路上堵车，我差点儿没赶上飞机。",
+      "exampleTranslation": "Đường tắc, tôi suýt nữa thì lỡ máy bay (cuối cùng vẫn kịp).",
+      "collocations": [
+        "差点儿迟到",
+        "差点儿忘了"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l07-apply-1",
+      "title": "Viết đoạn văn kể một chuyến đi suýt bị muộn (Viết P2)",
+      "mode": "writing",
+      "situation": "Câu lạc bộ tiếng Trung của bạn đang sưu tầm những câu chuyện trên đường. Bạn kể một lần suýt muộn giờ vì giao thông.",
+      "prompt": "请以“一次差点儿迟到的经历”为题，写一段话：你要去哪儿，路上发生了什么事，你是怎么办的，结果怎么样。要求：不少于80字，用上“来不及”“只好”和“差点儿”。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "来不及",
+        "只好",
+        "差点儿"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Nêu rõ **thời gian, nơi đến, phương tiện** ở phần mở đầu.",
+        "Dùng **来不及 + động từ** (hoặc 时间来不及了), không thêm tân ngữ danh từ chỉ xe ngay sau 来不及.",
+        "**只好** đứng sau chủ ngữ, và trước đó có nguyên nhân khiến không còn cách khác.",
+        "**差点儿** dùng cho việc không mong muốn đã suýt xảy ra.",
+        "Có kết quả và một bài học rút ra; dùng ít nhất 3 từ giao thông của bài (堵车, 换乘, 准时, 公里…)."
+      ],
+      "modelAnswer": "上个星期一早上八点，我要去学校参加考试。我起得比较晚，来不及吃早饭就出门了。没想到路上堵车很厉害，公共汽车半个小时只开了两公里。我很着急，只好下车换乘地铁。从地铁站出来以后，我一直跑到教室，差点儿迟到。从那以后，有重要的事情时，我都会早一点儿出发。",
+      "modelNotes": "Bố cục: **thời gian + mục đích** → **sự cố** (堵车, xe buýt đi rất chậm) → **cách xử lý** (只好下车换乘地铁) → **kết quả** (差点儿迟到, tức là không muộn) → **bài học** (早一点儿出发). Ba từ bắt buộc đều nằm đúng chỗ trong mạch truyện. Bài dài hơn 80 chữ một khoảng vừa đủ, an toàn khi thi.",
+      "theoryTags": [
+        "ZH-GR-LAIDEJI-L07",
+        "ZH-GR-ZHENGHAO-ZHIHAO-L07",
+        "ZH-GR-QIANWAN-CHADIAN-L07"
+      ]
+    },
+    {
+      "id": "l07-apply-2",
+      "title": "Trả lời câu hỏi nói về cách đi lại hằng ngày (回答问题)",
+      "mode": "speaking",
+      "situation": "Phần Nói, dạng 回答问题: bạn có thời gian chuẩn bị rồi nói khoảng 2 phút cho một câu hỏi.",
+      "prompt": "你平时出门常常用什么交通工具？为什么？你觉得你住的地方交通怎么样？",
+      "mustUse": [
+        "大约",
+        "左右",
+        "随着"
+      ],
+      "checklist": [
+        "Trả lời đủ **3 ý**: phương tiện gì, vì sao, nhận xét giao thông nơi mình ở.",
+        "Nêu quãng đường / thời gian bằng **大约……** hoặc **……左右** (không dùng chung cả hai cho một con số).",
+        "Có một câu **随着……的发展/增加，……越来越……**.",
+        "Có ví dụ cụ thể (giờ cao điểm, một lần bị tắc đường…) và một câu kết.",
+        "Nói liền mạch trong khoảng 1,5–2 phút, không đọc thuộc từng chữ."
+      ],
+      "modelAnswer": "我平时出门常常骑电动车，有时候也坐地铁。我家距离公司大约八公里，骑电动车要二十五分钟左右。我喜欢骑电动车，因为很方便，想停就停，也不用等车。不过，下大雨的时候骑车又慢又危险，我只好坐地铁。坐地铁虽然要换乘一次，但是很准时。我住的地方在城市的西部，交通还不错，附近有地铁站，也有好几路公共汽车。可是随着汽车的增加，早上和下午经常堵车，尤其是学校前面的那个十字路口。有一次我在那儿等了半个小时，差点儿迟到。我觉得，如果大家出行的时候多乘坐公共交通工具，道路就不会这么挤了，空气也会更好。",
+      "modelNotes": "Trả lời theo khung **是什么 → 为什么 → 怎么样 → 看法**. Số liệu dùng 大约八公里 và 二十五分钟左右 (mỗi con số chỉ một từ ước lượng). Có so sánh 电动车 với 地铁, có ví dụ ở 十字路口 và câu kết nêu ý kiến.",
+      "theoryTags": [
+        "ZH-GR-APPROX-L07",
+        "ZH-GR-DANG-SUIZHE-DENG-L07",
+        "ZH-VO-L07"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**自 / 由** = từ (văn viết): 自北京开往上海; **由南向北**, 由此入内. Khẩu ngữ thường dùng 从.",
+      "**当……的时候** đặt bối cảnh; **随着 + cụm danh từ** (随着经济的发展) chỉ thay đổi kéo theo; **等(到)……再/就/才** = đợi đến khi.",
+      "**大约 + số**; **số lượng + 左右**; **thời điểm / ngày lễ + 前后** (春节前后).",
+      "**来得及 / 来不及 + động từ**; muốn nói lỡ xe dùng **没赶上车**, không nói 来不及车.",
+      "**正好** vừa khéo; **千万** dùng để dặn (千万别…); **只好** đành phải.",
+      "**差点儿 + việc xấu** = suýt (đã không xảy ra); **差点儿没 + việc mong muốn** = suýt hụt nhưng vẫn được.",
+      "Phân biệt **停 / 停车 / 停止**, **入口 (lối vào) / 进口 (nhập khẩu)**, **乘坐 / 换乘**."
+    ],
+    "phrases": [
+      {
+        "text": "请问，去火车站怎么走？",
+        "pinyin": "Qǐngwèn, qù huǒchēzhàn zěnme zǒu?",
+        "translation": "Xin hỏi, đi ra ga tàu hỏa thế nào ạ?"
+      },
+      {
+        "text": "一直往前走，到十字路口往右转。",
+        "pinyin": "Yìzhí wǎng qián zǒu, dào shízì lùkǒu wǎng yòu zhuǎn.",
+        "translation": "Cứ đi thẳng, đến ngã tư thì rẽ phải."
+      },
+      {
+        "text": "走路大约要十分钟。",
+        "pinyin": "Zǒulù dàyuē yào shí fēnzhōng.",
+        "translation": "Đi bộ mất khoảng mười phút."
+      },
+      {
+        "text": "现在出发还来得及。",
+        "pinyin": "Xiànzài chūfā hái láidejí.",
+        "translation": "Giờ xuất phát vẫn còn kịp."
+      },
+      {
+        "text": "路上堵车，我差点儿迟到。",
+        "pinyin": "Lùshang dǔchē, wǒ chàdiǎnr chídào.",
+        "translation": "Đường tắc, tôi suýt đến muộn."
+      },
+      {
+        "text": "没有公共汽车了，我们只好走回去。",
+        "pinyin": "Méiyǒu gōnggòng qìchē le, wǒmen zhǐhǎo zǒu huíqù.",
+        "translation": "Hết xe buýt rồi, chúng ta đành đi bộ về."
+      },
+      {
+        "text": "开车的时候千万要小心。",
+        "pinyin": "Kāichē de shíhou qiānwàn yào xiǎoxīn.",
+        "translation": "Khi lái xe nhất định phải cẩn thận."
+      },
+      {
+        "text": "您可以在下一站换乘地铁二号线。",
+        "pinyin": "Nín kěyǐ zài xià yí zhàn huànchéng dìtiě èr hào xiàn.",
+        "translation": "Quý khách có thể đổi sang tuyến metro số 2 ở ga sau."
+      }
+    ]
+  }
+}

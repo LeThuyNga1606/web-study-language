@@ -1,0 +1,1015 @@
+[
+  {
+    "id": "ZH-GR-LAI-APPROX-L09",
+    "lessonId": "l09-travel",
+    "kind": "grammar",
+    "group": "Số ước lượng (概数)",
+    "title": "数词 + 来 + 量词 — khoảng chừng…",
+    "anchor": "so-uoc-luong-lai",
+    "summary": "**来** đặt sau số tròn chục (10, 20, 100…) và trước lượng từ để nói con số **xấp xỉ**, có thể hơn hoặc kém một chút: 十来个, 三十来天.",
+    "source": "HSK 3.0 cấp 4 大纲 — 特殊表达法: 概数表示法 (数词+来+量词)",
+    "intro": "Tiếng Việt nói \"**chừng** mười người\", \"**độ** hai chục cây số\". Tiếng Trung có thể chèn **来** ngay **sau con số, trước lượng từ**. Điểm cần nhớ là vị trí của 来 và loại số đi được với nó.",
+    "forms": [
+      {
+        "label": "Mẫu chính",
+        "pattern": "Số tròn chục + 来 + lượng từ (+ danh từ)"
+      },
+      {
+        "label": "Thời gian, đơn vị đo",
+        "pattern": "十来天 · 二十来年 · 一百来公里 · 五十来块钱"
+      },
+      {
+        "label": "Với tháng, tiếng đồng hồ",
+        "pattern": "十来个月 · 十来个小时"
+      }
+    ],
+    "usage": [
+      "Con số đứng trước 来 thường là **十 hoặc bội số của mười**: 十, 二十, 五十, 一百, 三百.",
+      "**十来个人** = trên dưới mười người (có thể 9, 11, 12).",
+      "天, 年 tự làm lượng từ nên **không thêm 个**: 十来天, 十来年. 月 và 小时 vẫn cần 个: 十来个月.",
+      "Lưu ý một mẫu khác cũng đúng: với đơn vị đo có thể chia nhỏ (giờ, cân, thước…), số lẻ hoặc số nhỏ đi theo trật tự **số + lượng từ + 来**: 两个来小时 (hơn kém hai tiếng), 三斤来重. Mẫu này khác với 十来个 nên đừng nói 三来个小时.",
+      "Có thể thêm 大概 trước cả cụm; không cần thêm 多 hay 左右 vào sau, vì 来 đã mang nghĩa ước chừng."
+    ],
+    "examples": [
+      {
+        "text": "我们坐了十来个小时的火车。",
+        "pinyin": "Wǒmen zuò le shí lái ge xiǎoshí de huǒchē.",
+        "translation": "Chúng tôi ngồi tàu khoảng mười tiếng."
+      },
+      {
+        "text": "这个旅行团有二十来个人。",
+        "pinyin": "Zhège lǚxíngtuán yǒu èrshí lái ge rén.",
+        "translation": "Đoàn du lịch này có chừng hai mươi người."
+      },
+      {
+        "text": "从旅馆到景区只有十来公里。",
+        "pinyin": "Cóng lǚguǎn dào jǐngqū zhǐyǒu shí lái gōnglǐ.",
+        "translation": "Từ nhà nghỉ đến khu du lịch chỉ khoảng mười cây số."
+      },
+      {
+        "text": "一张门票五十来块钱。",
+        "pinyin": "Yì zhāng ménpiào wǔshí lái kuài qián.",
+        "translation": "Một vé vào cửa khoảng năm mươi tệ."
+      },
+      {
+        "text": "他看起来三十来岁。",
+        "pinyin": "Tā kàn qǐlái sānshí lái suì.",
+        "translation": "Anh ấy trông chừng ba mươi tuổi."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "十来个 vs 十几个",
+        "text": "**十来个** = xấp xỉ mười, có thể **ít hơn** mười một chút. **十几个** = **hơn** mười và dưới hai mươi (11–19)."
+      },
+      {
+        "title": "十来个 vs 十个左右 / 大约十个",
+        "text": "Cả ba đều là ước chừng. Khác nhau ở **vị trí**: 来 chen **trước** lượng từ, 左右 đứng **sau** cả cụm số lượng, 大约 đứng **trước** con số."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我在北京住了十个来天。",
+        "right": "我在北京住了十来天。",
+        "explain": "来 đứng ngay sau con số, và 天 không cần 个."
+      },
+      {
+        "wrong": "我们班有七来个外国学生。",
+        "right": "我们班有七八个外国学生。",
+        "explain": "Số lẻ nhỏ như 七 không đi với 来 theo mẫu này; muốn ước chừng thì ghép hai số liền nhau: 七八个."
+      },
+      {
+        "wrong": "车上有二十个人来。",
+        "right": "车上有二十来个人。",
+        "explain": "Người Việt hay đặt từ ước chừng ở ngoài cùng; 来 phải nằm **giữa số và lượng từ**."
+      }
+    ],
+    "examTip": "**Nghe**: nghe 十来天, 二十来个 thì chọn đáp án ghi \"khoảng\" (大约十天, 二十个左右), đừng nhầm 来 với động từ \"đến\". **Đọc**: đáp án thường diễn đạt lại bằng 大约 hoặc 左右.",
+    "scoringPhrases": [
+      "我们一共玩儿了十来天。",
+      "坐车只要二十来分钟。"
+    ],
+    "quiz": [
+      {
+        "id": "l09-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Câu nào **đúng**?",
+        "options": [
+          "我们走了十个来公里。",
+          "我们走了公里十来。",
+          "我们走了十来公里。",
+          "我们走了三来公里。"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "公里 là đơn vị đo, tự làm lượng từ, không thêm 个.",
+          "1": "Sai trật tự: số đứng trước đơn vị.",
+          "3": "三 không phải số tròn chục nên không dùng mẫu này."
+        },
+        "explanation": "**Số tròn chục + 来 + đơn vị**: 十来公里.",
+        "theoryTags": [
+          "ZH-GR-LAI-APPROX-L09"
+        ]
+      },
+      {
+        "id": "l09-tq-02",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "“二十来个人”的意思是：",
+        "options": [
+          "二十个人左右",
+          "二十个人以上、三十个人以下",
+          "两个或者十个人",
+          "二十个人马上来"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đó là nghĩa của 二十几个人.",
+          "2": "二十 là một con số (20), không phải \"hai hoặc mười\".",
+          "3": "来 ở đây không phải động từ \"đến\"."
+        },
+        "explanation": "来 sau số tròn chục = xấp xỉ.",
+        "theoryTags": [
+          "ZH-GR-LAI-APPROX-L09"
+        ]
+      },
+      {
+        "id": "l09-tq-03",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Điền một chữ: 坐飞机去那儿要十___个小时。(khoảng mười tiếng)",
+        "accepted": [
+          "来"
+        ],
+        "explanation": "十来个小时 = khoảng mười tiếng.",
+        "theoryTags": [
+          "ZH-GR-LAI-APPROX-L09"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-SHUOBUDING-L09",
+    "lessonId": "l09-travel",
+    "kind": "grammar",
+    "group": "Cụm cố định (固定短语)",
+    "title": "说不定 — biết đâu, có khi",
+    "anchor": "shuo-bu-ding",
+    "summary": "**说不定** nêu một khả năng **chưa chắc nhưng có thể xảy ra**, gần với \"biết đâu\", \"có khi\". Đứng trước phần được đoán hoặc đứng cuối câu.",
+    "source": "HSK 3.0 cấp 4 大纲 — 固定短语: 说不定",
+    "intro": "Khi muốn nói \"**biết đâu** lại mua được vé\" hay \"**có khi** anh ấy đi rồi\", dùng **说不定**. Đây là khẩu ngữ, rất hay gặp trong hội thoại phần Nghe.",
+    "forms": [
+      {
+        "label": "Trước động từ",
+        "pattern": "Chủ ngữ + 说不定 + (能/会) + V"
+      },
+      {
+        "label": "Đầu vế",
+        "pattern": "说不定 + Chủ ngữ + V + …了"
+      },
+      {
+        "label": "Cuối câu",
+        "pattern": "Chủ ngữ + V + 也说不定"
+      }
+    ],
+    "usage": [
+      "Thường đi sau một điều kiện hoặc lời đề nghị: 你问问导游，**说不定**他知道。",
+      "Hay đi với **能, 会, 还** hoặc **了** ở cuối: 说不定还有票; 说不定他已经走了。",
+      "Vì đã là phỏng đoán nên **không ghép với 一定, 肯定**.",
+      "Không dùng trong câu hỏi có 吗 để hỏi ý người khác."
+    ],
+    "examples": [
+      {
+        "text": "现在去买，说不定还能买到今天的票。",
+        "pinyin": "Xiànzài qù mǎi, shuōbudìng hái néng mǎidào jīntiān de piào.",
+        "translation": "Giờ đi mua, biết đâu còn mua được vé hôm nay."
+      },
+      {
+        "text": "他还没到，说不定路上堵车了。",
+        "pinyin": "Tā hái méi dào, shuōbudìng lùshang dǔchē le.",
+        "translation": "Anh ấy chưa đến, có khi đang bị tắc đường."
+      },
+      {
+        "text": "别错过这次机会，以后说不定就没有了。",
+        "pinyin": "Bié cuòguò zhè cì jīhuì, yǐhòu shuōbudìng jiù méiyǒu le.",
+        "translation": "Đừng bỏ lỡ cơ hội này, sau này có khi không còn nữa."
+      },
+      {
+        "text": "明天会下雪也说不定。",
+        "pinyin": "Míngtiān huì xià xuě yě shuōbudìng.",
+        "translation": "Biết đâu mai lại có tuyết."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "说不定 vs 也许 / 可能",
+        "text": "Nghĩa gần nhau. **说不定** khẩu ngữ hơn và có thể đứng cuối câu (…也说不定). **可能** còn dùng được trong 很可能, 可能性; 说不定 không nhận 很."
+      },
+      {
+        "title": "说不定 vs 不一定",
+        "text": "**说不定** = **có thể** xảy ra. **不一定** = **chưa chắc** đâu, nghiêng về nghi ngờ: 他不一定来 (chưa chắc anh ấy đến)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "说不定他一定会来。",
+        "right": "说不定他会来。",
+        "explain": "说不定 (chưa chắc) mâu thuẫn với 一定 (chắc chắn)."
+      },
+      {
+        "wrong": "你说不定明天去不去旅行？",
+        "right": "你明天去不去旅行，定了吗？",
+        "explain": "说不定 dùng để phỏng đoán, không đi vào câu hỏi chính phản."
+      },
+      {
+        "wrong": "这个景点很说不定关门了。",
+        "right": "这个景点说不定关门了。",
+        "explain": "说不定 không nhận phó từ mức độ 很."
+      }
+    ],
+    "examTip": "**Nghe**: 说不定 báo hiệu **phỏng đoán**, chưa phải sự thật. Đáp án khẳng định chắc chắn thường là bẫy; chọn phương án có 可能, 也许.",
+    "scoringPhrases": [
+      "你去问问，说不定能行。",
+      "说不定还有意外的发现。"
+    ],
+    "quiz": [
+      {
+        "id": "l09-tq-04",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "你给旅馆打个电话吧，___还有房间。",
+        "options": [
+          "怪不得",
+          "说不定",
+          "舍不得",
+          "来不及"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "怪不得 = thảo nào, dùng khi đã hiểu nguyên nhân.",
+          "2": "舍不得 = không nỡ.",
+          "3": "来不及 = không kịp."
+        },
+        "explanation": "Đề nghị gọi điện rồi đoán kết quả có thể xảy ra → **说不定**.",
+        "theoryTags": [
+          "ZH-GR-SHUOBUDING-L09"
+        ]
+      },
+      {
+        "id": "l09-tq-05",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「他说不定肯定在大厅。」 đúng.",
+        "answer": false,
+        "explanation": "说不定 là phỏng đoán, không đi cùng 肯定.",
+        "theoryTags": [
+          "ZH-GR-SHUOBUDING-L09"
+        ]
+      },
+      {
+        "id": "l09-tq-06",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "“他说不定已经登机了。”说话人的意思是：",
+        "options": [
+          "他肯定登机了",
+          "他不能登机",
+          "他可能已经登机了",
+          "他不想登机"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "说不定 không khẳng định chắc chắn.",
+          "1": "Câu không nói về việc được phép hay không.",
+          "3": "Câu không nói về ý muốn."
+        },
+        "explanation": "说不定 ≈ 可能, 也许.",
+        "theoryTags": [
+          "ZH-GR-SHUOBUDING-L09"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-YUSHI-L09",
+    "lessonId": "l09-travel",
+    "kind": "grammar",
+    "group": "Câu phức nối tiếp (承接复句)",
+    "title": "……，于是…… — …, thế là…",
+    "anchor": "yu-shi",
+    "summary": "**于是** nối hai việc: tình huống trước **dẫn đến** hành động hoặc thay đổi sau, thường đã xảy ra. Nghĩa: \"thế là\", \"bèn\".",
+    "source": "HSK 3.0 cấp 4 大纲 — 复句: 承接复句 (……，于是……)",
+    "intro": "Khi kể chuyện chuyến đi, ta hay nói \"trời mưa, **thế là** chúng tôi ở lại\". **于是** vừa chỉ thứ tự trước sau, vừa cho thấy việc sau là **phản ứng** trước tình huống đó.",
+    "forms": [
+      {
+        "label": "Cơ bản",
+        "pattern": "Tình huống，于是 + Chủ ngữ + V…（了）"
+      },
+      {
+        "label": "Chủ ngữ đứng trước",
+        "pattern": "Tình huống，Chủ ngữ + 于是 + V…"
+      }
+    ],
+    "usage": [
+      "Vế sau thường là **việc đã thực hiện**: 决定了, 改成了, 就去了…",
+      "Dùng nhiều trong **kể chuyện**. Không dùng cho mệnh lệnh, lời khuyên hay việc mới giả định.",
+      "于是 đứng ở **đầu vế sau**, trước hoặc sau chủ ngữ.",
+      "Không cần 因为 ở vế trước."
+    ],
+    "examples": [
+      {
+        "text": "去景区的车太挤了，于是我们决定走路去。",
+        "pinyin": "Qù jǐngqū de chē tài jǐ le, yúshì wǒmen juédìng zǒulù qù.",
+        "translation": "Xe đến khu du lịch đông quá, thế là chúng tôi quyết định đi bộ."
+      },
+      {
+        "text": "航班取消了，于是他在机场附近住了一夜。",
+        "pinyin": "Hángbān qǔxiāo le, yúshì tā zài jīchǎng fùjìn zhù le yí yè.",
+        "translation": "Chuyến bay bị hủy, thế là anh ấy ở gần sân bay một đêm."
+      },
+      {
+        "text": "大家都累了，我们于是回旅馆休息了。",
+        "pinyin": "Dàjiā dōu lèi le, wǒmen yúshì huí lǚguǎn xiūxi le.",
+        "translation": "Mọi người đều mệt, chúng tôi bèn về nhà nghỉ."
+      },
+      {
+        "text": "她看到那里的景色很美，于是拍了很多照片。",
+        "pinyin": "Tā kàndào nàlǐ de jǐngsè hěn měi, yúshì pāi le hěn duō zhàopiàn.",
+        "translation": "Cô ấy thấy cảnh sắc ở đó đẹp, thế là chụp rất nhiều ảnh."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "于是 vs 所以",
+        "text": "**所以** nêu **kết quả** theo lý lẽ, dùng được cho sự thật chung và lời khuyên. **于是** kể một **hành động tiếp theo** đã diễn ra."
+      },
+      {
+        "title": "于是 vs 然后",
+        "text": "**然后** chỉ đơn thuần thứ tự trước sau (ăn xong rồi đi dạo). **于是** cần có **quan hệ thúc đẩy** giữa hai việc."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "明天可能很冷，于是你多穿点儿衣服吧。",
+        "right": "明天可能很冷，所以你多穿点儿衣服吧。",
+        "explain": "Vế sau là lời khuyên cho việc chưa xảy ra → dùng 所以."
+      },
+      {
+        "wrong": "我们先吃了早饭，于是坐车去机场，这是早就定好的。",
+        "right": "我们先吃了早饭，然后坐车去机场，这是早就定好的。",
+        "explain": "Đã định sẵn thì chỉ là thứ tự, không phải phản ứng trước tình huống → 然后."
+      },
+      {
+        "wrong": "天黑了，我们回旅馆于是。",
+        "right": "天黑了，于是我们回旅馆了。",
+        "explain": "于是 là liên từ đứng đầu vế, không đặt cuối câu như \"thế\" trong khẩu ngữ tiếng Việt."
+      }
+    ],
+    "examTip": "**Đọc P3**: câu cần điền mở đầu bằng **于是** thì ngay trước chỗ trống phải là một tình huống hoặc vấn đề. **Viết P2**: một chữ 于是 giúp đoạn kể chuyện mạch lạc hơn nhiều.",
+    "scoringPhrases": [
+      "……，于是我们改变了计划。",
+      "……，于是我决定……"
+    ],
+    "quiz": [
+      {
+        "id": "l09-tq-07",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "他发现身份证忘在家里了，___马上回家去取。",
+        "options": [
+          "但是",
+          "即使",
+          "不过",
+          "于是"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Hai ý không trái ngược.",
+          "1": "即使 = cho dù, phải đi với 也.",
+          "2": "不过 chỉ chuyển ý."
+        },
+        "explanation": "Phát hiện quên giấy tờ → thế là về lấy: **于是**.",
+        "theoryTags": [
+          "ZH-GR-YUSHI-L09"
+        ]
+      },
+      {
+        "id": "l09-tq-08",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「下次你来北京，于是给我打电话。」 đúng.",
+        "answer": false,
+        "explanation": "Việc chưa xảy ra và là lời đề nghị, không dùng 于是: 下次你来北京，记得给我打电话。",
+        "theoryTags": [
+          "ZH-GR-YUSHI-L09"
+        ]
+      },
+      {
+        "id": "l09-tq-09",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "外边下雨了，___（thế là）我们改成去参观博物馆了。",
+        "accepted": [
+          "于是"
+        ],
+        "explanation": "Tình huống trời mưa dẫn đến hành động đổi kế hoạch: 于是.",
+        "theoryTags": [
+          "ZH-GR-YUSHI-L09"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-BUSHI-ERSHI-L09",
+    "lessonId": "l09-travel",
+    "kind": "grammar",
+    "group": "Câu phức song song (并列复句)",
+    "title": "不是……，而是…… — không phải… mà là…",
+    "anchor": "bu-shi-er-shi",
+    "summary": "**不是 A，而是 B**: phủ định A và khẳng định B. A và B nên cùng loại (danh từ với danh từ, động từ với động từ, mệnh đề với mệnh đề).",
+    "source": "HSK 3.0 cấp 4 大纲 — 复句: 并列复句 (不是……，而是……)",
+    "intro": "Mẫu này dùng để **đính chính**: người nghe tưởng là A, nhưng thật ra là B. Bài đọc thường đặt **ý chính ở vế 而是**.",
+    "forms": [
+      {
+        "label": "Sau chủ ngữ",
+        "pattern": "Chủ ngữ + 不是 + A，而是 + B"
+      },
+      {
+        "label": "Trước hai chủ ngữ khác nhau",
+        "pattern": "不是 + CN1 + V，而是 + CN2 + V"
+      },
+      {
+        "label": "Nêu lý do",
+        "pattern": "不是 + 不想/不喜欢…，而是 + lý do thật"
+      }
+    ],
+    "usage": [
+      "A là điều bị **bác bỏ**, B là điều **đúng**; người viết muốn nhấn B.",
+      "A, B có thể là danh từ, cụm động từ hoặc mệnh đề.",
+      "Cùng chủ ngữ thì chủ ngữ đứng trước 不是; hai chủ ngữ khác nhau thì 不是 đứng trước chủ ngữ thứ nhất.",
+      "不 trong 不是 đọc **bú** vì đứng trước thanh 4."
+    ],
+    "examples": [
+      {
+        "text": "我们的目的地不是北京，而是上海。",
+        "pinyin": "Wǒmen de mùdìdì bú shì Běijīng, ér shì Shànghǎi.",
+        "translation": "Điểm đến của chúng tôi không phải Bắc Kinh mà là Thượng Hải."
+      },
+      {
+        "text": "他不是不想去旅行，而是没有时间。",
+        "pinyin": "Tā bú shì bù xiǎng qù lǚxíng, ér shì méiyǒu shíjiān.",
+        "translation": "Không phải anh ấy không muốn đi du lịch mà là không có thời gian."
+      },
+      {
+        "text": "不是导游来晚了，而是我们到得太早了。",
+        "pinyin": "Bú shì dǎoyóu lái wǎn le, ér shì wǒmen dào de tài zǎo le.",
+        "translation": "Không phải hướng dẫn viên đến muộn mà là chúng ta đến sớm quá."
+      },
+      {
+        "text": "旅行最重要的不是花多少钱，而是心情好。",
+        "pinyin": "Lǚxíng zuì zhòngyào de bú shì huā duōshao qián, ér shì xīnqíng hǎo.",
+        "translation": "Điều quan trọng nhất khi du lịch không phải tốn bao nhiêu tiền mà là tâm trạng vui."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "不是……而是…… vs 不是……就是……",
+        "text": "**而是**: bỏ A, chọn B (chắc chắn là B). **就是**: **một trong hai**, không A thì B: 他假日不是看书，就是散步."
+      },
+      {
+        "title": "不是……而是…… vs 不但……而且……",
+        "text": "不是……而是…… **loại** vế đầu. 不但……而且…… **giữ cả hai** và tăng thêm ý."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我要办的不是护照，但是签证。",
+        "right": "我要办的不是护照，而是签证。",
+        "explain": "\"Mà là\" = 而是, không dịch thành 但是."
+      },
+      {
+        "wrong": "他不是导游，就是一个普通旅客，我问过他了。",
+        "right": "他不是导游，而是一个普通旅客，我问过他了。",
+        "explain": "Đã hỏi và biết chắc → 而是. 就是 chỉ dùng khi một trong hai khả năng."
+      },
+      {
+        "wrong": "不是我不喜欢这个旅馆，而是离车站太远了它。",
+        "right": "我不是不喜欢这个旅馆，而是它离车站太远了。",
+        "explain": "Chủ ngữ 它 phải đứng trước vị ngữ; chủ ngữ chung 我 đặt trước 不是."
+      }
+    ],
+    "examTip": "**Đọc P2**: câu hỏi ★ về ý chính thường có đáp án nằm sau **而是**; phương án lấy nội dung sau 不是 là bẫy. **Nghe** cũng vậy.",
+    "scoringPhrases": [
+      "重要的不是……，而是……",
+      "我不是不想……，而是……"
+    ],
+    "quiz": [
+      {
+        "id": "l09-tq-10",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "他想去的地方不是海边，___山区。",
+        "options": [
+          "但是",
+          "就是",
+          "而是",
+          "于是"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "但是 không ghép với 不是 theo mẫu này.",
+          "1": "不是……就是…… nghĩa là một trong hai, không hợp khi muốn nói rõ nơi anh ấy muốn đến.",
+          "3": "于是 = thế là."
+        },
+        "explanation": "Phủ định 海边, khẳng định 山区 → **而是**.",
+        "theoryTags": [
+          "ZH-GR-BUSHI-ERSHI-L09"
+        ]
+      },
+      {
+        "id": "l09-tq-11",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 3,
+        "prompt": "“我们迟到不是因为起晚了，而是因为堵车。”他们迟到的原因是：",
+        "options": [
+          "起得太晚",
+          "堵车",
+          "起晚了又堵车",
+          "忘了时间"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đây là ý bị bác bỏ (sau 不是).",
+          "2": "Vế 起晚了 đã bị phủ định.",
+          "3": "Câu không nhắc đến."
+        },
+        "explanation": "Nguyên nhân thật nằm sau **而是**.",
+        "theoryTags": [
+          "ZH-GR-BUSHI-ERSHI-L09"
+        ]
+      },
+      {
+        "id": "l09-tq-12",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "「他假日不是游玩，就是在家睡觉。」意思是他假日从来不游玩。",
+        "answer": false,
+        "explanation": "不是……就是…… = hoặc đi chơi, hoặc ngủ ở nhà.",
+        "theoryTags": [
+          "ZH-GR-BUSHI-ERSHI-L09"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-YOU-SHENME-HAO-L09",
+    "lessonId": "l09-travel",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định (固定格式)",
+    "title": "（没）有什么（好）X的 — (chẳng) có gì đáng X",
+    "anchor": "you-shenme-hao-x-de",
+    "summary": "**没（有）什么好 X 的** = chẳng có gì đáng / phải X. **有什么好 X 的？** là câu hỏi vặn mang cùng nghĩa phủ định.",
+    "source": "HSK 3.0 cấp 4 大纲 — 固定格式: （没）有什么（好）X的",
+    "intro": "Mẫu này dùng để **gạt đi** một nỗi lo hay chê một thứ không đáng quan tâm: \"có gì mà lo\", \"chẳng có gì đáng xem\". X là động từ hoặc tính từ chỉ cảm xúc.",
+    "forms": [
+      {
+        "label": "Phủ định",
+        "pattern": "（Chủ đề，）没（有）什么（好）+ X + 的"
+      },
+      {
+        "label": "Hỏi vặn",
+        "pattern": "（Chủ đề + ）有什么（好）+ X + 的？"
+      },
+      {
+        "label": "X thường gặp",
+        "pattern": "看 · 玩儿 · 担心 · 怕 · 说 · 羡慕 · 生气"
+      }
+    ],
+    "usage": [
+      "Đối tượng được nói đến đặt **trước** cả cụm: **这个地方**没什么好看的。",
+      "**好** ở đây nghĩa là \"đáng, nên\", không phải \"tốt\".",
+      "Câu **有什么好 X 的？** nói với giọng vặn lại thì nghĩa là \"chẳng có gì đáng X\".",
+      "Không có giọng vặn, 这儿有什么好玩儿的？ có thể là câu hỏi thật: \"ở đây có gì vui?\". Phải dựa vào ngữ cảnh."
+    ],
+    "examples": [
+      {
+        "text": "坐飞机很安全，没什么好担心的。",
+        "pinyin": "Zuò fēijī hěn ānquán, méi shénme hǎo dānxīn de.",
+        "translation": "Đi máy bay rất an toàn, chẳng có gì phải lo."
+      },
+      {
+        "text": "那个景点没有什么好看的，我们换一个吧。",
+        "pinyin": "Nàge jǐngdiǎn méiyǒu shénme hǎokàn de, wǒmen huàn yí ge ba.",
+        "translation": "Điểm đó chẳng có gì đáng xem, mình đổi chỗ khác đi."
+      },
+      {
+        "text": "不就是转一次机吗？有什么好怕的？",
+        "pinyin": "Bú jiù shì zhuǎn yí cì jī ma? Yǒu shénme hǎo pà de?",
+        "translation": "Chỉ là nối chuyến một lần thôi mà, có gì phải sợ?"
+      },
+      {
+        "text": "事情都过去了，没什么好说的。",
+        "pinyin": "Shìqing dōu guòqù le, méi shénme hǎo shuō de.",
+        "translation": "Chuyện qua rồi, chẳng có gì để nói."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "没什么好看的 vs 不好看",
+        "text": "**不好看** = xấu, nhìn không đẹp. **没什么好看的** = chẳng có gì đáng để xem."
+      },
+      {
+        "title": "没什么好担心的 vs 不用担心",
+        "text": "Nghĩa gần nhau; **没什么好担心的** nhấn rằng **không tồn tại lý do** để lo, giọng quả quyết hơn."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "你别紧张，没有什么好担心得。",
+        "right": "你别紧张，没有什么好担心的。",
+        "explain": "Cuối mẫu là **的**, không phải 得 (hai chữ đọc giống nhau nên dễ gõ nhầm khi thi trên máy)."
+      },
+      {
+        "wrong": "没什么好看这个公园的。",
+        "right": "这个公园没什么好看的。",
+        "explain": "Không đặt tân ngữ sau X; đưa đối tượng lên đầu câu."
+      },
+      {
+        "wrong": "没什么好很怕的。",
+        "right": "没什么好怕的。",
+        "explain": "Không thêm phó từ mức độ trước X."
+      }
+    ],
+    "examTip": "**Nghe**: **有什么好 X 的** nghe giống câu hỏi nhưng thường là **phủ định**. 有什么好担心的 → người nói cho rằng không cần lo.",
+    "scoringPhrases": [
+      "别担心，没什么好怕的。",
+      "这有什么好羡慕的？"
+    ],
+    "quiz": [
+      {
+        "id": "l09-tq-13",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "“只是晚到半个小时，有什么好生气的？”说话人认为：",
+        "options": [
+          "应该很生气",
+          "不知道为什么生气",
+          "不用生气",
+          "晚到的人在生气"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Ngược nghĩa: câu hỏi vặn mang ý phủ định.",
+          "1": "Người nói không hỏi lý do thật sự.",
+          "3": "Câu không nói người đến muộn giận."
+        },
+        "explanation": "**有什么好 X 的？** = chẳng có gì đáng X.",
+        "theoryTags": [
+          "ZH-GR-YOU-SHENME-HAO-L09"
+        ]
+      },
+      {
+        "id": "l09-tq-14",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「这件事没什么好说的。」 đúng ngữ pháp.",
+        "answer": true,
+        "explanation": "Đúng mẫu: chủ đề + 没什么好 + V + 的.",
+        "theoryTags": [
+          "ZH-GR-YOU-SHENME-HAO-L09"
+        ]
+      },
+      {
+        "id": "l09-tq-15",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "办签证很简单，没有什么好担心___。",
+        "accepted": [
+          "的"
+        ],
+        "explanation": "Mẫu **没有什么好 X 的**.",
+        "theoryTags": [
+          "ZH-GR-YOU-SHENME-HAO-L09"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-VO-L09",
+    "lessonId": "l09-travel",
+    "kind": "vocabulary",
+    "group": "Từ vựng theo chủ đề",
+    "title": "Từ vựng: du lịch, sân bay, chỗ ở và cảnh đẹp",
+    "anchor": "tu-vung-du-lich",
+    "summary": "55 từ về **giấy tờ, đi máy bay, chỗ ở, tham quan và cảnh đẹp**. Chú ý nhóm từ gần nghĩa (风景/景色/景点/景区; 美/美丽/美好) và bẫy Hán Việt như 顺便.",
+    "intro": "Danh sách đầy đủ nằm ở phần **Từ mới**. Phần này xếp từ theo **trình tự một chuyến đi** để dễ nhớ.",
+    "forms": [
+      {
+        "label": "Giấy tờ",
+        "pattern": "证 · 证件 · 身份证 · 签证 · 国籍 · 使馆"
+      },
+      {
+        "label": "Sân bay, đi lại",
+        "pattern": "航班 · 国际 · 安检 · 登机 · 降落 · 转机 · 旅客 · 大厅 · 取 · 错过 · 目的地"
+      },
+      {
+        "label": "Chỗ ở, đồ đạc",
+        "pattern": "旅馆 · 入住 · 背 · 背包 · 寄 · 快递"
+      },
+      {
+        "label": "Đi chơi",
+        "pattern": "旅行 · 度假 · 外出 · 游玩 · 参观 · 导游 · 散步 · 拍 · 顺便"
+      },
+      {
+        "label": "Nơi chốn, cảnh",
+        "pattern": "景点 · 景区 · 风景 · 景色 · 美景 · 城 · 首都 · 各地 · 全球 · 亚洲 · 著名"
+      },
+      {
+        "label": "Tính chất",
+        "pattern": "美 · 美丽 · 美好 · 顺利"
+      },
+      {
+        "label": "Thời gian, lời chào",
+        "pattern": "假日 · 节假日 · 早晨 · 夜 · 夜晚 · 晚安 · 打扰 · 于是"
+      }
+    ],
+    "usage": [
+      "**Cụm nên học liền**: 办签证, 过安检, 开始登机, 办理入住, 取行李, 寄快递, 错过航班, 到达目的地.",
+      "**景点** là một điểm cụ thể để tham quan; **景区** là cả khu có ranh giới, thường bán vé; **风景** là phong cảnh nói chung; **景色** hay gắn với mùa, thời điểm; **美景** = cảnh đẹp (không thêm 很).",
+      "**美丽** thiên về văn viết, tả người và cảnh; **美好** tả điều trừu tượng như 回忆, 生活, 未来.",
+      "**参观** đi xem để biết (博物馆, 学校); **游玩** đi chơi cho vui; **旅行** đi xa, không mang tân ngữ chỉ nơi chốn (nói 去北京旅行).",
+      "**背** đọc **bēi** là đeo, vác trên lưng; đọc **bèi** là học thuộc hoặc cái lưng.",
+      "Lượng từ: 一**个**景点, 一**家**旅馆, 一**座**城, 一**位**导游, 一**个**背包."
+    ],
+    "examples": [
+      {
+        "text": "请带好身份证和其他证件。",
+        "pinyin": "Qǐng dàihǎo shēnfènzhèng hé qítā zhèngjiàn.",
+        "translation": "Xin mang theo căn cước và các giấy tờ khác."
+      },
+      {
+        "text": "我们下了飞机，先取行李，然后去旅馆办理入住。",
+        "pinyin": "Wǒmen xià le fēijī, xiān qǔ xíngli, ránhòu qù lǚguǎn bànlǐ rùzhù.",
+        "translation": "Chúng tôi xuống máy bay, lấy hành lý trước rồi đến nhà nghỉ nhận phòng."
+      },
+      {
+        "text": "我去首都开会，顺便看看老朋友。",
+        "pinyin": "Wǒ qù shǒudū kāihuì, shùnbiàn kànkan lǎo péngyou.",
+        "translation": "Tôi ra thủ đô họp, tiện thể thăm bạn cũ."
+      },
+      {
+        "text": "这个著名的景区吸引了全球各地的旅客。",
+        "pinyin": "Zhège zhùmíng de jǐngqū xīyǐn le quánqiú gèdì de lǚkè.",
+        "translation": "Khu du lịch nổi tiếng này thu hút khách khắp nơi trên thế giới."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Hán Việt dễ hiểu nhầm",
+        "text": "**顺便** (thuận tiện) = _tiện thể_; muốn nói \"thuận tiện\" dùng **方便**. **打扰** = làm phiền (câu lịch sự 打扰一下). **快递** = chuyển phát nhanh. **安检** = kiểm tra an ninh. **大厅** = sảnh."
+      },
+      {
+        "title": "证 / 证件 / 签证",
+        "text": "**证** là thẻ, giấy chứng nhận, thường ghép sau (学生证); **证件** là tên gọi chung các giấy tờ; **签证** là visa."
+      },
+      {
+        "title": "假日 / 节假日 / 度假",
+        "text": "**假日** là ngày nghỉ; **节假日** gồm ngày lễ và ngày nghỉ nói chung; **度假** là động từ \"đi nghỉ\"."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "住在市中心很顺便。",
+        "right": "住在市中心很方便。",
+        "explain": "\"Thuận tiện\" là 方便; 顺便 là phó từ \"tiện thể\"."
+      },
+      {
+        "wrong": "我们打算旅行上海。",
+        "right": "我们打算去上海旅行。",
+        "explain": "旅行 không mang tân ngữ nơi chốn."
+      },
+      {
+        "wrong": "祝你一路美丽！",
+        "right": "祝你一路顺利！",
+        "explain": "Lời chúc đi đường là 一路顺利; 美丽 chỉ vẻ đẹp của người, cảnh."
+      },
+      {
+        "wrong": "这里的很美景。",
+        "right": "这里的风景很美。",
+        "explain": "美景 là danh từ (cảnh đẹp), không dùng 很 trước nó."
+      }
+    ],
+    "examTip": "**Đọc P1** hay kiểm tra kết hợp từ: 办 + 签证/入住, 过 + 安检, 取 + 行李, 寄 + 快递, 错过 + 航班/机会. Học cả cụm sẽ chọn nhanh hơn.",
+    "quiz": [
+      {
+        "id": "l09-tq-16",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "你下楼的时候，___帮我取一下快递，好吗？",
+        "options": [
+          "顺便",
+          "顺利",
+          "方便",
+          "随便"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "顺利 = suôn sẻ, không dùng để nhờ làm kèm.",
+          "2": "方便 = thuận tiện, không đứng ở vị trí này với nghĩa tiện thể.",
+          "3": "随便 = tùy tiện."
+        },
+        "explanation": "Làm kèm khi đang làm việc khác → **顺便**.",
+        "theoryTags": [
+          "ZH-VO-L09"
+        ]
+      },
+      {
+        "id": "l09-tq-17",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "飞机马上就要___了，请大家坐好。",
+        "options": [
+          "登机",
+          "降落",
+          "转机",
+          "安检"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "登机 là hành khách lên máy bay, không phải máy bay thực hiện.",
+          "2": "转机 là hành khách đổi chuyến.",
+          "3": "安检 làm trước khi lên máy bay."
+        },
+        "explanation": "Máy bay sắp hạ cánh nên khách phải ngồi yên → **降落**.",
+        "theoryTags": [
+          "ZH-VO-L09"
+        ]
+      },
+      {
+        "id": "l09-tq-18",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 3,
+        "prompt": "这次旅行给我们留下了___的回忆。",
+        "options": [
+          "美景",
+          "著名",
+          "美好",
+          "顺便"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "美景 là danh từ chỉ cảnh đẹp.",
+          "1": "著名 = nổi tiếng, không tả kỷ niệm của riêng mình.",
+          "3": "顺便 là phó từ."
+        },
+        "explanation": "回忆 đi với **美好**.",
+        "theoryTags": [
+          "ZH-VO-L09"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-LISTEN-L09",
+    "lessonId": "l09-travel",
+    "kind": "skill",
+    "group": "Kỹ năng Nghe",
+    "title": "Chiến thuật Nghe — hội thoại và đoạn nói về chuyến đi",
+    "anchor": "nghe-du-lich",
+    "summary": "**Đọc trước phương án → đoán chủ đề và loại câu hỏi → bắt thông tin sau các từ báo hiệu** (但是, 而是, 于是, 说不定).",
+    "intro": "Phần Nghe của đề viết có hai phần: câu 1–14 là hội thoại kèm một câu hỏi, câu 15–32 là đoạn độc thoại, đoạn dài hơn có từ hai câu hỏi. Tất cả chọn A–D. Chủ đề du lịch thường xoay quanh sân bay, nhà nghỉ, giá vé, thời gian và kế hoạch.",
+    "forms": [
+      {
+        "label": "Trước khi nghe",
+        "pattern": "Lướt 4 phương án → là địa điểm, thời gian, con số, hành động hay lý do?"
+      },
+      {
+        "label": "Trong khi nghe",
+        "pattern": "Ghi nhanh con số, nơi chốn; chú ý 但是 · 不过 · 而是 · 于是"
+      },
+      {
+        "label": "Sau khi nghe",
+        "pattern": "Chọn ngay, chuyển sang đọc trước câu tiếp theo"
+      }
+    ],
+    "usage": [
+      "**Phương án là địa điểm** (机场, 旅馆, 使馆): bắt từ đặc trưng như 登机, 入住, 签证.",
+      "**Phương án là con số**: nghe kỹ 来, 左右, 提前, 晚点; đề thường cần tính hoặc diễn đạt lại.",
+      "**Thông tin bị đính chính**: nội dung sau 不是 bị loại, nội dung sau 而是 là đáp án.",
+      "Đoạn dài có nhiều câu hỏi: câu hỏi thường theo thứ tự thông tin, nên nhìn trước cả nhóm.",
+      "Phương án lặp đúng một từ trong bài nghe chưa chắc đúng."
+    ],
+    "examples": [
+      {
+        "text": "请把身份证和机票拿出来。",
+        "pinyin": "Qǐng bǎ shēnfènzhèng hé jīpiào ná chūlái.",
+        "translation": "Xin lấy căn cước và vé máy bay ra.",
+        "note": "Gợi ý địa điểm: sân bay."
+      },
+      {
+        "text": "您订的房间下午两点以后可以入住。",
+        "pinyin": "Nín dìng de fángjiān xiàwǔ liǎng diǎn yǐhòu kěyǐ rùzhù.",
+        "translation": "Phòng quý khách đặt có thể nhận sau 2 giờ chiều.",
+        "note": "Gợi ý địa điểm: nhà nghỉ, khách sạn."
+      },
+      {
+        "text": "不是明天出发，而是后天。",
+        "pinyin": "Bú shì míngtiān chūfā, ér shì hòutiān.",
+        "translation": "Không phải mai khởi hành mà là ngày kia.",
+        "note": "Đáp án nằm sau 而是."
+      },
+      {
+        "text": "各位旅客请注意，由于天气原因，航班晚点了。",
+        "pinyin": "Gè wèi lǚkè qǐng zhùyì, yóuyú tiānqì yuányīn, hángbān wǎndiǎn le.",
+        "translation": "Xin quý khách chú ý, do thời tiết, chuyến bay bị trễ.",
+        "note": "Mở đầu kiểu thông báo."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Câu hỏi địa điểm vs câu hỏi việc làm",
+        "text": "在哪儿 → suy từ từ đặc trưng. 在做什么 / 要做什么 → nghe động từ, nhất là ở lượt lời cuối."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "听到“机场”就马上选“机场”。",
+        "right": "听完整个对话，再判断说话人现在在哪儿。",
+        "explain": "Từ được nhắc đến có thể chỉ là nơi sắp đi hoặc vừa rời khỏi."
+      },
+      {
+        "wrong": "把“十来天”听成“十号来”。",
+        "right": "“十来天”就是大约十天。",
+        "explain": "来 trong cụm số là từ ước lượng, không phải động từ \"đến\"."
+      }
+    ],
+    "examTip": "**Nghe**: đọc trước phương án của câu kế tiếp ngay khi vừa chọn xong. Nếu lỡ một câu thì chọn tạm và bỏ qua, đừng để mất câu sau.",
+    "quiz": [
+      {
+        "id": "l09-tq-19",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "Đọc như đang nghe: “女：您好，这是我的身份证，我想办理入住。男：好的，请稍等。” 他们最可能在哪儿？",
+        "options": [
+          "机场",
+          "使馆",
+          "旅馆",
+          "快递公司"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Ở sân bay dùng 安检, 登机, không phải 入住.",
+          "1": "使馆 gắn với 签证, 护照.",
+          "3": "Không nói gì đến gửi hay nhận đồ."
+        },
+        "explanation": "Từ khóa **办理入住** → nhà nghỉ.",
+        "theoryTags": [
+          "ZH-SK-LISTEN-L09"
+        ]
+      },
+      {
+        "id": "l09-tq-20",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 3,
+        "prompt": "“男：你们是坐飞机去吗？女：本来想坐飞机，可是票太贵了，于是改坐火车了。” 女的怎么去？",
+        "options": [
+          "坐飞机",
+          "坐火车",
+          "坐汽车",
+          "开车"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đó là dự định ban đầu (本来).",
+          "2": "Không nhắc đến.",
+          "3": "Không nhắc đến."
+        },
+        "explanation": "Sau **于是改** là phương án cuối cùng: tàu hỏa.",
+        "theoryTags": [
+          "ZH-SK-LISTEN-L09"
+        ]
+      }
+    ]
+  }
+]

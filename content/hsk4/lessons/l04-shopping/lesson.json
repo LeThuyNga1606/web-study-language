@@ -1,0 +1,936 @@
+{
+  "id": "l04-shopping",
+  "objectives": [
+    "Dùng đúng các **lượng từ chuyên dùng** 打, 袋, 棵, 台, 幅 khi nói số lượng hàng hóa.",
+    "Phân biệt các **phó từ phạm vi** 共, 全, 光, 仅, 仅仅, 至少 để nói tổng số, \"chỉ\", \"hết\", \"ít nhất\".",
+    "Đặt câu **chữ 把** có bổ ngữ động lượng / thời lượng (把价格看了两遍) và có trạng ngữ trước động từ (别把袋子到处扔).",
+    "Diễn đạt thái độ và lựa chọn: **够……的**, **不怎么**, **不是……，就是……**.",
+    "Nắm 58 từ về mua sắm, giá cả, thanh toán, quần áo và đồ dùng; không nhầm **打折** (打八折 = còn 80%).",
+    "Luyện **Nghe phần 1** (hội thoại ngắn về giá tiền, số lượng), viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về mua sắm."
+  ],
+  "warmUp": "Lần gần nhất bạn mua đồ là mua gì, ở đâu: **cửa hàng** hay **trên mạng**? Bạn trả bằng tiền mặt hay quét mã? Hãy thử nói bằng tiếng Trung: \"Áo này **đắt ghê**!\", \"Tôi **không hay** đi dạo phố\" và \"Cuối tuần cô ấy **không đi dạo phố thì cũng** mua hàng online\".",
+  "vocab": [
+    {
+      "id": "l04-v01",
+      "word": "不够",
+      "pos": "v/adv",
+      "pinyin": "búgòu",
+      "hanViet": "bất cú",
+      "meaning": "không đủ; chưa đủ (… lắm)",
+      "example": "我带的钱不够，只能下次再买。",
+      "exampleTranslation": "Tiền tôi mang không đủ, đành để lần sau mua.",
+      "collocations": [
+        "钱不够",
+        "时间不够"
+      ]
+    },
+    {
+      "id": "l04-v02",
+      "word": "打折",
+      "pos": "v",
+      "pinyin": "dǎzhé",
+      "hanViet": "đả chiết",
+      "meaning": "giảm giá (打八折 = còn 80% giá gốc)",
+      "example": "这家商店的衣服现在都打八折。",
+      "exampleTranslation": "Quần áo của cửa hàng này hiện đều giảm 20%.",
+      "collocations": [
+        "打八折",
+        "打折活动"
+      ]
+    },
+    {
+      "id": "l04-v03",
+      "word": "袋子",
+      "pos": "n",
+      "pinyin": "dàizi",
+      "hanViet": "đại tử",
+      "meaning": "cái túi, cái bao",
+      "example": "请给我一个大一点儿的袋子。",
+      "exampleTranslation": "Làm ơn cho tôi một cái túi to hơn một chút.",
+      "collocations": [
+        "一个袋子",
+        "纸袋子"
+      ]
+    },
+    {
+      "id": "l04-v04",
+      "word": "戴",
+      "pos": "v",
+      "pinyin": "dài",
+      "hanViet": "đới",
+      "meaning": "đội, đeo (mũ, kính, đồng hồ)",
+      "example": "外面太阳很大，你出门戴上帽子吧。",
+      "exampleTranslation": "Ngoài trời nắng to, bạn ra ngoài thì đội mũ vào.",
+      "collocations": [
+        "戴帽子",
+        "戴眼镜"
+      ]
+    },
+    {
+      "id": "l04-v05",
+      "word": "低价",
+      "pos": "n",
+      "pinyin": "dījià",
+      "hanViet": "đê giá",
+      "meaning": "giá thấp, giá rẻ",
+      "example": "超市经常用低价吸引顾客。",
+      "exampleTranslation": "Siêu thị thường dùng giá rẻ để thu hút khách.",
+      "collocations": [
+        "低价商品",
+        "低价出售"
+      ]
+    },
+    {
+      "id": "l04-v06",
+      "word": "费",
+      "pos": "n/v",
+      "pinyin": "fèi",
+      "hanViet": "phí",
+      "meaning": "phí, tiền phí; tốn, hao",
+      "example": "在这家网店购物满一百元，不收送货费。",
+      "exampleTranslation": "Mua đủ 100 tệ ở shop mạng này thì không thu phí giao hàng.",
+      "collocations": [
+        "送货费",
+        "电话费"
+      ]
+    },
+    {
+      "id": "l04-v07",
+      "word": "费用",
+      "pos": "n",
+      "pinyin": "fèiyong",
+      "hanViet": "phí dụng",
+      "meaning": "chi phí, khoản phí",
+      "example": "这次旅行的费用比我想的高。",
+      "exampleTranslation": "Chi phí chuyến du lịch này cao hơn tôi nghĩ.",
+      "collocations": [
+        "生活费用",
+        "减少费用"
+      ]
+    },
+    {
+      "id": "l04-v08",
+      "word": "份",
+      "pos": "lượng từ",
+      "pinyin": "fèn",
+      "hanViet": "phần",
+      "meaning": "phần, suất; bản (báo, tài liệu, quà)",
+      "example": "我给妈妈买了一份礼物。",
+      "exampleTranslation": "Tôi mua tặng mẹ một phần quà.",
+      "collocations": [
+        "一份礼物",
+        "一份工作"
+      ]
+    },
+    {
+      "id": "l04-v09",
+      "word": "幅",
+      "pos": "lượng từ",
+      "pinyin": "fú",
+      "hanViet": "phúc",
+      "meaning": "bức (tranh, ảnh, bản đồ)",
+      "example": "他花三百块买了一幅画儿。",
+      "exampleTranslation": "Anh ấy bỏ ra 300 tệ mua một bức tranh.",
+      "collocations": [
+        "一幅画儿",
+        "一幅地图"
+      ]
+    },
+    {
+      "id": "l04-v10",
+      "word": "付",
+      "pos": "v",
+      "pinyin": "fù",
+      "hanViet": "phó",
+      "meaning": "trả (tiền), thanh toán",
+      "example": "你先去找座位，我来付钱。",
+      "exampleTranslation": "Bạn đi tìm chỗ ngồi trước, để tôi trả tiền.",
+      "collocations": [
+        "付钱",
+        "付现金"
+      ]
+    },
+    {
+      "id": "l04-v11",
+      "word": "高价",
+      "pos": "n",
+      "pinyin": "gāojià",
+      "hanViet": "cao giá",
+      "meaning": "giá cao",
+      "example": "他不愿意花高价买一个旧手机。",
+      "exampleTranslation": "Anh ấy không muốn bỏ giá cao mua một chiếc điện thoại cũ.",
+      "collocations": [
+        "高价买进",
+        "高价商品"
+      ]
+    },
+    {
+      "id": "l04-v12",
+      "word": "共",
+      "pos": "adv",
+      "pinyin": "gòng",
+      "hanViet": "cộng",
+      "meaning": "tổng cộng; cùng nhau",
+      "example": "这三件毛衣共五百元。",
+      "exampleTranslation": "Ba chiếc áo len này tổng cộng 500 tệ.",
+      "collocations": [
+        "共三百元",
+        "共有五个"
+      ]
+    },
+    {
+      "id": "l04-v13",
+      "word": "购买",
+      "pos": "v",
+      "pinyin": "gòumǎi",
+      "hanViet": "cấu mãi",
+      "meaning": "mua, mua sắm (văn viết)",
+      "example": "顾客可以在网上购买这种商品。",
+      "exampleTranslation": "Khách hàng có thể mua loại hàng này trên mạng.",
+      "collocations": [
+        "购买商品",
+        "购买力"
+      ]
+    },
+    {
+      "id": "l04-v14",
+      "word": "购物",
+      "pos": "v",
+      "pinyin": "gòuwù",
+      "hanViet": "cấu vật",
+      "meaning": "mua sắm, đi mua đồ",
+      "example": "现在很多年轻人喜欢用手机购物。",
+      "exampleTranslation": "Bây giờ nhiều người trẻ thích mua sắm bằng điện thoại.",
+      "collocations": [
+        "网上购物",
+        "购物中心"
+      ]
+    },
+    {
+      "id": "l04-v15",
+      "word": "够",
+      "pos": "v/adv",
+      "pinyin": "gòu",
+      "hanViet": "cú",
+      "meaning": "đủ; khá là, quá (够……的)",
+      "example": "一百块钱够买两双袜子了。",
+      "exampleTranslation": "100 tệ đủ mua hai đôi tất rồi.",
+      "collocations": [
+        "够用",
+        "够贵的"
+      ]
+    },
+    {
+      "id": "l04-v16",
+      "word": "顾客",
+      "pos": "n",
+      "pinyin": "gùkè",
+      "hanViet": "cố khách",
+      "meaning": "khách hàng (mua hàng, dùng dịch vụ)",
+      "example": "周末商场里的顾客特别多。",
+      "exampleTranslation": "Cuối tuần khách trong trung tâm thương mại đặc biệt đông.",
+      "collocations": [
+        "欢迎顾客",
+        "老顾客"
+      ]
+    },
+    {
+      "id": "l04-v17",
+      "word": "光",
+      "pos": "adv/adj",
+      "pinyin": "guāng",
+      "hanViet": "quang",
+      "meaning": "chỉ, chỉ riêng; hết sạch (sau động từ); ánh sáng",
+      "example": "他光看不买，逛了一上午什么都没买。",
+      "exampleTranslation": "Anh ấy chỉ xem không mua, dạo cả buổi sáng chẳng mua gì.",
+      "collocations": [
+        "光看不买",
+        "花光了"
+      ]
+    },
+    {
+      "id": "l04-v18",
+      "word": "广告",
+      "pos": "n",
+      "pinyin": "guǎnggào",
+      "hanViet": "quảng cáo",
+      "meaning": "quảng cáo",
+      "example": "电视上的广告说这种毛巾特别好用。",
+      "exampleTranslation": "Quảng cáo trên tivi nói loại khăn này rất tốt.",
+      "collocations": [
+        "做广告",
+        "广告牌"
+      ]
+    },
+    {
+      "id": "l04-v19",
+      "word": "逛",
+      "pos": "v",
+      "pinyin": "guàng",
+      "hanViet": "cuống",
+      "meaning": "đi dạo, dạo (phố, cửa hàng)",
+      "example": "星期天我常常和朋友去逛商店。",
+      "exampleTranslation": "Chủ nhật tôi thường cùng bạn đi dạo cửa hàng.",
+      "collocations": [
+        "逛街",
+        "逛超市"
+      ]
+    },
+    {
+      "id": "l04-v20",
+      "word": "盒子",
+      "pos": "n",
+      "pinyin": "hézi",
+      "hanViet": "hạp tử",
+      "meaning": "cái hộp",
+      "example": "这双皮鞋的盒子很漂亮。",
+      "exampleTranslation": "Hộp của đôi giày da này rất đẹp.",
+      "collocations": [
+        "一个盒子",
+        "纸盒子"
+      ]
+    },
+    {
+      "id": "l04-v21",
+      "word": "货",
+      "pos": "n",
+      "pinyin": "huò",
+      "hanViet": "hóa",
+      "meaning": "hàng, hàng hóa",
+      "example": "这种帽子卖得很好，店里已经没货了。",
+      "exampleTranslation": "Loại mũ này bán rất chạy, trong tiệm đã hết hàng.",
+      "collocations": [
+        "进货",
+        "送货"
+      ]
+    },
+    {
+      "id": "l04-v22",
+      "word": "价格",
+      "pos": "n",
+      "pinyin": "jiàgé",
+      "hanViet": "giá cách",
+      "meaning": "giá cả, mức giá (hơi trang trọng)",
+      "example": "这台电视的价格不怎么高。",
+      "exampleTranslation": "Giá chiếc tivi này không cao lắm.",
+      "collocations": [
+        "价格合理",
+        "降低价格"
+      ]
+    },
+    {
+      "id": "l04-v23",
+      "word": "价钱",
+      "pos": "n",
+      "pinyin": "jiàqián",
+      "hanViet": "giá tiền",
+      "meaning": "giá, giá tiền (khẩu ngữ)",
+      "example": "衣服很好看，可是价钱太贵了。",
+      "exampleTranslation": "Áo rất đẹp nhưng giá đắt quá.",
+      "collocations": [
+        "价钱便宜",
+        "讲价钱"
+      ]
+    },
+    {
+      "id": "l04-v24",
+      "word": "降价",
+      "pos": "v",
+      "pinyin": "jiàngjià",
+      "hanViet": "giáng giá",
+      "meaning": "hạ giá, giảm giá",
+      "example": "夏天快过完了，这些衣服开始降价了。",
+      "exampleTranslation": "Mùa hè sắp hết, mấy bộ quần áo này bắt đầu hạ giá.",
+      "collocations": [
+        "降价出售",
+        "大降价"
+      ]
+    },
+    {
+      "id": "l04-v25",
+      "word": "结账",
+      "pos": "v",
+      "pinyin": "jiézhàng",
+      "hanViet": "kết trướng",
+      "meaning": "tính tiền, thanh toán hóa đơn",
+      "example": "吃完饭，他去前面结账了。",
+      "exampleTranslation": "Ăn xong, anh ấy ra phía trước tính tiền.",
+      "collocations": [
+        "去结账",
+        "排队结账"
+      ]
+    },
+    {
+      "id": "l04-v26",
+      "word": "仅",
+      "pos": "adv",
+      "pinyin": "jǐn",
+      "hanViet": "cận",
+      "meaning": "chỉ, chỉ có (văn viết)",
+      "example": "这种牙刷仅卖两元一把。",
+      "exampleTranslation": "Loại bàn chải này chỉ bán 2 tệ một cái.",
+      "collocations": [
+        "仅需十元",
+        "不仅"
+      ]
+    },
+    {
+      "id": "l04-v27",
+      "word": "仅仅",
+      "pos": "adv",
+      "pinyin": "jǐnjǐn",
+      "hanViet": "cận cận",
+      "meaning": "chỉ vỏn vẹn, mới chỉ (nhấn mạnh hơn 仅)",
+      "example": "仅仅一个星期，他就把工资全花了。",
+      "exampleTranslation": "Mới chỉ một tuần, anh ấy đã tiêu hết sạch tiền lương.",
+      "collocations": [
+        "仅仅一天",
+        "不仅仅"
+      ]
+    },
+    {
+      "id": "l04-v28",
+      "word": "棵",
+      "pos": "lượng từ",
+      "pinyin": "kē",
+      "hanViet": "khỏa",
+      "meaning": "cây (lượng từ cho cây, rau)",
+      "example": "我们在市场买了两棵白菜。",
+      "exampleTranslation": "Chúng tôi mua hai cây cải thảo ở chợ.",
+      "collocations": [
+        "一棵树",
+        "一棵白菜"
+      ]
+    },
+    {
+      "id": "l04-v29",
+      "word": "零钱",
+      "pos": "n",
+      "pinyin": "língqián",
+      "hanViet": "linh tiền",
+      "meaning": "tiền lẻ",
+      "example": "对不起，我没有零钱找给您。",
+      "exampleTranslation": "Xin lỗi, tôi không có tiền lẻ để thối lại cho ông/bà.",
+      "collocations": [
+        "换零钱",
+        "找零钱"
+      ]
+    },
+    {
+      "id": "l04-v30",
+      "word": "毛巾",
+      "pos": "n",
+      "pinyin": "máojīn",
+      "hanViet": "mao cân",
+      "meaning": "khăn mặt, khăn bông",
+      "example": "超市里的毛巾买两条送一条。",
+      "exampleTranslation": "Khăn mặt trong siêu thị mua hai tặng một.",
+      "collocations": [
+        "一条毛巾",
+        "干净的毛巾"
+      ]
+    },
+    {
+      "id": "l04-v31",
+      "word": "毛衣",
+      "pos": "n",
+      "pinyin": "máoyī",
+      "hanViet": "mao y",
+      "meaning": "áo len",
+      "example": "天冷了，我想买一件厚一点儿的毛衣。",
+      "exampleTranslation": "Trời lạnh rồi, tôi muốn mua một chiếc áo len dày hơn chút.",
+      "collocations": [
+        "一件毛衣",
+        "穿毛衣"
+      ]
+    },
+    {
+      "id": "l04-v32",
+      "word": "帽子",
+      "pos": "n",
+      "pinyin": "màozi",
+      "hanViet": "mạo tử",
+      "meaning": "mũ, nón",
+      "example": "这顶帽子的样子很适合你。",
+      "exampleTranslation": "Kiểu dáng chiếc mũ này rất hợp với bạn.",
+      "collocations": [
+        "戴帽子",
+        "一顶帽子"
+      ]
+    },
+    {
+      "id": "l04-v33",
+      "word": "免费",
+      "pos": "v",
+      "pinyin": "miǎnfèi",
+      "hanViet": "miễn phí",
+      "meaning": "miễn phí, không thu tiền",
+      "example": "买电脑的顾客可以免费得到一个书包。",
+      "exampleTranslation": "Khách mua máy tính được tặng miễn phí một chiếc cặp.",
+      "collocations": [
+        "免费送货",
+        "免费停车"
+      ]
+    },
+    {
+      "id": "l04-v34",
+      "word": "牌",
+      "pos": "n",
+      "pinyin": "pái",
+      "hanViet": "bài",
+      "meaning": "biển, bảng hiệu; nhãn hiệu; quân bài",
+      "example": "商店门口的牌子上写着“全场五折”，旁边还有一个小广告牌。",
+      "exampleTranslation": "Trên biển trước cửa hàng ghi “toàn bộ giảm 50%”, bên cạnh còn có một biển quảng cáo nhỏ.",
+      "collocations": [
+        "广告牌",
+        "名牌"
+      ]
+    },
+    {
+      "id": "l04-v35",
+      "word": "牌子",
+      "pos": "n",
+      "pinyin": "páizi",
+      "hanViet": "bài tử",
+      "meaning": "nhãn hiệu, thương hiệu; tấm biển",
+      "example": "你的皮鞋是什么牌子的？",
+      "exampleTranslation": "Giày da của bạn hiệu gì?",
+      "collocations": [
+        "老牌子",
+        "换牌子"
+      ]
+    },
+    {
+      "id": "l04-v36",
+      "word": "皮鞋",
+      "pos": "n",
+      "pinyin": "píxié",
+      "hanViet": "bì hài",
+      "meaning": "giày da",
+      "example": "他上班的时候总是穿皮鞋。",
+      "exampleTranslation": "Khi đi làm anh ấy luôn đi giày da.",
+      "collocations": [
+        "一双皮鞋",
+        "穿皮鞋"
+      ]
+    },
+    {
+      "id": "l04-v37",
+      "word": "全",
+      "pos": "adj/adv",
+      "pinyin": "quán",
+      "hanViet": "toàn",
+      "meaning": "toàn bộ, cả; đều, hết; đầy đủ",
+      "example": "新到的帽子全卖完了。",
+      "exampleTranslation": "Mũ mới về đã bán hết sạch.",
+      "collocations": [
+        "全卖完了",
+        "货很全"
+      ]
+    },
+    {
+      "id": "l04-v38",
+      "word": "全部",
+      "pos": "n",
+      "pinyin": "quánbù",
+      "hanViet": "toàn bộ",
+      "meaning": "toàn bộ, tất cả",
+      "example": "这些钱是我这个月的全部收入。",
+      "exampleTranslation": "Số tiền này là toàn bộ thu nhập tháng này của tôi.",
+      "collocations": [
+        "全部商品",
+        "全部卖完"
+      ]
+    },
+    {
+      "id": "l04-v39",
+      "word": "全都",
+      "pos": "adv",
+      "pinyin": "quándōu",
+      "hanViet": "toàn đô",
+      "meaning": "đều, tất cả đều",
+      "example": "货架上的东西全都打折了。",
+      "exampleTranslation": "Đồ trên kệ tất cả đều giảm giá.",
+      "collocations": [
+        "全都买了",
+        "全都知道"
+      ]
+    },
+    {
+      "id": "l04-v40",
+      "word": "扫码",
+      "pos": "v",
+      "pinyin": "sǎomǎ",
+      "hanViet": "tảo mã",
+      "meaning": "quét mã (QR)",
+      "example": "您可以扫码付钱。",
+      "exampleTranslation": "Quý khách có thể quét mã để trả tiền.",
+      "collocations": [
+        "扫码支付",
+        "扫码点菜"
+      ]
+    },
+    {
+      "id": "l04-v41",
+      "word": "商品",
+      "pos": "n",
+      "pinyin": "shāngpǐn",
+      "hanViet": "thương phẩm",
+      "meaning": "hàng hóa, sản phẩm",
+      "example": "网上的商品种类很多。",
+      "exampleTranslation": "Chủng loại hàng hóa trên mạng rất nhiều.",
+      "collocations": [
+        "商品价格",
+        "购买商品"
+      ]
+    },
+    {
+      "id": "l04-v42",
+      "word": "市场",
+      "pos": "n",
+      "pinyin": "shìchǎng",
+      "hanViet": "thị trường",
+      "meaning": "chợ; thị trường",
+      "example": "妈妈每天早上去市场买菜。",
+      "exampleTranslation": "Sáng nào mẹ cũng ra chợ mua thức ăn.",
+      "collocations": [
+        "菜市场",
+        "市场经济"
+      ]
+    },
+    {
+      "id": "l04-v43",
+      "word": "适合",
+      "pos": "v",
+      "pinyin": "shìhé",
+      "hanViet": "thích hợp",
+      "meaning": "hợp với, thích hợp cho",
+      "example": "这件外套很适合你。",
+      "exampleTranslation": "Chiếc áo khoác này rất hợp với bạn.",
+      "collocations": [
+        "适合年轻人",
+        "很适合我"
+      ]
+    },
+    {
+      "id": "l04-v44",
+      "word": "收费",
+      "pos": "v",
+      "pinyin": "shōufèi",
+      "hanViet": "thu phí",
+      "meaning": "thu phí, tính tiền",
+      "example": "这里停车怎么收费？",
+      "exampleTranslation": "Đỗ xe ở đây thu phí thế nào?",
+      "collocations": [
+        "收费标准",
+        "不收费"
+      ]
+    },
+    {
+      "id": "l04-v45",
+      "word": "售票员",
+      "pos": "n",
+      "pinyin": "shòupiàoyuán",
+      "hanViet": "thụ phiếu viên",
+      "meaning": "nhân viên bán vé",
+      "example": "售票员告诉我，今天的票全卖完了。",
+      "exampleTranslation": "Nhân viên bán vé nói với tôi vé hôm nay đã bán hết.",
+      "collocations": [
+        "电影院的售票员",
+        "问售票员"
+      ]
+    },
+    {
+      "id": "l04-v46",
+      "word": "台",
+      "pos": "lượng từ",
+      "pinyin": "tái",
+      "hanViet": "đài",
+      "meaning": "chiếc, cái (máy móc, thiết bị); (名) cái bục, sân khấu",
+      "example": "他家新买了一台电视。",
+      "exampleTranslation": "Nhà anh ấy mới mua một chiếc tivi.",
+      "collocations": [
+        "一台电脑",
+        "一台冰箱"
+      ]
+    },
+    {
+      "id": "l04-v47",
+      "word": "推出",
+      "pos": "v",
+      "pinyin": "tuīchū",
+      "hanViet": "thôi xuất",
+      "meaning": "tung ra, cho ra mắt (sản phẩm, dịch vụ)",
+      "example": "这家公司最近推出了一种新手机。",
+      "exampleTranslation": "Công ty này gần đây tung ra một loại điện thoại mới.",
+      "collocations": [
+        "推出新产品",
+        "推出活动"
+      ]
+    },
+    {
+      "id": "l04-v48",
+      "word": "脱",
+      "pos": "v",
+      "pinyin": "tuō",
+      "hanViet": "thoát",
+      "meaning": "cởi (quần áo, giày, tất)",
+      "example": "试鞋以前，他先把袜子脱下来看了看。",
+      "exampleTranslation": "Trước khi thử giày, anh ấy cởi tất ra xem.",
+      "collocations": [
+        "脱衣服",
+        "脱鞋"
+      ]
+    },
+    {
+      "id": "l04-v49",
+      "word": "袜子",
+      "pos": "n",
+      "pinyin": "wàzi",
+      "hanViet": "miệt tử",
+      "meaning": "tất, vớ",
+      "example": "我买了一打袜子，够穿一年了。",
+      "exampleTranslation": "Tôi mua một tá tất, đủ đi cả năm.",
+      "collocations": [
+        "一双袜子",
+        "一打袜子"
+      ]
+    },
+    {
+      "id": "l04-v50",
+      "word": "外套",
+      "pos": "n",
+      "pinyin": "wàitào",
+      "hanViet": "ngoại sáo",
+      "meaning": "áo khoác ngoài",
+      "example": "房间里很热，你把外套脱了吧。",
+      "exampleTranslation": "Trong phòng nóng lắm, bạn cởi áo khoác ra đi.",
+      "collocations": [
+        "一件外套",
+        "脱外套"
+      ]
+    },
+    {
+      "id": "l04-v51",
+      "word": "网购",
+      "pos": "v",
+      "pinyin": "wǎnggòu",
+      "hanViet": "võng cấu",
+      "meaning": "mua hàng qua mạng",
+      "example": "网购很方便，但是有时候质量不太好。",
+      "exampleTranslation": "Mua hàng online rất tiện, nhưng đôi khi chất lượng không tốt lắm.",
+      "collocations": [
+        "喜欢网购",
+        "网购平台"
+      ]
+    },
+    {
+      "id": "l04-v52",
+      "word": "现金",
+      "pos": "n",
+      "pinyin": "xiànjīn",
+      "hanViet": "hiện kim",
+      "meaning": "tiền mặt",
+      "example": "现在出门带现金的人越来越少了。",
+      "exampleTranslation": "Bây giờ ngày càng ít người mang tiền mặt khi ra ngoài.",
+      "collocations": [
+        "付现金",
+        "现金支付"
+      ]
+    },
+    {
+      "id": "l04-v53",
+      "word": "眼镜",
+      "pos": "n",
+      "pinyin": "yǎnjìng",
+      "hanViet": "nhãn kính",
+      "meaning": "kính đeo mắt",
+      "example": "我想去换一副新眼镜。",
+      "exampleTranslation": "Tôi muốn đi đổi một cặp kính mới.",
+      "collocations": [
+        "戴眼镜",
+        "一副眼镜"
+      ]
+    },
+    {
+      "id": "l04-v54",
+      "word": "样子",
+      "pos": "n",
+      "pinyin": "yàngzi",
+      "hanViet": "dạng tử",
+      "meaning": "kiểu dáng; dáng vẻ, hình dạng",
+      "example": "这双鞋样子好看，价钱也合适。",
+      "exampleTranslation": "Đôi giày này kiểu đẹp, giá cũng phải chăng.",
+      "collocations": [
+        "样子很新",
+        "高兴的样子"
+      ]
+    },
+    {
+      "id": "l04-v55",
+      "word": "支付",
+      "pos": "v",
+      "pinyin": "zhīfù",
+      "hanViet": "chi phó",
+      "meaning": "chi trả, thanh toán (trang trọng)",
+      "example": "很多商店都可以用手机支付。",
+      "exampleTranslation": "Nhiều cửa hàng đều có thể thanh toán bằng điện thoại.",
+      "collocations": [
+        "手机支付",
+        "支付费用"
+      ]
+    },
+    {
+      "id": "l04-v56",
+      "word": "纸巾",
+      "pos": "n",
+      "pinyin": "zhǐjīn",
+      "hanViet": "chỉ cân",
+      "meaning": "khăn giấy",
+      "example": "出门的时候，别忘了带一包纸巾。",
+      "exampleTranslation": "Khi ra ngoài, đừng quên mang theo một gói khăn giấy.",
+      "collocations": [
+        "一包纸巾",
+        "一袋纸巾"
+      ]
+    },
+    {
+      "id": "l04-v57",
+      "word": "至少",
+      "pos": "adv",
+      "pinyin": "zhìshǎo",
+      "hanViet": "chí thiểu",
+      "meaning": "ít nhất, tối thiểu",
+      "example": "买一台好电脑至少要花五千元。",
+      "exampleTranslation": "Mua một chiếc máy tính tốt ít nhất phải tốn 5000 tệ.",
+      "collocations": [
+        "至少三天",
+        "至少一次"
+      ]
+    },
+    {
+      "id": "l04-v58",
+      "word": "质量",
+      "pos": "n",
+      "pinyin": "zhìliàng",
+      "hanViet": "chất lượng",
+      "meaning": "chất lượng",
+      "example": "这个牌子的毛衣质量很好。",
+      "exampleTranslation": "Áo len hiệu này chất lượng rất tốt.",
+      "collocations": [
+        "质量很好",
+        "提高质量"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l04-apply-1",
+      "title": "Viết đoạn văn kể một lần mua sắm (Viết P2)",
+      "mode": "writing",
+      "situation": "Diễn đàn sinh viên đang có chủ đề \"Một lần mua sắm đáng nhớ\". Bạn muốn kể lại một lần mua đồ của mình, ở cửa hàng hoặc trên mạng.",
+      "prompt": "请以“一次购物经历”为题，写一段话：你买了什么，价格和质量怎么样，你有什么感受。要求：不少于80字，用上“把”字句和“不是……，就是……”。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "把…",
+        "不是…，就是…"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Nói rõ **mua gì, ở đâu, giá bao nhiêu** và dùng đúng lượng từ.",
+        "Có ít nhất một câu **把** đầy đủ: sau động từ có bổ ngữ / thành phần khác, hoặc trước động từ có trạng ngữ.",
+        "Dùng đúng **不是…，就是…** (một trong hai khả năng).",
+        "Có nhận xét về **chất lượng** và **cảm nghĩ** ở câu kết.",
+        "Dùng ít nhất 5 từ mới của bài (打折, 质量, 价钱, 适合, 扫码…)."
+      ],
+      "modelAnswer": "我平时不怎么逛街，周末不是在家休息，就是在网上看看东西。上个星期天，朋友叫我陪她去商场。那天很多商品都打折，我看中了一件外套。我把它试了两次，样子很好看，也很适合我。原价六百元，打五折以后仅三百元。我马上扫码付了钱。回家以后，我发现质量也很好。这次购物真让人高兴！",
+      "modelNotes": "**Bố cục**: (1) thói quen mua sắm, dùng **不怎么** và **不是…，就是…**; (2) sự việc: đi trung tâm thương mại, thử áo (**把它试了两次**: 把 + bổ ngữ động lượng), giá trước và sau khi giảm (**打五折** = còn một nửa); (3) kết quả và cảm nghĩ. Từ của bài: 打折, 商品, 外套, 样子, 适合, 仅, 扫码, 付, 质量, 购物.",
+      "theoryTags": [
+        "ZH-GR-BA-MEASURE-COMPLEMENT-L04",
+        "ZH-GR-BUSHI-JIUSHI-L04",
+        "ZH-VO-L04"
+      ]
+    },
+    {
+      "id": "l04-apply-2",
+      "title": "Trả lời miệng: Bạn thích mua hàng ở cửa hàng hay trên mạng? (回答问题)",
+      "mode": "speaking",
+      "situation": "Phần cuối đề thi nói: bạn được xem câu hỏi, có thời gian chuẩn bị rồi trả lời thành một đoạn nói khoảng 2 phút.",
+      "prompt": "你喜欢去商店买东西还是网购？为什么？请谈谈你的看法。",
+      "register": "informal",
+      "mustUse": [
+        "不怎么…",
+        "不是…，就是…"
+      ],
+      "checklist": [
+        "Câu đầu **trả lời thẳng**: thích cách nào.",
+        "Nêu ít nhất **hai lý do**, dùng 首先 / 其次 hoặc 第一 / 第二.",
+        "Có một **ví dụ cụ thể** về lần mua đồ của mình.",
+        "Nói thêm **nhược điểm** của cách mình chọn (虽然…但是…).",
+        "Có câu **kết luận**; cố gắng nói liền mạch gần 2 phút."
+      ],
+      "modelAnswer": "我更喜欢网购。我平时工作很忙，不怎么有时间逛街，下班以后不是做饭，就是休息。首先，网购很方便，在家里用手机就能购买需要的东西，还有人送到门口。其次，网上的商品很多，价格也可以很快地比较。比如上个月我想买一台电视，我把几个牌子的价钱和别人的评价看了好几遍，最后买到了一台又便宜又好用的。当然，网购也有缺点。有时候收到的东西跟图片上的样子不一样，衣服也不一定适合自己。所以，买衣服和皮鞋的时候，我还是愿意去商店试一试。总的来说，我觉得两种方法都不错，不过对我来说，网购更合适。",
+      "modelNotes": "Bài đi theo khung **quan điểm → hai lý do → ví dụ → mặt hạn chế → kết luận**, dễ áp dụng cho nhiều câu hỏi. Dùng 不怎么, 不是…就是…, 把…看了好几遍 và nhiều từ của bài. Khi luyện, hãy thay ví dụ bằng chuyện thật của bạn.",
+      "theoryTags": [
+        "ZH-GR-BU-ZENME-L04",
+        "ZH-GR-BUSHI-JIUSHI-L04",
+        "ZH-VO-L04"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "Lượng từ: **一打**袜子 (12 chiếc/đôi), **一袋**纸巾, **一棵**树 / 白菜, **一台**电视, **一幅**画儿.",
+      "**共** + con số = tổng cộng; **全 / 全都** = đều, hết; **光 / 仅 / 仅仅** = chỉ; **至少** = ít nhất.",
+      "把 + bổ ngữ lượng: **把 + O + V + 了 + 两遍 / 半天** (把价格看了两遍).",
+      "把 + trạng ngữ: **把 + O + 状语 + V** (别把袋子到处扔; 把现金往包里一放); phủ định 别 / 没 đứng **trước 把**.",
+      "**够 + tính từ + 的** = khá là, … ghê (够贵的!); khác **不够 + tính từ** = chưa đủ.",
+      "**不怎么 + V / adj** = không … lắm, ít khi.",
+      "**不是 A，就是 B** = không A thì B; khác **不是 A，而是 B** = không phải A mà là B.",
+      "**打八折** = trả 80% giá, tức giảm 20%."
+    ],
+    "phrases": [
+      {
+        "text": "这件外套够贵的！",
+        "pinyin": "Zhè jiàn wàitào gòu guì de!",
+        "translation": "Cái áo khoác này đắt ghê!"
+      },
+      {
+        "text": "我不怎么喜欢逛街。",
+        "pinyin": "Wǒ bù zěnme xǐhuan guàngjiē.",
+        "translation": "Tôi không thích dạo phố lắm."
+      },
+      {
+        "text": "周末她不是逛商店，就是网购。",
+        "pinyin": "Zhōumò tā búshì guàng shāngdiàn, jiùshì wǎnggòu.",
+        "translation": "Cuối tuần cô ấy không dạo cửa hàng thì cũng mua hàng online."
+      },
+      {
+        "text": "这三件衣服共多少钱？",
+        "pinyin": "Zhè sān jiàn yīfu gòng duōshao qián?",
+        "translation": "Ba bộ quần áo này tổng cộng bao nhiêu tiền?"
+      },
+      {
+        "text": "能不能便宜一点儿？现在打几折？",
+        "pinyin": "Néng bu néng piányi yìdiǎnr? Xiànzài dǎ jǐ zhé?",
+        "translation": "Rẻ hơn chút được không? Bây giờ giảm còn mấy phần?"
+      },
+      {
+        "text": "我把价格看了两遍。",
+        "pinyin": "Wǒ bǎ jiàgé kànle liǎng biàn.",
+        "translation": "Tôi đã xem giá hai lần."
+      },
+      {
+        "text": "您可以扫码支付，也可以付现金。",
+        "pinyin": "Nín kěyǐ sǎomǎ zhīfù, yě kěyǐ fù xiànjīn.",
+        "translation": "Quý khách có thể quét mã thanh toán, cũng có thể trả tiền mặt."
+      },
+      {
+        "text": "买一台好电脑至少要五千元。",
+        "pinyin": "Mǎi yì tái hǎo diànnǎo zhìshǎo yào wǔqiān yuán.",
+        "translation": "Mua một chiếc máy tính tốt ít nhất cần 5000 tệ."
+      }
+    ]
+  }
+}

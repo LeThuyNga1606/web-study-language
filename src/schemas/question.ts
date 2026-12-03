@@ -149,7 +149,8 @@ const ListeningGroupSchema = Base.extend({
 const SentenceWithWordSchema = Base.extend({
   type: z.literal("sentence_with_word"),
   word: z.string().min(1),
-  image: z.string().optional(),
+  image: z.string().optional(), // đường dẫn trong public/, vd. "images/hsk4/m1-w65.svg"
+  imageAlt: z.string().optional(), // mô tả tranh (cho AI chấm và trình đọc màn hình)
   sampleAnswers: z.array(z.string().min(1)).min(1),
   ...Graded,
 });
@@ -234,9 +235,13 @@ const RepeatAfterSchema = Base.extend({
 const PictureTalkSchema = Base.extend({
   type: z.literal("picture_talk"),
   image: z.string().min(1),
+  imageAlt: z.string().min(1), // mô tả tranh (cho AI chấm và trình đọc màn hình)
   prompt: z.string().optional(),
   prepSeconds: z.int().min(0).default(0),
   speakSeconds: z.int().positive(),
+  outline: z.array(z.string()).default([]),
+  sampleAnswer: z.string().optional(),
+  sampleNotes: z.string().optional(),
   theoryTags: z.array(z.string()).default([]),
 });
 

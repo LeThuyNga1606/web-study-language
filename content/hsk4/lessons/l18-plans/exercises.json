@@ -1,0 +1,696 @@
+[
+  {
+    "id": "l18-q01",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "你到了北京以后给我打个电话，___我放心。",
+    "options": [
+      "为了",
+      "因为",
+      "好让",
+      "于是"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "为了 không dùng để mở vế mục đích đứng sau lời nhờ như thế này.",
+      "1": "因为 nêu nguyên nhân, không nêu mục đích.",
+      "3": "于是 nối việc xảy ra tiếp theo, không dùng cho lời nhờ."
+    },
+    "explanation": "**好让 + người + …**: gọi điện để tôi yên tâm.",
+    "theoryTags": [
+      "ZH-GR-HAO-PURPOSE-L18"
+    ]
+  },
+  {
+    "id": "l18-q02",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "很多年轻人为了实现自己的理想___离开了家乡。",
+    "options": [
+      "而",
+      "却",
+      "就是",
+      "并且"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "却 chỉ ý trái ngược.",
+      "2": "就是 không đi cặp với 为了.",
+      "3": "并且 nối hai hành động theo ý tăng tiến."
+    },
+    "explanation": "Khuôn **为了……而……**.",
+    "theoryTags": [
+      "ZH-GR-WEILE-ER-L18"
+    ]
+  },
+  {
+    "id": "l18-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "上次迟到让我没能参加考试，从那以后我___迟到过。",
+    "options": [
+      "再也不",
+      "永远不",
+      "又不",
+      "再也没"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "再也不 không đi với 过 chỉ trải nghiệm đã qua.",
+      "1": "永远不 hướng tới tương lai, không đi với 过.",
+      "2": "又不 không có nghĩa \"không lần nào nữa\"."
+    },
+    "explanation": "**从那以后 + 再也没 + V + 过**: sự thật từ mốc đó đến nay.",
+    "theoryTags": [
+      "ZH-GR-ZAIYE-L18"
+    ]
+  },
+  {
+    "id": "l18-q04",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 1,
+    "prompt": "因为天气不好，运动会___到下个星期举行。",
+    "options": [
+      "提前",
+      "推迟",
+      "取消",
+      "继续"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "提前 là làm sớm hơn, không thể \"sớm lên\" tuần sau.",
+      "2": "取消 là hủy hẳn, không thể hủy rồi vẫn tổ chức tuần sau.",
+      "3": "继续 là tiếp tục việc đang diễn ra."
+    },
+    "explanation": "Lùi sang tuần sau → **推迟到**.",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q05",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "现在路上车很多，我___要晚半个小时才能到。",
+    "options": [
+      "估计",
+      "考虑",
+      "建议",
+      "符合"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "考虑 là cân nhắc, không phải đoán thời gian.",
+      "2": "建议 là khuyên người khác.",
+      "3": "符合 là đúng với yêu cầu."
+    },
+    "explanation": "Đoán chừng thời gian đến → **估计**.",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q06",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "刚来这里时他什么都不习惯，过了几个月才慢慢___了这儿的生活。",
+    "options": [
+      "安排",
+      "符合",
+      "适应",
+      "保证"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "安排 là sắp xếp, không hợp với ý \"từ chưa quen đến dần quen\".",
+      "1": "符合 đi với yêu cầu, điều kiện.",
+      "3": "保证 là bảo đảm."
+    },
+    "explanation": "Từ không quen đến quen → **适应生活**.",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q07",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "这家公司要求有五年工作经验，我刚毕业，不___他们的要求。",
+    "options": [
+      "适应",
+      "熟悉",
+      "考虑",
+      "符合"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "适应 dùng với môi trường, cuộc sống; ở đây nói chuyện có đạt tiêu chuẩn hay không.",
+      "1": "熟悉 là hiểu rõ, quen thuộc.",
+      "2": "考虑 là cân nhắc, không hợp nghĩa."
+    },
+    "explanation": "**符合要求** = đáp ứng đúng yêu cầu.",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q08",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "今天太晚了，别出去了，___外面还下着雨呢。",
+    "options": [
+      "接着",
+      "再说",
+      "同时",
+      "最终"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "接着 chỉ hành động nối tiếp.",
+      "2": "同时 nói hai việc cùng lúc, không dùng để thêm lý do khuyên can ở đây.",
+      "3": "最终 là kết quả cuối cùng."
+    },
+    "explanation": "Thêm một lý do nữa → **再说** (hơn nữa).",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q09",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子是正确的？",
+    "options": [
+      "好考上大学，他每天认真复习。",
+      "他每天认真复习，为了好考上大学所以。",
+      "他每天认真复习，好顺利通过考试。",
+      "他每天认真复习，好顺利通过了考试。"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Vế 好 không đứng trước.",
+      "1": "Trật tự rối, 所以 treo ở cuối câu.",
+      "3": "Sau 好 là mục đích chưa đạt, không dùng 了."
+    },
+    "explanation": "**Việc làm，好 + mục đích**.",
+    "theoryTags": [
+      "ZH-GR-HAO-PURPOSE-L18"
+    ]
+  },
+  {
+    "id": "l18-q10",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "经理说这个问题现在解决不了，只能___放一放，以后再说。",
+    "options": [
+      "暂时",
+      "及时",
+      "直接",
+      "平常"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "及时 là kịp thời, trái với việc gác lại.",
+      "2": "直接 là trực tiếp.",
+      "3": "平常 là ngày thường."
+    },
+    "explanation": "Gác lại trong lúc này → **暂时**.",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q11",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "他为了让家人过得更好___努力工作。（填一个字，和“为了”一起用的书面格式）",
+    "accepted": [
+      "而"
+    ],
+    "explanation": "Khuôn **为了……而 + động từ**.",
+    "theoryTags": [
+      "ZH-GR-WEILE-ER-L18"
+    ]
+  },
+  {
+    "id": "l18-q12",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "那家饭馆的菜太难吃了，我___也不想去了。（填一个字）",
+    "accepted": [
+      "再"
+    ],
+    "explanation": "**再也不** + (想) + V + 了: không muốn đến nữa.",
+    "theoryTags": [
+      "ZH-GR-ZAIYE-L18"
+    ]
+  },
+  {
+    "id": "l18-q13",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「好明天能早点儿出发，我们今天晚上把东西准备好吧。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "Vế mục đích với **好** phải đứng sau: 我们今天晚上把东西准备好吧，明天好早点儿出发。",
+    "theoryTags": [
+      "ZH-GR-HAO-PURPOSE-L18"
+    ]
+  },
+  {
+    "id": "l18-q14",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "我再也不抽烟了。",
+      "从那以后，他再也没回过老家。",
+      "从那天以后，我再也不见过她。",
+      "我不再也相信他的话了。",
+      "那本书我再也找不到了。"
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "Ba câu đúng: quyết tâm (再也不……了), sự thật từ một mốc (再也没……过) và bổ ngữ khả năng (再也找不到了). \"再也不见过\" sai vì có 过 phải dùng 没; \"不再也\" sai trật tự.",
+    "theoryTags": [
+      "ZH-GR-ZAIYE-L18"
+    ]
+  },
+  {
+    "id": "l18-q15",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "好让大家",
+      "请你",
+      "有时间准备",
+      "提前通知大家"
+    ],
+    "accepted": [
+      [
+        "请你",
+        "提前通知大家",
+        "好让大家",
+        "有时间准备"
+      ]
+    ],
+    "explanation": "Lời đề nghị trước, mục đích với **好让** sau: 请你提前通知大家，好让大家有时间准备。",
+    "theoryTags": [
+      "ZH-GR-HAO-PURPOSE-L18"
+    ]
+  },
+  {
+    "id": "l18-q16",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "而",
+      "他",
+      "一直在努力",
+      "为了",
+      "自己的梦想"
+    ],
+    "accepted": [
+      [
+        "他",
+        "为了",
+        "自己的梦想",
+        "而",
+        "一直在努力"
+      ]
+    ],
+    "explanation": "**Chủ ngữ + 为了 + mục đích + 而 + hành động**.",
+    "theoryTags": [
+      "ZH-GR-WEILE-ER-L18"
+    ]
+  },
+  {
+    "id": "l18-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "再也",
+      "迟到",
+      "我",
+      "了",
+      "不会"
+    ],
+    "accepted": [
+      [
+        "我",
+        "再也",
+        "不会",
+        "迟到",
+        "了"
+      ]
+    ],
+    "explanation": "**Chủ ngữ + 再也 + 不会 + V + 了**.",
+    "theoryTags": [
+      "ZH-GR-ZAIYE-L18"
+    ]
+  },
+  {
+    "id": "l18-q18",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "推迟到",
+      "会议",
+      "了",
+      "下个星期",
+      "被"
+    ],
+    "accepted": [
+      [
+        "会议",
+        "被",
+        "推迟到",
+        "下个星期",
+        "了"
+      ]
+    ],
+    "explanation": "Câu bị động: **sự việc + 被 + 推迟到 + thời điểm + 了**.",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q19",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "计划",
+      "建议",
+      "顺序",
+      "条件",
+      "基础",
+      "目的"
+    ],
+    "prompt": "请大家按照报名的___一个一个进来。",
+    "answer": 2,
+    "explanation": "\"Lần lượt vào theo … đăng ký\" → **顺序** (thứ tự).",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "计划",
+      "建议",
+      "顺序",
+      "条件",
+      "基础",
+      "目的"
+    ],
+    "prompt": "学汉语要先打好___，不能着急。",
+    "answer": 4,
+    "explanation": "Kết hợp cố định **打好基础**.",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "计划",
+      "建议",
+      "顺序",
+      "条件",
+      "基础",
+      "目的"
+    ],
+    "prompt": "这个周末你有什么___？如果没事，我们一起去爬山吧。",
+    "answer": 0,
+    "explanation": "Hỏi dự định cuối tuần → **有什么计划**.",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "计划",
+      "建议",
+      "顺序",
+      "条件",
+      "基础",
+      "目的"
+    ],
+    "prompt": "这儿的生活___很好，买东西、看病都很方便。",
+    "answer": 3,
+    "explanation": "**生活条件** = điều kiện sống.",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "计划",
+      "建议",
+      "顺序",
+      "条件",
+      "基础",
+      "目的"
+    ],
+    "prompt": "A：我最近总是睡不好。\nB：我___你睡觉以前别看手机。",
+    "answer": 1,
+    "explanation": "Chỗ trống đứng giữa 我 và 你 + việc nên làm → động từ **建议**.",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q24",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文一",
+    "passage": "很多人喜欢做计划，可是计划常常完不成。其实，问题不一定是自己不够努力，也可能是计划安排得太满了。如果在两件事之间留一点儿休息时间，遇到没想到的事情时，也能及时处理。",
+    "questions": [
+      {
+        "id": "l18-q24-1",
+        "prompt": "★ 根据这段话，计划完不成的原因可能是：",
+        "options": [
+          "做计划的人太少",
+          "计划安排得太满",
+          "休息的时间太长",
+          "处理事情太及时"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đoạn nói nhiều người thích lập kế hoạch.",
+          "2": "Đoạn khuyên nên chừa giờ nghỉ, không nói nghỉ quá lâu.",
+          "3": "Xử lý kịp thời là điều tốt có được khi chừa thời gian."
+        },
+        "explanation": "Câu chốt: 也可能是**计划安排得太满了**.",
+        "theoryTags": [
+          "ZH-VO-L18"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l18-q25",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文二",
+    "passage": "小王本来打算星期天去外地旅游，火车票都买好了。可是星期五下午经理通知大家，下星期一的会议提前到星期天开。小王只好把票退了，旅游的事以后再说。",
+    "questions": [
+      {
+        "id": "l18-q25-1",
+        "prompt": "★ 小王为什么没去旅游？",
+        "options": [
+          "他没买到火车票",
+          "那天天气不好",
+          "经理不同意他出去旅游",
+          "开会的时间提前了"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Vé đã mua xong rồi.",
+          "1": "Đoạn không nhắc đến thời tiết.",
+          "2": "Giám đốc chỉ thông báo đổi giờ họp, không cấm ai đi du lịch."
+        },
+        "explanation": "Cuộc họp thứ Hai bị đẩy **sớm lên** Chủ nhật, trùng ngày đi.",
+        "theoryTags": [
+          "ZH-VO-L18"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l18-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文三",
+    "passage": "我哥哥大学毕业的时候给自己定了一个目标：五年以内开一家自己的书店。很多人觉得这只是一个梦想，因为他既没有钱，又没有经验。哥哥没有解释什么，而是直接到一家书店工作。白天他熟悉书店的日常管理，晚上学习经济知识，同时每个月留下一部分工资。四年以后，他的书店终于开门了，比原来的计划还早了一年。他常说：“目标不能只放在心里，要把它变成一步一步能做到的小事。”",
+    "questions": [
+      {
+        "id": "l18-q26-1",
+        "prompt": "★ 关于哥哥，可以知道：",
+        "options": [
+          "毕业时已经很有经验",
+          "毕业五年以后才开始工作",
+          "提前实现了自己的目标",
+          "不想让别人知道他开了书店"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Lúc đó anh chưa có kinh nghiệm (没有经验).",
+          "1": "Tốt nghiệp xong anh đi làm ngay ở hiệu sách.",
+          "3": "Đoạn không nói anh muốn giấu."
+        },
+        "explanation": "Mục tiêu trong 5 năm, hoàn thành sau 4 năm: **比原来的计划还早了一年**.",
+        "theoryTags": [
+          "ZH-VO-L18"
+        ]
+      },
+      {
+        "id": "l18-q26-2",
+        "prompt": "★ 哥哥认为，要实现目标应该：",
+        "options": [
+          "把目标变成能做到的小事",
+          "多向别人解释自己的想法",
+          "先有很多钱再开始做",
+          "经常换新的目标"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Anh không giải thích gì mà bắt tay vào làm.",
+          "2": "Anh bắt đầu khi chưa có tiền.",
+          "3": "Đoạn không khuyên đổi mục tiêu."
+        },
+        "explanation": "Câu cuối: 把它变成**一步一步能做到的小事**.",
+        "theoryTags": [
+          "ZH-VO-L18"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l18-q27",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "新的一年开始了，很多人都喜欢给自己定目标。可是到了年末，真正做到的人并不多，[1]。我今年换了一个办法：只定一个小目标，就是每天看半个小时书，[2]。现在已经过了半年，我不但没有放弃，[3]。",
+    "options": [
+      "好让自己多学一些知识",
+      "原因之一是目标定得太多、太大",
+      "反而越来越喜欢看书了"
+    ],
+    "answers": [
+      1,
+      0,
+      2
+    ],
+    "explanation": "Chỗ [1]: sau ý \"ít người làm được\" là lý do → 原因之一是…. Chỗ [2]: sau việc đọc sách mỗi ngày là mục đích → **好让**…. Chỗ [3]: **不但没有…，反而…** là ý trái với dự đoán. Câu \"所以我再也不打算看书了\" trái với việc người viết vẫn kiên trì.",
+    "theoryTags": [
+      "ZH-GR-HAO-PURPOSE-L18",
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q28",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 2,
+    "word": "计划",
+    "imageAlt": "Một cô gái ngồi bên bàn, đang viết lịch học vào sổ.",
+    "sampleAnswers": [
+      "她正在写这个星期的学习计划。",
+      "她在本子上认真地做学习计划。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): một cô gái đang viết lịch học. Mẫu: **Chủ ngữ + 正在 + 写 / 做 + 计划**.",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q29",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "word": "推迟",
+    "imageAlt": "Ở sân bay, hành khách nhìn bảng thông báo chuyến bay bị hoãn vì mưa to.",
+    "sampleAnswers": [
+      "因为下大雨，航班推迟了。",
+      "由于天气不好，飞机起飞的时间推迟了两个小时。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): chuyến bay bị hoãn do mưa. Mẫu: **因为 / 由于……，……推迟了 (+ thời lượng)**.",
+    "theoryTags": [
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l18-q30",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "prompt": "请以“我最想实现的一个梦想”为题，写一段话，不少于80字。",
+    "minChars": 80,
+    "requiredPoints": [
+      "Nói rõ ước mơ đó là gì",
+      "Giải thích vì sao có ước mơ này",
+      "Nêu việc bạn đang hoặc sẽ làm (nên dùng 为了……而……, ……，好…… hoặc 再也不……)"
+    ],
+    "modelAnswers": [
+      {
+        "band": 8,
+        "text": "我最想实现的梦想是当一名汉语翻译。几年前，我帮一位中国游客找到了宾馆，他非常感谢我，那时我很高兴。从那以后，我就开始认真学习汉语。现在，我为了实现这个梦想而每天练习听和说，周末还常常看中国电影，好熟悉日常生活中的说法。遇到困难时，我告诉自己再也不能轻易放弃。我相信梦想最终会实现。",
+        "notes": "Đủ ba ý, có **为了……而……**, **……，好……**, **再也不能**; hơn 100 chữ."
+      }
+    ],
+    "theoryTags": [
+      "ZH-SK-WRITE-P2-L18",
+      "ZH-GR-WEILE-ER-L18",
+      "ZH-GR-HAO-PURPOSE-L18",
+      "ZH-GR-ZAIYE-L18"
+    ]
+  }
+]

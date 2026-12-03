@@ -1,0 +1,822 @@
+{
+  "id": "l18-plans",
+  "objectives": [
+    "Dùng được **50 từ** của bài để nói về mục tiêu, kế hoạch, lịch trình và những thay đổi (hoãn, hủy, làm sớm).",
+    "Nối hai vế bằng **……，好……** để nói làm việc này nhằm tạo thuận lợi cho việc kia.",
+    "Dùng **为了……而……** để nói hành động, nỗ lực vì một mục đích, đặt đúng chủ ngữ.",
+    "Diễn đạt quyết tâm hoặc sự chấm dứt bằng **再也不……** và **再也没……**, phân biệt được hai mẫu.",
+    "Viết đoạn **≥ 80 chữ** về một kế hoạch theo khung: mục tiêu → lý do → các bước → mong muốn.",
+    "Trả lời miệng câu hỏi về thói quen lập kế hoạch, có quan điểm, lý do và ví dụ cụ thể."
+  ],
+  "warmUp": "Năm nay bạn đặt cho mình **mục tiêu** gì? Bạn làm việc đó **để** đạt điều gì? Có thói quen nào bạn quyết tâm **không bao giờ** lặp lại? Hãy trả lời bằng tiếng Việt trước, cuối bài nói lại bằng tiếng Trung với **为了……而……**, **好……** và **再也不……**.",
+  "vocab": [
+    {
+      "id": "l18-v01",
+      "word": "计划",
+      "pos": "n/v",
+      "pinyin": "jìhuà",
+      "hanViet": "kế hoạch",
+      "meaning": "kế hoạch; lập kế hoạch, dự định",
+      "example": "我计划明年去中国留学。",
+      "exampleTranslation": "Tôi dự định sang năm đi Trung Quốc du học.",
+      "collocations": [
+        "学习计划",
+        "按计划进行"
+      ]
+    },
+    {
+      "id": "l18-v02",
+      "word": "目标",
+      "pos": "n",
+      "pinyin": "mùbiāo",
+      "hanViet": "mục tiêu",
+      "meaning": "mục tiêu, đích cần đạt",
+      "example": "我今年的目标是通过四级考试。",
+      "exampleTranslation": "Mục tiêu năm nay của tôi là thi đỗ cấp 4.",
+      "collocations": [
+        "定目标",
+        "实现目标"
+      ]
+    },
+    {
+      "id": "l18-v03",
+      "word": "目的",
+      "pos": "n",
+      "pinyin": "mùdì",
+      "hanViet": "mục đích",
+      "meaning": "mục đích",
+      "example": "他来这儿的目的不是旅游，而是工作。",
+      "exampleTranslation": "Mục đích anh ấy đến đây không phải du lịch mà là làm việc.",
+      "collocations": [
+        "学习目的",
+        "目的是……"
+      ]
+    },
+    {
+      "id": "l18-v04",
+      "word": "理想",
+      "pos": "n/adj",
+      "pinyin": "lǐxiǎng",
+      "hanViet": "lý tưởng",
+      "meaning": "lý tưởng, hoài bão; (tính từ) vừa ý, như mong muốn",
+      "example": "我的理想是当一名医生。",
+      "exampleTranslation": "Lý tưởng của tôi là làm bác sĩ.",
+      "collocations": [
+        "实现理想",
+        "成绩不理想"
+      ]
+    },
+    {
+      "id": "l18-v05",
+      "word": "梦想",
+      "pos": "n/v",
+      "pinyin": "mèngxiǎng",
+      "hanViet": "mộng tưởng",
+      "meaning": "ước mơ; mơ ước",
+      "example": "她从小就梦想当一名记者。",
+      "exampleTranslation": "Từ nhỏ cô ấy đã mơ làm phóng viên.",
+      "collocations": [
+        "实现梦想",
+        "我的梦想"
+      ]
+    },
+    {
+      "id": "l18-v06",
+      "word": "将来",
+      "pos": "n",
+      "pinyin": "jiānglái",
+      "hanViet": "tương lai",
+      "meaning": "tương lai, sau này",
+      "example": "你将来想做什么工作？",
+      "exampleTranslation": "Sau này bạn muốn làm công việc gì?",
+      "collocations": [
+        "不远的将来",
+        "将来的生活"
+      ]
+    },
+    {
+      "id": "l18-v07",
+      "word": "今后",
+      "pos": "n",
+      "pinyin": "jīnhòu",
+      "hanViet": "kim hậu",
+      "meaning": "từ nay về sau",
+      "example": "今后我一定按时完成作业。",
+      "exampleTranslation": "Từ nay về sau tôi nhất định làm xong bài đúng hạn.",
+      "collocations": [
+        "今后的打算",
+        "今后几年"
+      ]
+    },
+    {
+      "id": "l18-v08",
+      "word": "最终",
+      "pos": "n",
+      "pinyin": "zuìzhōng",
+      "hanViet": "tối chung",
+      "meaning": "cuối cùng, rốt cuộc (kết quả sau một quá trình)",
+      "example": "经过两年的努力，他最终成功了。",
+      "exampleTranslation": "Sau hai năm cố gắng, cuối cùng anh ấy đã thành công.",
+      "collocations": [
+        "最终结果",
+        "最终决定"
+      ]
+    },
+    {
+      "id": "l18-v09",
+      "word": "永远",
+      "pos": "adv/n",
+      "pinyin": "yǒngyuǎn",
+      "hanViet": "vĩnh viễn",
+      "meaning": "mãi mãi, luôn luôn",
+      "example": "我会永远记住老师的话。",
+      "exampleTranslation": "Tôi sẽ mãi nhớ lời thầy cô.",
+      "collocations": [
+        "永远记得",
+        "永远不会"
+      ]
+    },
+    {
+      "id": "l18-v10",
+      "word": "眼前",
+      "pos": "n",
+      "pinyin": "yǎnqián",
+      "hanViet": "nhãn tiền",
+      "meaning": "trước mắt; hiện thời",
+      "example": "不要只看眼前，要想想将来。",
+      "exampleTranslation": "Đừng chỉ nhìn cái trước mắt, hãy nghĩ đến tương lai.",
+      "collocations": [
+        "眼前的困难",
+        "就在眼前"
+      ]
+    },
+    {
+      "id": "l18-v11",
+      "word": "安排",
+      "pos": "v",
+      "pinyin": "ānpái",
+      "hanViet": "an bài",
+      "meaning": "sắp xếp, bố trí",
+      "example": "经理安排我明天去机场接客人。",
+      "exampleTranslation": "Giám đốc phân công tôi ngày mai ra sân bay đón khách.",
+      "collocations": [
+        "安排时间",
+        "工作安排"
+      ]
+    },
+    {
+      "id": "l18-v12",
+      "word": "时间表",
+      "pos": "n",
+      "pinyin": "shíjiānbiǎo",
+      "hanViet": "thời gian biểu",
+      "meaning": "thời gian biểu, lịch trình",
+      "example": "考试前，我给自己做了一个时间表。",
+      "exampleTranslation": "Trước kỳ thi, tôi tự lập một thời gian biểu.",
+      "collocations": [
+        "学习时间表",
+        "按照时间表"
+      ]
+    },
+    {
+      "id": "l18-v13",
+      "word": "顺序",
+      "pos": "n",
+      "pinyin": "shùnxù",
+      "hanViet": "thuận tự",
+      "meaning": "thứ tự, trình tự",
+      "example": "请按照时间顺序介绍一下这件事。",
+      "exampleTranslation": "Hãy kể việc này theo trình tự thời gian.",
+      "collocations": [
+        "按顺序",
+        "先后顺序"
+      ]
+    },
+    {
+      "id": "l18-v14",
+      "word": "步",
+      "pos": "n",
+      "pinyin": "bù",
+      "hanViet": "bộ",
+      "meaning": "bước (bước chân; bước, giai đoạn)",
+      "example": "学习要一步一步来，不能太着急。",
+      "exampleTranslation": "Học phải từng bước một, không thể quá nóng vội.",
+      "collocations": [
+        "第一步",
+        "一步一步"
+      ]
+    },
+    {
+      "id": "l18-v15",
+      "word": "定",
+      "pos": "v",
+      "pinyin": "dìng",
+      "hanViet": "định",
+      "meaning": "định, ấn định (giờ giấc, mục tiêu…)",
+      "example": "我们把见面的时间定在星期六上午。",
+      "exampleTranslation": "Chúng tôi ấn định giờ gặp vào sáng thứ Bảy.",
+      "collocations": [
+        "定时间",
+        "定目标"
+      ]
+    },
+    {
+      "id": "l18-v16",
+      "word": "提前",
+      "pos": "v",
+      "pinyin": "tíqián",
+      "hanViet": "đề tiền",
+      "meaning": "làm sớm hơn dự định; trước (giờ)",
+      "example": "如果你不能来，请提前告诉我。",
+      "exampleTranslation": "Nếu bạn không đến được, hãy báo tôi trước.",
+      "collocations": [
+        "提前准备",
+        "提前完成"
+      ]
+    },
+    {
+      "id": "l18-v17",
+      "word": "推迟",
+      "pos": "v",
+      "pinyin": "tuīchí",
+      "hanViet": "thôi trì",
+      "meaning": "hoãn lại, lùi lại",
+      "example": "因为下大雨，比赛推迟了一天。",
+      "exampleTranslation": "Vì mưa to, trận đấu hoãn một ngày.",
+      "collocations": [
+        "推迟时间",
+        "推迟到下周"
+      ]
+    },
+    {
+      "id": "l18-v18",
+      "word": "取消",
+      "pos": "v",
+      "pinyin": "qǔxiāo",
+      "hanViet": "thủ tiêu",
+      "meaning": "hủy, hủy bỏ",
+      "example": "由于天气原因，今天的航班取消了。",
+      "exampleTranslation": "Do thời tiết, chuyến bay hôm nay bị hủy.",
+      "collocations": [
+        "取消航班",
+        "取消计划"
+      ]
+    },
+    {
+      "id": "l18-v19",
+      "word": "继续",
+      "pos": "v",
+      "pinyin": "jìxù",
+      "hanViet": "kế tục",
+      "meaning": "tiếp tục",
+      "example": "休息十分钟以后，我们继续开会。",
+      "exampleTranslation": "Nghỉ mười phút rồi chúng ta họp tiếp.",
+      "collocations": [
+        "继续学习",
+        "继续努力"
+      ]
+    },
+    {
+      "id": "l18-v20",
+      "word": "接着",
+      "pos": "v/adv",
+      "pinyin": "jiēzhe",
+      "hanViet": "tiếp trước",
+      "meaning": "tiếp theo, liền sau đó; nói/làm tiếp",
+      "example": "他先介绍了自己，接着谈了今后的打算。",
+      "exampleTranslation": "Anh ấy tự giới thiệu trước, tiếp đó nói về dự định sắp tới.",
+      "collocations": [
+        "接着说",
+        "接着做"
+      ]
+    },
+    {
+      "id": "l18-v21",
+      "word": "及时",
+      "pos": "adj/adv",
+      "pinyin": "jíshí",
+      "hanViet": "cập thời",
+      "meaning": "kịp thời, đúng lúc",
+      "example": "发现问题应该及时解决。",
+      "exampleTranslation": "Phát hiện vấn đề thì nên giải quyết kịp thời.",
+      "collocations": [
+        "及时处理",
+        "来得很及时"
+      ]
+    },
+    {
+      "id": "l18-v22",
+      "word": "同时",
+      "pos": "n/conj",
+      "pinyin": "tóngshí",
+      "hanViet": "đồng thời",
+      "meaning": "đồng thời, cùng lúc",
+      "example": "他一边工作一边学习，同时还照顾家人。",
+      "exampleTranslation": "Anh ấy vừa làm vừa học, đồng thời còn chăm sóc gia đình.",
+      "collocations": [
+        "与此同时",
+        "在……的同时"
+      ]
+    },
+    {
+      "id": "l18-v23",
+      "word": "暂时",
+      "pos": "adj",
+      "pinyin": "zànshí",
+      "hanViet": "tạm thời",
+      "meaning": "tạm thời",
+      "example": "这个问题暂时还没有解决的办法。",
+      "exampleTranslation": "Vấn đề này tạm thời chưa có cách giải quyết.",
+      "collocations": [
+        "暂时的困难",
+        "暂时离开"
+      ]
+    },
+    {
+      "id": "l18-v24",
+      "word": "日子",
+      "pos": "n",
+      "pinyin": "rìzi",
+      "hanViet": "nhật tử",
+      "meaning": "ngày (đã định); những ngày tháng, cuộc sống",
+      "example": "结婚的日子已经定下来了。",
+      "exampleTranslation": "Ngày cưới đã được ấn định.",
+      "collocations": [
+        "好日子",
+        "过日子"
+      ]
+    },
+    {
+      "id": "l18-v25",
+      "word": "日常",
+      "pos": "adj",
+      "pinyin": "rìcháng",
+      "hanViet": "nhật thường",
+      "meaning": "thường ngày, hằng ngày",
+      "example": "跑步已经成了我日常生活的一部分。",
+      "exampleTranslation": "Chạy bộ đã trở thành một phần đời sống hằng ngày của tôi.",
+      "collocations": [
+        "日常生活",
+        "日常工作"
+      ]
+    },
+    {
+      "id": "l18-v26",
+      "word": "平常",
+      "pos": "adj/n",
+      "pinyin": "píngcháng",
+      "hanViet": "bình thường",
+      "meaning": "ngày thường, lúc thường; bình thường, không đặc biệt",
+      "example": "我平常六点半起床，周末起得晚一点儿。",
+      "exampleTranslation": "Ngày thường tôi dậy lúc sáu rưỡi, cuối tuần dậy muộn hơn.",
+      "collocations": [
+        "平常的日子",
+        "跟平常一样"
+      ]
+    },
+    {
+      "id": "l18-v27",
+      "word": "末",
+      "pos": "n",
+      "pinyin": "mò",
+      "hanViet": "mạt",
+      "meaning": "cuối (tuần, tháng, năm)",
+      "example": "我打算在这个月末把工作做完。",
+      "exampleTranslation": "Tôi định làm xong công việc vào cuối tháng này.",
+      "collocations": [
+        "月末",
+        "年末"
+      ]
+    },
+    {
+      "id": "l18-v28",
+      "word": "整",
+      "pos": "adj",
+      "pinyin": "zhěng",
+      "hanViet": "chỉnh",
+      "meaning": "cả, trọn; (giờ) đúng, chẵn",
+      "example": "为了写这份计划，我忙了整整一个晚上。",
+      "exampleTranslation": "Để viết bản kế hoạch này, tôi bận suốt cả một buổi tối.",
+      "collocations": [
+        "整天",
+        "八点整"
+      ]
+    },
+    {
+      "id": "l18-v29",
+      "word": "整个",
+      "pos": "adj",
+      "pinyin": "zhěnggè",
+      "hanViet": "chỉnh cá",
+      "meaning": "toàn bộ, cả (một khối, một quá trình)",
+      "example": "整个假期我都在准备考试。",
+      "exampleTranslation": "Cả kỳ nghỉ tôi đều ôn thi.",
+      "collocations": [
+        "整个过程",
+        "整个下午"
+      ]
+    },
+    {
+      "id": "l18-v30",
+      "word": "之前",
+      "pos": "n",
+      "pinyin": "zhīqián",
+      "hanViet": "chi tiền",
+      "meaning": "trước (khi), trước đó",
+      "example": "睡觉之前，我会看看明天的安排。",
+      "exampleTranslation": "Trước khi ngủ, tôi xem lịch ngày mai.",
+      "collocations": [
+        "三天之前",
+        "出发之前"
+      ]
+    },
+    {
+      "id": "l18-v31",
+      "word": "之后",
+      "pos": "n",
+      "pinyin": "zhīhòu",
+      "hanViet": "chi hậu",
+      "meaning": "sau (khi), sau đó",
+      "example": "毕业之后，他回到了家乡工作。",
+      "exampleTranslation": "Sau khi tốt nghiệp, anh ấy về quê làm việc.",
+      "collocations": [
+        "一年之后",
+        "下课之后"
+      ]
+    },
+    {
+      "id": "l18-v32",
+      "word": "之间",
+      "pos": "n",
+      "pinyin": "zhījiān",
+      "hanViet": "chi gian",
+      "meaning": "giữa (hai mốc, hai bên)",
+      "example": "请在九点到十点之间给我打电话。",
+      "exampleTranslation": "Hãy gọi cho tôi trong khoảng từ chín đến mười giờ.",
+      "collocations": [
+        "朋友之间",
+        "两者之间"
+      ]
+    },
+    {
+      "id": "l18-v33",
+      "word": "以内",
+      "pos": "n",
+      "pinyin": "yǐnèi",
+      "hanViet": "dĩ nội",
+      "meaning": "trong vòng, trong phạm vi",
+      "example": "这个工作要在一个星期以内完成。",
+      "exampleTranslation": "Việc này phải hoàn thành trong vòng một tuần.",
+      "collocations": [
+        "三天以内",
+        "一百元以内"
+      ]
+    },
+    {
+      "id": "l18-v34",
+      "word": "考虑",
+      "pos": "v",
+      "pinyin": "kǎolǜ",
+      "hanViet": "khảo lự",
+      "meaning": "suy nghĩ, cân nhắc",
+      "example": "换工作的事，我还要好好考虑一下。",
+      "exampleTranslation": "Chuyện đổi việc tôi còn phải cân nhắc kỹ.",
+      "collocations": [
+        "考虑问题",
+        "考虑清楚"
+      ]
+    },
+    {
+      "id": "l18-v35",
+      "word": "建议",
+      "pos": "v/n",
+      "pinyin": "jiànyì",
+      "hanViet": "kiến nghị",
+      "meaning": "đề nghị, khuyên; lời khuyên, góp ý",
+      "example": "老师建议我们每天记十个生词。",
+      "exampleTranslation": "Thầy cô khuyên chúng tôi mỗi ngày học mười từ mới.",
+      "collocations": [
+        "提建议",
+        "接受建议"
+      ]
+    },
+    {
+      "id": "l18-v36",
+      "word": "提",
+      "pos": "v",
+      "pinyin": "tí",
+      "hanViet": "đề",
+      "meaning": "nêu ra, nhắc đến; xách (bằng tay)",
+      "example": "开会的时候，大家提了很多好建议。",
+      "exampleTranslation": "Khi họp, mọi người nêu nhiều góp ý hay.",
+      "collocations": [
+        "提问题",
+        "提意见"
+      ]
+    },
+    {
+      "id": "l18-v37",
+      "word": "估计",
+      "pos": "v",
+      "pinyin": "gūjì",
+      "hanViet": "cổ kế",
+      "meaning": "ước tính, đoán chừng",
+      "example": "我估计这个工作三天就能做完。",
+      "exampleTranslation": "Tôi ước chừng việc này ba ngày là xong.",
+      "collocations": [
+        "估计时间",
+        "我估计……"
+      ]
+    },
+    {
+      "id": "l18-v38",
+      "word": "算",
+      "pos": "v/adv",
+      "pinyin": "suàn",
+      "hanViet": "toán",
+      "meaning": "tính; được coi là",
+      "example": "你算一算，这次旅行要花多少钱。",
+      "exampleTranslation": "Bạn tính xem chuyến đi này tốn bao nhiêu tiền.",
+      "collocations": [
+        "算一下",
+        "算是成功"
+      ]
+    },
+    {
+      "id": "l18-v39",
+      "word": "保证",
+      "pos": "v/n",
+      "pinyin": "bǎozhèng",
+      "hanViet": "bảo chứng",
+      "meaning": "bảo đảm, cam đoan; sự bảo đảm",
+      "example": "我保证按时完成任务。",
+      "exampleTranslation": "Tôi cam đoan hoàn thành nhiệm vụ đúng hạn.",
+      "collocations": [
+        "保证质量",
+        "向你保证"
+      ]
+    },
+    {
+      "id": "l18-v40",
+      "word": "条件",
+      "pos": "n",
+      "pinyin": "tiáojiàn",
+      "hanViet": "điều kiện",
+      "meaning": "điều kiện",
+      "example": "这家公司的工作条件很不错。",
+      "exampleTranslation": "Điều kiện làm việc của công ty này khá tốt.",
+      "collocations": [
+        "生活条件",
+        "符合条件"
+      ]
+    },
+    {
+      "id": "l18-v41",
+      "word": "基础",
+      "pos": "n",
+      "pinyin": "jīchǔ",
+      "hanViet": "cơ sở",
+      "meaning": "nền tảng, cơ sở",
+      "example": "只有打好基础，才能继续提高。",
+      "exampleTranslation": "Chỉ khi xây chắc nền tảng mới có thể tiến bộ tiếp.",
+      "collocations": [
+        "打基础",
+        "基础知识"
+      ]
+    },
+    {
+      "id": "l18-v42",
+      "word": "知识",
+      "pos": "n",
+      "pinyin": "zhīshi",
+      "hanViet": "tri thức",
+      "meaning": "kiến thức",
+      "example": "读书可以增加我们的知识。",
+      "exampleTranslation": "Đọc sách giúp tăng thêm kiến thức.",
+      "collocations": [
+        "专业知识",
+        "学习知识"
+      ]
+    },
+    {
+      "id": "l18-v43",
+      "word": "符合",
+      "pos": "v",
+      "pinyin": "fúhé",
+      "hanViet": "phù hợp",
+      "meaning": "phù hợp với, đúng với (yêu cầu)",
+      "example": "他的条件很符合我们的要求。",
+      "exampleTranslation": "Điều kiện của anh ấy rất đúng với yêu cầu của chúng tôi.",
+      "collocations": [
+        "符合要求",
+        "符合条件"
+      ]
+    },
+    {
+      "id": "l18-v44",
+      "word": "适应",
+      "pos": "v",
+      "pinyin": "shìyìng",
+      "hanViet": "thích ứng",
+      "meaning": "thích nghi, làm quen",
+      "example": "我已经适应了这里的天气。",
+      "exampleTranslation": "Tôi đã quen với thời tiết ở đây.",
+      "collocations": [
+        "适应环境",
+        "适应新生活"
+      ]
+    },
+    {
+      "id": "l18-v45",
+      "word": "熟悉",
+      "pos": "v",
+      "pinyin": "shúxi",
+      "hanViet": "thục tất",
+      "meaning": "quen thuộc, hiểu rõ; làm quen cho rõ",
+      "example": "新来的同事需要先熟悉一下工作。",
+      "exampleTranslation": "Đồng nghiệp mới cần làm quen công việc trước.",
+      "collocations": [
+        "熟悉环境",
+        "对……很熟悉"
+      ]
+    },
+    {
+      "id": "l18-v46",
+      "word": "共同",
+      "pos": "adj",
+      "pinyin": "gòngtóng",
+      "hanViet": "cộng đồng",
+      "meaning": "chung; cùng nhau",
+      "example": "我们有一个共同的目标。",
+      "exampleTranslation": "Chúng tôi có một mục tiêu chung.",
+      "collocations": [
+        "共同努力",
+        "共同的爱好"
+      ]
+    },
+    {
+      "id": "l18-v47",
+      "word": "直接",
+      "pos": "adj",
+      "pinyin": "zhíjiē",
+      "hanViet": "trực tiếp",
+      "meaning": "trực tiếp; thẳng thắn",
+      "example": "下班以后我打算直接去图书馆。",
+      "exampleTranslation": "Tan làm tôi định đi thẳng đến thư viện.",
+      "collocations": [
+        "直接回答",
+        "说话很直接"
+      ]
+    },
+    {
+      "id": "l18-v48",
+      "word": "再说",
+      "pos": "v/conj",
+      "pinyin": "zàishuō",
+      "hanViet": "tái thuyết",
+      "meaning": "hơn nữa; để sau hãy tính",
+      "example": "今天太晚了，再说我也有点儿累，明天去吧。",
+      "exampleTranslation": "Hôm nay muộn quá, hơn nữa mình cũng hơi mệt, mai đi nhé.",
+      "collocations": [
+        "以后再说",
+        "再说，……"
+      ]
+    },
+    {
+      "id": "l18-v49",
+      "word": "为",
+      "pos": "v",
+      "pinyin": "wéi",
+      "hanViet": "vi",
+      "meaning": "làm, coi là, lấy làm (thường trong 以……为……)",
+      "example": "大学生应该以学习为主。",
+      "exampleTranslation": "Sinh viên nên lấy việc học làm chính.",
+      "collocations": [
+        "以……为主",
+        "成为"
+      ]
+    },
+    {
+      "id": "l18-v50",
+      "word": "省",
+      "pos": "n",
+      "pinyin": "shěng",
+      "hanViet": "tỉnh",
+      "meaning": "tỉnh (đơn vị hành chính)",
+      "example": "他计划暑假去云南省旅游。",
+      "exampleTranslation": "Anh ấy định nghỉ hè đi du lịch tỉnh Vân Nam.",
+      "collocations": [
+        "云南省",
+        "全省"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l18-apply-1",
+      "title": "Viết đoạn văn về một kế hoạch của bạn (Viết phần 2)",
+      "mode": "writing",
+      "situation": "Nhóm học tiếng Trung mời mỗi thành viên đăng một đoạn ngắn về kế hoạch của mình để cùng nhắc nhau thực hiện.",
+      "prompt": "请以“我今年的计划”为题写一段话：你的目标是什么，为什么定这个目标，你打算怎么做。要求：不少于80字。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "为了…而…",
+        "好",
+        "再也不"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Câu đầu nêu rõ **một** mục tiêu cụ thể.",
+        "Có lý do, dùng **为了……而……** hoặc **为了……，……**.",
+        "Có ít nhất hai việc sẽ làm, sắp theo thứ tự (**首先…… 然后……**).",
+        "Có một câu **……，好……** hoặc **再也不……了**, đúng vị trí.",
+        "Dùng ít nhất 4 từ mới của bài (目标, 计划, 时间表, 推迟, 继续, 最终…)."
+      ],
+      "modelAnswer": "我今年的目标是通过汉语四级考试。我想为了将来找到一份理想的工作而努力。首先，我给自己做了一个时间表：每天早上记生词，晚上练习听力。然后，我打算周末跟朋友一起练习口语，好互相帮助。以前我常常把事情推迟到第二天，现在我再也不这样了。我相信，只要继续努力，最终一定能实现这个目标。",
+      "modelNotes": "Khung bốn phần: **mục tiêu → lý do (为了……而……) → các bước (首先…然后…, ……，好……) → thay đổi và quyết tâm (再也不……了)**. Hơn 100 chữ, mỗi cấu trúc dùng một lần là đủ.",
+      "theoryTags": [
+        "ZH-GR-WEILE-ER-L18",
+        "ZH-GR-HAO-PURPOSE-L18",
+        "ZH-GR-ZAIYE-L18",
+        "ZH-SK-WRITE-P2-L18"
+      ]
+    },
+    {
+      "id": "l18-apply-2",
+      "title": "Trả lời câu hỏi về việc lập kế hoạch (đề nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Phần cuối đề nói yêu cầu trả lời câu hỏi. Phần này có 2 câu; thời gian chuẩn bị 3,5 phút, nói 2 phút mỗi câu. Hãy luyện một câu: ghi vài từ khóa rồi nói liền mạch.",
+      "prompt": "你做事情以前喜欢先做计划吗？为什么？请举一个例子。",
+      "register": "informal",
+      "mustUse": [
+        "好",
+        "为了…而…",
+        "再也没/不"
+      ],
+      "checklist": [
+        "Trả lời thẳng ngay câu đầu (**我喜欢／不太喜欢先做计划**).",
+        "Nêu ít nhất **hai** lý do (**首先…… 其次……**).",
+        "Có **một câu chuyện** cụ thể: khi nào, chuyện gì, kết quả ra sao.",
+        "Dùng ít nhất hai trong ba cấu trúc: **好……**, **为了……而……**, **再也不／没……**.",
+        "Có câu kết tóm lại quan điểm; quên từ thì diễn đạt cách khác, không dừng lâu."
+      ],
+      "modelAnswer": "我很喜欢先做计划。首先，有了计划，我就知道第一步做什么、第二步做什么，不会浪费时间。其次，计划能让我提前发现问题，好及时解决。比如说，去年我和朋友去旅游，出发以前什么都没安排。到了那儿，我们才发现宾馆都住满了，想去的地方也暂时不开门。那天我们提着很重的行李走了两个小时，又累又饿。从那以后，我出门以前再也没忘记过做计划。当然，计划不是永远不能改的。如果情况变了，我们也应该考虑换一个办法。总的来说，我们是为了让生活更轻松而做计划的，不是为了让自己更紧张。",
+      "modelNotes": "Khung: **quan điểm → 首先／其次 → 比如说 + chuyện đi du lịch → mặt còn lại (kế hoạch có thể đổi) → kết luận**. Đoạn về mặt còn lại giúp kéo dài bài nói một cách tự nhiên.",
+      "theoryTags": [
+        "ZH-GR-HAO-PURPOSE-L18",
+        "ZH-GR-ZAIYE-L18",
+        "ZH-GR-WEILE-ER-L18",
+        "ZH-VO-L18"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**……，好……**: vế trước là việc làm, vế sau là mục đích được thuận lợi; **好** đứng sau chủ ngữ của vế sau hoặc trong **好让 + người + …**.",
+      "**为了 + mục đích + 而 + động từ**: nhấn mạnh hành động vì mục đích đó; không dùng 所以 thay 而.",
+      "**再也不** nói về từ nay trở đi (hay có **了**); **再也没(有)** nói việc đã không xảy ra lần nào nữa kể từ một mốc.",
+      "**提前** (sớm hơn) trái với **推迟** (hoãn); **取消** là hủy hẳn.",
+      "**目标** là đích cần đạt, **目的** là làm để làm gì; **理想 / 梦想** là hoài bão, ước mơ.",
+      "Bẫy Hán Việt: **平常** hay mang nghĩa \"ngày thường\"; **保证** là cam đoan; **安排** là sắp xếp, không mang sắc thái số mệnh \"an bài\".",
+      "Viết phần 2: **mục tiêu → lý do → các bước → mong muốn**, đủ 80 chữ trở lên."
+    ],
+    "phrases": [
+      {
+        "text": "请你提前告诉我，我好安排时间。",
+        "pinyin": "Qǐng nǐ tíqián gàosu wǒ, wǒ hǎo ānpái shíjiān.",
+        "translation": "Bạn báo trước nhé, để tôi còn sắp xếp thời gian."
+      },
+      {
+        "text": "他为了实现梦想而努力工作。",
+        "pinyin": "Tā wèile shíxiàn mèngxiǎng ér nǔlì gōngzuò.",
+        "translation": "Anh ấy nỗ lực làm việc vì muốn thực hiện ước mơ."
+      },
+      {
+        "text": "我再也不迟到了。",
+        "pinyin": "Wǒ zài yě bù chídào le.",
+        "translation": "Tôi sẽ không bao giờ đi muộn nữa."
+      },
+      {
+        "text": "从那以后，我再也没见过他。",
+        "pinyin": "Cóng nà yǐhòu, wǒ zài yě méi jiànguo tā.",
+        "translation": "Từ đó về sau, tôi không gặp lại anh ấy lần nào nữa."
+      },
+      {
+        "text": "你今后有什么打算？",
+        "pinyin": "Nǐ jīnhòu yǒu shénme dǎsuàn?",
+        "translation": "Sắp tới bạn có dự định gì?"
+      },
+      {
+        "text": "会议推迟到下个星期了。",
+        "pinyin": "Huìyì tuīchí dào xià ge xīngqī le.",
+        "translation": "Cuộc họp hoãn sang tuần sau rồi."
+      },
+      {
+        "text": "这件事以后再说吧。",
+        "pinyin": "Zhè jiàn shì yǐhòu zàishuō ba.",
+        "translation": "Chuyện này để sau hãy tính."
+      }
+    ]
+  }
+}

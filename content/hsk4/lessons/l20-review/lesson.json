@@ -1,0 +1,670 @@
+{
+  "id": "l20-review",
+  "objectives": [
+    "Hệ thống lại **phó từ, giới từ, câu đặc biệt, bổ ngữ, câu phức, số và lượng từ** của cả khóa bằng bảng ôn nhanh.",
+    "Phân biệt **40 từ cấp 4 dễ nhầm** (20 cặp) và chọn đúng từ theo kết hợp từ.",
+    "Tự phát hiện và sửa các **lỗi người Việt hay mắc**: trật tự trạng ngữ, 把 / 被, 见面 / 道歉, 的 / 地 / 得.",
+    "Làm bài trộn theo dạng đề (**Đọc phần 1, 2, 3**, đặt câu với từ cho sẵn), kèm luyện thêm sắp xếp câu.",
+    "Viết đoạn **≥ 80 chữ** và trả lời miệng một câu hỏi, phối hợp nhiều cấu trúc đã học."
+  ],
+  "warmUp": "Chưa mở lại bài cũ, hãy tự viết ra: **3 câu chữ 把**, **3 cặp từ nối** (ví dụ 不仅…还…) và **3 cặp từ bạn hay nhầm**. Chỗ nào bí chính là chỗ cần xem kỹ trong bài này; học xong viết lại lần nữa để so sánh.",
+  "vocab": [
+    {
+      "id": "l20-v01",
+      "word": "按时",
+      "pos": "adv",
+      "pinyin": "ànshí",
+      "hanViet": "án thời",
+      "meaning": "đúng giờ, đúng hạn (theo thời gian đã định). Khác 及时: 按时 là đúng lịch",
+      "example": "请大家按时交作业。",
+      "exampleTranslation": "Mời mọi người nộp bài đúng hạn.",
+      "collocations": [
+        "按时吃药",
+        "按时完成"
+      ]
+    },
+    {
+      "id": "l20-v02",
+      "word": "及时",
+      "pos": "adj/adv",
+      "pinyin": "jíshí",
+      "hanViet": "cập thời",
+      "meaning": "kịp thời (đúng lúc cần, không để muộn). Khác 按时: không cần có lịch định sẵn",
+      "example": "幸好医生来得很及时。",
+      "exampleTranslation": "May mà bác sĩ đến rất kịp thời.",
+      "collocations": [
+        "及时发现",
+        "很及时"
+      ]
+    },
+    {
+      "id": "l20-v03",
+      "word": "本来",
+      "pos": "adv/adj",
+      "pinyin": "běnlái",
+      "hanViet": "bản lai",
+      "meaning": "vốn dĩ, lúc đầu định (sau đó thường thay đổi). Khác 原来: không dùng để \"vỡ lẽ\"",
+      "example": "我本来想去爬山，可是下雨了。",
+      "exampleTranslation": "Tôi vốn định đi leo núi nhưng trời mưa.",
+      "collocations": [
+        "本来打算",
+        "本来的样子"
+      ]
+    },
+    {
+      "id": "l20-v04",
+      "word": "原来",
+      "pos": "adv/adj/n",
+      "pinyin": "yuánlái",
+      "hanViet": "nguyên lai",
+      "meaning": "hóa ra (mới biết); ban đầu, trước kia. Chỉ 原来 mang nghĩa vỡ lẽ",
+      "example": "原来是你，我还以为是小王呢。",
+      "exampleTranslation": "Hóa ra là bạn, mình cứ tưởng là Tiểu Vương.",
+      "collocations": [
+        "原来如此",
+        "原来的计划"
+      ]
+    },
+    {
+      "id": "l20-v05",
+      "word": "经历",
+      "pos": "n/v",
+      "pinyin": "jīnglì",
+      "hanViet": "kinh lịch",
+      "meaning": "việc đã trải qua; trải qua (đếm bằng 次, 段). Khác 经验: là sự việc, không phải bài học",
+      "example": "那次旅行是一段难忘的经历。",
+      "exampleTranslation": "Chuyến đi đó là một trải nghiệm khó quên.",
+      "collocations": [
+        "生活经历",
+        "经历过困难"
+      ]
+    },
+    {
+      "id": "l20-v06",
+      "word": "经验",
+      "pos": "n",
+      "pinyin": "jīngyàn",
+      "hanViet": "kinh nghiệm",
+      "meaning": "kinh nghiệm (kiến thức, kỹ năng rút ra). Không làm động từ",
+      "example": "他当了十年老师，经验很丰富。",
+      "exampleTranslation": "Anh ấy làm giáo viên mười năm, kinh nghiệm rất phong phú.",
+      "collocations": [
+        "工作经验",
+        "积累经验"
+      ]
+    },
+    {
+      "id": "l20-v07",
+      "word": "适合",
+      "pos": "v",
+      "pinyin": "shìhé",
+      "hanViet": "thích hợp",
+      "meaning": "hợp với (động từ, mang tân ngữ). Khác 合适 (tính từ, không mang tân ngữ)",
+      "example": "这个工作很适合你。",
+      "exampleTranslation": "Công việc này rất hợp với bạn.",
+      "collocations": [
+        "适合老人",
+        "适合旅游"
+      ]
+    },
+    {
+      "id": "l20-v08",
+      "word": "符合",
+      "pos": "v",
+      "pinyin": "fúhé",
+      "hanViet": "phù hợp",
+      "meaning": "đáp ứng đúng (yêu cầu, điều kiện, sự thật). Khác 适合: tân ngữ là tiêu chuẩn",
+      "example": "他的条件符合我们的要求。",
+      "exampleTranslation": "Điều kiện của anh ấy đáp ứng yêu cầu của chúng tôi.",
+      "collocations": [
+        "符合要求",
+        "符合条件"
+      ]
+    },
+    {
+      "id": "l20-v09",
+      "word": "竟然",
+      "pos": "adv",
+      "pinyin": "jìngrán",
+      "hanViet": "cánh nhiên",
+      "meaning": "vậy mà, không ngờ (tỏ bất ngờ). Khác 究竟: không dùng để hỏi dồn",
+      "example": "这么重要的事，他竟然忘了。",
+      "exampleTranslation": "Việc quan trọng thế mà anh ấy lại quên.",
+      "collocations": [
+        "竟然忘了",
+        "竟然不知道"
+      ]
+    },
+    {
+      "id": "l20-v10",
+      "word": "究竟",
+      "pos": "adv",
+      "pinyin": "jiūjìng",
+      "hanViet": "cứu cánh",
+      "meaning": "rốt cuộc (dùng trong câu hỏi, = 到底). Câu có 究竟 không thêm 吗",
+      "example": "你究竟想要什么？",
+      "exampleTranslation": "Rốt cuộc bạn muốn gì?",
+      "collocations": [
+        "究竟是谁",
+        "究竟怎么办"
+      ]
+    },
+    {
+      "id": "l20-v11",
+      "word": "尊重",
+      "pos": "v/adj",
+      "pinyin": "zūnzhòng",
+      "hanViet": "tôn trọng",
+      "meaning": "tôn trọng (người, ý kiến, lựa chọn). Khác 重视: là thái độ lễ độ, không coi thường",
+      "example": "我们应该尊重别人的选择。",
+      "exampleTranslation": "Chúng ta nên tôn trọng lựa chọn của người khác.",
+      "collocations": [
+        "尊重老人",
+        "互相尊重"
+      ]
+    },
+    {
+      "id": "l20-v12",
+      "word": "重视",
+      "pos": "v",
+      "pinyin": "zhòngshì",
+      "hanViet": "trọng thị",
+      "meaning": "coi trọng, chú trọng (cho là quan trọng)",
+      "example": "现在人们越来越重视健康。",
+      "exampleTranslation": "Ngày nay người ta ngày càng coi trọng sức khỏe.",
+      "collocations": [
+        "重视教育",
+        "受到重视"
+      ]
+    },
+    {
+      "id": "l20-v13",
+      "word": "严格",
+      "pos": "adj/v",
+      "pinyin": "yángé",
+      "hanViet": "nghiêm cách",
+      "meaning": "nghiêm khắc, chặt chẽ (yêu cầu, quản lý). Khác 严重: nói về tiêu chuẩn",
+      "example": "王老师对学生要求很严格。",
+      "exampleTranslation": "Thầy Vương yêu cầu với học sinh rất nghiêm.",
+      "collocations": [
+        "严格要求",
+        "严格管理"
+      ]
+    },
+    {
+      "id": "l20-v14",
+      "word": "严重",
+      "pos": "adj",
+      "pinyin": "yánzhòng",
+      "hanViet": "nghiêm trọng",
+      "meaning": "nghiêm trọng (bệnh, vấn đề, hậu quả xấu)",
+      "example": "他的病不太严重，别担心。",
+      "exampleTranslation": "Bệnh của anh ấy không nghiêm trọng lắm, đừng lo.",
+      "collocations": [
+        "污染严重",
+        "严重的问题"
+      ]
+    },
+    {
+      "id": "l20-v15",
+      "word": "减少",
+      "pos": "v",
+      "pinyin": "jiǎnshǎo",
+      "hanViet": "giảm thiểu",
+      "meaning": "giảm bớt (số lượng, số lần). Trái nghĩa 增加",
+      "example": "我们应该减少塑料袋的使用。",
+      "exampleTranslation": "Chúng ta nên giảm dùng túi ni lông.",
+      "collocations": [
+        "人数减少",
+        "减少污染"
+      ]
+    },
+    {
+      "id": "l20-v16",
+      "word": "降低",
+      "pos": "v",
+      "pinyin": "jiàngdī",
+      "hanViet": "giáng đê",
+      "meaning": "hạ thấp (giá, nhiệt độ, tiêu chuẩn). Trái nghĩa 提高; dùng cho mức cao thấp",
+      "example": "公司决定降低产品的价格。",
+      "exampleTranslation": "Công ty quyết định hạ giá sản phẩm.",
+      "collocations": [
+        "降低价格",
+        "降低要求"
+      ]
+    },
+    {
+      "id": "l20-v17",
+      "word": "增加",
+      "pos": "v",
+      "pinyin": "zēngjiā",
+      "hanViet": "tăng gia",
+      "meaning": "tăng thêm (số lượng, cơ hội). Dùng rộng, hay mang tân ngữ",
+      "example": "参加活动可以增加认识朋友的机会。",
+      "exampleTranslation": "Tham gia hoạt động có thể tăng cơ hội làm quen bạn bè.",
+      "collocations": [
+        "增加收入",
+        "人数增加"
+      ]
+    },
+    {
+      "id": "l20-v18",
+      "word": "增长",
+      "pos": "v",
+      "pinyin": "zēngzhǎng",
+      "hanViet": "tăng trưởng",
+      "meaning": "tăng trưởng (kinh tế, dân số, kiến thức: lớn dần lên)",
+      "example": "今年经济增长得很快。",
+      "exampleTranslation": "Năm nay kinh tế tăng trưởng rất nhanh.",
+      "collocations": [
+        "经济增长",
+        "增长知识"
+      ]
+    },
+    {
+      "id": "l20-v19",
+      "word": "缺点",
+      "pos": "n",
+      "pinyin": "quēdiǎn",
+      "hanViet": "khuyết điểm",
+      "meaning": "khuyết điểm, nhược điểm (danh từ). Khác 缺少: không phải động từ \"thiếu\"",
+      "example": "每个人都有优点和缺点。",
+      "exampleTranslation": "Ai cũng có ưu điểm và khuyết điểm.",
+      "collocations": [
+        "改正缺点",
+        "主要缺点"
+      ]
+    },
+    {
+      "id": "l20-v20",
+      "word": "缺少",
+      "pos": "v",
+      "pinyin": "quēshǎo",
+      "hanViet": "khuyết thiểu",
+      "meaning": "thiếu (động từ)",
+      "example": "他不是没有能力，只是缺少经验。",
+      "exampleTranslation": "Anh ấy không phải không có năng lực, chỉ là thiếu kinh nghiệm.",
+      "collocations": [
+        "缺少时间",
+        "缺少锻炼"
+      ]
+    },
+    {
+      "id": "l20-v21",
+      "word": "保证",
+      "pos": "v/n",
+      "pinyin": "bǎozhèng",
+      "hanViet": "bảo chứng",
+      "meaning": "đảm bảo, cam đoan. Khác 保护: không phải che chở",
+      "example": "我保证明天不会迟到。",
+      "exampleTranslation": "Tôi đảm bảo mai sẽ không đến muộn.",
+      "collocations": [
+        "保证质量",
+        "保证安全"
+      ]
+    },
+    {
+      "id": "l20-v22",
+      "word": "保护",
+      "pos": "v",
+      "pinyin": "bǎohù",
+      "hanViet": "bảo hộ",
+      "meaning": "bảo vệ (khỏi bị tổn hại)",
+      "example": "保护环境是每个人的责任。",
+      "exampleTranslation": "Bảo vệ môi trường là trách nhiệm của mỗi người.",
+      "collocations": [
+        "保护环境",
+        "保护动物"
+      ]
+    },
+    {
+      "id": "l20-v23",
+      "word": "感受",
+      "pos": "v/n",
+      "pinyin": "gǎnshòu",
+      "hanViet": "cảm thụ",
+      "meaning": "cảm nhận; điều cảm nhận được",
+      "example": "请谈谈你来中国以后的感受。",
+      "exampleTranslation": "Hãy nói cảm nhận của bạn sau khi đến Trung Quốc.",
+      "collocations": [
+        "感受到快乐",
+        "生活感受"
+      ]
+    },
+    {
+      "id": "l20-v24",
+      "word": "感动",
+      "pos": "adj/v",
+      "pinyin": "gǎndòng",
+      "hanViet": "cảm động",
+      "meaning": "cảm động; làm ai cảm động",
+      "example": "他的话让我很感动。",
+      "exampleTranslation": "Lời anh ấy khiến tôi rất cảm động.",
+      "collocations": [
+        "十分感动",
+        "感动了大家"
+      ]
+    },
+    {
+      "id": "l20-v25",
+      "word": "抱歉",
+      "pos": "adj",
+      "pinyin": "bàoqiàn",
+      "hanViet": "bão khiểm",
+      "meaning": "áy náy, thấy có lỗi (tính từ: 很抱歉)",
+      "example": "很抱歉，让您久等了。",
+      "exampleTranslation": "Rất xin lỗi đã để ông bà đợi lâu.",
+      "collocations": [
+        "感到抱歉",
+        "很抱歉"
+      ]
+    },
+    {
+      "id": "l20-v26",
+      "word": "道歉",
+      "pos": "v",
+      "pinyin": "dàoqiàn",
+      "hanViet": "đạo khiểm",
+      "meaning": "xin lỗi (động từ ly hợp): 向 / 跟 + người + 道歉, không nói 道歉他",
+      "example": "你应该向他道歉。",
+      "exampleTranslation": "Bạn nên xin lỗi anh ấy.",
+      "collocations": [
+        "向他道歉",
+        "道个歉"
+      ]
+    },
+    {
+      "id": "l20-v27",
+      "word": "往往",
+      "pos": "adv",
+      "pinyin": "wǎngwǎng",
+      "hanViet": "vãng vãng",
+      "meaning": "thường (theo quy luật, có điều kiện đi kèm). Không dùng cho yêu cầu hay tương lai",
+      "example": "天气不好的时候，航班往往会推迟。",
+      "exampleTranslation": "Khi thời tiết xấu, chuyến bay thường bị hoãn.",
+      "collocations": [
+        "往往如此",
+        "往往忘记"
+      ]
+    },
+    {
+      "id": "l20-v28",
+      "word": "偶尔",
+      "pos": "adv/adj",
+      "pinyin": "ǒu’ěr",
+      "hanViet": "ngẫu nhĩ",
+      "meaning": "thỉnh thoảng, đôi khi (tần suất thấp)",
+      "example": "我平时在家吃饭，偶尔去饭馆。",
+      "exampleTranslation": "Bình thường tôi ăn ở nhà, thỉnh thoảng đi quán.",
+      "collocations": [
+        "偶尔见面",
+        "偶尔一次"
+      ]
+    },
+    {
+      "id": "l20-v29",
+      "word": "提供",
+      "pos": "v",
+      "pinyin": "tígōng",
+      "hanViet": "đề cung",
+      "meaning": "cung cấp (đồ, dịch vụ, cơ hội, thông tin cho người khác)",
+      "example": "学校为留学生提供奖学金。",
+      "exampleTranslation": "Trường cấp học bổng cho du học sinh.",
+      "collocations": [
+        "提供帮助",
+        "提供机会"
+      ]
+    },
+    {
+      "id": "l20-v30",
+      "word": "提出",
+      "pos": "v",
+      "pinyin": "tíchū",
+      "hanViet": "đề xuất",
+      "meaning": "nêu ra, đưa ra (ý kiến, câu hỏi, yêu cầu)",
+      "example": "他在会上提出了一个好办法。",
+      "exampleTranslation": "Trong cuộc họp anh ấy đưa ra một cách hay.",
+      "collocations": [
+        "提出问题",
+        "提出要求"
+      ]
+    },
+    {
+      "id": "l20-v31",
+      "word": "表示",
+      "pos": "v",
+      "pinyin": "biǎoshì",
+      "hanViet": "biểu thị",
+      "meaning": "bày tỏ (thái độ, cảm ơn); biểu thị",
+      "example": "大家对他的决定表示支持。",
+      "exampleTranslation": "Mọi người bày tỏ ủng hộ quyết định của anh ấy.",
+      "collocations": [
+        "表示感谢",
+        "表示同意"
+      ]
+    },
+    {
+      "id": "l20-v32",
+      "word": "说明",
+      "pos": "v/n",
+      "pinyin": "shuōmíng",
+      "hanViet": "thuyết minh",
+      "meaning": "giải thích rõ; chứng tỏ; bản hướng dẫn",
+      "example": "他迟到了这么久，说明路上很堵。",
+      "exampleTranslation": "Anh ấy đến muộn lâu vậy chứng tỏ đường rất tắc.",
+      "collocations": [
+        "说明原因",
+        "使用说明"
+      ]
+    },
+    {
+      "id": "l20-v33",
+      "word": "效果",
+      "pos": "n",
+      "pinyin": "xiàoguǒ",
+      "hanViet": "hiệu quả",
+      "meaning": "hiệu quả, kết quả đạt được (tốt hay không)",
+      "example": "这种药的效果很好。",
+      "exampleTranslation": "Loại thuốc này hiệu quả rất tốt.",
+      "collocations": [
+        "学习效果",
+        "效果不错"
+      ]
+    },
+    {
+      "id": "l20-v34",
+      "word": "作用",
+      "pos": "n/v",
+      "pinyin": "zuòyòng",
+      "hanViet": "tác dụng",
+      "meaning": "tác dụng, vai trò. Khung hay gặp: 起……作用",
+      "example": "运动对健康起着重要的作用。",
+      "exampleTranslation": "Vận động đóng vai trò quan trọng với sức khỏe.",
+      "collocations": [
+        "起作用",
+        "重要作用"
+      ]
+    },
+    {
+      "id": "l20-v35",
+      "word": "正确",
+      "pos": "adj",
+      "pinyin": "zhèngquè",
+      "hanViet": "chính xác",
+      "meaning": "đúng, không sai (đáp án, quan điểm, cách làm)",
+      "example": "请选择正确的答案。",
+      "exampleTranslation": "Hãy chọn đáp án đúng.",
+      "collocations": [
+        "正确的看法",
+        "完全正确"
+      ]
+    },
+    {
+      "id": "l20-v36",
+      "word": "准确",
+      "pos": "adj",
+      "pinyin": "zhǔnquè",
+      "hanViet": "chuẩn xác",
+      "meaning": "chuẩn, không sai lệch (số liệu, thời gian, phát âm)",
+      "example": "天气预报说得很准确。",
+      "exampleTranslation": "Dự báo thời tiết nói rất chuẩn.",
+      "collocations": [
+        "发音准确",
+        "准确的时间"
+      ]
+    },
+    {
+      "id": "l20-v37",
+      "word": "正好",
+      "pos": "adj/adv",
+      "pinyin": "zhènghǎo",
+      "hanViet": "chính hảo",
+      "meaning": "vừa khéo, vừa vặn. Đừng nhầm với 只好",
+      "example": "你来得正好，我们要吃饭了。",
+      "exampleTranslation": "Bạn đến vừa đúng lúc, chúng tôi sắp ăn.",
+      "collocations": [
+        "大小正好",
+        "正好有空"
+      ]
+    },
+    {
+      "id": "l20-v38",
+      "word": "只好",
+      "pos": "adv",
+      "pinyin": "zhǐhǎo",
+      "hanViet": "chỉ hảo",
+      "meaning": "đành phải (không còn cách khác)",
+      "example": "地铁停了，我只好走回家。",
+      "exampleTranslation": "Tàu điện ngừng chạy, tôi đành đi bộ về nhà.",
+      "collocations": [
+        "只好放弃",
+        "只好等着"
+      ]
+    },
+    {
+      "id": "l20-v39",
+      "word": "适应",
+      "pos": "v",
+      "pinyin": "shìyìng",
+      "hanViet": "thích ứng",
+      "meaning": "thích nghi (với môi trường, khí hậu, cuộc sống mới)",
+      "example": "他很快就适应了大学生活。",
+      "exampleTranslation": "Anh ấy nhanh chóng thích nghi với đời sống đại học.",
+      "collocations": [
+        "适应环境",
+        "适应气候"
+      ]
+    },
+    {
+      "id": "l20-v40",
+      "word": "熟悉",
+      "pos": "v/adj",
+      "pinyin": "shúxi",
+      "hanViet": "thục tất",
+      "meaning": "quen thuộc, rành (biết rõ). Khác 适应: là \"biết rõ\", không phải \"chịu được\"",
+      "example": "我对这个城市很熟悉。",
+      "exampleTranslation": "Tôi rất rành thành phố này.",
+      "collocations": [
+        "熟悉情况",
+        "熟悉的声音"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l20-apply-1",
+      "title": "Viết đoạn nhìn lại quá trình học tiếng Trung (Viết phần 2)",
+      "mode": "writing",
+      "situation": "Bạn sắp thi HSK 4. Diễn đàn của lớp mời mỗi người viết một đoạn ngắn nhìn lại quá trình học.",
+      "prompt": "请以“我学汉语的经历”为题写一段话：开始时遇到了什么困难，你是怎么做的，现在有什么变化。要求：不少于80字。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "尽管…但是…",
+        "一天比一天",
+        "把字句"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Đủ ba ý theo thứ tự: **khó khăn lúc đầu → cách làm → thay đổi hiện nay**.",
+        "Có ít nhất **một câu phức đủ cặp từ nối** (尽管…但是…, 不仅…还…, 只要…就…).",
+        "Có **một câu chữ 把** đúng: tân ngữ xác định, sau động từ có thành phần khác.",
+        "Đã soát **的 / 地 / 得** và vị trí trạng ngữ (trước động từ)."
+      ],
+      "modelAnswer": "我学汉语已经两年了。刚开始的时候，我觉得汉字太难，常常记住了又忘了，本来想放弃。后来老师建议我每天按时复习，我就把新学的词语写在小本子上，坐车的时候拿出来看看。尽管工作很忙，但是我还是坚持了下来。现在我的汉语水平一天比一天高，不仅能看懂简单的文章，还能跟中国朋友聊天儿。这段经历让我明白了：只要不放弃，就一定能进步。",
+      "modelNotes": "Bố cục theo thời gian **刚开始 → 后来 → 现在** dễ viết và rõ ý. Bài dùng **本来**, câu **把**, **尽管…但是…还是**, **一天比一天**, **不仅…还…** và câu kết **让我明白了**.",
+      "theoryTags": [
+        "ZH-GR-COMPLEX-SENT-L20",
+        "ZH-GR-SPECIAL-SENT-L20",
+        "ZH-GR-VN-ERRORS-L20",
+        "ZH-SK-WRITE-P2-L02"
+      ]
+    },
+    {
+      "id": "l20-apply-2",
+      "title": "Trả lời câu hỏi tổng hợp (đề nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Phần 回答问题 của đề nói cho 2 câu, mỗi câu chuẩn bị 3,5 phút và nói trong 2 phút. Hãy ghi 4 đến 5 từ khóa rồi nói liền mạch.",
+      "prompt": "你认为养成一个好习惯重要吗？为什么？请结合你自己的经历谈一谈。",
+      "register": "informal",
+      "mustUse": [
+        "首先…其次…",
+        "拿…来说",
+        "即使…也…"
+      ],
+      "checklist": [
+        "Câu đầu **trả lời thẳng**: 我认为养成好习惯非常重要。",
+        "Nêu **hai lý do** theo **首先… 其次…**.",
+        "Có **một ví dụ của bản thân** có mốc thời gian và kết quả.",
+        "Dùng ít nhất một câu **即使…也…** và một phép so sánh (比 / 不如 / 跟…相比).",
+        "Có câu kết **总之…**; không dừng lâu để tìm từ."
+      ],
+      "modelAnswer": "我认为养成一个好习惯非常重要。首先，好习惯对身体健康有好处。如果每天按时睡觉、经常锻炼，就不容易生病。其次，好习惯可以让我们的学习和工作更顺利。拿我自己来说，以前我总是到了考试前才复习，每次都很紧张，成绩也不太好。从去年开始，我每天早上花半个小时读汉语，即使很忙也不停下来。半年以后，我的听力和口语都比以前好多了。当然，养成好习惯并不容易，刚开始的时候往往会觉得很累。但是只要坚持一段时间，就会慢慢适应。总之，好习惯是一点儿一点儿积累起来的，对人的一生都有很大的影响。",
+      "modelNotes": "Khung **quan điểm → 首先 / 其次 → 拿我自己来说 → 当然…但是 (nhìn mặt khó) → 总之** dùng được cho nhiều câu hỏi nêu ý kiến.",
+      "theoryTags": [
+        "ZH-GR-COMPLEX-SENT-L20",
+        "ZH-GR-ADV-REVIEW-L20",
+        "ZH-GR-SHOUXIAN-L02",
+        "ZH-GR-JISHI-L14"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "Trạng ngữ (phó từ, thời gian, cụm giới từ) đứng **trước động từ**; không đặt cuối câu theo thói quen tiếng Việt.",
+      "**把** và bị động **被 / 叫 / 让**: sau động từ phải có **thành phần khác**; phủ định và năng nguyện đứng **trước** 把 / 被.",
+      "**叫 / 让** bị động phải nêu người gây ra; **被** có thể lược.",
+      "Bổ ngữ khả năng **V得了 / V不了**; mức độ **…死了, …得厉害**.",
+      "Câu phức: nhớ theo **cặp** (尽管…但是, 即使…也, 既然…就, 不管…都, 不是…而是).",
+      "**增加了** là phần tăng thêm, **增加到** là kết quả đạt tới.",
+      "Hỏi bằng **到底 / 究竟** thì không thêm **吗**; xin lỗi ai là **向他道歉**."
+    ],
+    "phrases": [
+      {
+        "text": "我把作业做完了才去睡觉。",
+        "pinyin": "Wǒ bǎ zuòyè zuòwánle cái qù shuìjiào.",
+        "translation": "Tôi làm xong bài tập rồi mới đi ngủ."
+      },
+      {
+        "text": "即使再忙，我也要锻炼身体。",
+        "pinyin": "Jíshǐ zài máng, wǒ yě yào duànliàn shēntǐ.",
+        "translation": "Dù bận đến đâu tôi cũng phải rèn luyện thân thể."
+      },
+      {
+        "text": "拿我自己来说，每天读半个小时很有用。",
+        "pinyin": "Ná wǒ zìjǐ lái shuō, měi tiān dú bàn ge xiǎoshí hěn yǒuyòng.",
+        "translation": "Lấy bản thân tôi mà nói, mỗi ngày đọc nửa tiếng rất có ích."
+      },
+      {
+        "text": "我的汉语水平一天比一天高。",
+        "pinyin": "Wǒ de Hànyǔ shuǐpíng yì tiān bǐ yì tiān gāo.",
+        "translation": "Trình độ tiếng Trung của tôi mỗi ngày một cao."
+      },
+      {
+        "text": "总之，只要坚持，就会进步。",
+        "pinyin": "Zǒngzhī, zhǐyào jiānchí, jiù huì jìnbù.",
+        "translation": "Tóm lại, chỉ cần kiên trì thì sẽ tiến bộ."
+      }
+    ]
+  }
+}

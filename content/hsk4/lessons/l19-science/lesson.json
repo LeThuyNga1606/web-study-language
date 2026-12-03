@@ -1,0 +1,883 @@
+{
+  "id": "l19-science",
+  "objectives": [
+    "Dùng được **54 từ** của bài để nói về khoa học, công nghệ, số liệu, đo lường và cách dùng đồ vật trong đời sống.",
+    "So sánh bằng **A不如B（那么 + tính từ）** và phân biệt với **不如 + việc làm** (chi bằng).",
+    "Dùng khung **跟 / 和 / 与……相比，……** để so sánh người, vật, thời điểm mà không lặp thêm 比 sai chỗ.",
+    "Đọc và nói đúng **số thập phân, phân số, phần trăm, bội số**; phân biệt **增加了两倍** với **增加到原来的两倍**.",
+    "Làm **Đọc phần 2** với đoạn có số liệu: xác định con số chỉ cái gì, là phần tăng thêm hay kết quả.",
+    "Viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về vai trò của công nghệ trong cuộc sống, có so sánh và ví dụ."
+  ],
+  "warmUp": "Hãy nghĩ đến một món đồ công nghệ bạn dùng hằng ngày. **So với** mười năm trước, cuộc sống thay đổi thế nào? Cách làm cũ **không bằng** cách làm mới ở điểm nào? Bạn dành **bao nhiêu phần** thời gian rảnh cho nó? Trả lời bằng tiếng Việt trước, cuối bài bạn sẽ nói lại bằng tiếng Trung với **跟……相比** và **不如**.",
+  "vocab": [
+    {
+      "id": "l19-v01",
+      "word": "倍",
+      "pos": "m",
+      "pinyin": "bèi",
+      "hanViet": "bội",
+      "meaning": "lần (gấp … lần)",
+      "example": "现在上网的速度是原来的两倍。",
+      "exampleTranslation": "Tốc độ lên mạng bây giờ gấp đôi trước kia.",
+      "collocations": [
+        "两倍",
+        "好几倍"
+      ]
+    },
+    {
+      "id": "l19-v02",
+      "word": "便于",
+      "pos": "v",
+      "pinyin": "biànyú",
+      "hanViet": "tiện vu",
+      "meaning": "tiện cho, dễ cho (việc gì)",
+      "example": "这种手机很小，便于带在身上。",
+      "exampleTranslation": "Loại điện thoại này nhỏ, tiện mang theo người.",
+      "collocations": [
+        "便于使用",
+        "便于管理"
+      ]
+    },
+    {
+      "id": "l19-v03",
+      "word": "不如",
+      "pos": "v",
+      "pinyin": "bùrú",
+      "hanViet": "bất như",
+      "meaning": "không bằng; chi bằng",
+      "example": "走路去不如坐地铁快。",
+      "exampleTranslation": "Đi bộ không nhanh bằng đi tàu điện ngầm.",
+      "collocations": [
+        "不如他",
+        "不如这样"
+      ]
+    },
+    {
+      "id": "l19-v04",
+      "word": "材料",
+      "pos": "n",
+      "pinyin": "cáiliào",
+      "hanViet": "tài liệu",
+      "meaning": "vật liệu, nguyên liệu; tư liệu, hồ sơ",
+      "example": "这种新材料很轻，也不容易坏。",
+      "exampleTranslation": "Loại vật liệu mới này nhẹ và khó hỏng.",
+      "collocations": [
+        "新材料",
+        "准备材料"
+      ]
+    },
+    {
+      "id": "l19-v05",
+      "word": "产生",
+      "pos": "v",
+      "pinyin": "chǎnshēng",
+      "hanViet": "sản sinh",
+      "meaning": "nảy sinh, tạo ra, sinh ra",
+      "example": "看了这个节目，孩子对科学产生了兴趣。",
+      "exampleTranslation": "Xem xong chương trình này, đứa bé nảy sinh hứng thú với khoa học.",
+      "collocations": [
+        "产生兴趣",
+        "产生影响"
+      ]
+    },
+    {
+      "id": "l19-v06",
+      "word": "待",
+      "pos": "v",
+      "pinyin": "dāi",
+      "hanViet": "đãi",
+      "meaning": "ở lại, nán lại (khẩu ngữ)",
+      "example": "周末我喜欢待在家里看科学节目。",
+      "exampleTranslation": "Cuối tuần tôi thích ở nhà xem chương trình khoa học.",
+      "collocations": [
+        "待在家里",
+        "多待几天"
+      ]
+    },
+    {
+      "id": "l19-v07",
+      "word": "调查",
+      "pos": "v",
+      "pinyin": "diàochá",
+      "hanViet": "điều tra",
+      "meaning": "điều tra, khảo sát",
+      "example": "一项调查发现，很多人睡觉前都看手机。",
+      "exampleTranslation": "Một cuộc khảo sát cho thấy nhiều người xem điện thoại trước khi ngủ.",
+      "collocations": [
+        "调查情况",
+        "做调查"
+      ]
+    },
+    {
+      "id": "l19-v08",
+      "word": "分为",
+      "pos": "v",
+      "pinyin": "fēnwéi",
+      "hanViet": "phân vi",
+      "meaning": "chia thành, chia làm",
+      "example": "这本说明书分为三个部分。",
+      "exampleTranslation": "Cuốn hướng dẫn này chia làm ba phần.",
+      "collocations": [
+        "分为两类",
+        "分为几个部分"
+      ]
+    },
+    {
+      "id": "l19-v09",
+      "word": "复杂",
+      "pos": "adj",
+      "pinyin": "fùzá",
+      "hanViet": "phức tạp",
+      "meaning": "phức tạp, rắc rối",
+      "example": "这个问题比我想的复杂得多。",
+      "exampleTranslation": "Vấn đề này phức tạp hơn tôi tưởng nhiều.",
+      "collocations": [
+        "复杂的问题",
+        "情况很复杂"
+      ]
+    },
+    {
+      "id": "l19-v10",
+      "word": "过程",
+      "pos": "n",
+      "pinyin": "guòchéng",
+      "hanViet": "quá trình",
+      "meaning": "quá trình",
+      "example": "做研究的过程虽然辛苦，但是很有意思。",
+      "exampleTranslation": "Quá trình nghiên cứu tuy vất vả nhưng rất thú vị.",
+      "collocations": [
+        "学习过程",
+        "发展过程"
+      ]
+    },
+    {
+      "id": "l19-v11",
+      "word": "技术",
+      "pos": "n",
+      "pinyin": "jìshù",
+      "hanViet": "kỹ thuật",
+      "meaning": "kỹ thuật, công nghệ, tay nghề",
+      "example": "现在的手机技术发展得很快。",
+      "exampleTranslation": "Công nghệ điện thoại hiện nay phát triển rất nhanh.",
+      "collocations": [
+        "新技术",
+        "技术很好"
+      ]
+    },
+    {
+      "id": "l19-v12",
+      "word": "交",
+      "pos": "v",
+      "pinyin": "jiāo",
+      "hanViet": "giao",
+      "meaning": "nộp, đóng (tiền); giao cho; kết (bạn)",
+      "example": "请在星期五以前把调查报告交给老师。",
+      "exampleTranslation": "Hãy nộp báo cáo khảo sát cho thầy trước thứ Sáu.",
+      "collocations": [
+        "交作业",
+        "交电费"
+      ]
+    },
+    {
+      "id": "l19-v13",
+      "word": "举例",
+      "pos": "v",
+      "pinyin": "jǔlì",
+      "hanViet": "cử lệ",
+      "meaning": "nêu ví dụ",
+      "example": "老师一边讲一边举例，大家很快就听懂了。",
+      "exampleTranslation": "Thầy vừa giảng vừa nêu ví dụ, mọi người nghe hiểu ngay.",
+      "collocations": [
+        "举例说明",
+        "举例来说"
+      ]
+    },
+    {
+      "id": "l19-v14",
+      "word": "科技",
+      "pos": "n",
+      "pinyin": "kējì",
+      "hanViet": "khoa kỹ",
+      "meaning": "khoa học kỹ thuật, công nghệ",
+      "example": "科技让我们的生活越来越方便。",
+      "exampleTranslation": "Công nghệ làm cuộc sống của chúng ta ngày càng tiện lợi.",
+      "collocations": [
+        "科技发展",
+        "高科技"
+      ]
+    },
+    {
+      "id": "l19-v15",
+      "word": "科学",
+      "pos": "n/adj",
+      "pinyin": "kēxué",
+      "hanViet": "khoa học",
+      "meaning": "khoa học; có tính khoa học, hợp lý",
+      "example": "每天只睡四个小时是很不科学的。",
+      "exampleTranslation": "Mỗi ngày chỉ ngủ bốn tiếng là rất không khoa học.",
+      "collocations": [
+        "科学研究",
+        "科学的方法"
+      ]
+    },
+    {
+      "id": "l19-v16",
+      "word": "克",
+      "pos": "m",
+      "pinyin": "kè",
+      "hanViet": "khắc",
+      "meaning": "gam",
+      "example": "这个手机只有一百八十克。",
+      "exampleTranslation": "Chiếc điện thoại này chỉ nặng 180 gam.",
+      "collocations": [
+        "一百克",
+        "五百克"
+      ]
+    },
+    {
+      "id": "l19-v17",
+      "word": "快速",
+      "pos": "adj",
+      "pinyin": "kuàisù",
+      "hanViet": "khoái tốc",
+      "meaning": "nhanh chóng, tốc độ cao (văn viết)",
+      "example": "在网上买票既方便又快速。",
+      "exampleTranslation": "Mua vé trên mạng vừa tiện vừa nhanh.",
+      "collocations": [
+        "快速发展",
+        "快速解决"
+      ]
+    },
+    {
+      "id": "l19-v18",
+      "word": "困难",
+      "pos": "adj/n",
+      "pinyin": "kùnnan",
+      "hanViet": "khốn nan",
+      "meaning": "khó khăn; nỗi khó khăn",
+      "example": "遇到困难的时候，不要马上放弃。",
+      "exampleTranslation": "Khi gặp khó khăn, đừng bỏ cuộc ngay.",
+      "collocations": [
+        "遇到困难",
+        "解决困难"
+      ]
+    },
+    {
+      "id": "l19-v19",
+      "word": "例如",
+      "pos": "v",
+      "pinyin": "lìrú",
+      "hanViet": "lệ như",
+      "meaning": "ví dụ như",
+      "example": "手机能帮我们做很多事，例如买票、付钱和订房间。",
+      "exampleTranslation": "Điện thoại giúp ta làm nhiều việc, ví dụ mua vé, trả tiền và đặt phòng.",
+      "collocations": [
+        "例如买票",
+        "例如北京、上海"
+      ]
+    },
+    {
+      "id": "l19-v20",
+      "word": "例子",
+      "pos": "n",
+      "pinyin": "lìzi",
+      "hanViet": "lệ tử",
+      "meaning": "ví dụ, thí dụ",
+      "example": "请你说一个生活中的例子。",
+      "exampleTranslation": "Bạn hãy nêu một ví dụ trong đời sống.",
+      "collocations": [
+        "举个例子",
+        "一个很好的例子"
+      ]
+    },
+    {
+      "id": "l19-v21",
+      "word": "量",
+      "pos": "v",
+      "pinyin": "liáng",
+      "hanViet": "lượng",
+      "meaning": "đo, đong, cân",
+      "example": "护士给我量了量体温。",
+      "exampleTranslation": "Y tá đo thân nhiệt cho tôi.",
+      "collocations": [
+        "量体温",
+        "量身高"
+      ]
+    },
+    {
+      "id": "l19-v22",
+      "word": "两",
+      "pos": "m",
+      "pinyin": "liǎng",
+      "hanViet": "lạng",
+      "meaning": "lạng Trung Quốc (50 gam)",
+      "example": "请给我来二两饺子。",
+      "exampleTranslation": "Cho tôi hai lạng (100 g) sủi cảo.",
+      "collocations": [
+        "二两米饭",
+        "半斤是五两"
+      ]
+    },
+    {
+      "id": "l19-v23",
+      "word": "另",
+      "pos": "pron/adv",
+      "pinyin": "lìng",
+      "hanViet": "lánh",
+      "meaning": "khác, cái kia; ngoài ra, riêng",
+      "example": "我们还要考虑另一个问题。",
+      "exampleTranslation": "Chúng ta còn phải cân nhắc một vấn đề khác.",
+      "collocations": [
+        "另一个",
+        "另一方面"
+      ]
+    },
+    {
+      "id": "l19-v24",
+      "word": "麻烦",
+      "pos": "adj/v/n",
+      "pinyin": "máfan",
+      "hanViet": "ma phiền",
+      "meaning": "phiền phức; làm phiền; sự rắc rối",
+      "example": "现在在手机上交电费，一点儿也不麻烦。",
+      "exampleTranslation": "Giờ đóng tiền điện trên điện thoại chẳng phiền chút nào.",
+      "collocations": [
+        "麻烦你一下",
+        "遇到麻烦"
+      ]
+    },
+    {
+      "id": "l19-v25",
+      "word": "秒",
+      "pos": "m",
+      "pinyin": "miǎo",
+      "hanViet": "miểu",
+      "meaning": "giây",
+      "example": "这台电脑开机只要十秒。",
+      "exampleTranslation": "Máy tính này khởi động chỉ mất mười giây.",
+      "collocations": [
+        "几秒钟",
+        "每秒"
+      ]
+    },
+    {
+      "id": "l19-v26",
+      "word": "内",
+      "pos": "n",
+      "pinyin": "nèi",
+      "hanViet": "nội",
+      "meaning": "trong, trong vòng",
+      "example": "请在三天内完成这次调查。",
+      "exampleTranslation": "Hãy hoàn thành cuộc khảo sát này trong vòng ba ngày.",
+      "collocations": [
+        "三天内",
+        "国内"
+      ]
+    },
+    {
+      "id": "l19-v27",
+      "word": "能够",
+      "pos": "v",
+      "pinyin": "nénggòu",
+      "hanViet": "năng cú",
+      "meaning": "có thể, có khả năng",
+      "example": "有了网络，我们能够快速找到需要的信息。",
+      "exampleTranslation": "Có mạng, ta có thể nhanh chóng tìm được thông tin cần.",
+      "collocations": [
+        "能够解决",
+        "能够理解"
+      ]
+    },
+    {
+      "id": "l19-v28",
+      "word": "普遍",
+      "pos": "adj",
+      "pinyin": "pǔbiàn",
+      "hanViet": "phổ biến",
+      "meaning": "phổ biến, rộng khắp",
+      "example": "现在用手机付钱已经很普遍了。",
+      "exampleTranslation": "Giờ trả tiền bằng điện thoại đã rất phổ biến.",
+      "collocations": [
+        "普遍现象",
+        "普遍使用"
+      ]
+    },
+    {
+      "id": "l19-v29",
+      "word": "普通",
+      "pos": "adj",
+      "pinyin": "pǔtōng",
+      "hanViet": "phổ thông",
+      "meaning": "bình thường, thông thường",
+      "example": "我只是一个普通的学生，不是科学家。",
+      "exampleTranslation": "Tôi chỉ là một học sinh bình thường, không phải nhà khoa học.",
+      "collocations": [
+        "普通人",
+        "很普通"
+      ]
+    },
+    {
+      "id": "l19-v30",
+      "word": "其中",
+      "pos": "n",
+      "pinyin": "qízhōng",
+      "hanViet": "kỳ trung",
+      "meaning": "trong đó",
+      "example": "我们班有三十个人，其中一半喜欢科学课。",
+      "exampleTranslation": "Lớp tôi có 30 người, trong đó một nửa thích môn khoa học.",
+      "collocations": [
+        "其中之一",
+        "其中一个"
+      ]
+    },
+    {
+      "id": "l19-v31",
+      "word": "气",
+      "pos": "n/v",
+      "pinyin": "qì",
+      "hanViet": "khí",
+      "meaning": "khí, hơi; tức giận, làm cho tức",
+      "example": "弟弟把新手机弄坏了，爸爸气得说不出话来。",
+      "exampleTranslation": "Em trai làm hỏng điện thoại mới, bố tức đến không nói nên lời.",
+      "collocations": [
+        "气得说不出话",
+        "别气我了"
+      ]
+    },
+    {
+      "id": "l19-v32",
+      "word": "千克",
+      "pos": "m",
+      "pinyin": "qiānkè",
+      "hanViet": "thiên khắc",
+      "meaning": "ki-lô-gam",
+      "example": "这个行李箱重二十三千克。",
+      "exampleTranslation": "Chiếc va li này nặng 23 kg.",
+      "collocations": [
+        "一千克",
+        "几千克"
+      ]
+    },
+    {
+      "id": "l19-v33",
+      "word": "情况",
+      "pos": "n",
+      "pinyin": "qíngkuàng",
+      "hanViet": "tình huống",
+      "meaning": "tình hình, tình trạng, trường hợp",
+      "example": "医生先问了问我最近的身体情况。",
+      "exampleTranslation": "Bác sĩ hỏi tình trạng sức khỏe gần đây của tôi trước.",
+      "collocations": [
+        "身体情况",
+        "在这种情况下"
+      ]
+    },
+    {
+      "id": "l19-v34",
+      "word": "区别",
+      "pos": "v/n",
+      "pinyin": "qūbié",
+      "hanViet": "khu biệt",
+      "meaning": "phân biệt; sự khác nhau",
+      "example": "这两种手机有什么区别？",
+      "exampleTranslation": "Hai loại điện thoại này khác nhau thế nào?",
+      "collocations": [
+        "有区别",
+        "区别很大"
+      ]
+    },
+    {
+      "id": "l19-v35",
+      "word": "少见",
+      "pos": "adj",
+      "pinyin": "shǎojiàn",
+      "hanViet": "thiểu kiến",
+      "meaning": "hiếm thấy, ít gặp",
+      "example": "这种天气在我们这儿很少见。",
+      "exampleTranslation": "Kiểu thời tiết này ở chỗ chúng tôi rất hiếm.",
+      "collocations": [
+        "很少见",
+        "少见的情况"
+      ]
+    },
+    {
+      "id": "l19-v36",
+      "word": "深",
+      "pos": "adj/adv",
+      "pinyin": "shēn",
+      "hanViet": "thâm",
+      "meaning": "sâu; (màu) đậm; (đêm) khuya; sâu sắc",
+      "example": "这条河很深，不能在这里游泳。",
+      "exampleTranslation": "Con sông này rất sâu, không được bơi ở đây.",
+      "collocations": [
+        "很深的影响",
+        "深夜"
+      ]
+    },
+    {
+      "id": "l19-v37",
+      "word": "使用",
+      "pos": "v",
+      "pinyin": "shǐyòng",
+      "hanViet": "sử dụng",
+      "meaning": "sử dụng, dùng",
+      "example": "使用以前，请先看一下说明书。",
+      "exampleTranslation": "Trước khi dùng, hãy xem qua sách hướng dẫn.",
+      "collocations": [
+        "使用方法",
+        "正确使用"
+      ]
+    },
+    {
+      "id": "l19-v38",
+      "word": "说明书",
+      "pos": "n",
+      "pinyin": "shuōmíngshū",
+      "hanViet": "thuyết minh thư",
+      "meaning": "sách / tờ hướng dẫn sử dụng",
+      "example": "说明书上写着每次最多用两个小时。",
+      "exampleTranslation": "Hướng dẫn ghi mỗi lần dùng tối đa hai tiếng.",
+      "collocations": [
+        "看说明书",
+        "一本说明书"
+      ]
+    },
+    {
+      "id": "l19-v39",
+      "word": "速度",
+      "pos": "n",
+      "pinyin": "sùdù",
+      "hanViet": "tốc độ",
+      "meaning": "tốc độ",
+      "example": "这个地方上网的速度很快。",
+      "exampleTranslation": "Tốc độ mạng ở nơi này rất nhanh.",
+      "collocations": [
+        "发展速度",
+        "提高速度"
+      ]
+    },
+    {
+      "id": "l19-v40",
+      "word": "塑料",
+      "pos": "n",
+      "pinyin": "sùliào",
+      "hanViet": "tố liệu",
+      "meaning": "nhựa, chất dẻo",
+      "example": "为了保护环境，我们应该少用塑料袋。",
+      "exampleTranslation": "Để bảo vệ môi trường, ta nên bớt dùng túi ni lông.",
+      "collocations": [
+        "塑料袋",
+        "塑料瓶"
+      ]
+    },
+    {
+      "id": "l19-v41",
+      "word": "所有",
+      "pos": "adj",
+      "pinyin": "suǒyǒu",
+      "hanViet": "sở hữu",
+      "meaning": "tất cả, toàn bộ",
+      "example": "所有的材料都已经准备好了。",
+      "exampleTranslation": "Tất cả tài liệu đã chuẩn bị xong.",
+      "collocations": [
+        "所有的人",
+        "所有问题"
+      ]
+    },
+    {
+      "id": "l19-v42",
+      "word": "同样",
+      "pos": "adj",
+      "pinyin": "tóngyàng",
+      "hanViet": "đồng dạng",
+      "meaning": "giống nhau, như nhau; cũng vậy",
+      "example": "同样的问题，他用另一种方法解决了。",
+      "exampleTranslation": "Cùng một vấn đề, anh ấy giải quyết bằng cách khác.",
+      "collocations": [
+        "同样的时间",
+        "同样重要"
+      ]
+    },
+    {
+      "id": "l19-v43",
+      "word": "无法",
+      "pos": "v",
+      "pinyin": "wúfǎ",
+      "hanViet": "vô pháp",
+      "meaning": "không có cách nào, không thể",
+      "example": "手机没电了，我无法跟他联系。",
+      "exampleTranslation": "Điện thoại hết pin, tôi không có cách nào liên lạc với anh ấy.",
+      "collocations": [
+        "无法解决",
+        "无法相信"
+      ]
+    },
+    {
+      "id": "l19-v44",
+      "word": "现有",
+      "pos": "v/adj",
+      "pinyin": "xiànyǒu",
+      "hanViet": "hiện hữu",
+      "meaning": "hiện có",
+      "example": "用现有的技术还无法解决这个问题。",
+      "exampleTranslation": "Với công nghệ hiện có vẫn chưa giải quyết được vấn đề này.",
+      "collocations": [
+        "现有的材料",
+        "现有条件"
+      ]
+    },
+    {
+      "id": "l19-v45",
+      "word": "相比",
+      "pos": "v",
+      "pinyin": "xiāngbǐ",
+      "hanViet": "tương tỉ",
+      "meaning": "so với nhau",
+      "example": "跟走路相比，骑车快多了。",
+      "exampleTranslation": "So với đi bộ thì đạp xe nhanh hơn nhiều.",
+      "collocations": [
+        "跟以前相比",
+        "相比之下"
+      ]
+    },
+    {
+      "id": "l19-v46",
+      "word": "相同",
+      "pos": "adj",
+      "pinyin": "xiāngtóng",
+      "hanViet": "tương đồng",
+      "meaning": "giống nhau",
+      "example": "我们俩的看法完全相同。",
+      "exampleTranslation": "Ý kiến của hai chúng tôi hoàn toàn giống nhau.",
+      "collocations": [
+        "完全相同",
+        "相同的爱好"
+      ]
+    },
+    {
+      "id": "l19-v47",
+      "word": "效果",
+      "pos": "n",
+      "pinyin": "xiàoguǒ",
+      "hanViet": "hiệu quả",
+      "meaning": "hiệu quả, tác dụng thu được",
+      "example": "用这个方法记生词，效果很好。",
+      "exampleTranslation": "Dùng cách này nhớ từ mới, hiệu quả rất tốt.",
+      "collocations": [
+        "学习效果",
+        "效果不错"
+      ]
+    },
+    {
+      "id": "l19-v48",
+      "word": "研究",
+      "pos": "v",
+      "pinyin": "yánjiū",
+      "hanViet": "nghiên cứu",
+      "meaning": "nghiên cứu; bàn bạc, xem xét",
+      "example": "他们正在研究一种新材料。",
+      "exampleTranslation": "Họ đang nghiên cứu một loại vật liệu mới.",
+      "collocations": [
+        "研究问题",
+        "科学研究"
+      ]
+    },
+    {
+      "id": "l19-v49",
+      "word": "用来",
+      "pos": "v",
+      "pinyin": "yònglái",
+      "hanViet": "dụng lai",
+      "meaning": "dùng để",
+      "example": "这台机器是用来打扫房间的。",
+      "exampleTranslation": "Cái máy này dùng để dọn phòng.",
+      "collocations": [
+        "用来做饭",
+        "用来学习"
+      ]
+    },
+    {
+      "id": "l19-v50",
+      "word": "用于",
+      "pos": "v",
+      "pinyin": "yòngyú",
+      "hanViet": "dụng vu",
+      "meaning": "dùng vào, dùng cho (văn viết)",
+      "example": "这种技术现在常常用于医院。",
+      "exampleTranslation": "Công nghệ này hiện thường được dùng trong bệnh viện.",
+      "collocations": [
+        "用于生活",
+        "用于研究"
+      ]
+    },
+    {
+      "id": "l19-v51",
+      "word": "有效",
+      "pos": "v",
+      "pinyin": "yǒuxiào",
+      "hanViet": "hữu hiệu",
+      "meaning": "có hiệu quả; còn hiệu lực",
+      "example": "早睡早起是提高学习效果的有效办法。",
+      "exampleTranslation": "Ngủ sớm dậy sớm là cách hữu hiệu để học tốt hơn.",
+      "collocations": [
+        "有效的方法",
+        "有效期"
+      ]
+    },
+    {
+      "id": "l19-v52",
+      "word": "有着",
+      "pos": "v",
+      "pinyin": "yǒuzhe",
+      "hanViet": "hữu trước",
+      "meaning": "có, mang (điều trừu tượng; văn viết)",
+      "example": "科学与生活有着很深的关系。",
+      "exampleTranslation": "Khoa học và đời sống có mối quan hệ rất sâu sắc.",
+      "collocations": [
+        "有着重要的作用",
+        "有着相同的爱好"
+      ]
+    },
+    {
+      "id": "l19-v53",
+      "word": "原来",
+      "pos": "n/adj/adv",
+      "pinyin": "yuánlái",
+      "hanViet": "nguyên lai",
+      "meaning": "ban đầu, vốn; hóa ra",
+      "example": "原来手机还可以用来量走路的距离！",
+      "exampleTranslation": "Hóa ra điện thoại còn dùng để đo quãng đường đi bộ!",
+      "collocations": [
+        "原来的样子",
+        "原来如此"
+      ]
+    },
+    {
+      "id": "l19-v54",
+      "word": "作用",
+      "pos": "n/v",
+      "pinyin": "zuòyòng",
+      "hanViet": "tác dụng",
+      "meaning": "tác dụng, vai trò",
+      "example": "睡觉对身体健康有着重要的作用。",
+      "exampleTranslation": "Giấc ngủ có vai trò quan trọng với sức khỏe.",
+      "collocations": [
+        "起作用",
+        "重要作用"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l19-apply-1",
+      "title": "Viết đoạn về công nghệ thay đổi cuộc sống (Viết phần 2)",
+      "mode": "writing",
+      "situation": "Diễn đàn sinh viên mở chủ đề \"Công nghệ quanh ta\". Bạn viết một đoạn ngắn về một thứ công nghệ đã thay đổi cuộc sống của bạn.",
+      "prompt": "请以“科技改变了我的生活”为题写一段话：你常用什么，以前和现在有什么区别，它有什么好处和问题。要求：不少于80字。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "跟……相比",
+        "不如",
+        "百分之 / 倍"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Câu đầu nói rõ thứ công nghệ nào và bạn dùng nó làm gì.",
+        "Có ít nhất một câu **跟 / 和……相比，……** so sánh trước và sau.",
+        "Có ít nhất một câu **A不如B（那么 + tính từ）**.",
+        "Có **một con số** (百分之…, …分之…, …倍) dùng đúng nghĩa.",
+        "Nêu cả mặt tốt và mặt chưa tốt, có câu kết; dùng ít nhất 4 từ mới của bài."
+      ],
+      "modelAnswer": "科技改变了我的生活，其中对我影响最大的是手机。跟几年前相比，现在上网的速度快多了，买票、交电费、查材料都可以在手机上完成。以前交电费很麻烦，常常要排半天队，哪有现在这么方便！不过，手机也带来了问题。我发现自己看手机的时间是原来的两倍，睡觉也不如以前那么好了。所以我决定，晚上十一点以后不再使用手机。",
+      "modelNotes": "Bố cục 4 bước: **thứ công nghệ → so sánh lợi ích → mặt trái kèm số liệu → quyết định**. Dùng tự nhiên **跟……相比**, **不如以前那么好**, **原来的两倍**, **其中**, **麻烦**, **使用**; hơn 100 chữ nên dư mức tối thiểu.",
+      "theoryTags": [
+        "ZH-GR-XIANGBI-L19",
+        "ZH-GR-BURU-L19",
+        "ZH-GR-NUMBERS-L19",
+        "ZH-VO-L19"
+      ]
+    },
+    {
+      "id": "l19-apply-2",
+      "title": "Trả lời câu hỏi về khoa học và đời sống (đề nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Phần cuối đề nói yêu cầu trả lời câu hỏi. Phần này có 2 câu; thời gian chuẩn bị 3,5 phút, nói 2 phút mỗi câu. Hãy luyện một câu: đặt giờ chuẩn bị ngắn, ghi vài từ khóa rồi nói.",
+      "prompt": "有人觉得科技发展让生活更好了，也有人觉得它带来了很多麻烦。你怎么看？请举例说明。",
+      "register": "informal",
+      "mustUse": [
+        "跟……相比",
+        "不如",
+        "例如 / 举个例子"
+      ],
+      "checklist": [
+        "Nêu quan điểm ngay từ câu đầu (**我认为……**).",
+        "Có câu **跟以前相比，……** để so sánh.",
+        "Đưa ra ít nhất **hai** ví dụ cụ thể, dẫn bằng **例如** hoặc **举个例子**.",
+        "Nói thêm mặt còn lại (**不过 / 另一方面……**) và có một câu **不如**.",
+        "Có câu kết nhắc lại ý chính; quên từ thì diễn đạt cách khác, không dừng lâu."
+      ],
+      "modelAnswer": "我认为科技发展让生活更好了。跟以前相比，现在我们做很多事情都快多了。例如，以前买火车票要去车站排队，现在用手机几秒钟就买好了。再举个例子，我奶奶住在很远的地方，以前我们只能打电话，现在可以在网上见面，她高兴得不得了。另一方面，科技也带来了一些麻烦。很多人一有时间就看手机，跟家人说话的时间越来越少，身体也不如以前健康。不过我觉得，这不是科技本身的问题，而是使用方法的问题。只要我们能够科学地安排时间，科技的好处就会比坏处多得多。所以，我欢迎科技发展，同时也提醒自己不要离不开手机。",
+      "modelNotes": "Khung dễ nhớ: **quan điểm → 跟以前相比 → 例如 / 再举个例子 → 另一方面 → 所以 kết luận**. Hai ví dụ đời thường giúp nói đủ dài mà không cần kiến thức chuyên môn.",
+      "theoryTags": [
+        "ZH-GR-XIANGBI-L19",
+        "ZH-GR-BURU-L19",
+        "ZH-VO-L19"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**A不如B** = A không bằng B; thêm tính từ: A不如B（这么 / 那么）+ tính từ, thường là tính từ nghĩa tích cực. Không thêm 很.",
+      "**不如 + cụm động từ** ở đầu vế = \"chi bằng\", dùng để đề nghị.",
+      "**跟 / 和 / 与 B 相比，A……**: đặt khung so sánh trước, vế sau dùng 更, 多了, 一些; **相比之下** nối với câu trước.",
+      "Phân số **mẫu số + 分之 + tử số**: 三分之二 = 2/3; phần trăm **百分之 + số**; sau dấu thập phân đọc **từng chữ số**.",
+      "**增加了两倍** = tăng thêm 2 lần (thành 3 lần); **增加到原来的两倍 / 是……的两倍** = gấp đôi. Giảm thì không dùng 倍.",
+      "**用来** + việc làm; **用于** + lĩnh vực; **原来** = ban đầu / hóa ra; **普通** (bình thường) khác **普遍** (phổ biến).",
+      "Bẫy Hán Việt: **困难** = khó khăn; **两** Trung Quốc = **50 g**; **材料** còn là vật liệu.",
+      "Đọc phần 2 có số liệu: gạch dưới **con số + đơn vị + đối tượng**, xem đó là phần tăng, phần giảm hay kết quả."
+    ],
+    "phrases": [
+      {
+        "text": "走路不如坐地铁快。",
+        "pinyin": "Zǒulù bùrú zuò dìtiě kuài.",
+        "translation": "Đi bộ không nhanh bằng đi tàu điện ngầm."
+      },
+      {
+        "text": "天气这么好，不如出去走走。",
+        "pinyin": "Tiānqì zhème hǎo, bùrú chūqù zǒuzou.",
+        "translation": "Trời đẹp thế, chi bằng ra ngoài đi dạo."
+      },
+      {
+        "text": "跟以前相比，现在方便多了。",
+        "pinyin": "Gēn yǐqián xiāngbǐ, xiànzài fāngbiàn duō le.",
+        "translation": "So với trước đây, bây giờ tiện hơn nhiều."
+      },
+      {
+        "text": "百分之六十的学生每天上网。",
+        "pinyin": "Bǎi fēnzhī liùshí de xuésheng měi tiān shàngwǎng.",
+        "translation": "60% học sinh ngày nào cũng lên mạng."
+      },
+      {
+        "text": "三分之一的时间用来睡觉。",
+        "pinyin": "Sān fēnzhī yī de shíjiān yònglái shuìjiào.",
+        "translation": "Một phần ba thời gian dùng để ngủ."
+      },
+      {
+        "text": "今年的人数是去年的两倍。",
+        "pinyin": "Jīnnián de rénshù shì qùnián de liǎng bèi.",
+        "translation": "Số người năm nay gấp đôi năm ngoái."
+      },
+      {
+        "text": "使用以前，请先看说明书。",
+        "pinyin": "Shǐyòng yǐqián, qǐng xiān kàn shuōmíngshū.",
+        "translation": "Trước khi dùng, hãy đọc hướng dẫn."
+      },
+      {
+        "text": "原来是这样！",
+        "pinyin": "Yuánlái shì zhèyàng!",
+        "translation": "Hóa ra là thế!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,932 @@
+[
+  {
+    "id": "ZH-GR-QUE-L16",
+    "lessonId": "l16-news",
+    "kind": "grammar",
+    "group": "Phó từ (副词)",
+    "title": "Phó từ liên kết 却 — \"vậy mà, lại\"",
+    "anchor": "pho-tu-que",
+    "summary": "**却** đứng **sau chủ ngữ**, trước vị ngữ, báo điều xảy ra trái với dự đoán.",
+    "intro": "Tiếng Việt nói \"vậy mà anh ấy **lại** không đến\". Chữ \"lại\" ấy chính là **却**. Nó nhấn rõ sự bất ngờ và rất hay gặp trong tin tức, truyện kể.",
+    "forms": [
+      {
+        "label": "Cơ bản",
+        "pattern": "Vế 1，Chủ ngữ + 却 + vị ngữ"
+      },
+      {
+        "label": "Đi cùng liên từ",
+        "pattern": "虽然…，但是 / 可是 + Chủ ngữ + 却…"
+      },
+      {
+        "label": "Kết hợp phủ định",
+        "pattern": "Chủ ngữ + 却 + 不 / 没(有) + V"
+      },
+      {
+        "label": "Kết hợp với 然而",
+        "pattern": "…，然而 + Chủ ngữ + 却…"
+      }
+    ],
+    "usage": [
+      "**却** là **phó từ**, nên chỉ đứng **sau chủ ngữ**: 他却没来 (không nói 却他没来).",
+      "Hai vế phải **trái ngược** hoặc khác với điều người ta chờ đợi.",
+      "Có thể đi cùng 虽然, 但是, 可是, 然而 để nhấn mạnh: 虽然很忙，但是他却每天看新闻。",
+      "Khi hai vế cùng một chủ ngữ, vế sau có thể lược chủ ngữ và bắt đầu thẳng bằng 却: 他嘴上同意，却没有行动。"
+    ],
+    "examples": [
+      {
+        "text": "天气预报说今天有雨，现在却是晴天。",
+        "pinyin": "Tiānqì yùbào shuō jīntiān yǒu yǔ, xiànzài què shì qíngtiān.",
+        "translation": "Dự báo nói hôm nay mưa, bây giờ lại nắng."
+      },
+      {
+        "text": "大家都在讨论这条新闻，他却一点儿也不知道。",
+        "pinyin": "Dàjiā dōu zài tǎolùn zhè tiáo xīnwén, tā què yìdiǎnr yě bù zhīdào.",
+        "translation": "Mọi người đều bàn về tin này, anh ấy lại chẳng biết gì."
+      },
+      {
+        "text": "这个规定很早就有了，很多人却没有注意到。",
+        "pinyin": "Zhège guīdìng hěn zǎo jiù yǒu le, hěn duō rén què méiyǒu zhùyì dào.",
+        "translation": "Quy định này có từ lâu, vậy mà nhiều người không để ý."
+      },
+      {
+        "text": "他嘴上说同意，心里却有别的想法。",
+        "pinyin": "Tā zuǐ shang shuō tóngyì, xīnli què yǒu bié de xiǎngfǎ.",
+        "translation": "Miệng anh ấy nói đồng ý, trong lòng lại nghĩ khác."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "却 và 但是",
+        "text": "**但是** là liên từ, đứng **trước** chủ ngữ: 但是他没来。 **却** là phó từ, đứng **sau** chủ ngữ: 他却没来。 Có thể dùng cả hai: 但是他却没来。"
+      },
+      {
+        "title": "却 và 就",
+        "text": "**就** thường nói việc xảy ra sớm, nhanh hoặc thuận theo điều kiện; **却** nói điều **trái** với dự đoán."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我等了很久，却他没有来。",
+        "right": "我等了很久，他却没有来。",
+        "explain": "Người Việt coi 却 như \"nhưng\" nên đặt trước chủ ngữ. 却 là phó từ, phải đứng sau chủ ngữ."
+      },
+      {
+        "wrong": "他很喜欢看新闻，我却也很喜欢。",
+        "right": "他很喜欢看新闻，我也很喜欢。",
+        "explain": "Hai vế giống nhau, không có gì trái ngược nên không dùng 却."
+      }
+    ],
+    "examTip": "**Nghe**: thông tin sau 却 thường là điều thật sự xảy ra, hãy chú ý. **Đọc phần 1**: chỗ trống nằm giữa chủ ngữ và động từ, hai vế ngược nhau → nghĩ đến 却.",
+    "scoringPhrases": [
+      "结果却完全相反。",
+      "很多人知道，却做不到。"
+    ],
+    "quiz": [
+      {
+        "id": "l16-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "下面哪一句是对的？",
+        "options": [
+          "我们都很着急，却他一点儿也不担心。",
+          "我们都很着急，他一点儿也却不担心。",
+          "我们都很着急，他却一点儿也不担心。",
+          "却我们都很着急，他一点儿也不担心。"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "却 không đứng trước chủ ngữ.",
+          "1": "却 phải đứng trước cả cụm 一点儿也不.",
+          "3": "却 không mở đầu câu và không nằm ở vế đầu."
+        },
+        "explanation": "却 đứng ngay **sau chủ ngữ** của vế trái ngược.",
+        "theoryTags": [
+          "ZH-GR-QUE-L16"
+        ]
+      },
+      {
+        "id": "l16-tq-02",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "说好八点开会，现在八点半了，经理___还没到。",
+        "options": [
+          "却",
+          "就",
+          "因此",
+          "要是"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "就 nói sớm hoặc nhanh, trái với 还没到.",
+          "2": "因此 nêu kết quả, đây không phải quan hệ nhân quả.",
+          "3": "要是 nêu giả định."
+        },
+        "explanation": "Điều xảy ra trái với hẹn → **却**.",
+        "theoryTags": [
+          "ZH-GR-QUE-L16"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-YOUYU-L16",
+    "lessonId": "l16-news",
+    "kind": "grammar",
+    "group": "Câu phức nhân quả (因果复句)",
+    "title": "由于 và câu nhân quả 由于…，因此…",
+    "anchor": "you-yu-yin-ci",
+    "summary": "**由于** nêu nguyên nhân (giới từ hoặc liên từ, thiên về văn viết); vế kết quả thường mở bằng **因此** hoặc **所以**.",
+    "intro": "Bản tin thường mở đầu bằng \"**Do** mưa lớn, …\" rồi \"**vì vậy** …\". Tiếng Trung dùng đúng cặp ấy: **由于…，因此…**.",
+    "forms": [
+      {
+        "label": "Giới từ",
+        "pattern": "由于 + danh từ / cụm danh từ，kết quả"
+      },
+      {
+        "label": "Liên từ",
+        "pattern": "由于 + mệnh đề，(因此 / 所以) + kết quả"
+      },
+      {
+        "label": "Chỉ dùng vế sau",
+        "pattern": "Nguyên nhân。因此，kết quả"
+      },
+      {
+        "label": "因此 sau chủ ngữ",
+        "pattern": "…，chủ ngữ + 也因此 + V"
+      }
+    ],
+    "usage": [
+      "**由于 + danh từ**: 由于天气原因, 由于工作关系.",
+      "**由于 + mệnh đề** thường đặt ở **vế đầu**; vế sau dùng **因此, 所以** hoặc không cần từ nối.",
+      "**因此** = \"vì vậy\", đứng ở vế kết quả; trang trọng hơn 所以.",
+      "由于 thiên về văn viết, tin tức, thông báo; nói chuyện hằng ngày thường dùng 因为."
+    ],
+    "examples": [
+      {
+        "text": "由于大雪，机场取消了很多航班。",
+        "pinyin": "Yóuyú dàxuě, jīchǎng qǔxiāole hěn duō hángbān.",
+        "translation": "Do tuyết lớn, sân bay đã hủy nhiều chuyến bay.",
+        "note": "由于 + danh từ"
+      },
+      {
+        "text": "由于很多人不按照规定停车，因此这里经常堵车。",
+        "pinyin": "Yóuyú hěn duō rén bú ànzhào guīdìng tíngchē, yīncǐ zhèlǐ jīngcháng dǔchē.",
+        "translation": "Do nhiều người không đỗ xe đúng quy định nên ở đây thường tắc đường.",
+        "note": "由于…因此…"
+      },
+      {
+        "text": "他每天都看新闻，因此知道的事情很多。",
+        "pinyin": "Tā měi tiān dōu kàn xīnwén, yīncǐ zhīdào de shìqing hěn duō.",
+        "translation": "Ngày nào anh ấy cũng xem tin, vì thế biết nhiều chuyện."
+      },
+      {
+        "text": "由于经验不够，我当时判断错了。",
+        "pinyin": "Yóuyú jīngyàn búgòu, wǒ dāngshí pànduàn cuò le.",
+        "translation": "Do thiếu kinh nghiệm, lúc đó tôi đã phán đoán sai."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "由于 và 因为",
+        "text": "**因为** dùng rộng, hay đứng ở vế sau để giải thích: 我没去，因为下雨了。 **由于** trang trọng hơn và thường đứng ở vế đầu. Cặp hay gặp: 因为…所以…; 由于…因此 / 所以…"
+      },
+      {
+        "title": "因此 và 由于",
+        "text": "**由于** gắn với **nguyên nhân**, **因此** gắn với **kết quả**. Đổi chỗ hai từ là sai."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "因此下大雨，所以比赛改时间了。",
+        "right": "由于下大雨，所以比赛改时间了。",
+        "explain": "因此 là \"vì vậy\", không mở vế nguyên nhân. Người học dễ nhầm vì thấy chữ 因 (nhân) liền nghĩ đến \"nguyên nhân\"."
+      },
+      {
+        "wrong": "由于他病了，但是没来上班。",
+        "right": "由于他病了，因此没来上班。",
+        "explain": "Quan hệ nhân quả không dùng 但是 ở vế kết quả."
+      }
+    ],
+    "examTip": "**Đọc phần 2**: câu hỏi về **原因** → tìm ngay sau **由于 / 因为**; câu hỏi về kết quả → tìm sau **因此 / 所以**.",
+    "scoringPhrases": [
+      "由于种种原因，我没能参加。",
+      "这个问题很重要，因此受到了大家的重视。"
+    ],
+    "quiz": [
+      {
+        "id": "l16-tq-03",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "【通知】___天气不好，今天的活动改到下个星期。",
+        "options": [
+          "因此",
+          "然而",
+          "既然",
+          "由于"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "因此 mở vế kết quả, không mở vế nguyên nhân.",
+          "1": "然而 chuyển ý.",
+          "2": "既然 dẫn tới lời khuyên hay kết luận của người nói, không dùng để thông báo nguyên nhân."
+        },
+        "explanation": "Thông báo nêu nguyên nhân ở vế đầu → **由于**.",
+        "theoryTags": [
+          "ZH-GR-YOUYU-L16"
+        ]
+      },
+      {
+        "id": "l16-tq-04",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "由于他工作很认真，___经理决定给他一个重要的任务。",
+        "options": [
+          "不过",
+          "因此",
+          "要是",
+          "却"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Hai vế này không trái ngược.",
+          "2": "要是 nêu giả định.",
+          "3": "却 nói điều trái dự đoán, và phải đứng sau chủ ngữ."
+        },
+        "explanation": "Vế đầu có **由于** → vế kết quả dùng **因此**.",
+        "theoryTags": [
+          "ZH-GR-YOUYU-L16"
+        ]
+      },
+      {
+        "id": "l16-tq-05",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "由于 có thể đứng trước một cụm danh từ, ví dụ 「由于天气原因，航班晚点了。」",
+        "answer": true,
+        "explanation": "Ở đây **由于** là giới từ, theo sau là cụm danh từ **天气原因**.",
+        "theoryTags": [
+          "ZH-GR-YOUYU-L16"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-RANER-BUGUO-L16",
+    "lessonId": "l16-news",
+    "kind": "grammar",
+    "group": "Câu phức chuyển ý (转折复句)",
+    "title": "…，然而… và …，不过… — chuyển ý",
+    "anchor": "ran-er-bu-guo",
+    "summary": "Cả hai đứng **đầu vế sau**. **然而** trang trọng, đối lập rõ; **不过** khẩu ngữ, nhẹ, thường thêm một điều hạn chế hoặc bổ sung.",
+    "intro": "\"Tuy nhiên\" trong bản tin là **然而**; \"có điều là…\" khi trò chuyện là **不过**. Chọn đúng sắc thái giúp bài viết và bài nói tự nhiên hơn.",
+    "forms": [
+      {
+        "label": "Trang trọng",
+        "pattern": "Vế 1，然而 + vế 2"
+      },
+      {
+        "label": "Nhẹ nhàng",
+        "pattern": "Vế 1，不过 + vế 2"
+      },
+      {
+        "label": "Có 虽然",
+        "pattern": "虽然…，不过…"
+      },
+      {
+        "label": "Mở câu mới",
+        "pattern": "…。然而 / 不过，…"
+      }
+    ],
+    "usage": [
+      "**然而** hay gặp trong văn viết, báo chí; đặt đầu vế sau, trước chủ ngữ.",
+      "**不过** dùng được cả khi nói và viết thân mật; thường khen trước, nêu điểm chưa tốt sau.",
+      "Cả hai có thể đi sau vế có **虽然**.",
+      "Không dùng hai từ chuyển ý liền nhau (不过但是 là thừa). Có thể thêm **却** sau chủ ngữ: 然而他却…"
+    ],
+    "examples": [
+      {
+        "text": "大家都希望问题能马上解决，然而事情并没有那么简单。",
+        "pinyin": "Dàjiā dōu xīwàng wèntí néng mǎshàng jiějué, rán’ér shìqing bìng méiyǒu nàme jiǎndān.",
+        "translation": "Ai cũng mong vấn đề được giải quyết ngay, tuy nhiên sự việc không đơn giản vậy."
+      },
+      {
+        "text": "这个主意不错，不过花钱太多了。",
+        "pinyin": "Zhège zhǔyi búcuò, búguò huāqián tài duō le.",
+        "translation": "Ý này không tồi, có điều tốn tiền quá."
+      },
+      {
+        "text": "虽然新规定已经开始了，不过很多人还不清楚。",
+        "pinyin": "Suīrán xīn guīdìng yǐjīng kāishǐ le, búguò hěn duō rén hái bù qīngchu.",
+        "translation": "Tuy quy định mới đã áp dụng, nhưng nhiều người vẫn chưa rõ."
+      },
+      {
+        "text": "经过调查，警察发现了很多问题。然而，真正的原因仍然不清楚。",
+        "pinyin": "Jīngguò diàochá, jǐngchá fāxiànle hěn duō wèntí. Rán’ér, zhēnzhèng de yuányīn réngrán bù qīngchu.",
+        "translation": "Qua điều tra, cảnh sát phát hiện nhiều vấn đề. Tuy nhiên nguyên nhân thật sự vẫn chưa rõ."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "然而 / 不过 / 但是",
+        "text": "**但是** trung tính; **然而** trang trọng, văn viết; **不过** nhẹ nhất, như \"có điều\"."
+      },
+      {
+        "title": "不过 chuyển ý và 不过 \"chỉ là\"",
+        "text": "Phó từ **不过** nghĩa là \"chỉ, không quá\": 他不过是个孩子 (nó chỉ là đứa trẻ). Cụm **再 + tính từ + 不过了** lại là \"…hết mức\": 再好不过了。"
+      },
+      {
+        "title": "然而 và 而",
+        "text": "**然而** chỉ dùng để chuyển ý; **而** còn nối hai tính chất hoặc đối chiếu hai đối tượng."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "他想参加，他然而没有时间。",
+        "right": "他想参加，然而他没有时间。",
+        "explain": "然而 là liên từ, đứng trước chủ ngữ của vế sau; muốn đặt sau chủ ngữ thì dùng 却."
+      },
+      {
+        "wrong": "这个手机很好，不过但是太贵了。",
+        "right": "这个手机很好，不过太贵了。",
+        "explain": "Người Việt quen nói chồng \"nhưng mà tuy nhiên\"; tiếng Trung chỉ cần một từ chuyển ý."
+      }
+    ],
+    "examTip": "**Nghe và Đọc**: ý chính thường nằm **sau** 然而 / 不过 / 但是. Đừng chọn đáp án chỉ lặp lại vế đứng trước.",
+    "scoringPhrases": [
+      "很多人这样认为，然而事实并不是这样。",
+      "我完全同意，不过还想说一点。"
+    ],
+    "quiz": [
+      {
+        "id": "l16-tq-06",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "A：周末一起去看表演怎么样？\nB：好啊，___我下午才有时间。",
+        "options": [
+          "不过",
+          "因此",
+          "由于",
+          "既然"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "因此 nêu kết quả, còn câu này bổ sung một hạn chế.",
+          "2": "由于 mở vế nguyên nhân, không dùng để bổ sung hạn chế sau khi đã đồng ý.",
+          "3": "既然 nêu tiền đề rồi phải có kết luận theo sau."
+        },
+        "explanation": "Đồng ý rồi nêu một hạn chế, giọng trò chuyện → **不过**.",
+        "theoryTags": [
+          "ZH-GR-RANER-BUGUO-L16"
+        ]
+      },
+      {
+        "id": "l16-tq-07",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 1,
+        "statement": "然而 thường dùng trong văn viết và đứng ở đầu vế chuyển ý.",
+        "answer": true,
+        "explanation": "**然而** là liên từ chuyển ý trang trọng, đứng trước vế đưa ra điều trái ngược.",
+        "theoryTags": [
+          "ZH-GR-RANER-BUGUO-L16"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-ER-L16",
+    "lessonId": "l16-news",
+    "kind": "grammar",
+    "group": "Liên từ (连词)",
+    "title": "Liên từ 而 — đối chiếu, nối tính chất, 不是…而是…",
+    "anchor": "lien-tu-er",
+    "summary": "**而** nối hai tính từ hoặc hai vế: đối chiếu (\"còn\"), bổ sung (\"mà\"), sửa lại ý (不是…而是…). Không nối hai danh từ.",
+    "intro": "**而** gần chữ \"mà\" trong tiếng Việt (\"đơn giản **mà** quan trọng\"). Đây là từ thiên về văn viết, xuất hiện nhiều trong bài đọc.",
+    "forms": [
+      {
+        "label": "Đối chiếu",
+        "pattern": "A + …，而 + B + …"
+      },
+      {
+        "label": "Hai tính chất",
+        "pattern": "Tính từ + 而 + tính từ"
+      },
+      {
+        "label": "Sửa lại ý",
+        "pattern": "不是 + A，而是 + B"
+      },
+      {
+        "label": "Lý do, mục đích",
+        "pattern": "为 / 因为 + … + 而 + V"
+      }
+    ],
+    "usage": [
+      "**Đối chiếu hai đối tượng**: 他喜欢看报纸，而我喜欢上网看新闻。",
+      "**Nối hai tính chất**: 简单而重要, 安全而方便.",
+      "**不是 A，而是 B**: phủ định A, khẳng định B.",
+      "**为…而…**: nêu lý do hoặc mục đích của hành động, cảm xúc: 大家都为这件事而高兴。",
+      "而 **không** nối hai danh từ; \"cảnh sát và thầy giáo\" phải dùng **和**."
+    ],
+    "examples": [
+      {
+        "text": "老人喜欢看电视新闻，而年轻人更喜欢用手机看。",
+        "pinyin": "Lǎorén xǐhuan kàn diànshì xīnwén, ér niánqīngrén gèng xǐhuan yòng shǒujī kàn.",
+        "translation": "Người già thích xem thời sự trên tivi, còn người trẻ thích xem bằng điện thoại hơn."
+      },
+      {
+        "text": "这是一个简单而重要的规定。",
+        "pinyin": "Zhè shì yí ge jiǎndān ér zhòngyào de guīdìng.",
+        "translation": "Đây là một quy định đơn giản mà quan trọng."
+      },
+      {
+        "text": "问题的关键不是钱，而是态度。",
+        "pinyin": "Wèntí de guānjiàn búshì qián, ér shì tàidu.",
+        "translation": "Mấu chốt vấn đề không phải tiền mà là thái độ."
+      },
+      {
+        "text": "很多人为这个好消息而高兴。",
+        "pinyin": "Hěn duō rén wèi zhège hǎo xiāoxi ér gāoxìng.",
+        "translation": "Nhiều người vui vì tin tốt này."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "而 và 和",
+        "text": "**和** nối danh từ, đại từ; **而** nối tính từ hoặc phân câu."
+      },
+      {
+        "title": "不是…而是… và 不是…就是…",
+        "text": "**不是 A，而是 B**: chắc chắn là B. **不是 A 就是 B**: một trong hai, \"không A thì B\"."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "警察而老师都来了。",
+        "right": "警察和老师都来了。",
+        "explain": "Hai danh từ chỉ hai người phải nối bằng 和."
+      },
+      {
+        "wrong": "他不是不愿意，就是没有时间，所以我们不要怪他。",
+        "right": "他不是不愿意，而是没有时间，所以我们不要怪他。",
+        "explain": "Muốn nói \"không phải… mà là…\" thì dùng 而是; 就是 biến câu thành \"không… thì…\"."
+      }
+    ],
+    "examTip": "**Đọc**: gặp **不是…而是…**, thông tin đúng nằm ở phần sau **而是**.",
+    "scoringPhrases": [
+      "重要的不是结果，而是过程。",
+      "有些人同意，而有些人反对。"
+    ],
+    "quiz": [
+      {
+        "id": "l16-tq-08",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "解决问题的办法不是互相批评，___互相理解。",
+        "options": [
+          "就是",
+          "可",
+          "因此",
+          "而是"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "不是…就是… nghĩa là \"không A thì B\".",
+          "1": "可 không tạo khuôn với 不是 để sửa lại ý.",
+          "2": "因此 nêu kết quả."
+        },
+        "explanation": "Phủ định A, khẳng định B → **不是…而是…**.",
+        "theoryTags": [
+          "ZH-GR-ER-L16"
+        ]
+      },
+      {
+        "id": "l16-tq-09",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 1,
+        "statement": "Câu 「我买了报纸而杂志。」 đúng ngữ pháp.",
+        "answer": false,
+        "explanation": "**而** không nối hai danh từ; phải dùng **和**: 我买了报纸和杂志。",
+        "theoryTags": [
+          "ZH-GR-ER-L16"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-JIRAN-YAOSHI-L16",
+    "lessonId": "l16-news",
+    "kind": "grammar",
+    "group": "Liên từ (连词)",
+    "title": "既然…就… và 要是…就…",
+    "anchor": "ji-ran-yao-shi",
+    "summary": "**既然** + sự thật đã biết → kết luận, đề nghị; **要是** + điều giả định (\"nếu\") → kết quả. Vế sau thường có **就**.",
+    "intro": "\"**Đã** cấm **thì** đừng làm\" là **既然**. \"**Nếu** bị cấm **thì** tôi không làm\" là **要是**. Khác nhau ở chỗ điều nêu ra **đã là sự thật** hay **chưa**.",
+    "forms": [
+      {
+        "label": "Tiền đề đã biết",
+        "pattern": "既然 + sự thật，(chủ ngữ) + 就 + đề nghị / quyết định"
+      },
+      {
+        "label": "Hỏi ngược",
+        "pattern": "既然…，为什么还…？"
+      },
+      {
+        "label": "Giả định",
+        "pattern": "要是 + điều kiện，(chủ ngữ) + 就 + kết quả"
+      },
+      {
+        "label": "Giả định có 的话",
+        "pattern": "要是…的话，…"
+      }
+    ],
+    "usage": [
+      "**既然**: người nói và người nghe đã biết (hoặc chấp nhận) vế đầu là thật.",
+      "Vế sau của 既然 là **ý kiến của người nói**: nên làm gì, kết luận gì, hoặc câu hỏi ngược.",
+      "**要是**: khẩu ngữ, nghĩa như 如果; điều kiện chưa xảy ra hoặc trái sự thật.",
+      "**就** là phó từ, đứng **sau chủ ngữ** của vế sau: 要是下雨，我们就不去了。"
+    ],
+    "examples": [
+      {
+        "text": "既然大家都同意，我们就按照这个办法进行吧。",
+        "pinyin": "Jìrán dàjiā dōu tóngyì, wǒmen jiù ànzhào zhège bànfǎ jìnxíng ba.",
+        "translation": "Mọi người đã đều đồng ý thì ta tiến hành theo cách này nhé."
+      },
+      {
+        "text": "既然知道这里禁止停车，你为什么还停在这儿？",
+        "pinyin": "Jìrán zhīdào zhèlǐ jìnzhǐ tíngchē, nǐ wèi shénme hái tíng zài zhèr?",
+        "translation": "Đã biết đây cấm đỗ xe sao bạn còn đỗ ở đây?"
+      },
+      {
+        "text": "要是发现问题，就马上告诉警察。",
+        "pinyin": "Yàoshi fāxiàn wèntí, jiù mǎshàng gàosu jǐngchá.",
+        "translation": "Nếu phát hiện vấn đề thì báo cảnh sát ngay."
+      },
+      {
+        "text": "要是没有法律的话，社会会变成什么样？",
+        "pinyin": "Yàoshi méiyǒu fǎlǜ dehuà, shèhuì huì biànchéng shénme yàng?",
+        "translation": "Nếu không có pháp luật, xã hội sẽ ra sao?"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "既然 và 由于",
+        "text": "**由于…因此…** trình bày nguyên nhân → kết quả một cách khách quan. **既然…就…** lấy sự thật làm cơ sở để **khuyên, quyết định, hỏi ngược**."
+      },
+      {
+        "title": "要是 và 既然",
+        "text": "**要是你不舒服**: chưa biết bạn có mệt không. **既然你不舒服**: đã biết bạn mệt."
+      },
+      {
+        "title": "要是 và 只要",
+        "text": "**要是** chỉ nêu giả định; **只要…就…** nhấn rằng chỉ cần điều kiện đó là đủ."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "既然他病了，所以没来上班。",
+        "right": "由于他病了，所以没来上班。",
+        "explain": "Chỉ kể nguyên nhân và kết quả thì dùng 由于 / 因为…所以…; 既然 đi với 就 để đưa ra kết luận, lời khuyên, không đi với 所以."
+      },
+      {
+        "wrong": "要是你有意见，就你提出来。",
+        "right": "要是你有意见，你就提出来。",
+        "explain": "就 là phó từ, phải đứng sau chủ ngữ."
+      }
+    ],
+    "examTip": "**Nghe**: sau **既然** thường là lời khuyên hoặc quyết định, câu hỏi hay hỏi người nói có ý gì. Thông tin sau **要是** là giả định, đừng chọn như một sự thật.",
+    "scoringPhrases": [
+      "既然问题已经出现了，我们就应该想办法解决。",
+      "要是人人都按照规定做，社会就会更好。"
+    ],
+    "quiz": [
+      {
+        "id": "l16-tq-10",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "A：我已经决定不换工作了。\nB：___你决定了，我就不多说了。",
+        "options": [
+          "要是",
+          "然而",
+          "既然",
+          "因此"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "A nói đã quyết định rồi, không còn là giả định.",
+          "1": "然而 chuyển ý.",
+          "3": "因此 mở vế kết quả, không mở tiền đề."
+        },
+        "explanation": "Tiền đề là điều vừa được xác nhận → **既然…就…**.",
+        "theoryTags": [
+          "ZH-GR-JIRAN-YAOSHI-L16"
+        ]
+      },
+      {
+        "id": "l16-tq-11",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "我还不知道你明天忙不忙。___你有空儿，就跟我一起去吧。",
+        "options": [
+          "由于",
+          "要是",
+          "不过",
+          "却"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "由于 nêu nguyên nhân thật, không dùng cho giả định kèm lời mời.",
+          "2": "不过 chuyển ý.",
+          "3": "却 là phó từ, không dùng để mở giả định."
+        },
+        "explanation": "Chưa biết ngày mai có rảnh không → **要是**.",
+        "theoryTags": [
+          "ZH-GR-JIRAN-YAOSHI-L16"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-VO-L16",
+    "lessonId": "l16-news",
+    "kind": "vocabulary",
+    "group": "Từ vựng theo chủ đề",
+    "title": "Tin tức, pháp luật và quan điểm — nhóm từ dễ nhầm",
+    "anchor": "tu-vung-tin-tuc-xa-hoi",
+    "summary": "Nắm theo nhóm: **luật lệ**, **thuật tin**, **quan điểm**, **mấu chốt – đánh giá**; chú ý các cặp gần nghĩa và bẫy Hán Việt.",
+    "intro": "Nhiều từ của bài đọc theo âm Hán Việt nghe rất quen (biểu thị, thuyết minh, khẳng định, thực tại) nhưng cách dùng khác tiếng Việt.",
+    "forms": [
+      {
+        "label": "Luật lệ",
+        "pattern": "法律、规定、禁止、警察"
+      },
+      {
+        "label": "Thuật tin",
+        "pattern": "表示、指出、提到、提出、说明、证明"
+      },
+      {
+        "label": "Quan điểm",
+        "pattern": "看法、想法、意见、主意"
+      },
+      {
+        "label": "Mấu chốt, mức độ",
+        "pattern": "关键、重点、重视、真正、实在、完全"
+      }
+    ],
+    "usage": [
+      "**表示** + thái độ / lời nói: 表示支持。 **指出** + vấn đề, sự thật. **提到** = nhắc đến. **提出** = đưa ra (意见, 问题, 要求).",
+      "**说明** là làm cho rõ hoặc \"cho thấy\"; **证明** là đưa căn cứ để khẳng định là đúng.",
+      "**看法** là cách đánh giá; **想法** là ý nghĩ trong đầu; **意见** là ý kiến góp ý, còn có nghĩa phàn nàn (对他有意见); **主意** là cách xử lý (出主意).",
+      "**是否** gần như 是不是, **能否** gần như 能不能, dùng trong văn viết; không thêm 吗 ở cuối.",
+      "**仍 / 仍然** gần như 还是, \"vẫn\"; **仍** gọn hơn, thiên về văn viết."
+    ],
+    "examples": [
+      {
+        "text": "经理表示，公司很重视大家的意见。",
+        "pinyin": "Jīnglǐ biǎoshì, gōngsī hěn zhòngshì dàjiā de yìjiàn.",
+        "translation": "Giám đốc cho biết công ty rất coi trọng ý kiến mọi người."
+      },
+      {
+        "text": "他在文章中提出了三个问题。",
+        "pinyin": "Tā zài wénzhāng zhōng tíchūle sān ge wèntí.",
+        "translation": "Anh ấy nêu ra ba vấn đề trong bài viết."
+      },
+      {
+        "text": "你快帮我出个主意吧。",
+        "pinyin": "Nǐ kuài bāng wǒ chū ge zhǔyi ba.",
+        "translation": "Bạn mau nghĩ giúp mình một cách đi."
+      },
+      {
+        "text": "我们还不知道他是否参加。",
+        "pinyin": "Wǒmen hái bù zhīdào tā shìfǒu cānjiā.",
+        "translation": "Chúng tôi chưa biết anh ấy có tham gia không."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "提到 và 提出",
+        "text": "**提到** chỉ là nhắc đến: 他提到了你。 **提出** là chủ động đưa ra để bàn: 提出意见."
+      },
+      {
+        "title": "重点 và 重视",
+        "text": "**重点** là danh từ (trọng tâm) hoặc phó từ (重点介绍). **重视** là động từ: 重视安全."
+      },
+      {
+        "title": "Bẫy Hán Việt",
+        "text": "**实在** không phải \"thực tại\" mà là \"quả thực / thật thà\". **说明** không chỉ là \"thuyết minh\" mà còn là \"cho thấy\". **关键** là \"mấu chốt\". **意见** có thể là sự không hài lòng."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "他是否同意吗？",
+        "right": "他是否同意？",
+        "explain": "是否 đã mang nghĩa \"có… hay không\", không thêm 吗."
+      },
+      {
+        "wrong": "我们很重点安全问题。",
+        "right": "我们很重视安全问题。",
+        "explain": "Động từ \"coi trọng\" là 重视; 重点 không đi sau 很 để mang tân ngữ."
+      },
+      {
+        "wrong": "他向公司提到了意见，要求马上改。",
+        "right": "他向公司提出了意见，要求马上改。",
+        "explain": "Chủ động đưa ý kiến để yêu cầu thay đổi dùng 提出."
+      }
+    ],
+    "examTip": "**Đọc phần 1**: nhớ theo cụm — 引起注意, 提出意见, 按照规定, 进行调查, 得到肯定. Thấy một nửa cụm là đoán được từ cần điền.",
+    "scoringPhrases": [
+      "对于这个问题，我有不同的看法。",
+      "这件事应该引起社会的重视。"
+    ],
+    "quiz": [
+      {
+        "id": "l16-tq-12",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "这条新闻___了大家的注意。",
+        "options": [
+          "提出",
+          "引起",
+          "出现",
+          "进行"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "提出 đi với 意见, 问题, không đi với 注意.",
+          "2": "出现 không mang tân ngữ 注意.",
+          "3": "进行 đi với 调查, 讨论."
+        },
+        "explanation": "Cụm cố định: **引起注意**.",
+        "theoryTags": [
+          "ZH-VO-L16"
+        ]
+      },
+      {
+        "id": "l16-tq-13",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 3,
+        "prompt": "“我实在不知道该怎么办。”这句话里“实在”的意思是：",
+        "options": [
+          "现在",
+          "一直",
+          "故意",
+          "真的"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "实在 không chỉ thời gian.",
+          "1": "实在 không chỉ sự liên tục.",
+          "2": "实在 không có nghĩa cố ý."
+        },
+        "explanation": "**实在** làm phó từ = \"thật sự, quả thực\".",
+        "theoryTags": [
+          "ZH-VO-L16"
+        ]
+      },
+      {
+        "id": "l16-tq-14",
+        "type": "true_false",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "statement": "Trong câu 「大家对他有意见。」, 意见 hàm ý mọi người không hài lòng với anh ấy.",
+        "answer": true,
+        "explanation": "**对 + người + 有意见** = có điều phàn nàn về người đó.",
+        "theoryTags": [
+          "ZH-VO-L16"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-READ-P3-L16",
+    "lessonId": "l16-news",
+    "kind": "skill",
+    "group": "Kỹ năng Đọc",
+    "title": "Đọc phần 3: chọn câu điền vào bài văn",
+    "anchor": "doc-p3-chon-cau",
+    "summary": "Câu 58–64: chọn câu cho từng chỗ trống. Bám **liên từ đi cặp → từ thay thế → mạch ý**, rồi đọc lại cả đoạn.",
+    "intro": "Đọc phần 3 gồm bài văn có 3 chỗ trống (câu 58–60) và bài có 4 chỗ trống (câu 61–64). Các liên từ của bài học này chính là manh mối rất mạnh.",
+    "forms": [
+      {
+        "label": "Bước 1",
+        "pattern": "Đọc lướt cả bài (bỏ qua chỗ trống) để nắm chuyện gì"
+      },
+      {
+        "label": "Bước 2",
+        "pattern": "Đọc các câu cho sẵn, đánh dấu liên từ và đại từ đầu câu"
+      },
+      {
+        "label": "Bước 3",
+        "pattern": "Ghép cặp: 由于→因此; 不是→而是; 虽然→不过; 要是→就"
+      },
+      {
+        "label": "Bước 4",
+        "pattern": "Điền chỗ chắc trước, đọc lại toàn đoạn"
+      }
+    ],
+    "usage": [
+      "Câu mở bằng **因此 / 所以** cần phía trước là **nguyên nhân**.",
+      "Câu mở bằng **然而 / 不过** cần phía trước là ý **ngược lại**.",
+      "Câu có **这 / 这样 / 他们** phải có đối tượng đã nhắc ở trước.",
+      "Chú ý dấu câu quanh chỗ trống để biết câu điền là vế đầu hay vế kết."
+    ],
+    "examples": [
+      {
+        "text": "由于路上车太多，___。",
+        "pinyin": "Yóuyú lùshang chē tài duō, ___.",
+        "translation": "Do xe trên đường quá đông, ___.",
+        "note": "Cần câu kết quả, ví dụ: 因此我迟到了."
+      },
+      {
+        "text": "大家以为他会生气，___。",
+        "pinyin": "Dàjiā yǐwéi tā huì shēngqì, ___.",
+        "translation": "Mọi người tưởng anh ấy sẽ giận, ___.",
+        "note": "Cần câu trái dự đoán, ví dụ: 他却笑了."
+      },
+      {
+        "text": "问题的关键不是他会不会做，___。",
+        "pinyin": "Wèntí de guānjiàn búshì tā huì bu huì zuò, ___.",
+        "translation": "Mấu chốt không phải anh ấy có biết làm không, ___.",
+        "note": "Cần vế mở bằng 而是."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Đọc phần 3 và Đọc phần 1",
+        "text": "Phần 1 điền **từ** dựa vào từ loại và kết hợp từ. Phần 3 điền **câu** dựa vào quan hệ giữa các câu."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Chỉ đọc câu đứng trước chỗ trống rồi chọn ngay.",
+        "right": "Đọc cả câu trước và câu sau chỗ trống.",
+        "explain": "Câu điền phải nối được cả hai phía; câu sau thường có đại từ chỉ ngược về câu điền."
+      },
+      {
+        "wrong": "Thấy câu có từ giống trong bài là chọn.",
+        "right": "Kiểm tra quan hệ logic và liên từ.",
+        "explain": "Từ lặp lại có thể là bẫy; logic mới quyết định."
+      }
+    ],
+    "examTip": "Làm chỗ có liên từ đi cặp trước; số lựa chọn còn lại giảm nên chỗ khó sẽ dễ hơn.",
+    "quiz": [
+      {
+        "id": "l16-tq-15",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "“他每天都锻炼身体，___。”下面哪一句最合适？",
+        "options": [
+          "然而很少生病",
+          "由于很少生病",
+          "因此很少生病",
+          "要是很少生病"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "然而 cần ý trái ngược, còn tập luyện và ít ốm là thuận chiều.",
+          "1": "由于 mở nguyên nhân, làm đảo ngược quan hệ.",
+          "3": "要是 mở giả định, câu bị bỏ lửng."
+        },
+        "explanation": "Việc làm → kết quả thuận chiều → **因此**.",
+        "theoryTags": [
+          "ZH-SK-READ-P3-L16"
+        ]
+      },
+      {
+        "id": "l16-tq-16",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 3,
+        "prompt": "“很多人以为这个消息是真的，___。”下面哪一句最合适？",
+        "options": [
+          "然而后来证明它是假的",
+          "因此后来证明它是假的",
+          "而是后来证明它是假的",
+          "既然后来证明它是假的"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Nhiều người tin không phải nguyên nhân khiến tin bị chứng minh là giả.",
+          "2": "而是 cần 不是 ở vế trước.",
+          "3": "既然 mở tiền đề, thiếu vế kết luận."
+        },
+        "explanation": "以为 (tưởng là) báo trước một sự **chuyển ý**.",
+        "theoryTags": [
+          "ZH-SK-READ-P3-L16"
+        ]
+      }
+    ]
+  }
+]

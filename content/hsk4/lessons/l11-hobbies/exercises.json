@@ -1,0 +1,731 @@
+[
+  {
+    "id": "l11-q01",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "A：看你的样子，比赛前很紧张吧？\nB：我___不紧张呢！",
+    "options": [
+      "还",
+      "才",
+      "都",
+      "又"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "还不紧张 là \"vẫn chưa hồi hộp\", không phải lời chối.",
+      "2": "都不紧张 cần thành phần như 一点儿 đứng trước.",
+      "3": "又不 dùng để biện bạch, không đi tự nhiên với 呢 ở đây."
+    },
+    "explanation": "Chối lại điều người khác đoán: **才不…呢**.",
+    "theoryTags": [
+      "ZH-GR-CAI-JIU-L11"
+    ]
+  },
+  {
+    "id": "l11-q02",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "大家都以为他输了球会很难过，可是他___没有不高兴。",
+    "options": [
+      "才是",
+      "就是",
+      "并",
+      "多么"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "才是 đi với nội dung khẳng định \"mới là\".",
+      "1": "就是没有 nhấn sự cố chấp, không hợp ý đính chính này.",
+      "3": "多么 dùng để cảm thán."
+    },
+    "explanation": "Trái với điều mọi người tưởng → **并没有**.",
+    "theoryTags": [
+      "ZH-GR-BING-HAI-L11"
+    ]
+  },
+  {
+    "id": "l11-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "这个动作很难，我看了好几遍，___学也学不会。",
+    "options": [
+      "什么",
+      "哪儿",
+      "多少",
+      "怎么"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "什么学 không phải cách nói đúng.",
+      "1": "哪儿 hỏi nơi chốn, không đi vào khuôn này ở đây.",
+      "2": "多少 hỏi số lượng."
+    },
+    "explanation": "Cấu trúc **怎么 + V + 也 + V不C**.",
+    "theoryTags": [
+      "ZH-GR-ZENME-YE-L11"
+    ]
+  },
+  {
+    "id": "l11-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪一句用“还……呢”表示批评、不同意？",
+    "options": [
+      "还队长呢，练习时间都记错了。",
+      "比赛七点开始，现在还早呢。",
+      "他还在外面练球呢。",
+      "我还有一张票呢，你要吗？"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "还早呢 chỉ là \"vẫn còn sớm\".",
+      "2": "还在…呢 nói việc vẫn đang diễn ra.",
+      "3": "还有 nghĩa là \"vẫn còn\"."
+    },
+    "explanation": "**还 + danh xưng + 呢** + bằng chứng trái ngược → chê, không công nhận.",
+    "theoryTags": [
+      "ZH-GR-HAI-NE-L11"
+    ]
+  },
+  {
+    "id": "l11-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "A：这次大赛高手很多，你有信心吗？\nB：没想那么多，能赢一场___吧。",
+    "options": [
+      "是一次",
+      "是一场",
+      "就很多",
+      "是两场"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Lượng từ hai vế phải giống nhau.",
+      "2": "就很多 không thuộc khuôn này.",
+      "3": "Số từ ở hai vế đều phải là 一."
+    },
+    "explanation": "**V + 一场 + 是 + 一场**: thắng được trận nào hay trận ấy.",
+    "theoryTags": [
+      "ZH-GR-YI-SHI-YI-L11"
+    ]
+  },
+  {
+    "id": "l11-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "「你有票你进去。」 的意思是：",
+    "options": [
+      "你进去以后才能拿到票",
+      "虽然你有票，但是不能进去",
+      "如果你有票，你就进去",
+      "你为什么有票却不进去？"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Có vé là điều kiện đứng trước, không phải kết quả.",
+      "1": "Câu không có ý nhượng bộ hay cấm.",
+      "3": "Đây không phải câu hỏi."
+    },
+    "explanation": "Câu phức rút gọn không từ nối, quan hệ **giả thiết**.",
+    "theoryTags": [
+      "ZH-GR-SHRINK-L11"
+    ]
+  },
+  {
+    "id": "l11-q07",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "他唱完以后，观众都站起来叫好，他的演唱真是太___了。",
+    "options": [
+      "无聊",
+      "紧张",
+      "失败",
+      "精彩"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "无聊 trái với phản ứng của khán giả.",
+      "1": "紧张 tả tâm trạng, không khen tiết mục.",
+      "2": "失败 trái với việc được khen."
+    },
+    "explanation": "Khán giả đứng dậy khen → phần hát **精彩**.",
+    "theoryTags": [
+      "ZH-VO-L11"
+    ]
+  },
+  {
+    "id": "l11-q08",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "她练得很认真，这次一定能___好成绩。",
+    "options": [
+      "取得",
+      "打败",
+      "观看",
+      "加入"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "打败 đi với đối thủ.",
+      "2": "观看 là xem.",
+      "3": "加入 là gia nhập tổ chức."
+    },
+    "explanation": "Kết hợp **取得成绩**.",
+    "theoryTags": [
+      "ZH-VO-L11"
+    ]
+  },
+  {
+    "id": "l11-q09",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "他并不喜欢热闹的活动。",
+      "这首歌并很好听。",
+      "我怎么想也想不起来那位歌手的名字。",
+      "我不才参加呢！",
+      "多记住一个词是一个词。"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Ba câu đúng dùng **并不**, **怎么…也…** và **V一X是一X**. 并 không đứng trước 很; phó từ **才** phải đứng trước 不 (我才不参加呢).",
+    "theoryTags": [
+      "ZH-GR-BING-HAI-L11",
+      "ZH-GR-ZENME-YE-L11",
+      "ZH-GR-YI-SHI-YI-L11",
+      "ZH-GR-CAI-JIU-L11"
+    ]
+  },
+  {
+    "id": "l11-q10",
+    "type": "multi_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "下面哪些搭配是正确的？（多选）",
+    "options": [
+      "弹钢琴",
+      "打钢琴",
+      "赢得掌声",
+      "取得进步",
+      "观看词典"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Đúng: **弹钢琴, 赢得掌声, 取得进步**. Chơi đàn không dùng 打; **观看** dành cho trận đấu, biểu diễn, không dùng cho từ điển.",
+    "theoryTags": [
+      "ZH-VO-L11"
+    ]
+  },
+  {
+    "id": "l11-q11",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "很多人觉得打乒乓球很简单，其实___不简单。（表示“跟你想的不一样”，填一个汉字）",
+    "accepted": [
+      "并"
+    ],
+    "explanation": "Đính chính điều người ta tưởng → **并不**.",
+    "theoryTags": [
+      "ZH-GR-BING-HAI-L11"
+    ]
+  },
+  {
+    "id": "l11-q12",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "时间不多了，我们能多练一次是___次。（填一个汉字）",
+    "accepted": [
+      "一"
+    ],
+    "explanation": "Khuôn **V + 一X + 是 + 一X**: số từ ở vế sau cũng là **一**.",
+    "theoryTags": [
+      "ZH-GR-YI-SHI-YI-L11"
+    ]
+  },
+  {
+    "id": "l11-q13",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "「我怎么找也没找到我的球鞋。」 cho biết người nói cuối cùng đã tìm thấy giày.",
+    "answer": false,
+    "explanation": "**怎么…也没…** nghĩa là tìm đủ cách mà **vẫn không thấy**.",
+    "theoryTags": [
+      "ZH-GR-ZENME-YE-L11"
+    ]
+  },
+  {
+    "id": "l11-q14",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "「她才是我们的队长呢！」 ngầm bác bỏ ý cho rằng một người khác là đội trưởng.",
+    "answer": true,
+    "explanation": "**才是…呢** nhấn \"người này **mới** đúng\", bác bỏ nhận định khác.",
+    "theoryTags": [
+      "ZH-GR-CAI-JIU-L11"
+    ]
+  },
+  {
+    "id": "l11-q15",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "也",
+      "这首歌",
+      "学不会",
+      "我怎么学"
+    ],
+    "accepted": [
+      [
+        "这首歌",
+        "我怎么学",
+        "也",
+        "学不会"
+      ],
+      [
+        "我怎么学",
+        "也",
+        "学不会",
+        "这首歌"
+      ]
+    ],
+    "explanation": "Đối tượng nêu trước → **O + S 怎么 V + 也 + V不C**: 这首歌我怎么学也学不会。",
+    "theoryTags": [
+      "ZH-GR-ZENME-YE-L11"
+    ]
+  },
+  {
+    "id": "l11-q16",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "放弃",
+      "他",
+      "没有",
+      "并",
+      "学功夫"
+    ],
+    "accepted": [
+      [
+        "他",
+        "并",
+        "没有",
+        "放弃",
+        "学功夫"
+      ],
+      [
+        "学功夫",
+        "他",
+        "并",
+        "没有",
+        "放弃"
+      ]
+    ],
+    "explanation": "**S + 并 + 没有 + V**: 他并没有放弃学功夫。",
+    "theoryTags": [
+      "ZH-GR-BING-HAI-L11"
+    ]
+  },
+  {
+    "id": "l11-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "才",
+      "呢",
+      "这样的比赛",
+      "精彩"
+    ],
+    "accepted": [
+      [
+        "这样的比赛",
+        "才",
+        "精彩",
+        "呢"
+      ]
+    ],
+    "explanation": "**Chủ ngữ + 才 + tính từ + 呢**: 这样的比赛才精彩呢！",
+    "theoryTags": [
+      "ZH-GR-CAI-JIU-L11"
+    ]
+  },
+  {
+    "id": "l11-q18",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "还",
+      "连队员的名字",
+      "呢",
+      "球迷",
+      "都不知道"
+    ],
+    "accepted": [
+      [
+        "还",
+        "球迷",
+        "呢",
+        "连队员的名字",
+        "都不知道"
+      ],
+      [
+        "连队员的名字",
+        "都不知道",
+        "还",
+        "球迷",
+        "呢"
+      ]
+    ],
+    "explanation": "**还X呢** đứng thành một vế, sau đó nêu bằng chứng: 还球迷呢，连队员的名字都不知道。",
+    "theoryTags": [
+      "ZH-GR-HAI-NE-L11"
+    ]
+  },
+  {
+    "id": "l11-q19",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "精彩",
+      "放弃",
+      "加入",
+      "奖金",
+      "观众",
+      "轻松"
+    ],
+    "prompt": "虽然练习很辛苦，但是我从来没想过___。",
+    "answer": 1,
+    "explanation": "Sau 想过 cần động từ; dù vất vả vẫn chưa từng nghĩ đến chuyện **放弃** (bỏ cuộc). 加入 cần nói rõ gia nhập cái gì.",
+    "theoryTags": [
+      "ZH-VO-L11"
+    ]
+  },
+  {
+    "id": "l11-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "精彩",
+      "放弃",
+      "加入",
+      "奖金",
+      "观众",
+      "轻松"
+    ],
+    "prompt": "忙了一个星期，周末听听音乐，心情会___很多。",
+    "answer": 5,
+    "explanation": "Sau 心情会 và trước 很多 cần tính từ: **轻松** (thư thái hơn nhiều).",
+    "theoryTags": [
+      "ZH-VO-L11"
+    ]
+  },
+  {
+    "id": "l11-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "精彩",
+      "放弃",
+      "加入",
+      "奖金",
+      "观众",
+      "轻松"
+    ],
+    "prompt": "演出还没开始，___已经把座位坐满了。",
+    "answer": 4,
+    "explanation": "Cần danh từ chỉ người đến ngồi kín chỗ để xem diễn: **观众**.",
+    "theoryTags": [
+      "ZH-VO-L11"
+    ]
+  },
+  {
+    "id": "l11-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "教练",
+      "兴奋",
+      "达到",
+      "加油",
+      "无聊",
+      "活动"
+    ],
+    "prompt": "A：你的网球打得这么好，是跟谁学的？\nB：我们学校的___，他教得很认真。",
+    "answer": 0,
+    "explanation": "Câu hỏi 跟谁学 và chữ 教 phía sau cho biết đó là người dạy: **教练**.",
+    "theoryTags": [
+      "ZH-VO-L11"
+    ]
+  },
+  {
+    "id": "l11-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "教练",
+      "兴奋",
+      "达到",
+      "加油",
+      "无聊",
+      "活动"
+    ],
+    "prompt": "A：明天我就要参赛了，心里有点儿怕。\nB：别担心，我们都去给你___！",
+    "answer": 3,
+    "explanation": "Khuôn **给 + người + 加油**: đến cổ vũ.",
+    "theoryTags": [
+      "ZH-VO-L11"
+    ]
+  },
+  {
+    "id": "l11-q24",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "教练",
+      "兴奋",
+      "达到",
+      "加油",
+      "无聊",
+      "活动"
+    ],
+    "prompt": "A：你的汉语水平___报名的要求了吗？\nB：还差一点儿，下次再试试。",
+    "answer": 2,
+    "explanation": "Tân ngữ 要求 đi với động từ **达到** (đạt yêu cầu).",
+    "theoryTags": [
+      "ZH-VO-L11"
+    ]
+  },
+  {
+    "id": "l11-q25",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文一",
+    "passage": "很多人认为，只有年轻人才适合运动。其实并不是这样。我家附近的公园里，每天早上都有不少老人打乒乓球、练功夫。他们说，运动不是为了得奖，而是为了让身体好一点儿，还能认识新朋友，让生活不那么无聊。",
+    "questions": [
+      {
+        "id": "l11-q25-1",
+        "prompt": "★ 这段话主要想说：",
+        "options": [
+          "只有年轻人适合运动",
+          "老人运动是为了得奖",
+          "运动能让老人的生活更好",
+          "公园里的活动很无聊"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đó là quan niệm bị bác bỏ bằng 其实并不是这样.",
+          "1": "Đoạn nói rõ 不是为了得奖.",
+          "3": "Đoạn nói vận động giúp đời sống bớt buồn chán."
+        },
+        "explanation": "Sau **其实并不是这样** là ý chính: người già vận động để khỏe, có bạn, đỡ buồn.",
+        "theoryTags": [
+          "ZH-GR-BING-HAI-L11",
+          "ZH-VO-L11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l11-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文二",
+    "passage": "小马常常对别人说自己是个大球迷。昨天晚上有一场重要的比赛，他看了不到十分钟就睡着了。今天朋友问他哪个队赢了，他怎么也回答不出来。朋友笑着说：“还大球迷呢！”",
+    "questions": [
+      {
+        "id": "l11-q26-1",
+        "prompt": "★ 朋友的意思是：",
+        "options": [
+          "小马不像一个真正的球迷",
+          "小马是最热情的球迷",
+          "小马支持的球队输了",
+          "小马应该早点儿起床"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Câu nói mang giọng chê, không phải khen.",
+          "2": "Đoạn không nói đội nào thua.",
+          "3": "Chuyện dậy sớm không được nhắc đến."
+        },
+        "explanation": "**还大球迷呢** phủ nhận danh xưng: ngủ gật, không biết kết quả thì không giống fan.",
+        "theoryTags": [
+          "ZH-GR-HAI-NE-L11",
+          "ZH-SK-LISTEN-P1-L11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l11-q27",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文三",
+    "passage": "我们公司上个月组织了一次排球比赛，每个部门组一个队。我们队的人大多没打过排球，开始大家都说：“能赢一场是一场。”为了不输得太难看，队长让我们每天下班后练一个小时。比赛那天，我们紧张得连球都接不好，第一场很快就输了。可是后来大家慢慢轻松起来，最后竟然赢了两场。虽然没有得奖，但是同事之间比以前熟悉多了，我觉得这才是最大的收获。",
+    "questions": [
+      {
+        "id": "l11-q27-1",
+        "prompt": "★ 比赛开始以前，他们队：",
+        "options": [
+          "觉得一定能得第一名",
+          "对比赛结果要求不高",
+          "打算不参加比赛",
+          "都是打排球的高手"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "能赢一场是一场 cho thấy họ không đặt mục tiêu cao.",
+          "2": "Họ vẫn luyện tập và tham gia.",
+          "3": "Đoạn nói phần lớn chưa từng chơi."
+        },
+        "explanation": "**能赢一场是一场**: thắng được trận nào hay trận ấy.",
+        "theoryTags": [
+          "ZH-GR-YI-SHI-YI-L11"
+        ]
+      },
+      {
+        "id": "l11-q27-2",
+        "prompt": "★ 作者认为最大的收获是：",
+        "options": [
+          "得到了一笔奖金",
+          "大家都变成了排球高手",
+          "队长对大家更好了",
+          "同事们互相更熟悉了"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đội không được giải.",
+          "1": "Đoạn không nói trình độ đã cao.",
+          "2": "Không nói thái độ đội trưởng thay đổi."
+        },
+        "explanation": "**这才是最大的收获** chỉ việc đồng nghiệp trở nên thân quen hơn.",
+        "theoryTags": [
+          "ZH-GR-CAI-JIU-L11",
+          "ZH-VO-L11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l11-q28",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "我学弹钢琴已经三年了。刚开始的时候，[1]，好几次都想放弃。老师告诉我，不要总想着什么时候能弹得跟别人一样好，[2]。我照她说的做，每天只练一小段。现在我虽然还不是高手，[3]。",
+    "options": [
+      "多会一首是一首",
+      "有些地方我怎么练也弹不好",
+      "但是弹琴让我感到很轻松"
+    ],
+    "answers": [
+      1,
+      0,
+      2
+    ],
+    "explanation": "Chỗ [1]: phải là khó khăn khiến người viết muốn bỏ → **怎么练也弹不好**. Chỗ [2]: lời khuyên đối lại việc so với người khác → **多会一首是一首**. Chỗ [3]: vế trước có **虽然** nên vế sau bắt đầu bằng **但是**. Câu về giá đàn không liên quan đến mạch bài.",
+    "theoryTags": [
+      "ZH-GR-ZENME-YE-L11",
+      "ZH-GR-YI-SHI-YI-L11",
+      "ZH-VO-L11"
+    ]
+  },
+  {
+    "id": "l11-q29",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 2,
+    "word": "弹",
+    "imageAlt": "Một cô gái đang ngồi đánh đàn piano.",
+    "sampleAnswers": [
+      "她正在认真地弹钢琴。",
+      "这个姑娘钢琴弹得很好。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): cô gái chơi piano. Mẫu an toàn: **Chủ ngữ + 正在 + 弹钢琴** hoặc **钢琴弹得很好**.",
+    "theoryTags": [
+      "ZH-VO-L11"
+    ]
+  },
+  {
+    "id": "l11-q30",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 2,
+    "word": "举",
+    "imageAlt": "Một vận động viên đang vui mừng giơ cao chiếc cúp.",
+    "sampleAnswers": [
+      "他高兴地举起了奖杯。",
+      "他手里举着奖杯，非常激动。"
+    ],
+    "explanation": "Tình huống gợi ý: giơ cúp sau chiến thắng. Mẫu: **举起了 + tân ngữ** (động tác hoàn thành) hoặc **举着 + tân ngữ** (đang giơ).",
+    "theoryTags": [
+      "ZH-VO-L11"
+    ]
+  },
+  {
+    "id": "l11-q31",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "prompt": "请以“一场难忘的比赛”为题，写一段话，不少于80字。",
+    "minChars": 80,
+    "requiredPoints": [
+      "Nói rõ thời gian, môn thi và bạn tham gia hay đi xem",
+      "Kể diễn biến và kết quả",
+      "Nêu cảm nghĩ (nên dùng 并, 才 hoặc 怎么…也…)"
+    ],
+    "modelAnswers": [
+      {
+        "band": 8,
+        "text": "去年秋天，我参加了学校的排球大赛。我们班的队员水平并不高，所以大家都很紧张。第一场比赛开始后，我们怎么打也打不过对方。休息的时候，队长对大家喊：“别放弃，多得一分是一分！”听了她的话，我们慢慢轻松起来。最后虽然还是输了，但是同学们一直为我们加油。我觉得，这样的比赛才让人难忘呢。",
+        "notes": "Đủ ba ý (khi nào, diễn biến, cảm nghĩ), có **并不**, **怎么打也打不过**, **多得一分是一分**, **才…呢**; hơn 100 chữ."
+      }
+    ],
+    "theoryTags": [
+      "ZH-GR-BING-HAI-L11",
+      "ZH-GR-ZENME-YE-L11",
+      "ZH-GR-CAI-JIU-L11",
+      "ZH-VO-L11"
+    ]
+  }
+]

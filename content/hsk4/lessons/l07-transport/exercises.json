@@ -1,0 +1,758 @@
+[
+  {
+    "id": "l07-q01",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「从公司到我家左右十公里。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "**左右** phải đứng **sau** số lượng: 从公司到我家十公里左右。 Muốn đặt từ ước lượng ở trước thì dùng 大约.",
+    "theoryTags": [
+      "ZH-GR-APPROX-L07"
+    ]
+  },
+  {
+    "id": "l07-q02",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "Nói 「我差点儿没赶上动车。」 nghĩa là người nói rốt cuộc **đã** lên kịp tàu.",
+    "answer": true,
+    "explanation": "Lên kịp tàu là việc mong muốn; **差点儿没 + V** = suýt thì không được, nhưng cuối cùng được.",
+    "theoryTags": [
+      "ZH-GR-QIANWAN-CHADIAN-L07"
+    ]
+  },
+  {
+    "id": "l07-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "本次航班___广州飞往北京。",
+    "options": [
+      "自",
+      "离",
+      "向",
+      "当"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "离 chỉ khoảng cách giữa hai nơi.",
+      "2": "向 chỉ hướng tới, không đứng trước điểm xuất phát.",
+      "3": "当 đặt bối cảnh thời gian, đi với 的时候."
+    },
+    "explanation": "Điểm xuất phát trong thông báo trang trọng → **自 + nơi chốn + 飞往 / 开往**.",
+    "theoryTags": [
+      "ZH-GR-ZI-YOU-L07"
+    ]
+  },
+  {
+    "id": "l07-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "___天气变冷，骑电动车的人越来越少了。",
+    "options": [
+      "由",
+      "当",
+      "随着",
+      "自"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "由 chỉ điểm xuất phát, lối đi.",
+      "1": "当 cần đi với 的时候.",
+      "3": "自 chỉ mốc bắt đầu (自……起 / 以来)."
+    },
+    "explanation": "Một sự thay đổi (trời lạnh dần) kéo theo thay đổi khác (越来越少) → **随着**.",
+    "theoryTags": [
+      "ZH-GR-DANG-SUIZHE-DENG-L07"
+    ]
+  },
+  {
+    "id": "l07-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子是对的？",
+    "options": [
+      "中秋节左右，路上的车特别多。",
+      "我们大约八点能到车站。",
+      "他每天走三公里前后。",
+      "这座桥长左右两百米。"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Ngày lễ phải dùng 前后: 中秋节前后.",
+      "2": "Quãng đường là số lượng, dùng 左右: 三公里左右.",
+      "3": "左右 phải đứng sau số lượng: 两百米左右."
+    },
+    "explanation": "**大约** đứng trước mốc giờ là đúng.",
+    "theoryTags": [
+      "ZH-GR-APPROX-L07"
+    ]
+  },
+  {
+    "id": "l07-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "A：快点儿，电影七点开始！\nB：别着急，现在才六点，___。",
+    "options": [
+      "来不及了",
+      "差点儿迟到",
+      "只好不看了",
+      "还来得及"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Còn một tiếng, lại có 别着急, nên không phải \"không kịp\".",
+      "1": "差点儿迟到 kể chuyện đã qua, phim chưa chiếu.",
+      "2": "Không có lý do gì phải bỏ xem."
+    },
+    "explanation": "**别着急** + còn nhiều thời gian → **还来得及**.",
+    "theoryTags": [
+      "ZH-GR-LAIDEJI-L07"
+    ]
+  },
+  {
+    "id": "l07-q07",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "他说：“我差一点儿就赶上那班车了。” 这句话的意思是：",
+    "options": [
+      "他坐上了那班车",
+      "他很早就到了车站",
+      "他没坐上那班车",
+      "他不想坐那班车"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Nếu đã lên được thì phải nói 差点儿没赶上.",
+      "1": "Chỉ thiếu chút nữa mới kịp, tức là đến không sớm.",
+      "3": "Câu thể hiện sự tiếc nuối, nghĩa là rất muốn đi chuyến đó."
+    },
+    "explanation": "Việc mong muốn + **差一点儿就……了** → **không** thành công.",
+    "theoryTags": [
+      "ZH-GR-QIANWAN-CHADIAN-L07"
+    ]
+  },
+  {
+    "id": "l07-q08",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "前方正在修路，车辆___，请大家换一条路走。",
+    "options": [
+      "停止进入",
+      "停车进入",
+      "超过进入",
+      "路过进入"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "停车 là đỗ xe, không đi với động từ phía sau theo nghĩa \"ngừng\".",
+      "2": "超过 = vượt quá, không hợp nghĩa.",
+      "3": "路过 = đi ngang qua, không hợp với việc phải đổi đường."
+    },
+    "explanation": "Đường đang sửa nên xe **ngừng đi vào** (停止进入), phải đổi đường.",
+    "theoryTags": [
+      "ZH-VO-L07"
+    ]
+  },
+  {
+    "id": "l07-q09",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "山路很危险，开车的时候你___要小心。",
+    "accepted": [
+      "千万",
+      "一定"
+    ],
+    "explanation": "Lời dặn dò + 要小心 → **千万要小心** (一定要小心 cũng đúng).",
+    "theoryTags": [
+      "ZH-GR-QIANWAN-CHADIAN-L07"
+    ]
+  },
+  {
+    "id": "l07-q10",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "最后一班公共汽车开走了，我们只___走路回家。",
+    "accepted": [
+      "好",
+      "能"
+    ],
+    "explanation": "Không còn xe, không có lựa chọn khác → **只好** (cũng chấp nhận 只能).",
+    "theoryTags": [
+      "ZH-GR-ZHENGHAO-ZHIHAO-L07"
+    ]
+  },
+  {
+    "id": "l07-q11",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "我来不及这班地铁了。",
+      "等雨小一点儿，我们再走吧。",
+      "当他走到十字路口的时候，红灯亮了。",
+      "这个车位很正好。",
+      "春节前后，高速公路经常堵车。"
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Câu 2 đúng (等……再……). Câu 3 đúng (当……的时候). Câu 5 đúng (ngày lễ + 前后). Câu 1 sai vì 来不及 không nhận danh từ chỉ xe: 我赶不上这班地铁了. Câu 4 sai vì 正好 không đi với 很: 这个车位正好.",
+    "theoryTags": [
+      "ZH-GR-DANG-SUIZHE-DENG-L07",
+      "ZH-GR-LAIDEJI-L07",
+      "ZH-GR-APPROX-L07",
+      "ZH-GR-ZHENGHAO-ZHIHAO-L07"
+    ]
+  },
+  {
+    "id": "l07-q12",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "往右转",
+      "你",
+      "到了",
+      "就",
+      "十字路口"
+    ],
+    "accepted": [
+      [
+        "你",
+        "到了",
+        "十字路口",
+        "就",
+        "往右转"
+      ],
+      [
+        "到了",
+        "十字路口",
+        "你",
+        "就",
+        "往右转"
+      ]
+    ],
+    "explanation": "Chỉ đường: **到了 + địa điểm + 就 + 往右转**. Chủ ngữ 你 đứng đầu câu hoặc trước 就.",
+    "theoryTags": [
+      "ZH-VO-L07"
+    ]
+  },
+  {
+    "id": "l07-q13",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "只好",
+      "没有车位了",
+      "停在路边",
+      "他",
+      "把车"
+    ],
+    "accepted": [
+      [
+        "没有车位了",
+        "他",
+        "只好",
+        "把车",
+        "停在路边"
+      ]
+    ],
+    "explanation": "Nguyên nhân trước (没有车位了), rồi **chủ ngữ + 只好 + 把车 + 停在路边**.",
+    "theoryTags": [
+      "ZH-GR-ZHENGHAO-ZHIHAO-L07"
+    ]
+  },
+  {
+    "id": "l07-q14",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "越来越方便",
+      "的发展",
+      "随着",
+      "人们出行",
+      "交通"
+    ],
+    "accepted": [
+      [
+        "随着",
+        "交通",
+        "的发展",
+        "人们出行",
+        "越来越方便"
+      ]
+    ],
+    "explanation": "**随着 + 交通 + 的发展**，chủ ngữ vế sau + 越来越 + tính từ.",
+    "theoryTags": [
+      "ZH-GR-DANG-SUIZHE-DENG-L07"
+    ]
+  },
+  {
+    "id": "l07-q15",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "我",
+      "吃早饭",
+      "就",
+      "来不及",
+      "出门了"
+    ],
+    "accepted": [
+      [
+        "我",
+        "来不及",
+        "吃早饭",
+        "就",
+        "出门了"
+      ]
+    ],
+    "explanation": "Việc không kịp làm đặt sau 来不及: **我来不及吃早饭就出门了**.",
+    "theoryTags": [
+      "ZH-GR-LAIDEJI-L07"
+    ]
+  },
+  {
+    "id": "l07-q16",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "堵车",
+      "距离",
+      "换乘",
+      "准时",
+      "超过",
+      "对面"
+    ],
+    "prompt": "从这儿去机场，要在下一站___二号线。",
+    "answer": 2,
+    "explanation": "Đi tàu điện giữa đường phải đổi tuyến: **换乘二号线**.",
+    "theoryTags": [
+      "ZH-VO-L07"
+    ]
+  },
+  {
+    "id": "l07-q17",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "堵车",
+      "距离",
+      "换乘",
+      "准时",
+      "超过",
+      "对面"
+    ],
+    "prompt": "银行就在我们学校___，过了马路就到了。",
+    "answer": 5,
+    "explanation": "Manh mối 过了马路就到了 (qua đường là tới) → **对面**.",
+    "theoryTags": [
+      "ZH-VO-L07"
+    ]
+  },
+  {
+    "id": "l07-q18",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "堵车",
+      "距离",
+      "换乘",
+      "准时",
+      "超过",
+      "对面"
+    ],
+    "prompt": "上下班的时候这条路经常___，半个小时也走不了多远。",
+    "answer": 0,
+    "explanation": "Giờ tan tầm, nửa tiếng không đi được bao xa → **堵车**.",
+    "theoryTags": [
+      "ZH-VO-L07"
+    ]
+  },
+  {
+    "id": "l07-q19",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "堵车",
+      "距离",
+      "换乘",
+      "准时",
+      "超过",
+      "对面"
+    ],
+    "prompt": "我家___地铁站很近，走路五分钟就到了。",
+    "answer": 1,
+    "explanation": "Mẫu **A 距离 B 很近** (A cách B rất gần).",
+    "theoryTags": [
+      "ZH-VO-L07"
+    ]
+  },
+  {
+    "id": "l07-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "堵车",
+      "距离",
+      "换乘",
+      "准时",
+      "超过",
+      "对面"
+    ],
+    "prompt": "为了安全，这里的车速不能___每小时三十公里。",
+    "answer": 4,
+    "explanation": "Giới hạn tốc độ: **不能超过 + số** (không được vượt quá).",
+    "theoryTags": [
+      "ZH-VO-L07"
+    ]
+  },
+  {
+    "id": "l07-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "千万",
+      "正好",
+      "左右",
+      "来得及",
+      "只好",
+      "随着"
+    ],
+    "prompt": "A：你怎么知道我在这儿等车？\nB：我不知道，我开车回家___路过这儿。上车吧！",
+    "answer": 1,
+    "explanation": "Người B không biết trước, chỉ tình cờ đi qua → **正好**.",
+    "theoryTags": [
+      "ZH-GR-ZHENGHAO-ZHIHAO-L07",
+      "ZH-VO-L07"
+    ]
+  },
+  {
+    "id": "l07-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "千万",
+      "正好",
+      "左右",
+      "来得及",
+      "只好",
+      "随着"
+    ],
+    "prompt": "A：从你家到公司要多长时间？\nB：坐地铁四十分钟___。",
+    "answer": 2,
+    "explanation": "Sau số lượng thời gian dùng **左右**.",
+    "theoryTags": [
+      "ZH-GR-APPROX-L07",
+      "ZH-VO-L07"
+    ]
+  },
+  {
+    "id": "l07-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "千万",
+      "正好",
+      "左右",
+      "来得及",
+      "只好",
+      "随着"
+    ],
+    "prompt": "A：明天早上的飞机，你___别忘了带护照。\nB：放心吧，我已经放在包里了。",
+    "answer": 0,
+    "explanation": "Lời nhắc + 别忘了 → **千万别忘了**.",
+    "theoryTags": [
+      "ZH-GR-QIANWAN-CHADIAN-L07",
+      "ZH-VO-L07"
+    ]
+  },
+  {
+    "id": "l07-q24",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "千万",
+      "正好",
+      "左右",
+      "来得及",
+      "只好",
+      "随着"
+    ],
+    "prompt": "A：还有二十分钟火车就开了，我们走路去吗？\nB：走路肯定不行，打车去还___。",
+    "answer": 3,
+    "explanation": "Đi bộ thì không được, bắt taxi thì **还来得及** (vẫn kịp).",
+    "theoryTags": [
+      "ZH-GR-LAIDEJI-L07",
+      "ZH-VO-L07"
+    ]
+  },
+  {
+    "id": "l07-q25",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "千万",
+      "正好",
+      "左右",
+      "来得及",
+      "只好",
+      "随着"
+    ],
+    "prompt": "A：昨天你们是怎么回来的？\nB：没有大巴了，我们___在那儿住了一个晚上。",
+    "answer": 4,
+    "explanation": "Hết xe nên đành ngủ lại → **只好**.",
+    "theoryTags": [
+      "ZH-GR-ZHENGHAO-ZHIHAO-L07",
+      "ZH-VO-L07"
+    ]
+  },
+  {
+    "id": "l07-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文一",
+    "passage": "各位乘客请注意：因为前方正在修路，自本月十号起，八路公共汽车不再经过中心医院。要去医院的乘客，请在书店站下车，然后换乘十五路。给您带来的不方便，请您原谅。",
+    "questions": [
+      {
+        "id": "l07-q26-1",
+        "prompt": "★ 十号以后，坐八路车去中心医院的人应该怎么办？",
+        "options": [
+          "在医院门口下车",
+          "一直坐到最后一站",
+          "改坐地铁",
+          "在书店站换十五路"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Từ ngày 10 xe số 8 không còn đi qua bệnh viện.",
+          "1": "Đoạn văn không bảo đi đến bến cuối.",
+          "2": "Đoạn văn chỉ nói đổi sang xe 15, không nhắc tàu điện ngầm."
+        },
+        "explanation": "请在书店站下车，然后换乘十五路 → xuống ở bến hiệu sách rồi đổi sang tuyến 15.",
+        "theoryTags": [
+          "ZH-GR-ZI-YOU-L07",
+          "ZH-VO-L07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l07-q27",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文二",
+    "passage": "很多人以为开车出门一定比坐地铁快，其实不一定。在大城市里，早上八点前后路上的车最多，十公里的路常常要开一个小时左右。到了公司附近，还要花时间找车位。坐地铁虽然人多，有时候还要换乘，但是很准时，什么时候能到，出门以前就可以算好。所以，越来越多的人上班时选择把车留在家里。",
+    "questions": [
+      {
+        "id": "l07-q27-1",
+        "prompt": "★ 作者认为坐地铁的好处是什么？",
+        "options": [
+          "到达时间容易知道",
+          "车上人很少",
+          "从来不用换乘",
+          "车票非常便宜"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đoạn văn nói ngược lại: 坐地铁虽然人多.",
+          "2": "有时候还要换乘 → đôi khi vẫn phải đổi tuyến.",
+          "3": "Đoạn văn không nhắc giá vé."
+        },
+        "explanation": "很准时，什么时候能到，出门以前就可以算好 → biết trước được giờ đến.",
+        "theoryTags": [
+          "ZH-VO-L07"
+        ]
+      },
+      {
+        "id": "l07-q27-2",
+        "prompt": "★ 根据这段话，可以知道什么？",
+        "options": [
+          "开车一定比坐地铁快",
+          "早上八点前后容易堵车",
+          "公司附近停车很方便",
+          "很多人打算买新车"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Câu đầu bác bỏ ý này: 其实不一定.",
+          "2": "还要花时间找车位 → đỗ xe không tiện.",
+          "3": "Đoạn văn nói người ta để xe ở nhà, không nói mua xe mới."
+        },
+        "explanation": "早上八点前后路上的车最多，十公里要开一个小时左右 → quanh 8 giờ sáng đường đông, đi rất chậm.",
+        "theoryTags": [
+          "ZH-GR-APPROX-L07",
+          "ZH-VO-L07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l07-q28",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "第一次一个人坐动车",
+    "passage": "上个月我第一次一个人坐动车去南部看朋友。车票上写的是九点十分开车，我八点出门，心想时间一定够。没想到路过一座桥的时候，前面出了事，车一点儿也走不动。司机告诉我，等交警处理完，可能要半个小时以后了。我只好下车，一边走一边用手机查路，最后在附近找到了地铁站。当我跑进动车站的时候，离开车只有五分钟了，我差点儿没赶上。坐下以后我才发现，早饭还在出租车上呢！从那次起，我出远门总是提前很长时间出发。",
+    "questions": [
+      {
+        "id": "l07-q28-1",
+        "prompt": "★ “我”为什么下了出租车？",
+        "options": [
+          "出租车费太贵了",
+          "想去附近吃早饭",
+          "前面出事，车走不动",
+          "司机不认识路"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn văn không nhắc giá tiền.",
+          "1": "Bữa sáng bị để quên trên taxi, không phải lý do xuống xe.",
+          "3": "Người tra đường bằng điện thoại là \"tôi\", không nói tài xế không biết đường."
+        },
+        "explanation": "前面出了事，车一点儿也走不动 + 我只好下车 → vì phía trước xảy ra sự cố, xe không nhúc nhích.",
+        "theoryTags": [
+          "ZH-GR-ZHENGHAO-ZHIHAO-L07"
+        ]
+      },
+      {
+        "id": "l07-q28-2",
+        "prompt": "★ 关于那趟动车，下面哪个是对的？",
+        "options": [
+          "“我”没坐上",
+          "“我”坐上了",
+          "开车时间晚了半个小时",
+          "八点十分开车"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "差点儿没赶上 nghĩa là suýt lỡ nhưng đã kịp.",
+          "2": "Nửa tiếng là thời gian đường bị tắc chờ cảnh sát, không phải tàu hoãn.",
+          "3": "Vé ghi 九点十分."
+        },
+        "explanation": "我差点儿没赶上 + 坐下以后 → đã lên tàu và ngồi vào chỗ.",
+        "theoryTags": [
+          "ZH-GR-QIANWAN-CHADIAN-L07"
+        ]
+      },
+      {
+        "id": "l07-q28-3",
+        "prompt": "★ 这件事以后，“我”有什么变化？",
+        "options": [
+          "出远门时很早就出发",
+          "不再坐动车了",
+          "每次都在家吃早饭",
+          "只坐地铁，不坐出租车"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không nói bỏ đi tàu cao tốc.",
+          "2": "Đoạn văn không nói thay đổi thói quen ăn sáng.",
+          "3": "Không nói chỉ đi tàu điện ngầm."
+        },
+        "explanation": "从那次起，我出远门总是提前很长时间出发.",
+        "theoryTags": [
+          "ZH-VO-L07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l07-q29",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "几年以前，从我的老家到城里很不方便。那时候没有公路，[1]。后来，家乡修了高速公路和一座大桥。随着交通条件的改变，[2]。现在，村里人早上把新鲜的水果送到城里，中午就能回家了。不过，爷爷常常提醒我们：“路好了，车也快了，[3]。”",
+    "options": [
+      "过马路的时候千万要小心",
+      "去一次城里要走半天",
+      "村里人的生活也越来越好了"
+    ],
+    "answers": [
+      1,
+      2,
+      0
+    ],
+    "explanation": "[1] Không có đường bộ nên đi vào thành phố mất nửa ngày: 去一次城里要走半天. [2] Sau **随着……的改变** cần một thay đổi theo chiều hướng mới: 生活也越来越好了. [3] Đường tốt, xe chạy nhanh → lời ông dặn: **千万要小心**.",
+    "theoryTags": [
+      "ZH-GR-DANG-SUIZHE-DENG-L07",
+      "ZH-GR-QIANWAN-CHADIAN-L07"
+    ]
+  },
+  {
+    "id": "l07-q30",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "堵车",
+    "imageAlt": "Một con đường đầy ô tô đứng yên, người lái xe nhìn đồng hồ với vẻ sốt ruột.",
+    "sampleAnswers": [
+      "路上堵车很厉害，他担心上班迟到。",
+      "因为堵车，我等了半个小时还没到公司。"
+    ],
+    "explanation": "Tình huống: đường đầy xe, người lái sốt ruột nhìn đồng hồ. **堵车** không nhận tân ngữ; hãy viết một câu có nguyên nhân hoặc kết quả (怕迟到, 只好等).",
+    "theoryTags": [
+      "ZH-VO-L07"
+    ]
+  },
+  {
+    "id": "l07-q31",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "来不及",
+    "imageAlt": "Một người vừa chạy ra khỏi nhà, tay cầm bánh mì, đồng hồ trên tường chỉ gần 8 giờ.",
+    "sampleAnswers": [
+      "他起得太晚了，来不及吃早饭就出门了。",
+      "快八点了，她来不及在家吃早饭，只好在路上吃。"
+    ],
+    "explanation": "Dùng **来不及 + động từ** (吃早饭). Thêm nguyên nhân (起晚了) để câu đầy đủ.",
+    "theoryTags": [
+      "ZH-GR-LAIDEJI-L07"
+    ]
+  }
+]

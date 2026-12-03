@@ -1,0 +1,60 @@
+[
+  {
+    "id": "hsk-m1-w2-01",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.writing.W2",
+    "prompt": "请写一篇不少于80字的短文，介绍一次别人帮助你的经历。",
+    "minChars": 80,
+    "requiredPoints": [
+      "当时是什么时候、你遇到了什么问题",
+      "谁帮助了你，他是怎么做的",
+      "这件事给你的感受或影响"
+    ],
+    "modelAnswers": [
+      {
+        "band": 9,
+        "text": "去年夏天，我一个人去北京旅行。有一天晚上，我迷了路，手机也没电了，心里特别着急。这时，一位阿姨看到了我。她不但耐心地告诉我怎么走，还担心我找不到，一直陪我走到宾馆门口。我想请她喝杯饮料，她却笑着拒绝了。虽然我们只见过这一次面，但是她让我感到很温暖。从那以后，遇到需要帮助的人，我也会主动去帮忙。",
+        "notes": "Đủ ba ý, trình tự rõ (thời gian - khó khăn - người giúp - cảm nhận). Dùng liên từ tự nhiên 不但……还, ……却, 虽然……但是, 从那以后; có chi tiết cụ thể và câu kết nâng ý."
+      },
+      {
+        "band": 6.5,
+        "text": "上个月，我的电脑坏了。那天我有很多作业要做，所以我很着急。我的同学小王知道了这件事，就来我家帮我看电脑。他看了一个小时，最后电脑修好了。我很高兴，请他吃了晚饭。小王是一个很好的人，我很感谢他。以后他有问题，我也要帮助他。我觉得有这样的朋友很好。",
+        "notes": "Đủ ý và đúng ngữ pháp nhưng câu ngắn, đơn giản, từ vựng chủ yếu cấp thấp; cảm nhận còn chung chung (很好, 很感谢), ít liên kết giữa các câu ngoài 所以, 就."
+      }
+    ],
+    "theoryTags": [
+      "ZH-SK-HSK4-W2"
+    ]
+  },
+  {
+    "id": "hsk-m2-w2-01",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.writing.W2",
+    "prompt": "请写一篇不少于80字的短文，介绍一下你最喜欢的一项运动。",
+    "minChars": 80,
+    "requiredPoints": [
+      "说明你最喜欢什么运动",
+      "说说你一般什么时候、在哪儿、和谁一起做这项运动",
+      "说明你喜欢它的原因或者它给你带来的好处"
+    ],
+    "modelAnswers": [
+      {
+        "band": 9,
+        "text": "我最喜欢的运动是打羽毛球。每个周末的上午，我都会和两三个朋友去家附近的体育馆打一个多小时。刚开始的时候，我打得很不好，常常接不到球。后来经过不断练习，水平提高了很多。打羽毛球不但能锻炼身体，而且能让我放松心情。更重要的是，我因为它认识了不少新朋友。所以，不管多忙，我都会坚持下去。",
+        "notes": "Đủ ba ý, bố cục rõ: giới thiệu môn thể thao, thói quen, quá trình tiến bộ, lợi ích và kết luận. Dùng tự nhiên các cấu trúc “刚开始……后来……”, “不但……而且……”, “不管……都……”."
+      },
+      {
+        "band": 6.5,
+        "text": "我最喜欢的运动是跑步。我每天早上在公园跑步，有时候和我的哥哥一起跑，有时候我自己跑。跑步很简单，不用花很多钱。我喜欢跑步，因为跑步对身体很好。以前我常常生病，现在我很少生病了。跑步以后我觉得很舒服，一天的心情也很好。我希望你也喜欢跑步。",
+        "notes": "Đủ ý và đủ số chữ, ít lỗi, nhưng câu ngắn, lặp “跑步” và “很” nhiều, ít từ nối nên đoạn văn còn rời."
+      }
+    ],
+    "theoryTags": [
+      "ZH-SK-HSK4-W2"
+    ]
+  }
+]

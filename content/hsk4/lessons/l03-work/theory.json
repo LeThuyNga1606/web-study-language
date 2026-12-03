@@ -1,0 +1,392 @@
+[
+  {
+    "id": "ZH-GR-TIME-ADV-L03",
+    "lessonId": "l03-work",
+    "kind": "grammar",
+    "group": "Phó từ (副词)",
+    "title": "Phó từ thời gian: 按时, 从来/从, 赶紧, 赶快, 已, 忽然, 将, 将要, 本来",
+    "anchor": "pho-tu-thoi-gian",
+    "summary": "Phó từ thời gian đứng **trước động từ**: 按时 (đúng hạn), 从来/从 + phủ định (xưa nay), 赶紧/赶快 (làm ngay), 忽然 (bỗng), 已 (đã), 将/将要 (sẽ, sắp), 本来 (vốn dĩ).",
+    "intro": "Bạn đã biết 已经, 马上, 一直. Cấp 4 thêm một nhóm phó từ thời gian rất hay gặp trong chuyện công sở. Người Việt thường mắc hai lỗi: đặt phó từ **sau động từ** theo trật tự \"hoàn thành đúng hạn\", và dùng **从来** mà quên phủ định.",
+    "forms": [
+      { "label": "Vị trí chung", "pattern": "Chủ ngữ + phó từ thời gian + (phủ định) + Động từ" },
+      { "label": "Xưa nay", "pattern": "从来 / 从 + 不 + V ; 从来 / 从 + 没(有) + V + 过" },
+      { "label": "Vốn dĩ", "pattern": "本来 + A，可是/但是/后来 + B" },
+      { "label": "Thúc giục", "pattern": "(你) + 赶紧 / 赶快 + V + (吧)" },
+      { "label": "Tương lai (văn viết)", "pattern": "Chủ ngữ + 将 / 将要 + V" }
+    ],
+    "usage": [
+      "**按时**: đúng giờ, đúng thời hạn đã định (按时上班, 按时完成任务, 按时吃药).",
+      "**从来 / 从**: nói thói quen hay trải nghiệm từ trước đến nay, chủ yếu dùng trong câu phủ định. **从** (không có 来) là cách nói gọn: 从不, 从没.",
+      "**赶紧 / 赶快**: mau chóng làm ngay vì gấp; hai từ thường thay nhau được. Hay gặp trong câu đề nghị, thúc giục; không dùng để tả tốc độ (跑得很快 không đổi thành 赶快).",
+      "**忽然**: sự việc xảy ra bất ngờ, đứng trước động từ hoặc đầu câu.",
+      "**本来**: lúc đầu định / vốn như vậy; vế sau thường cho biết tình hình đã khác.",
+      "**已** = 已经 (gọn, trang trọng); **将 / 将要** = sẽ, sắp, hay thấy trong thông báo, tin tức, bài đọc."
+    ],
+    "examples": [
+      { "text": "请大家按时参加明天的会议。", "pinyin": "Qǐng dàjiā ànshí cānjiā míngtiān de huìyì.", "translation": "Mời mọi người tham dự đúng giờ cuộc họp ngày mai." },
+      { "text": "王师傅工作二十年，从来没请过假。", "pinyin": "Wáng shīfu gōngzuò èrshí nián, cónglái méi qǐngguo jià.", "translation": "Thầy Vương đi làm hai mươi năm, chưa từng xin nghỉ." },
+      { "text": "我本来打算今天休息，可是忽然接到了一个任务。", "pinyin": "Wǒ běnlái dǎsuàn jīntiān xiūxi, kěshì hūrán jiēdàole yí ge rènwu.", "translation": "Tôi vốn định hôm nay nghỉ, nhưng bỗng nhận được một nhiệm vụ." },
+      { "text": "经理在找你，你赶紧去吧。", "pinyin": "Jīnglǐ zài zhǎo nǐ, nǐ gǎnjǐn qù ba.", "translation": "Giám đốc đang tìm bạn, mau đi đi." },
+      { "text": "新工厂将要在明年正式开工。", "pinyin": "Xīn gōngchǎng jiāngyào zài míngnián zhèngshì kāigōng.", "translation": "Nhà máy mới sẽ chính thức đi vào sản xuất vào năm sau." },
+      { "text": "会议时间已改，请注意查看。", "pinyin": "Huìyì shíjiān yǐ gǎi, qǐng zhùyì chákàn.", "translation": "Giờ họp đã đổi, xin chú ý kiểm tra." }
+    ],
+    "contrasts": [
+      { "title": "忽然 vs 突然", "text": "Nghĩa gần nhau. **忽然** là phó từ, chỉ đứng làm trạng ngữ. **突然** còn là tính từ: 很突然, 这件事太突然了 (không nói 很忽然)." },
+      { "title": "本来 vs 从来", "text": "**本来** = vốn dĩ, lúc đầu (nay có thể đã khác). **从来** = xưa nay luôn như thế, thường kèm phủ định. 我本来不喜欢加班 (lúc đầu không thích) khác 我从来不加班 (xưa nay không tăng ca)." },
+      { "title": "按时 vs 按照", "text": "**按时** là phó từ, đứng trước động từ, không cần tân ngữ. **按照** là giới từ, phải có danh từ theo sau: 按照时间表工作." }
+    ],
+    "commonErrors": [
+      { "wrong": "他从来迟到。", "right": "他从来不迟到。", "explain": "从来 trong khẩu ngữ thông thường cần đi với phủ định 不 hoặc 没." },
+      { "wrong": "我们要完成任务按时。", "right": "我们要按时完成任务。", "explain": "按时 là trạng ngữ, đứng **trước** động từ. Người Việt hay đặt cuối câu như \"hoàn thành đúng hạn\"." },
+      { "wrong": "这个消息很忽然。", "right": "这个消息很突然。", "explain": "忽然 là phó từ, không đi sau 很 làm vị ngữ." },
+      { "wrong": "我从来不去过北京。", "right": "我从来没去过北京。", "explain": "Nói trải nghiệm với **过** thì phủ định bằng **没**, không dùng 不." }
+    ],
+    "examTip": "**Đọc P1**: thấy 不 / 没…过 ngay sau chỗ trống → nghĩ đến **从来**; thấy vế sau có 可是 / 后来 → nghĩ đến **本来**; câu kết bằng 吧 giục giã → **赶紧 / 赶快**.",
+    "scoringPhrases": ["我本来打算……，可是……", "我从来没……过。", "一定按时完成任务。"],
+    "quiz": [
+      { "id": "l03-tq-01", "type": "single_choice", "skill": "grammar", "difficulty": 2, "prompt": "我在这儿工作三年了，___没见过这样的事。", "options": ["赶紧", "按时", "从来", "将要"], "answer": 2, "optionNotes": { "0": "赶紧 dùng để giục làm ngay, không đi với 没…过.", "1": "按时 = đúng giờ, không hợp nghĩa.", "3": "将要 nói việc tương lai, mâu thuẫn với 没见过." }, "explanation": "**从来没……过** = từ trước đến nay chưa từng.", "theoryTags": ["ZH-GR-TIME-ADV-L03"] },
+      { "id": "l03-tq-02", "type": "true_false", "skill": "grammar", "difficulty": 2, "statement": "Câu 「请你把材料交上来按时。」 đúng ngữ pháp.", "answer": false, "explanation": "按时 phải đứng trước cụm động từ: 请你按时把材料交上来。", "theoryTags": ["ZH-GR-TIME-ADV-L03"] },
+      { "id": "l03-tq-03", "type": "single_choice", "skill": "grammar", "difficulty": 3, "prompt": "他___想当律师，后来却当了记者。", "options": ["本来", "忽然", "赶快", "按时"], "answer": 0, "optionNotes": { "1": "忽然 chỉ sự bất ngờ, không đối lập với 后来 theo kiểu dự định ban đầu.", "2": "赶快 dùng để giục làm ngay.", "3": "按时 = đúng giờ." }, "explanation": "**本来**…后来…: dự định ban đầu khác kết quả về sau.", "theoryTags": ["ZH-GR-TIME-ADV-L03"] }
+    ]
+  },
+  {
+    "id": "ZH-GR-ZUOWEI-ANZHAO-L03",
+    "lessonId": "l03-work",
+    "kind": "grammar",
+    "group": "Giới từ (介词)",
+    "title": "Giới từ chỉ tư cách và căn cứ: 作为, 按, 按照",
+    "anchor": "zuowei-an-anzhao",
+    "summary": "**作为** + thân phận = với tư cách là. **按 / 按照** + quy định, kế hoạch, yêu cầu = theo, căn cứ theo.",
+    "intro": "Tiếng Việt nói \"là một quản lý, tôi…\" và \"theo quy định…\". Tiếng Trung dùng **作为** cho tư cách của người/vật, còn **按 / 按照** cho tiêu chuẩn để làm theo. Cả hai cụm thường đứng đầu câu hoặc ngay trước động từ.",
+    "forms": [
+      { "label": "Tư cách", "pattern": "作为 + (一名/一个) + thân phận，Chủ ngữ + ……" },
+      { "label": "Căn cứ", "pattern": "按照 + danh từ (规定/要求/计划)，Chủ ngữ + V" },
+      { "label": "Dạng gọn", "pattern": "按 + danh từ (时间/计划/规定) + V" },
+      { "label": "Coi là", "pattern": "把 + A + 作为 + B" }
+    ],
+    "usage": [
+      "Sau **作为** là thân phận; chủ ngữ của câu chính phải là **người/vật mang thân phận đó** (作为老师，我…).",
+      "**按照** đi với danh từ từ hai âm tiết trở lên: 按照规定, 按照经理的要求.",
+      "**按** đi được với cả từ đơn lẫn từ dài: 按时间, 按人数, 按计划.",
+      "**作为** còn làm động từ \"lấy làm, coi là\": 我把学汉语作为一个爱好.",
+      "Muốn nói \"theo ý kiến của tôi\" dùng 我认为 / 在我看来, không dùng 按照我."
+    ],
+    "examples": [
+      { "text": "作为部门负责人，我应该对这件事负责。", "pinyin": "Zuòwéi bùmén fùzérén, wǒ yīnggāi duì zhè jiàn shì fùzé.", "translation": "Là người phụ trách bộ phận, tôi nên chịu trách nhiệm về việc này." },
+      { "text": "请按照要求填写表格。", "pinyin": "Qǐng ànzhào yāoqiú tiánxiě biǎogé.", "translation": "Vui lòng điền biểu mẫu theo yêu cầu." },
+      { "text": "工资按工作时间计算。", "pinyin": "Gōngzī àn gōngzuò shíjiān jìsuàn.", "translation": "Tiền lương được tính theo thời gian làm việc." },
+      { "text": "作为一名新员工，他有很多东西要学。", "pinyin": "Zuòwéi yì míng xīn yuángōng, tā yǒu hěn duō dōngxi yào xué.", "translation": "Là một nhân viên mới, anh ấy có nhiều điều cần học." },
+      { "text": "公司把服务态度作为一个重要的标准。", "pinyin": "Gōngsī bǎ fúwù tàidu zuòwéi yí ge zhòngyào de biāozhǔn.", "translation": "Công ty coi thái độ phục vụ là một tiêu chuẩn quan trọng." }
+    ],
+    "contrasts": [
+      { "title": "作为 vs 按照", "text": "**作为** trả lời câu hỏi \"với tư cách gì?\" (作为经理). **按照** trả lời \"làm theo cái gì?\" (按照经理的要求)." },
+      { "title": "按 vs 按照", "text": "Nghĩa giống nhau. **按照** trang trọng hơn và không đi với từ đơn âm tiết (không nói 按照时, 按照人 thay cho 按时, 按人)." }
+    ],
+    "commonErrors": [
+      { "wrong": "作为公司的规定，我们八点上班。", "right": "按照公司的规定，我们八点上班。", "explain": "规定 là căn cứ để làm theo, không phải thân phận của \"chúng tôi\"." },
+      { "wrong": "按照一个医生，他每天都很忙。", "right": "作为一个医生，他每天都很忙。", "explain": "医生 là tư cách của chủ ngữ → dùng 作为." },
+      { "wrong": "请大家按照时到公司。", "right": "请大家按时到公司。", "explain": "按照 không ghép với từ đơn âm tiết 时; \"đúng giờ\" là phó từ 按时." }
+    ],
+    "examTip": "**Đọc P1**: sau chỗ trống là **规定 / 要求 / 计划** → 按照; là **một chức danh, thân phận** rồi dấu phẩy → 作为.",
+    "scoringPhrases": ["作为一名学生，我认为……", "按照公司的规定，……"],
+    "quiz": [
+      { "id": "l03-tq-04", "type": "single_choice", "skill": "grammar", "difficulty": 2, "prompt": "___一名记者，他对新闻特别关心。", "options": ["按照", "作为", "按时", "根据"], "answer": 1, "optionNotes": { "0": "按照 đi với quy định, yêu cầu, không đi với thân phận.", "2": "按时 là phó từ, không đứng trước danh từ chỉ người.", "3": "根据 chỉ căn cứ (tin tức, số liệu), không chỉ tư cách." }, "explanation": "**作为 + thân phận** = với tư cách là.", "theoryTags": ["ZH-GR-ZUOWEI-ANZHAO-L03"] },
+      { "id": "l03-tq-05", "type": "fill_blank", "skill": "grammar", "difficulty": 2, "prompt": "请你___照经理的要求把文件改一下。", "accepted": ["按"], "explanation": "**按照** + yêu cầu của ai = làm theo yêu cầu đó.", "theoryTags": ["ZH-GR-ZUOWEI-ANZHAO-L03"] }
+    ]
+  },
+  {
+    "id": "ZH-GR-BA-VV-L03",
+    "lessonId": "l03-work",
+    "kind": "grammar",
+    "group": "Câu đặc biệt (特殊句式)",
+    "title": "Câu chữ 把 (1): 把 + O + V (一/了) V",
+    "anchor": "ba-dong-tu-lap",
+    "summary": "Đưa tân ngữ **xác định** lên trước và lặp động từ: 把 + O + V一V / V了V / ABAB — làm thử, làm một chút, giọng nhẹ nhàng.",
+    "intro": "Câu chữ **把** nói rõ ta **xử lý một đối tượng cụ thể** ra sao. Động từ sau 把 không được đứng trơ trọi; một cách đơn giản để \"hoàn chỉnh\" nó là **lặp động từ**.",
+    "forms": [
+      { "label": "Chưa làm (đề nghị)", "pattern": "Chủ ngữ + 把 + O + V + (一) + V" },
+      { "label": "Đã làm", "pattern": "Chủ ngữ + 把 + O + V + 了 + V" },
+      { "label": "Động từ hai âm tiết", "pattern": "Chủ ngữ + 把 + O + ABAB (收拾收拾, 整理整理)" }
+    ],
+    "usage": [
+      "Tân ngữ sau 把 phải là thứ **người nghe biết là cái nào** (这份文件, 你的经历), không dùng 一个…… chung chung.",
+      "**V一V**: đề nghị làm thử, làm nhanh (看一看, 改一改). Có thể bỏ 一: 看看.",
+      "**V了V**: hành động ngắn đã xảy ra (看了看, 想了想).",
+      "Động từ hai âm tiết lặp theo **ABAB** và không chèn 一.",
+      "Phó từ, năng nguyện động từ, phủ định đứng **trước 把**: 你应该把…, 请先把…."
+    ],
+    "examples": [
+      { "text": "请你把这份文件看一看。", "pinyin": "Qǐng nǐ bǎ zhè fèn wénjiàn kàn yi kàn.", "translation": "Nhờ bạn xem qua văn bản này." },
+      { "text": "下班前把办公室收拾收拾。", "pinyin": "Xiàbān qián bǎ bàngōngshì shōushi shōushi.", "translation": "Trước khi tan làm hãy dọn dẹp văn phòng một chút." },
+      { "text": "经理把我的表格看了看，没说什么。", "pinyin": "Jīnglǐ bǎ wǒ de biǎogé kànle kàn, méi shuō shénme.", "translation": "Giám đốc xem qua biểu mẫu của tôi, không nói gì." },
+      { "text": "面试以前，你应该把自己的经历想一想。", "pinyin": "Miànshì yǐqián, nǐ yīnggāi bǎ zìjǐ de jīnglì xiǎng yi xiǎng.", "translation": "Trước khi phỏng vấn, bạn nên nghĩ lại quá trình của mình." }
+    ],
+    "contrasts": [
+      { "title": "Câu thường vs câu 把", "text": "看一看这份文件 (bảo xem) và 把这份文件看一看 (nhấn mạnh xử lý **văn bản này**) đều đúng. Khi đối tượng đã xác định và đang bàn cách xử lý, tiếng Trung hay dùng 把." }
+    ],
+    "commonErrors": [
+      { "wrong": "请你把这份文件看。", "right": "请你把这份文件看一看。", "explain": "Động từ trong câu 把 không đứng một mình; cần lặp lại, thêm 了 hoặc bổ ngữ." },
+      { "wrong": "你把房间收拾一收拾吧。", "right": "你把房间收拾收拾吧。", "explain": "Động từ hai âm tiết lặp ABAB, **không** chèn 一." },
+      { "wrong": "我把材料应该检查检查。", "right": "我应该把材料检查检查。", "explain": "Năng nguyện động từ 应该 phải đứng **trước** 把." }
+    ],
+    "examTip": "**Viết P1** và câu sắp xếp: trật tự cố định là **chủ ngữ → (请/应该/先) → 把 + đồ vật → động từ lặp**.",
+    "scoringPhrases": ["请您把我的材料看一看。", "我先把工作安排安排。"],
+    "quiz": [
+      { "id": "l03-tq-06", "type": "single_choice", "skill": "grammar", "difficulty": 2, "prompt": "Chọn câu **đúng**:", "options": ["你把这张表看。", "你看一看把这张表。", "你把这张表看一看。", "你这张表把看一看。"], "answer": 2, "optionNotes": { "0": "Động từ đứng trơ trọi sau tân ngữ.", "1": "把 + tân ngữ phải đứng trước động từ.", "3": "把 phải đứng trước tân ngữ." }, "explanation": "**Chủ ngữ + 把 + O + V一V**.", "theoryTags": ["ZH-GR-BA-VV-L03"] },
+      { "id": "l03-tq-07", "type": "true_false", "skill": "grammar", "difficulty": 2, "statement": "Câu 「我们把计划讨论讨论吧。」 đúng ngữ pháp.", "answer": true, "explanation": "Động từ hai âm tiết 讨论 lặp ABAB, tân ngữ 计划 đã xác định trong ngữ cảnh.", "theoryTags": ["ZH-GR-BA-VV-L03"] }
+    ]
+  },
+  {
+    "id": "ZH-GR-BA-LE-L03",
+    "lessonId": "l03-work",
+    "kind": "grammar",
+    "group": "Câu đặc biệt (特殊句式)",
+    "title": "Câu chữ 把 (2): 把 + O + V + 了",
+    "anchor": "ba-dong-tu-le",
+    "summary": "Với động từ tự mang nghĩa **kết quả / mất đi** (丢, 忘, 卖, 关, 花, 辞), chỉ cần thêm **了**: 把 + O + V + 了.",
+    "intro": "Một số động từ khi thêm **了** là đã đủ cho biết đối tượng bị thay đổi: mất, quên, bán đi, tắt, tiêu hết, bỏ. Đây là dạng 把 ngắn nhất và rất hay dùng trong lời dặn.",
+    "forms": [
+      { "label": "Đã xảy ra", "pattern": "Chủ ngữ + 把 + O + V + 了" },
+      { "label": "Lời dặn", "pattern": "别 + 把 + O + V + 了" },
+      { "label": "Yêu cầu", "pattern": "请 / 先 + 把 + O + V + 了" }
+    ],
+    "usage": [
+      "Động từ phải **làm đối tượng thay đổi**: 丢, 忘, 卖, 扔, 关, 吃, 喝, 花, 辞, 还.",
+      "Động từ chỉ tâm lý, cảm giác, tồn tại (喜欢, 知道, 觉得, 有, 是) **không** dùng trong câu 把.",
+      "Phủ định **别 / 没** đặt trước 把: 别把钥匙丢了, 我没把这件事忘了.",
+      "**了** ở đây gắn với kết quả, vì vậy dùng được cả trong lời dặn về việc chưa xảy ra (别把…忘了)."
+    ],
+    "examples": [
+      { "text": "他把那份工作辞了。", "pinyin": "Tā bǎ nà fèn gōngzuò cí le.", "translation": "Anh ấy đã nghỉ công việc đó." },
+      { "text": "你别把明天的面试忘了。", "pinyin": "Nǐ bié bǎ míngtiān de miànshì wàng le.", "translation": "Bạn đừng quên buổi phỏng vấn ngày mai." },
+      { "text": "我不小心把经理的文件丢了。", "pinyin": "Wǒ bù xiǎoxīn bǎ jīnglǐ de wénjiàn diū le.", "translation": "Tôi sơ ý làm mất văn bản của giám đốc." },
+      { "text": "下班时请把打印机关了。", "pinyin": "Xiàbān shí qǐng bǎ dǎyìnjī guān le.", "translation": "Khi tan làm xin hãy tắt máy in." },
+      { "text": "他一个星期就把一个月的工资花了。", "pinyin": "Tā yí ge xīngqī jiù bǎ yí ge yuè de gōngzī huā le.", "translation": "Mới một tuần anh ấy đã tiêu hết lương cả tháng." }
+    ],
+    "contrasts": [
+      { "title": "把 (1) vs 把 (2)", "text": "**把…看一看**: làm một chút, làm thử, đối tượng không đổi nhiều. **把…卖了**: nhấn mạnh **kết quả** đối tượng không còn như trước." }
+    ],
+    "commonErrors": [
+      { "wrong": "我把这个工作喜欢了。", "right": "我喜欢上了这个工作。", "explain": "喜欢 là động từ tâm lý, không xử lý, thay đổi đối tượng nên không dùng 把." },
+      { "wrong": "我把今天的任务没做完。", "right": "我没把今天的任务做完。", "explain": "Phủ định 没 phải đứng **trước** 把. Người Việt hay đặt \"chưa\" ngay trước động từ." },
+      { "wrong": "别把钥匙丢。", "right": "别把钥匙丢了。", "explain": "Thiếu 了, động từ trong câu 把 không đứng một mình." }
+    ],
+    "examTip": "**Đọc P1 / Viết P1**: câu dặn dò có **别把……了** rất phổ biến. Khi tự đặt câu, chọn động từ 忘 / 丢 / 关 là an toàn nhất.",
+    "scoringPhrases": ["别把这么重要的事忘了。", "我把以前的工作辞了。"],
+    "quiz": [
+      { "id": "l03-tq-08", "type": "single_choice", "skill": "grammar", "difficulty": 2, "prompt": "Chọn câu **đúng**:", "options": ["别把会议时间忘了。", "把会议时间别忘了。", "别忘把会议时间了。", "别把会议时间忘。"], "answer": 0, "optionNotes": { "1": "别 phải đứng trước 把.", "2": "Động từ 忘 phải đứng sau tân ngữ của 把.", "3": "Thiếu 了 sau động từ." }, "explanation": "**别 + 把 + O + V + 了**.", "theoryTags": ["ZH-GR-BA-LE-L03"] },
+      { "id": "l03-tq-09", "type": "true_false", "skill": "grammar", "difficulty": 2, "statement": "Câu 「我把这件事知道了。」 đúng ngữ pháp.", "answer": false, "explanation": "知道 không làm đối tượng thay đổi nên không dùng 把. Nói: 我知道这件事了。", "theoryTags": ["ZH-GR-BA-LE-L03"] }
+    ]
+  },
+  {
+    "id": "ZH-GR-JIANYU-L03",
+    "lessonId": "l03-work",
+    "kind": "grammar",
+    "group": "Câu đặc biệt (特殊句式)",
+    "title": "Câu kiêm ngữ nhận, chọn: 收/选 + người + 做/当/为 + thân phận",
+    "anchor": "cau-kiem-ngu-chon",
+    "summary": "**选他当经理**: người đứng giữa vừa là tân ngữ của 收/选, vừa là chủ thể của 做/当/为.",
+    "intro": "Tiếng Việt nói \"bầu anh ấy làm trưởng phòng\", \"nhận cô ấy làm học trò\". Tiếng Trung có trật tự gần giống, nhưng **không được bỏ 做/当/为** và không thay bằng 是.",
+    "forms": [
+      { "label": "Chọn, bầu", "pattern": "Chủ ngữ + 选 + người + 当 / 做 / 为 + chức vụ" },
+      { "label": "Thu nhận", "pattern": "Chủ ngữ + 收 + người + 做 / 当 / 为 + thân phận" },
+      { "label": "Đã hoàn thành", "pattern": "Chủ ngữ + 选了 + người + 当 + chức vụ" }
+    ],
+    "usage": [
+      "**当 / 做** dùng trong khẩu ngữ; **为** trang trọng hơn.",
+      "**了** (nếu cần) đặt sau động từ thứ nhất 收 / 选, không đặt sau tên người.",
+      "Phủ định đặt trước động từ thứ nhất: 大家没选他当负责人.",
+      "Cùng kiểu cấu trúc: 叫 / 称 + người + 师傅 (gọi ai là thầy)."
+    ],
+    "examples": [
+      { "text": "大家选她当部门负责人。", "pinyin": "Dàjiā xuǎn tā dāng bùmén fùzérén.", "translation": "Mọi người bầu cô ấy làm người phụ trách bộ phận." },
+      { "text": "王师傅收小李做学生。", "pinyin": "Wáng shīfu shōu Xiǎo Lǐ zuò xuésheng.", "translation": "Thầy Vương nhận Tiểu Lý làm học trò." },
+      { "text": "公司选他为代表，去上海开会。", "pinyin": "Gōngsī xuǎn tā wéi dàibiǎo, qù Shànghǎi kāihuì.", "translation": "Công ty chọn anh ấy làm đại diện đi họp ở Thượng Hải." },
+      { "text": "我们都叫他张师傅。", "pinyin": "Wǒmen dōu jiào tā Zhāng shīfu.", "translation": "Chúng tôi đều gọi ông ấy là bác Trương." }
+    ],
+    "contrasts": [
+      { "title": "选 + 人 + 当 vs 成为", "text": "**选他当经理**: người khác quyết định. **他成为经理**: nói bản thân anh ấy trở thành, không cần người chọn; không có dạng 成为他经理." }
+    ],
+    "commonErrors": [
+      { "wrong": "公司选他经理。", "right": "公司选他当经理。", "explain": "Thiếu 当 / 做 / 为 nối giữa người và chức vụ." },
+      { "wrong": "大家选小王是负责人。", "right": "大家选小王做负责人。", "explain": "Không dùng 是 trong cấu trúc này." },
+      { "wrong": "老师选当我班长。", "right": "老师选我当班长。", "explain": "Người được chọn đứng ngay sau 选, rồi mới đến 当." }
+    ],
+    "examTip": "Câu sắp xếp: tìm **选 / 收** trước, đặt **người** ngay sau, rồi **当 / 做 / 为 + chức vụ**.",
+    "scoringPhrases": ["大家选我当……", "公司选他为代表。"],
+    "quiz": [
+      { "id": "l03-tq-10", "type": "single_choice", "skill": "grammar", "difficulty": 2, "prompt": "Chọn câu **đúng**:", "options": ["我们选当他会长。", "我们选他是会长。", "我们他选当会长。", "我们选他当会长。"], "answer": 3, "optionNotes": { "0": "Người phải đứng ngay sau 选.", "1": "Không dùng 是.", "2": "Người được chọn không đứng trước 选." }, "explanation": "**选 + người + 当 + chức vụ**.", "theoryTags": ["ZH-GR-JIANYU-L03"] },
+      { "id": "l03-tq-11", "type": "fill_blank", "skill": "grammar", "difficulty": 2, "prompt": "经理选她___这次活动的负责人。", "accepted": ["当", "做", "为", "作"], "explanation": "Sau người được chọn dùng **当 / 做 / 为** + chức vụ.", "theoryTags": ["ZH-GR-JIANYU-L03"] }
+    ]
+  },
+  {
+    "id": "ZH-GR-ZAI-FANGMIAN-L03",
+    "lessonId": "l03-work",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định (固定格式)",
+    "title": "在……方面 — về mặt…",
+    "anchor": "zai-fangmian",
+    "summary": "**在 + lĩnh vực + 方面** giới hạn phạm vi của nhận xét, đứng đầu câu hoặc sau chủ ngữ, **trước vị ngữ**.",
+    "intro": "Khi nhận xét một người \"giỏi **về mặt** quản lý\", tiếng Trung đặt cụm **在管理方面** trước vị ngữ, ngược với thói quen đặt cuối câu của tiếng Việt.",
+    "forms": [
+      { "label": "Sau chủ ngữ", "pattern": "Chủ ngữ + 在 + N/V + 方面 + Vị ngữ" },
+      { "label": "Đầu câu", "pattern": "在 + N/V + 方面，Chủ ngữ + Vị ngữ" }
+    ],
+    "usage": [
+      "Giữa 在 và 方面 là danh từ hoặc cụm động từ: 在工作方面, 在管理人员方面.",
+      "Hay đi với vị ngữ nhận xét: 很有经验, 很有能力, 做得很好, 还需要提高.",
+      "Có thể nói 在这方面, 在那方面 để chỉ lại điều vừa nhắc."
+    ],
+    "examples": [
+      { "text": "他在管理方面很有经验。", "pinyin": "Tā zài guǎnlǐ fāngmiàn hěn yǒu jīngyàn.", "translation": "Anh ấy rất có kinh nghiệm về mặt quản lý." },
+      { "text": "在工资方面，公司可以和你再商量。", "pinyin": "Zài gōngzī fāngmiàn, gōngsī kěyǐ hé nǐ zài shāngliang.", "translation": "Về mặt lương, công ty có thể bàn thêm với bạn." },
+      { "text": "我在语言能力方面还需要提高。", "pinyin": "Wǒ zài yǔyán nénglì fāngmiàn hái xūyào tígāo.", "translation": "Về năng lực ngôn ngữ tôi còn cần nâng cao." },
+      { "text": "律师在这方面比我们懂得多。", "pinyin": "Lǜshī zài zhè fāngmiàn bǐ wǒmen dǒng de duō.", "translation": "Về mặt này luật sư hiểu nhiều hơn chúng ta." }
+    ],
+    "contrasts": [
+      { "title": "在……方面 vs 对……", "text": "**在……方面** nêu **phạm vi** (giỏi về mặt nào). **对** nêu **đối tượng** của thái độ, tác động (对工作很认真)." }
+    ],
+    "commonErrors": [
+      { "wrong": "他很有经验在管理方面。", "right": "他在管理方面很有经验。", "explain": "Cụm 在…方面 phải đứng **trước** vị ngữ." },
+      { "wrong": "在他很有能力方面。", "right": "他在工作方面很有能力。", "explain": "Giữa 在 và 方面 chỉ đặt lĩnh vực, không đặt cả câu nhận xét." },
+      { "wrong": "管理的方面里，她做得很好。", "right": "在管理方面，她做得很好。", "explain": "Khuôn cố định là 在…方面, không dùng 里 theo kiểu dịch \"trong mặt…\"." }
+    ],
+    "examTip": "**Đọc P3** và **Viết P2**: 在……方面 giúp chia ý rõ ràng. Khi đọc, nó báo trước đoạn đang nói về khía cạnh nào.",
+    "scoringPhrases": ["在工作经验方面，我还……", "他在这方面很专业。"],
+    "quiz": [
+      { "id": "l03-tq-12", "type": "single_choice", "skill": "grammar", "difficulty": 2, "prompt": "Chọn câu **đúng**:", "options": ["她做得很好在服务方面。", "她在服务方面做得很好。", "在她服务做得很好方面。"], "answer": 1, "optionNotes": { "0": "Cụm 在…方面 không đặt cuối câu.", "2": "Giữa 在 và 方面 không đặt cả câu." }, "explanation": "**Chủ ngữ + 在…方面 + vị ngữ**.", "theoryTags": ["ZH-GR-ZAI-FANGMIAN-L03"] },
+      { "id": "l03-tq-13", "type": "fill_blank", "skill": "grammar", "difficulty": 2, "prompt": "他在电脑___面很专业。", "accepted": ["方"], "explanation": "Khuôn cố định **在……方面**.", "theoryTags": ["ZH-GR-ZAI-FANGMIAN-L03"] }
+    ]
+  },
+  {
+    "id": "ZH-GR-YIFANGMIAN-L03",
+    "lessonId": "l03-work",
+    "kind": "grammar",
+    "group": "Liên từ (关联词)",
+    "title": "一方面……，另一方面…… — một mặt…, mặt khác…",
+    "anchor": "yi-fangmian-ling-yi-fangmian",
+    "summary": "Câu phức song song nêu **hai mặt của cùng một sự việc**: hai lý do, hai mục đích hoặc hai mặt trái ngược.",
+    "intro": "Khi giải thích vì sao đi làm thêm hay chọn một nghề, bạn thường có hai ý. **一方面……，另一方面……** sắp xếp chúng rõ ràng, rất hợp cho bài viết và bài nói.",
+    "forms": [
+      { "label": "Chuẩn", "pattern": "一方面 + A，另一方面 + (也/又/还) + B" },
+      { "label": "Sau chủ ngữ", "pattern": "Chủ ngữ + 一方面 + A，另一方面 + B" }
+    ],
+    "usage": [
+      "A và B cùng nói về **một chủ đề**.",
+      "Vế sau thường thêm **也, 又, 还** để nối ý.",
+      "Hai ý có thể cùng chiều (hai lý do) hoặc ngược chiều (muốn… nhưng lại sợ…).",
+      "Không dùng để tả hai động tác cùng lúc; khi đó dùng 一边……一边……."
+    ],
+    "examples": [
+      { "text": "我去打工，一方面是为了挣钱，另一方面是为了积累经验。", "pinyin": "Wǒ qù dǎgōng, yì fāngmiàn shì wèile zhèng qián, lìng yì fāngmiàn shì wèile jīlěi jīngyàn.", "translation": "Tôi đi làm thêm, một mặt để kiếm tiền, mặt khác để tích lũy kinh nghiệm." },
+      { "text": "一方面他想换工作，另一方面又怕找不到更好的。", "pinyin": "Yì fāngmiàn tā xiǎng huàn gōngzuò, lìng yì fāngmiàn yòu pà zhǎo bu dào gèng hǎo de.", "translation": "Một mặt anh ấy muốn đổi việc, mặt khác lại sợ không tìm được chỗ tốt hơn." },
+      { "text": "经常出差一方面能让人看到很多地方，另一方面也很辛苦。", "pinyin": "Jīngcháng chūchāi yì fāngmiàn néng ràng rén kàndào hěn duō dìfang, lìng yì fāngmiàn yě hěn xīnkǔ.", "translation": "Thường đi công tác một mặt giúp thấy nhiều nơi, mặt khác cũng rất vất vả." },
+      { "text": "公司招聘新人，一方面要看专业，另一方面还要看态度。", "pinyin": "Gōngsī zhāopìn xīnrén, yì fāngmiàn yào kàn zhuānyè, lìng yì fāngmiàn hái yào kàn tàidu.", "translation": "Công ty tuyển người mới, một mặt xét chuyên môn, mặt khác còn xét thái độ." }
+    ],
+    "contrasts": [
+      { "title": "一方面……另一方面…… vs 一边……一边……", "text": "**一方面…另一方面…** là hai **khía cạnh, lý do**. **一边…一边…** là hai **hành động đồng thời**: 他一边打电话一边打印文件." }
+    ],
+    "commonErrors": [
+      { "wrong": "他一方面吃饭，另一方面看手机。", "right": "他一边吃饭一边看手机。", "explain": "Hai động tác xảy ra cùng lúc → dùng 一边…一边…." },
+      { "wrong": "一方面工资高，二方面离家近。", "right": "一方面工资高，另一方面离家近。", "explain": "Vế thứ hai là **另一方面**, không đếm 二方面." },
+      { "wrong": "一方面我想挣钱，另方面我想学习。", "right": "一方面我想挣钱，另一方面我想学习。", "explain": "Phải đủ chữ **另一方面**." }
+    ],
+    "examTip": "**Đọc P3**: thấy **一方面** ở trước chỗ trống thì câu cần điền thường bắt đầu bằng **另一方面**. **Viết P2**: dùng cặp này để nêu hai lý do.",
+    "scoringPhrases": ["一方面……，另一方面也……"],
+    "quiz": [
+      { "id": "l03-tq-14", "type": "single_choice", "skill": "grammar", "difficulty": 2, "prompt": "我学汉语，一方面是因为工作需要，___是因为我喜欢中国文化。", "options": ["二方面", "另一方面", "一边", "那方面"], "answer": 1, "optionNotes": { "0": "Không có dạng 二方面.", "2": "一边 đi thành cặp 一边…一边… cho hành động đồng thời.", "3": "那方面 chỉ một mặt đã nhắc, không nối hai vế." }, "explanation": "**一方面……，另一方面……**.", "theoryTags": ["ZH-GR-YIFANGMIAN-L03"] },
+      { "id": "l03-tq-15", "type": "true_false", "skill": "grammar", "difficulty": 2, "statement": "Câu 「她一方面走路，另一方面唱歌。」 là cách nói đúng để tả vừa đi vừa hát.", "answer": false, "explanation": "Hành động đồng thời dùng **一边……一边……**: 她一边走路一边唱歌。", "theoryTags": ["ZH-GR-YIFANGMIAN-L03"] }
+    ]
+  },
+  {
+    "id": "ZH-VO-L03",
+    "lessonId": "l03-work",
+    "kind": "vocabulary",
+    "group": "Từ vựng theo chủ đề",
+    "title": "Từ vựng: công việc, văn phòng & phỏng vấn",
+    "anchor": "tu-vung-cong-viec",
+    "summary": "57 từ chia theo chuỗi **tuyển dụng → nơi làm việc → công việc hằng ngày**; chú ý cặp dễ nhầm 招聘/应聘, 经历/经验, 办理/办事.",
+    "intro": "Danh sách đầy đủ ở phần **Từ mới**. Phần này nhóm từ và chỉ ra các cặp dễ nhầm.",
+    "forms": [
+      { "label": "Xin việc", "pattern": "招聘 · 应聘 · 面试 · 申请 · 填写 · 表 · 表格 · 经历 · 经验 · 能力 · 专业" },
+      { "label": "Người & nghề", "pattern": "职业 · 记者 · 律师 · 师傅 · 工人 · 人员 · 会员 · 负责人" },
+      { "label": "Nơi làm việc", "pattern": "单位 · 部门 · 部 · 工厂 · 厂 · 办公" },
+      { "label": "Công việc", "pattern": "打工 · 干活儿 · 加班 · 出差 · 任务 · 责任 · 负责 · 管 · 管理 · 工资 · 辛苦" },
+      { "label": "Giấy tờ", "pattern": "文件 · 打印 · 打印机 · 复印 · 办理 · 办事" }
+    ],
+    "usage": [
+      "Học theo cụm: 参加面试, 填写表格, 积累经验, 提高能力, 完成任务, 发工资, 办理手续, 打印文件.",
+      "**人员** là danh từ tập hợp: nói 工作人员, 三名管理人员; không nói 一个人员很高.",
+      "**负责** + việc (负责招聘工作) hoặc 对 + người/việc + 负责.",
+      "**管** khẩu ngữ, ngắn (管孩子, 不用你管); **管理** trang trọng, dùng cho tổ chức (管理公司).",
+      "**工作** / **干活儿**: 干活儿 khẩu ngữ, thiên về việc tay chân.",
+      "**将** còn là giới từ văn viết nghĩa như 把: 请将表格交给工作人员."
+    ],
+    "examples": [
+      { "text": "这家公司正在招聘，很多大学生去应聘。", "pinyin": "Zhè jiā gōngsī zhèngzài zhāopìn, hěn duō dàxuéshēng qù yìngpìn.", "translation": "Công ty này đang tuyển người, nhiều sinh viên đến ứng tuyển." },
+      { "text": "我虽然没有工作经验，但是有很多打工经历。", "pinyin": "Wǒ suīrán méiyǒu gōngzuò jīngyàn, dànshì yǒu hěn duō dǎgōng jīnglì.", "translation": "Tuy chưa có kinh nghiệm làm việc chính thức, tôi có nhiều trải nghiệm làm thêm." },
+      { "text": "请将填好的表格交给工作人员。", "pinyin": "Qǐng jiāng tián hǎo de biǎogé jiāo gěi gōngzuò rényuán.", "translation": "Vui lòng nộp biểu mẫu đã điền cho nhân viên." },
+      { "text": "我出去办点儿事，顺便办理一下会员卡。", "pinyin": "Wǒ chūqu bàn diǎnr shì, shùnbiàn bànlǐ yíxià huìyuánkǎ.", "translation": "Tôi ra ngoài giải quyết chút việc, tiện thể làm thẻ hội viên." }
+    ],
+    "contrasts": [
+      { "title": "招聘 vs 应聘", "text": "**招聘** là phía công ty tìm người; **应聘** là phía người tìm việc đáp lại." },
+      { "title": "经历 vs 经验", "text": "**经历** là những việc đã trải qua (một lần, một đoạn đời; còn làm động từ: 经历过很多事). **经验** là hiểu biết, kỹ năng rút ra được (很有经验)." },
+      { "title": "办理 vs 办事 vs 办公", "text": "**办理** + thủ tục (办理签证). **办事** không mang thêm tân ngữ (去银行办事). **办公** là làm việc hành chính (在家办公)." },
+      { "title": "Bẫy Hán Việt", "text": "**部门** (bộ môn) = phòng ban; **单位** (đơn vị) còn chỉ cơ quan nơi làm việc; **专业** là \"chuyên ngành\" khi làm danh từ; **经历** (kinh lịch) = trải nghiệm; **表** có thể là đồng hồ hoặc tờ khai." }
+    ],
+    "commonErrors": [
+      { "wrong": "他有很多工作经历，所以修电脑修得很好。", "right": "他有很多工作经验，所以修电脑修得很好。", "explain": "Nói tay nghề tích lũy được dùng 经验; 经历 chỉ việc đã trải qua." },
+      { "wrong": "我要去银行办理事。", "right": "我要去银行办事。", "explain": "办事 đã gồm tân ngữ 事, không ghép với 办理." },
+      { "wrong": "我想招聘这个公司。", "right": "我想应聘这个公司的工作。", "explain": "Người tìm việc thì 应聘; 招聘 là công ty tuyển người." }
+    ],
+    "examTip": "**Đọc P1** hay kiểm tra kết hợp từ: 填写 + 表格, 积累 + 经验, 完成 + 任务, 发 + 工资, 成为 + 正式员工.",
+    "quiz": [
+      { "id": "l03-tq-16", "type": "single_choice", "skill": "vocabulary", "difficulty": 2, "prompt": "我们公司想___两名会说汉语的服务员。", "options": ["应聘", "申请", "面试", "招聘"], "answer": 3, "optionNotes": { "0": "应聘 là việc của người tìm việc.", "1": "申请 là xin cái gì đó, không dùng cho việc công ty tìm người.", "2": "面试 là phỏng vấn, không hợp với nghĩa tìm thêm người." }, "explanation": "Công ty tìm người → **招聘**.", "theoryTags": ["ZH-VO-L03"] },
+      { "id": "l03-tq-17", "type": "single_choice", "skill": "vocabulary", "difficulty": 2, "prompt": "王师傅修车修了二十年，很有___。", "options": ["经验", "经历", "任务", "责任"], "answer": 0, "optionNotes": { "1": "经历 là việc đã trải qua; 很有经验 mới là cụm chỉ tay nghề.", "2": "任务 là phần việc được giao.", "3": "责任 là trách nhiệm, không phải tay nghề." }, "explanation": "Làm lâu năm → **很有经验**.", "theoryTags": ["ZH-VO-L03"] },
+      { "id": "l03-tq-18", "type": "true_false", "skill": "vocabulary", "difficulty": 1, "statement": "部门 trong 「销售部门」 nghĩa là \"bộ môn\" trong trường học.", "answer": false, "explanation": "部门 = bộ phận, phòng ban. Đây là bẫy Hán Việt.", "theoryTags": ["ZH-VO-L03"] }
+    ]
+  },
+  {
+    "id": "ZH-SK-WRITE-P1-L03",
+    "lessonId": "l03-work",
+    "kind": "skill",
+    "group": "Kỹ năng Viết",
+    "title": "Viết Phần 1 — nhìn tranh, dùng từ cho sẵn đặt câu",
+    "anchor": "viet-p1-dat-cau",
+    "summary": "看图，用词造句 (câu 65–69): nhận ra **người – việc – đồ vật** trong tranh, xác định từ loại của từ cho sẵn rồi viết **một câu ngắn, chắc đúng**.",
+    "intro": "Đề cho một bức tranh và một từ; bạn viết một câu dùng từ đó và hợp với tranh. Chủ đề công việc rất hợp để luyện vì dễ gắn với câu 把.",
+    "forms": [
+      { "label": "Từ là danh từ", "pattern": "Người + 在 + V + lượng từ + N" },
+      { "label": "Từ là động từ", "pattern": "Người + 正在 + V + O + (呢)" },
+      { "label": "Từ là tính từ", "pattern": "Người/Vật + 很 + Adj" },
+      { "label": "Dùng 把", "pattern": "请 / 别 + 把 + O + V + 一下 / 了" }
+    ],
+    "usage": [
+      "Bước 1: nhìn tranh, trả lời thầm **ai, đang làm gì, với đồ vật nào**.",
+      "Bước 2: xác định **từ loại** và cụm quen của từ cho sẵn (填写 + 表格).",
+      "Bước 3: viết câu **8–15 chữ**, đủ chủ ngữ và vị ngữ, đúng lượng từ.",
+      "Bước 4: kiểm tra từ cho sẵn có trong câu, chữ viết đúng, có dấu câu.",
+      "Câu ngắn mà đúng an toàn hơn câu dài dễ sai."
+    ],
+    "examples": [
+      { "text": "他正在填写一张表格。", "pinyin": "Tā zhèngzài tiánxiě yì zhāng biǎogé.", "translation": "Anh ấy đang điền một biểu mẫu.", "note": "Từ cho sẵn: 填写." },
+      { "text": "这台打印机坏了。", "pinyin": "Zhè tái dǎyìnjī huài le.", "translation": "Chiếc máy in này hỏng rồi.", "note": "Từ cho sẵn: 打印机." },
+      { "text": "大家工作得很辛苦。", "pinyin": "Dàjiā gōngzuò de hěn xīnkǔ.", "translation": "Mọi người làm việc rất vất vả.", "note": "Từ cho sẵn: 辛苦." },
+      { "text": "请把这份文件复印一下。", "pinyin": "Qǐng bǎ zhè fèn wénjiàn fùyìn yíxià.", "translation": "Vui lòng photo văn bản này.", "note": "Từ cho sẵn: 复印." }
+    ],
+    "contrasts": [
+      { "title": "Viết P1 vs Viết P2", "text": "P1 chỉ cần **một câu** bám tranh. P2 cần **đoạn từ 80 chữ** có mở đầu, triển khai, kết." }
+    ],
+    "commonErrors": [
+      { "wrong": "他加班了工作。", "right": "他今天晚上加班。", "explain": "加班 là động từ ly hợp, đã có tân ngữ 班, không thêm tân ngữ phía sau." },
+      { "wrong": "她在打印一个文件们。", "right": "她在打印文件。", "explain": "们 chỉ dùng cho người, và không đi cùng số lượng." },
+      { "wrong": "他面试在公司。", "right": "他在公司面试。", "explain": "Trạng ngữ nơi chốn 在… đứng trước động từ." }
+    ],
+    "examTip": "Gặp từ khó chia, hãy dùng mẫu quen: **正在 + V** hoặc **很 + Adj**. Chỉ dùng 把 khi chắc có đối tượng cụ thể và có thành phần sau động từ.",
+    "quiz": [
+      { "id": "l03-tq-19", "type": "single_choice", "skill": "writing", "difficulty": 2, "prompt": "Từ cho sẵn là 出差. Câu nào **đúng**?", "options": ["经理出差上海了。", "经理去上海出差了。", "经理出差了去上海。"], "answer": 1, "optionNotes": { "0": "出差 là động từ ly hợp, không nhận địa điểm làm tân ngữ.", "2": "Trật tự sai: đi đến đâu trước rồi mới nói làm gì, 了 đặt cuối câu." }, "explanation": "**去 + nơi chốn + 出差**.", "theoryTags": ["ZH-SK-WRITE-P1-L03"] },
+      { "id": "l03-tq-20", "type": "true_false", "skill": "writing", "difficulty": 1, "statement": "Ở Viết P1, câu trả lời cần dùng từ cho sẵn và phù hợp với nội dung tranh.", "answer": true, "explanation": "Đúng dạng 看图，用词造句: nhìn tranh, dùng từ đã cho đặt câu.", "theoryTags": ["ZH-SK-WRITE-P1-L03"] }
+    ]
+  }
+]

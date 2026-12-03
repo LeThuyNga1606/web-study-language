@@ -52,7 +52,7 @@ export type WritingFeedback = WritingFeedbackOutput & {
 
 export const GradeWritingRequestSchema = z.object({
   course: z.enum(["vstep", "hsk4"]),
-  kind: z.enum(["letter", "essay", "short_writing"]),
+  kind: z.enum(["letter", "essay", "short_writing", "sentence_with_word"]),
   prompt: z.string().min(1).max(4000),
   requiredPoints: z.array(z.string().max(300)).max(10).default([]),
   register: z.enum(["formal", "informal"]).optional(),

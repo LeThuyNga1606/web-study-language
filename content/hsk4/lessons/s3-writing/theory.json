@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "ZH-ST-WRITE-SENTENCE-S3",
+    "lessonId": "s3-writing",
+    "kind": "strategy",
+    "group": "Chiến thuật Viết",
+    "title": "Câu 65–69: đặt câu an toàn theo loại từ",
+    "anchor": "dat-cau-an-toan-theo-loai-tu",
+    "summary": "Xác định từ cho sẵn là **động từ, tính từ, danh từ hay lượng từ** rồi dùng một khung câu quen. Một câu ngắn, đúng, khớp tranh là đủ.",
+    "source": "Dạng đề Viết phần 1 (看图，用词造句) — content/hsk4/SOURCES.md",
+    "intro": "Viết phần 1 (câu 65–69) cho bạn một bức tranh và một từ, yêu cầu đặt **một câu**. Bí quyết không phải viết câu thật hay mà là chọn đúng khung theo **từ loại**, sau đó điền người, việc, đồ vật nhìn thấy trong tranh.",
+    "forms": [
+      {
+        "label": "Động từ",
+        "pattern": "S + 正在 + V + O（呢） ／ S + 在 + nơi chốn + V + O ／ S + V + 了 + số + lượng từ + O"
+      },
+      {
+        "label": "Tính từ",
+        "pattern": "S + 很 / 非常 / 真 + Adj ／ S + Adj + 极了 ／ S + V + 得 + 很 + Adj"
+      },
+      {
+        "label": "Danh từ",
+        "pattern": "S + V + số + lượng từ + (định ngữ + 的) + N ／ nơi chốn + V着 + số + lượng từ + N"
+      },
+      {
+        "label": "Lượng từ",
+        "pattern": "số / 这 / 那 + lượng từ + N, đặt trong câu có động từ: S + 买了 + một + lượng từ + N"
+      }
+    ],
+    "usage": [
+      "Nhìn tranh và trả lời thầm: **ai? ở đâu? đang làm gì? với vật gì? trạng thái thế nào?**",
+      "**Động từ**: nghĩ ngay tân ngữ quen đi cùng (打扫 → 房间, 收拾 → 行李, 擦 → 窗户). 正在 + V + O là khung ít rủi ro nhất cho hành động đang diễn ra.",
+      "**Tính từ** làm vị ngữ **không cần 是**: 房间很干净. Muốn câu giàu hơn thì thêm một vế ngắn chỉ nguyên nhân hoặc kết quả.",
+      "**Danh từ**: gắn số + lượng từ và một động từ: 他手里拿着一本杂志.",
+      "**Lượng từ**: luôn đi kèm đúng danh từ: 一**本**书, 一**棵**树, 一**台**电脑, 一**张**照片, 一**件**衣服, 一**双**鞋.",
+      "Độ dài gợi ý khoảng **8–15 chữ**: đủ chủ ngữ, vị ngữ, từ cho sẵn **nguyên vẹn** và dấu câu cuối câu."
+    ],
+    "examples": [
+      {
+        "text": "她正在打扫房间呢。",
+        "pinyin": "Tā zhèngzài dǎsǎo fángjiān ne.",
+        "translation": "Cô ấy đang dọn phòng.",
+        "note": "Từ cho sẵn là động từ: 打扫."
+      },
+      {
+        "text": "这个房间又干净又舒服。",
+        "pinyin": "Zhège fángjiān yòu gānjìng yòu shūfu.",
+        "translation": "Căn phòng này vừa sạch vừa thoải mái.",
+        "note": "Tính từ: 干净."
+      },
+      {
+        "text": "他手里拿着一本杂志。",
+        "pinyin": "Tā shǒu li názhe yì běn zázhì.",
+        "translation": "Trong tay anh ấy cầm một cuốn tạp chí.",
+        "note": "Danh từ: 杂志 + lượng từ 本."
+      },
+      {
+        "text": "公园里有一棵很高的树。",
+        "pinyin": "Gōngyuán li yǒu yì kē hěn gāo de shù.",
+        "translation": "Trong công viên có một cái cây rất cao.",
+        "note": "Lượng từ: 棵."
+      },
+      {
+        "text": "他高兴得跳了起来。",
+        "pinyin": "Tā gāoxìng de tiàole qǐlai.",
+        "translation": "Anh ấy vui đến nỗi nhảy cẫng lên.",
+        "note": "Tính từ + 得 + kết quả."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "正在 và 着",
+        "text": "**正在 + V** nhấn vào hành động đang làm: _他正在穿衣服_ (đang mặc vào). **V + 着** tả trạng thái đang giữ nguyên: _他穿着一件红衣服_ (đang mặc trên người)."
+      },
+      {
+        "title": "Câu đơn an toàn và câu phức",
+        "text": "_他在看书。_ đúng và khớp tranh tốt hơn một câu dài nhiều vế mà sai trật tự. Chỉ mở rộng khi chắc chắn."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "这个房间是很干净。",
+        "right": "这个房间很干净。",
+        "explain": "Tính từ làm vị ngữ không dùng 是 như \"thì / là\" của tiếng Việt."
+      },
+      {
+        "wrong": "他看书在图书馆。",
+        "right": "他在图书馆看书。",
+        "explain": "Cụm chỉ nơi chốn 在… đứng **trước** động từ, khác tiếng Việt."
+      },
+      {
+        "wrong": "我买了一个书。",
+        "right": "我买了一本书。",
+        "explain": "Sách đi với lượng từ **本**, không dùng 个."
+      },
+      {
+        "wrong": "她正在打扫了房间。",
+        "right": "她正在打扫房间。",
+        "explain": "正在 (đang diễn ra) không đi với 了 (đã xong)."
+      }
+    ],
+    "examTip": "Dành khoảng **2 phút mỗi câu** (gợi ý, khoảng 10 phút cho cả 5 câu). Nếu bí, quay về khung **S + 正在 + V + O** hoặc **S + 很 + Adj**.",
+    "quiz": [
+      {
+        "id": "s3-tq-sentence-1",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "Từ cho sẵn là **干净**, tranh vẽ một căn bếp sáng bóng. Câu nào đúng?",
+        "options": [
+          "厨房是干净。",
+          "厨房很干净。",
+          "厨房很干净地。",
+          "很干净厨房。"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Không dùng 是 trước tính từ làm vị ngữ.",
+          "2": "地 nối trạng ngữ với động từ, không đứng cuối câu.",
+          "3": "Thiếu trật tự chủ ngữ + vị ngữ."
+        },
+        "explanation": "Chủ ngữ + **很** + tính từ là khung chắc nhất.",
+        "theoryTags": [
+          "ZH-ST-WRITE-SENTENCE-S3"
+        ]
+      },
+      {
+        "id": "s3-tq-sentence-2",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "Chọn lượng từ đúng: 院子里种着一___树。",
+        "options": [
+          "本",
+          "台",
+          "棵",
+          "双"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "本 dùng cho sách, tạp chí.",
+          "1": "台 dùng cho máy móc.",
+          "3": "双 dùng cho đồ vật theo đôi."
+        },
+        "explanation": "Cây cối đi với lượng từ **棵**.",
+        "theoryTags": [
+          "ZH-ST-WRITE-SENTENCE-S3"
+        ]
+      },
+      {
+        "id": "s3-tq-sentence-3",
+        "type": "reorder",
+        "skill": "writing",
+        "difficulty": 2,
+        "tokens": [
+          "正在",
+          "窗户",
+          "弟弟",
+          "擦"
+        ],
+        "accepted": [
+          [
+            "弟弟",
+            "正在",
+            "擦",
+            "窗户"
+          ]
+        ],
+        "explanation": "Khung **S + 正在 + V + O**: em trai đang lau cửa sổ.",
+        "theoryTags": [
+          "ZH-ST-WRITE-SENTENCE-S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-WRITE-BA-BEI-BI-S3",
+    "lessonId": "s3-writing",
+    "kind": "grammar",
+    "group": "Chiến thuật Viết",
+    "title": "Ba khung ăn điểm: câu 把, câu 被, câu 比",
+    "anchor": "ba-khung-ba-bei-bi",
+    "summary": "**把** nói đã xử lý đồ vật thế nào, **被** nói ai/cái gì bị tác động, **比** so sánh. Sau động từ của 把/被 phải có thành phần khác; câu 比 không dùng 很.",
+    "intro": "Ba cấu trúc này rất hợp tranh (đồ vật bị di chuyển, bị hỏng, hai thứ cao thấp). Dùng đúng thì câu nổi bật, dùng sai thì mất điểm ngữ pháp, nên chỉ chọn khi bạn thuộc khung.",
+    "forms": [
+      {
+        "label": "把",
+        "pattern": "A + (不 / 没 / 要 / 别) + 把 + O + V + 了 / 在 + nơi / 好 / 干净 / 一下"
+      },
+      {
+        "label": "被",
+        "pattern": "O + (没 / 已经) + 被 + (người gây ra) + V + 了 / 走了 / 坏了"
+      },
+      {
+        "label": "比",
+        "pattern": "A + 比 + B + Adj + (一点儿 / 一些 / 得多 / số lượng chênh lệch)"
+      },
+      {
+        "label": "Phủ định so sánh",
+        "pattern": "A + 没有 + B + (那么) + Adj"
+      }
+    ],
+    "usage": [
+      "**把**: tân ngữ phải là đối tượng **đã xác định** (把**那本**书, 把房间); động từ **không đứng trơ**, phải có 了, bổ ngữ, nơi chốn hoặc lặp lại.",
+      "Phủ định, trợ động từ và phó từ thời gian đứng **trước 把 / 被**: 别把…, 我想把…, 已经被….",
+      "Không dùng 把 với động từ chỉ cảm giác, nhận biết như 喜欢, 知道, 觉得.",
+      "**被**: hay gặp khi việc không như ý (bị lấy mất, bị ướt, bị hỏng); người gây ra có thể bỏ: 我的自行车被借走了.",
+      "**比**: muốn nói \"hơn nhiều\" thì đặt sau tính từ: 高**得多**; \"hơn một chút\": 高**一点儿**. Không đặt 很, 非常 trước tính từ."
+    ],
+    "examples": [
+      {
+        "text": "她把照片挂在墙上了。",
+        "pinyin": "Tā bǎ zhàopiàn guà zài qiáng shang le.",
+        "translation": "Cô ấy treo bức ảnh lên tường rồi."
+      },
+      {
+        "text": "请把门关上。",
+        "pinyin": "Qǐng bǎ mén guānshang.",
+        "translation": "Xin hãy đóng cửa lại."
+      },
+      {
+        "text": "他的衣服被雨淋湿了。",
+        "pinyin": "Tā de yīfu bèi yǔ línshī le.",
+        "translation": "Quần áo anh ấy bị mưa làm ướt."
+      },
+      {
+        "text": "我的蛋糕被弟弟吃了。",
+        "pinyin": "Wǒ de dàngāo bèi dìdi chī le.",
+        "translation": "Bánh ngọt của tôi bị em trai ăn mất rồi."
+      },
+      {
+        "text": "今天比昨天冷得多。",
+        "pinyin": "Jīntiān bǐ zuótiān lěng de duō.",
+        "translation": "Hôm nay lạnh hơn hôm qua nhiều."
+      },
+      {
+        "text": "这个箱子没有那个那么重。",
+        "pinyin": "Zhège xiāngzi méiyǒu nàge nàme zhòng.",
+        "translation": "Cái vali này không nặng bằng cái kia."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "把 và 被",
+        "text": "Cùng một việc: _弟弟**把**杯子打破了_ (nhấn người làm đã làm gì với cái cốc) và _杯子**被**弟弟打破了_ (nhấn cái cốc bị làm sao)."
+      },
+      {
+        "title": "比 và 跟…一样",
+        "text": "Hơn kém dùng **比**: _他比我高_. Bằng nhau dùng **跟 / 和…一样**: _他跟我一样高_, không viết 他比我一样高."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我把作业做。",
+        "right": "我把作业做完了。",
+        "explain": "Câu 把 không để động từ đứng trơ; thêm bổ ngữ **完** và 了."
+      },
+      {
+        "wrong": "我把这件事不告诉他。",
+        "right": "我没把这件事告诉他。",
+        "explain": "Từ phủ định đứng **trước 把**."
+      },
+      {
+        "wrong": "哥哥比我很高。",
+        "right": "哥哥比我高得多。",
+        "explain": "Câu 比 không dùng 很; mức độ đặt sau tính từ."
+      },
+      {
+        "wrong": "我的手机被拿走了小偷。",
+        "right": "我的手机被小偷拿走了。",
+        "explain": "Người gây ra đứng **ngay sau 被**, trước động từ."
+      }
+    ],
+    "examTip": "Với câu 65–69, chỉ dùng 把 / 被 / 比 khi tranh cho thấy rõ **đồ vật bị thay đổi** hoặc **hai đối tượng để so**. Nếu không, khung đơn an toàn hơn.",
+    "quiz": [
+      {
+        "id": "s3-tq-bbb-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "下面哪个句子是对的？",
+        "options": [
+          "请把窗户打。",
+          "请打开把窗户。",
+          "请把打开窗户。",
+          "请把窗户打开。"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Động từ sau 把 không được đứng trơ.",
+          "1": "把 + tân ngữ phải đứng trước động từ.",
+          "2": "Sau 把 phải là tân ngữ, không phải động từ."
+        },
+        "explanation": "**把 + O + V + bổ ngữ**: 把窗户打开.",
+        "theoryTags": [
+          "ZH-GR-WRITE-BA-BEI-BI-S3"
+        ]
+      },
+      {
+        "id": "s3-tq-bbb-2",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "下面哪个句子是对的？",
+        "options": [
+          "这本书比那本贵一点儿。",
+          "这本书比那本很贵。",
+          "这本书贵比那本。",
+          "这本书比那本一点儿贵。"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Câu 比 không dùng 很.",
+          "2": "比 + B phải đứng trước tính từ.",
+          "3": "一点儿 đứng sau tính từ."
+        },
+        "explanation": "**A 比 B + Adj + 一点儿**.",
+        "theoryTags": [
+          "ZH-GR-WRITE-BA-BEI-BI-S3"
+        ]
+      },
+      {
+        "id": "s3-tq-bbb-3",
+        "type": "reorder",
+        "skill": "writing",
+        "difficulty": 3,
+        "tokens": [
+          "被",
+          "我的雨伞",
+          "了",
+          "借走",
+          "同屋"
+        ],
+        "accepted": [
+          [
+            "我的雨伞",
+            "被",
+            "同屋",
+            "借走",
+            "了"
+          ]
+        ],
+        "explanation": "**O + 被 + người + V + bổ ngữ + 了**.",
+        "theoryTags": [
+          "ZH-GR-WRITE-BA-BEI-BI-S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-WRITE-OUTLINE-S3",
+    "lessonId": "s3-writing",
+    "kind": "strategy",
+    "group": "Chiến thuật Viết",
+    "title": "Câu 70: dàn ý đoạn văn ≥80 chữ",
+    "anchor": "dan-y-doan-80-chu",
+    "summary": "Khung 4 bước: **mở đầu 1 câu → 2–3 câu kể hoặc nêu ý → 1 câu ví dụ / chi tiết → 1 câu cảm nghĩ**. Nhắm 90–110 chữ Hán.",
+    "source": "Dạng đề Viết phần 2 (≥80 chữ) — content/hsk4/SOURCES.md",
+    "intro": "Phần Viết có 25 phút cho 6 câu. Câu 70 cần một đoạn **ít nhất 80 chữ** theo đề. Đừng vừa viết vừa nghĩ: bỏ ra một, hai phút lập dàn ý sẽ giúp đoạn không lạc đề và không thiếu chữ.",
+    "forms": [
+      {
+        "label": "Kể một trải nghiệm",
+        "pattern": "时间 + 人物 → 发生了什么（先……然后……）→ 结果 → 感受（这件事让我……）"
+      },
+      {
+        "label": "Nêu ý kiến",
+        "pattern": "我认为…… → 首先…… → 其次…… → 比如…… → 总之……"
+      },
+      {
+        "label": "Tả người / sở thích / thói quen",
+        "pattern": "是谁 / 是什么 → 什么时候开始 → 平时怎么做 → 好处或感受"
+      }
+    ],
+    "usage": [
+      "Đọc đề, gạch ra **chủ đề** và từng yêu cầu (nếu đề cho từ bắt buộc thì ghi lại để dùng đủ).",
+      "Ghi nháp 3–4 từ khóa cho dàn ý, chọn nội dung **bạn biết cách diễn đạt**, không cần đúng sự thật đời mình.",
+      "Mỗi phần 1–2 câu; một câu khoảng 15–25 chữ. Tổng 5–7 câu là đủ **90–110 chữ**.",
+      "Thiếu chữ thì thêm **thời gian, địa điểm, người đi cùng, lý do, cảm xúc**, không lặp lại câu cũ.",
+      "Gợi ý chia giờ: câu 65–69 khoảng 10 phút, câu 70 khoảng 12 phút, soát lại khoảng 3 phút.",
+      "Trong ứng dụng, AI chấm theo 4 tiêu chí: hoàn thành đề, mạch lạc, từ vựng & chữ Hán, ngữ pháp; thiếu số chữ thì tiêu chí hoàn thành đề bị giới hạn. Đây là thang của ứng dụng, không phải thang chính thức."
+    ],
+    "examples": [
+      {
+        "text": "去年夏天，我第一次一个人去旅行。",
+        "pinyin": "Qùnián xiàtiān, wǒ dì-yī cì yí ge rén qù lǚxíng.",
+        "translation": "Mùa hè năm ngoái, lần đầu tiên tôi đi du lịch một mình.",
+        "note": "Mở đầu kể chuyện: thời gian + việc."
+      },
+      {
+        "text": "我认为，养成读书的习惯很重要。",
+        "pinyin": "Wǒ rènwéi, yǎngchéng dúshū de xíguàn hěn zhòngyào.",
+        "translation": "Tôi cho rằng hình thành thói quen đọc sách rất quan trọng.",
+        "note": "Mở đầu nêu ý kiến."
+      },
+      {
+        "text": "比如，我每天睡觉前都看半个小时书。",
+        "pinyin": "Bǐrú, wǒ měi tiān shuìjiào qián dōu kàn bàn ge xiǎoshí shū.",
+        "translation": "Ví dụ, ngày nào trước khi ngủ tôi cũng đọc sách nửa tiếng.",
+        "note": "Chi tiết cụ thể giúp tăng chữ."
+      },
+      {
+        "text": "这件事让我明白了，遇到问题不要着急。",
+        "pinyin": "Zhè jiàn shì ràng wǒ míngbai le, yùdào wèntí búyào zháojí.",
+        "translation": "Chuyện này khiến tôi hiểu rằng gặp vấn đề thì đừng cuống.",
+        "note": "Câu kết rút ra bài học."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Đoạn có bố cục và danh sách câu rời",
+        "text": "_我喜欢运动。运动很好。我跑步。_ là các câu rời. Nối lại: _我喜欢运动，尤其是跑步，因为它能让我身体健康。_"
+      },
+      {
+        "title": "Đủ chữ và đủ ý",
+        "text": "Viết 100 chữ nhưng lạc đề vẫn mất điểm; mỗi câu phải phục vụ chủ đề đã cho."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我很喜欢运动，因为运动很喜欢我。",
+        "right": "我很喜欢运动，因为运动让我很快乐。",
+        "explain": "Cố kéo dài bằng cách đảo lại câu cũ làm câu vô nghĩa; hãy thêm lý do thật."
+      },
+      {
+        "wrong": "在周末的时候我常常去爬山在郊区。",
+        "right": "周末的时候，我常常去郊区爬山。",
+        "explain": "Nơi chốn đứng trước hành động: 去郊区爬山."
+      },
+      {
+        "wrong": "总之，所以我觉得读书很好的。",
+        "right": "总之，我觉得读书很有好处。",
+        "explain": "总之 và 所以 chồng chức năng; 很好的 ở cuối câu cũng thừa 的."
+      }
+    ],
+    "examTip": "Thuộc một câu mở và một câu kết cho từng loại đề. Viết xong, kiểm tra **số chữ trên 80** (nên dư 10–30 chữ, tính chữ Hán, không trông vào dấu câu).",
+    "scoringPhrases": [
+      "对我来说，……是一件很重要的事。",
+      "记得有一次，……",
+      "这件事给我留下了很深的印象。",
+      "总之，我认为……"
+    ],
+    "quiz": [
+      {
+        "id": "s3-tq-outline-1",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Đề: **一次难忘的旅行**. Câu nào làm câu mở đầu tốt nhất?",
+        "options": [
+          "旅行有很多种，坐飞机的价格很贵。",
+          "去年春天，我和朋友去了一个很美的小城市。",
+          "总之，那次旅行让我很高兴。",
+          "我的爱好是唱歌和跳舞。"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Nói chung chung về giá vé, chưa vào chuyến đi đáng nhớ.",
+          "2": "总之 là câu kết, không dùng để mở đầu.",
+          "3": "Lạc đề."
+        },
+        "explanation": "Câu mở nêu **thời gian + người + việc**, đi thẳng vào chủ đề.",
+        "theoryTags": [
+          "ZH-ST-WRITE-OUTLINE-S3"
+        ]
+      },
+      {
+        "id": "s3-tq-outline-2",
+        "type": "true_false",
+        "skill": "writing",
+        "difficulty": 2,
+        "statement": "Viết đúng 75 chữ nhưng ngữ pháp rất tốt là đáp ứng yêu cầu của câu 70.",
+        "answer": false,
+        "explanation": "Đề yêu cầu **ít nhất 80 chữ**; nên viết dư để an toàn.",
+        "theoryTags": [
+          "ZH-ST-WRITE-OUTLINE-S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-WRITE-LINKERS-S3",
+    "lessonId": "s3-writing",
+    "kind": "strategy",
+    "group": "Chiến thuật Viết",
+    "title": "Từ nối (关联词) giúp đoạn mạch lạc",
+    "anchor": "tu-noi-trong-doan",
+    "summary": "Chọn từ nối theo quan hệ: **trình tự, nguyên nhân, chuyển ý, tăng tiến, điều kiện, tổng kết**. Đoạn 80 chữ chỉ cần 3–4 từ nối đúng.",
+    "intro": "Từ nối cho người đọc thấy các câu liên quan thế nào. Cặp từ nối tiếng Trung thường **đi đủ đôi** và có vị trí cố định so với chủ ngữ.",
+    "forms": [
+      {
+        "label": "Trình tự",
+        "pattern": "首先……，其次 / 然后……，最后…… ／ 先……，再……"
+      },
+      {
+        "label": "Nguyên nhân – kết quả",
+        "pattern": "因为……，所以…… ／ ……，因此…… ／ ……，于是……"
+      },
+      {
+        "label": "Chuyển ý",
+        "pattern": "虽然……，但是 / 可是……"
+      },
+      {
+        "label": "Tăng tiến",
+        "pattern": "不但 / 不仅……，而且……"
+      },
+      {
+        "label": "Điều kiện",
+        "pattern": "如果……，就…… ／ 只要……，就……"
+      },
+      {
+        "label": "Ví dụ & tổng kết",
+        "pattern": "比如…… ／ 总之，……"
+      }
+    ],
+    "usage": [
+      "**首先 / 其次 / 最后** dùng khi liệt kê lý do; **先 / 然后 / 后来** dùng khi kể việc theo thời gian.",
+      "**因此** đứng đầu vế kết quả, hơi trang trọng; **于是** là việc sau nảy ra tự nhiên từ việc trước.",
+      "**就** trong 如果…就 / 只要…就 đứng **sau chủ ngữ** của vế hai: 只要坚持，你**就**能进步.",
+      "Với **不但**: hai vế cùng chủ ngữ thì chủ ngữ đứng trước 不但 (他不但…而且…), khác chủ ngữ thì 不但 đứng trước chủ ngữ. **虽然** đứng trước hay sau chủ ngữ đầu đều được (虽然他很忙 / 他虽然很忙).",
+      "Không nhồi từ nối vào mọi câu; dùng vài cái khác nhau và đúng."
+    ],
+    "examples": [
+      {
+        "text": "虽然工作很忙，但是我每天都坚持锻炼。",
+        "pinyin": "Suīrán gōngzuò hěn máng, dànshì wǒ měi tiān dōu jiānchí duànliàn.",
+        "translation": "Tuy công việc bận, ngày nào tôi cũng kiên trì tập luyện."
+      },
+      {
+        "text": "读书不但能增加知识，而且能让人放松。",
+        "pinyin": "Dúshū búdàn néng zēngjiā zhīshi, érqiě néng ràng rén fàngsōng.",
+        "translation": "Đọc sách không những tăng kiến thức mà còn giúp thư giãn."
+      },
+      {
+        "text": "那天下大雨，于是我们决定在家看电影。",
+        "pinyin": "Nà tiān xià dàyǔ, yúshì wǒmen juédìng zài jiā kàn diànyǐng.",
+        "translation": "Hôm đó mưa to, thế là chúng tôi quyết định ở nhà xem phim."
+      },
+      {
+        "text": "只要每天练习，你的汉语就会越来越好。",
+        "pinyin": "Zhǐyào měi tiān liànxí, nǐ de Hànyǔ jiù huì yuè lái yuè hǎo.",
+        "translation": "Chỉ cần luyện mỗi ngày, tiếng Trung của bạn sẽ ngày càng tốt."
+      },
+      {
+        "text": "首先，跑步很方便；其次，它不用花钱。",
+        "pinyin": "Shǒuxiān, pǎobù hěn fāngbiàn; qícì, tā búyòng huā qián.",
+        "translation": "Thứ nhất, chạy bộ rất tiện; thứ hai, không tốn tiền."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "因此 và 于是",
+        "text": "**因此** nhấn quan hệ lý do – kết luận: _他很努力，因此成绩很好_. **于是** kể việc tiếp theo do tình huống dẫn tới: _天晚了，于是我们回家了_."
+      },
+      {
+        "title": "然后 và 最后",
+        "text": "**然后** là bước tiếp theo, còn có thể có bước nữa; **最后** là bước cuối cùng."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "虽然很累，所以我很高兴。",
+        "right": "虽然很累，但是我很高兴。",
+        "explain": "虽然 đi với 但是 / 可是, không đi với 所以."
+      },
+      {
+        "wrong": "只要你努力，就你能成功。",
+        "right": "只要你努力，你就能成功。",
+        "explain": "就 đứng sau chủ ngữ."
+      },
+      {
+        "wrong": "我不但喜欢唱歌，但是喜欢跳舞。",
+        "right": "我不但喜欢唱歌，而且喜欢跳舞。",
+        "explain": "Quan hệ tăng tiến dùng 不但…而且."
+      }
+    ],
+    "examTip": "Bộ an toàn cho câu 70: **首先 / 然后 — 因为…所以 — 虽然…但是 — 总之**. Chọn 3–4 cái hợp nội dung.",
+    "quiz": [
+      {
+        "id": "s3-tq-linkers-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "___天气不好，但是我们还是去爬山了。",
+        "options": [
+          "因为",
+          "只要",
+          "虽然",
+          "不但"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "因为 đi với 所以, không đi với 但是.",
+          "1": "只要 đi với 就.",
+          "3": "不但 đi với 而且."
+        },
+        "explanation": "Vế sau có **但是** → vế trước dùng **虽然**.",
+        "theoryTags": [
+          "ZH-ST-WRITE-LINKERS-S3"
+        ]
+      },
+      {
+        "id": "s3-tq-linkers-2",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "只要你坚持练习，汉字___会越写越好。",
+        "options": [
+          "才",
+          "却",
+          "但",
+          "就"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "只要 đi với 就; 才 đi với 只有.",
+          "1": "却 biểu thị chuyển ý.",
+          "2": "但 là chuyển ý, không hợp quan hệ điều kiện."
+        },
+        "explanation": "Khuôn **只要…就…**.",
+        "theoryTags": [
+          "ZH-ST-WRITE-LINKERS-S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-WRITE-PUNCT-S3",
+    "lessonId": "s3-writing",
+    "kind": "strategy",
+    "group": "Chiến thuật Viết",
+    "title": "Dấu câu tiếng Trung",
+    "anchor": "dau-cau-tieng-trung",
+    "summary": "Dùng dấu **toàn hình**: ，。？！、；：“ ”《》……. Liệt kê từ ngang hàng dùng **、**, ngắt vế câu dùng **，**, hết ý dùng **。**.",
+    "intro": "Khi gõ trên máy, quên chuyển bộ gõ sang chế độ tiếng Trung sẽ ra dấu của tiếng Anh. Dấu câu còn quyết định đoạn văn có dễ đọc không: viết cả đoạn chỉ bằng dấu phẩy là lỗi rất phổ biến.",
+    "forms": [
+      {
+        "label": "。 句号",
+        "pattern": "Hết một câu trần thuật (vòng tròn nhỏ, không phải dấu chấm)"
+      },
+      {
+        "label": "， 逗号",
+        "pattern": "Ngắt giữa các vế câu hoặc sau trạng ngữ đầu câu"
+      },
+      {
+        "label": "、 顿号",
+        "pattern": "Giữa các từ, cụm từ ngang hàng: 唱歌、跳舞和画画"
+      },
+      {
+        "label": "？ ！",
+        "pattern": "Câu hỏi, câu cảm thán"
+      },
+      {
+        "label": "： “ ”",
+        "pattern": "Dẫn lời nói: 妈妈说：“早点儿回来。”"
+      },
+      {
+        "label": "《 》",
+        "pattern": "Tên sách, phim, bài hát, báo"
+      }
+    ],
+    "usage": [
+      "Mỗi khi **đổi sang ý mới**, kết thúc bằng 。; đừng nối 4–5 vế liền bằng dấu phẩy.",
+      "Liệt kê: dùng 、 giữa các mục, mục cuối nối bằng **和** (không đặt thêm 、 trước 和).",
+      "Sau 首先, 其次, 另外, 比如, 总之 ở đầu câu thường đặt **，**.",
+      "Dấu ba chấm tiếng Trung gồm **sáu chấm** ……; không cần dùng nhiều trong bài thi.",
+      "Câu hỏi gián tiếp kết thúc bằng 。: 我不知道他什么时候来。"
+    ],
+    "examples": [
+      {
+        "text": "我喜欢唱歌、跳舞和画画。",
+        "pinyin": "Wǒ xǐhuan chànggē, tiàowǔ hé huàhuà.",
+        "translation": "Tôi thích hát, nhảy và vẽ."
+      },
+      {
+        "text": "周末，我常常去图书馆。",
+        "pinyin": "Zhōumò, wǒ chángcháng qù túshūguǎn.",
+        "translation": "Cuối tuần tôi thường đến thư viện."
+      },
+      {
+        "text": "老师说：“别忘了检查。”",
+        "pinyin": "Lǎoshī shuō: “Bié wàngle jiǎnchá.”",
+        "translation": "Thầy nói: \"Đừng quên kiểm tra.\""
+      },
+      {
+        "text": "你看过《西游记》吗？",
+        "pinyin": "Nǐ kànguo 《Xīyóu Jì》 ma?",
+        "translation": "Bạn đã xem \"Tây Du Ký\" chưa?"
+      },
+      {
+        "text": "我不知道他为什么没来。",
+        "pinyin": "Wǒ bù zhīdào tā wèi shénme méi lái.",
+        "translation": "Tôi không biết vì sao anh ấy không đến.",
+        "note": "Câu hỏi gián tiếp, kết bằng 。"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "、 và ，",
+        "text": "**、** chỉ ngăn các mục nhỏ ngang hàng (_苹果、香蕉_); **，** ngăn các vế câu (_我喜欢苹果，他喜欢香蕉_)."
+      },
+      {
+        "title": "。 và .",
+        "text": "Tiếng Trung dùng **。**; dấu chấm **.** chỉ xuất hiện trong số thập phân (3.5)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我喜欢看书，听音乐，和游泳。",
+        "right": "我喜欢看书、听音乐和游泳。",
+        "explain": "Các mục liệt kê ngang hàng dùng 、 và không đặt dấu ngay trước 和."
+      },
+      {
+        "wrong": "我想知道你喜欢什么？",
+        "right": "我想知道你喜欢什么。",
+        "explain": "Đây là câu trần thuật (tôi muốn biết…), không phải câu hỏi trực tiếp."
+      },
+      {
+        "wrong": "今天很冷,我不想出门.",
+        "right": "今天很冷，我不想出门。",
+        "explain": "Đang dùng dấu nửa hình của tiếng Anh; phải dùng ， và 。."
+      }
+    ],
+    "examTip": "Trước khi nộp, lướt một lượt chỉ để nhìn dấu câu: câu nào cũng có dấu kết thúc, không lẫn dấu tiếng Anh.",
+    "quiz": [
+      {
+        "id": "s3-tq-punct-1",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 1,
+        "prompt": "Chọn dấu đúng: 桌子上有书___本子和笔。",
+        "options": [
+          "、",
+          "。",
+          "：",
+          "？"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Câu chưa kết thúc.",
+          "2": "Không phải chỗ dẫn lời hay giải thích.",
+          "3": "Đây không phải câu hỏi."
+        },
+        "explanation": "Các danh từ liệt kê ngang hàng ngăn bằng **、**.",
+        "theoryTags": [
+          "ZH-ST-WRITE-PUNCT-S3"
+        ]
+      },
+      {
+        "id": "s3-tq-punct-2",
+        "type": "true_false",
+        "skill": "writing",
+        "difficulty": 2,
+        "statement": "Câu \"我不知道她住在哪儿。\" dùng dấu kết thúc đúng.",
+        "answer": true,
+        "explanation": "Đây là câu trần thuật chứa câu hỏi gián tiếp nên kết bằng **。**.",
+        "theoryTags": [
+          "ZH-ST-WRITE-PUNCT-S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-WRITE-VIET-ERRORS-S3",
+    "lessonId": "s3-writing",
+    "kind": "grammar",
+    "group": "Chiến thuật Viết",
+    "title": "Lỗi người Việt hay mắc khi viết",
+    "anchor": "loi-nguoi-viet-khi-viet",
+    "summary": "Chú ý **trật tự từ** (thời gian, nơi chốn, định ngữ đứng trước), không dịch từng chữ \"là, bị, được, đã\", dùng đúng 的 / 得 / 地 và 了.",
+    "intro": "Phần lớn lỗi viết đến từ việc nghĩ bằng tiếng Việt rồi thay từng chữ. Năm chỗ cần soi: vị trí trạng ngữ, định ngữ, 是 trước tính từ, 了 và ba chữ de.",
+    "forms": [
+      {
+        "label": "Trạng ngữ",
+        "pattern": "S + thời gian + 在 + nơi + 跟 + người + V + O"
+      },
+      {
+        "label": "Định ngữ",
+        "pattern": "định ngữ + 的 + danh từ trung tâm: 我昨天买的衣服"
+      },
+      {
+        "label": "的 / 地 / 得",
+        "pattern": "Adj + 的 + N ／ Adj + 地 + V ／ V + 得 + Adj"
+      },
+      {
+        "label": "Số lần, thời lượng",
+        "pattern": "V + 了 + thời lượng / số lần + O: 看了两个小时书"
+      }
+    ],
+    "usage": [
+      "Thời gian, nơi chốn, đối tượng (跟…, 给…) đứng **trước** động từ.",
+      "Phần bổ nghĩa cho danh từ đứng **trước** danh từ: 我看了一部很有意思的电影 (bộ phim hay).",
+      "**了** đánh dấu việc đã hoàn thành hoặc thay đổi; không thêm vào mọi câu quá khứ. Thói quen (常常, 每天) thường không dùng 了. Phủ định bằng **没** thì bỏ 了.",
+      "**也, 都, 就, 还, 才** đứng sau chủ ngữ, trước động từ.",
+      "Từ ly hợp (见面, 帮忙, 结婚, 睡觉) **không mang tân ngữ trực tiếp**: 跟他见面, 帮他的忙."
+    ],
+    "examples": [
+      {
+        "text": "我每天早上在公园锻炼身体。",
+        "pinyin": "Wǒ měi tiān zǎoshang zài gōngyuán duànliàn shēntǐ.",
+        "translation": "Sáng nào tôi cũng tập thể dục ở công viên."
+      },
+      {
+        "text": "这是我昨天买的衣服。",
+        "pinyin": "Zhè shì wǒ zuótiān mǎi de yīfu.",
+        "translation": "Đây là bộ quần áo tôi mua hôm qua."
+      },
+      {
+        "text": "他高兴地告诉我，他考得很好。",
+        "pinyin": "Tā gāoxìng de gàosu wǒ, tā kǎo de hěn hǎo.",
+        "translation": "Anh ấy vui vẻ bảo tôi là anh ấy thi rất tốt."
+      },
+      {
+        "text": "我想跟你见面。",
+        "pinyin": "Wǒ xiǎng gēn nǐ jiànmiàn.",
+        "translation": "Tôi muốn gặp bạn."
+      },
+      {
+        "text": "昨天我没去上课。",
+        "pinyin": "Zuótiān wǒ méi qù shàngkè.",
+        "translation": "Hôm qua tôi không đi học.",
+        "note": "Phủ định bằng 没, không thêm 了."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "的 / 地 / 得",
+        "text": "Cùng đọc **de** nhưng khác vị trí: _认真**的**学生_ (trước danh từ), _认真**地**学习_ (trước động từ), _学**得**很认真_ (sau động từ)."
+      },
+      {
+        "title": "\"được\" của tiếng Việt",
+        "text": "\"Được khen\" → **受到表扬** hoặc 被表扬; \"được nghỉ\" → **放假**; \"được đi\" (được phép) → **可以去**. Không dịch máy thành 得."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我见面朋友昨天。",
+        "right": "昨天我跟朋友见面了。",
+        "explain": "见面 không mang tân ngữ; thời gian đứng trước động từ."
+      },
+      {
+        "wrong": "这是衣服我昨天买的。",
+        "right": "这是我昨天买的衣服。",
+        "explain": "Định ngữ đứng trước danh từ."
+      },
+      {
+        "wrong": "他跑的很快。",
+        "right": "他跑得很快。",
+        "explain": "Sau động từ, trước bổ ngữ trạng thái dùng **得**."
+      },
+      {
+        "wrong": "我昨天没去了学校。",
+        "right": "我昨天没去学校。",
+        "explain": "没 phủ định thì không dùng 了."
+      },
+      {
+        "wrong": "我也我的朋友很喜欢看电影。",
+        "right": "我和我的朋友都很喜欢看电影。",
+        "explain": "也 không nối hai danh từ; nối bằng 和 / 跟 và dùng 都."
+      }
+    ],
+    "examTip": "Khi soát, tìm từng động từ và hỏi: **thời gian, nơi chốn đã đứng trước chưa? sau động từ có cần 得 hay 了 không?**",
+    "quiz": [
+      {
+        "id": "s3-tq-viet-1",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "下面哪个句子是对的？",
+        "options": [
+          "我看书在图书馆下午。",
+          "我下午在图书馆看书。",
+          "我在图书馆看书下午。",
+          "下午我看书图书馆在。"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Thời gian và nơi chốn đặt sau động từ theo kiểu tiếng Việt.",
+          "2": "下午 phải đứng trước động từ.",
+          "3": "在 phải đứng trước nơi chốn."
+        },
+        "explanation": "Trật tự **S + thời gian + 在 + nơi + V + O**.",
+        "theoryTags": [
+          "ZH-ST-WRITE-VIET-ERRORS-S3"
+        ]
+      },
+      {
+        "id": "s3-tq-viet-2",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "她唱歌唱___非常好听。",
+        "accepted": [
+          "得"
+        ],
+        "explanation": "Bổ ngữ trạng thái sau động từ lặp lại dùng **得**.",
+        "theoryTags": [
+          "ZH-ST-WRITE-VIET-ERRORS-S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-WRITE-CHECK-TYPING-S3",
+    "lessonId": "s3-writing",
+    "kind": "strategy",
+    "group": "Chiến thuật Viết",
+    "title": "Gõ chữ trên máy và soát bài",
+    "anchor": "go-chu-va-soat-bai",
+    "summary": "Gõ pinyin dễ chọn nhầm **chữ đồng âm**. Gõ theo cụm từ, đọc lại từng câu, soát theo thứ tự: **đề → số chữ → chữ → ngữ pháp → dấu câu**.",
+    "intro": "Thi trên máy bạn không cần nhớ từng nét, nhưng phải **nhận ra đúng chữ** giữa nhiều chữ cùng âm. Một bài có ý tốt vẫn mất điểm vì 在 / 再, 他 / 她, 做 / 坐 lẫn nhau.",
+    "forms": [
+      {
+        "label": "Gõ theo cụm",
+        "pattern": "gõ cả từ: yinwei → 因为, gongyuan → 公园 (ít nhầm hơn gõ từng chữ)"
+      },
+      {
+        "label": "Chữ ü",
+        "pattern": "nhiều bộ gõ pinyin dùng phím v: nv → 女, lvyou → 旅游"
+      },
+      {
+        "label": "Thứ tự soát",
+        "pattern": "đúng đề & từ cho sẵn → đủ chữ → chữ đồng âm → ngữ pháp → dấu câu"
+      }
+    ],
+    "usage": [
+      "Trước ngày thi, tập gõ pinyin trên bàn phím máy tính, không chỉ trên điện thoại.",
+      "Gõ xong mỗi câu, **đọc lại bằng mắt** trước khi sang câu mới.",
+      "Cặp hay nhầm: **在/再, 他/她/它, 的/地/得, 做/作/坐/座, 那/哪, 带/戴, 像/向, 进/近, 以后/以前**.",
+      "Gõ mãi không ra chữ cần tìm thì xem lại **pinyin** (n / l, zh / z, -n / -ng), hoặc đổi cách nói.",
+      "Dành khoảng 3 phút cuối để soát. Chỉ sửa chỗ chắc chắn sai, không viết lại cả đoạn khi sắp hết giờ."
+    ],
+    "examples": [
+      {
+        "text": "请你再说一遍。",
+        "pinyin": "Qǐng nǐ zài shuō yí biàn.",
+        "translation": "Xin bạn nói lại một lần nữa.",
+        "note": "再 = lại, thêm lần nữa."
+      },
+      {
+        "text": "她现在在家做饭。",
+        "pinyin": "Tā xiànzài zài jiā zuòfàn.",
+        "translation": "Cô ấy đang nấu cơm ở nhà.",
+        "note": "在 = ở; 做 = làm."
+      },
+      {
+        "text": "我们坐公共汽车去吧。",
+        "pinyin": "Wǒmen zuò gōnggòng qìchē qù ba.",
+        "translation": "Chúng ta đi xe buýt nhé.",
+        "note": "坐 = ngồi, đi (xe)."
+      },
+      {
+        "text": "他戴着眼镜，书包里带着一本书。",
+        "pinyin": "Tā dàizhe yǎnjìng, shūbāo li dàizhe yì běn shū.",
+        "translation": "Anh ấy đeo kính, trong cặp mang theo một cuốn sách.",
+        "note": "戴 = đeo; 带 = mang theo."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "在 và 再",
+        "text": "**在** = ở, đang (_在学习_); **再** = lại, nữa, rồi mới (_明天再说_)."
+      },
+      {
+        "title": "做 và 作",
+        "text": "**做** dùng với việc cụ thể (_做饭, 做作业_); **作** có trong từ cố định (_工作, 作业, 作家, 作为_)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我们明天在见。",
+        "right": "我们明天再见。",
+        "explain": "\"Gặp lại\" dùng 再."
+      },
+      {
+        "wrong": "她带着一副眼镜。",
+        "right": "她戴着一副眼镜。",
+        "explain": "Đeo kính, đội mũ dùng 戴."
+      },
+      {
+        "wrong": "我每天坐作业。",
+        "right": "我每天做作业。",
+        "explain": "做 (làm) và 坐 (ngồi) cùng đọc zuò."
+      }
+    ],
+    "examTip": "Sau khi soát đề và số chữ, hãy dò riêng một lượt **chỉ tìm chữ đồng âm**: mắt dễ bỏ qua lỗi này khi đang đọc theo ý.",
+    "quiz": [
+      {
+        "id": "s3-tq-check-1",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 1,
+        "prompt": "今天太晚了，我们明天___讨论吧。",
+        "options": [
+          "在",
+          "载",
+          "再",
+          "才"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "在 nghĩa là ở / đang, không diễn tả để sang lúc khác.",
+          "1": "载 không dùng với nghĩa này.",
+          "3": "才 diễn tả muộn, mới; không dùng trong câu rủ rê với 吧."
+        },
+        "explanation": "Để việc sang lúc khác → **再**.",
+        "theoryTags": [
+          "ZH-ST-WRITE-CHECK-TYPING-S3"
+        ]
+      },
+      {
+        "id": "s3-tq-check-2",
+        "type": "fill_blank",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "弟弟正在房间里___作业呢。（zuò）",
+        "accepted": [
+          "做"
+        ],
+        "explanation": "Làm bài tập là **做**作业.",
+        "theoryTags": [
+          "ZH-ST-WRITE-CHECK-TYPING-S3"
+        ]
+      }
+    ]
+  }
+]

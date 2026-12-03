@@ -1,0 +1,813 @@
+{
+  "id": "l11-hobbies",
+  "objectives": [
+    "Dùng được **49 từ** của bài để nói về thể thao, thi đấu, âm nhạc và sở thích.",
+    "Nghe và dùng đúng sắc thái của các phó từ ngữ khí **才, 就, 并, 还**.",
+    "Dùng được **怎么都 / 也 + 不 / 没…** để nói \"làm cách nào cũng không…\".",
+    "Hiểu và dùng hai cấu trúc khẩu ngữ **V + 一X是一X** và **还X呢**.",
+    "Nhận ra **câu phức rút gọn không dùng từ nối** và hiểu đúng quan hệ giữa hai vế khi nghe, đọc.",
+    "Viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về sở thích, có lý do và một câu chuyện cụ thể."
+  ],
+  "warmUp": "Bạn có sở thích nào mà **tập mãi vẫn chưa giỏi** nhưng vẫn không muốn bỏ? Nó đem lại cho bạn điều gì? Hãy nghĩ bằng tiếng Việt trước, cuối bài bạn sẽ kể lại bằng tiếng Trung với **怎么…也…** và **并没有放弃**.",
+  "vocab": [
+    {
+      "id": "l11-v01",
+      "word": "棒",
+      "pos": "adj",
+      "pinyin": "bàng",
+      "hanViet": "bổng",
+      "meaning": "giỏi, tuyệt (khẩu ngữ); (danh từ) cây gậy",
+      "example": "你的乒乓球打得真棒！",
+      "exampleTranslation": "Bạn đánh bóng bàn giỏi thật!",
+      "collocations": [
+        "真棒",
+        "身体很棒"
+      ]
+    },
+    {
+      "id": "l11-v02",
+      "word": "并",
+      "pos": "adv",
+      "pinyin": "bìng",
+      "hanViet": "tịnh",
+      "meaning": "hề (đứng trước 不 / 没 để đính chính); đồng thời, và",
+      "example": "他输了比赛，但并没有放弃。",
+      "exampleTranslation": "Anh ấy thua trận nhưng không hề bỏ cuộc.",
+      "collocations": [
+        "并不难",
+        "并没有"
+      ]
+    },
+    {
+      "id": "l11-v03",
+      "word": "参赛",
+      "pos": "v",
+      "pinyin": "cānsài",
+      "hanViet": "tham tái",
+      "meaning": "tham gia thi đấu, dự thi",
+      "example": "这次参赛的队员一共有三十个。",
+      "exampleTranslation": "Lần này có tổng cộng 30 vận động viên dự thi.",
+      "collocations": [
+        "报名参赛",
+        "参赛队员"
+      ]
+    },
+    {
+      "id": "l11-v04",
+      "word": "成功",
+      "pos": "v/adj",
+      "pinyin": "chénggōng",
+      "hanViet": "thành công",
+      "meaning": "thành công",
+      "example": "经过半年的练习，他们终于成功了。",
+      "exampleTranslation": "Sau nửa năm luyện tập, cuối cùng họ đã thành công.",
+      "collocations": [
+        "取得成功",
+        "很成功"
+      ]
+    },
+    {
+      "id": "l11-v05",
+      "word": "达到",
+      "pos": "v",
+      "pinyin": "dádào",
+      "hanViet": "đạt đáo",
+      "meaning": "đạt tới (mức, tiêu chuẩn, mục đích)",
+      "example": "她的水平还没达到参赛的要求。",
+      "exampleTranslation": "Trình độ của cô ấy chưa đạt yêu cầu dự thi.",
+      "collocations": [
+        "达到目的",
+        "达到要求"
+      ]
+    },
+    {
+      "id": "l11-v06",
+      "word": "打败",
+      "pos": "v",
+      "pinyin": "dǎbài",
+      "hanViet": "đả bại",
+      "meaning": "đánh bại (đối thủ)",
+      "example": "我们队打败了去年的第一名。",
+      "exampleTranslation": "Đội chúng tôi đã đánh bại đội hạng nhất năm ngoái.",
+      "collocations": [
+        "打败对方",
+        "被打败"
+      ]
+    },
+    {
+      "id": "l11-v07",
+      "word": "大赛",
+      "pos": "n",
+      "pinyin": "dàsài",
+      "hanViet": "đại tái",
+      "meaning": "cuộc thi lớn, giải đấu lớn",
+      "example": "学校下个月举行唱歌大赛。",
+      "exampleTranslation": "Tháng sau trường tổ chức cuộc thi hát lớn.",
+      "collocations": [
+        "唱歌大赛",
+        "参加大赛"
+      ]
+    },
+    {
+      "id": "l11-v08",
+      "word": "动作",
+      "pos": "n",
+      "pinyin": "dòngzuò",
+      "hanViet": "động tác",
+      "meaning": "động tác",
+      "example": "教练一个动作一个动作地教我们。",
+      "exampleTranslation": "Huấn luyện viên dạy chúng tôi từng động tác một.",
+      "collocations": [
+        "做动作",
+        "动作很快"
+      ]
+    },
+    {
+      "id": "l11-v09",
+      "word": "队",
+      "pos": "n",
+      "pinyin": "duì",
+      "hanViet": "đội",
+      "meaning": "đội; hàng (người xếp)",
+      "example": "我们班组了一个排球队。",
+      "exampleTranslation": "Lớp tôi lập một đội bóng chuyền.",
+      "collocations": [
+        "一个队",
+        "排队"
+      ]
+    },
+    {
+      "id": "l11-v10",
+      "word": "队员",
+      "pos": "n",
+      "pinyin": "duìyuán",
+      "hanViet": "đội viên",
+      "meaning": "thành viên trong đội, cầu thủ",
+      "example": "新来的队员跑得很快。",
+      "exampleTranslation": "Thành viên mới đến chạy rất nhanh.",
+      "collocations": [
+        "球队队员",
+        "老队员"
+      ]
+    },
+    {
+      "id": "l11-v11",
+      "word": "队长",
+      "pos": "n",
+      "pinyin": "duìzhǎng",
+      "hanViet": "đội trưởng",
+      "meaning": "đội trưởng",
+      "example": "大家都同意让她当队长。",
+      "exampleTranslation": "Mọi người đều đồng ý để cô ấy làm đội trưởng.",
+      "collocations": [
+        "当队长",
+        "球队队长"
+      ]
+    },
+    {
+      "id": "l11-v12",
+      "word": "放弃",
+      "pos": "v",
+      "pinyin": "fàngqì",
+      "hanViet": "phóng khí",
+      "meaning": "từ bỏ, bỏ cuộc",
+      "example": "遇到再大的困难，我也不会放弃。",
+      "exampleTranslation": "Gặp khó khăn lớn đến đâu tôi cũng không bỏ cuộc.",
+      "collocations": [
+        "放弃机会",
+        "不放弃"
+      ]
+    },
+    {
+      "id": "l11-v13",
+      "word": "钢琴",
+      "pos": "n",
+      "pinyin": "gāngqín",
+      "hanViet": "cương cầm",
+      "meaning": "đàn piano",
+      "example": "妹妹从五岁开始学钢琴。",
+      "exampleTranslation": "Em gái tôi học piano từ năm 5 tuổi.",
+      "collocations": [
+        "弹钢琴",
+        "钢琴课"
+      ]
+    },
+    {
+      "id": "l11-v14",
+      "word": "歌声",
+      "pos": "n",
+      "pinyin": "gēshēng",
+      "hanViet": "ca thanh",
+      "meaning": "tiếng hát",
+      "example": "公园里传来了好听的歌声。",
+      "exampleTranslation": "Trong công viên vọng lại tiếng hát rất hay.",
+      "collocations": [
+        "美丽的歌声",
+        "听到歌声"
+      ]
+    },
+    {
+      "id": "l11-v15",
+      "word": "歌手",
+      "pos": "n",
+      "pinyin": "gēshǒu",
+      "hanViet": "ca thủ",
+      "meaning": "ca sĩ",
+      "example": "这位歌手很受年轻人欢迎。",
+      "exampleTranslation": "Ca sĩ này rất được giới trẻ yêu thích.",
+      "collocations": [
+        "流行歌手",
+        "有名的歌手"
+      ]
+    },
+    {
+      "id": "l11-v16",
+      "word": "功夫",
+      "pos": "n",
+      "pinyin": "gōngfu",
+      "hanViet": "công phu",
+      "meaning": "võ thuật Trung Quốc, kung fu; công sức, thời gian bỏ ra",
+      "example": "他花了很多功夫练习中国功夫。",
+      "exampleTranslation": "Anh ấy bỏ rất nhiều công sức luyện kung fu Trung Quốc.",
+      "collocations": [
+        "中国功夫",
+        "花功夫"
+      ]
+    },
+    {
+      "id": "l11-v17",
+      "word": "观看",
+      "pos": "v",
+      "pinyin": "guānkàn",
+      "hanViet": "quan khán",
+      "meaning": "xem, theo dõi (trang trọng)",
+      "example": "昨天有几千人到现场观看比赛。",
+      "exampleTranslation": "Hôm qua có mấy nghìn người đến tận nơi xem trận đấu.",
+      "collocations": [
+        "观看比赛",
+        "观看表演"
+      ]
+    },
+    {
+      "id": "l11-v18",
+      "word": "观众",
+      "pos": "n",
+      "pinyin": "guānzhòng",
+      "hanViet": "quan chúng",
+      "meaning": "khán giả",
+      "example": "演出结束后，观众都站了起来。",
+      "exampleTranslation": "Buổi diễn kết thúc, khán giả đều đứng dậy.",
+      "collocations": [
+        "电视观众",
+        "热情的观众"
+      ]
+    },
+    {
+      "id": "l11-v19",
+      "word": "喊",
+      "pos": "v",
+      "pinyin": "hǎn",
+      "hanViet": "hảm",
+      "meaning": "hô, hét, gọi to",
+      "example": "球迷们大声喊着他的名字。",
+      "exampleTranslation": "Người hâm mộ hô to tên anh ấy.",
+      "collocations": [
+        "大声喊",
+        "喊口号"
+      ]
+    },
+    {
+      "id": "l11-v20",
+      "word": "活动",
+      "pos": "n/v",
+      "pinyin": "huódòng",
+      "hanViet": "hoạt động",
+      "meaning": "hoạt động; vận động (cơ thể)",
+      "example": "周末学校组织了很多有趣的活动。",
+      "exampleTranslation": "Cuối tuần trường tổ chức nhiều hoạt động thú vị.",
+      "collocations": [
+        "参加活动",
+        "活动身体"
+      ]
+    },
+    {
+      "id": "l11-v21",
+      "word": "获得",
+      "pos": "v",
+      "pinyin": "huòdé",
+      "hanViet": "hoạch đắc",
+      "meaning": "giành được, nhận được (giải, cơ hội, thành tích)",
+      "example": "她在大赛中获得了第一名。",
+      "exampleTranslation": "Cô ấy giành hạng nhất trong cuộc thi lớn.",
+      "collocations": [
+        "获得机会",
+        "获得成功"
+      ]
+    },
+    {
+      "id": "l11-v22",
+      "word": "获奖",
+      "pos": "v",
+      "pinyin": "huòjiǎng",
+      "hanViet": "hoạch tưởng",
+      "meaning": "đoạt giải",
+      "example": "听说他又获奖了，我们都为他高兴。",
+      "exampleTranslation": "Nghe nói anh ấy lại đoạt giải, chúng tôi đều mừng cho anh ấy.",
+      "collocations": [
+        "获奖作品",
+        "获奖的人"
+      ]
+    },
+    {
+      "id": "l11-v23",
+      "word": "激动",
+      "pos": "adj/v",
+      "pinyin": "jīdòng",
+      "hanViet": "kích động",
+      "meaning": "xúc động, phấn khích (không mang nghĩa xúi giục)",
+      "example": "听到自己的名字，她激动得哭了。",
+      "exampleTranslation": "Nghe tên mình, cô ấy xúc động đến phát khóc.",
+      "collocations": [
+        "心情激动",
+        "十分激动"
+      ]
+    },
+    {
+      "id": "l11-v24",
+      "word": "加入",
+      "pos": "v",
+      "pinyin": "jiārù",
+      "hanViet": "gia nhập",
+      "meaning": "gia nhập, tham gia vào (tổ chức); cho thêm vào",
+      "example": "我打算加入学校的足球队。",
+      "exampleTranslation": "Tôi định gia nhập đội bóng đá của trường.",
+      "collocations": [
+        "加入球队",
+        "欢迎加入"
+      ]
+    },
+    {
+      "id": "l11-v25",
+      "word": "加油",
+      "pos": "v",
+      "pinyin": "jiāyóu",
+      "hanViet": "gia du",
+      "meaning": "cố lên, cổ vũ; đổ xăng",
+      "example": "比赛的时候，同学们大声为我们喊加油。",
+      "exampleTranslation": "Lúc thi đấu, các bạn hô to cổ vũ chúng tôi.",
+      "collocations": [
+        "为……加油",
+        "加油站"
+      ]
+    },
+    {
+      "id": "l11-v26",
+      "word": "奖",
+      "pos": "n",
+      "pinyin": "jiǎng",
+      "hanViet": "tưởng",
+      "meaning": "giải, phần thưởng",
+      "example": "这部电影得过很多奖。",
+      "exampleTranslation": "Bộ phim này từng được nhiều giải.",
+      "collocations": [
+        "得奖",
+        "发奖"
+      ]
+    },
+    {
+      "id": "l11-v27",
+      "word": "奖金",
+      "pos": "n",
+      "pinyin": "jiǎngjīn",
+      "hanViet": "tưởng kim",
+      "meaning": "tiền thưởng",
+      "example": "他把奖金都交给了父母。",
+      "exampleTranslation": "Anh ấy đưa hết tiền thưởng cho bố mẹ.",
+      "collocations": [
+        "一笔奖金",
+        "获得奖金"
+      ]
+    },
+    {
+      "id": "l11-v28",
+      "word": "教练",
+      "pos": "n",
+      "pinyin": "jiàoliàn",
+      "hanViet": "giáo luyện",
+      "meaning": "huấn luyện viên",
+      "example": "教练要求我们每天跑五公里。",
+      "exampleTranslation": "Huấn luyện viên yêu cầu chúng tôi mỗi ngày chạy 5 km.",
+      "collocations": [
+        "足球教练",
+        "游泳教练"
+      ]
+    },
+    {
+      "id": "l11-v29",
+      "word": "紧张",
+      "pos": "adj",
+      "pinyin": "jǐnzhāng",
+      "hanViet": "khẩn trương",
+      "meaning": "căng thẳng, hồi hộp (không phải \"khẩn trương, nhanh lên\")",
+      "example": "第一次上台演唱，我紧张极了。",
+      "exampleTranslation": "Lần đầu lên sân khấu hát, tôi hồi hộp vô cùng.",
+      "collocations": [
+        "心情紧张",
+        "别紧张"
+      ]
+    },
+    {
+      "id": "l11-v30",
+      "word": "精彩",
+      "pos": "adj",
+      "pinyin": "jīngcǎi",
+      "hanViet": "tinh thái",
+      "meaning": "đặc sắc, hay (trận đấu, tiết mục)",
+      "example": "昨晚的比赛非常精彩。",
+      "exampleTranslation": "Trận đấu tối qua cực kỳ hấp dẫn.",
+      "collocations": [
+        "精彩的表演",
+        "精彩极了"
+      ]
+    },
+    {
+      "id": "l11-v31",
+      "word": "举",
+      "pos": "v",
+      "pinyin": "jǔ",
+      "hanViet": "cử",
+      "meaning": "giơ, nâng lên; nêu (ví dụ)",
+      "example": "队长高高地举起了奖杯。",
+      "exampleTranslation": "Đội trưởng giơ cao chiếc cúp.",
+      "collocations": [
+        "举手",
+        "举例子"
+      ]
+    },
+    {
+      "id": "l11-v32",
+      "word": "排球",
+      "pos": "n",
+      "pinyin": "páiqiú",
+      "hanViet": "bài cầu",
+      "meaning": "bóng chuyền",
+      "example": "下课以后我们常常去打排球。",
+      "exampleTranslation": "Tan học chúng tôi thường đi đánh bóng chuyền.",
+      "collocations": [
+        "打排球",
+        "排球比赛"
+      ]
+    },
+    {
+      "id": "l11-v33",
+      "word": "乒乓球",
+      "pos": "n",
+      "pinyin": "pīngpāngqiú",
+      "hanViet": "binh bàng cầu",
+      "meaning": "bóng bàn",
+      "example": "爷爷七十岁了，还天天打乒乓球。",
+      "exampleTranslation": "Ông đã bảy mươi tuổi mà ngày nào cũng đánh bóng bàn.",
+      "collocations": [
+        "打乒乓球",
+        "乒乓球比赛"
+      ]
+    },
+    {
+      "id": "l11-v34",
+      "word": "琴",
+      "pos": "n",
+      "pinyin": "qín",
+      "hanViet": "cầm",
+      "meaning": "đàn (nói chung: đàn phím, đàn dây)",
+      "example": "他每天晚上练一个小时琴。",
+      "exampleTranslation": "Tối nào anh ấy cũng tập đàn một tiếng.",
+      "collocations": [
+        "练琴",
+        "一把琴"
+      ]
+    },
+    {
+      "id": "l11-v35",
+      "word": "轻松",
+      "pos": "adj",
+      "pinyin": "qīngsōng",
+      "hanViet": "khinh tùng",
+      "meaning": "nhẹ nhõm, thoải mái, thư giãn",
+      "example": "听听音乐能让人感到轻松。",
+      "exampleTranslation": "Nghe nhạc giúp người ta thấy thư thái.",
+      "collocations": [
+        "轻松的音乐",
+        "轻松愉快"
+      ]
+    },
+    {
+      "id": "l11-v36",
+      "word": "球队",
+      "pos": "n",
+      "pinyin": "qiúduì",
+      "hanViet": "cầu đội",
+      "meaning": "đội bóng",
+      "example": "这支球队今年一场也没输过。",
+      "exampleTranslation": "Đội bóng này năm nay chưa thua trận nào.",
+      "collocations": [
+        "一支球队",
+        "支持球队"
+      ]
+    },
+    {
+      "id": "l11-v37",
+      "word": "球迷",
+      "pos": "n",
+      "pinyin": "qiúmí",
+      "hanViet": "cầu mê",
+      "meaning": "người hâm mộ bóng",
+      "example": "我爸爸是个老球迷。",
+      "exampleTranslation": "Bố tôi là một fan bóng lâu năm.",
+      "collocations": [
+        "足球迷",
+        "热情的球迷"
+      ]
+    },
+    {
+      "id": "l11-v38",
+      "word": "取得",
+      "pos": "v",
+      "pinyin": "qǔdé",
+      "hanViet": "thủ đắc",
+      "meaning": "đạt được, thu được (thành tích, tiến bộ)",
+      "example": "经过努力，他取得了很大的进步。",
+      "exampleTranslation": "Nhờ nỗ lực, anh ấy đã tiến bộ rất nhiều.",
+      "collocations": [
+        "取得进步",
+        "取得好成绩"
+      ]
+    },
+    {
+      "id": "l11-v39",
+      "word": "失败",
+      "pos": "v/adj",
+      "pinyin": "shībài",
+      "hanViet": "thất bại",
+      "meaning": "thất bại",
+      "example": "失败了并不可怕，可以再来一次。",
+      "exampleTranslation": "Thất bại chẳng đáng sợ, có thể làm lại.",
+      "collocations": [
+        "失败的原因",
+        "经历失败"
+      ]
+    },
+    {
+      "id": "l11-v40",
+      "word": "输",
+      "pos": "v",
+      "pinyin": "shū",
+      "hanViet": "thâu",
+      "meaning": "thua",
+      "example": "我们只输了两分，太可惜了。",
+      "exampleTranslation": "Chúng tôi chỉ thua hai điểm, tiếc quá.",
+      "collocations": [
+        "输球",
+        "输给对方"
+      ]
+    },
+    {
+      "id": "l11-v41",
+      "word": "弹",
+      "pos": "v",
+      "pinyin": "tán",
+      "hanViet": "đàn",
+      "meaning": "đánh, gảy (đàn)",
+      "example": "她一边弹钢琴一边唱歌。",
+      "exampleTranslation": "Cô ấy vừa đánh piano vừa hát.",
+      "collocations": [
+        "弹钢琴",
+        "弹一首歌"
+      ]
+    },
+    {
+      "id": "l11-v42",
+      "word": "无聊",
+      "pos": "adj",
+      "pinyin": "wúliáo",
+      "hanViet": "vô liêu",
+      "meaning": "buồn chán; nhạt nhẽo, vô vị",
+      "example": "一个人在家太无聊了。",
+      "exampleTranslation": "Ở nhà một mình chán quá.",
+      "collocations": [
+        "感到无聊",
+        "无聊的节目"
+      ]
+    },
+    {
+      "id": "l11-v43",
+      "word": "小组",
+      "pos": "n",
+      "pinyin": "xiǎozǔ",
+      "hanViet": "tiểu tổ",
+      "meaning": "nhóm nhỏ",
+      "example": "我们分成四个小组进行练习。",
+      "exampleTranslation": "Chúng tôi chia thành bốn nhóm nhỏ để luyện tập.",
+      "collocations": [
+        "学习小组",
+        "小组活动"
+      ]
+    },
+    {
+      "id": "l11-v44",
+      "word": "兴奋",
+      "pos": "adj/v",
+      "pinyin": "xīngfèn",
+      "hanViet": "hưng phấn",
+      "meaning": "phấn khích, hào hứng",
+      "example": "赢球以后，大家兴奋得睡不着。",
+      "exampleTranslation": "Thắng trận xong, mọi người phấn khích đến không ngủ được.",
+      "collocations": [
+        "十分兴奋",
+        "兴奋地喊"
+      ]
+    },
+    {
+      "id": "l11-v45",
+      "word": "演唱",
+      "pos": "v",
+      "pinyin": "yǎnchàng",
+      "hanViet": "diễn xướng",
+      "meaning": "biểu diễn (hát)",
+      "example": "他在晚会上演唱了一首老歌。",
+      "exampleTranslation": "Anh ấy hát một bài hát cũ trong buổi dạ hội.",
+      "collocations": [
+        "演唱歌曲",
+        "演唱会"
+      ]
+    },
+    {
+      "id": "l11-v46",
+      "word": "赢",
+      "pos": "v",
+      "pinyin": "yíng",
+      "hanViet": "doanh",
+      "meaning": "thắng",
+      "example": "这场比赛谁赢了？",
+      "exampleTranslation": "Trận này ai thắng?",
+      "collocations": [
+        "赢球",
+        "赢了对方"
+      ]
+    },
+    {
+      "id": "l11-v47",
+      "word": "赢得",
+      "pos": "v",
+      "pinyin": "yíngdé",
+      "hanViet": "doanh đắc",
+      "meaning": "giành được (chiến thắng, sự yêu mến, tiếng vỗ tay)",
+      "example": "她的表演赢得了观众的掌声。",
+      "exampleTranslation": "Phần biểu diễn của cô ấy giành được tràng vỗ tay của khán giả.",
+      "collocations": [
+        "赢得比赛",
+        "赢得尊重"
+      ]
+    },
+    {
+      "id": "l11-v48",
+      "word": "有趣",
+      "pos": "adj",
+      "pinyin": "yǒuqù",
+      "hanViet": "hữu thú",
+      "meaning": "thú vị, hay",
+      "example": "学打排球比我想的有趣多了。",
+      "exampleTranslation": "Học đánh bóng chuyền thú vị hơn tôi tưởng nhiều.",
+      "collocations": [
+        "有趣的故事",
+        "很有趣"
+      ]
+    },
+    {
+      "id": "l11-v49",
+      "word": "组",
+      "pos": "n/v",
+      "pinyin": "zǔ",
+      "hanViet": "tổ",
+      "meaning": "tổ, nhóm; lập, ghép thành",
+      "example": "老师让我们五个人一组。",
+      "exampleTranslation": "Thầy cho chúng tôi năm người một nhóm.",
+      "collocations": [
+        "第一组",
+        "组成一组"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l11-apply-1",
+      "title": "Viết đoạn văn về một sở thích (Viết phần 2)",
+      "mode": "writing",
+      "situation": "Câu lạc bộ tiếng Trung mở chuyên mục \"Sở thích của tôi\". Bạn gửi một đoạn ngắn kể về một môn thể thao hoặc một hoạt động bạn yêu thích.",
+      "prompt": "请以“我的爱好”为题写一段话：你的爱好是什么，你是怎么开始的，它给你带来了什么。要求：不少于80字。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "怎么…也…",
+        "并不 / 并没有",
+        "就 / 才"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Câu đầu nói rõ sở thích là gì.",
+        "Kể được **bắt đầu thế nào** và một khó khăn (nên dùng **怎么…也…不 / 没**).",
+        "Có một câu **并不 / 并没有** hoặc **就 / 才** nhấn giọng đúng chỗ.",
+        "Câu kết nêu sở thích đem lại điều gì (轻松, 朋友, 身体…).",
+        "Dùng ít nhất 4 từ mới của bài."
+      ],
+      "modelAnswer": "我的爱好是弹钢琴。刚开始学的时候，我觉得很无聊，有些地方怎么练也弹不好，很想放弃。可是老师对我说：“别着急，多会一首是一首。”我听了她的话，每天练半个小时。一年以后，我第一次参加学校的演出活动，虽然很紧张，但是赢得了大家的掌声。现在弹琴能让我感到轻松，我就喜欢一个人安静地弹一会儿。我并不后悔花了这么多时间。",
+      "modelNotes": "Bố cục: sở thích → khó khăn lúc đầu (**怎么练也弹不好**) → bước ngoặt (**多会一首是一首**) → kết quả và cảm nghĩ (**就喜欢…, 并不后悔**). Hơn 100 chữ, có một sự việc cụ thể.",
+      "theoryTags": [
+        "ZH-GR-ZENME-YE-L11",
+        "ZH-GR-YI-SHI-YI-L11",
+        "ZH-GR-BING-HAI-L11",
+        "ZH-VO-L11"
+      ]
+    },
+    {
+      "id": "l11-apply-2",
+      "title": "Trả lời câu hỏi về thể thao, thi đấu (đề nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Phần cuối đề nói yêu cầu trả lời câu hỏi. Đề cho 2 câu, thời gian chuẩn bị 3,5 phút, mỗi câu nói trong 2 phút. Hãy luyện một câu: ghi vài từ khóa rồi nói.",
+      "prompt": "有人说，参加比赛一定要赢。你同意吗？请说说你的看法，并举一个例子。",
+      "register": "informal",
+      "mustUse": [
+        "并不",
+        "就是 / 才是",
+        "怎么…也…"
+      ],
+      "checklist": [
+        "Câu đầu trả lời thẳng: đồng ý hay không (**我并不同意…**).",
+        "Nêu ít nhất **hai** lý do, nối bằng **首先… 其次…**.",
+        "Có một ví dụ cụ thể: môn gì, chuyện gì, kết quả ra sao.",
+        "Dùng ít nhất một phó từ ngữ khí **并 / 就 / 才 / 还** để nhấn ý.",
+        "Có câu kết nhắc lại quan điểm; nói liền mạch, quên từ thì diễn đạt cách khác."
+      ],
+      "modelAnswer": "我并不同意这个看法。参加比赛当然想赢，可是赢并不是最重要的。首先，通过比赛我们可以认识很多朋友，学会跟队员互相帮助。其次，输了比赛才知道自己哪儿还不够好。比如说，我高中的时候加入了学校的排球队。第一次参赛，我们怎么打也打不过对方，最后输了，大家都很难过。教练对我们说：“输一次没关系，找到问题就是进步。”以后我们每天下课都练习，第二年终于取得了好成绩。现在回忆起来，让我最难忘的并不是奖金，而是大家一起努力的日子。所以我认为，只要认真参加，没有得奖也是一种成功。",
+      "modelNotes": "Khung: **quan điểm → 首先 / 其次 → 比如说 + câu chuyện → bài học → 所以 kết luận**. Dùng **并不**, **就是**, **怎么打也打不过** một cách tự nhiên.",
+      "theoryTags": [
+        "ZH-GR-BING-HAI-L11",
+        "ZH-GR-CAI-JIU-L11",
+        "ZH-GR-ZENME-YE-L11"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**才…呢** khẳng định mạnh hoặc chối (我才不信呢); **就** tỏ ý kiên quyết hoặc \"chính là\" (我就不信).",
+      "**并 + 不 / 没** đính chính điều người ta tưởng; không dùng 并 theo nghĩa này trước câu khẳng định.",
+      "**还** ngữ khí: bất ngờ (还真不错), hỏi vặn (这还用问吗？), trách móc.",
+      "**怎么 + V + 都 / 也 + 不 / 没…** = làm cách nào cũng không được.",
+      "**V + 一X是一X**: được chừng nào hay chừng nấy, hoặc tới đâu hay tới đó.",
+      "**还X呢**: \"X cái gì mà X\", chê ai đó không xứng với danh xưng.",
+      "**紧缩复句**: hai vế ghép liền, không từ nối; tự thêm 如果 / 因为 / 只要 để hiểu.",
+      "Phân biệt **赢 / 赢得 / 打败**, **获得 / 取得**, **激动 / 兴奋 / 紧张**."
+    ],
+    "phrases": [
+      {
+        "text": "这样的比赛才精彩呢！",
+        "pinyin": "Zhèyàng de bǐsài cái jīngcǎi ne!",
+        "translation": "Trận đấu thế này mới gọi là hay chứ!"
+      },
+      {
+        "text": "我就喜欢打乒乓球。",
+        "pinyin": "Wǒ jiù xǐhuan dǎ pīngpāngqiú.",
+        "translation": "Tôi cứ thích đánh bóng bàn đấy."
+      },
+      {
+        "text": "学钢琴并没有那么难。",
+        "pinyin": "Xué gāngqín bìng méiyǒu nàme nán.",
+        "translation": "Học piano không hề khó đến thế."
+      },
+      {
+        "text": "这个动作我怎么练也练不好。",
+        "pinyin": "Zhège dòngzuò wǒ zěnme liàn yě liàn bu hǎo.",
+        "translation": "Động tác này tôi tập thế nào cũng không được."
+      },
+      {
+        "text": "能赢一场是一场。",
+        "pinyin": "Néng yíng yì chǎng shì yì chǎng.",
+        "translation": "Thắng được trận nào hay trận ấy."
+      },
+      {
+        "text": "还球迷呢，连他都不认识！",
+        "pinyin": "Hái qiúmí ne, lián tā dōu bú rènshi!",
+        "translation": "Fan bóng cái nỗi gì, đến anh ấy cũng không biết!"
+      },
+      {
+        "text": "你有事先走吧。",
+        "pinyin": "Nǐ yǒu shì xiān zǒu ba.",
+        "translation": "Bạn có việc thì cứ về trước đi."
+      },
+      {
+        "text": "加油，别放弃！",
+        "pinyin": "Jiāyóu, bié fàngqì!",
+        "translation": "Cố lên, đừng bỏ cuộc!"
+      }
+    ]
+  }
+}

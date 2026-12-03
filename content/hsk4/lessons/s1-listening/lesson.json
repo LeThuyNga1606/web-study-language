@@ -1,0 +1,533 @@
+{
+  "id": "s1-listening",
+  "objectives": [
+    "Nắm dạng đề Nghe: câu **1–14** hội thoại ngắn có một câu hỏi, câu **15–32** độc thoại; đề **chỉ in phương án** A–D.",
+    "Nhìn bốn phương án để **đoán trước câu hỏi** và loại thông tin cần bắt.",
+    "Nhận ra cách nói thay thế và các bẫy **đính chính, phủ định, câu hỏi ngược**.",
+    "Nghe và tính đúng **giờ, số, tiền giảm giá**; suy ra thái độ, quan hệ, hàm ý.",
+    "Theo được **đoạn dài nhiều câu hỏi** và biết cách xử lý khi nghe lỡ.",
+    "Nhận ngay **30 từ / cụm** hay gặp trong phần nghe."
+  ],
+  "warmUp": "Hãy nhìn bốn phương án này trước khi đọc tiếp: **医院 / 银行 / 机场 / 饭店**. Chưa nghe gì, bạn đã đoán được câu hỏi là gì chưa? Với mỗi nơi, hãy nghĩ nhanh 2 từ tiếng Trung mà nếu nghe thấy bạn sẽ chọn nơi đó. Mẹo khi luyện bài này: đọc phần **听力原文** một lượt không dừng (hoặc nhờ người khác đọc), rồi mới xem phương án đúng sai.",
+  "vocab": [
+    {
+      "id": "s1-v01",
+      "word": "其实",
+      "pos": "adv",
+      "pinyin": "qíshí",
+      "hanViet": "kỳ thực",
+      "meaning": "thật ra (báo ý đính chính)",
+      "example": "大家都说很难，其实很简单。",
+      "exampleTranslation": "Ai cũng bảo khó, thật ra rất đơn giản.",
+      "collocations": [
+        "其实不是",
+        "其实很简单"
+      ]
+    },
+    {
+      "id": "s1-v02",
+      "word": "本来",
+      "pos": "adv",
+      "pinyin": "běnlái",
+      "hanViet": "bản lai",
+      "meaning": "vốn dĩ, lúc đầu định",
+      "example": "我本来想去，后来没去成。",
+      "exampleTranslation": "Tôi vốn định đi, sau lại không đi được.",
+      "collocations": [
+        "本来打算",
+        "本来以为"
+      ]
+    },
+    {
+      "id": "s1-v03",
+      "word": "原来",
+      "pos": "adv",
+      "pinyin": "yuánlái",
+      "hanViet": "nguyên lai",
+      "meaning": "hóa ra; lúc đầu",
+      "example": "原来是你给我打的电话。",
+      "exampleTranslation": "Hóa ra là bạn gọi cho tôi.",
+      "collocations": [
+        "原来如此",
+        "原来的计划"
+      ]
+    },
+    {
+      "id": "s1-v04",
+      "word": "不过",
+      "pos": "conj",
+      "pinyin": "búguò",
+      "hanViet": "bất quá",
+      "meaning": "nhưng, có điều",
+      "example": "房间很好，不过有点儿小。",
+      "exampleTranslation": "Phòng rất tốt, có điều hơi nhỏ.",
+      "collocations": [
+        "不过没关系",
+        "不过后来"
+      ]
+    },
+    {
+      "id": "s1-v05",
+      "word": "看来",
+      "pos": "v",
+      "pinyin": "kànlái",
+      "hanViet": "khán lai",
+      "meaning": "xem ra",
+      "example": "天黑了，看来要下雨了。",
+      "exampleTranslation": "Trời tối sầm, xem ra sắp mưa.",
+      "collocations": [
+        "看来不行",
+        "在我看来"
+      ]
+    },
+    {
+      "id": "s1-v06",
+      "word": "恐怕",
+      "pos": "adv",
+      "pinyin": "kǒngpà",
+      "hanViet": "khủng phạ",
+      "meaning": "e rằng",
+      "example": "这个周末我恐怕没有时间。",
+      "exampleTranslation": "Cuối tuần này e là tôi không có thời gian.",
+      "collocations": [
+        "恐怕不行",
+        "恐怕来不及"
+      ]
+    },
+    {
+      "id": "s1-v07",
+      "word": "只好",
+      "pos": "adv",
+      "pinyin": "zhǐhǎo",
+      "hanViet": "chỉ hảo",
+      "meaning": "đành phải",
+      "example": "没有公共汽车了，我们只好走回去。",
+      "exampleTranslation": "Hết xe buýt rồi, chúng tôi đành đi bộ về.",
+      "collocations": [
+        "只好放弃",
+        "只好等着"
+      ]
+    },
+    {
+      "id": "s1-v08",
+      "word": "竟然",
+      "pos": "adv",
+      "pinyin": "jìngrán",
+      "hanViet": "cánh nhiên",
+      "meaning": "vậy mà, không ngờ",
+      "example": "他竟然忘了自己的生日。",
+      "exampleTranslation": "Anh ấy vậy mà quên cả sinh nhật mình.",
+      "collocations": [
+        "竟然不知道",
+        "竟然是他"
+      ]
+    },
+    {
+      "id": "s1-v09",
+      "word": "难道",
+      "pos": "adv",
+      "pinyin": "nándào",
+      "hanViet": "nan đạo",
+      "meaning": "chẳng lẽ (câu hỏi ngược)",
+      "example": "难道你没看到通知吗？",
+      "exampleTranslation": "Chẳng lẽ bạn không thấy thông báo à?",
+      "collocations": [
+        "难道……吗",
+        "难道不是"
+      ]
+    },
+    {
+      "id": "s1-v10",
+      "word": "不如",
+      "pos": "v",
+      "pinyin": "bùrú",
+      "hanViet": "bất như",
+      "meaning": "không bằng; chi bằng",
+      "example": "今天太热了，不如在家看电影。",
+      "exampleTranslation": "Hôm nay nóng quá, chi bằng ở nhà xem phim.",
+      "collocations": [
+        "不如明天去",
+        "一天不如一天"
+      ]
+    },
+    {
+      "id": "s1-v11",
+      "word": "来得及",
+      "pos": "v",
+      "pinyin": "láidejí",
+      "hanViet": "lai đắc cập",
+      "meaning": "còn kịp",
+      "example": "现在出发还来得及。",
+      "exampleTranslation": "Bây giờ xuất phát vẫn còn kịp.",
+      "collocations": [
+        "还来得及",
+        "来得及吃饭"
+      ]
+    },
+    {
+      "id": "s1-v12",
+      "word": "来不及",
+      "pos": "v",
+      "pinyin": "láibují",
+      "hanViet": "lai bất cập",
+      "meaning": "không kịp",
+      "example": "快走吧，要不就来不及了。",
+      "exampleTranslation": "Đi nhanh đi, không thì không kịp nữa.",
+      "collocations": [
+        "来不及了",
+        "来不及准备"
+      ]
+    },
+    {
+      "id": "s1-v13",
+      "word": "提前",
+      "pos": "v",
+      "pinyin": "tíqián",
+      "hanViet": "đề tiền",
+      "meaning": "(làm) sớm hơn, trước",
+      "example": "请大家提前十分钟到。",
+      "exampleTranslation": "Mọi người vui lòng đến sớm 10 phút.",
+      "collocations": [
+        "提前通知",
+        "提前出发"
+      ]
+    },
+    {
+      "id": "s1-v14",
+      "word": "推迟",
+      "pos": "v",
+      "pinyin": "tuīchí",
+      "hanViet": "thôi trì",
+      "meaning": "lùi lại, hoãn",
+      "example": "会议推迟到明天上午。",
+      "exampleTranslation": "Cuộc họp lùi sang sáng mai.",
+      "collocations": [
+        "推迟时间",
+        "推迟到下周"
+      ]
+    },
+    {
+      "id": "s1-v15",
+      "word": "取消",
+      "pos": "v",
+      "pinyin": "qǔxiāo",
+      "hanViet": "thủ tiêu",
+      "meaning": "hủy bỏ",
+      "example": "因为下大雨，活动取消了。",
+      "exampleTranslation": "Vì mưa to nên hoạt động bị hủy.",
+      "collocations": [
+        "取消航班",
+        "取消计划"
+      ]
+    },
+    {
+      "id": "s1-v16",
+      "word": "打折",
+      "pos": "v",
+      "pinyin": "dǎzhé",
+      "hanViet": "đả chiết",
+      "meaning": "giảm giá",
+      "example": "这家商店的衣服正在打折。",
+      "exampleTranslation": "Quần áo cửa hàng này đang giảm giá.",
+      "collocations": [
+        "打八折",
+        "打折活动"
+      ]
+    },
+    {
+      "id": "s1-v17",
+      "word": "免费",
+      "pos": "v",
+      "pinyin": "miǎnfèi",
+      "hanViet": "miễn phí",
+      "meaning": "miễn phí",
+      "example": "这里的地图是免费的。",
+      "exampleTranslation": "Bản đồ ở đây miễn phí.",
+      "collocations": [
+        "免费参观",
+        "免费停车"
+      ]
+    },
+    {
+      "id": "s1-v18",
+      "word": "左右",
+      "pos": "n",
+      "pinyin": "zuǒyòu",
+      "hanViet": "tả hữu",
+      "meaning": "khoảng, chừng",
+      "example": "从学校到车站要二十分钟左右。",
+      "exampleTranslation": "Từ trường ra ga mất khoảng 20 phút.",
+      "collocations": [
+        "十块钱左右",
+        "八点左右"
+      ]
+    },
+    {
+      "id": "s1-v19",
+      "word": "至少",
+      "pos": "adv",
+      "pinyin": "zhìshǎo",
+      "hanViet": "chí thiểu",
+      "meaning": "ít nhất",
+      "example": "你每天至少要睡七个小时。",
+      "exampleTranslation": "Mỗi ngày bạn cần ngủ ít nhất 7 tiếng.",
+      "collocations": [
+        "至少三天",
+        "至少一次"
+      ]
+    },
+    {
+      "id": "s1-v20",
+      "word": "超过",
+      "pos": "v",
+      "pinyin": "chāoguò",
+      "hanViet": "siêu quá",
+      "meaning": "vượt quá, hơn",
+      "example": "行李不能超过二十公斤。",
+      "exampleTranslation": "Hành lý không được quá 20 kg.",
+      "collocations": [
+        "超过一半",
+        "超过时间"
+      ]
+    },
+    {
+      "id": "s1-v21",
+      "word": "通知",
+      "pos": "n/v",
+      "pinyin": "tōngzhī",
+      "hanViet": "thông tri",
+      "meaning": "thông báo",
+      "example": "你收到考试通知了吗？",
+      "exampleTranslation": "Bạn nhận được thông báo thi chưa?",
+      "collocations": [
+        "收到通知",
+        "通知大家"
+      ]
+    },
+    {
+      "id": "s1-v22",
+      "word": "广播",
+      "pos": "n/v",
+      "pinyin": "guǎngbō",
+      "hanViet": "quảng bá",
+      "meaning": "phát thanh, loa thông báo",
+      "example": "广播里说火车晚点了。",
+      "exampleTranslation": "Loa thông báo nói tàu bị trễ.",
+      "collocations": [
+        "听广播",
+        "机场广播"
+      ]
+    },
+    {
+      "id": "s1-v23",
+      "word": "乘客",
+      "pos": "n",
+      "pinyin": "chéngkè",
+      "hanViet": "thừa khách",
+      "meaning": "hành khách",
+      "example": "请乘客们排队上车。",
+      "exampleTranslation": "Mời hành khách xếp hàng lên xe.",
+      "collocations": [
+        "各位乘客",
+        "乘客请注意"
+      ]
+    },
+    {
+      "id": "s1-v24",
+      "word": "顾客",
+      "pos": "n",
+      "pinyin": "gùkè",
+      "hanViet": "cố khách",
+      "meaning": "khách hàng",
+      "example": "这家店的顾客很多。",
+      "exampleTranslation": "Cửa hàng này rất đông khách.",
+      "collocations": [
+        "各位顾客",
+        "欢迎顾客"
+      ]
+    },
+    {
+      "id": "s1-v25",
+      "word": "建议",
+      "pos": "n/v",
+      "pinyin": "jiànyì",
+      "hanViet": "kiến nghị",
+      "meaning": "đề nghị, khuyên",
+      "example": "医生建议我多喝水。",
+      "exampleTranslation": "Bác sĩ khuyên tôi uống nhiều nước.",
+      "collocations": [
+        "提建议",
+        "接受建议"
+      ]
+    },
+    {
+      "id": "s1-v26",
+      "word": "提醒",
+      "pos": "v",
+      "pinyin": "tíxǐng",
+      "hanViet": "đề tỉnh",
+      "meaning": "nhắc nhở",
+      "example": "请你明天早上提醒我一下。",
+      "exampleTranslation": "Sáng mai nhắc tôi một tiếng nhé.",
+      "collocations": [
+        "提醒大家",
+        "提醒他注意"
+      ]
+    },
+    {
+      "id": "s1-v27",
+      "word": "估计",
+      "pos": "v",
+      "pinyin": "gūjì",
+      "hanViet": "cổ kế",
+      "meaning": "đoán chừng, ước tính",
+      "example": "我估计他下午才能到。",
+      "exampleTranslation": "Tôi đoán phải đến chiều anh ấy mới tới.",
+      "collocations": [
+        "估计一下",
+        "估计要两天"
+      ]
+    },
+    {
+      "id": "s1-v28",
+      "word": "可惜",
+      "pos": "adj",
+      "pinyin": "kěxī",
+      "hanViet": "khả tích",
+      "meaning": "đáng tiếc",
+      "example": "你没来参加晚会，太可惜了。",
+      "exampleTranslation": "Bạn không đến dự tiệc, tiếc quá.",
+      "collocations": [
+        "真可惜",
+        "可惜的是"
+      ]
+    },
+    {
+      "id": "s1-v29",
+      "word": "抱歉",
+      "pos": "adj",
+      "pinyin": "bàoqiàn",
+      "hanViet": "bão khiểm",
+      "meaning": "xin lỗi, áy náy",
+      "example": "非常抱歉，让您久等了。",
+      "exampleTranslation": "Rất xin lỗi đã để quý khách đợi lâu.",
+      "collocations": [
+        "十分抱歉",
+        "感到抱歉"
+      ]
+    },
+    {
+      "id": "s1-v30",
+      "word": "值得",
+      "pos": "v",
+      "pinyin": "zhídé",
+      "hanViet": "trị đắc",
+      "meaning": "đáng (để làm)",
+      "example": "这个地方很值得去看看。",
+      "exampleTranslation": "Nơi này rất đáng đến xem.",
+      "collocations": [
+        "值得一看",
+        "值得学习"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "s1-apply-1",
+      "title": "Thuật lại một đoạn nghe dài bằng chữ",
+      "mode": "writing",
+      "situation": "Bạn của bạn không nghe được thông báo của trường. Đọc đoạn lời thoại **một lượt**, che đi, ghi vài từ khóa rồi viết lại cho bạn ấy.",
+      "prompt": "听力原文：“同学们请注意：原定星期六上午举行的运动会，由于天气原因推迟到下个星期六。开始时间还是八点半，不过地点改到了学校东边的体育场。请大家穿运动鞋，自己带水。有事不能参加的同学，请在星期三以前告诉老师。”\n请根据听力内容写一段话告诉你的朋友。要求：不少于80字。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "本来 / 原来",
+        "推迟到",
+        "不过"
+      ],
+      "checklist": [
+        "Viết **từ 80 chữ Hán trở lên**.",
+        "Nêu đúng thay đổi thời gian: thứ Bảy này → **thứ Bảy tuần sau**, vẫn 8 giờ rưỡi.",
+        "Nêu **lý do** (thời tiết) và **địa điểm mới** (sân vận động phía đông trường).",
+        "Nêu việc cần chuẩn bị (giày thể thao, nước) và hạn báo vắng (**trước thứ Tư**).",
+        "Có dùng **本来 / 原来**, **推迟到**, **不过**; không chép nguyên câu của đoạn gốc."
+      ],
+      "modelAnswer": "我告诉你一件事：运动会本来是这个星期六上午开，可是因为天气不好，推迟到下个星期六了。时间没有变，还是八点半开始，不过地方换了，改在学校东边的体育场。你记得穿运动鞋，再带点儿水。要是你那天有事去不了，星期三以前一定要跟老师说一声。",
+      "modelNotes": "Bài mẫu giữ đủ bốn thông tin (thời gian, lý do, địa điểm, việc cần làm) nhưng **đổi cách nói**: 举行 → 开, 地点改到 → 地方换了, 不能参加 → 去不了, 告诉老师 → 跟老师说一声.",
+      "theoryTags": [
+        "ZH-ST-LISTEN-KEYWORDS-S1",
+        "ZH-ST-LISTEN-LONG-S1",
+        "ZH-ST-LISTEN-TRAPS-S1"
+      ]
+    },
+    {
+      "id": "s1-apply-2",
+      "title": "Nghe rồi nói lại (đề nói: 听后复述)",
+      "mode": "speaking",
+      "situation": "Đề nói có dạng **听后复述** (2 câu, mỗi câu 40 giây). Dùng dạng này để luyện nghe sâu: nhờ người đọc hoặc tự đọc đoạn dưới một lượt, che lại rồi nói lại.",
+      "prompt": "请听后复述：“昨天我本来打算坐公共汽车去看朋友，可是等了二十分钟车还没来。我怕来不及，只好打车去了。到了以后才发现，朋友竟然还没起床。”",
+      "register": "informal",
+      "mustUse": [
+        "本来……可是……",
+        "只好",
+        "竟然"
+      ],
+      "checklist": [
+        "Giữ đủ các việc theo đúng thứ tự: định đi xe buýt → chờ lâu → gọi taxi → bạn chưa dậy.",
+        "Dùng được **本来**, **只好**, **竟然**.",
+        "Con số **二十分钟** nói đúng.",
+        "Nói trong khoảng **40 giây**, không dừng lâu; quên một chữ thì diễn đạt cách khác rồi nói tiếp."
+      ],
+      "modelAnswer": "昨天我本来打算坐公共汽车去看朋友，可是等了二十分钟，车还没来。我怕来不及，只好打车去了。到了以后才发现，朋友竟然还没起床。",
+      "modelNotes": "Nhớ theo **chuỗi sự việc** chứ không nhớ từng chữ: 本来 (định) → 可是 (trục trặc) → 只好 (giải pháp) → 竟然 (bất ngờ). Bốn từ nối này là khung để dựng lại cả đoạn.",
+      "theoryTags": [
+        "ZH-ST-LISTEN-TRAPS-S1",
+        "ZH-SK-LISTEN-ATTITUDE-S1"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "Đề Nghe **chỉ in phương án**: câu 1–14 hội thoại, 15–19 đoạn ngắn một câu, 20–32 đoạn dài nhiều câu.",
+      "**Đọc phương án trước** để đoán câu hỏi: nơi chốn, quan hệ, hành động, thái độ, số.",
+      "Nghe **ý** chứ không chỉ nghe chữ: đáp án hay được nói lại bằng từ khác.",
+      "Sau **本来 / 原来** là chuyện cũ; chú ý **不过 / 其实 / 后来 / 还是…吧**; đổi câu hỏi ngược thành khẳng định.",
+      "Giờ và tiền: ghi nhãn; **打八折** = trả 80%; **提前** trừ, **推迟** cộng.",
+      "Thái độ nằm ở **竟然、可惜、恐怕、怎么** và ở cách đáp lời đề nghị.",
+      "Đoạn dài: đọc trước cả nhóm, ý chính xem câu đầu, chỗ chuyển ý và câu **所以**.",
+      "Lỡ câu: chọn tạm, **chuyển ngay**, không bỏ trống."
+    ],
+    "phrases": [
+      {
+        "text": "他们最可能在哪儿？",
+        "pinyin": "Tāmen zuì kěnéng zài nǎr?",
+        "translation": "Họ nhiều khả năng đang ở đâu?"
+      },
+      {
+        "text": "女的是什么意思？",
+        "pinyin": "Nǚ de shì shénme yìsi?",
+        "translation": "Người nữ có ý gì?"
+      },
+      {
+        "text": "根据这段话，可以知道什么？",
+        "pinyin": "Gēnjù zhè duàn huà, kěyǐ zhīdào shénme?",
+        "translation": "Theo đoạn này, có thể biết điều gì?"
+      },
+      {
+        "text": "这段话主要谈什么？",
+        "pinyin": "Zhè duàn huà zhǔyào tán shénme?",
+        "translation": "Đoạn này chủ yếu nói về gì?"
+      },
+      {
+        "text": "我本来想去，不过临走的时候下雨了。",
+        "pinyin": "Wǒ běnlái xiǎng qù, búguò lín zǒu de shíhou xià yǔ le.",
+        "translation": "Tôi vốn định đi, nhưng lúc sắp đi thì trời mưa."
+      },
+      {
+        "text": "对您造成的不便，我们十分抱歉。",
+        "pinyin": "Duì nín zàochéng de búbiàn, wǒmen shífēn bàoqiàn.",
+        "translation": "Chúng tôi rất xin lỗi vì sự bất tiện gây ra cho quý khách."
+      }
+    ]
+  }
+}

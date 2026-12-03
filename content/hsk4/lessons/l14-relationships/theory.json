@@ -1,0 +1,1130 @@
+[
+  {
+    "id": "ZH-GR-TONE-ADV-L14",
+    "lessonId": "l14-relationships",
+    "kind": "grammar",
+    "group": "Phó từ (副词)",
+    "title": "Phó từ ngữ khí: 竟然、确实、究竟、到底、难道",
+    "anchor": "pho-tu-ngu-khi",
+    "summary": "**竟然** (vậy mà), **确实** (quả thực), **究竟 / 到底** (rốt cuộc, trong câu hỏi), **难道** (chẳng lẽ). Chúng cho biết **thái độ** của người nói.",
+    "intro": "Phó từ ngữ khí chủ yếu không đổi sự việc mà thêm **thái độ**: ngạc nhiên, xác nhận, truy hỏi hay chất vấn. Đề Nghe và Đọc hay hỏi đúng thái độ này.",
+    "forms": [
+      {
+        "label": "Ngoài dự đoán",
+        "pattern": "S + 竟然 + V / adj"
+      },
+      {
+        "label": "Xác nhận",
+        "pattern": "S + 确实 + V / adj"
+      },
+      {
+        "label": "Truy hỏi",
+        "pattern": "S + 究竟 / 到底 + từ để hỏi / A不A / A还是B？"
+      },
+      {
+        "label": "Chất vấn",
+        "pattern": "难道 + (S) + … + 吗？ / S + 难道 + … + 吗？"
+      }
+    ],
+    "usage": [
+      "**竟然**: việc xảy ra trái với dự đoán, có thể tốt hoặc xấu: 他竟然拒绝了 / 他竟然考了第一.",
+      "**确实**: công nhận điều gì là đúng; có thể đứng đầu câu: 确实，这件事我也有错。",
+      "**究竟** và **到底** thường thay được cho nhau trong câu hỏi; 到底 khẩu ngữ hơn. Câu hỏi kết thúc bằng **吗** thì không dùng hai từ này.",
+      "Chủ ngữ là từ để hỏi thì 到底 / 究竟 đứng **trước** nó: 到底谁错了？",
+      "**到底** còn có nghĩa \"cuối cùng thì\" (他到底还是来了); **究竟** còn dùng như danh từ \"đầu đuôi sự việc\" (想看个究竟)."
+    ],
+    "examples": [
+      {
+        "text": "这么重要的事，他竟然忘了。",
+        "pinyin": "Zhème zhòngyào de shì, tā jìngrán wàng le.",
+        "translation": "Chuyện quan trọng thế mà anh ấy lại quên."
+      },
+      {
+        "text": "她确实很关心你。",
+        "pinyin": "Tā quèshí hěn guānxīn nǐ.",
+        "translation": "Cô ấy quả thực rất quan tâm bạn."
+      },
+      {
+        "text": "你究竟喜欢不喜欢他？",
+        "pinyin": "Nǐ jiūjìng xǐhuan bu xǐhuan tā?",
+        "translation": "Rốt cuộc bạn có thích anh ấy không?"
+      },
+      {
+        "text": "到底谁对谁错？",
+        "pinyin": "Dàodǐ shéi duì shéi cuò?",
+        "translation": "Rốt cuộc ai đúng ai sai?"
+      },
+      {
+        "text": "难道你连我也怀疑吗？",
+        "pinyin": "Nándào nǐ lián wǒ yě huáiyí ma?",
+        "translation": "Chẳng lẽ bạn nghi ngờ cả tôi sao?"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "竟然 và 确实",
+        "text": "**竟然**: không ngờ (我以为他不会来，他竟然来了). **确实**: đúng như đã nói hoặc đã nghĩ (他确实来了，我看见了)."
+      },
+      {
+        "title": "到底 và 终于",
+        "text": "**终于** là \"cuối cùng đã\" sau thời gian chờ đợi, không dùng để truy hỏi. Câu hỏi \"rốt cuộc…?\" phải dùng **到底 / 究竟**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "你到底去吗？",
+        "right": "你到底去不去？",
+        "explain": "到底 không đi với câu hỏi 吗; đổi sang dạng **A不A** hoặc dùng từ để hỏi."
+      },
+      {
+        "wrong": "竟然他没来参加婚礼。",
+        "right": "他竟然没来参加婚礼。",
+        "explain": "竟然 là phó từ, đứng **sau chủ ngữ**. Người Việt hay đặt đầu câu theo \"vậy mà anh ấy…\"."
+      },
+      {
+        "wrong": "谁到底说的？",
+        "right": "到底是谁说的？",
+        "explain": "Chủ ngữ là từ để hỏi thì **到底** đứng trước nó."
+      }
+    ],
+    "examTip": "**Nghe**: có **竟然** thì sự thật trái với dự đoán; **确实** thường là đồng ý với người nói trước.",
+    "scoringPhrases": [
+      "这件事确实让我很感动。",
+      "我没想到他竟然还记得。"
+    ],
+    "quiz": [
+      {
+        "id": "l14-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "我们认识十几年了，他___骗了我！",
+        "options": [
+          "确实",
+          "到底",
+          "竟然",
+          "难道"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "确实 chỉ xác nhận, không nói lên sự bất ngờ.",
+          "1": "到底 chủ yếu để truy hỏi, câu này là câu cảm thán.",
+          "3": "难道 cần câu hỏi phản vấn với 吗."
+        },
+        "explanation": "Bạn lâu năm mà lại lừa mình là việc ngoài dự đoán → **竟然**.",
+        "theoryTags": [
+          "ZH-GR-TONE-ADV-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-02",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「你究竟喜欢他吗？」 đúng ngữ pháp.",
+        "answer": false,
+        "explanation": "究竟 không dùng với 吗. Nói: 你究竟喜欢不喜欢他？",
+        "theoryTags": [
+          "ZH-GR-TONE-ADV-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-03",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "A：小张这个人很热情。\nB：___，上次我搬家，他帮了我一整天。",
+        "options": [
+          "竟然",
+          "确实",
+          "难道",
+          "究竟"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "竟然 tỏ ý bất ngờ, trong khi B đang đồng ý.",
+          "2": "难道 mở đầu câu hỏi chất vấn.",
+          "3": "究竟 dùng trong câu hỏi."
+        },
+        "explanation": "B đồng ý và đưa bằng chứng → **确实**.",
+        "theoryTags": [
+          "ZH-GR-TONE-ADV-L14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-NANDAO-L14",
+    "lessonId": "l14-relationships",
+    "kind": "grammar",
+    "group": "Câu đặc biệt (特殊句式)",
+    "title": "Câu phản vấn: 难道……吗？",
+    "anchor": "phan-van-nandao",
+    "summary": "**难道……吗？** không cần câu trả lời. Câu **không có phủ định** mang ý phủ định; câu **có 不 / 没** mang ý khẳng định.",
+    "intro": "Câu phản vấn giống \"Chẳng lẽ… sao?\" trong tiếng Việt: dùng hình thức hỏi để nói mạnh một ý. Muốn hiểu đúng, hãy **đảo ngược** câu.",
+    "forms": [
+      {
+        "label": "Ý phủ định",
+        "pattern": "难道 + S + V + 吗？ → S không V"
+      },
+      {
+        "label": "Ý khẳng định",
+        "pattern": "难道 + S + 不 / 没 + V + 吗？ → S có / đã V"
+      },
+      {
+        "label": "Vị trí",
+        "pattern": "难道 đứng trước hoặc sau chủ ngữ"
+      }
+    ],
+    "usage": [
+      "难道你是小孩子吗？ = 你不是小孩子 (bạn đâu còn là trẻ con).",
+      "难道你没看见吗？ = 你应该看见了 (rõ ràng bạn phải thấy).",
+      "Khi viết, nhớ kết câu bằng **吗** và dấu hỏi.",
+      "Ngữ khí khá mạnh, dễ thành trách móc; với người lớn tuổi nên nói nhẹ hơn."
+    ],
+    "examples": [
+      {
+        "text": "难道你不知道她很伤心吗？",
+        "pinyin": "Nándào nǐ bù zhīdào tā hěn shāngxīn ma?",
+        "translation": "Chẳng lẽ bạn không biết cô ấy rất đau lòng sao?"
+      },
+      {
+        "text": "朋友遇到困难，难道我能不帮忙吗？",
+        "pinyin": "Péngyou yùdào kùnnan, nándào wǒ néng bù bāngmáng ma?",
+        "translation": "Bạn gặp khó khăn, chẳng lẽ tôi có thể không giúp?"
+      },
+      {
+        "text": "你难道忘了我们的约会吗？",
+        "pinyin": "Nǐ nándào wàng le wǒmen de yuēhuì ma?",
+        "translation": "Bạn quên mất cuộc hẹn của chúng ta rồi sao?"
+      },
+      {
+        "text": "难道道歉就这么难吗？",
+        "pinyin": "Nándào dàoqiàn jiù zhème nán ma?",
+        "translation": "Chẳng lẽ xin lỗi khó đến thế sao?"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "难道……吗 và câu hỏi 吗 thường",
+        "text": "**你喜欢他吗？** hỏi để biết. **难道你喜欢他吗？** tỏ ra không tin, hoặc cho rằng không nên như vậy."
+      },
+      {
+        "title": "难道 và 到底",
+        "text": "**难道** đi với **吗**, người hỏi đã có ý kiến sẵn. **到底** đi với từ để hỏi / A不A, người hỏi muốn biết sự thật."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "难道你为什么不告诉我？",
+        "right": "你到底为什么不告诉我？",
+        "explain": "难道 không dùng để hỏi thông tin cùng 为什么; câu truy hỏi dùng **到底 / 究竟**."
+      },
+      {
+        "wrong": "难道他是不是你的朋友？",
+        "right": "难道他不是你的朋友吗？",
+        "explain": "难道 không đi với dạng A不A; kết câu bằng **吗**."
+      }
+    ],
+    "examTip": "**Nghe / Đọc**: gặp 难道, đổi thành câu trần thuật có ý ngược lại rồi mới so với đáp án.",
+    "scoringPhrases": [
+      "难道这不是很让人感动吗？"
+    ],
+    "quiz": [
+      {
+        "id": "l14-tq-04",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "「难道我没提醒过你吗？」 Người nói muốn nói gì?",
+        "options": [
+          "Tôi chưa nhắc bạn bao giờ",
+          "Tôi không chắc đã nhắc hay chưa",
+          "Tôi sẽ nhắc bạn sau",
+          "Tôi đã nhắc bạn rồi"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Câu phản vấn có 没 mang ý khẳng định, không phải phủ định.",
+          "1": "Người nói rất chắc chắn, không phân vân.",
+          "2": "过 chỉ việc đã xảy ra, không phải tương lai."
+        },
+        "explanation": "Câu phản vấn có phủ định → ý **khẳng định**: đã nhắc rồi.",
+        "theoryTags": [
+          "ZH-GR-NANDAO-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-05",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "「难道钱比感情还重要吗？」 ngụ ý rằng tiền không quan trọng hơn tình cảm.",
+        "answer": true,
+        "explanation": "Phản vấn không có phủ định → ý **phủ định**.",
+        "theoryTags": [
+          "ZH-GR-NANDAO-L14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-JINGUAN-L14",
+    "lessonId": "l14-relationships",
+    "kind": "grammar",
+    "group": "Câu phức (复句)",
+    "title": "Chuyển ý: 尽管……，但是 / 可是……",
+    "anchor": "zhuanyi-jinguan",
+    "summary": "**尽管** + sự thật，**但是 / 可是** (hoặc 还是 / 却) + kết quả trái dự đoán. Gần nghĩa 虽然, giọng nhấn hơn.",
+    "intro": "尽管 nêu một **sự thật đã có**, vế sau nói điều ngược với dự đoán. Người Việt dễ nhầm với \"cho dù\" (giả định) vì cả hai đều có thể dịch là \"dù\".",
+    "forms": [
+      {
+        "label": "Cơ bản",
+        "pattern": "尽管 + sự thật，但是 / 可是 + S + …"
+      },
+      {
+        "label": "Nhấn \"vẫn\"",
+        "pattern": "尽管……，(但是) S + 还是 + V"
+      },
+      {
+        "label": "Nghĩa khác (phó từ)",
+        "pattern": "尽管 + V = cứ việc V"
+      }
+    ],
+    "usage": [
+      "Vế sau 尽管 là chuyện **đang có hoặc đã xảy ra**.",
+      "**但是 / 可是** đứng trước chủ ngữ vế sau; **还是 / 却** đứng sau chủ ngữ.",
+      "尽管 **không** đi với từ để hỏi mang nghĩa \"bất kể\" (đó là việc của 无论 / 不管): không nói 尽管多忙.",
+      "Khi là phó từ: 有什么烦恼尽管跟我说 (cứ nói với tôi)."
+    ],
+    "examples": [
+      {
+        "text": "尽管父母反对，但是她还是坚持自己的决定。",
+        "pinyin": "Jǐnguǎn fùmǔ fǎnduì, dànshì tā háishi jiānchí zìjǐ de juédìng.",
+        "translation": "Dù bố mẹ phản đối, cô ấy vẫn giữ quyết định của mình."
+      },
+      {
+        "text": "尽管工作很忙，可是他每个周末都陪家人。",
+        "pinyin": "Jǐnguǎn gōngzuò hěn máng, kěshì tā měi ge zhōumò dōu péi jiārén.",
+        "translation": "Tuy bận, cuối tuần nào anh ấy cũng ở bên gia đình."
+      },
+      {
+        "text": "尽管他道歉了，我心里还是有点儿难过。",
+        "pinyin": "Jǐnguǎn tā dàoqiàn le, wǒ xīnli háishi yǒudiǎnr nánguò.",
+        "translation": "Dù anh ấy đã xin lỗi, trong lòng tôi vẫn hơi buồn."
+      },
+      {
+        "text": "需要帮忙的话，你尽管说。",
+        "pinyin": "Xūyào bāngmáng dehuà, nǐ jǐnguǎn shuō.",
+        "translation": "Cần giúp thì bạn cứ nói."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "尽管 và 即使",
+        "text": "**尽管下雨了，他还是来了** (trời mưa thật). **即使下雨，他也会来** (chưa biết có mưa không)."
+      },
+      {
+        "title": "尽管 và 不管",
+        "text": "**不管** = bất kể, phải đi với từ để hỏi hoặc A不A: 不管多忙. **尽管** đi với một sự thật cụ thể: 尽管很忙."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "尽管多忙，他都给妈妈打电话。",
+        "right": "不管多忙，他都给妈妈打电话。",
+        "explain": "多忙 là \"bận đến đâu\" (bất kể) nên dùng **不管 / 无论**."
+      },
+      {
+        "wrong": "尽管我们吵过架，所以还是好朋友。",
+        "right": "尽管我们吵过架，但是还是好朋友。",
+        "explain": "尽管 nêu chuyển ý nên không đi với **所以**."
+      }
+    ],
+    "examTip": "**Đọc phần 3**: sau vế có 尽管, câu cần điền thường bắt đầu bằng 但是 / 可是 hoặc có 还是.",
+    "scoringPhrases": [
+      "尽管遇到了很多困难，但是我们的感情没有变。"
+    ],
+    "quiz": [
+      {
+        "id": "l14-tq-06",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "尽管他向我解释了很多次，___我还是不相信。",
+        "options": [
+          "所以",
+          "而且",
+          "因为",
+          "但是"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "所以 chỉ kết quả thuận chiều.",
+          "1": "而且 là bổ sung, không chuyển ý.",
+          "2": "因为 nêu nguyên nhân, không đi sau vế 尽管."
+        },
+        "explanation": "尽管 đi cặp với **但是**.",
+        "theoryTags": [
+          "ZH-GR-JINGUAN-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-07",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu 「你有什么问题尽管问。」, 尽管 nghĩa là \"mặc dù\".",
+        "answer": false,
+        "explanation": "尽管 đứng trước động từ, không có vế chuyển ý → \"cứ việc\".",
+        "theoryTags": [
+          "ZH-GR-JINGUAN-L14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-JISHI-L14",
+    "lessonId": "l14-relationships",
+    "kind": "grammar",
+    "group": "Câu phức (复句)",
+    "title": "Nhượng bộ: 即使……，也……",
+    "anchor": "rangbu-jishi",
+    "summary": "**即使** + giả định / tình huống cực đoan，S + **也** + kết quả không đổi = \"cho dù… cũng…\".",
+    "intro": "即使 đặt ra một tình huống (thường **chưa xảy ra**) để khẳng định kết quả vẫn không đổi.",
+    "forms": [
+      {
+        "label": "Một chủ ngữ",
+        "pattern": "S + 即使……，也……"
+      },
+      {
+        "label": "Hai chủ ngữ",
+        "pattern": "即使 + S1……，S2 + 也……"
+      },
+      {
+        "label": "Nhấn mức độ",
+        "pattern": "即使……再 + adj，也……"
+      }
+    ],
+    "usage": [
+      "**也** là phó từ, đứng **sau chủ ngữ** vế hai.",
+      "Dùng được với giả định trái sự thật: 即使我是你，也会这么做.",
+      "Hay đi với **再**: 即使再忙 (bận đến mấy).",
+      "Dùng được cả khi nói và viết, hợp cho đoạn văn thi."
+    ],
+    "examples": [
+      {
+        "text": "即使你不原谅我，我也要向你道歉。",
+        "pinyin": "Jíshǐ nǐ bù yuánliàng wǒ, wǒ yě yào xiàng nǐ dàoqiàn.",
+        "translation": "Cho dù bạn không tha thứ, tôi cũng phải xin lỗi bạn."
+      },
+      {
+        "text": "即使工作再忙，也要跟家人交流。",
+        "pinyin": "Jíshǐ gōngzuò zài máng, yě yào gēn jiārén jiāoliú.",
+        "translation": "Dù bận đến đâu cũng phải trò chuyện với người nhà."
+      },
+      {
+        "text": "即使别人都反对，我也支持你。",
+        "pinyin": "Jíshǐ biérén dōu fǎnduì, wǒ yě zhīchí nǐ.",
+        "translation": "Dù mọi người đều phản đối, tôi vẫn ủng hộ bạn."
+      },
+      {
+        "text": "他即使很伤心，也不会在别人面前哭。",
+        "pinyin": "Tā jíshǐ hěn shāngxīn, yě búhuì zài biérén miànqián kū.",
+        "translation": "Anh ấy dù đau lòng cũng không khóc trước mặt người khác."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "即使 và 如果",
+        "text": "**如果下雨，我就不去** (kết quả thay đổi theo điều kiện). **即使下雨，我也去** (kết quả không đổi)."
+      },
+      {
+        "title": "即使 và 尽管",
+        "text": "即使: giả định, đi với **也**. 尽管: sự thật, đi với **但是 / 还是**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "即使他不同意，也我要去。",
+        "right": "即使他不同意，我也要去。",
+        "explain": "也 phải đứng **sau chủ ngữ**, không đứng trước 我."
+      },
+      {
+        "wrong": "即使你很忙，但是应该回个电话。",
+        "right": "即使你很忙，也应该回个电话。",
+        "explain": "即使 đi cặp với **也**, không đi với 但是."
+      }
+    ],
+    "examTip": "**Đọc phần 2**: câu 即使……也…… thường là quan điểm của tác giả; phần sau 也 mới là điều được khẳng định.",
+    "scoringPhrases": [
+      "即使再忙，也要多关心父母。"
+    ],
+    "quiz": [
+      {
+        "id": "l14-tq-08",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "即使他现在向我道歉，我___不会马上原谅他。",
+        "options": [
+          "就",
+          "才",
+          "也",
+          "却"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "就 đi với 如果 / 只要.",
+          "1": "才 đi với 只有.",
+          "3": "却 dùng cho chuyển ý, không đi cặp với 即使."
+        },
+        "explanation": "Khuôn **即使……，也……**.",
+        "theoryTags": [
+          "ZH-GR-JISHI-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-09",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「即使明天下雨，我们也去看他。」 cho biết ngày mai chắc chắn sẽ mưa.",
+        "answer": false,
+        "explanation": "即使 chỉ nêu giả định; ý chính là dù thế nào vẫn đi.",
+        "theoryTags": [
+          "ZH-GR-JISHI-L14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-JIUSHI-L14",
+    "lessonId": "l14-relationships",
+    "kind": "grammar",
+    "group": "Câu phức (复句)",
+    "title": "Nhượng bộ khẩu ngữ: 就是……，也……",
+    "anchor": "rangbu-jiushi",
+    "summary": "**就是……，也……** = \"dù có… cũng…\", nghĩa như 即使 nhưng khẩu ngữ, hay đi với trường hợp cực đoan.",
+    "intro": "Bạn đã gặp 就是 với nghĩa \"chính là\". Khi vế sau có **也**, nó có thể là liên từ nhượng bộ.",
+    "forms": [
+      {
+        "label": "Cơ bản",
+        "pattern": "就是 + giả định，S + 也 + V"
+      },
+      {
+        "label": "Mức cực đoan",
+        "pattern": "就是 + 再 + adj，也……"
+      },
+      {
+        "label": "Với danh từ",
+        "pattern": "就是 + người / thời gian cực đoan，也……"
+      }
+    ],
+    "usage": [
+      "Thường đưa ra trường hợp **quá mức** để nhấn quyết tâm: 就是不睡觉，也要做完.",
+      "Chủ yếu dùng khi nói; bài viết trang trọng nên dùng **即使**.",
+      "Có thể đi với người, vật: 就是亲兄弟，也会有误会 (ngay cả anh em ruột cũng…).",
+      "Nhận biết bằng **也** ở vế sau; không có 也 thì 就是 thường mang nghĩa khác."
+    ],
+    "examples": [
+      {
+        "text": "就是再好的朋友，也会有误会。",
+        "pinyin": "Jiùshì zài hǎo de péngyou, yě huì yǒu wùhuì.",
+        "translation": "Bạn thân đến mấy cũng sẽ có lúc hiểu lầm."
+      },
+      {
+        "text": "你就是不说，我也知道你心情不好。",
+        "pinyin": "Nǐ jiùshì bù shuō, wǒ yě zhīdào nǐ xīnqíng bù hǎo.",
+        "translation": "Dù bạn không nói, tôi cũng biết tâm trạng bạn không tốt."
+      },
+      {
+        "text": "就是半夜给他打电话，他也不会烦。",
+        "pinyin": "Jiùshì bànyè gěi tā dǎ diànhuà, tā yě búhuì fán.",
+        "translation": "Dù gọi cho anh ấy lúc nửa đêm, anh ấy cũng không bực."
+      },
+      {
+        "text": "这个工作就是给我再多的钱，我也不做。",
+        "pinyin": "Zhège gōngzuò jiùshì gěi wǒ zài duō de qián, wǒ yě bú zuò.",
+        "translation": "Việc này dù trả tôi nhiều tiền đến mấy, tôi cũng không làm."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "就是……也 và ……，就是……",
+        "text": "**就是……也** = dù… cũng. **这儿很好，就是有点儿远** = chỉ có điều hơi xa (đầu vế sau, chuyển ý nhẹ)."
+      },
+      {
+        "title": "就是 và 即使",
+        "text": "Nghĩa gần như nhau; **就是** khẩu ngữ hơn, **即使** dùng được cả trong văn viết."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "就是他请我，我就不去。",
+        "right": "就是他请我，我也不去。",
+        "explain": "Nhượng bộ phải đi với **也**, không dùng 就 ở vế sau."
+      },
+      {
+        "wrong": "就是再忙，也他给我打电话。",
+        "right": "就是再忙，他也给我打电话。",
+        "explain": "Chủ ngữ đứng **trước 也**."
+      }
+    ],
+    "examTip": "**Nghe**: 就是……也 báo hiệu thái độ **kiên quyết**; đáp án thường mang ý \"dù thế nào cũng làm / không làm\".",
+    "scoringPhrases": [
+      "就是再忙，我也要回家看看。"
+    ],
+    "quiz": [
+      {
+        "id": "l14-tq-10",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "「就是你不请我，我也会来。」 nghĩa là gì?",
+        "options": [
+          "Chính vì bạn không mời nên tôi đến",
+          "Dù bạn không mời, tôi vẫn sẽ đến",
+          "Nếu bạn không mời thì tôi không đến",
+          "Bạn không mời, nhưng tôi đã đến rồi"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "就是 ở đây không nêu nguyên nhân.",
+          "2": "Ngược nghĩa: kết quả sau 也 không phụ thuộc vào lời mời.",
+          "3": "会 nói về việc sau này, chưa xảy ra."
+        },
+        "explanation": "**就是……也** = cho dù… cũng.",
+        "theoryTags": [
+          "ZH-GR-JIUSHI-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-11",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu 「他人很好，就是脾气有点儿急。」, 就是 là liên từ nhượng bộ đi với 也.",
+        "answer": false,
+        "explanation": "Câu này không có 也; 就是 đứng đầu vế sau nghĩa là \"chỉ có điều\".",
+        "theoryTags": [
+          "ZH-GR-JIUSHI-L14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-RANG-NI-JIU-L14",
+    "lessonId": "l14-relationships",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định (固定格式)",
+    "title": "让 / 叫你X你就X",
+    "anchor": "rang-ni-x-ni-jiu-x",
+    "summary": "**让 / 叫你X，你就X** = \"bảo X thì cứ X đi\": giục làm theo, đừng ngại, đừng cãi.",
+    "intro": "Khuôn khẩu ngữ lặp lại cùng một động từ. Người nói muốn người nghe **làm theo**, đừng khách sáo, do dự hay hỏi nhiều.",
+    "forms": [
+      {
+        "label": "Khẳng định",
+        "pattern": "让 / 叫你 + V，你就 + V"
+      },
+      {
+        "label": "Phủ định",
+        "pattern": "让 / 叫你别 + V，你就别 + V"
+      },
+      {
+        "label": "Người thứ ba",
+        "pattern": "让 / 叫他 + V，他就 + V"
+      }
+    ],
+    "usage": [
+      "Hai chỗ X **giống nhau**; 就 đứng sau chủ ngữ thứ hai.",
+      "**叫** khẩu ngữ hơn 让; trong khuôn này nghĩa như nhau.",
+      "Dùng với người thân quen, bề dưới; nói với cấp trên sẽ thành ra lệnh.",
+      "Thường kèm lời giải thích: 别客气, 别问那么多."
+    ],
+    "examples": [
+      {
+        "text": "让你拿着你就拿着，别客气。",
+        "pinyin": "Ràng nǐ názhe nǐ jiù názhe, bié kèqi.",
+        "translation": "Bảo cầm thì cứ cầm đi, đừng khách sáo."
+      },
+      {
+        "text": "叫你休息你就休息，别想工作了。",
+        "pinyin": "Jiào nǐ xiūxi nǐ jiù xiūxi, bié xiǎng gōngzuò le.",
+        "translation": "Bảo nghỉ thì cứ nghỉ đi, đừng nghĩ đến công việc nữa."
+      },
+      {
+        "text": "让你别问你就别问。",
+        "pinyin": "Ràng nǐ bié wèn nǐ jiù bié wèn.",
+        "translation": "Đã bảo đừng hỏi thì đừng hỏi."
+      },
+      {
+        "text": "妈妈让你吃你就吃吧。",
+        "pinyin": "Māma ràng nǐ chī nǐ jiù chī ba.",
+        "translation": "Mẹ bảo ăn thì con cứ ăn đi."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Khuôn cố định và câu kiêm ngữ thường",
+        "text": "**妈妈让我去** chỉ kể việc mẹ bảo đi. **让你去你就去** là lời giục / ra lệnh: đừng lằng nhằng."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "让你坐就你坐。",
+        "right": "让你坐你就坐。",
+        "explain": "就 là phó từ, đứng **sau chủ ngữ** 你."
+      },
+      {
+        "wrong": "让你别说你就别。",
+        "right": "让你别说你就别说。",
+        "explain": "Vế sau phải lặp **đủ động từ**, không bỏ lửng ở 别."
+      }
+    ],
+    "examTip": "**Nghe**: gặp khuôn này, người nói đang **muốn đối phương làm theo**, còn đối phương thường đang ngại hoặc do dự.",
+    "quiz": [
+      {
+        "id": "l14-tq-12",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "「让你拿着你就拿着。」 Người nói muốn gì?",
+        "options": [
+          "Người nghe cứ nhận lấy, đừng ngại",
+          "Người nghe trả lại món đồ",
+          "Hỏi người nghe có muốn lấy không",
+          "Cấm người nghe cầm"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không có ý đòi lại.",
+          "2": "Đây không phải câu hỏi.",
+          "3": "Ngược lại: người nói bảo cầm."
+        },
+        "explanation": "Khuôn **让你X你就X** giục làm theo.",
+        "theoryTags": [
+          "ZH-GR-RANG-NI-JIU-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-13",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "「叫你去你就去」 và 「让你去你就去」 có nghĩa giống nhau.",
+        "answer": true,
+        "explanation": "Trong khuôn này 叫 và 让 thay được cho nhau.",
+        "theoryTags": [
+          "ZH-GR-RANG-NI-JIU-L14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-NI-X-NIDE-L14",
+    "lessonId": "l14-relationships",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định (固定格式)",
+    "title": "你X你的吧",
+    "anchor": "ni-x-nide-ba",
+    "summary": "**你 V 你的吧** = \"bạn cứ V việc của bạn đi\": không cần bận tâm đến tôi hay chuyện khác.",
+    "intro": "Khuôn khẩu ngữ bảo người nghe tiếp tục việc của họ, thường vì người nói **không muốn làm phiền** hoặc **sẽ tự lo** phần còn lại.",
+    "forms": [
+      {
+        "label": "Động từ / tính từ",
+        "pattern": "你 + V + 你的吧 (你忙你的吧)"
+      },
+      {
+        "label": "Động từ có tân ngữ",
+        "pattern": "你 + V + 你的 + O + 吧 (你看你的书吧)"
+      },
+      {
+        "label": "Mở rộng",
+        "pattern": "他说他的，我做我的"
+      }
+    ],
+    "usage": [
+      "Hai chữ **你** giữ nguyên; **的** đứng ngay sau chữ 你 thứ hai.",
+      "Động từ ly hợp tách ra: 睡觉 → **你睡你的觉吧**.",
+      "Thường kèm lý do: 不用管我, 这儿有我呢.",
+      "Giọng điệu quyết định sắc thái: nhẹ nhàng là quan tâm, gắt là \"kệ tôi\"."
+    ],
+    "examples": [
+      {
+        "text": "你忙你的吧，我自己看看。",
+        "pinyin": "Nǐ máng nǐ de ba, wǒ zìjǐ kànkan.",
+        "translation": "Bạn cứ bận việc của bạn đi, tôi tự xem."
+      },
+      {
+        "text": "你看你的电视吧，饭我来做。",
+        "pinyin": "Nǐ kàn nǐ de diànshì ba, fàn wǒ lái zuò.",
+        "translation": "Anh cứ xem tivi đi, cơm để em nấu."
+      },
+      {
+        "text": "你睡你的觉吧，不用等我。",
+        "pinyin": "Nǐ shuì nǐ de jiào ba, búyòng děng wǒ.",
+        "translation": "Bạn cứ ngủ đi, không cần đợi tôi."
+      },
+      {
+        "text": "别人笑话他，他还是走他的路。",
+        "pinyin": "Biérén xiàohua tā, tā háishi zǒu tā de lù.",
+        "translation": "Người ta chê cười, anh ấy vẫn đi con đường của mình."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "你忙你的吧 và 你很忙吧",
+        "text": "**你忙你的吧**: bảo người ta cứ làm việc của họ. **你很忙吧？**: đoán và hỏi \"chắc bạn bận lắm\"."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "你忙的你吧。",
+        "right": "你忙你的吧。",
+        "explain": "Trật tự cố định: **你 + V + 你的**."
+      },
+      {
+        "wrong": "你看书你的吧。",
+        "right": "你看你的书吧。",
+        "explain": "Tân ngữ đứng **sau 你的**, không đứng trước."
+      }
+    ],
+    "examTip": "**Nghe**: sau lời đề nghị giúp đỡ mà đáp **你忙你的吧** thì đó là từ chối khéo.",
+    "quiz": [
+      {
+        "id": "l14-tq-14",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "A：要不要我陪你等车？\nB：不用了，___。",
+        "options": [
+          "你忙你的吧",
+          "让你等你就等",
+          "难道你很忙吗",
+          "你到底忙不忙"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Câu này giục người nghe đợi, trái với 不用了.",
+          "2": "Câu phản vấn nghe như trách móc.",
+          "3": "Câu truy hỏi không hợp khi từ chối nhẹ nhàng."
+        },
+        "explanation": "Từ chối khéo: bạn cứ làm việc của bạn đi.",
+        "theoryTags": [
+          "ZH-GR-NI-X-NIDE-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-15",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Câu nào đúng?",
+        "options": [
+          "你看你电视的吧。",
+          "你看电视你的吧。",
+          "看你你的电视吧。",
+          "你看你的电视吧。"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "的 phải đứng ngay sau 你.",
+          "1": "Tân ngữ phải đứng sau 你的.",
+          "2": "Chủ ngữ 你 phải đứng trước động từ."
+        },
+        "explanation": "**你 + V + 你的 + O + 吧**.",
+        "theoryTags": [
+          "ZH-GR-NI-X-NIDE-L14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-VO-L14",
+    "lessonId": "l14-relationships",
+    "kind": "vocabulary",
+    "group": "Từ vựng theo chủ đề",
+    "title": "Từ vựng: cảm xúc, ứng xử và các cặp dễ nhầm",
+    "anchor": "tu-vung-tinh-cam",
+    "summary": "Học theo nhóm: **cảm xúc, mâu thuẫn và làm hòa, giao tiếp, thái độ**. Chú ý 抱歉 / 道歉, 感觉 / 感受 / 感情, và bẫy Hán Việt 到底, 究竟, 笑话.",
+    "intro": "Danh sách đầy đủ nằm ở phần **Từ mới**. Ở đây gom nhóm và chỉ ra từ dễ nhầm.",
+    "forms": [
+      {
+        "label": "Cảm xúc",
+        "pattern": "愉快 · 感动 · 吃惊 · 羡慕 · 伤心 · 失望 · 后悔 · 烦 · 烦恼 · 讨厌 · 心情 · 内心"
+      },
+      {
+        "label": "Mâu thuẫn, làm hòa",
+        "pattern": "误会 · 怀疑 · 解释 · 道歉 · 抱歉 · 原谅 · 失去"
+      },
+      {
+        "label": "Giao tiếp",
+        "pattern": "交流 · 谈 · 讨论 · 商量 · 提醒 · 开玩笑 · 笑话 · 约"
+      },
+      {
+        "label": "Thái độ",
+        "pattern": "支持 · 反对 · 鼓励 · 尊重 · 理解 · 接受 · 拒绝 · 答应"
+      }
+    ],
+    "usage": [
+      "**道歉** là động từ ly hợp: **向 / 跟 + người + 道歉**, không mang tân ngữ.",
+      "**商量, 开玩笑, 交流** thường đi theo khuôn **跟 + người + …**.",
+      "**对…失望**: thất vọng về ai; **让…失望**: làm ai thất vọng.",
+      "Hậu tố **感** tạo danh từ chỉ ý thức, cảm giác: 责任感, 安全感.",
+      "**约** vừa là \"hẹn\" (约朋友) vừa là \"khoảng\" (约两个小时)."
+    ],
+    "examples": [
+      {
+        "text": "我应该向你道歉。",
+        "pinyin": "Wǒ yīnggāi xiàng nǐ dàoqiàn.",
+        "translation": "Tôi nên xin lỗi bạn."
+      },
+      {
+        "text": "别跟我开玩笑了。",
+        "pinyin": "Bié gēn wǒ kāi wánxiào le.",
+        "translation": "Đừng đùa tôi nữa."
+      },
+      {
+        "text": "他不想让父母失望。",
+        "pinyin": "Tā bù xiǎng ràng fùmǔ shīwàng.",
+        "translation": "Anh ấy không muốn làm bố mẹ thất vọng."
+      },
+      {
+        "text": "跟他在一起，我很有安全感。",
+        "pinyin": "Gēn tā zài yìqǐ, wǒ hěn yǒu ānquángǎn.",
+        "translation": "Ở bên anh ấy, tôi rất có cảm giác an toàn."
+      },
+      {
+        "text": "他答应了我，可是后来又后悔了。",
+        "pinyin": "Tā dāying le wǒ, kěshì hòulái yòu hòuhuǐ le.",
+        "translation": "Anh ấy đã hứa với tôi, nhưng sau lại hối hận."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "抱歉 và 道歉",
+        "text": "**抱歉** là tính từ \"áy náy\" (很抱歉). **道歉** là hành động xin lỗi (向她道歉)."
+      },
+      {
+        "title": "感觉 / 感受 / 感情",
+        "text": "**感觉**: cảm giác, cảm thấy. **感受**: cảm nhận, trải nghiệm trong lòng, hay đi với 到. **感情**: tình cảm giữa người với người."
+      },
+      {
+        "title": "失望 / 伤心 / 后悔",
+        "text": "**失望**: không được như mong đợi. **伤心**: đau lòng. **后悔**: tiếc vì việc chính mình đã làm hoặc không làm."
+      },
+      {
+        "title": "讨论 và 商量",
+        "text": "**讨论**: thảo luận vấn đề, nêu ý kiến. **商量**: bàn để quyết định, khẩu ngữ, hay giữa người quen."
+      },
+      {
+        "title": "笑话 và 开玩笑",
+        "text": "**笑话** (động từ) là chê cười người khác; **开玩笑** là đùa cho vui."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我道歉他了。",
+        "right": "我向他道歉了。",
+        "explain": "道歉 đã có tân ngữ 歉; người nhận lời xin lỗi đi sau **向 / 跟**."
+      },
+      {
+        "wrong": "这个菜好吃到底了。（muốn nói \"ngon đáo để\"）",
+        "right": "这个菜好吃极了。",
+        "explain": "到底 là \"rốt cuộc\", không phải \"đáo để\" (ghê, lắm) của tiếng Việt."
+      },
+      {
+        "wrong": "赚钱不是我的究竟。（muốn nói \"cứu cánh, mục đích\"）",
+        "right": "赚钱不是我的目的。",
+        "explain": "究竟 là \"rốt cuộc\"; \"mục đích\" nói 目的."
+      },
+      {
+        "wrong": "他对我很感情。",
+        "right": "他对我很有感情。",
+        "explain": "感情 là danh từ, không đứng sau 很 như tính từ."
+      }
+    ],
+    "examTip": "**Đọc phần 1**: các từ cảm xúc hay nằm chung một ngân hàng; hãy xét khuôn đi kèm (向…道歉, 对…失望, 让人羡慕).",
+    "quiz": [
+      {
+        "id": "l14-tq-16",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "真___，我今天不能参加你的婚礼了。",
+        "options": [
+          "道歉",
+          "后悔",
+          "抱歉",
+          "讨厌"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "道歉 là hành động, không nói 真道歉.",
+          "1": "后悔 là tiếc việc đã làm.",
+          "3": "讨厌 là đáng ghét."
+        },
+        "explanation": "**真抱歉** = thật xin lỗi.",
+        "theoryTags": [
+          "ZH-VO-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-17",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "我很___当时没有听妈妈的话。",
+        "options": [
+          "失望",
+          "后悔",
+          "怀疑",
+          "羡慕"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "失望 là thất vọng vì điều mong đợi không thành.",
+          "2": "怀疑 là nghi ngờ.",
+          "3": "羡慕 là ngưỡng mộ người khác."
+        },
+        "explanation": "Tiếc vì việc chính mình không làm → **后悔**.",
+        "theoryTags": [
+          "ZH-VO-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-18",
+        "type": "true_false",
+        "skill": "vocabulary",
+        "difficulty": 1,
+        "statement": "「别笑话他」 có nghĩa là \"đừng kể truyện cười cho anh ấy\".",
+        "answer": false,
+        "explanation": "笑话 làm động từ nghĩa là **chê cười**: đừng cười chê anh ấy.",
+        "theoryTags": [
+          "ZH-VO-L14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-LISTEN-P1-L14",
+    "lessonId": "l14-relationships",
+    "kind": "skill",
+    "group": "Kỹ năng Nghe",
+    "title": "Nghe phần 1: nhận ra thái độ và ý ngầm trong hội thoại",
+    "anchor": "nghe-p1-thai-do",
+    "summary": "Câu 1–14: hội thoại + 1 câu hỏi, chọn A–D. Đọc trước đáp án, bắt **từ chỉ thái độ** và đảo ý câu phản vấn.",
+    "intro": "Nghe phần 1 gồm câu 1–7 (hội thoại 2 lượt lời) và câu 8–14 (4 lượt lời). Với chủ đề tình cảm, hãy luyện nghe tâm trạng, thái độ, quan hệ và việc người nói định làm.",
+    "forms": [
+      {
+        "label": "Bước 1",
+        "pattern": "Đọc nhanh 4 đáp án, đoán loại câu hỏi (tâm trạng / quan hệ / việc làm)"
+      },
+      {
+        "label": "Bước 2",
+        "pattern": "Ghi nhớ ai nói câu nào (nam hay nữ)"
+      },
+      {
+        "label": "Bước 3",
+        "pattern": "Bắt tín hiệu: 难道, 竟然, 确实, 尽管, 即使, 但是"
+      },
+      {
+        "label": "Bước 4",
+        "pattern": "Chọn ngay, chuyển sang câu sau"
+      }
+    ],
+    "usage": [
+      "**Phản vấn**: đổi ngược ý (难道我会骗你吗 = tôi không lừa bạn).",
+      "**Chuyển ý**: thông tin quan trọng thường đứng sau 但是 / 可是 / 不过.",
+      "Đáp án hay **diễn đạt lại** chứ không lặp nguyên từ: 不接受 → 拒绝; 不同意 → 反对.",
+      "Chú ý câu hỏi nhắm vào **男的** hay **女的**."
+    ],
+    "examples": [
+      {
+        "text": "男：你还在生我的气吗？女：难道我不应该生气吗？",
+        "pinyin": "Nán: Nǐ hái zài shēng wǒ de qì ma? Nǚ: Nándào wǒ bù yīnggāi shēngqì ma?",
+        "translation": "Nam: Em còn giận anh à? Nữ: Chẳng lẽ em không nên giận sao? (→ vẫn giận)"
+      },
+      {
+        "text": "女：他答应了吗？男：我说了半天，他还是不同意。",
+        "pinyin": "Nǚ: Tā dāying le ma? Nán: Wǒ shuō le bàntiān, tā háishi bù tóngyì.",
+        "translation": "Nữ: Anh ấy nhận lời chưa? Nam: Nói mãi anh ấy vẫn không đồng ý. (→ chưa thuyết phục được)"
+      },
+      {
+        "text": "男：我帮你收拾吧。女：你忙你的吧。",
+        "pinyin": "Nán: Wǒ bāng nǐ shōushi ba. Nǚ: Nǐ máng nǐ de ba.",
+        "translation": "Nam: Để anh dọn giúp. Nữ: Anh cứ làm việc của anh đi. (→ không cần giúp)"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Điều nghe thấy và điều được hỏi",
+        "text": "Một đáp án có thể chứa đúng từ bạn nghe nhưng sai người hoặc sai thời điểm. Hãy đối chiếu **ai** và **khi nào**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Nghe 难道你不知道吗 rồi chọn \"người nghe không biết\".",
+        "right": "Hiểu là: người nói cho rằng bạn đáng lẽ phải biết.",
+        "explain": "Không đảo ý câu phản vấn là hiểu ngược thái độ người nói."
+      },
+      {
+        "wrong": "Chọn đáp án ngay khi nghe được một từ giống.",
+        "right": "Nghe hết lượt cuối rồi mới chọn.",
+        "explain": "Ý thường đổi sau 不过, 但是 ở lượt cuối."
+      }
+    ],
+    "examTip": "Không nghe được một câu thì chọn đáp án hợp lý nhất và **bỏ qua ngay**, để kịp đọc đáp án câu tiếp theo.",
+    "quiz": [
+      {
+        "id": "l14-tq-19",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "(Đọc lời thoại) 女：你昨天怎么没来？男：难道我没告诉你我要加班吗？\nÝ của người nam là gì?",
+        "options": [
+          "Anh ấy quên báo",
+          "Anh ấy không phải làm thêm giờ",
+          "Anh ấy đã báo rằng mình phải làm thêm giờ",
+          "Anh ấy hỏi người nữ có làm thêm giờ không"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Phản vấn có 没 mang ý khẳng định là đã báo.",
+          "1": "我要加班 là thông tin anh ấy đưa ra.",
+          "3": "Người làm thêm giờ là 我, không phải người nữ."
+        },
+        "explanation": "难道我没告诉你 = tôi **đã nói** với bạn rồi.",
+        "theoryTags": [
+          "ZH-SK-LISTEN-P1-L14",
+          "ZH-GR-NANDAO-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-20",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 2,
+        "prompt": "(Đọc lời thoại) 男：这个电影很好看吧？女：演员确实不错，不过故事太简单了。\nNgười nữ nghĩ gì về bộ phim?",
+        "options": [
+          "Hay về mọi mặt",
+          "Diễn viên tốt nhưng cốt truyện đơn giản",
+          "Diễn viên kém",
+          "Cốt truyện quá khó hiểu"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Cô ấy còn chê sau 不过.",
+          "2": "确实不错 là khen diễn viên.",
+          "3": "太简单 là quá đơn giản, không phải khó hiểu."
+        },
+        "explanation": "确实 công nhận một phần, **不过** nêu ý chê.",
+        "theoryTags": [
+          "ZH-SK-LISTEN-P1-L14",
+          "ZH-GR-TONE-ADV-L14"
+        ]
+      }
+    ]
+  }
+]

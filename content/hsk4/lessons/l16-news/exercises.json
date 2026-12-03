@@ -1,0 +1,726 @@
+[
+  {
+    "id": "l16-q01",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "他在这个城市住了十年，___不知道图书馆在哪儿。",
+    "options": [
+      "就",
+      "却",
+      "因此",
+      "而是"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "就 nói sớm, nhanh; không diễn tả sự trái ngược bất ngờ ở đây.",
+      "2": "Ở lâu không phải nguyên nhân của việc không biết.",
+      "3": "而是 cần 不是 ở vế trước."
+    },
+    "explanation": "Điều trái với dự đoán, đứng trước 不知道 → **却**.",
+    "theoryTags": [
+      "ZH-GR-QUE-L16"
+    ]
+  },
+  {
+    "id": "l16-q02",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "___交通原因，很多人今天上班迟到了。",
+    "options": [
+      "因此",
+      "既然",
+      "要是",
+      "由于"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "因此 là \"vì vậy\", không đứng trước nguyên nhân.",
+      "1": "既然 không đi với cụm danh từ.",
+      "2": "要是 nêu giả định, mâu thuẫn với việc đã xảy ra (迟到了)."
+    },
+    "explanation": "Giới từ **由于** + cụm danh từ chỉ nguyên nhân.",
+    "theoryTags": [
+      "ZH-GR-YOUYU-L16"
+    ]
+  },
+  {
+    "id": "l16-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "网上看新闻又快又方便，___有些消息并不是真的。",
+    "options": [
+      "不过",
+      "因此",
+      "由于",
+      "要是"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Tin không thật không phải kết quả của sự tiện lợi.",
+      "2": "由于 mở nguyên nhân, không hợp ở vế chuyển ý.",
+      "3": "要是 mở giả định, câu sẽ thiếu vế kết quả."
+    },
+    "explanation": "Khen trước, nêu hạn chế sau → **不过**.",
+    "theoryTags": [
+      "ZH-GR-RANER-BUGUO-L16"
+    ]
+  },
+  {
+    "id": "l16-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "___你已经知道这样做是法律禁止的，就不应该再做了。",
+    "options": [
+      "然而",
+      "不过",
+      "既然",
+      "因此"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "然而 chuyển ý, không mở tiền đề.",
+      "1": "不过 chuyển ý, không đi cặp với 就 để rút ra lời khuyên.",
+      "3": "因此 mở vế kết quả."
+    },
+    "explanation": "Sự thật đã biết + lời khuyên có **就** → **既然**.",
+    "theoryTags": [
+      "ZH-GR-JIRAN-YAOSHI-L16"
+    ]
+  },
+  {
+    "id": "l16-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪一句是对的？",
+    "options": [
+      "他关心的不是钱，因此是大家的安全。",
+      "他关心的不是钱，而是大家的安全。",
+      "他关心钱而安全。",
+      "他关心的不是钱，却大家的安全。"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Sau 不是 muốn sửa lại ý phải dùng 而是, không dùng 因此.",
+      "2": "而 không nối hai danh từ.",
+      "3": "却 là phó từ, không thay được 而是."
+    },
+    "explanation": "Sửa lại ý dùng khuôn **不是…，而是…**.",
+    "theoryTags": [
+      "ZH-GR-ER-L16"
+    ]
+  },
+  {
+    "id": "l16-q06",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "对这个新规定，很多市民___支持。",
+    "options": [
+      "表示",
+      "证明",
+      "指",
+      "判断"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "证明 là đưa căn cứ, không dùng để bày tỏ sự ủng hộ.",
+      "2": "指 là chỉ vào hoặc ý nói đến.",
+      "3": "判断 là phán đoán, không đi với 支持."
+    },
+    "explanation": "Bày tỏ thái độ: **表示支持**.",
+    "theoryTags": [
+      "ZH-VO-L16"
+    ]
+  },
+  {
+    "id": "l16-q07",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "A：我不知道该送他什么礼物。\nB：我帮你出个___：送一本他喜欢的书吧。",
+    "options": [
+      "看法",
+      "原因",
+      "重点",
+      "主意"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "看法 là quan điểm đánh giá, không nói 出个看法.",
+      "1": "原因 là nguyên nhân.",
+      "2": "重点 là trọng tâm."
+    },
+    "explanation": "Bày cách giải quyết: **出主意**.",
+    "theoryTags": [
+      "ZH-VO-L16"
+    ]
+  },
+  {
+    "id": "l16-q08",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "研究人员通过三年的调查，___了这个办法是有用的。",
+    "options": [
+      "禁止",
+      "提到",
+      "证明",
+      "重视"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "禁止 là cấm, trái nghĩa với ngữ cảnh.",
+      "1": "提到 chỉ là nhắc đến, không cần ba năm điều tra.",
+      "3": "重视 là coi trọng, không dùng để kết luận điều gì đúng."
+    },
+    "explanation": "Dùng căn cứ để khẳng định → **证明**.",
+    "theoryTags": [
+      "ZH-VO-L16"
+    ]
+  },
+  {
+    "id": "l16-q09",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "“大家都以为房子会越来越便宜，实际情况正好相反。”这句话的意思是：",
+    "options": [
+      "房子真的越来越便宜了",
+      "房子没有变便宜，反而更贵了",
+      "大家都不关心房子的价格",
+      "房子的价格一直没有变化"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "相反 cho biết thực tế ngược với điều mọi người nghĩ.",
+      "2": "Câu không nói về việc có quan tâm hay không.",
+      "3": "\"Ngược hẳn\" với rẻ đi là đắt lên, không phải giữ nguyên."
+    },
+    "explanation": "**正好相反** = ngược hẳn lại với điều được nghĩ.",
+    "theoryTags": [
+      "ZH-VO-L16"
+    ]
+  },
+  {
+    "id": "l16-q10",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "虽然下着大雨，他却没有带伞。",
+      "由于身体不舒服，因此他请假了。",
+      "他想去，却他没有时间。",
+      "要是你有问题，就给我打电话。",
+      "因此他病了，所以没来。"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Ba câu đúng dùng **却** sau chủ ngữ, cặp **由于…因此…** và **要是…就…**. Câu \"却他没有时间\" đặt 却 trước chủ ngữ; câu \"因此他病了\" dùng 因此 ở vế nguyên nhân.",
+    "theoryTags": [
+      "ZH-GR-QUE-L16",
+      "ZH-GR-YOUYU-L16",
+      "ZH-GR-JIRAN-YAOSHI-L16"
+    ]
+  },
+  {
+    "id": "l16-q11",
+    "type": "multi_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "下面哪些搭配是正确的？（多选）",
+    "options": [
+      "提出意见",
+      "引起注意",
+      "进行调查",
+      "重点法律",
+      "禁止停车"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "提出意见, 引起注意, 进行调查, 禁止停车 là các kết hợp thường dùng. \"重点法律\" sai vì muốn nói coi trọng pháp luật phải dùng **重视法律**.",
+    "theoryTags": [
+      "ZH-VO-L16"
+    ]
+  },
+  {
+    "id": "l16-q12",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "由于大家都很重视环境问题，___这个活动受到了欢迎。（填两个字）",
+    "accepted": [
+      "因此",
+      "所以",
+      "因而"
+    ],
+    "explanation": "Vế đầu có **由于** → vế kết quả dùng **因此** (cũng chấp nhận 所以, 因而).",
+    "theoryTags": [
+      "ZH-GR-YOUYU-L16"
+    ]
+  },
+  {
+    "id": "l16-q13",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "他不是不想帮忙，___是实在没有时间。（填本课学的连词，一个字）",
+    "accepted": [
+      "而"
+    ],
+    "explanation": "Khuôn **不是…，而是…**.",
+    "theoryTags": [
+      "ZH-GR-ER-L16"
+    ]
+  },
+  {
+    "id": "l16-q14",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「既然明天可能下雨，也可能不下，我们现在还不知道。」 dùng 既然 đúng cách.",
+    "answer": false,
+    "explanation": "**既然** cần một sự thật đã rõ làm tiền đề rồi rút ra kết luận hoặc lời đề nghị. Câu này nói điều còn chưa biết và cũng không có kết luận nào.",
+    "theoryTags": [
+      "ZH-GR-JIRAN-YAOSHI-L16"
+    ]
+  },
+  {
+    "id": "l16-q15",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "却",
+      "这件事",
+      "他",
+      "一点儿也",
+      "不知道"
+    ],
+    "accepted": [
+      [
+        "这件事",
+        "他",
+        "却",
+        "一点儿也",
+        "不知道"
+      ],
+      [
+        "他",
+        "却",
+        "一点儿也",
+        "不知道",
+        "这件事"
+      ]
+    ],
+    "explanation": "**却** đứng sau chủ ngữ 他, trước cụm 一点儿也不知道. 这件事 có thể đưa lên đầu làm chủ đề.",
+    "theoryTags": [
+      "ZH-GR-QUE-L16"
+    ]
+  },
+  {
+    "id": "l16-q16",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "取消了",
+      "天气原因",
+      "航班",
+      "由于",
+      "，",
+      "今天的"
+    ],
+    "accepted": [
+      [
+        "由于",
+        "天气原因",
+        "，",
+        "今天的",
+        "航班",
+        "取消了"
+      ],
+      [
+        "由于",
+        "今天的",
+        "天气原因",
+        "，",
+        "航班",
+        "取消了"
+      ]
+    ],
+    "explanation": "**由于 + nguyên nhân，kết quả**.",
+    "theoryTags": [
+      "ZH-GR-YOUYU-L16"
+    ]
+  },
+  {
+    "id": "l16-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "引起了",
+      "这条新闻",
+      "重视",
+      "社会的"
+    ],
+    "accepted": [
+      [
+        "这条新闻",
+        "引起了",
+        "社会的",
+        "重视"
+      ]
+    ],
+    "explanation": "Chủ ngữ + **引起了** + định ngữ + **重视**.",
+    "theoryTags": [
+      "ZH-VO-L16"
+    ]
+  },
+  {
+    "id": "l16-q18",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "我们就",
+      "大家都",
+      "既然",
+      "同意",
+      "开始吧",
+      "，"
+    ],
+    "accepted": [
+      [
+        "既然",
+        "大家都",
+        "同意",
+        "，",
+        "我们就",
+        "开始吧"
+      ]
+    ],
+    "explanation": "**既然 + sự thật，chủ ngữ + 就 + đề nghị**.",
+    "theoryTags": [
+      "ZH-GR-JIRAN-YAOSHI-L16"
+    ]
+  },
+  {
+    "id": "l16-q19",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "禁止",
+      "原因",
+      "重视",
+      "由于",
+      "判断",
+      "目前"
+    ],
+    "prompt": "为了安全，加油站里___吸烟和打电话。",
+    "answer": 0,
+    "explanation": "Quy tắc an toàn → **禁止** + hành động.",
+    "theoryTags": [
+      "ZH-VO-L16"
+    ]
+  },
+  {
+    "id": "l16-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "禁止",
+      "原因",
+      "重视",
+      "由于",
+      "判断",
+      "目前"
+    ],
+    "prompt": "警察正在调查这次事故发生的___。",
+    "answer": 1,
+    "explanation": "Sau 的 cần danh từ: **事故发生的原因**.",
+    "theoryTags": [
+      "ZH-VO-L16"
+    ]
+  },
+  {
+    "id": "l16-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "禁止",
+      "原因",
+      "重视",
+      "由于",
+      "判断",
+      "目前"
+    ],
+    "prompt": "现在很多父母越来越___对孩子的安全教育。",
+    "answer": 2,
+    "explanation": "Sau 越来越, trước cụm tân ngữ → động từ **重视** (coi trọng).",
+    "theoryTags": [
+      "ZH-VO-L16"
+    ]
+  },
+  {
+    "id": "l16-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "禁止",
+      "原因",
+      "重视",
+      "由于",
+      "判断",
+      "目前"
+    ],
+    "prompt": "A：比赛怎么改时间了？\nB：___下大雨，只好改到下周了。",
+    "answer": 3,
+    "explanation": "Trả lời câu hỏi lý do, đứng trước mệnh đề nguyên nhân → **由于**.",
+    "theoryTags": [
+      "ZH-GR-YOUYU-L16"
+    ]
+  },
+  {
+    "id": "l16-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "禁止",
+      "原因",
+      "重视",
+      "由于",
+      "判断",
+      "目前"
+    ],
+    "prompt": "A：这件事有结果了吗？\nB：___还不清楚，我们再等等吧。",
+    "answer": 5,
+    "explanation": "Đứng đầu câu, chỉ thời điểm hiện tại → **目前**. 判断 là động từ, không dùng ở vị trí này.",
+    "theoryTags": [
+      "ZH-VO-L16"
+    ]
+  },
+  {
+    "id": "l16-q24",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文一",
+    "passage": "现在很多人通过手机看新闻。有些新闻的题目让人很吃惊，打开一看，内容却和题目没有什么关系。因此，看新闻的时候不能只看题目，还应该看看内容，想一想它说的是不是真的。",
+    "questions": [
+      {
+        "id": "l16-q24-1",
+        "prompt": "★ 这段话主要告诉我们：",
+        "options": [
+          "不应该用手机看新闻",
+          "新闻的题目越让人吃惊越好",
+          "看新闻不能只看题目",
+          "网上的新闻都是假的"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn văn không phản đối việc xem tin bằng điện thoại.",
+          "1": "Tác giả cho thấy tiêu đề gây sốc có thể không khớp nội dung.",
+          "3": "Đoạn chỉ khuyên suy xét, không nói mọi tin đều giả."
+        },
+        "explanation": "Câu kết sau **因此**: 不能只看题目，还应该看看内容.",
+        "theoryTags": [
+          "ZH-GR-YOUYU-L16",
+          "ZH-VO-L16"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l16-q25",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文二",
+    "passage": "我们公司附近的路口以前常常发生交通事故。很多人觉得原因是车太多，然而警察调查后发现，真正的原因是路边的大树让司机看不清楚行人。后来，那几棵树被搬走了，事故很快就少了。",
+    "questions": [
+      {
+        "id": "l16-q25-1",
+        "prompt": "★ 路口常常发生事故，真正的原因是：",
+        "options": [
+          "路上的车太多",
+          "那里没有警察",
+          "行人不按照规定走路",
+          "司机看不清楚行人"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đó là suy đoán của nhiều người, bị bác bỏ sau 然而.",
+          "1": "Đoạn không nói thiếu cảnh sát.",
+          "2": "Đoạn không nhắc người đi bộ vi phạm."
+        },
+        "explanation": "Thông tin nằm sau **然而…真正的原因是**: cây to che khuất tầm nhìn.",
+        "theoryTags": [
+          "ZH-GR-RANER-BUGUO-L16",
+          "ZH-VO-L16"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l16-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文三",
+    "passage": "由于城市里的车越来越多，停车成了一个大问题。有的司机找不到地方，就把车停在行人走的路上。虽然这样做是被禁止的，但有些人认为只停几分钟没关系。要是每个人都这么想，行人就没有地方走了，老人和孩子也会很危险。要解决这个问题，一方面要增加停车的地方，另一方面，司机也应该按照规定停车。",
+    "questions": [
+      {
+        "id": "l16-q26-1",
+        "prompt": "★ 有些司机认为：",
+        "options": [
+          "在行人走的路上停一会儿没什么问题",
+          "在行人走的路上停车是法律允许的",
+          "城市里的车并不多",
+          "停车的地方已经够多了"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đoạn nói rõ làm vậy bị cấm.",
+          "2": "Trái với câu đầu.",
+          "3": "Đoạn cho thấy tài xế không tìm được chỗ."
+        },
+        "explanation": "Câu then chốt: **有些人认为只停几分钟没关系**.",
+        "theoryTags": [
+          "ZH-VO-L16"
+        ]
+      },
+      {
+        "id": "l16-q26-2",
+        "prompt": "★ 作者认为，要解决这个问题应该：",
+        "options": [
+          "不让老人和孩子出门",
+          "让司机每次只停几分钟",
+          "增加停车的地方，同时司机按照规定停车",
+          "不让人们买车"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn không hề đề xuất.",
+          "1": "Đó là suy nghĩ tác giả không đồng tình.",
+          "3": "Đoạn không đề xuất cấm mua xe."
+        },
+        "explanation": "Khuôn **一方面…，另一方面…** nêu hai giải pháp.",
+        "theoryTags": [
+          "ZH-VO-L16"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l16-q27",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "我们楼里有个年轻人晚上常常大声放音乐，[1]。大家找他谈过几次，[2]。后来，邻居们一起开会，提出了一个办法：晚上十点以后禁止大声放音乐。开始他很不高兴，[3]。不过，当他知道楼下住着一位生病的老人时，他马上表示同意。看来，解决问题的关键不是批评，[4]。",
+    "options": [
+      "认为这个规定是故意给他找麻烦",
+      "他却一点儿也没有改变",
+      "而是让对方真正了解别人的困难",
+      "因此很多邻居都休息不好"
+    ],
+    "answers": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "explanation": "Chỗ [1]: nhạc to buổi tối dẫn đến hậu quả → câu mở bằng **因此**. Chỗ [2]: đã nói chuyện mấy lần mà kết quả trái mong đợi → **他却…**. Chỗ [3]: anh ấy không vui, nối tiếp là suy nghĩ của anh ấy → 认为这个规定是故意给他找麻烦. Chỗ [4]: vế trước có **不是** → **而是**.",
+    "theoryTags": [
+      "ZH-SK-READ-P3-L16",
+      "ZH-GR-YOUYU-L16",
+      "ZH-GR-QUE-L16",
+      "ZH-GR-ER-L16"
+    ]
+  },
+  {
+    "id": "l16-q28",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 2,
+    "word": "警察",
+    "imageAlt": "Một cảnh sát giao thông đang chỉ đường cho xe và người đi bộ ở ngã tư.",
+    "sampleAnswers": [
+      "警察正在路口工作。",
+      "那位警察热情地帮老人过马路。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): cảnh sát đang làm việc ở ngã tư. Mẫu an toàn: **Chủ ngữ + 正在 + nơi chốn + động từ**; lượng từ lịch sự cho 警察 là **位**.",
+    "theoryTags": [
+      "ZH-VO-L16"
+    ]
+  },
+  {
+    "id": "l16-q29",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "word": "禁止",
+    "imageAlt": "Một tấm biển cấm hút thuốc treo trên tường bệnh viện, bên cạnh là một người đàn ông đang cầm điếu thuốc.",
+    "sampleAnswers": [
+      "医院里禁止吸烟。",
+      "这儿禁止吸烟，请您到外面去吧。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): biển cấm hút thuốc. Mẫu: **Nơi chốn + 禁止 + động từ**.",
+    "theoryTags": [
+      "ZH-VO-L16"
+    ]
+  },
+  {
+    "id": "l16-q30",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "prompt": "请以“一条让我难忘的新闻”为题，写一段话，不少于80字。",
+    "minChars": 80,
+    "requiredPoints": [
+      "Nói rõ bạn biết tin đó khi nào, qua đâu",
+      "Kể ngắn gọn sự việc và nguyên nhân (nên dùng 由于…)",
+      "Nêu cảm nghĩ hoặc điều bạn học được (nên dùng 却 / 不过 / 然而 / 要是…就…)"
+    ],
+    "modelAnswers": [
+      {
+        "band": 8,
+        "text": "去年冬天，我通过手机看到了一条新闻。由于下大雪，很多汽车停在高速公路上，几个小时都走不了。当时天气很冷，车上的人又累又饿。附近的人知道以后，主动给他们送去热水和饭，却不要一分钱。这条新闻让我很感动。我从中明白了，社会上还是好人多。要是以后我遇到需要帮助的人，我也会像他们一样做。",
+        "notes": "Đủ ba ý: nguồn tin (**通过手机**), sự việc và nguyên nhân (**由于…**), cảm nghĩ (**从中明白了**, **要是…**). Có **却** đúng vị trí và hơn 100 chữ."
+      }
+    ],
+    "theoryTags": [
+      "ZH-VO-L16",
+      "ZH-GR-YOUYU-L16",
+      "ZH-GR-QUE-L16",
+      "ZH-GR-JIRAN-YAOSHI-L16"
+    ]
+  }
+]

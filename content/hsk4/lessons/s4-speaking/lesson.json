@@ -1,0 +1,536 @@
+{
+  "id": "s4-speaking",
+  "objectives": [
+    "Nắm cấu trúc đề Nói HSK 3.0 cấp 4: **3 phần, 5 câu** (听后复述 2 câu, 看图说话 1 câu, 回答问题 2 câu), khoảng 20 phút gồm 10 phút chuẩn bị.",
+    "Nghe rồi nhắc lại bằng cách giữ **ý chính và cụm từ** (ai, khi nào, làm gì, ra sao) thay vì cố nhớ từng chữ rời.",
+    "Kể một câu chuyện theo **3 tranh** có mở đầu, diễn biến, kết thúc, nối bằng **有一天 → 然后 / 这时候 → 最后**.",
+    "Trả lời câu hỏi quan điểm theo dàn ý **quan điểm → 2 lý do → ví dụ → kết luận**, và biết kéo dài ý để dùng tốt 2 phút.",
+    "Sửa các lỗi **thanh điệu** người Việt hay mắc và dùng câu đệm tiếng Trung khi cần nghĩ.",
+    "Dùng được **30 từ và cụm** phục vụ bài nói."
+  ],
+  "warmUp": "Bấm giờ 1 phút, ghi âm và trả lời bằng tiếng Trung: **你喜欢一个人学习还是跟别人一起学习？为什么？** Nghe lại và tự hỏi: bạn có nêu rõ lựa chọn không, có lý do và ví dụ không, im lặng bao lâu, có “ờ, à” tiếng Việt không? Học xong bài hãy ghi âm lại đúng câu này (lần này 2 phút) để so sánh.",
+  "vocab": [
+    {
+      "id": "s4-v01",
+      "word": "首先",
+      "pos": "adv",
+      "pinyin": "shǒuxiān",
+      "hanViet": "thủ tiên",
+      "meaning": "đầu tiên, trước hết",
+      "example": "首先，我想说说我的看法。",
+      "exampleTranslation": "Trước hết, tôi muốn nói quan điểm của mình.",
+      "collocations": [
+        "首先要说的是",
+        "首先……其次……"
+      ]
+    },
+    {
+      "id": "s4-v02",
+      "word": "其次",
+      "pos": "pron",
+      "pinyin": "qícì",
+      "hanViet": "kỳ thứ",
+      "meaning": "thứ hai là, tiếp đó",
+      "example": "其次，这样做可以节约时间。",
+      "exampleTranslation": "Thứ hai, làm như vậy có thể tiết kiệm thời gian.",
+      "collocations": [
+        "其次是",
+        "首先……其次……"
+      ]
+    },
+    {
+      "id": "s4-v03",
+      "word": "另外",
+      "pos": "conj",
+      "pinyin": "lìngwài",
+      "hanViet": "lánh ngoại",
+      "meaning": "ngoài ra",
+      "example": "另外，运动对身体也很有好处。",
+      "exampleTranslation": "Ngoài ra, vận động cũng rất có lợi cho sức khỏe.",
+      "collocations": [
+        "另外还有",
+        "另外一个原因"
+      ]
+    },
+    {
+      "id": "s4-v04",
+      "word": "最后",
+      "pos": "n",
+      "pinyin": "zuìhòu",
+      "hanViet": "tối hậu",
+      "meaning": "cuối cùng",
+      "example": "最后，他们高高兴兴地回家了。",
+      "exampleTranslation": "Cuối cùng, họ vui vẻ về nhà.",
+      "collocations": [
+        "最后一点",
+        "到了最后"
+      ]
+    },
+    {
+      "id": "s4-v05",
+      "word": "总之",
+      "pos": "conj",
+      "pinyin": "zǒngzhī",
+      "hanViet": "tổng chi",
+      "meaning": "tóm lại",
+      "example": "总之，我认为这是一个好习惯。",
+      "exampleTranslation": "Tóm lại, tôi cho rằng đây là một thói quen tốt.",
+      "collocations": [
+        "总之一句话",
+        "总之，我认为……"
+      ]
+    },
+    {
+      "id": "s4-v06",
+      "word": "我认为",
+      "pos": "phr",
+      "pinyin": "wǒ rènwéi",
+      "hanViet": "ngã nhận vi",
+      "meaning": "tôi cho rằng",
+      "example": "我认为学习语言应该多开口说。",
+      "exampleTranslation": "Tôi cho rằng học ngoại ngữ nên mở miệng nói nhiều.",
+      "collocations": [
+        "我个人认为",
+        "我认为应该……"
+      ]
+    },
+    {
+      "id": "s4-v07",
+      "word": "在我看来",
+      "pos": "phr",
+      "pinyin": "zài wǒ kàn lái",
+      "hanViet": "tại ngã khán lai",
+      "meaning": "theo tôi thấy",
+      "example": "在我看来，健康比钱更重要。",
+      "exampleTranslation": "Theo tôi, sức khỏe quan trọng hơn tiền.",
+      "collocations": [
+        "在我看来，……",
+        "在他看来"
+      ]
+    },
+    {
+      "id": "s4-v08",
+      "word": "比如说",
+      "pos": "phr",
+      "pinyin": "bǐrú shuō",
+      "hanViet": "tỷ như thuyết",
+      "meaning": "ví dụ như",
+      "example": "比如说，我每天早上都听中文新闻。",
+      "exampleTranslation": "Ví dụ, sáng nào tôi cũng nghe tin tức tiếng Trung.",
+      "collocations": [
+        "比如说，上个星期……",
+        "拿我来说"
+      ]
+    },
+    {
+      "id": "s4-v09",
+      "word": "举个例子",
+      "pos": "phr",
+      "pinyin": "jǔ ge lìzi",
+      "hanViet": "cử cá lệ tử",
+      "meaning": "lấy một ví dụ",
+      "example": "我给大家举个例子吧。",
+      "exampleTranslation": "Tôi xin lấy một ví dụ cho mọi người.",
+      "collocations": [
+        "举个例子来说",
+        "给你举个例子"
+      ]
+    },
+    {
+      "id": "s4-v10",
+      "word": "因为",
+      "pos": "conj",
+      "pinyin": "yīnwèi",
+      "hanViet": "nhân vị",
+      "meaning": "bởi vì",
+      "example": "我喜欢骑车，因为又方便又健康。",
+      "exampleTranslation": "Tôi thích đi xe đạp vì vừa tiện vừa khỏe.",
+      "collocations": [
+        "因为……所以……",
+        "是因为……"
+      ]
+    },
+    {
+      "id": "s4-v11",
+      "word": "原因",
+      "pos": "n",
+      "pinyin": "yuányīn",
+      "hanViet": "nguyên nhân",
+      "meaning": "nguyên nhân, lý do",
+      "example": "我选择这个工作的原因有两个。",
+      "exampleTranslation": "Có hai lý do tôi chọn công việc này.",
+      "collocations": [
+        "主要原因",
+        "原因有两个"
+      ]
+    },
+    {
+      "id": "s4-v12",
+      "word": "一方面",
+      "pos": "conj",
+      "pinyin": "yì fāngmiàn",
+      "hanViet": "nhất phương diện",
+      "meaning": "một mặt",
+      "example": "打工一方面可以赚钱，另一方面可以积累经验。",
+      "exampleTranslation": "Đi làm thêm một mặt kiếm được tiền, mặt khác tích lũy được kinh nghiệm.",
+      "collocations": [
+        "一方面……另一方面……",
+        "另一方面"
+      ]
+    },
+    {
+      "id": "s4-v13",
+      "word": "不过",
+      "pos": "conj",
+      "pinyin": "búguò",
+      "hanViet": "bất quá",
+      "meaning": "tuy nhiên, nhưng mà",
+      "example": "这个办法很好，不过需要花很多时间。",
+      "exampleTranslation": "Cách này rất hay, nhưng tốn nhiều thời gian.",
+      "collocations": [
+        "不过话说回来",
+        "好是好，不过……"
+      ]
+    },
+    {
+      "id": "s4-v14",
+      "word": "有一天",
+      "pos": "phr",
+      "pinyin": "yǒu yì tiān",
+      "hanViet": "hữu nhất thiên",
+      "meaning": "một hôm nọ",
+      "example": "有一天，小明决定自己做早饭。",
+      "exampleTranslation": "Một hôm, Tiểu Minh quyết định tự làm bữa sáng.",
+      "collocations": [
+        "有一天早上",
+        "有一天晚上"
+      ]
+    },
+    {
+      "id": "s4-v15",
+      "word": "然后",
+      "pos": "conj",
+      "pinyin": "ránhòu",
+      "hanViet": "nhiên hậu",
+      "meaning": "sau đó",
+      "example": "他先洗了手，然后开始做饭。",
+      "exampleTranslation": "Cậu ấy rửa tay trước, sau đó bắt đầu nấu ăn.",
+      "collocations": [
+        "先……然后……",
+        "然后呢"
+      ]
+    },
+    {
+      "id": "s4-v16",
+      "word": "后来",
+      "pos": "n",
+      "pinyin": "hòulái",
+      "hanViet": "hậu lai",
+      "meaning": "về sau (kể chuyện đã qua)",
+      "example": "后来，妈妈回来帮了他。",
+      "exampleTranslation": "Về sau, mẹ về và giúp cậu ấy.",
+      "collocations": [
+        "后来才知道",
+        "后来的事"
+      ]
+    },
+    {
+      "id": "s4-v17",
+      "word": "这时候",
+      "pos": "phr",
+      "pinyin": "zhè shíhou",
+      "hanViet": "giá thời hậu",
+      "meaning": "lúc này, đúng lúc đó",
+      "example": "这时候，门外突然有人叫他。",
+      "exampleTranslation": "Đúng lúc này, ngoài cửa bỗng có người gọi cậu.",
+      "collocations": [
+        "就在这时候",
+        "这时候才发现"
+      ]
+    },
+    {
+      "id": "s4-v18",
+      "word": "突然",
+      "pos": "adj",
+      "pinyin": "tūrán",
+      "hanViet": "đột nhiên",
+      "meaning": "đột nhiên",
+      "example": "天突然下起大雨来了。",
+      "exampleTranslation": "Trời đột nhiên đổ mưa to.",
+      "collocations": [
+        "突然发现",
+        "突然下雨"
+      ]
+    },
+    {
+      "id": "s4-v19",
+      "word": "结果",
+      "pos": "conj",
+      "pinyin": "jiéguǒ",
+      "hanViet": "kết quả",
+      "meaning": "kết quả là, rốt cuộc",
+      "example": "他起得太晚，结果迟到了。",
+      "exampleTranslation": "Anh ấy dậy quá muộn, kết quả là đến trễ.",
+      "collocations": [
+        "结果发现",
+        "没想到结果……"
+      ]
+    },
+    {
+      "id": "s4-v20",
+      "word": "终于",
+      "pos": "adv",
+      "pinyin": "zhōngyú",
+      "hanViet": "chung vu",
+      "meaning": "cuối cùng cũng",
+      "example": "找了半天，她终于找到了钥匙。",
+      "exampleTranslation": "Tìm mãi, cuối cùng cô ấy cũng tìm được chìa khóa.",
+      "collocations": [
+        "终于成功了",
+        "终于明白了"
+      ]
+    },
+    {
+      "id": "s4-v21",
+      "word": "图片",
+      "pos": "n",
+      "pinyin": "túpiàn",
+      "hanViet": "đồ phiến",
+      "meaning": "tranh, ảnh",
+      "example": "这三张图片讲了一个有意思的故事。",
+      "exampleTranslation": "Ba bức tranh này kể một câu chuyện thú vị.",
+      "collocations": [
+        "第一张图片",
+        "从图片上看"
+      ]
+    },
+    {
+      "id": "s4-v22",
+      "word": "看起来",
+      "pos": "phr",
+      "pinyin": "kàn qǐlái",
+      "hanViet": "khán khởi lai",
+      "meaning": "trông có vẻ",
+      "example": "他看起来很着急。",
+      "exampleTranslation": "Anh ấy trông có vẻ rất sốt ruột.",
+      "collocations": [
+        "看起来很开心",
+        "看起来好像……"
+      ]
+    },
+    {
+      "id": "s4-v23",
+      "word": "好像",
+      "pos": "adv",
+      "pinyin": "hǎoxiàng",
+      "hanViet": "hảo tượng",
+      "meaning": "hình như, dường như",
+      "example": "她好像忘了带什么东西。",
+      "exampleTranslation": "Hình như cô ấy quên mang thứ gì đó.",
+      "collocations": [
+        "好像是",
+        "看起来好像"
+      ]
+    },
+    {
+      "id": "s4-v24",
+      "word": "怎么说呢",
+      "pos": "phr",
+      "pinyin": "zěnme shuō ne",
+      "hanViet": "chẩm ma thuyết ni",
+      "meaning": "nói thế nào nhỉ (câu đệm)",
+      "example": "这个问题，怎么说呢，我觉得要看情况。",
+      "exampleTranslation": "Câu này, nói sao nhỉ, tôi nghĩ còn tùy tình hình.",
+      "collocations": [
+        "这个嘛，怎么说呢",
+        "应该怎么说呢"
+      ]
+    },
+    {
+      "id": "s4-v25",
+      "word": "让我想一想",
+      "pos": "phr",
+      "pinyin": "ràng wǒ xiǎng yi xiǎng",
+      "hanViet": "nhượng ngã tưởng nhất tưởng",
+      "meaning": "để tôi nghĩ một chút",
+      "example": "让我想一想，对了，还有一个原因。",
+      "exampleTranslation": "Để tôi nghĩ chút, đúng rồi, còn một lý do nữa.",
+      "collocations": [
+        "让我想想",
+        "让我先想一想"
+      ]
+    },
+    {
+      "id": "s4-v26",
+      "word": "也就是说",
+      "pos": "phr",
+      "pinyin": "yě jiùshì shuō",
+      "hanViet": "dã tựu thị thuyết",
+      "meaning": "nghĩa là, nói cách khác",
+      "example": "也就是说，我们应该早一点儿做准备。",
+      "exampleTranslation": "Nghĩa là chúng ta nên chuẩn bị sớm hơn.",
+      "collocations": [
+        "也就是说，……",
+        "换句话说"
+      ]
+    },
+    {
+      "id": "s4-v27",
+      "word": "我的意思是",
+      "pos": "phr",
+      "pinyin": "wǒ de yìsi shì",
+      "hanViet": "ngã đích ý tư thị",
+      "meaning": "ý tôi là",
+      "example": "我的意思是，休息和工作一样重要。",
+      "exampleTranslation": "Ý tôi là nghỉ ngơi cũng quan trọng như làm việc.",
+      "collocations": [
+        "我的意思是说",
+        "你的意思是"
+      ]
+    },
+    {
+      "id": "s4-v28",
+      "word": "不对",
+      "pos": "phr",
+      "pinyin": "búduì",
+      "hanViet": "bất đối",
+      "meaning": "không phải, nhầm rồi (tự sửa lời)",
+      "example": "他是昨天，不对，是前天去的医院。",
+      "exampleTranslation": "Anh ấy đi bệnh viện hôm qua, à không, hôm kia.",
+      "collocations": [
+        "不对，应该是……",
+        "说得不对"
+      ]
+    },
+    {
+      "id": "s4-v29",
+      "word": "对我来说",
+      "pos": "phr",
+      "pinyin": "duì wǒ lái shuō",
+      "hanViet": "đối ngã lai thuyết",
+      "meaning": "đối với tôi",
+      "example": "对我来说，最难的是记汉字。",
+      "exampleTranslation": "Đối với tôi, khó nhất là nhớ chữ Hán.",
+      "collocations": [
+        "对学生来说",
+        "对我来说很重要"
+      ]
+    },
+    {
+      "id": "s4-v30",
+      "word": "以上",
+      "pos": "n",
+      "pinyin": "yǐshàng",
+      "hanViet": "dĩ thượng",
+      "meaning": "trên đây",
+      "example": "以上就是我的看法，谢谢！",
+      "exampleTranslation": "Trên đây là quan điểm của tôi, xin cảm ơn!",
+      "collocations": [
+        "以上就是",
+        "以上几点"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "s4-apply-1",
+      "title": "看图说话: kể chuyện bữa cơm sinh nhật mẹ theo 3 tranh",
+      "mode": "speaking",
+      "situation": "Tự hình dung 3 tranh: **(1)** một cậu con trai vừa xem điện thoại vừa rửa rau trong bếp, trên tờ lịch có khoanh tròn dòng “妈妈生日”; **(2)** nồi bốc khói đen, cậu rất lo lắng, mẹ vừa mở cửa bước vào; **(3)** hai mẹ con ngồi ăn mì, cùng cười. Chuẩn bị 3 phút (chỉ ghi từ khóa), rồi nói khoảng 2 phút và ghi âm.",
+      "prompt": "请根据三张图片，讲一个完整的故事。",
+      "mustUse": [
+        "有一天",
+        "这时候 / 突然",
+        "最后",
+        "看起来 hoặc 好像",
+        "Một câu cảm nghĩ ở cuối"
+      ],
+      "checklist": [
+        "Có mở đầu giới thiệu thời gian, nhân vật, việc định làm",
+        "Mỗi tranh nói ít nhất 3–4 câu (hành động, cảm xúc, lời nói)",
+        "Chuyển giữa các tranh bằng từ chỉ thời gian, không liệt kê “第二张图片是……”",
+        "Giữ nhất quán nhân vật (他 / 妈妈) và dùng 了 đúng chỗ khi kể việc đã xảy ra",
+        "Có câu kết và cảm nghĩ trước khi hết giờ",
+        "Đọc đúng thanh điệu các từ 生日, 决定, 着急, 开心"
+      ],
+      "modelAnswer": "今天我给大家讲一个关于生日的故事。有一天，小明看了看日历，发现那天是妈妈的生日。他心里想：妈妈每天为我做饭，非常辛苦，今天应该让我为她做一次饭。于是，他打开手机，一边看一边学，认真地准备起菜来。刚开始的时候，他看起来很有信心。\n\n可是做饭并没有他想的那么容易。过了一会儿，朋友给他打来电话，他聊着聊着就忘了厨房里的事。突然，他闻到了一种奇怪的味道，跑过去一看，菜已经变黑了！他着急得不知道怎么办才好。就在这时候，妈妈下班回来了。小明很不好意思地说：“妈妈，对不起，我本来想让您高兴，结果把菜做坏了。”\n\n妈妈不但没有生气，反而笑了。她说：“没关系，我们一起做面条吧。”最后，母子俩坐在一起吃面条，聊得特别开心。妈妈说，这是她过得最快乐的一个生日。这个故事告诉我们，爱不一定要做得很完美，有这份心就够了。",
+      "modelNotes": "**Mở**: giới thiệu câu chuyện, nhân vật, lý do hành động. **Diễn biến**: 可是 → 过了一会儿 → 突然 → 就在这时候 tạo nhịp cho tranh 2. **Kết**: 最后 + cảm nghĩ. Chi tiết **cuộc điện thoại** và **lời thoại** không có trong tranh nhưng hợp lý, giúp bài đủ dài. Khi tập, nói chậm và rõ; nếu còn thời gian thì tả thêm cảm xúc của mẹ.",
+      "theoryTags": [
+        "ZH-ST-SPEAK-PICTURE-S4",
+        "ZH-ST-SPEAK-EXPAND-S4",
+        "ZH-ST-SPEAK-PREP-S4"
+      ]
+    },
+    {
+      "id": "s4-apply-2",
+      "title": "回答问题: sinh viên có nên đi làm thêm không?",
+      "mode": "speaking",
+      "situation": "Chuẩn bị 3,5 phút: ghi 1 quan điểm, 2 lý do, mỗi lý do 1 ví dụ, 1 câu kết (chỉ ghi từ khóa). Sau đó nói khoảng 2 phút và ghi âm.",
+      "prompt": "你认为大学生应该不应该打工？为什么？",
+      "mustUse": [
+        "我认为 / 在我看来",
+        "首先……其次……",
+        "比如说",
+        "不过",
+        "总之"
+      ],
+      "checklist": [
+        "Câu đầu trả lời thẳng: nên hay không nên",
+        "Có 2 lý do tách bạch bằng 首先, 其次",
+        "Ít nhất một ví dụ cụ thể (người, thời gian, việc)",
+        "Có nhắc mặt hạn chế hoặc điều kiện bằng 不过",
+        "Có câu kết bắt đầu bằng 总之, không dừng giữa chừng",
+        "Không im lặng lâu; nếu cần nghĩ thì dùng 怎么说呢 / 让我想一想"
+      ],
+      "modelAnswer": "关于大学生应该不应该打工这个问题，在我看来，大学生可以打工，也应该试一试。我主要有两个原因。\n\n首先，打工可以让我们积累经验。在学校里学到的大部分是书上的知识，可是工作的时候会遇到很多实际的问题。比如说，我的一个朋友周末在咖啡店打工，刚开始他不敢跟客人说话，几个月以后，他变得又自信又热情，交流能力提高了很多。\n\n其次，打工能让我们明白赚钱不容易。自己赚过钱的人，花钱的时候往往会考虑得更多，也更能理解父母的辛苦。拿我来说，第一次拿到工资的时候，我给妈妈买了一件小礼物，她特别感动。\n\n不过，打工也要注意安排好时间。学生最重要的任务还是学习，如果因为打工而经常迟到，甚至考试不及格，那就不值得了。我觉得每个星期工作十个小时左右比较合适。\n\n总之，只要安排得好，打工对大学生很有好处。以上就是我的看法，谢谢！",
+      "modelNotes": "**Khung**: nhắc vấn đề + quan điểm + báo trước 2 lý do → 首先 (kinh nghiệm, ví dụ người bạn) → 其次 (hiểu giá trị đồng tiền, ví dụ bản thân) → 不过 (điều kiện) → 总之 + 以上就是我的看法. Mỗi lý do đi theo chuỗi **ý → giải thích → ví dụ → kết quả**, đó là cách kéo dài tự nhiên. Hãy thay ví dụ bằng trải nghiệm thật của bạn, đừng học thuộc cả bài.",
+      "theoryTags": [
+        "ZH-ST-SPEAK-OPINION-S4",
+        "ZH-ST-SPEAK-EXPAND-S4",
+        "ZH-SK-SPEAK-FILLERS-S4"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "Đề Nói: **听后复述** 2 câu (40 giây/câu) → **看图说话** (chuẩn bị 3 phút, nói 2 phút) → **回答问题** 2 câu (mỗi câu chuẩn bị 3,5 phút, nói 2 phút).",
+      "Nhắc lại: bắt **khung ai – khi nào – làm gì – kết quả**; quên chữ thì diễn đạt cùng nghĩa, không bỏ dở.",
+      "Kể tranh: **mở → biến cố → kết + cảm nghĩ**; nối bằng 有一天, 然后, 突然, 这时候, 后来, 最后.",
+      "Quan điểm: **我认为 → 首先 → 其次 → 比如说 → 不过 → 总之**.",
+      "Thanh 1 cao và ngang; thanh 4 rơi từ cao, không đọc thành thanh nặng; hai thanh 3 liền nhau thì chữ trước đọc thành thanh 2.",
+      "Bí ý: dùng câu đệm tiếng Trung ngắn, rồi mở rộng bằng **为什么 / 比如 / 结果 / 感受**."
+    ],
+    "phrases": [
+      {
+        "text": "关于这个问题，我是这么看的。",
+        "pinyin": "Guānyú zhège wèntí, wǒ shì zhème kàn de.",
+        "translation": "Về vấn đề này, tôi nghĩ như sau."
+      },
+      {
+        "text": "我主要有两个原因。",
+        "pinyin": "Wǒ zhǔyào yǒu liǎng ge yuányīn.",
+        "translation": "Tôi chủ yếu có hai lý do."
+      },
+      {
+        "text": "就在这时候，发生了一件没想到的事。",
+        "pinyin": "Jiù zài zhè shíhou, fāshēngle yí jiàn méi xiǎngdào de shì.",
+        "translation": "Đúng lúc đó, một chuyện không ngờ đã xảy ra."
+      },
+      {
+        "text": "这个嘛，让我想一想。",
+        "pinyin": "Zhège ma, ràng wǒ xiǎng yi xiǎng.",
+        "translation": "Chuyện này à, để tôi nghĩ một chút."
+      },
+      {
+        "text": "这个故事告诉我们，遇到问题不要着急。",
+        "pinyin": "Zhège gùshi gàosu wǒmen, yùdào wèntí búyào zháojí.",
+        "translation": "Câu chuyện cho ta thấy gặp vấn đề thì đừng cuống."
+      },
+      {
+        "text": "以上就是我的看法，谢谢！",
+        "pinyin": "Yǐshàng jiù shì wǒ de kànfǎ, xièxie!",
+        "translation": "Trên đây là quan điểm của tôi, xin cảm ơn!"
+      }
+    ]
+  }
+}

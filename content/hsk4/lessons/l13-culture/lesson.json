@@ -1,0 +1,772 @@
+{
+  "id": "l13-culture",
+  "objectives": [
+    "Dùng được **46 từ** của bài để nói về lễ hội, phong tục, văn học, phim kịch và biểu diễn nghệ thuật.",
+    "Dẫn ra đối tượng bằng **对于 / 与** và phân biệt với **对 / 跟**.",
+    "Nối từ và cụm từ đúng loại bằng **并、而、与**, không dùng một chữ \"và\" cho mọi trường hợp.",
+    "Nêu ví dụ bằng **拿……来说**, phân định rạch ròi bằng **X是X，Y是Y** và giải thích lại ý bằng **就是说 / 这就是说**.",
+    "Làm **Đọc phần 3** (chọn câu điền vào bài văn) dựa vào liên từ, đại từ và mạch ý.",
+    "Viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về một ngày lễ hoặc một loại hình nghệ thuật."
+  ],
+  "warmUp": "Ngày lễ nào làm bạn nhớ nhất? Hôm đó mọi người **làm gì** để ăn mừng, và điều gì khiến bạn ấn tượng? Thử nghĩ bằng tiếng Việt trước, cuối bài bạn sẽ giới thiệu ngày lễ ấy bằng tiếng Trung, bắt đầu với **拿……来说** hoặc **对于我来说**.",
+  "vocab": [
+    {
+      "id": "l13-v01",
+      "word": "部分",
+      "pos": "n",
+      "pinyin": "bùfen",
+      "hanViet": "bộ phận",
+      "meaning": "phần, bộ phận",
+      "example": "春节是中国文化很重要的一部分。",
+      "exampleTranslation": "Tết Nguyên đán là một phần rất quan trọng của văn hóa Trung Quốc.",
+      "collocations": [
+        "一部分",
+        "大部分人"
+      ]
+    },
+    {
+      "id": "l13-v02",
+      "word": "电视剧",
+      "pos": "n",
+      "pinyin": "diànshìjù",
+      "hanViet": "điện thị kịch",
+      "meaning": "phim truyền hình",
+      "example": "这部电视剧很感人，我妈妈每天都看。",
+      "exampleTranslation": "Bộ phim truyền hình này rất cảm động, mẹ tôi ngày nào cũng xem.",
+      "collocations": [
+        "看电视剧",
+        "一部电视剧"
+      ]
+    },
+    {
+      "id": "l13-v03",
+      "word": "对于",
+      "pos": "prep",
+      "pinyin": "duìyú",
+      "hanViet": "đối vu",
+      "meaning": "đối với, về (dẫn ra đối tượng được bàn đến)",
+      "example": "对于外国人来说，京剧不太容易听懂。",
+      "exampleTranslation": "Đối với người nước ngoài, kinh kịch không dễ nghe hiểu lắm.",
+      "collocations": [
+        "对于……来说",
+        "对于这个问题"
+      ]
+    },
+    {
+      "id": "l13-v04",
+      "word": "而",
+      "pos": "conj",
+      "pinyin": "ér",
+      "hanViet": "nhi",
+      "meaning": "mà, và (nối hai tính từ, hai vế); còn, nhưng",
+      "example": "昨天的晚会热闹而难忘。",
+      "exampleTranslation": "Buổi dạ hội hôm qua náo nhiệt mà đáng nhớ.",
+      "collocations": [
+        "简单而有意思",
+        "不是……而是……"
+      ]
+    },
+    {
+      "id": "l13-v05",
+      "word": "翻译",
+      "pos": "v, n",
+      "pinyin": "fānyì",
+      "hanViet": "phiên dịch",
+      "meaning": "dịch, phiên dịch; người phiên dịch, bản dịch",
+      "example": "他把这篇文章翻译成了越南语。",
+      "exampleTranslation": "Anh ấy đã dịch bài văn này sang tiếng Việt.",
+      "collocations": [
+        "翻译成中文",
+        "当翻译"
+      ]
+    },
+    {
+      "id": "l13-v06",
+      "word": "方式",
+      "pos": "n",
+      "pinyin": "fāngshì",
+      "hanViet": "phương thức",
+      "meaning": "cách thức, phương thức",
+      "example": "每个国家过节的方式都不一样。",
+      "exampleTranslation": "Cách đón lễ của mỗi nước đều khác nhau.",
+      "collocations": [
+        "生活方式",
+        "联系方式"
+      ]
+    },
+    {
+      "id": "l13-v07",
+      "word": "感人",
+      "pos": "adj",
+      "pinyin": "gǎnrén",
+      "hanViet": "cảm nhân",
+      "meaning": "cảm động, làm lay động lòng người",
+      "example": "这个故事很感人，很多观众都哭了。",
+      "exampleTranslation": "Câu chuyện này rất cảm động, nhiều khán giả đã khóc.",
+      "collocations": [
+        "感人的故事",
+        "十分感人"
+      ]
+    },
+    {
+      "id": "l13-v08",
+      "word": "红包",
+      "pos": "n",
+      "pinyin": "hóngbāo",
+      "hanViet": "hồng bao",
+      "meaning": "bao lì xì",
+      "example": "春节的时候，爷爷给了我一个红包。",
+      "exampleTranslation": "Dịp Tết, ông cho tôi một bao lì xì.",
+      "collocations": [
+        "发红包",
+        "收到红包"
+      ]
+    },
+    {
+      "id": "l13-v09",
+      "word": "话剧",
+      "pos": "n",
+      "pinyin": "huàjù",
+      "hanViet": "thoại kịch",
+      "meaning": "kịch nói",
+      "example": "我们班同学下个月要演一个话剧。",
+      "exampleTranslation": "Tháng sau các bạn lớp tôi sẽ diễn một vở kịch nói.",
+      "collocations": [
+        "看话剧",
+        "一场话剧"
+      ]
+    },
+    {
+      "id": "l13-v10",
+      "word": "京剧",
+      "pos": "n",
+      "pinyin": "jīngjù",
+      "hanViet": "kinh kịch",
+      "meaning": "kinh kịch (Bắc Kinh)",
+      "example": "我爷爷是个京剧迷，每天都听京剧。",
+      "exampleTranslation": "Ông tôi là người mê kinh kịch, ngày nào cũng nghe.",
+      "collocations": [
+        "听京剧",
+        "京剧演员"
+      ]
+    },
+    {
+      "id": "l13-v11",
+      "word": "举办",
+      "pos": "v",
+      "pinyin": "jǔbàn",
+      "hanViet": "cử biện",
+      "meaning": "tổ chức (hoạt động, triển lãm, cuộc thi)",
+      "example": "学校每年都举办一次中国文化节。",
+      "exampleTranslation": "Năm nào trường cũng tổ chức một lần ngày hội văn hóa Trung Quốc.",
+      "collocations": [
+        "举办活动",
+        "举办比赛"
+      ]
+    },
+    {
+      "id": "l13-v12",
+      "word": "举行",
+      "pos": "v",
+      "pinyin": "jǔxíng",
+      "hanViet": "cử hành",
+      "meaning": "tiến hành, cử hành (lễ, cuộc họp, trận đấu)",
+      "example": "他们的婚礼下个星期天举行。",
+      "exampleTranslation": "Đám cưới của họ sẽ cử hành vào Chủ nhật tuần sau.",
+      "collocations": [
+        "举行婚礼",
+        "举行会议"
+      ]
+    },
+    {
+      "id": "l13-v13",
+      "word": "剧院",
+      "pos": "n",
+      "pinyin": "jùyuàn",
+      "hanViet": "kịch viện",
+      "meaning": "nhà hát",
+      "example": "那家剧院今晚有一场很有名的演出。",
+      "exampleTranslation": "Tối nay nhà hát đó có một buổi diễn rất nổi tiếng.",
+      "collocations": [
+        "大剧院",
+        "去剧院"
+      ]
+    },
+    {
+      "id": "l13-v14",
+      "word": "浪漫",
+      "pos": "adj",
+      "pinyin": "làngmàn",
+      "hanViet": "lãng mạn",
+      "meaning": "lãng mạn",
+      "example": "他在海边向女朋友求婚，真浪漫！",
+      "exampleTranslation": "Anh ấy cầu hôn bạn gái bên bờ biển, thật lãng mạn!",
+      "collocations": [
+        "浪漫的故事",
+        "非常浪漫"
+      ]
+    },
+    {
+      "id": "l13-v15",
+      "word": "流利",
+      "pos": "adj",
+      "pinyin": "liúlì",
+      "hanViet": "lưu lợi",
+      "meaning": "lưu loát, trôi chảy",
+      "example": "她的普通话说得很流利。",
+      "exampleTranslation": "Cô ấy nói tiếng phổ thông rất lưu loát.",
+      "collocations": [
+        "说得很流利",
+        "流利的汉语"
+      ]
+    },
+    {
+      "id": "l13-v16",
+      "word": "流行",
+      "pos": "v, adj",
+      "pinyin": "liúxíng",
+      "hanViet": "lưu hành",
+      "meaning": "thịnh hành, được ưa chuộng; (thuộc) thời thượng",
+      "example": "这首歌现在在年轻人中很流行。",
+      "exampleTranslation": "Bài hát này hiện rất thịnh hành trong giới trẻ.",
+      "collocations": [
+        "流行音乐",
+        "流行起来"
+      ]
+    },
+    {
+      "id": "l13-v17",
+      "word": "民族",
+      "pos": "n",
+      "pinyin": "mínzú",
+      "hanViet": "dân tộc",
+      "meaning": "dân tộc",
+      "example": "中国有五十六个民族。",
+      "exampleTranslation": "Trung Quốc có 56 dân tộc.",
+      "collocations": [
+        "少数民族",
+        "民族文化"
+      ]
+    },
+    {
+      "id": "l13-v18",
+      "word": "难忘",
+      "pos": "v, adj",
+      "pinyin": "nánwàng",
+      "hanViet": "nan vong",
+      "meaning": "khó quên, đáng nhớ",
+      "example": "那次旅行让我很难忘。",
+      "exampleTranslation": "Chuyến du lịch đó khiến tôi rất khó quên.",
+      "collocations": [
+        "难忘的经历",
+        "难忘的一天"
+      ]
+    },
+    {
+      "id": "l13-v19",
+      "word": "篇",
+      "pos": "n, mw",
+      "pinyin": "piān",
+      "hanViet": "thiên",
+      "meaning": "bài (lượng từ cho bài văn, nhật ký); bài viết",
+      "example": "老师让我们写一篇关于节日的文章。",
+      "exampleTranslation": "Thầy bảo chúng tôi viết một bài về ngày lễ.",
+      "collocations": [
+        "一篇文章",
+        "一篇日记"
+      ]
+    },
+    {
+      "id": "l13-v20",
+      "word": "普通话",
+      "pos": "n",
+      "pinyin": "pǔtōnghuà",
+      "hanViet": "phổ thông thoại",
+      "meaning": "tiếng phổ thông (tiếng Hán chuẩn)",
+      "example": "虽然他是南方人，但是普通话说得很标准。",
+      "exampleTranslation": "Tuy là người miền Nam nhưng anh ấy nói tiếng phổ thông rất chuẩn.",
+      "collocations": [
+        "说普通话",
+        "普通话水平"
+      ]
+    },
+    {
+      "id": "l13-v21",
+      "word": "起到",
+      "pos": "v",
+      "pinyin": "qǐdào",
+      "hanViet": "khởi đáo",
+      "meaning": "có (tác dụng), phát huy (vai trò)",
+      "example": "节日活动对保护民族文化起到了很大的作用。",
+      "exampleTranslation": "Các hoạt động lễ hội đã có tác dụng rất lớn đối với việc bảo vệ văn hóa dân tộc.",
+      "collocations": [
+        "起到作用",
+        "起到很好的效果"
+      ]
+    },
+    {
+      "id": "l13-v22",
+      "word": "庆祝",
+      "pos": "v",
+      "pinyin": "qìngzhù",
+      "hanViet": "khánh chúc",
+      "meaning": "chúc mừng, ăn mừng (một dịp)",
+      "example": "大家一起唱歌跳舞，庆祝新年。",
+      "exampleTranslation": "Mọi người cùng hát múa mừng năm mới.",
+      "collocations": [
+        "庆祝节日",
+        "庆祝生日"
+      ]
+    },
+    {
+      "id": "l13-v23",
+      "word": "热闹",
+      "pos": "adj, v, n",
+      "pinyin": "rènao",
+      "hanViet": "nhiệt náo",
+      "meaning": "náo nhiệt, vui nhộn; làm cho vui; cảnh vui",
+      "example": "过年的时候，街上特别热闹。",
+      "exampleTranslation": "Dịp Tết, đường phố đặc biệt náo nhiệt.",
+      "collocations": [
+        "热闹的街道",
+        "看热闹"
+      ]
+    },
+    {
+      "id": "l13-v24",
+      "word": "日记",
+      "pos": "n",
+      "pinyin": "rìjì",
+      "hanViet": "nhật ký",
+      "meaning": "nhật ký",
+      "example": "我有每天写日记的习惯。",
+      "exampleTranslation": "Tôi có thói quen viết nhật ký hằng ngày.",
+      "collocations": [
+        "写日记",
+        "一篇日记"
+      ]
+    },
+    {
+      "id": "l13-v25",
+      "word": "世纪",
+      "pos": "n",
+      "pinyin": "shìjì",
+      "hanViet": "thế kỷ",
+      "meaning": "thế kỷ",
+      "example": "这个剧院是上个世纪建的。",
+      "exampleTranslation": "Nhà hát này được xây từ thế kỷ trước.",
+      "collocations": [
+        "二十一世纪",
+        "半个世纪"
+      ]
+    },
+    {
+      "id": "l13-v26",
+      "word": "首",
+      "pos": "mw",
+      "pinyin": "shǒu",
+      "hanViet": "thủ",
+      "meaning": "bài (lượng từ cho bài hát, bài thơ)",
+      "example": "她给大家唱了一首好听的民歌。",
+      "exampleTranslation": "Cô ấy hát cho mọi người nghe một bài dân ca.",
+      "collocations": [
+        "一首歌",
+        "一首诗"
+      ]
+    },
+    {
+      "id": "l13-v27",
+      "word": "说法",
+      "pos": "n",
+      "pinyin": "shuōfǎ",
+      "hanViet": "thuyết pháp",
+      "meaning": "cách nói; ý kiến, quan niệm",
+      "example": "关于这个节日的来历，有很多不同的说法。",
+      "exampleTranslation": "Về nguồn gốc của ngày lễ này có nhiều cách giải thích khác nhau.",
+      "collocations": [
+        "不同的说法",
+        "换一个说法"
+      ]
+    },
+    {
+      "id": "l13-v28",
+      "word": "特点",
+      "pos": "n",
+      "pinyin": "tèdiǎn",
+      "hanViet": "đặc điểm",
+      "meaning": "đặc điểm",
+      "example": "这个民族的音乐很有特点。",
+      "exampleTranslation": "Âm nhạc của dân tộc này rất có nét riêng.",
+      "collocations": [
+        "主要特点",
+        "很有特点"
+      ]
+    },
+    {
+      "id": "l13-v29",
+      "word": "文章",
+      "pos": "n",
+      "pinyin": "wénzhāng",
+      "hanViet": "văn chương",
+      "meaning": "bài văn, bài viết",
+      "example": "我在杂志上看到一篇介绍京剧的文章。",
+      "exampleTranslation": "Tôi thấy trên tạp chí một bài giới thiệu kinh kịch.",
+      "collocations": [
+        "写文章",
+        "阅读文章"
+      ]
+    },
+    {
+      "id": "l13-v30",
+      "word": "吸引",
+      "pos": "v",
+      "pinyin": "xīyǐn",
+      "hanViet": "hấp dẫn",
+      "meaning": "thu hút, hấp dẫn",
+      "example": "精彩的表演吸引了很多游客。",
+      "exampleTranslation": "Màn biểu diễn đặc sắc đã thu hút rất nhiều du khách.",
+      "collocations": [
+        "吸引游客",
+        "吸引注意"
+      ]
+    },
+    {
+      "id": "l13-v31",
+      "word": "小说",
+      "pos": "n",
+      "pinyin": "xiǎoshuō",
+      "hanViet": "tiểu thuyết",
+      "meaning": "tiểu thuyết, truyện",
+      "example": "这本小说写的是一个浪漫的爱情故事。",
+      "exampleTranslation": "Cuốn tiểu thuyết này viết về một câu chuyện tình lãng mạn.",
+      "collocations": [
+        "看小说",
+        "爱情小说"
+      ]
+    },
+    {
+      "id": "l13-v32",
+      "word": "演",
+      "pos": "v",
+      "pinyin": "yǎn",
+      "hanViet": "diễn",
+      "meaning": "diễn, đóng (vai)",
+      "example": "他在这部电影里演一位老师。",
+      "exampleTranslation": "Trong phim này anh ấy đóng vai một thầy giáo.",
+      "collocations": [
+        "演电影",
+        "演得很好"
+      ]
+    },
+    {
+      "id": "l13-v33",
+      "word": "演出",
+      "pos": "v, n",
+      "pinyin": "yǎnchū",
+      "hanViet": "diễn xuất",
+      "meaning": "biểu diễn; buổi diễn",
+      "example": "今天晚上的演出七点半开始。",
+      "exampleTranslation": "Buổi diễn tối nay bắt đầu lúc bảy rưỡi.",
+      "collocations": [
+        "看演出",
+        "一场演出"
+      ]
+    },
+    {
+      "id": "l13-v34",
+      "word": "演员",
+      "pos": "n",
+      "pinyin": "yǎnyuán",
+      "hanViet": "diễn viên",
+      "meaning": "diễn viên",
+      "example": "这位演员从小就学习京剧。",
+      "exampleTranslation": "Diễn viên này học kinh kịch từ nhỏ.",
+      "collocations": [
+        "电影演员",
+        "一名演员"
+      ]
+    },
+    {
+      "id": "l13-v35",
+      "word": "艺术",
+      "pos": "n",
+      "pinyin": "yìshù",
+      "hanViet": "nghệ thuật",
+      "meaning": "nghệ thuật",
+      "example": "京剧是中国有名的传统艺术。",
+      "exampleTranslation": "Kinh kịch là nghệ thuật truyền thống nổi tiếng của Trung Quốc.",
+      "collocations": [
+        "传统艺术",
+        "艺术作品"
+      ]
+    },
+    {
+      "id": "l13-v36",
+      "word": "印象",
+      "pos": "n",
+      "pinyin": "yìnxiàng",
+      "hanViet": "ấn tượng",
+      "meaning": "ấn tượng",
+      "example": "这座城市给我留下了很好的印象。",
+      "exampleTranslation": "Thành phố này để lại cho tôi ấn tượng rất tốt.",
+      "collocations": [
+        "印象很深",
+        "第一印象"
+      ]
+    },
+    {
+      "id": "l13-v37",
+      "word": "与",
+      "pos": "prep, conj",
+      "pinyin": "yǔ",
+      "hanViet": "dữ",
+      "meaning": "và; với, cùng (văn viết)",
+      "example": "这本书介绍了中国的节日与文化。",
+      "exampleTranslation": "Cuốn sách này giới thiệu về lễ hội và văn hóa Trung Quốc.",
+      "collocations": [
+        "与……有关",
+        "与朋友见面"
+      ]
+    },
+    {
+      "id": "l13-v38",
+      "word": "阅读",
+      "pos": "v",
+      "pinyin": "yuèdú",
+      "hanViet": "duyệt độc",
+      "meaning": "đọc (sách báo, trang trọng)",
+      "example": "每天阅读半个小时对学习语言很有帮助。",
+      "exampleTranslation": "Mỗi ngày đọc nửa tiếng rất có ích cho việc học ngôn ngữ.",
+      "collocations": [
+        "阅读文章",
+        "阅读习惯"
+      ]
+    },
+    {
+      "id": "l13-v39",
+      "word": "杂志",
+      "pos": "n",
+      "pinyin": "zázhì",
+      "hanViet": "tạp chí",
+      "meaning": "tạp chí",
+      "example": "她喜欢一边喝咖啡一边看杂志。",
+      "exampleTranslation": "Cô ấy thích vừa uống cà phê vừa xem tạp chí.",
+      "collocations": [
+        "一本杂志",
+        "看杂志"
+      ]
+    },
+    {
+      "id": "l13-v40",
+      "word": "之中",
+      "pos": "n",
+      "pinyin": "zhīzhōng",
+      "hanViet": "chi trung",
+      "meaning": "trong, trong số, giữa",
+      "example": "在他的作品之中，我最喜欢这本小说。",
+      "exampleTranslation": "Trong số các tác phẩm của ông, tôi thích nhất cuốn tiểu thuyết này.",
+      "collocations": [
+        "生活之中",
+        "朋友之中"
+      ]
+    },
+    {
+      "id": "l13-v41",
+      "word": "祝",
+      "pos": "v",
+      "pinyin": "zhù",
+      "hanViet": "chúc",
+      "meaning": "chúc",
+      "example": "祝你生日快乐，身体健康！",
+      "exampleTranslation": "Chúc bạn sinh nhật vui vẻ, mạnh khỏe!",
+      "collocations": [
+        "祝你好运",
+        "祝您身体健康"
+      ]
+    },
+    {
+      "id": "l13-v42",
+      "word": "祝贺",
+      "pos": "v",
+      "pinyin": "zhùhè",
+      "hanViet": "chúc hạ",
+      "meaning": "chúc mừng (một thành công, việc vui)",
+      "example": "祝贺你通过了考试！",
+      "exampleTranslation": "Chúc mừng bạn đã thi đỗ!",
+      "collocations": [
+        "向他祝贺",
+        "表示祝贺"
+      ]
+    },
+    {
+      "id": "l13-v43",
+      "word": "作家",
+      "pos": "n",
+      "pinyin": "zuòjiā",
+      "hanViet": "tác gia",
+      "meaning": "nhà văn",
+      "example": "这位作家的小说很受年轻人欢迎。",
+      "exampleTranslation": "Tiểu thuyết của nhà văn này rất được giới trẻ yêu thích.",
+      "collocations": [
+        "有名的作家",
+        "当作家"
+      ]
+    },
+    {
+      "id": "l13-v44",
+      "word": "作品",
+      "pos": "n",
+      "pinyin": "zuòpǐn",
+      "hanViet": "tác phẩm",
+      "meaning": "tác phẩm",
+      "example": "他的很多作品都被翻译成了外语。",
+      "exampleTranslation": "Nhiều tác phẩm của ông đã được dịch ra tiếng nước ngoài.",
+      "collocations": [
+        "文学作品",
+        "艺术作品"
+      ]
+    },
+    {
+      "id": "l13-v45",
+      "word": "作者",
+      "pos": "n",
+      "pinyin": "zuòzhě",
+      "hanViet": "tác giả",
+      "meaning": "tác giả",
+      "example": "这篇文章的作者是一位大学老师。",
+      "exampleTranslation": "Tác giả của bài viết này là một giảng viên đại học.",
+      "collocations": [
+        "书的作者",
+        "作者认为"
+      ]
+    },
+    {
+      "id": "l13-v46",
+      "word": "做法",
+      "pos": "n",
+      "pinyin": "zuòfǎ",
+      "hanViet": "tố pháp",
+      "meaning": "cách làm",
+      "example": "爸爸做菜很好吃，我想学习他的做法。",
+      "exampleTranslation": "Bố nấu ăn rất ngon, tôi muốn học cách làm của bố.",
+      "collocations": [
+        "正确的做法",
+        "菜的做法"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l13-apply-1",
+      "title": "Viết đoạn văn về một ngày lễ đáng nhớ (Viết phần 2)",
+      "mode": "writing",
+      "situation": "Câu lạc bộ tiếng Trung làm tập san \"Lễ hội quê tôi\". Bạn gửi một đoạn ngắn kể về một ngày lễ để giới thiệu với bạn bè nước ngoài.",
+      "prompt": "请以“一个难忘的节日”为题写一段话：是什么节日，人们怎么庆祝，你为什么难忘。要求：不少于80字。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "对于……来说",
+        "而 / 与 / 并",
+        "拿……来说"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Câu mở đầu nói rõ đó là ngày lễ nào.",
+        "Kể ít nhất **hai hoạt động** ăn mừng.",
+        "Có câu **对于……来说** hoặc **拿……来说**.",
+        "Dùng đúng **与** (nối danh từ) hoặc **而** (nối tính từ).",
+        "Câu kết nêu lý do khó quên; dùng ít nhất 4 từ mới (庆祝, 热闹, 红包, 难忘, 方式, 印象…)."
+      ],
+      "modelAnswer": "对于我来说，最难忘的节日是春节。春节前，我和妈妈一起打扫房间、买花儿。春节前一天晚上，全家人一边吃饭一边看演出，热闹而快乐。第二天早上，爷爷奶奶给孩子们发红包，并祝我们身体健康、学习进步。拿去年来说，在外地工作的哥哥也回来了，妈妈高兴得哭了。那个春节给我留下了很深的印象。",
+      "modelNotes": "Bố cục: nêu ngày lễ → chuẩn bị → đêm trước Tết → sáng mùng một → một kỷ niệm riêng → câu kết. Bài dùng **对于我来说**, **热闹而快乐**, **并**, **拿去年来说**; khoảng 130 chữ.",
+      "theoryTags": [
+        "ZH-GR-DUIYU-YU-L13",
+        "ZH-GR-BING-ER-YU-L13",
+        "ZH-GR-NA-LAISHUO-L13",
+        "ZH-VO-L13"
+      ]
+    },
+    {
+      "id": "l13-apply-2",
+      "title": "Trả lời câu hỏi về văn hóa, nghệ thuật (đề nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Phần cuối đề nói có 2 câu hỏi, mỗi câu chuẩn bị 3,5 phút, mỗi câu nói trong 2 phút. Hãy luyện một câu: ghi vài từ khóa rồi nói liền mạch.",
+      "prompt": "有人说，年轻人应该多了解传统艺术。你同意这个看法吗？请举例说明。",
+      "register": "informal",
+      "mustUse": [
+        "拿……来说",
+        "X是X，Y是Y",
+        "就是说 / 这就是说"
+      ],
+      "checklist": [
+        "Nói rõ **đồng ý hay không** ngay từ câu đầu.",
+        "Nêu ít nhất **hai lý do**, nối bằng **首先…其次…**.",
+        "Có ví dụ bắt đầu bằng **拿……来说**.",
+        "Có một câu phân định kiểu **传统是传统，流行是流行** hoặc câu giải thích lại bằng **也就是说**.",
+        "Có câu kết nhắc lại ý chính."
+      ],
+      "modelAnswer": "我同意这个看法。首先，传统艺术是民族文化的一部分，如果年轻人都不了解，以后可能就没有人会了。拿京剧来说，很多年轻人觉得听不懂，所以不愿意看。其实，只要先了解里面的故事，就会发现它很有意思。其次，了解传统艺术对于我们认识自己的国家很有帮助。当然，喜欢流行音乐也没有问题。流行是流行，传统是传统，两个都可以喜欢。也就是说，我们不一定要天天去剧院，但是应该给传统艺术一个机会。比如，学校可以举办一些活动，请演员来给学生介绍并表演。这样，年轻人对传统艺术的印象一定会越来越好。",
+      "modelNotes": "Khung: **quan điểm → 首先 (kèm 拿…来说) → 其次 → nhượng bộ (X是X，Y是Y) → 也就是说 kết luận → đề xuất**. Nói chậm, rõ, đủ khoảng 2 phút khi thêm chi tiết của riêng bạn.",
+      "theoryTags": [
+        "ZH-GR-NA-LAISHUO-L13",
+        "ZH-GR-X-SHI-X-L13",
+        "ZH-GR-JIUSHISHUO-L13",
+        "ZH-GR-DUIYU-YU-L13"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**对于** dẫn ra đối tượng được đánh giá, bàn đến; thái độ giữa người với người dùng **对**. Khuôn: **对于……来说**.",
+      "**与** = 跟 / 和 trong văn viết: nối danh từ, hoặc dẫn đối tượng (**与……见面 / 有关 / 一样**).",
+      "**与** nối danh từ; **而** nối tính từ hoặc hai vế (**不是……而是……**); **并** nối động từ (**讨论并通过**).",
+      "**拿 + ví dụ + 来说** = lấy… mà nói; sau đó nêu nhận xét cụ thể.",
+      "**X是X，Y是Y** = X ra X, Y ra Y (không lẫn lộn). **X是X，但是……** = X thì X thật, nhưng….",
+      "**就是说 / 这就是说 / 也就是说** = nghĩa là, tức là; dùng để giải thích lại hoặc rút ra hệ quả.",
+      "Dễ nhầm: **举办 / 举行**, **祝 / 祝贺**, **流利 / 流行**, **首 / 篇**, **作家 / 作者**.",
+      "Đọc phần 3: nhìn **liên từ đi cặp, đại từ, chủ ngữ** ở trước và sau chỗ trống."
+    ],
+    "phrases": [
+      {
+        "text": "对于我来说，春节是最重要的节日。",
+        "pinyin": "Duìyú wǒ lái shuō, Chūnjié shì zuì zhòngyào de jiérì.",
+        "translation": "Đối với tôi, Tết là ngày lễ quan trọng nhất."
+      },
+      {
+        "text": "这个节日热闹而浪漫。",
+        "pinyin": "Zhège jiérì rènao ér làngmàn.",
+        "translation": "Ngày lễ này vừa náo nhiệt vừa lãng mạn."
+      },
+      {
+        "text": "拿京剧来说，它已经有很长的历史了。",
+        "pinyin": "Ná jīngjù lái shuō, tā yǐjīng yǒu hěn cháng de lìshǐ le.",
+        "translation": "Lấy kinh kịch mà nói, nó đã có lịch sử rất lâu rồi."
+      },
+      {
+        "text": "工作是工作，生活是生活。",
+        "pinyin": "Gōngzuò shì gōngzuò, shēnghuó shì shēnghuó.",
+        "translation": "Công việc ra công việc, cuộc sống ra cuộc sống."
+      },
+      {
+        "text": "这就是说，我们明天不用上课了。",
+        "pinyin": "Zhè jiù shì shuō, wǒmen míngtiān búyòng shàngkè le.",
+        "translation": "Nghĩa là ngày mai chúng ta không phải đi học."
+      },
+      {
+        "text": "祝你节日快乐！",
+        "pinyin": "Zhù nǐ jiérì kuàilè!",
+        "translation": "Chúc bạn ngày lễ vui vẻ!"
+      },
+      {
+        "text": "祝贺你们演出成功！",
+        "pinyin": "Zhùhè nǐmen yǎnchū chénggōng!",
+        "translation": "Chúc mừng các bạn diễn thành công!"
+      },
+      {
+        "text": "这部电视剧给我留下了很深的印象。",
+        "pinyin": "Zhè bù diànshìjù gěi wǒ liúxià le hěn shēn de yìnxiàng.",
+        "translation": "Bộ phim này để lại cho tôi ấn tượng rất sâu."
+      }
+    ]
+  }
+}

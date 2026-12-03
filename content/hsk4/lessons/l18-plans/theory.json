@@ -1,0 +1,733 @@
+[
+  {
+    "id": "ZH-GR-HAO-PURPOSE-L18",
+    "lessonId": "l18-plans",
+    "kind": "grammar",
+    "group": "Câu phức (复句)",
+    "title": "Câu phức mục đích: ……，好……",
+    "anchor": "cau-muc-dich-hao",
+    "summary": "Vế trước nêu việc cần làm, vế sau dùng **好** nêu mục đích: làm thế **để tiện**, **để còn** làm được việc kia.",
+    "intro": "Tiếng Việt nói \"báo sớm nhé, **để** tôi **còn** chuẩn bị\". Tiếng Trung khẩu ngữ dùng **好** đúng với ý này. Ở đây 好 không có nghĩa là \"tốt\".",
+    "forms": [
+      {
+        "label": "Cùng hoặc khác chủ ngữ",
+        "pattern": "Việc cần làm，(chủ ngữ) + 好 + V"
+      },
+      {
+        "label": "Nói rõ người được lợi",
+        "pattern": "Việc cần làm，好让 + người + V / tính từ"
+      }
+    ],
+    "usage": [
+      "**好** ở đây gần nghĩa 以便: \"để tiện, để có thể\"; dùng nhiều trong khẩu ngữ.",
+      "Vế chứa 好 đứng **sau** vế nêu việc làm.",
+      "Chủ ngữ của vế sau (nếu có) đứng **trước** 好: 你告诉我地址，**我好**去接你.",
+      "Sau 好 là việc **chưa xảy ra**, nên không thêm 了 hoàn thành hay 过.",
+      "Muốn nói người khác được lợi, dùng **好让**: 声音大一点儿，好让后面的人听清楚."
+    ],
+    "examples": [
+      {
+        "text": "你把地址发给我，我好去接你。",
+        "pinyin": "Nǐ bǎ dìzhǐ fā gěi wǒ, wǒ hǎo qù jiē nǐ.",
+        "translation": "Bạn gửi địa chỉ cho mình, để mình còn đi đón."
+      },
+      {
+        "text": "今天早点儿睡，明天好早点儿起床。",
+        "pinyin": "Jīntiān zǎo diǎnr shuì, míngtiān hǎo zǎo diǎnr qǐchuáng.",
+        "translation": "Hôm nay ngủ sớm đi, mai còn dậy sớm."
+      },
+      {
+        "text": "请提前通知大家，好让大家有时间准备。",
+        "pinyin": "Qǐng tíqián tōngzhī dàjiā, hǎo ràng dàjiā yǒu shíjiān zhǔnbèi.",
+        "translation": "Hãy báo trước cho mọi người, để mọi người có thời gian chuẩn bị."
+      },
+      {
+        "text": "我想多存一点儿钱，将来好开一家小店。",
+        "pinyin": "Wǒ xiǎng duō cún yìdiǎnr qián, jiānglái hǎo kāi yì jiā xiǎo diàn.",
+        "translation": "Tôi muốn để dành thêm tiền, sau này còn mở một cửa hàng nhỏ."
+      },
+      {
+        "text": "你先休息一下，下午好继续工作。",
+        "pinyin": "Nǐ xiān xiūxi yíxià, xiàwǔ hǎo jìxù gōngzuò.",
+        "translation": "Bạn nghỉ một lát đi, chiều còn làm tiếp."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "好 và 为了",
+        "text": "**为了** thường nêu mục đích ở đầu câu: _为了去接你，我问了你的地址_. **好** nêu mục đích ở vế **sau**: _你告诉我地址，我好去接你_."
+      },
+      {
+        "title": "好 (mục đích) và 好 + động từ (dễ, ngon, hay)",
+        "text": "_这个字很好写_ = chữ này dễ viết. _给我一支笔，我好写名字_ = đưa tôi cây bút để tôi ghi tên."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "请你早点儿告诉我，我好安排了时间。",
+        "right": "请你早点儿告诉我，我好安排时间。",
+        "explain": "Việc sau 好 chưa xảy ra nên không dùng **了** hoàn thành."
+      },
+      {
+        "wrong": "好让我放心，你到了给我打电话。",
+        "right": "你到了给我打电话，好让我放心。",
+        "explain": "Người Việt có thể nói \"để mẹ yên tâm thì con gọi nhé\", nhưng vế **好** trong tiếng Trung phải đứng sau."
+      },
+      {
+        "wrong": "你给我打个电话，为了我知道你到了。",
+        "right": "你给我打个电话，好让我知道你到了。",
+        "explain": "Dịch chữ \"để\" thành 为了 ở vế sau như vậy là sai; dùng **好让**."
+      }
+    ],
+    "examTip": "**Nghe**: sau **好** là mục đích thật của lời nhờ. Nếu câu hỏi hỏi vì sao phải làm việc đó, đáp án thường nằm ở vế này.",
+    "scoringPhrases": [
+      "请提前告诉我，我好安排时间。",
+      "……，好让大家都放心。"
+    ],
+    "quiz": [
+      {
+        "id": "l18-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "你把会议时间告诉我，我___提前准备。",
+        "options": [
+          "再",
+          "却",
+          "好",
+          "才"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "再 chỉ lặp lại hoặc \"rồi mới\", không nêu mục đích.",
+          "1": "却 diễn tả trái ngược.",
+          "3": "才 chỉ sự muộn hoặc điều kiện, không hợp với lời nhờ này."
+        },
+        "explanation": "Vế trước là lời nhờ, vế sau nêu mục đích → **我好提前准备**.",
+        "theoryTags": [
+          "ZH-GR-HAO-PURPOSE-L18"
+        ]
+      },
+      {
+        "id": "l18-tq-02",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「好让我知道你几点到，你告诉我一下。」 đúng ngữ pháp.",
+        "answer": false,
+        "explanation": "Vế mục đích với **好** phải đứng sau: 你告诉我一下，好让我知道你几点到。",
+        "theoryTags": [
+          "ZH-GR-HAO-PURPOSE-L18"
+        ]
+      },
+      {
+        "id": "l18-tq-03",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "请你说慢一点儿，___让大家都能听清楚。（填一个字，表示目的）",
+        "accepted": [
+          "好"
+        ],
+        "explanation": "Mẫu **好让 + người + V**: để mọi người nghe rõ.",
+        "theoryTags": [
+          "ZH-GR-HAO-PURPOSE-L18"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-WEILE-ER-L18",
+    "lessonId": "l18-plans",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định (固定格式)",
+    "title": "为了……而……: hành động vì mục đích",
+    "anchor": "weile-er",
+    "summary": "**为了 + mục đích/đối tượng + 而 + động từ**: làm gì đó **vì** một điều. **而** nối mục đích với hành động.",
+    "intro": "Mẫu này trang trọng, hợp với những đề tài lý tưởng, sự nỗ lực. **而** ở đây giống chữ \"mà\" trong \"vì tương lai mà cố gắng\", không mang ý trái ngược.",
+    "forms": [
+      {
+        "label": "Cơ bản",
+        "pattern": "Chủ ngữ + 为了 + N / cụm động từ + 而 + V"
+      },
+      {
+        "label": "Làm định ngữ",
+        "pattern": "为了……而 + V + 的 + N"
+      },
+      {
+        "label": "Đính chính mục đích",
+        "pattern": "不是为了 A 而……，而是为了 B"
+      }
+    ],
+    "usage": [
+      "Chủ ngữ thường đứng **trước 为了**.",
+      "Sau **而** là động từ hoặc cụm động từ: 而努力, 而工作, 而学习, 而放弃, 而担心.",
+      "而 đứng **ngay trước phần hành động**; trạng ngữ của hành động đặt sau 而: 而每天练习.",
+      "Mẫu hay đi với những việc tốn công sức hoặc cảm xúc: 努力, 工作, 忙, 担心, 高兴.",
+      "Không cần 而 vẫn nói được: 为了通过考试，他每天复习. Có 而 thì giọng nhấn mạnh và mang tính văn viết hơn."
+    ],
+    "examples": [
+      {
+        "text": "他为了实现自己的理想而努力学习。",
+        "pinyin": "Tā wèile shíxiàn zìjǐ de lǐxiǎng ér nǔlì xuéxí.",
+        "translation": "Anh ấy cố gắng học vì muốn thực hiện lý tưởng của mình."
+      },
+      {
+        "text": "很多父母为了孩子的将来而辛苦工作。",
+        "pinyin": "Hěn duō fùmǔ wèile háizi de jiānglái ér xīnkǔ gōngzuò.",
+        "translation": "Nhiều bố mẹ làm việc vất vả vì tương lai của con."
+      },
+      {
+        "text": "别为了一次失败而放弃你的梦想。",
+        "pinyin": "Bié wèile yí cì shībài ér fàngqì nǐ de mèngxiǎng.",
+        "translation": "Đừng vì một lần thất bại mà từ bỏ ước mơ."
+      },
+      {
+        "text": "这是一个为了共同的目标而努力的班级。",
+        "pinyin": "Zhè shì yí ge wèile gòngtóng de mùbiāo ér nǔlì de bānjí.",
+        "translation": "Đây là một lớp học cùng cố gắng vì mục tiêu chung."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "为了……而…… và 因为……所以……",
+        "text": "**为了** hướng tới điều **muốn đạt** hoặc điều mình coi trọng. **因为** nêu **nguyên nhân đã có**: _因为下雨，所以比赛取消了_."
+      },
+      {
+        "title": "而 trong mẫu này và 而 đính chính",
+        "text": "_为了健康而运动_: 而 nối mục đích với hành động. _他不是学生，而是老师_: 而是 đi với 不是 để đính chính."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "他为了考上大学所以努力学习。",
+        "right": "他为了考上大学而努力学习。",
+        "explain": "Người Việt hay nói \"vì… nên…\". Trong tiếng Trung **为了** không đi với 所以."
+      },
+      {
+        "wrong": "为了自己的梦想而他每天练习。",
+        "right": "他为了自己的梦想而每天练习。",
+        "explain": "Chủ ngữ không chen giữa **而** và hành động; đặt trước 为了."
+      },
+      {
+        "wrong": "他努力工作而为了让家人过得更好。",
+        "right": "他为了让家人过得更好而努力工作。",
+        "explain": "Thứ tự cố định: **为了 + mục đích + 而 + hành động**, không đảo thành \"làm việc chăm mà để…\"."
+      }
+    ],
+    "examTip": "**Đọc phần 2**: gặp 为了 A 而 B thì **A là mục đích, B là việc làm**; câu hỏi \"vì sao làm B\" có đáp án nằm ở A.",
+    "scoringPhrases": [
+      "我为了实现这个目标而努力。",
+      "不要为了眼前的快乐而忘了将来。"
+    ],
+    "quiz": [
+      {
+        "id": "l18-tq-04",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "她为了照顾生病的母亲___放弃了出国的机会。",
+        "options": [
+          "所以",
+          "而",
+          "却",
+          "并"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "为了 không đi cặp với 所以.",
+          "2": "却 tạo ý trái ngược, không thuộc khuôn 为了……而…….",
+          "3": "并 nối hai hành động song song, không nối mục đích với hành động."
+        },
+        "explanation": "Khuôn **为了……而……**: vì chăm mẹ ốm mà từ bỏ cơ hội ra nước ngoài.",
+        "theoryTags": [
+          "ZH-GR-WEILE-ER-L18"
+        ]
+      },
+      {
+        "id": "l18-tq-05",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu 「他为了健康而每天锻炼。」, phần nêu mục đích là 「健康」.",
+        "answer": true,
+        "explanation": "Cụm giữa **为了** và **而** là mục đích; sau 而 là hành động (每天锻炼).",
+        "theoryTags": [
+          "ZH-GR-WEILE-ER-L18"
+        ]
+      },
+      {
+        "id": "l18-tq-06",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "哪个句子是正确的？",
+        "options": [
+          "为了学好汉语而他去中国。",
+          "他去中国而为了学好汉语。",
+          "他为了学好汉语所以去中国。",
+          "他为了学好汉语而去中国。"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Chủ ngữ 他 phải đứng trước 为了, không đứng sau 而.",
+          "1": "Đảo sai vị trí 而 và 为了.",
+          "2": "为了 không đi với 所以."
+        },
+        "explanation": "Đúng khuôn: **chủ ngữ + 为了 + mục đích + 而 + động từ**.",
+        "theoryTags": [
+          "ZH-GR-WEILE-ER-L18"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-ZAIYE-L18",
+    "lessonId": "l18-plans",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định (固定格式)",
+    "title": "再也不/没……: không bao giờ … nữa",
+    "anchor": "zaiye-bu-mei",
+    "summary": "**再也不** + V: từ nay không … nữa. **再也没(有)** + V: kể từ một mốc, việc đó đã không xảy ra lần nào nữa.",
+    "intro": "Tiếng Việt: \"không bao giờ… nữa\". Điểm khó là chọn **不** hay **没**, giống khi phủ định bình thường: **不** cho ý muốn, tương lai; **没** cho sự việc đã không xảy ra.",
+    "forms": [
+      {
+        "label": "Quyết tâm, từ nay trở đi",
+        "pattern": "再也不 (会/想/敢) + V + 了"
+      },
+      {
+        "label": "Từ một mốc đến nay",
+        "pattern": "(从那以后，) 再也没(有) + V + 过"
+      },
+      {
+        "label": "Với bổ ngữ khả năng",
+        "pattern": "再也 + V + 不 + bổ ngữ + 了"
+      }
+    ],
+    "usage": [
+      "**再也** đứng sau chủ ngữ và đứng **trước** 不 / 没.",
+      "**再也不……了**: quyết tâm hoặc thay đổi: 我再也不抽烟了.",
+      "**再也没(有)……(过)**: thường đi sau mốc thời gian: 从那以后, 毕业以后. Đã dùng 没 thì không thêm 了 hoàn thành ngay sau động từ.",
+      "Động từ năng nguyện đặt sau 不: 再也不敢, 再也不想, 再也不会.",
+      "Có bổ ngữ khả năng thì nói **再也找不到了**, **再也忘不了了**."
+    ],
+    "examples": [
+      {
+        "text": "我以后再也不迟到了。",
+        "pinyin": "Wǒ yǐhòu zài yě bù chídào le.",
+        "translation": "Sau này tôi không bao giờ đi muộn nữa."
+      },
+      {
+        "text": "毕业以后，我们再也没见过面。",
+        "pinyin": "Bìyè yǐhòu, wǒmen zài yě méi jiànguo miàn.",
+        "translation": "Sau khi tốt nghiệp, chúng tôi chưa gặp lại nhau lần nào."
+      },
+      {
+        "text": "那次以后，他再也不敢开车打电话了。",
+        "pinyin": "Nà cì yǐhòu, tā zài yě bù gǎn kāichē dǎ diànhuà le.",
+        "translation": "Sau lần đó, anh ấy không dám vừa lái xe vừa gọi điện nữa."
+      },
+      {
+        "text": "那张照片我再也找不到了。",
+        "pinyin": "Nà zhāng zhàopiàn wǒ zài yě zhǎo bu dào le.",
+        "translation": "Tấm ảnh đó tôi không tài nào tìm lại được nữa."
+      },
+      {
+        "text": "从去年开始，他再也没抽过烟。",
+        "pinyin": "Cóng qùnián kāishǐ, tā zài yě méi chōuguo yān.",
+        "translation": "Từ năm ngoái, anh ấy không hút thuốc lần nào nữa."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "再也不 và 再也没",
+        "text": "_我再也不去那儿了_: **quyết định** từ nay. _从那以后我再也没去过那儿_: **sự thật** từ đó đến nay."
+      },
+      {
+        "title": "再也不 và 不再",
+        "text": "Cả hai đều là \"không … nữa\". **再也不** mạnh và dứt khoát hơn; **不再** trung tính, hay gặp trong văn viết."
+      },
+      {
+        "title": "再也没 và 又没",
+        "text": "**又没** chỉ việc lại không xảy ra thêm một lần (他又没来), không có nghĩa \"không bao giờ nữa\"."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我保证，今后再也没迟到。",
+        "right": "我保证，今后再也不迟到了。",
+        "explain": "Nói quyết tâm cho tương lai phải dùng **不**, không dùng 没."
+      },
+      {
+        "wrong": "从那以后，我再也不见过他。",
+        "right": "从那以后，我再也没见过他。",
+        "explain": "Có **过** (trải nghiệm đến nay) thì phủ định bằng **没**."
+      },
+      {
+        "wrong": "我不再也抽烟了。",
+        "right": "我再也不抽烟了。",
+        "explain": "Người Việt đảo theo \"không… nữa\". Trật tự đúng là **再也 + 不**."
+      }
+    ],
+    "examTip": "**Nghe**: **再也不…了** cho biết người nói đã bỏ hoặc quyết bỏ việc đó. Đừng chọn đáp án nói họ vẫn còn làm.",
+    "scoringPhrases": [
+      "从那以后，我再也没……过。",
+      "我再也不会……了。"
+    ],
+    "quiz": [
+      {
+        "id": "l18-tq-07",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "小时候我们是邻居，后来他搬走了，我___见过他。",
+        "options": [
+          "再也没",
+          "再也不",
+          "又不",
+          "永远不"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "再也不 nói ý muốn hoặc tương lai, không đi với 过 chỉ trải nghiệm.",
+          "2": "又不 không mang nghĩa \"không lần nào nữa\".",
+          "3": "永远不 hướng tới tương lai, không đi với 见过."
+        },
+        "explanation": "Sự thật từ mốc quá khứ đến nay, có **过** → **再也没**.",
+        "theoryTags": [
+          "ZH-GR-ZAIYE-L18"
+        ]
+      },
+      {
+        "id": "l18-tq-08",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "这家店的服务太差了，我以后再也___来了。（填：不 / 没）",
+        "accepted": [
+          "不"
+        ],
+        "explanation": "Quyết tâm cho tương lai → **再也不……了**.",
+        "theoryTags": [
+          "ZH-GR-ZAIYE-L18"
+        ]
+      },
+      {
+        "id": "l18-tq-09",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「从那以后，他再也没喝过酒。」 đúng ngữ pháp.",
+        "answer": true,
+        "explanation": "Mốc quá khứ **从那以后** + **再也没** + V + **过**.",
+        "theoryTags": [
+          "ZH-GR-ZAIYE-L18"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-VO-L18",
+    "lessonId": "l18-plans",
+    "kind": "vocabulary",
+    "group": "Từ vựng theo chủ đề",
+    "title": "Từ vựng: mục tiêu, lịch trình, thời gian và bẫy Hán Việt",
+    "anchor": "tu-vung-ke-hoach",
+    "summary": "Học theo nhóm: **đích đến, sắp xếp lịch, mốc thời gian, điều kiện thực hiện**. Chú ý các cặp 目标/目的, 提前/推迟/取消 và các từ 平常, 保证, 安排.",
+    "intro": "Danh sách đầy đủ (pinyin, Hán Việt, nghĩa, ví dụ) nằm ở phần **Từ mới**. Ở đây gom nhóm và chỉ ra chỗ dễ nhầm.",
+    "forms": [
+      {
+        "label": "Đích đến",
+        "pattern": "目标 · 目的 · 理想 · 梦想 · 将来 · 今后 · 最终"
+      },
+      {
+        "label": "Lịch trình",
+        "pattern": "计划 · 安排 · 时间表 · 顺序 · 步 · 定 · 提前 · 推迟 · 取消 · 继续 · 接着"
+      },
+      {
+        "label": "Mốc thời gian",
+        "pattern": "之前 · 之后 · 之间 · 以内 · 末 · 整 · 整个 · 暂时 · 永远 · 平常 · 日常 · 日子"
+      },
+      {
+        "label": "Thực hiện",
+        "pattern": "条件 · 基础 · 知识 · 符合 · 适应 · 熟悉 · 考虑 · 估计 · 保证 · 建议"
+      }
+    ],
+    "usage": [
+      "**定**: 定时间, 定目标, 定下来 (chốt xong).",
+      "**以内** đứng sau số lượng: 三天以内. **之间** cần hai mốc hoặc hai bên: 八点到九点之间.",
+      "**末** ghép sau đơn vị thời gian: 周末, 月末, 年末.",
+      "**以……为……** (为 đọc **wéi**) = lấy … làm …: 以学习为主. Trong 为了 thì đọc **wèi**.",
+      "**省** trong bài là danh từ \"tỉnh\": 云南省, 一个省.",
+      "**再说** có hai nghĩa: \"hơn nữa\" (nêu thêm lý do) và \"để sau hãy tính\" (以后再说)."
+    ],
+    "examples": [
+      {
+        "text": "出发之前，我们先定一个时间表。",
+        "pinyin": "Chūfā zhīqián, wǒmen xiān dìng yí ge shíjiānbiǎo.",
+        "translation": "Trước khi đi, ta lập thời gian biểu đã."
+      },
+      {
+        "text": "考试推迟了，不是取消了。",
+        "pinyin": "Kǎoshì tuīchí le, búshì qǔxiāo le.",
+        "translation": "Kỳ thi bị hoãn chứ không bị hủy."
+      },
+      {
+        "text": "我估计三天以内能做完。",
+        "pinyin": "Wǒ gūjì sān tiān yǐnèi néng zuòwán.",
+        "translation": "Tôi ước chừng trong ba ngày có thể làm xong."
+      },
+      {
+        "text": "他平常很忙，只有周末有时间。",
+        "pinyin": "Tā píngcháng hěn máng, zhǐyǒu zhōumò yǒu shíjiān.",
+        "translation": "Ngày thường anh ấy rất bận, chỉ cuối tuần mới rảnh."
+      },
+      {
+        "text": "现在买票太贵，以后再说吧。",
+        "pinyin": "Xiànzài mǎi piào tài guì, yǐhòu zàishuō ba.",
+        "translation": "Giờ mua vé đắt quá, để sau hãy tính."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "目标 / 目的",
+        "text": "**目标**: cái đích cụ thể cần đạt (定目标, 实现目标). **目的**: làm việc đó để làm gì (他来的目的是……)."
+      },
+      {
+        "title": "理想 / 梦想",
+        "text": "**理想**: lý tưởng, còn làm tính từ (很理想 = rất vừa ý). **梦想**: ước mơ, có thể còn xa; còn làm động từ (梦想当记者)."
+      },
+      {
+        "title": "继续 / 接着",
+        "text": "**继续**: tiếp tục việc đang làm hoặc đã ngừng. **接着**: nhấn việc này **liền sau** việc kia (先……接着……)."
+      },
+      {
+        "title": "日常 / 平常",
+        "text": "**日常** thường đứng trước danh từ (日常生活). **平常** làm trạng ngữ \"ngày thường\" hoặc tính từ \"bình thường\" (很平常的一天)."
+      },
+      {
+        "title": "适应 / 符合 / 熟悉",
+        "text": "**适应** môi trường, cuộc sống. **符合** yêu cầu, điều kiện. **熟悉** nắm rõ người, nơi, việc."
+      },
+      {
+        "title": "整 / 整个",
+        "text": "**整** đứng trước đơn vị thời gian (整天, 整年) hoặc sau giờ (八点整). **整个** đi với danh từ chỉ một khối, quá trình (整个计划, 整个下午)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我已经符合了这里的生活。",
+        "right": "我已经适应了这里的生活。",
+        "explain": "\"Phù hợp\" trong tiếng Việt rộng nghĩa; thích nghi với cuộc sống là **适应**."
+      },
+      {
+        "wrong": "我保证他明天可能不来。",
+        "right": "我估计他明天可能不来。",
+        "explain": "**保证** là cam đoan chắc chắn, không đi với 可能; đoán chừng dùng **估计**."
+      },
+      {
+        "wrong": "请在三天之间交报告。",
+        "right": "请在三天以内交报告。",
+        "explain": "\"Trong ba ngày\" là **以内**; 之间 cần hai mốc."
+      }
+    ],
+    "examTip": "**Nghe**: phân biệt **提前** (sớm lên), **推迟** (lùi lại), **取消** (bỏ hẳn). Chú ý lượt lời cuối vì lịch có thể được đổi ở đó.",
+    "scoringPhrases": [
+      "我给自己定了一个目标。",
+      "我们应该为共同的目标而努力。"
+    ],
+    "quiz": [
+      {
+        "id": "l18-tq-10",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "经理说明天的会不开了，以后也不开了。这个会___了。",
+        "options": [
+          "推迟",
+          "提前",
+          "取消",
+          "继续"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "推迟 là lùi lại, vẫn sẽ họp.",
+          "1": "提前 là họp sớm hơn.",
+          "3": "继续 là tiếp tục."
+        },
+        "explanation": "Không họp nữa → **取消**.",
+        "theoryTags": [
+          "ZH-VO-L18"
+        ]
+      },
+      {
+        "id": "l18-tq-11",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "我喜欢爬山，___爬山对身体也很好。",
+        "options": [
+          "最终",
+          "再说",
+          "接着",
+          "暂时"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "最终 là \"cuối cùng\", chỉ kết quả.",
+          "2": "接着 chỉ trình tự hành động.",
+          "3": "暂时 là \"tạm thời\"."
+        },
+        "explanation": "Nêu thêm một lý do → **再说** (hơn nữa).",
+        "theoryTags": [
+          "ZH-VO-L18"
+        ]
+      },
+      {
+        "id": "l18-tq-12",
+        "type": "true_false",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "statement": "Trong cụm 「以健康为目标」, chữ 为 đọc là wèi.",
+        "answer": false,
+        "explanation": "Mẫu **以……为……** (lấy … làm …) đọc **wéi**; **wèi** dùng trong 为了, 为什么.",
+        "theoryTags": [
+          "ZH-VO-L18"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-WRITE-P2-L18",
+    "lessonId": "l18-plans",
+    "kind": "skill",
+    "group": "Kỹ năng Viết",
+    "title": "Viết phần 2: đoạn văn về kế hoạch, mục tiêu",
+    "anchor": "viet-p2-ke-hoach",
+    "summary": "Câu 70 yêu cầu viết đoạn **≥ 80 chữ**. Với đề kế hoạch, đi theo bốn bước: **mục tiêu → lý do → các bước → mong muốn**.",
+    "intro": "Viết theo khung giúp đủ chữ mà không lạc đề. Nên viết câu ngắn, chắc, dùng một vài cấu trúc đã thuộc.",
+    "forms": [
+      {
+        "label": "1. Mục tiêu",
+        "pattern": "我今年的目标是……"
+      },
+      {
+        "label": "2. Lý do",
+        "pattern": "为了……，我决定…… / 我为了……而……"
+      },
+      {
+        "label": "3. Các bước",
+        "pattern": "首先……，然后……，……，好……"
+      },
+      {
+        "label": "4. Kết",
+        "pattern": "我相信……，最终一定能……"
+      }
+    ],
+    "usage": [
+      "Chọn **một** mục tiêu, không liệt kê nhiều việc rời rạc.",
+      "Nháp 4–5 câu, mỗi câu khoảng 20–30 chữ là đủ vượt 80 chữ.",
+      "Dùng từ nối chỉ thứ tự: **首先, 然后, 同时, 最后**.",
+      "Chữ nào không chắc viết thì đổi cách nói bằng từ đã nắm.",
+      "Đọc lại: kiểm tra trật tự **thời gian + động từ**, chữ 了 và dấu câu."
+    ],
+    "examples": [
+      {
+        "text": "我今年的目标是每个月读完一本书。",
+        "pinyin": "Wǒ jīnnián de mùbiāo shì měi ge yuè dúwán yì běn shū.",
+        "translation": "Mục tiêu năm nay của tôi là mỗi tháng đọc xong một cuốn sách.",
+        "note": "Câu mở: nói thẳng mục tiêu."
+      },
+      {
+        "text": "为了增加知识，我决定少玩儿手机。",
+        "pinyin": "Wèile zēngjiā zhīshi, wǒ juédìng shǎo wánr shǒujī.",
+        "translation": "Để tăng kiến thức, tôi quyết định bớt dùng điện thoại.",
+        "note": "Lý do."
+      },
+      {
+        "text": "首先，我要安排好时间；然后，把重要的内容写下来，好以后复习。",
+        "pinyin": "Shǒuxiān, wǒ yào ānpái hǎo shíjiān; ránhòu, bǎ zhòngyào de nèiróng xiě xiàlái, hǎo yǐhòu fùxí.",
+        "translation": "Trước hết tôi sắp xếp thời gian; sau đó ghi lại nội dung quan trọng để sau này ôn.",
+        "note": "Các bước."
+      },
+      {
+        "text": "我相信，只要坚持下去，就一定能成功。",
+        "pinyin": "Wǒ xiāngxìn, zhǐyào jiānchí xiàqù, jiù yídìng néng chénggōng.",
+        "translation": "Tôi tin chỉ cần kiên trì thì nhất định thành công.",
+        "note": "Câu kết."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Liệt kê và triển khai",
+        "text": "_我要学习，要运动，要旅游_ chỉ là liệt kê. Triển khai một mục tiêu bằng lý do và cách làm thì đoạn văn mạch lạc hơn."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我打算学习汉语每天两个小时。",
+        "right": "我打算每天学习两个小时汉语。",
+        "explain": "Người Việt đặt thời gian ở cuối. Tiếng Trung: 每天 đứng trước động từ, thời lượng đứng ngay sau động từ."
+      },
+      {
+        "wrong": "我打算去中国在明年。",
+        "right": "我打算明年去中国。",
+        "explain": "Từ chỉ thời điểm đứng **trước** động từ và không cần 在 trước 明年."
+      }
+    ],
+    "examTip": "Đếm chữ theo dòng trước khi dừng, nhắm khoảng **90–110 chữ** để chắc chắn đủ. Ưu tiên câu đúng hơn câu phức tạp mà sai.",
+    "scoringPhrases": [
+      "我今年的目标是……",
+      "首先……，然后……",
+      "只要坚持下去，就一定能成功。"
+    ],
+    "quiz": [
+      {
+        "id": "l18-tq-13",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "写“我的计划”时，哪一句最适合做第一句？",
+        "options": [
+          "最后，我相信自己一定能成功。",
+          "然后，我把学过的内容写下来。",
+          "我今年最大的目标是学会游泳。",
+          "所以我再也不担心了。"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đây là câu kết.",
+          "1": "然后 chỉ bước tiếp theo, không mở đầu được.",
+          "3": "所以 cần có nguyên nhân phía trước."
+        },
+        "explanation": "Câu mở nêu thẳng **mục tiêu**.",
+        "theoryTags": [
+          "ZH-SK-WRITE-P2-L18"
+        ]
+      },
+      {
+        "id": "l18-tq-14",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "哪个句子语序正确？",
+        "options": [
+          "我打算跑半个小时步每天早上。",
+          "我打算每天早上跑半个小时步。",
+          "我打算跑步每天早上半个小时。",
+          "打算我每天早上半个小时跑步。"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Thời gian 每天早上 không đặt cuối câu.",
+          "2": "Thời gian phải đứng trước động từ, thời lượng không để rời ở cuối.",
+          "3": "Chủ ngữ phải đứng trước 打算."
+        },
+        "explanation": "Trật tự: **chủ ngữ + 打算 + thời gian + động từ + thời lượng**.",
+        "theoryTags": [
+          "ZH-SK-WRITE-P2-L18"
+        ]
+      }
+    ]
+  }
+]

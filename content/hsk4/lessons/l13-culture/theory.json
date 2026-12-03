@@ -1,0 +1,946 @@
+[
+  {
+    "id": "ZH-GR-DUIYU-YU-L13",
+    "lessonId": "l13-culture",
+    "kind": "grammar",
+    "group": "Giới từ (介词)",
+    "title": "Giới từ dẫn đối tượng: 对于、与",
+    "anchor": "gioi-tu-duiyu-yu",
+    "summary": "**对于** dẫn ra người, việc được bàn đến hay đánh giá; **与** (= 跟, văn viết) dẫn đối tượng cùng tham gia hoặc đem so sánh.",
+    "intro": "Tiếng Việt dùng \"đối với\" và \"với\" khá thoải mái. Tiếng Trung chia rõ: **对于** để đưa ra **chủ đề đang được nhận xét**, **与** để chỉ **bên còn lại** của một quan hệ hay hành động. Hai giới từ này xuất hiện nhiều trong bài đọc vì mang sắc thái văn viết.",
+    "forms": [
+      {
+        "label": "Đặt đầu câu",
+        "pattern": "对于 + người / việc，chủ ngữ + nhận xét"
+      },
+      {
+        "label": "Sau chủ ngữ",
+        "pattern": "chủ ngữ + 对于 + việc + động từ / tính từ"
+      },
+      {
+        "label": "Góc nhìn",
+        "pattern": "对于 + người + 来说，……"
+      },
+      {
+        "label": "Cùng hành động",
+        "pattern": "A + 与 + B + 见面 / 联系 / 商量"
+      },
+      {
+        "label": "Quan hệ, so sánh",
+        "pattern": "A + 与 + B + 有关 / 一样 / 不同"
+      }
+    ],
+    "usage": [
+      "**对于** thường đi với danh từ hoặc cụm động từ chỉ **sự việc được xét**: 对于这个问题, 对于保护传统文化.",
+      "**对于 + người + 来说** = đối với ai mà nói, nêu góc nhìn của người đó.",
+      "Chỗ nào dùng được **对于** thì thường thay được bằng **对**; ngược lại **không phải lúc nào cũng được**: thái độ, hành động hướng về ai (对我很热情, 对他笑) chỉ dùng **对**.",
+      "**与** làm giới từ tương đương **跟 / 和** nhưng trang trọng hơn; cụm **与……** đứng **trước** động từ.",
+      "Khuôn hay gặp: **与……有关** (liên quan đến), **与……相比** (so với), **与……一样** (giống như)."
+    ],
+    "examples": [
+      {
+        "text": "对于这个说法，大家有不同的看法。",
+        "pinyin": "Duìyú zhège shuōfǎ, dàjiā yǒu bùtóng de kànfǎ.",
+        "translation": "Đối với cách nói này, mọi người có ý kiến khác nhau."
+      },
+      {
+        "text": "对于外国游客来说，京剧很有吸引力。",
+        "pinyin": "Duìyú wàiguó yóukè lái shuō, jīngjù hěn yǒu xīyǐnlì.",
+        "translation": "Đối với du khách nước ngoài, kinh kịch rất có sức hút."
+      },
+      {
+        "text": "我们对于民族文化应该多了解一些。",
+        "pinyin": "Wǒmen duìyú mínzú wénhuà yīnggāi duō liǎojiě yìxiē.",
+        "translation": "Chúng ta nên hiểu thêm về văn hóa dân tộc."
+      },
+      {
+        "text": "这位作家常常与读者见面。",
+        "pinyin": "Zhè wèi zuòjiā chángcháng yǔ dúzhě jiànmiàn.",
+        "translation": "Nhà văn này thường gặp gỡ độc giả."
+      },
+      {
+        "text": "这个节日的来历与一个浪漫的故事有关。",
+        "pinyin": "Zhège jiérì de láilì yǔ yí ge làngmàn de gùshi yǒuguān.",
+        "translation": "Nguồn gốc ngày lễ này liên quan đến một câu chuyện lãng mạn."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "对于 và 对",
+        "text": "**对** rộng hơn: dùng cho cả người lẫn việc (_老师对我很好_, _对身体不好_). **对于** nghiêng về **nêu vấn đề để nhận xét**: _对于这件事，我不太清楚。_"
+      },
+      {
+        "title": "与 và 跟 / 和",
+        "text": "Nghĩa gần như nhau; **跟** thân mật, **与** dùng trong văn viết, tên sách, tiêu đề: _《节日与文化》_."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "经理对于我很热情。",
+        "right": "经理对我很热情。",
+        "explain": "Người Việt thấy \"đối với tôi\" nên chọn 对于. Thái độ hướng về một người phải dùng **对**."
+      },
+      {
+        "wrong": "我想见面与那位演员。",
+        "right": "我想与那位演员见面。",
+        "explain": "Theo trật tự tiếng Việt \"gặp mặt với…\" là sai: cụm **与 + người** đứng **trước** động từ, và 见面 không mang tân ngữ."
+      }
+    ],
+    "examTip": "**Đọc phần 1**: chỗ trống đứng đầu câu, phía sau là một sự việc rồi đến **来说** hoặc dấu phẩy → nghĩ đến **对于**; giữa hai danh từ, phía sau có **有关 / 一样** → **与**.",
+    "scoringPhrases": [
+      "对于我来说，……",
+      "这与……有很大的关系。"
+    ],
+    "quiz": [
+      {
+        "id": "l13-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "___学习语言的人来说，多阅读是很重要的。",
+        "options": [
+          "关于",
+          "与",
+          "对于",
+          "跟"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "关于 nêu phạm vi nội dung, không đi với 来说 để chỉ góc nhìn.",
+          "1": "与 dẫn đối tượng cùng tham gia, không tạo khuôn 与…来说.",
+          "3": "跟…来说 chỉ có nghĩa \"nói với ai\", không hợp câu này."
+        },
+        "explanation": "Khuôn **对于 + người + 来说** nêu góc nhìn.",
+        "theoryTags": [
+          "ZH-GR-DUIYU-YU-L13"
+        ]
+      },
+      {
+        "id": "l13-tq-02",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「她对于客人很热情。」 là cách nói tự nhiên, đúng ngữ pháp.",
+        "answer": false,
+        "explanation": "Thái độ hướng về người dùng **对**: 她对客人很热情。",
+        "theoryTags": [
+          "ZH-GR-DUIYU-YU-L13"
+        ]
+      },
+      {
+        "id": "l13-tq-03",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "哪个句子是正确的？",
+        "options": [
+          "我商量与父母一下。",
+          "我与父母商量一下。",
+          "我与商量父母一下。",
+          "我与父母一下商量。"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Cụm 与父母 không được đứng sau động từ.",
+          "2": "与 phải đi liền với người được dẫn ra (父母).",
+          "3": "一下 phải đứng **sau** động từ 商量."
+        },
+        "explanation": "Trật tự: **chủ ngữ + 与 + người + động từ**.",
+        "theoryTags": [
+          "ZH-GR-DUIYU-YU-L13"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-BING-ER-YU-L13",
+    "lessonId": "l13-culture",
+    "kind": "grammar",
+    "group": "Liên từ (连词)",
+    "title": "Liên từ nối từ, cụm từ: 并、而、与",
+    "anchor": "lien-tu-bing-er-yu",
+    "summary": "**与** nối danh từ; **并** nối động từ; **而** nối tính từ, hoặc nối hai vế bổ sung hay đối lập.",
+    "intro": "Tiếng Việt chỉ cần một chữ \"và / mà\". Tiếng Trung văn viết chọn liên từ theo **loại từ được nối**. Nhìn hai bên chỗ trống là danh từ, động từ hay tính từ thì chọn được ngay.",
+    "forms": [
+      {
+        "label": "Nối danh từ",
+        "pattern": "N + 与 + N"
+      },
+      {
+        "label": "Nối động từ",
+        "pattern": "V + 并 + V"
+      },
+      {
+        "label": "Nối tính từ",
+        "pattern": "Adj + 而 + Adj"
+      },
+      {
+        "label": "Đối lập, sửa ý",
+        "pattern": "不是 A，而是 B"
+      },
+      {
+        "label": "Mục đích, nguyên nhân",
+        "pattern": "为 / 因为 + …… + 而 + V"
+      }
+    ],
+    "usage": [
+      "**与** = 和: _文化与艺术_, _作者与读者_. Không dùng để nối hai câu.",
+      "**并** nối hai động từ (thường hai âm tiết) có cùng chủ thể, ý nối tiếp hoặc tiến thêm: _讨论并决定_, _参加并赢得了比赛_. Cũng có dạng **并且**.",
+      "**而** nối hai tính từ cùng chiều (_简单而有意思_) hoặc hai vế trái chiều (_南方很热，而北方还很冷_).",
+      "**不是……而是……**: bác bỏ ý trước, khẳng định ý sau.",
+      "Đừng nhầm với **phó từ 并** đứng trước 不 / 没 để nhấn phủ định: _他并不喜欢京剧_ (thật ra anh ấy không thích)."
+    ],
+    "examples": [
+      {
+        "text": "这本杂志主要介绍艺术与生活。",
+        "pinyin": "Zhè běn zázhì zhǔyào jièshào yìshù yǔ shēnghuó.",
+        "translation": "Tạp chí này chủ yếu giới thiệu nghệ thuật và đời sống."
+      },
+      {
+        "text": "大家讨论并通过了这个计划。",
+        "pinyin": "Dàjiā tǎolùn bìng tōngguò le zhège jìhuà.",
+        "translation": "Mọi người đã thảo luận và thông qua kế hoạch này."
+      },
+      {
+        "text": "他的文章简单而有意思。",
+        "pinyin": "Tā de wénzhāng jiǎndān ér yǒu yìsi.",
+        "translation": "Bài viết của anh ấy đơn giản mà thú vị."
+      },
+      {
+        "text": "过节不是为了花钱，而是为了和家人在一起。",
+        "pinyin": "Guòjié búshì wèile huā qián, ér shì wèile hé jiārén zài yìqǐ.",
+        "translation": "Đón lễ không phải để tiêu tiền mà là để ở bên gia đình."
+      },
+      {
+        "text": "很多人喜欢看电视剧，而我更喜欢看小说。",
+        "pinyin": "Hěn duō rén xǐhuan kàn diànshìjù, ér wǒ gèng xǐhuan kàn xiǎoshuō.",
+        "translation": "Nhiều người thích xem phim truyền hình, còn tôi thích đọc tiểu thuyết hơn."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "而 và 但是",
+        "text": "**但是** nối hai câu có ý chuyển ngoặt. **而** ngắn gọn, văn viết, có thể nối **hai tính từ cùng chiều**, điều 但是 không làm được."
+      },
+      {
+        "title": "并 (liên từ) và 并 (phó từ)",
+        "text": "_他听完并记下了老师的话_: \"và\". _他并没生气_: \"hoàn toàn không (như bạn nghĩ)\"."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "这个节日热闹和浪漫。",
+        "right": "这个节日热闹而浪漫。",
+        "explain": "Dịch chữ \"và\" thành 和 để nối hai tính từ làm vị ngữ là sai. Dùng **而** hoặc **又……又……**."
+      },
+      {
+        "wrong": "这不是他的错，但是我的错。",
+        "right": "这不是他的错，而是我的错。",
+        "explain": "Người Việt hay dịch \"không phải… mà…\" thành 但是. Khuôn cố định là **不是……而是……**."
+      }
+    ],
+    "examTip": "**Đọc phần 1**: xác định từ loại hai bên chỗ trống trước: danh từ → **与**; động từ → **并**; tính từ hoặc sau **不是……** → **而**.",
+    "scoringPhrases": [
+      "……热闹而难忘。",
+      "不是……，而是……"
+    ],
+    "quiz": [
+      {
+        "id": "l13-tq-04",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "这位老师很喜欢研究中国的历史___文化。",
+        "options": [
+          "与",
+          "并",
+          "而",
+          "却"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "并 nối động từ, ở đây là hai danh từ.",
+          "2": "而 không nối hai danh từ.",
+          "3": "却 là phó từ chỉ ý trái ngược."
+        },
+        "explanation": "历史 và 文化 là danh từ → **与**.",
+        "theoryTags": [
+          "ZH-GR-BING-ER-YU-L13"
+        ]
+      },
+      {
+        "id": "l13-tq-05",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "大家讨论___通过了举办文化节的计划。",
+        "options": [
+          "而",
+          "与",
+          "又",
+          "并"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "而 không dùng để nối hai hành động ngang hàng kiểu này.",
+          "1": "与 chủ yếu nối danh từ.",
+          "2": "又 không đứng giữa hai động từ để nối chúng như vậy."
+        },
+        "explanation": "讨论 và 通过 là hai động từ cùng chủ thể → **并**.",
+        "theoryTags": [
+          "ZH-GR-BING-ER-YU-L13"
+        ]
+      },
+      {
+        "id": "l13-tq-06",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu 「他并不了解京剧。」, 并 là liên từ nối hai động từ.",
+        "answer": false,
+        "explanation": "Ở đây **并** là phó từ đứng trước 不, nhấn mạnh phủ định (\"thật ra không hiểu\").",
+        "theoryTags": [
+          "ZH-GR-BING-ER-YU-L13"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-NA-LAISHUO-L13",
+    "lessonId": "l13-culture",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định",
+    "title": "拿……来说 — lấy… mà nói",
+    "anchor": "na-laishuo",
+    "summary": "**拿 + ví dụ + 来说** đưa ra một trường hợp tiêu biểu để làm rõ ý vừa nêu.",
+    "intro": "Khi nói \"Mỗi nơi ăn Tết một khác. **Lấy** quê tôi **mà nói**, …\", tiếng Trung dùng **拿……来说**. Đây là cách triển khai ý rất tiện trong phần Viết và Nói.",
+    "forms": [
+      {
+        "label": "Nêu ví dụ",
+        "pattern": "Ý chung。拿 + N + 来说，+ chi tiết cụ thể"
+      },
+      {
+        "label": "Lấy bản thân",
+        "pattern": "拿我来说，……"
+      },
+      {
+        "label": "Biến thể",
+        "pattern": "就拿 + N + 来说吧，……"
+      }
+    ],
+    "usage": [
+      "Phần nằm giữa thường là **danh từ hoặc cụm danh từ**: người, nơi chốn, sự vật, thời điểm.",
+      "Thường đứng **sau một nhận định chung**, vế sau đưa chi tiết chứng minh.",
+      "Thêm **就** ở trước để nhấn: **就拿……来说**.",
+      "Không bỏ **来说**: 拿 đứng một mình nghĩa là \"cầm, lấy\" đồ vật.",
+      "Khác **对于……来说** (góc nhìn của ai): 拿……来说 là **chọn làm ví dụ**."
+    ],
+    "examples": [
+      {
+        "text": "各国过节的方式不同。拿春节来说，中国人喜欢发红包。",
+        "pinyin": "Gè guó guòjié de fāngshì bùtóng. Ná Chūnjié lái shuō, Zhōngguórén xǐhuan fā hóngbāo.",
+        "translation": "Cách đón lễ mỗi nước khác nhau. Lấy Tết mà nói, người Trung Quốc thích phát lì xì."
+      },
+      {
+        "text": "拿我来说，我每个月至少看两本小说。",
+        "pinyin": "Ná wǒ lái shuō, wǒ měi ge yuè zhìshǎo kàn liǎng běn xiǎoshuō.",
+        "translation": "Như tôi chẳng hạn, mỗi tháng tôi đọc ít nhất hai cuốn tiểu thuyết."
+      },
+      {
+        "text": "就拿这首歌来说吧，老人和孩子都会唱。",
+        "pinyin": "Jiù ná zhè shǒu gē lái shuō ba, lǎorén hé háizi dōu huì chàng.",
+        "translation": "Cứ lấy bài hát này mà nói, người già và trẻ con đều biết hát."
+      },
+      {
+        "text": "学习艺术需要很长时间，拿京剧演员来说，他们从小就开始练习。",
+        "pinyin": "Xuéxí yìshù xūyào hěn cháng shíjiān, ná jīngjù yǎnyuán lái shuō, tāmen cóngxiǎo jiù kāishǐ liànxí.",
+        "translation": "Học nghệ thuật cần rất nhiều thời gian, lấy diễn viên kinh kịch mà nói, họ luyện tập từ nhỏ."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "拿……来说 và 比如",
+        "text": "**比如** liệt kê nhanh một vài ví dụ (_比如京剧、话剧_). **拿……来说** chọn **một** trường hợp rồi **phân tích cả câu** về nó."
+      },
+      {
+        "title": "拿……来说 và 对于……来说",
+        "text": "_拿老人来说_: lấy người già làm ví dụ. _对于老人来说_: theo góc độ của người già."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "用春节来说，家人都要回家。",
+        "right": "拿春节来说，家人都要回家。",
+        "explain": "Dịch \"dùng… để nói\" thành 用 là sai. Khuôn cố định bắt đầu bằng **拿**."
+      },
+      {
+        "wrong": "拿例如我的家乡来说，节日很多。",
+        "right": "拿我的家乡来说，节日很多。",
+        "explain": "Người Việt hay nói \"lấy **ví dụ** quê tôi\". Trong khuôn này không chen 例如 vào sau 拿."
+      }
+    ],
+    "examTip": "**Nghe và Đọc**: sau **拿……来说** là ví dụ minh họa; câu hỏi \"người nói muốn chứng minh điều gì\" thì đáp án nằm ở **nhận định chung đứng trước** nó.",
+    "scoringPhrases": [
+      "拿……来说，……",
+      "就拿我来说吧。"
+    ],
+    "quiz": [
+      {
+        "id": "l13-tq-07",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "现在很多老歌又流行起来了。___这首歌来说，很多年轻人都会唱。",
+        "options": [
+          "对",
+          "把",
+          "拿",
+          "给"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "对…来说 nêu góc nhìn của người, không hợp khi chọn một bài hát làm ví dụ.",
+          "1": "把 cần động từ xử lý tân ngữ phía sau.",
+          "3": "给 không tạo khuôn với 来说."
+        },
+        "explanation": "Chọn một trường hợp làm ví dụ → **拿……来说**.",
+        "theoryTags": [
+          "ZH-GR-NA-LAISHUO-L13"
+        ]
+      },
+      {
+        "id": "l13-tq-08",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 1,
+        "statement": "Câu 「拿我来说，我最喜欢中秋节。」 đúng ngữ pháp.",
+        "answer": true,
+        "explanation": "**拿我来说** = lấy tôi làm ví dụ, sau đó nêu chi tiết.",
+        "theoryTags": [
+          "ZH-GR-NA-LAISHUO-L13"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-X-SHI-X-L13",
+    "lessonId": "l13-culture",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định",
+    "title": "X是X，Y是Y — X ra X, Y ra Y",
+    "anchor": "x-shi-x-y-shi-y",
+    "summary": "Lặp lại từ quanh **是** ở hai vế để nhấn rằng hai thứ **khác nhau, không được lẫn lộn**.",
+    "intro": "Tiếng Việt nói \"việc ra việc, chơi ra chơi\". Tiếng Trung có khuôn tương ứng: **工作是工作，休息是休息**. Người nói muốn vạch ranh giới giữa hai chuyện.",
+    "forms": [
+      {
+        "label": "Phân định",
+        "pattern": "X 是 X，Y 是 Y"
+      },
+      {
+        "label": "Nhượng bộ (khuôn gần giống)",
+        "pattern": "X 是 X，但是 / 可是 + ……"
+      },
+      {
+        "label": "Với tính từ",
+        "pattern": "Adj 是 Adj，就是 / 不过 + ……"
+      }
+    ],
+    "usage": [
+      "**X, Y** có thể là danh từ, động từ hoặc cụm ngắn: _朋友是朋友，钱是钱_; _说是说，做是做_.",
+      "Hai vế đi **thành cặp**, cấu trúc song song; giữa hai vế dùng dấu phẩy.",
+      "**Không thêm 很** hay phó từ mức độ vào trong khuôn phân định.",
+      "Khi chỉ có **một cặp** rồi đến 但是 / 就是 / 不过, nghĩa đổi thành **nhượng bộ**: _好看是好看，就是太贵了。_ (đẹp thì đẹp thật, có điều đắt quá).",
+      "Sắc thái khẩu ngữ, hợp khi nêu thái độ, nguyên tắc."
+    ],
+    "examples": [
+      {
+        "text": "工作是工作，生活是生活，下班以后别想太多工作的事。",
+        "pinyin": "Gōngzuò shì gōngzuò, shēnghuó shì shēnghuó, xiàbān yǐhòu bié xiǎng tài duō gōngzuò de shì.",
+        "translation": "Công việc ra công việc, cuộc sống ra cuộc sống, tan làm đừng nghĩ nhiều đến việc."
+      },
+      {
+        "text": "小说是小说，生活是生活，不要把故事当成真的。",
+        "pinyin": "Xiǎoshuō shì xiǎoshuō, shēnghuó shì shēnghuó, búyào bǎ gùshi dàngchéng zhēn de.",
+        "translation": "Truyện là truyện, đời là đời, đừng coi chuyện trong sách là thật."
+      },
+      {
+        "text": "演员是演员，他演的人是他演的人，两个不一样。",
+        "pinyin": "Yǎnyuán shì yǎnyuán, tā yǎn de rén shì tā yǎn de rén, liǎng ge bù yíyàng.",
+        "translation": "Diễn viên là diễn viên, nhân vật anh ấy đóng là nhân vật, hai người không giống nhau."
+      },
+      {
+        "text": "这场话剧感人是感人，就是时间太长了。",
+        "pinyin": "Zhè chǎng huàjù gǎnrén shì gǎnrén, jiùshì shíjiān tài cháng le.",
+        "translation": "Vở kịch này cảm động thì cảm động thật, chỉ có điều dài quá."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Phân định và nhượng bộ",
+        "text": "**Hai cặp** (_A是A，B是B_) → tách bạch hai chuyện. **Một cặp + 但是 / 就是** (_喜欢是喜欢，但是没时间_) → thừa nhận rồi nêu trở ngại."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "朋友是朋友，生意也生意。",
+        "right": "朋友是朋友，生意是生意。",
+        "explain": "Người Việt tưởng vế sau có thể thay 是 bằng \"cũng\". Cả hai vế đều phải có **是**."
+      },
+      {
+        "wrong": "工作是很工作，休息是很休息。",
+        "right": "工作是工作，休息是休息。",
+        "explain": "Khuôn phân định **lặp nguyên từ**, không chen 很; danh từ, động từ như 工作 không đi sau 很."
+      }
+    ],
+    "examTip": "**Nghe**: gặp **A是A，就是 / 不过……** thì ý thật của người nói nằm ở **vế sau**; đừng chọn đáp án chỉ dựa vào lời khen ở đầu.",
+    "scoringPhrases": [
+      "工作是工作，生活是生活。",
+      "好是好，不过……"
+    ],
+    "quiz": [
+      {
+        "id": "l13-tq-09",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "女：这部电视剧怎么样？\n男：好看是好看，就是太长了。\n问：男的是什么意思？",
+        "options": [
+          "电视剧不好看",
+          "电视剧很好看，时间长也没关系",
+          "他还没看过这部电视剧",
+          "电视剧不错，但是有缺点"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Anh ấy vẫn công nhận là hay (好看是好看).",
+          "1": "就是太长了 là lời chê, không phải \"không sao\".",
+          "2": "Anh ấy nhận xét được độ dài nên đã xem."
+        },
+        "explanation": "**Adj 是 Adj，就是……** = công nhận ưu điểm rồi nêu hạn chế.",
+        "theoryTags": [
+          "ZH-GR-X-SHI-X-L13"
+        ]
+      },
+      {
+        "id": "l13-tq-10",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "你们虽然是好朋友，可是___，借了钱还是要还的。",
+        "options": [
+          "朋友是钱，钱是朋友",
+          "朋友是朋友，钱是钱",
+          "朋友是很朋友，钱是很钱",
+          "朋友和钱是钱"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đảo chéo làm thành \"bạn là tiền\", trái nghĩa phân định.",
+          "2": "Không chen 很 vào khuôn này.",
+          "3": "Câu gộp bạn bè và tiền làm một, không phải khuôn song song."
+        },
+        "explanation": "Phân định hai chuyện → **X是X，Y是Y**.",
+        "theoryTags": [
+          "ZH-GR-X-SHI-X-L13"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-JIUSHISHUO-L13",
+    "lessonId": "l13-culture",
+    "kind": "grammar",
+    "group": "Cụm cố định",
+    "title": "就是说 / 这就是说 — nghĩa là, tức là",
+    "anchor": "jiushishuo",
+    "summary": "**就是说** giải thích lại ý trước bằng cách khác; **这就是说** rút ra hệ quả từ điều vừa nêu.",
+    "intro": "Tiếng Việt có \"tức là, nghĩa là, nói cách khác\". Tiếng Trung dùng **就是说**, **也就是说**, **这就是说**. Sau cụm này thường là **điều quan trọng nhất** người nói muốn bạn nắm.",
+    "forms": [
+      {
+        "label": "Giải thích lại",
+        "pattern": "câu trước，(也)就是说，+ cách nói rõ hơn"
+      },
+      {
+        "label": "Rút ra hệ quả",
+        "pattern": "sự việc。这就是说，+ kết luận"
+      },
+      {
+        "label": "Hỏi xác nhận",
+        "pattern": "你的意思就是说，……？"
+      }
+    ],
+    "usage": [
+      "**也就是说** = nói cách khác, dùng khi đổi cách diễn đạt cho dễ hiểu.",
+      "**这就是说** thường đứng đầu câu mới, **这** chỉ toàn bộ điều vừa nói.",
+      "Sau cụm này đặt **dấu phẩy** rồi đến một câu hoàn chỉnh.",
+      "**就是说** còn dùng để hỏi lại cho chắc: 就是说，你明天不来了？",
+      "Không dùng để nêu ví dụ; nêu ví dụ thì dùng **比如** hoặc **拿……来说**."
+    ],
+    "examples": [
+      {
+        "text": "演出七点开始，就是说，我们六点半应该到剧院。",
+        "pinyin": "Yǎnchū qī diǎn kāishǐ, jiù shì shuō, wǒmen liù diǎn bàn yīnggāi dào jùyuàn.",
+        "translation": "Buổi diễn bắt đầu lúc bảy giờ, nghĩa là sáu rưỡi ta nên đến nhà hát."
+      },
+      {
+        "text": "票已经卖完了。这就是说，很多人对京剧还很感兴趣。",
+        "pinyin": "Piào yǐjīng màiwán le. Zhè jiù shì shuō, hěn duō rén duì jīngjù hái hěn gǎn xìngqù.",
+        "translation": "Vé đã bán hết. Điều này nghĩa là nhiều người vẫn rất hứng thú với kinh kịch."
+      },
+      {
+        "text": "他是二十世纪初出生的作家，也就是说，离现在已经一百多年了。",
+        "pinyin": "Tā shì èrshí shìjì chū chūshēng de zuòjiā, yě jiù shì shuō, lí xiànzài yǐjīng yìbǎi duō nián le.",
+        "translation": "Ông là nhà văn sinh đầu thế kỷ 20, tức là cách đây đã hơn một trăm năm."
+      },
+      {
+        "text": "就是说，你不能参加我们的庆祝活动了？",
+        "pinyin": "Jiù shì shuō, nǐ bù néng cānjiā wǒmen de qìngzhù huódòng le?",
+        "translation": "Nghĩa là bạn không tham gia được hoạt động mừng của bọn mình à?"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "就是说 và 就是",
+        "text": "**就是说** giải thích cả một ý. **就是** đứng trong câu để xác nhận (_这就是我家_) hoặc nêu nhược điểm (_好是好，就是贵_)."
+      },
+      {
+        "title": "也就是说 và 比如说",
+        "text": "**也就是说**: nói lại **cùng một ý**. **比如说**: đưa **ví dụ**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "他明天要演出，意思就是说是他没空。",
+        "right": "他明天要演出，也就是说，他没空。",
+        "explain": "Người Việt ghép \"nghĩa là\" thành chuỗi 意思就是说是, thừa chữ và rối. Dùng gọn **也就是说**."
+      },
+      {
+        "wrong": "中国有很多节日，也就是说春节。",
+        "right": "中国有很多节日，比如说春节。",
+        "explain": "Liệt kê ví dụ không dùng 就是说 (cụm này đòi hỏi nói lại **toàn bộ** ý trước). Dùng **比如说**."
+      }
+    ],
+    "examTip": "**Nghe phần 2 và Đọc phần 2**: câu sau **这就是说 / 也就是说** thường chính là đáp án cho câu hỏi ★ về ý của đoạn.",
+    "scoringPhrases": [
+      "也就是说，……",
+      "这就是说，……"
+    ],
+    "quiz": [
+      {
+        "id": "l13-tq-11",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "活动改到下个月举行了，___，我们还有时间准备。",
+        "options": [
+          "比如说",
+          "也就是说",
+          "拿我来说",
+          "一般来说"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "比如说 dùng để nêu ví dụ.",
+          "2": "拿我来说 là lấy bản thân làm ví dụ.",
+          "3": "一般来说 nêu tình hình chung, không rút ra hệ quả."
+        },
+        "explanation": "Vế sau rút ra hệ quả của việc dời lịch → **也就是说**.",
+        "theoryTags": [
+          "ZH-GR-JIUSHISHUO-L13"
+        ]
+      },
+      {
+        "id": "l13-tq-12",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 1,
+        "statement": "**这就是说** thường dùng để rút ra kết luận từ sự việc vừa nêu.",
+        "answer": true,
+        "explanation": "**这** chỉ điều vừa nói, **就是说** giải thích điều đó nghĩa là gì.",
+        "theoryTags": [
+          "ZH-GR-JIUSHISHUO-L13"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-VO-L13",
+    "lessonId": "l13-culture",
+    "kind": "vocabulary",
+    "group": "Từ vựng",
+    "title": "Từ vựng: lễ hội, văn học, biểu diễn và các cặp dễ nhầm",
+    "anchor": "tu-vung-van-hoa",
+    "summary": "Học theo 3 nhóm: **lễ hội**, **đọc và viết**, **biểu diễn**; chú ý các cặp 举办 / 举行, 祝 / 祝贺, 流利 / 流行, 首 / 篇.",
+    "intro": "Nhiều từ của bài có âm Hán Việt quen tai (nghệ thuật, dân tộc, ấn tượng) nên dễ nhớ, nhưng **cách kết hợp** không giống tiếng Việt.",
+    "forms": [
+      {
+        "label": "Lễ hội",
+        "pattern": "庆祝、祝、祝贺、红包、热闹、举办、举行、民族"
+      },
+      {
+        "label": "Đọc và viết",
+        "pattern": "小说、文章、日记、杂志、作家、作者、作品、阅读、翻译、篇"
+      },
+      {
+        "label": "Biểu diễn",
+        "pattern": "京剧、话剧、剧院、演、演出、演员、电视剧、艺术"
+      },
+      {
+        "label": "Đánh giá",
+        "pattern": "感人、浪漫、难忘、流行、吸引、印象、特点"
+      }
+    ],
+    "usage": [
+      "**举办 + 活动 / 展览 / 比赛** (nhấn người đứng ra tổ chức); **举行 + 婚礼 / 会议** (nhấn việc diễn ra theo nghi thức).",
+      "**祝 + người + lời chúc**: 祝你快乐. **祝贺 + người + (việc đã đạt)**: 祝贺你毕业.",
+      "**一首歌 / 一首诗**; **一篇文章 / 日记 / 小说**; **一部电视剧 / 电影**; **一场演出 / 话剧**.",
+      "**作家** là nghề (nhà văn); **作者** là người viết ra một bài, một cuốn cụ thể.",
+      "**起到 + ……作用** (có tác dụng); **给 + người + 留下……印象** (để lại ấn tượng)."
+    ],
+    "examples": [
+      {
+        "text": "公司举办了一场庆祝活动。",
+        "pinyin": "Gōngsī jǔbàn le yì chǎng qìngzhù huódòng.",
+        "translation": "Công ty tổ chức một hoạt động ăn mừng."
+      },
+      {
+        "text": "祝贺你！你的作品得了第一名。",
+        "pinyin": "Zhùhè nǐ! Nǐ de zuòpǐn dé le dì-yī míng.",
+        "translation": "Chúc mừng bạn! Tác phẩm của bạn đoạt giải nhất."
+      },
+      {
+        "text": "这篇日记是他十岁的时候写的。",
+        "pinyin": "Zhè piān rìjì shì tā shí suì de shíhou xiě de.",
+        "translation": "Bài nhật ký này cậu ấy viết lúc mười tuổi."
+      },
+      {
+        "text": "好的音乐能起到让人放松的作用。",
+        "pinyin": "Hǎo de yīnyuè néng qǐdào ràng rén fàngsōng de zuòyòng.",
+        "translation": "Nhạc hay có tác dụng giúp người ta thư giãn."
+      },
+      {
+        "text": "这位翻译的普通话很流利。",
+        "pinyin": "Zhè wèi fānyì de pǔtōnghuà hěn liúlì.",
+        "translation": "Người phiên dịch này nói tiếng phổ thông rất lưu loát."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "流利 và 流行",
+        "text": "**流利** = nói, đọc trôi chảy. **流行** = được nhiều người ưa chuộng. Cùng chữ 流 nhưng nghĩa khác hẳn."
+      },
+      {
+        "title": "演 và 演出",
+        "text": "**演** mang được tân ngữ là vai, vở, phim (_演老人_). **演出** là biểu diễn hoặc buổi diễn, không mang tên vai làm tân ngữ."
+      },
+      {
+        "title": "Bẫy Hán Việt",
+        "text": "**文章** là \"bài viết\", không phải \"văn chương\" nói chung. **热闹** (\"nhiệt náo\") thường là **khen** vui nhộn. **翻译** vừa là \"dịch\" vừa là \"người phiên dịch\"."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "祝贺你生日快乐！",
+        "right": "祝你生日快乐！",
+        "explain": "Cả hai đều dịch là \"chúc mừng\". Sau đó có lời chúc (快乐, 健康) thì dùng **祝**."
+      },
+      {
+        "wrong": "他在话剧里演出一位医生。",
+        "right": "他在话剧里演一位医生。",
+        "explain": "\"Diễn xuất vai\" theo Hán Việt dễ dẫn đến 演出; đóng vai ai dùng **演**."
+      },
+      {
+        "wrong": "我很印象这个城市。",
+        "right": "这个城市给我的印象很深。",
+        "explain": "印象 là **danh từ**, không dùng như động từ \"ấn tượng với\"."
+      }
+    ],
+    "examTip": "**Đọc phần 1 và Viết phần 1**: nhớ từ theo **cụm** (举办活动, 发红包, 留下印象, 起到作用) để đặt câu nhanh và không sai kết hợp.",
+    "scoringPhrases": [
+      "给我留下了很深的印象。",
+      "起到了很大的作用。"
+    ],
+    "quiz": [
+      {
+        "id": "l13-tq-13",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "他昨天给我们唱了一___很流行的歌。",
+        "options": [
+          "篇",
+          "部",
+          "首",
+          "场"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "篇 dùng cho bài văn, nhật ký.",
+          "1": "部 dùng cho phim, tiểu thuyết dài.",
+          "3": "场 dùng cho buổi diễn, trận đấu."
+        },
+        "explanation": "Bài hát dùng lượng từ **首**.",
+        "theoryTags": [
+          "ZH-VO-L13"
+        ]
+      },
+      {
+        "id": "l13-tq-14",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "___你找到了满意的工作！",
+        "options": [
+          "祝贺",
+          "庆祝",
+          "举行",
+          "欢迎"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "庆祝 là ăn mừng một dịp (节日, 生日), không đi với \"bạn đã tìm được việc\".",
+          "2": "举行 là cử hành nghi lễ.",
+          "3": "欢迎 là hoan nghênh, đón chào."
+        },
+        "explanation": "Chúc mừng ai về việc đã đạt được → **祝贺**.",
+        "theoryTags": [
+          "ZH-VO-L13"
+        ]
+      },
+      {
+        "id": "l13-tq-15",
+        "type": "true_false",
+        "skill": "vocabulary",
+        "difficulty": 1,
+        "statement": "Câu 「她的汉语说得很流行。」 đúng.",
+        "answer": false,
+        "explanation": "Nói trôi chảy là **流利**: 她的汉语说得很流利。",
+        "theoryTags": [
+          "ZH-VO-L13"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-READ-P3-L13",
+    "lessonId": "l13-culture",
+    "kind": "skill",
+    "group": "Kỹ năng Đọc",
+    "title": "Đọc phần 3: chọn câu điền vào bài văn",
+    "anchor": "doc-p3-chon-cau",
+    "summary": "Câu 58–64: chọn câu điền vào chỗ trống trong bài. Dựa vào **liên từ đi cặp, đại từ, chủ ngữ và mạch ý** ở cả trước lẫn sau chỗ trống.",
+    "intro": "Mỗi bài có 3 chỗ trống (câu 58–60) hoặc 4 chỗ (câu 61–64). Không cần hiểu từng chữ; cần thấy **câu nào nối được** với hai đầu của chỗ trống.",
+    "forms": [
+      {
+        "label": "Bước 1",
+        "pattern": "Đọc lướt cả bài để biết đang nói chuyện gì"
+      },
+      {
+        "label": "Bước 2",
+        "pattern": "Đánh dấu từ nối trong các câu cho sẵn: 而是、所以、但是、也、比如"
+      },
+      {
+        "label": "Bước 3",
+        "pattern": "Với mỗi chỗ trống, đọc câu liền trước và liền sau"
+      },
+      {
+        "label": "Bước 4",
+        "pattern": "Điền câu chắc nhất trước, rồi đọc lại toàn bài"
+      }
+    ],
+    "usage": [
+      "**Cặp từ nối**: 不是…而是…, 虽然…但是…, 不仅…还…, 只要…就…. Thấy một nửa thì tìm nửa kia.",
+      "**Đại từ** 它, 他们, 这, 这样 trong câu cho sẵn phải có đối tượng đứng ngay trước chỗ trống.",
+      "**拿……来说** theo sau một nhận định chung; **这就是说** theo sau một sự việc cần giải thích.",
+      "Chỗ trống **đầu đoạn** thường là câu nêu chủ đề; **cuối đoạn** thường là câu tổng kết (所以, 因此).",
+      "Chú ý dấu câu: trước chỗ trống là dấu phẩy thì câu điền vào phải **nối tiếp** được vế trước."
+    ],
+    "examples": [
+      {
+        "text": "过节最重要的不是吃什么，[而是和谁在一起]。",
+        "pinyin": "Guòjié zuì zhòngyào de búshì chī shénme, ér shì hé shéi zài yìqǐ.",
+        "translation": "Đón lễ, quan trọng nhất không phải ăn gì mà là ở bên ai.",
+        "note": "Manh mối: 不是 → 而是."
+      },
+      {
+        "text": "这本小说虽然很长，[但是一点儿也不让人觉得没意思]。",
+        "pinyin": "Zhè běn xiǎoshuō suīrán hěn cháng, dànshì yìdiǎnr yě bú ràng rén juéde méi yìsi.",
+        "translation": "Tiểu thuyết này tuy dài nhưng không hề khiến người ta thấy chán.",
+        "note": "Manh mối: 虽然 → 但是."
+      },
+      {
+        "text": "各地过年的做法不同，[拿吃的东西来说]，北方人常吃饺子。",
+        "pinyin": "Gè dì guònián de zuòfǎ bùtóng, ná chī de dōngxi lái shuō, běifāngrén cháng chī jiǎozi.",
+        "translation": "Cách ăn Tết mỗi nơi một khác, lấy đồ ăn mà nói, người miền Bắc thường ăn sủi cảo.",
+        "note": "Sau nhận định chung là ví dụ."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Đọc phần 3 và Đọc phần 2",
+        "text": "Phần 2 hỏi **nội dung** đoạn văn. Phần 3 hỏi **sự liên kết**: câu nào đặt vào thì đoạn liền mạch."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Thấy câu cho sẵn có từ trùng với bài là chọn ngay.",
+        "right": "Kiểm tra câu đó có nối được với cả câu trước và câu sau không.",
+        "explain": "Từ trùng thường là bẫy; quan hệ logic mới quyết định."
+      },
+      {
+        "wrong": "Chỉ đọc phần đứng trước chỗ trống.",
+        "right": "Luôn đọc thêm câu đứng sau chỗ trống.",
+        "explain": "Nhiều manh mối (所以, 它, 这样) nằm ở câu phía sau."
+      }
+    ],
+    "examTip": "Làm chỗ có **từ nối đi cặp** trước, gạch phương án đã dùng; chỗ còn lại sẽ ít lựa chọn hơn. Không để trống câu nào.",
+    "quiz": [
+      {
+        "id": "l13-tq-16",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Chọn vế điền vào: 「很多人喜欢这位演员，不是因为他长得好看，___。」",
+        "options": [
+          "所以大家都认识他",
+          "而是因为他演得非常认真",
+          "但是他很年轻",
+          "比如他很高"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "所以 nêu kết quả, không nối với 不是因为.",
+          "2": "但是 không đi cặp với 不是.",
+          "3": "比如 nêu ví dụ, không hoàn thành khuôn."
+        },
+        "explanation": "Khuôn **不是因为……，而是因为……**.",
+        "theoryTags": [
+          "ZH-SK-READ-P3-L13"
+        ]
+      },
+      {
+        "id": "l13-tq-17",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 3,
+        "prompt": "Chọn câu điền vào chỗ trống đầu đoạn: 「___。拿我家来说，每到节日，妈妈都做很多好吃的菜。」",
+        "options": [
+          "所以我明天不去了",
+          "它的作者很有名",
+          "很多家庭都用吃饭的方式来庆祝节日",
+          "这样他就放心了"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "所以 cần nguyên nhân đứng trước, không mở đầu đoạn được.",
+          "1": "它 chưa có đối tượng nào đứng trước.",
+          "3": "这样 và 他 đều chưa có gì để chỉ."
+        },
+        "explanation": "Sau chỗ trống là **拿我家来说** nên câu đầu phải là **nhận định chung**.",
+        "theoryTags": [
+          "ZH-SK-READ-P3-L13"
+        ]
+      }
+    ]
+  }
+]

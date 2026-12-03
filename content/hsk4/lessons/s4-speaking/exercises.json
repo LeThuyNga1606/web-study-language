@@ -1,0 +1,516 @@
+[
+  {
+    "id": "s4-q01",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Bạn nghe: “周末我本来想去公园，可是下雨了，只好在家看电影。” Bản nhắc lại nào giữ đúng ý nhất?",
+    "options": [
+      "周末下雨了，我很喜欢在公园看电影。",
+      "我周末去公园看了一场电影。",
+      "周末我本来打算去公园，可是下雨了，只好在家看电影。",
+      "周末我想在家休息，因为公园很远。"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Đổi nơi xem phim và thêm ý thích không có trong câu.",
+      "1": "Sai sự việc: người nói không đến công viên.",
+      "3": "Bịa lý do công viên xa, mất chi tiết trời mưa."
+    },
+    "explanation": "Bản đúng giữ khung **本来 → 可是 → 只好**; đổi 想 thành 打算 không làm đổi nghĩa.",
+    "theoryTags": [
+      "ZH-ST-SPEAK-REPEAT-S4"
+    ]
+  },
+  {
+    "id": "s4-q02",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Câu nghe được: “张经理让小王明天上午九点以前把材料发给客人。” Khi nhắc lại, cần giữ những thông tin nào?",
+    "options": [
+      "Ai giao cho ai, hạn chót, việc phải làm, gửi cho ai",
+      "Chỉ cần tên quản lý",
+      "Chỉ cần mốc 明天",
+      "Cảm nghĩ của bạn về việc này"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Thiếu việc phải làm và người nhận.",
+      "2": "Một mốc thời gian không đủ dựng lại câu.",
+      "3": "Nhắc lại không thêm cảm nghĩ."
+    },
+    "explanation": "Khung nhớ: người giao – người làm – thời hạn – hành động – người nhận.",
+    "theoryTags": [
+      "ZH-ST-SPEAK-REPEAT-S4"
+    ]
+  },
+  {
+    "id": "s4-q03",
+    "type": "true_false",
+    "skill": "speaking",
+    "difficulty": 2,
+    "statement": "Ở phần 听后复述, bạn nên thêm ý kiến cá nhân sau khi nhắc lại để bài dài hơn.",
+    "answer": false,
+    "explanation": "Sai: nhiệm vụ là nhắc lại nội dung đã nghe; ý kiến riêng dành cho phần trả lời câu hỏi.",
+    "theoryTags": [
+      "ZH-ST-SPEAK-REPEAT-S4"
+    ]
+  },
+  {
+    "id": "s4-qs4-q04",
+    "type": "reorder",
+    "skill": "speaking",
+    "difficulty": 3,
+    "tokens": [
+      "所以上班迟到了。",
+      "因为路上堵车，",
+      "他向大家说了对不起。",
+      "进了办公室以后，",
+      "今天早上小李出门以后，"
+    ],
+    "accepted": [
+      [
+        "今天早上小李出门以后，",
+        "因为路上堵车，",
+        "所以上班迟到了。",
+        "进了办公室以后，",
+        "他向大家说了对不起。"
+      ]
+    ],
+    "explanation": "Dựng lại theo thời gian và nhân quả: **khi nào, ai → nguyên nhân → kết quả → việc làm sau đó**.",
+    "theoryTags": [
+      "ZH-ST-SPEAK-REPEAT-S4"
+    ]
+  },
+  {
+    "id": "s4-q05",
+    "type": "word_bank_fill",
+    "skill": "speaking",
+    "difficulty": 2,
+    "bank": [
+      "然后",
+      "突然",
+      "终于",
+      "比如",
+      "总之",
+      "首先"
+    ],
+    "prompt": "（讲故事）小明先把房间打扫干净，___去超市买菜。",
+    "answer": 0,
+    "explanation": "Hai việc nối tiếp nhau: **先……，然后……**",
+    "theoryTags": [
+      "ZH-ST-SPEAK-PICTURE-S4"
+    ]
+  },
+  {
+    "id": "s4-q06",
+    "type": "word_bank_fill",
+    "skill": "speaking",
+    "difficulty": 2,
+    "bank": [
+      "然后",
+      "突然",
+      "终于",
+      "比如",
+      "总之",
+      "首先"
+    ],
+    "prompt": "我们正在公园里高兴地聊天，天___下起大雨来，大家都没带伞。",
+    "answer": 1,
+    "explanation": "Việc xảy ra bất ngờ: **突然**.",
+    "theoryTags": [
+      "ZH-ST-SPEAK-PICTURE-S4"
+    ]
+  },
+  {
+    "id": "s4-q07",
+    "type": "word_bank_fill",
+    "skill": "speaking",
+    "difficulty": 2,
+    "bank": [
+      "然后",
+      "突然",
+      "终于",
+      "比如",
+      "总之",
+      "首先"
+    ],
+    "prompt": "她找了两个多小时，___找到了丢掉的钱包，高兴极了。",
+    "answer": 2,
+    "explanation": "Kết quả mong đợi đạt được sau nhiều cố gắng: **终于**.",
+    "theoryTags": [
+      "ZH-ST-SPEAK-PICTURE-S4"
+    ]
+  },
+  {
+    "id": "s4-q08",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 3,
+    "prompt": "Kể chuyện 3 tranh: (1) cậu bé đá bóng trong sân; (2) quả bóng làm vỡ cửa sổ; (3) cậu xin lỗi hàng xóm. Câu nào chuyển từ tranh 1 sang tranh 2 hay nhất?",
+    "options": [
+      "第二张图片里有一个窗户。",
+      "总之，打球是一种很好的运动。",
+      "后来他打算明天去打球。",
+      "他玩得正高兴，没想到球一下子飞出去，把邻居家的窗户打坏了。"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Chỉ liệt kê đồ vật, câu chuyện bị đứt.",
+      "1": "总之 dùng để kết luận, câu lại lạc khỏi chuyện.",
+      "2": "Không nói đến biến cố của tranh 2."
+    },
+    "explanation": "**没想到** báo hiệu biến cố và câu 把 nêu rõ hậu quả.",
+    "theoryTags": [
+      "ZH-ST-SPEAK-PICTURE-S4"
+    ]
+  },
+  {
+    "id": "s4-qs4-q09",
+    "type": "reorder",
+    "skill": "speaking",
+    "difficulty": 2,
+    "tokens": [
+      "最后，他向邻居道了歉，邻居原谅了他。",
+      "有一天下午，小明在院子里踢球。",
+      "他心里很害怕，不知道怎么办。",
+      "突然，球飞出去打坏了邻居家的窗户。"
+    ],
+    "accepted": [
+      [
+        "有一天下午，小明在院子里踢球。",
+        "突然，球飞出去打坏了邻居家的窗户。",
+        "他心里很害怕，不知道怎么办。",
+        "最后，他向邻居道了歉，邻居原谅了他。"
+      ]
+    ],
+    "explanation": "Trình tự: mở đầu (有一天) → biến cố (突然) → cảm xúc → kết (最后).",
+    "theoryTags": [
+      "ZH-ST-SPEAK-PICTURE-S4"
+    ]
+  },
+  {
+    "id": "s4-q10",
+    "type": "fill_blank",
+    "skill": "speaking",
+    "difficulty": 1,
+    "prompt": "这个故事告___我们，做错了事要勇敢地承认。（补一个汉字）",
+    "accepted": [
+      "诉"
+    ],
+    "explanation": "Câu rút ra bài học: **这个故事告诉我们……**",
+    "theoryTags": [
+      "ZH-ST-SPEAK-PICTURE-S4"
+    ]
+  },
+  {
+    "id": "s4-q11",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Câu hỏi: “如果同事请你帮忙，可是你自己也很忙，你会怎么做？” Cách mở đầu nào đúng trọng tâm nhất?",
+    "options": [
+      "我的同事都很热情，我很喜欢他们。",
+      "遇到这种情况的话，我会先跟他说明我的情况，再想想怎么帮他。",
+      "工作是生活中很重要的一部分。",
+      "我认为每个人都应该有一份工作。"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Nói về tính cách đồng nghiệp, không trả lời sẽ làm gì.",
+      "2": "Nhận xét chung, lạc đề.",
+      "3": "Trả lời cho một câu hỏi khác."
+    },
+    "explanation": "Câu hỏi tình huống hỏi **怎么做**: nói ngay việc mình sẽ làm, theo thứ tự 先……再……",
+    "theoryTags": [
+      "ZH-ST-SPEAK-OPINION-S4"
+    ]
+  },
+  {
+    "id": "s4-qs4-q12",
+    "type": "reorder",
+    "skill": "speaking",
+    "difficulty": 2,
+    "tokens": [
+      "首先，坐地铁不怕堵车，很方便。",
+      "总之，我更愿意坐地铁上班。",
+      "在我看来，坐地铁比开车好。",
+      "其次，坐地铁对保护环境有好处。"
+    ],
+    "accepted": [
+      [
+        "在我看来，坐地铁比开车好。",
+        "首先，坐地铁不怕堵车，很方便。",
+        "其次，坐地铁对保护环境有好处。",
+        "总之，我更愿意坐地铁上班。"
+      ]
+    ],
+    "explanation": "Khung: **quan điểm → 首先 → 其次 → 总之**.",
+    "theoryTags": [
+      "ZH-ST-SPEAK-OPINION-S4"
+    ]
+  },
+  {
+    "id": "s4-q13",
+    "type": "passage_sentence_fill",
+    "skill": "speaking",
+    "difficulty": 3,
+    "passage": "关于年轻人要不要学做饭这个问题，[1]。首先，自己做饭又干净又省钱。[2]，我上大学的时候学会了做几个菜，每个月少花了很多钱。其次，做饭还能让人放松。[3]。",
+    "options": [
+      "比如说",
+      "总之，我认为年轻人应该学做饭",
+      "我的看法是应该学一学"
+    ],
+    "answers": [
+      2,
+      0,
+      1
+    ],
+    "explanation": "Chỗ 1 nêu quan điểm ngay sau khi nhắc vấn đề; chỗ 2 dẫn ví dụ bằng 比如说; chỗ 3 kết luận bằng 总之. Hai câu còn lại vô lý hoặc bỏ cuộc.",
+    "theoryTags": [
+      "ZH-ST-SPEAK-OPINION-S4"
+    ]
+  },
+  {
+    "id": "s4-q14",
+    "type": "multi_choice",
+    "skill": "speaking",
+    "difficulty": 3,
+    "prompt": "Chọn 3 yếu tố nên có trong câu trả lời quan điểm dài 2 phút.",
+    "options": [
+      "Đọc lại câu hỏi nhiều lần cho đủ giờ",
+      "Quan điểm rõ ràng ngay từ đầu",
+      "Lý do kèm ví dụ cụ thể",
+      "Một đoạn thuộc lòng không liên quan",
+      "Câu kết luận"
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Bài tốt có **quan điểm, lý do kèm ví dụ, kết luận**. Lặp câu hỏi hay đọc đoạn thuộc lòng không trả lời được đề.",
+    "theoryTags": [
+      "ZH-ST-SPEAK-OPINION-S4"
+    ]
+  },
+  {
+    "id": "s4-q15",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Trong câu 我想买两本书, hai chữ 两 và 本 đứng liền nhau đều là thanh 3. 两本 đọc là:",
+    "options": [
+      "liáng běn",
+      "liǎng bén",
+      "liàng běn",
+      "liāng bēn"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Chữ sau giữ thanh 3, không đổi thành thanh 2.",
+      "2": "两 không đổi thành thanh 4.",
+      "3": "Không có biến điệu sang thanh 1."
+    },
+    "explanation": "Quy tắc **3 + 3 → 2 + 3**: chữ đứng trước đọc thanh 2.",
+    "theoryTags": [
+      "ZH-PR-SPEAK-TONES-S4"
+    ]
+  },
+  {
+    "id": "s4-q16",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Trong từ nào chữ 不 đọc là bú?",
+    "options": [
+      "不吃",
+      "不来",
+      "不好",
+      "不去"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "吃 là thanh 1 nên 不 giữ thanh 4.",
+      "1": "来 là thanh 2 nên 不 giữ thanh 4.",
+      "2": "好 là thanh 3 nên 不 giữ thanh 4."
+    },
+    "explanation": "不 chỉ đổi sang thanh 2 trước **thanh 4** (去 qù).",
+    "theoryTags": [
+      "ZH-PR-SPEAK-TONES-S4"
+    ]
+  },
+  {
+    "id": "s4-q17",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 3,
+    "prompt": "Cặp chữ nào khác nhau CHỈ ở thanh điệu?",
+    "options": [
+      "四 / 是",
+      "山 / 上",
+      "买 / 卖",
+      "心 / 星"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "sì và shì khác phụ âm đầu (s / sh), cùng là thanh 4.",
+      "1": "shān và shàng còn khác vần (-an / -ang).",
+      "3": "xīn và xīng khác -n / -ng, cùng là thanh 1."
+    },
+    "explanation": "买 mǎi và 卖 mài cùng âm, một thanh 3 và một thanh 4.",
+    "theoryTags": [
+      "ZH-PR-SPEAK-TONES-S4"
+    ]
+  },
+  {
+    "id": "s4-q18",
+    "type": "true_false",
+    "skill": "speaking",
+    "difficulty": 2,
+    "statement": "Thanh 1 cần đọc cao và giữ ngang đến hết âm tiết, thường cao hơn thanh ngang tiếng Việt.",
+    "answer": true,
+    "explanation": "Đúng: người Việt hay đọc thanh 1 thấp như thanh ngang, cần chủ động nâng cao.",
+    "theoryTags": [
+      "ZH-PR-SPEAK-TONES-S4"
+    ]
+  },
+  {
+    "id": "s4-q19",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Bạn quên từ 冰箱 khi đang kể. Cách xử lý nào tốt nhất?",
+    "options": [
+      "一直说：“那个……那个……那个……”",
+      "说：“就是放在厨房里，让食物不容易坏的那个东西。”",
+      "说“对不起，我不会说”，然后停下来",
+      "Chen luôn từ tiếng Việt “tủ lạnh” rồi kể tiếp"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Lặp từ đệm không truyền đạt được gì.",
+      "2": "Bỏ cuộc làm mất nội dung.",
+      "3": "Chen tiếng Việt vào bài thi tiếng Trung."
+    },
+    "explanation": "**Giải thích vòng** bằng công dụng giúp mạch nói không đứt.",
+    "theoryTags": [
+      "ZH-SK-SPEAK-FILLERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q20",
+    "type": "fill_blank",
+    "skill": "speaking",
+    "difficulty": 1,
+    "prompt": "他是星期三来的，不___，应该是星期四。（补一个汉字）",
+    "accepted": [
+      "对"
+    ],
+    "explanation": "Tự sửa gọn: **……，不对，应该是……**",
+    "theoryTags": [
+      "ZH-SK-SPEAK-FILLERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q21",
+    "type": "word_bank_fill",
+    "skill": "speaking",
+    "difficulty": 3,
+    "bank": [
+      "比如说",
+      "也就是说",
+      "虽然",
+      "从来",
+      "互相",
+      "按时"
+    ],
+    "prompt": "他每天只睡四个小时，___，他的休息时间很不够。",
+    "answer": 1,
+    "explanation": "Vế sau diễn đạt lại ý vế trước: **也就是说**.",
+    "theoryTags": [
+      "ZH-SK-SPEAK-FILLERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q22",
+    "type": "fill_blank",
+    "skill": "speaking",
+    "difficulty": 1,
+    "prompt": "这个问题，怎么说___，我觉得要看情况。（补一个语气词）",
+    "accepted": [
+      "呢"
+    ],
+    "explanation": "Cụm câu đệm cố định: **怎么说呢**.",
+    "theoryTags": [
+      "ZH-SK-SPEAK-FILLERS-S4"
+    ]
+  },
+  {
+    "id": "s4-q23",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 3,
+    "prompt": "Ý của bạn: “我喜欢学中文。” Chuỗi mở rộng nào tốt nhất?",
+    "options": [
+      "因为我想了解中国文化。比如说，现在我能看懂一些中文节目了，这让我很有信心。",
+      "我喜欢，非常喜欢，特别喜欢学中文。",
+      "中文很难。数学也很难。历史也很难。",
+      "学中文。中国很大。我喝茶。"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Chỉ tăng mức độ, không có thông tin mới.",
+      "2": "Liệt kê lạc đề.",
+      "3": "Các câu rời rạc, không liên kết."
+    },
+    "explanation": "Đủ chuỗi **lý do → ví dụ → cảm nhận**.",
+    "theoryTags": [
+      "ZH-ST-SPEAK-EXPAND-S4"
+    ]
+  },
+  {
+    "id": "s4-q24",
+    "type": "word_bank_fill",
+    "skill": "speaking",
+    "difficulty": 2,
+    "bank": [
+      "一方面",
+      "另一方面",
+      "首先",
+      "总之",
+      "突然",
+      "后来"
+    ],
+    "prompt": "在网上买东西，一方面很方便，___有时候质量让人不太满意。",
+    "answer": 1,
+    "explanation": "Hai mặt của một vấn đề: **一方面……，另一方面……**",
+    "theoryTags": [
+      "ZH-ST-SPEAK-EXPAND-S4"
+    ]
+  },
+  {
+    "id": "s4-q25",
+    "type": "single_choice",
+    "skill": "speaking",
+    "difficulty": 2,
+    "prompt": "Còn khoảng 15 giây của câu trả lời mà bạn đang kể một ví dụ dài. Nên làm gì?",
+    "options": [
+      "Nói thật nhanh để kể hết mọi chi tiết",
+      "Bắt đầu thêm lý do thứ ba",
+      "Gói lại ví dụ và nói câu kết bắt đầu bằng 总之",
+      "Dừng ngay giữa câu"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Nói quá nhanh dễ nhòe thanh điệu và vẫn có thể bị cắt.",
+      "1": "Không đủ giờ để phát triển ý mới.",
+      "3": "Bài thiếu kết luận."
+    },
+    "explanation": "Luôn chừa thời gian cho một câu kết trọn vẹn.",
+    "theoryTags": [
+      "ZH-ST-SPEAK-PREP-S4"
+    ]
+  }
+]

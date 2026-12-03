@@ -1,0 +1,801 @@
+{
+  "id": "l00-review-hsk1-3",
+  "objectives": [
+    "Phân biệt **了** (hoàn thành / thay đổi), **过** (từng trải) và **着** (đang giữ trạng thái), biết dạng phủ định của từng loại.",
+    "Dùng đúng các bổ ngữ cơ bản: **kết quả, xu hướng, trạng thái với 得, thời lượng và số lần**.",
+    "So sánh bằng **比 / 没有 / 跟…一样** và không còn đặt **很** trong câu 比.",
+    "Chọn đúng **的 / 地 / 得** và xếp trạng ngữ theo trật tự **thời gian → nơi chốn / đối tượng → động từ**.",
+    "Gỡ 48 từ HSK 1–3 người Việt hay nhầm (**以为 / 认为, 又 / 再, 就 / 才, 会 / 能 / 可以**, từ ly hợp, bẫy Hán Việt).",
+    "Làm quen **Viết phần 1** (dùng từ cho sẵn đặt câu theo tranh) và viết / nói một đoạn ngắn về sinh hoạt của mình."
+  ],
+  "warmUp": "Thử nói bằng tiếng Trung ba câu: (1) Hôm qua tôi đã xem **hai bộ phim**. (2) Tôi **chưa từng** đến Bắc Kinh. (3) Anh tôi **cao hơn tôi một chút**. Ghi lại câu trả lời của bạn, học xong lý thuyết hãy quay lại tự sửa: **了, 过** và **一点儿** đã đúng chỗ chưa?",
+  "vocab": [
+    {
+      "id": "l00-v01",
+      "word": "刚",
+      "pos": "adv",
+      "pinyin": "gāng",
+      "hanViet": "cương",
+      "meaning": "vừa mới (đứng trước động từ)",
+      "example": "我刚到家，还没吃饭呢。",
+      "exampleTranslation": "Tôi vừa về đến nhà, còn chưa ăn cơm.",
+      "collocations": [
+        "刚来",
+        "刚开始"
+      ]
+    },
+    {
+      "id": "l00-v02",
+      "word": "刚才",
+      "pos": "n",
+      "pinyin": "gāngcái",
+      "hanViet": "cương tài",
+      "meaning": "lúc nãy, vừa rồi (danh từ chỉ thời gian)",
+      "example": "刚才你去哪儿了？",
+      "exampleTranslation": "Lúc nãy bạn đi đâu thế?",
+      "collocations": [
+        "刚才的事",
+        "比刚才好"
+      ]
+    },
+    {
+      "id": "l00-v03",
+      "word": "才",
+      "pos": "adv",
+      "pinyin": "cái",
+      "hanViet": "tài",
+      "meaning": "mới (muộn, chậm, khó hơn mong đợi)",
+      "example": "他十点才起床。",
+      "exampleTranslation": "Mười giờ anh ấy mới dậy.",
+      "collocations": [
+        "现在才知道",
+        "这么晚才回来"
+      ]
+    },
+    {
+      "id": "l00-v04",
+      "word": "就",
+      "pos": "adv",
+      "pinyin": "jiù",
+      "hanViet": "tựu",
+      "meaning": "đã, liền (sớm, nhanh); thì",
+      "example": "他六点就起床了。",
+      "exampleTranslation": "Mới sáu giờ anh ấy đã dậy rồi.",
+      "collocations": [
+        "一会儿就到",
+        "早就知道"
+      ]
+    },
+    {
+      "id": "l00-v05",
+      "word": "又",
+      "pos": "adv",
+      "pinyin": "yòu",
+      "hanViet": "hựu",
+      "meaning": "lại (việc lặp lại đã xảy ra)",
+      "example": "昨天他又迟到了。",
+      "exampleTranslation": "Hôm qua anh ấy lại đến muộn.",
+      "collocations": [
+        "又下雨了",
+        "又高又大"
+      ]
+    },
+    {
+      "id": "l00-v06",
+      "word": "再",
+      "pos": "adv",
+      "pinyin": "zài",
+      "hanViet": "tái",
+      "meaning": "lại, nữa (việc chưa xảy ra); rồi mới",
+      "example": "请你再说一遍。",
+      "exampleTranslation": "Bạn vui lòng nói lại một lần nữa.",
+      "collocations": [
+        "再来一次",
+        "吃了饭再走"
+      ]
+    },
+    {
+      "id": "l00-v07",
+      "word": "一直",
+      "pos": "adv",
+      "pinyin": "yìzhí",
+      "hanViet": "nhất trực",
+      "meaning": "suốt, liên tục; đi thẳng",
+      "example": "雨一直下到晚上。",
+      "exampleTranslation": "Mưa suốt đến tối.",
+      "collocations": [
+        "一直往前走",
+        "一直很忙"
+      ]
+    },
+    {
+      "id": "l00-v08",
+      "word": "总是",
+      "pos": "adv",
+      "pinyin": "zǒngshì",
+      "hanViet": "tổng thị",
+      "meaning": "luôn luôn, lúc nào cũng",
+      "example": "他总是忘记带手机。",
+      "exampleTranslation": "Anh ấy lúc nào cũng quên mang điện thoại.",
+      "collocations": [
+        "总是迟到",
+        "总是笑着"
+      ]
+    },
+    {
+      "id": "l00-v09",
+      "word": "经常",
+      "pos": "adv",
+      "pinyin": "jīngcháng",
+      "hanViet": "kinh thường",
+      "meaning": "thường xuyên",
+      "example": "周末我经常去图书馆看书。",
+      "exampleTranslation": "Cuối tuần tôi thường đến thư viện đọc sách.",
+      "collocations": [
+        "经常锻炼",
+        "经常见面"
+      ]
+    },
+    {
+      "id": "l00-v10",
+      "word": "终于",
+      "pos": "adv",
+      "pinyin": "zhōngyú",
+      "hanViet": "chung vu",
+      "meaning": "cuối cùng (cũng) – sau thời gian dài mong đợi",
+      "example": "我终于找到工作了。",
+      "exampleTranslation": "Cuối cùng tôi cũng tìm được việc rồi.",
+      "collocations": [
+        "终于明白了",
+        "终于完成了"
+      ]
+    },
+    {
+      "id": "l00-v11",
+      "word": "突然",
+      "pos": "adj",
+      "pinyin": "tūrán",
+      "hanViet": "đột nhiên",
+      "meaning": "đột nhiên, bất ngờ",
+      "example": "天突然下起雨来了。",
+      "exampleTranslation": "Trời đột nhiên đổ mưa.",
+      "collocations": [
+        "突然发现",
+        "太突然了"
+      ]
+    },
+    {
+      "id": "l00-v12",
+      "word": "马上",
+      "pos": "adv",
+      "pinyin": "mǎshàng",
+      "hanViet": "mã thượng",
+      "meaning": "ngay lập tức, sắp (không phải “trên lưng ngựa”)",
+      "example": "你等一下，我马上就来。",
+      "exampleTranslation": "Bạn đợi chút, tôi đến ngay.",
+      "collocations": [
+        "马上出发",
+        "马上就要考试了"
+      ]
+    },
+    {
+      "id": "l00-v13",
+      "word": "以为",
+      "pos": "v",
+      "pinyin": "yǐwéi",
+      "hanViet": "dĩ vi",
+      "meaning": "tưởng là, cứ ngỡ (nhưng thực ra không phải)",
+      "example": "我以为今天是星期六。",
+      "exampleTranslation": "Tôi cứ tưởng hôm nay là thứ Bảy.",
+      "collocations": [
+        "本来以为",
+        "我还以为"
+      ]
+    },
+    {
+      "id": "l00-v14",
+      "word": "认为",
+      "pos": "v",
+      "pinyin": "rènwéi",
+      "hanViet": "nhận vi",
+      "meaning": "cho rằng, cho là (quan điểm)",
+      "example": "我认为这个办法很好。",
+      "exampleTranslation": "Tôi cho rằng cách này rất hay.",
+      "collocations": [
+        "大家都认为",
+        "我个人认为"
+      ]
+    },
+    {
+      "id": "l00-v15",
+      "word": "知道",
+      "pos": "v",
+      "pinyin": "zhīdào",
+      "hanViet": "tri đạo",
+      "meaning": "biết (thông tin, sự việc)",
+      "example": "你知道他住在哪儿吗？",
+      "exampleTranslation": "Bạn biết anh ấy sống ở đâu không?",
+      "collocations": [
+        "早就知道",
+        "不知道为什么"
+      ]
+    },
+    {
+      "id": "l00-v16",
+      "word": "认识",
+      "pos": "v",
+      "pinyin": "rènshi",
+      "hanViet": "nhận thức",
+      "meaning": "quen, biết (người, chữ, đường)",
+      "example": "我认识他已经三年了。",
+      "exampleTranslation": "Tôi quen anh ấy đã ba năm rồi.",
+      "collocations": [
+        "认识新朋友",
+        "不认识这个字"
+      ]
+    },
+    {
+      "id": "l00-v17",
+      "word": "了解",
+      "pos": "v",
+      "pinyin": "liǎojiě",
+      "hanViet": "liễu giải",
+      "meaning": "hiểu rõ, tìm hiểu",
+      "example": "我想多了解一下中国文化。",
+      "exampleTranslation": "Tôi muốn tìm hiểu thêm về văn hóa Trung Quốc.",
+      "collocations": [
+        "互相了解",
+        "了解情况"
+      ]
+    },
+    {
+      "id": "l00-v18",
+      "word": "会",
+      "pos": "v",
+      "pinyin": "huì",
+      "hanViet": "hội",
+      "meaning": "biết (kỹ năng học được); sẽ (khả năng xảy ra)",
+      "example": "我弟弟会游泳了。",
+      "exampleTranslation": "Em trai tôi biết bơi rồi.",
+      "collocations": [
+        "会开车",
+        "会下雨"
+      ]
+    },
+    {
+      "id": "l00-v19",
+      "word": "能",
+      "pos": "v",
+      "pinyin": "néng",
+      "hanViet": "năng",
+      "meaning": "có thể (năng lực, điều kiện cho phép)",
+      "example": "我今天很忙，不能去了。",
+      "exampleTranslation": "Hôm nay tôi bận, không đi được.",
+      "collocations": [
+        "能看懂",
+        "能不能帮忙"
+      ]
+    },
+    {
+      "id": "l00-v20",
+      "word": "可以",
+      "pos": "v",
+      "pinyin": "kěyǐ",
+      "hanViet": "khả dĩ",
+      "meaning": "được phép, có thể",
+      "example": "这里可以拍照吗？",
+      "exampleTranslation": "Ở đây chụp ảnh được không?",
+      "collocations": [
+        "可以进来吗",
+        "可以试一下"
+      ]
+    },
+    {
+      "id": "l00-v21",
+      "word": "见面",
+      "pos": "v",
+      "pinyin": "jiànmiàn",
+      "hanViet": "kiến diện",
+      "meaning": "gặp mặt (động từ ly hợp, không mang tân ngữ)",
+      "example": "我们下午在学校门口见面。",
+      "exampleTranslation": "Chiều nay chúng ta gặp nhau ở cổng trường.",
+      "collocations": [
+        "跟朋友见面",
+        "见过一次面"
+      ]
+    },
+    {
+      "id": "l00-v22",
+      "word": "帮忙",
+      "pos": "v",
+      "pinyin": "bāngmáng",
+      "hanViet": "bang mang",
+      "meaning": "giúp một tay (ly hợp, không mang tân ngữ)",
+      "example": "你能帮我一个忙吗？",
+      "exampleTranslation": "Bạn giúp tôi một việc được không?",
+      "collocations": [
+        "请人帮忙",
+        "帮个忙"
+      ]
+    },
+    {
+      "id": "l00-v23",
+      "word": "帮助",
+      "pos": "v",
+      "pinyin": "bāngzhù",
+      "hanViet": "bang trợ",
+      "meaning": "giúp đỡ (mang được tân ngữ); sự giúp đỡ",
+      "example": "他经常帮助同学学习汉语。",
+      "exampleTranslation": "Cậu ấy thường giúp bạn học tiếng Trung.",
+      "collocations": [
+        "帮助别人",
+        "在老师的帮助下"
+      ]
+    },
+    {
+      "id": "l00-v24",
+      "word": "结婚",
+      "pos": "v",
+      "pinyin": "jiéhūn",
+      "hanViet": "kết hôn",
+      "meaning": "kết hôn (ly hợp: 跟……结婚)",
+      "example": "我哥哥去年跟她结婚了。",
+      "exampleTranslation": "Năm ngoái anh tôi cưới cô ấy.",
+      "collocations": [
+        "跟他结婚",
+        "结过婚"
+      ]
+    },
+    {
+      "id": "l00-v25",
+      "word": "请假",
+      "pos": "v",
+      "pinyin": "qǐngjià",
+      "hanViet": "thỉnh giả",
+      "meaning": "xin nghỉ (ly hợp: 请三天假)",
+      "example": "我感冒了，想请一天假。",
+      "exampleTranslation": "Tôi bị cảm, muốn xin nghỉ một ngày.",
+      "collocations": [
+        "向老师请假",
+        "请三天假"
+      ]
+    },
+    {
+      "id": "l00-v26",
+      "word": "参加",
+      "pos": "v",
+      "pinyin": "cānjiā",
+      "hanViet": "tham gia",
+      "meaning": "tham gia, dự (cả thi, cưới, họp)",
+      "example": "下个月我要参加汉语考试。",
+      "exampleTranslation": "Tháng sau tôi sẽ dự thi tiếng Trung.",
+      "collocations": [
+        "参加比赛",
+        "参加会议"
+      ]
+    },
+    {
+      "id": "l00-v27",
+      "word": "遇到",
+      "pos": "v",
+      "pinyin": "yùdào",
+      "hanViet": "ngộ đáo",
+      "meaning": "gặp phải, tình cờ gặp",
+      "example": "我在超市遇到了以前的老师。",
+      "exampleTranslation": "Tôi tình cờ gặp thầy giáo cũ ở siêu thị.",
+      "collocations": [
+        "遇到问题",
+        "遇到熟人"
+      ]
+    },
+    {
+      "id": "l00-v28",
+      "word": "决定",
+      "pos": "v",
+      "pinyin": "juédìng",
+      "hanViet": "quyết định",
+      "meaning": "quyết định; điều đã quyết",
+      "example": "我决定明年去留学。",
+      "exampleTranslation": "Tôi quyết định năm sau đi du học.",
+      "collocations": [
+        "做决定",
+        "决定不去了"
+      ]
+    },
+    {
+      "id": "l00-v29",
+      "word": "关心",
+      "pos": "v",
+      "pinyin": "guānxīn",
+      "hanViet": "quan tâm",
+      "meaning": "quan tâm, lo cho (người, việc)",
+      "example": "妈妈很关心我的身体。",
+      "exampleTranslation": "Mẹ rất quan tâm sức khỏe của tôi.",
+      "collocations": [
+        "关心别人",
+        "关心国家大事"
+      ]
+    },
+    {
+      "id": "l00-v30",
+      "word": "担心",
+      "pos": "v",
+      "pinyin": "dānxīn",
+      "hanViet": "đảm tâm",
+      "meaning": "lo lắng",
+      "example": "别担心，问题不大。",
+      "exampleTranslation": "Đừng lo, không có gì to tát.",
+      "collocations": [
+        "担心考试",
+        "让人担心"
+      ]
+    },
+    {
+      "id": "l00-v31",
+      "word": "放心",
+      "pos": "v",
+      "pinyin": "fàngxīn",
+      "hanViet": "phóng tâm",
+      "meaning": "yên tâm (không phải “phóng túng”)",
+      "example": "你放心吧，我会照顾好自己的。",
+      "exampleTranslation": "Bạn yên tâm đi, tôi sẽ tự chăm sóc tốt.",
+      "collocations": [
+        "放心不下",
+        "让父母放心"
+      ]
+    },
+    {
+      "id": "l00-v32",
+      "word": "小心",
+      "pos": "adj",
+      "pinyin": "xiǎoxīn",
+      "hanViet": "tiểu tâm",
+      "meaning": "cẩn thận (không phải “hẹp hòi”)",
+      "example": "过马路要小心。",
+      "exampleTranslation": "Qua đường phải cẩn thận.",
+      "collocations": [
+        "小心开车",
+        "不小心"
+      ]
+    },
+    {
+      "id": "l00-v33",
+      "word": "注意",
+      "pos": "v",
+      "pinyin": "zhùyì",
+      "hanViet": "chú ý",
+      "meaning": "chú ý, để ý, giữ gìn",
+      "example": "天冷了，你要注意身体。",
+      "exampleTranslation": "Trời lạnh rồi, bạn nhớ giữ gìn sức khỏe.",
+      "collocations": [
+        "注意安全",
+        "引起注意"
+      ]
+    },
+    {
+      "id": "l00-v34",
+      "word": "着急",
+      "pos": "adj",
+      "pinyin": "zháojí",
+      "hanViet": "trước cấp",
+      "meaning": "sốt ruột, cuống",
+      "example": "别着急，还有时间呢。",
+      "exampleTranslation": "Đừng cuống, vẫn còn thời gian mà.",
+      "collocations": [
+        "着急地找",
+        "很着急"
+      ]
+    },
+    {
+      "id": "l00-v35",
+      "word": "方便",
+      "pos": "adj",
+      "pinyin": "fāngbiàn",
+      "hanViet": "phương tiện",
+      "meaning": "thuận tiện (không phải “phương tiện đi lại”)",
+      "example": "住在地铁站旁边很方便。",
+      "exampleTranslation": "Sống cạnh ga tàu điện ngầm rất tiện.",
+      "collocations": [
+        "交通方便",
+        "不太方便"
+      ]
+    },
+    {
+      "id": "l00-v36",
+      "word": "舒服",
+      "pos": "adj",
+      "pinyin": "shūfu",
+      "hanViet": "thư phục",
+      "meaning": "dễ chịu, thoải mái",
+      "example": "我今天身体不太舒服。",
+      "exampleTranslation": "Hôm nay người tôi không được khỏe.",
+      "collocations": [
+        "很舒服",
+        "不舒服"
+      ]
+    },
+    {
+      "id": "l00-v37",
+      "word": "合适",
+      "pos": "adj",
+      "pinyin": "héshì",
+      "hanViet": "hợp thích",
+      "meaning": "hợp, vừa vặn (tính từ, không mang tân ngữ)",
+      "example": "这条裤子你穿很合适。",
+      "exampleTranslation": "Cái quần này bạn mặc rất vừa.",
+      "collocations": [
+        "合适的工作",
+        "大小合适"
+      ]
+    },
+    {
+      "id": "l00-v38",
+      "word": "清楚",
+      "pos": "adj",
+      "pinyin": "qīngchu",
+      "hanViet": "thanh sở",
+      "meaning": "rõ ràng",
+      "example": "黑板上的字我看得很清楚。",
+      "exampleTranslation": "Chữ trên bảng tôi nhìn rất rõ.",
+      "collocations": [
+        "说清楚",
+        "听不清楚"
+      ]
+    },
+    {
+      "id": "l00-v39",
+      "word": "简单",
+      "pos": "adj",
+      "pinyin": "jiǎndān",
+      "hanViet": "giản đơn",
+      "meaning": "đơn giản",
+      "example": "这个问题很简单。",
+      "exampleTranslation": "Câu hỏi này rất đơn giản.",
+      "collocations": [
+        "简单的办法",
+        "简单介绍一下"
+      ]
+    },
+    {
+      "id": "l00-v40",
+      "word": "容易",
+      "pos": "adj",
+      "pinyin": "róngyì",
+      "hanViet": "dung dị",
+      "meaning": "dễ, dễ bị",
+      "example": "天气变化大，容易感冒。",
+      "exampleTranslation": "Thời tiết thay đổi nhiều, dễ bị cảm.",
+      "collocations": [
+        "很容易学会",
+        "容易忘记"
+      ]
+    },
+    {
+      "id": "l00-v41",
+      "word": "习惯",
+      "pos": "v",
+      "pinyin": "xíguàn",
+      "hanViet": "tập quán",
+      "meaning": "quen với; thói quen",
+      "example": "我已经习惯这里的天气了。",
+      "exampleTranslation": "Tôi đã quen thời tiết ở đây rồi.",
+      "collocations": [
+        "生活习惯",
+        "习惯早起"
+      ]
+    },
+    {
+      "id": "l00-v42",
+      "word": "影响",
+      "pos": "v",
+      "pinyin": "yǐngxiǎng",
+      "hanViet": "ảnh hưởng",
+      "meaning": "ảnh hưởng (động từ và danh từ)",
+      "example": "别看电视了，会影响弟弟学习。",
+      "exampleTranslation": "Đừng xem tivi nữa, ảnh hưởng em học.",
+      "collocations": [
+        "影响健康",
+        "受到影响"
+      ]
+    },
+    {
+      "id": "l00-v43",
+      "word": "变化",
+      "pos": "n",
+      "pinyin": "biànhuà",
+      "hanViet": "biến hóa",
+      "meaning": "sự thay đổi (không mang nghĩa “biến hóa phép thuật”)",
+      "example": "这几年家乡的变化很大。",
+      "exampleTranslation": "Mấy năm nay quê tôi thay đổi nhiều.",
+      "collocations": [
+        "发生变化",
+        "天气变化"
+      ]
+    },
+    {
+      "id": "l00-v44",
+      "word": "差不多",
+      "pos": "adv",
+      "pinyin": "chàbuduō",
+      "hanViet": "sai bất đa",
+      "meaning": "gần như, xấp xỉ",
+      "example": "我们俩差不多高。",
+      "exampleTranslation": "Hai chúng tôi cao xấp xỉ nhau.",
+      "collocations": [
+        "差不多一样",
+        "差不多十点"
+      ]
+    },
+    {
+      "id": "l00-v45",
+      "word": "几乎",
+      "pos": "adv",
+      "pinyin": "jīhū",
+      "hanViet": "cơ hồ",
+      "meaning": "hầu như, suýt",
+      "example": "他几乎每天都去跑步。",
+      "exampleTranslation": "Gần như ngày nào anh ấy cũng đi chạy.",
+      "collocations": [
+        "几乎忘了",
+        "几乎一样"
+      ]
+    },
+    {
+      "id": "l00-v46",
+      "word": "一定",
+      "pos": "adv",
+      "pinyin": "yídìng",
+      "hanViet": "nhất định",
+      "meaning": "nhất định, chắc chắn",
+      "example": "明天你一定要来啊！",
+      "exampleTranslation": "Mai bạn nhất định phải đến nhé!",
+      "collocations": [
+        "一定要注意",
+        "不一定"
+      ]
+    },
+    {
+      "id": "l00-v47",
+      "word": "特别",
+      "pos": "adj",
+      "pinyin": "tèbié",
+      "hanViet": "đặc biệt",
+      "meaning": "đặc biệt; vô cùng",
+      "example": "我特别喜欢这里的环境。",
+      "exampleTranslation": "Tôi đặc biệt thích môi trường ở đây.",
+      "collocations": [
+        "特别好",
+        "很特别"
+      ]
+    },
+    {
+      "id": "l00-v48",
+      "word": "其实",
+      "pos": "adv",
+      "pinyin": "qíshí",
+      "hanViet": "kỳ thực",
+      "meaning": "thực ra",
+      "example": "看起来很难，其实很容易。",
+      "exampleTranslation": "Trông thì khó, thực ra rất dễ.",
+      "collocations": [
+        "其实不然",
+        "其实我知道"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l00-apply-1",
+      "title": "Viết đoạn văn về một ngày đáng nhớ (Viết phần 2)",
+      "mode": "writing",
+      "situation": "Bạn mới tham gia một nhóm học tiếng Trung. Mỗi thành viên viết một đoạn ngắn kể về một ngày đáng nhớ để cả nhóm làm quen.",
+      "prompt": "请以“难忘的一天”为题写一段话：那天你做了什么，遇到了什么事，你有什么感觉。要求：不少于80字。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "了 / 过",
+        "bổ ngữ (kết quả, xu hướng hoặc 得)",
+        "比",
+        "地 hoặc 得"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Nói rõ thời gian; từ chỉ thời gian đứng **trước động từ**, không để cuối câu.",
+        "Việc đã hoàn thành dùng **了** đúng chỗ; trải nghiệm dùng **过**; thói quen **không** thêm 了.",
+        "Có ít nhất một **bổ ngữ** (看到, 找到, 跑过来, 玩得很高兴…).",
+        "Có một câu so sánh **比** hoặc **没有** (không dùng 很 trong câu 比).",
+        "Soát lại **的 / 地 / 得** và có một câu kết nêu cảm nghĩ."
+      ],
+      "modelAnswer": "上个星期六是我难忘的一天。早上我七点就起床了，高高兴兴地跟朋友去公园。那天的天气比前几天好多了，很多人在草地上坐着聊天儿。我们玩儿得特别开心。下午，我突然发现手机不见了，着急得不得了。我们找了半个小时，终于在椅子下面找到了。从那以后，我出门总是很注意自己的东西。",
+      "modelNotes": "Kể theo thời gian: **buổi sáng → sự cố buổi chiều → bài học**. Bài dùng **就…了** (sớm), trạng ngữ **高高兴兴地**, **比…好多了**, **坐着聊天儿**, bổ ngữ **玩儿得特别开心, 找到了, 找了半个小时**. Câu cuối nói thói quen nên không thêm 了.",
+      "theoryTags": [
+        "ZH-GR-LE-GUO-ZHE-L00",
+        "ZH-GR-COMPLEMENT-L00",
+        "ZH-GR-BI-L00",
+        "ZH-GR-DE-L00"
+      ]
+    },
+    {
+      "id": "l00-apply-2",
+      "title": "Trả lời câu hỏi về cuối tuần (đề nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Phần cuối đề nói có 2 câu hỏi, mỗi câu chuẩn bị 3,5 phút, mỗi câu nói trong 2 phút. Đây là bài khởi động với một câu hỏi đời thường: ghi vài từ khóa rồi nói liền mạch.",
+      "prompt": "你周末一般怎么过？跟以前比，有什么变化？",
+      "register": "informal",
+      "mustUse": [
+        "比 / 没有",
+        "trạng ngữ thời gian + nơi chốn",
+        "过 hoặc 了"
+      ],
+      "checklist": [
+        "Câu đầu trả lời thẳng: **周末我一般…**.",
+        "Kể ít nhất **hai** hoạt động theo trật tự **chủ ngữ + thời gian + 在 / 跟 + động từ**.",
+        "Có phần so sánh **以前…，现在…** với **比** hoặc **没有**.",
+        "Thói quen **không** thêm 了; chỉ dùng 了 khi nói sự thay đổi hoặc việc đã xong.",
+        "Có câu kết nêu lý do bạn thích cách sống hiện tại."
+      ],
+      "modelAnswer": "周末我一般过得很简单。星期六早上我起得比平时晚一点儿，八点半左右才起床。吃了早饭以后，我先打扫房间，然后去超市买东西。下午我经常在家看书或者听音乐，有时候也跟朋友见面，一起喝茶聊天儿。星期天我会去公园跑步，跑完步觉得特别舒服。跟以前比，我的周末变化很大。以前我总是在家玩儿电脑游戏，一玩儿就是好几个小时，睡得很晚，星期一上班的时候很累。现在我睡得比以前早，身体也比以前好多了。虽然现在的周末没有以前那么热闹，但是我觉得更有意思。我认为周末不但要休息，还应该做一些对身体有帮助的事情。",
+      "modelNotes": "Khung dễ nhớ: **thói quen thứ Bảy → Chủ nhật → 跟以前比 → 现在 → quan điểm**. Phần so sánh giúp kéo dài bài nói tự nhiên và khoe được **比…早, 比以前好多了, 没有…那么…**.",
+      "theoryTags": [
+        "ZH-GR-BI-L00",
+        "ZH-GR-ADVERBIAL-ORDER-L00",
+        "ZH-GR-LE-GUO-ZHE-L00",
+        "ZH-GR-COMPLEMENT-L00"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**了** sau động từ = hành động hoàn thành; **了** cuối câu = tình hình đã thay đổi. Phủ định hoàn thành: **没 + V** (bỏ 了).",
+      "**V + 过** = đã từng; **V + 着** = đang giữ trạng thái / làm kèm. Phủ định: **没 + V + 过 / 着**.",
+      "Bổ ngữ đứng **sau** động từ: 看完, 听懂, 拿出来, 说得很好, 学了两年, 去过三次.",
+      "**A 比 B + tính từ + (一点儿 / 多了 / số lượng)**; không dùng 很, 非常 trong câu 比.",
+      "**的** + danh từ; **地** + động từ; động từ / tính từ + **得** + bổ ngữ.",
+      "Trật tự: **chủ ngữ + thời gian + phó từ / năng nguyện + nơi chốn / đối tượng + động từ + bổ ngữ + tân ngữ**.",
+      "**以为** = tưởng nhầm; **又** (đã lặp lại) ≠ **再** (sẽ lặp lại); **就** (sớm) ≠ **才** (muộn).",
+      "Viết phần 1: câu **ngắn, đúng, hợp tranh, có dấu câu** là đủ an toàn."
+    ],
+    "phrases": [
+      {
+        "text": "我看了两个电影。",
+        "pinyin": "Wǒ kànle liǎng ge diànyǐng.",
+        "translation": "Tôi đã xem hai bộ phim."
+      },
+      {
+        "text": "我还没去过北京。",
+        "pinyin": "Wǒ hái méi qùguo Běijīng.",
+        "translation": "Tôi chưa từng đến Bắc Kinh."
+      },
+      {
+        "text": "门开着呢，请进。",
+        "pinyin": "Mén kāizhe ne, qǐng jìn.",
+        "translation": "Cửa đang mở đấy, mời vào."
+      },
+      {
+        "text": "哥哥比我高一点儿。",
+        "pinyin": "Gēge bǐ wǒ gāo yìdiǎnr.",
+        "translation": "Anh tôi cao hơn tôi một chút."
+      },
+      {
+        "text": "他汉语说得很流利。",
+        "pinyin": "Tā Hànyǔ shuō de hěn liúlì.",
+        "translation": "Anh ấy nói tiếng Trung rất lưu loát."
+      },
+      {
+        "text": "请你再说一遍。",
+        "pinyin": "Qǐng nǐ zài shuō yí biàn.",
+        "translation": "Bạn vui lòng nói lại một lần."
+      },
+      {
+        "text": "我昨天在图书馆看了一下午书。",
+        "pinyin": "Wǒ zuótiān zài túshūguǎn kànle yí xiàwǔ shū.",
+        "translation": "Hôm qua tôi đọc sách cả buổi chiều ở thư viện."
+      },
+      {
+        "text": "原来是你啊，我还以为是老师呢。",
+        "pinyin": "Yuánlái shì nǐ a, wǒ hái yǐwéi shì lǎoshī ne.",
+        "translation": "Hóa ra là bạn, tôi cứ tưởng là thầy giáo."
+      }
+    ]
+  }
+}

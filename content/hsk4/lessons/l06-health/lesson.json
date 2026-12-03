@@ -1,0 +1,832 @@
+{
+  "id": "l06-health",
+  "objectives": [
+    "Dùng đúng ba động lượng từ **场、顿、趟** và đặt chúng đúng vị trí trong câu.",
+    "Diễn tả mức độ cao bằng bổ ngữ **…死了** và **…得(很)厉害**; phỏng đoán bằng **也许** và **恐怕**.",
+    "Nói điều kiện và hậu quả bằng **要是…就…**, **…，否则…** và cấu trúc ghép **要是…就…，否则…**.",
+    "Nắm 51 từ về cơ thể, triệu chứng, khám chữa bệnh và thói quen sống lành mạnh; tránh bẫy từ Hán Việt (大夫, 厉害, 困, 卫生).",
+    "Làm quen **Viết P1** (đặt câu với từ cho sẵn) và viết đoạn **≥ 80 chữ** về cách giữ gìn sức khỏe (Viết P2).",
+    "Trả lời miệng dạng **回答问题** về áp lực và cách thư giãn."
+  ],
+  "warmUp": "Lần gần nhất bạn bị ốm là khi nào? Hãy thử nghĩ cách nói bằng tiếng Trung: \"Tôi **đi** bệnh viện **một chuyến**\", \"đầu đau **chết đi được**\", \"**nếu** không nghỉ ngơi **thì** bệnh sẽ nặng thêm\". Bạn nói được câu nào rồi?",
+  "vocab": [
+    {
+      "id": "l06-v01",
+      "word": "场",
+      "pos": "m",
+      "pinyin": "chǎng",
+      "hanViet": "trường",
+      "meaning": "lượng từ cho trận mưa, trận ốm (đọc cháng), buổi chiếu, trận đấu (đọc chǎng)",
+      "example": "昨天晚上下了一场大雨，很多人都感冒了。",
+      "exampleTranslation": "Tối qua mưa một trận lớn, nhiều người bị cảm.",
+      "collocations": [
+        "一场雨",
+        "一场比赛"
+      ]
+    },
+    {
+      "id": "l06-v02",
+      "word": "打针",
+      "pos": "v",
+      "pinyin": "dǎzhēn",
+      "hanViet": "đả châm",
+      "meaning": "tiêm, chích (động từ li hợp: 打了一针)",
+      "example": "我小时候最怕打针了。",
+      "exampleTranslation": "Hồi nhỏ tôi sợ tiêm nhất.",
+      "collocations": [
+        "给病人打针",
+        "打了一针"
+      ]
+    },
+    {
+      "id": "l06-v03",
+      "word": "大夫",
+      "pos": "n",
+      "pinyin": "dàifu",
+      "hanViet": "đại phu",
+      "meaning": "bác sĩ (khẩu ngữ, = 医生); chú ý đọc dàifu",
+      "example": "大夫让我多喝水、多休息。",
+      "exampleTranslation": "Bác sĩ bảo tôi uống nhiều nước, nghỉ ngơi nhiều.",
+      "collocations": [
+        "看大夫",
+        "王大夫"
+      ]
+    },
+    {
+      "id": "l06-v04",
+      "word": "肚子",
+      "pos": "n",
+      "pinyin": "dùzi",
+      "hanViet": "đỗ tử",
+      "meaning": "bụng",
+      "example": "我肚子疼，可能是吃坏了东西。",
+      "exampleTranslation": "Tôi đau bụng, có lẽ do ăn phải đồ hỏng.",
+      "collocations": [
+        "肚子疼",
+        "肚子饿"
+      ]
+    },
+    {
+      "id": "l06-v05",
+      "word": "顿",
+      "pos": "m",
+      "pinyin": "dùn",
+      "hanViet": "đốn",
+      "meaning": "lượng từ cho bữa ăn, cho lần phê bình, trách mắng",
+      "example": "你一天应该吃三顿饭。",
+      "exampleTranslation": "Một ngày bạn nên ăn ba bữa.",
+      "collocations": [
+        "一顿饭",
+        "批评了一顿"
+      ]
+    },
+    {
+      "id": "l06-v06",
+      "word": "放松",
+      "pos": "v",
+      "pinyin": "fàngsōng",
+      "hanViet": "phóng tùng",
+      "meaning": "thư giãn, thả lỏng; lơi lỏng",
+      "example": "周末我喜欢听音乐放松一下。",
+      "exampleTranslation": "Cuối tuần tôi thích nghe nhạc thư giãn một chút.",
+      "collocations": [
+        "放松心情",
+        "放松一下"
+      ]
+    },
+    {
+      "id": "l06-v07",
+      "word": "否则",
+      "pos": "conj",
+      "pinyin": "fǒuzé",
+      "hanViet": "phủ tắc",
+      "meaning": "nếu không thì, kẻo",
+      "example": "你快吃药吧，否则病会越来越严重。",
+      "exampleTranslation": "Bạn uống thuốc nhanh đi, nếu không bệnh sẽ ngày càng nặng.",
+      "collocations": [
+        "必须……，否则……",
+        "最好……，否则……"
+      ]
+    },
+    {
+      "id": "l06-v08",
+      "word": "胳膊",
+      "pos": "n",
+      "pinyin": "gēbo",
+      "hanViet": "cách bác",
+      "meaning": "cánh tay",
+      "example": "打篮球的时候，他的胳膊受伤了。",
+      "exampleTranslation": "Lúc chơi bóng rổ, cánh tay anh ấy bị thương.",
+      "collocations": [
+        "左胳膊",
+        "胳膊疼"
+      ]
+    },
+    {
+      "id": "l06-v09",
+      "word": "汗",
+      "pos": "n",
+      "pinyin": "hàn",
+      "hanViet": "hãn",
+      "meaning": "mồ hôi",
+      "example": "跑完步以后，我出了很多汗。",
+      "exampleTranslation": "Chạy bộ xong, tôi ra rất nhiều mồ hôi.",
+      "collocations": [
+        "出汗",
+        "一身汗"
+      ]
+    },
+    {
+      "id": "l06-v10",
+      "word": "护士",
+      "pos": "n",
+      "pinyin": "hùshi",
+      "hanViet": "hộ sĩ",
+      "meaning": "y tá, điều dưỡng",
+      "example": "护士正在给病人量体温。",
+      "exampleTranslation": "Y tá đang đo nhiệt độ cho bệnh nhân.",
+      "collocations": [
+        "护士小姐",
+        "当护士"
+      ]
+    },
+    {
+      "id": "l06-v11",
+      "word": "活",
+      "pos": "v/adj/n",
+      "pinyin": "huó",
+      "hanViet": "hoạt",
+      "meaning": "sống; còn sống; (khẩu ngữ) công việc tay chân",
+      "example": "爷爷今年九十岁了，他说想活到一百岁。",
+      "exampleTranslation": "Ông năm nay chín mươi tuổi, ông nói muốn sống đến một trăm tuổi.",
+      "collocations": [
+        "活到老",
+        "干活"
+      ]
+    },
+    {
+      "id": "l06-v12",
+      "word": "减轻",
+      "pos": "v",
+      "pinyin": "jiǎnqīng",
+      "hanViet": "giảm khinh",
+      "meaning": "giảm nhẹ, làm bớt (áp lực, đau đớn, gánh nặng)",
+      "example": "运动可以帮助我们减轻压力。",
+      "exampleTranslation": "Vận động có thể giúp chúng ta giảm áp lực.",
+      "collocations": [
+        "减轻压力",
+        "减轻负担"
+      ]
+    },
+    {
+      "id": "l06-v13",
+      "word": "健身",
+      "pos": "v",
+      "pinyin": "jiànshēn",
+      "hanViet": "kiện thân",
+      "meaning": "tập thể hình, rèn luyện thân thể",
+      "example": "他每个星期健身三次。",
+      "exampleTranslation": "Anh ấy tập thể hình ba lần mỗi tuần.",
+      "collocations": [
+        "健身运动",
+        "去健身"
+      ]
+    },
+    {
+      "id": "l06-v14",
+      "word": "健身房",
+      "pos": "n",
+      "pinyin": "jiànshēnfáng",
+      "hanViet": "kiện thân phòng",
+      "meaning": "phòng tập (gym)",
+      "example": "我家附近新开了一个健身房。",
+      "exampleTranslation": "Gần nhà tôi mới mở một phòng tập.",
+      "collocations": [
+        "去健身房",
+        "在健身房锻炼"
+      ]
+    },
+    {
+      "id": "l06-v15",
+      "word": "咳",
+      "pos": "v",
+      "pinyin": "ké",
+      "hanViet": "khái",
+      "meaning": "ho",
+      "example": "他咳了一个晚上，没睡好。",
+      "exampleTranslation": "Anh ấy ho cả đêm, ngủ không ngon.",
+      "collocations": [
+        "咳个不停",
+        "咳了几声"
+      ]
+    },
+    {
+      "id": "l06-v16",
+      "word": "咳嗽",
+      "pos": "v",
+      "pinyin": "késou",
+      "hanViet": "khái thấu",
+      "meaning": "ho (cách nói đầy đủ, thông dụng)",
+      "example": "我这两天咳嗽得很厉害。",
+      "exampleTranslation": "Hai hôm nay tôi ho dữ lắm.",
+      "collocations": [
+        "一直咳嗽",
+        "咳嗽药"
+      ]
+    },
+    {
+      "id": "l06-v17",
+      "word": "恐怕",
+      "pos": "adv/v",
+      "pinyin": "kǒngpà",
+      "hanViet": "khủng phạ",
+      "meaning": "e rằng, sợ là (phỏng đoán điều không mong muốn)",
+      "example": "雨下得这么大，恐怕比赛要取消了。",
+      "exampleTranslation": "Mưa to thế này, e là trận đấu phải hủy.",
+      "collocations": [
+        "恐怕不行",
+        "恐怕要迟到"
+      ]
+    },
+    {
+      "id": "l06-v18",
+      "word": "困",
+      "pos": "adj",
+      "pinyin": "kùn",
+      "hanViet": "khốn",
+      "meaning": "buồn ngủ; (động từ) bị kẹt, bị vây",
+      "example": "昨晚没睡好，今天上课特别困。",
+      "exampleTranslation": "Tối qua ngủ không ngon, hôm nay đi học buồn ngủ vô cùng.",
+      "collocations": [
+        "困了",
+        "又困又累"
+      ]
+    },
+    {
+      "id": "l06-v19",
+      "word": "理发",
+      "pos": "v",
+      "pinyin": "lǐfà",
+      "hanViet": "lý phát",
+      "meaning": "cắt tóc (động từ li hợp: 理一次发)",
+      "example": "你的头发太长了，该理发了。",
+      "exampleTranslation": "Tóc bạn dài quá, đến lúc cắt rồi.",
+      "collocations": [
+        "去理发",
+        "理发店"
+      ]
+    },
+    {
+      "id": "l06-v20",
+      "word": "厉害",
+      "pos": "adj",
+      "pinyin": "lìhai",
+      "hanViet": "lệ hại",
+      "meaning": "dữ dội, nghiêm trọng; giỏi, cừ",
+      "example": "我的头疼得厉害，想回家休息。",
+      "exampleTranslation": "Đầu tôi đau dữ quá, muốn về nhà nghỉ.",
+      "collocations": [
+        "疼得厉害",
+        "真厉害"
+      ]
+    },
+    {
+      "id": "l06-v21",
+      "word": "梦",
+      "pos": "n/v",
+      "pinyin": "mèng",
+      "hanViet": "mộng",
+      "meaning": "giấc mơ; mơ",
+      "example": "昨天晚上我做了一个很奇怪的梦。",
+      "exampleTranslation": "Tối qua tôi mơ một giấc mơ rất lạ.",
+      "collocations": [
+        "一个梦",
+        "梦见"
+      ]
+    },
+    {
+      "id": "l06-v22",
+      "word": "难受",
+      "pos": "adj",
+      "pinyin": "nánshòu",
+      "hanViet": "nan thụ",
+      "meaning": "khó chịu (trong người hoặc trong lòng), buồn bực",
+      "example": "我发烧了，全身都很难受。",
+      "exampleTranslation": "Tôi sốt, cả người đều khó chịu.",
+      "collocations": [
+        "身体难受",
+        "心里难受"
+      ]
+    },
+    {
+      "id": "l06-v23",
+      "word": "皮肤",
+      "pos": "n",
+      "pinyin": "pífū",
+      "hanViet": "bì phu",
+      "meaning": "da",
+      "example": "多喝水对皮肤很好。",
+      "exampleTranslation": "Uống nhiều nước rất tốt cho da.",
+      "collocations": [
+        "保护皮肤",
+        "皮肤病"
+      ]
+    },
+    {
+      "id": "l06-v24",
+      "word": "全身",
+      "pos": "n",
+      "pinyin": "quánshēn",
+      "hanViet": "toàn thân",
+      "meaning": "toàn thân, cả người",
+      "example": "爬完山以后，我全身都疼。",
+      "exampleTranslation": "Leo núi xong, tôi đau khắp người.",
+      "collocations": [
+        "全身检查",
+        "全身都是汗"
+      ]
+    },
+    {
+      "id": "l06-v25",
+      "word": "身",
+      "pos": "n/m",
+      "pinyin": "shēn",
+      "hanViet": "thân",
+      "meaning": "thân thể, người; lượng từ cho bộ quần áo, cho mồ hôi (khắp người)",
+      "example": "他跑得出了一身汗。",
+      "exampleTranslation": "Anh ấy chạy đến toát mồ hôi khắp người.",
+      "collocations": [
+        "一身汗",
+        "身上"
+      ]
+    },
+    {
+      "id": "l06-v26",
+      "word": "生",
+      "pos": "v",
+      "pinyin": "shēng",
+      "hanViet": "sinh",
+      "meaning": "sinh, đẻ; mắc (bệnh), nảy sinh",
+      "example": "最近天气变化大，很多孩子生病了。",
+      "exampleTranslation": "Gần đây thời tiết thay đổi nhiều, nhiều trẻ em bị ốm.",
+      "collocations": [
+        "生病",
+        "生孩子"
+      ]
+    },
+    {
+      "id": "l06-v27",
+      "word": "生",
+      "pos": "adj",
+      "pinyin": "shēng",
+      "hanViet": "sinh",
+      "meaning": "sống (chưa nấu chín); lạ, chưa quen",
+      "example": "肚子不舒服的时候，最好别吃生的东西。",
+      "exampleTranslation": "Khi bụng khó chịu, tốt nhất đừng ăn đồ sống.",
+      "collocations": [
+        "生鱼",
+        "生词"
+      ]
+    },
+    {
+      "id": "l06-v28",
+      "word": "生命",
+      "pos": "n",
+      "pinyin": "shēngmìng",
+      "hanViet": "sinh mệnh",
+      "meaning": "sinh mạng, sự sống",
+      "example": "大夫的工作是保护人们的生命。",
+      "exampleTranslation": "Công việc của bác sĩ là bảo vệ sinh mạng con người.",
+      "collocations": [
+        "生命危险",
+        "保护生命"
+      ]
+    },
+    {
+      "id": "l06-v29",
+      "word": "受不了",
+      "pos": "v",
+      "pinyin": "shòubuliǎo",
+      "hanViet": "thụ bất liễu",
+      "meaning": "chịu không nổi",
+      "example": "天气太热了，我真受不了。",
+      "exampleTranslation": "Trời nóng quá, tôi thật sự chịu không nổi.",
+      "collocations": [
+        "热得受不了",
+        "让人受不了"
+      ]
+    },
+    {
+      "id": "l06-v30",
+      "word": "受伤",
+      "pos": "v",
+      "pinyin": "shòushāng",
+      "hanViet": "thụ thương",
+      "meaning": "bị thương",
+      "example": "他踢足球的时候受伤了。",
+      "exampleTranslation": "Anh ấy bị thương khi đá bóng.",
+      "collocations": [
+        "腿受伤了",
+        "受了伤"
+      ]
+    },
+    {
+      "id": "l06-v31",
+      "word": "死",
+      "pos": "v/adj",
+      "pinyin": "sǐ",
+      "hanViet": "tử",
+      "meaning": "chết; (làm bổ ngữ) …chết đi được",
+      "example": "忙了一天，我快累死了。",
+      "exampleTranslation": "Bận cả ngày, tôi sắp mệt chết rồi.",
+      "collocations": [
+        "饿死了",
+        "生和死"
+      ]
+    },
+    {
+      "id": "l06-v32",
+      "word": "躺",
+      "pos": "v",
+      "pinyin": "tǎng",
+      "hanViet": "thảng",
+      "meaning": "nằm",
+      "example": "他一回家就躺在床上休息。",
+      "exampleTranslation": "Anh ấy vừa về nhà là nằm lên giường nghỉ.",
+      "collocations": [
+        "躺下",
+        "躺在床上"
+      ]
+    },
+    {
+      "id": "l06-v33",
+      "word": "趟",
+      "pos": "m",
+      "pinyin": "tàng",
+      "hanViet": "thảng",
+      "meaning": "lượng từ chỉ một chuyến đi (đi rồi về); chuyến xe, chuyến tàu",
+      "example": "我下午要去一趟医院。",
+      "exampleTranslation": "Chiều nay tôi phải đi bệnh viện một chuyến.",
+      "collocations": [
+        "去一趟",
+        "跑一趟"
+      ]
+    },
+    {
+      "id": "l06-v34",
+      "word": "体检",
+      "pos": "v",
+      "pinyin": "tǐjiǎn",
+      "hanViet": "thể kiểm",
+      "meaning": "khám sức khỏe tổng quát",
+      "example": "公司每年都安排员工体检一次。",
+      "exampleTranslation": "Công ty năm nào cũng sắp xếp cho nhân viên khám sức khỏe một lần.",
+      "collocations": [
+        "去体检",
+        "体检结果"
+      ]
+    },
+    {
+      "id": "l06-v35",
+      "word": "体温",
+      "pos": "n",
+      "pinyin": "tǐwēn",
+      "hanViet": "thể ôn",
+      "meaning": "nhiệt độ cơ thể, thân nhiệt",
+      "example": "护士说我的体温有点儿高。",
+      "exampleTranslation": "Y tá nói thân nhiệt của tôi hơi cao.",
+      "collocations": [
+        "量体温",
+        "体温正常"
+      ]
+    },
+    {
+      "id": "l06-v36",
+      "word": "体重",
+      "pos": "n",
+      "pinyin": "tǐzhòng",
+      "hanViet": "thể trọng",
+      "meaning": "cân nặng",
+      "example": "经常锻炼以后，他的体重减轻了五公斤。",
+      "exampleTranslation": "Sau khi tập luyện thường xuyên, cân nặng của anh ấy giảm 5 kg.",
+      "collocations": [
+        "控制体重",
+        "体重增加"
+      ]
+    },
+    {
+      "id": "l06-v37",
+      "word": "痛",
+      "pos": "adj",
+      "pinyin": "tòng",
+      "hanViet": "thống",
+      "meaning": "đau (gần nghĩa 疼, hơi mang tính văn viết); (phó từ) thỏa thích, kịch liệt",
+      "example": "他的腿很痛，走路很慢。",
+      "exampleTranslation": "Chân anh ấy rất đau, đi rất chậm.",
+      "collocations": [
+        "肚子痛",
+        "痛得厉害"
+      ]
+    },
+    {
+      "id": "l06-v38",
+      "word": "头痛",
+      "pos": "adj",
+      "pinyin": "tóutòng",
+      "hanViet": "đầu thống",
+      "meaning": "đau đầu; làm đau đầu, khó giải quyết",
+      "example": "我一熬夜就头痛。",
+      "exampleTranslation": "Tôi hễ thức khuya là đau đầu.",
+      "collocations": [
+        "头痛药",
+        "让人头痛"
+      ]
+    },
+    {
+      "id": "l06-v39",
+      "word": "危险",
+      "pos": "adj/n",
+      "pinyin": "wēixiǎn",
+      "hanViet": "nguy hiểm",
+      "meaning": "nguy hiểm; mối nguy",
+      "example": "开车的时候看手机非常危险。",
+      "exampleTranslation": "Vừa lái xe vừa xem điện thoại rất nguy hiểm.",
+      "collocations": [
+        "很危险",
+        "生命危险"
+      ]
+    },
+    {
+      "id": "l06-v40",
+      "word": "卫生",
+      "pos": "adj/n",
+      "pinyin": "wèishēng",
+      "hanViet": "vệ sinh",
+      "meaning": "sạch sẽ, hợp vệ sinh; việc vệ sinh",
+      "example": "这家饭馆很干净，也很卫生。",
+      "exampleTranslation": "Quán ăn này rất sạch, cũng rất hợp vệ sinh.",
+      "collocations": [
+        "讲卫生",
+        "卫生间"
+      ]
+    },
+    {
+      "id": "l06-v41",
+      "word": "吸",
+      "pos": "v",
+      "pinyin": "xī",
+      "hanViet": "hấp",
+      "meaning": "hít, hút",
+      "example": "请你深深地吸一口气，放松一下。",
+      "exampleTranslation": "Mời bạn hít một hơi thật sâu, thả lỏng một chút.",
+      "collocations": [
+        "吸气",
+        "吸烟"
+      ]
+    },
+    {
+      "id": "l06-v42",
+      "word": "血",
+      "pos": "n",
+      "pinyin": "xiě",
+      "hanViet": "huyết",
+      "meaning": "máu (khẩu ngữ đọc xiě; trong nhiều từ ghép văn viết đọc xuè)",
+      "example": "他的手破了，流了一点儿血。",
+      "exampleTranslation": "Tay anh ấy bị rách, chảy một ít máu.",
+      "collocations": [
+        "流血",
+        "出血"
+      ]
+    },
+    {
+      "id": "l06-v43",
+      "word": "醒",
+      "pos": "v",
+      "pinyin": "xǐng",
+      "hanViet": "tỉnh",
+      "meaning": "thức dậy, tỉnh giấc, tỉnh lại",
+      "example": "我今天早上五点就醒了。",
+      "exampleTranslation": "Sáng nay năm giờ tôi đã tỉnh giấc.",
+      "collocations": [
+        "睡醒",
+        "叫醒"
+      ]
+    },
+    {
+      "id": "l06-v44",
+      "word": "压力",
+      "pos": "n",
+      "pinyin": "yālì",
+      "hanViet": "áp lực",
+      "meaning": "áp lực, sức ép",
+      "example": "考试以前，学生的压力很大。",
+      "exampleTranslation": "Trước kỳ thi, học sinh chịu áp lực rất lớn.",
+      "collocations": [
+        "压力很大",
+        "减轻压力"
+      ]
+    },
+    {
+      "id": "l06-v45",
+      "word": "牙膏",
+      "pos": "n",
+      "pinyin": "yágāo",
+      "hanViet": "nha cao",
+      "meaning": "kem đánh răng",
+      "example": "牙膏用完了，我得去超市买一个新的。",
+      "exampleTranslation": "Hết kem đánh răng rồi, tôi phải đi siêu thị mua tuýp mới.",
+      "collocations": [
+        "一支牙膏",
+        "用牙膏刷牙"
+      ]
+    },
+    {
+      "id": "l06-v46",
+      "word": "严重",
+      "pos": "adj",
+      "pinyin": "yánzhòng",
+      "hanViet": "nghiêm trọng",
+      "meaning": "nghiêm trọng, nặng (bệnh, vấn đề)",
+      "example": "他的病不太严重，休息几天就好了。",
+      "exampleTranslation": "Bệnh của anh ấy không nặng lắm, nghỉ vài ngày là khỏi.",
+      "collocations": [
+        "病得很严重",
+        "严重的问题"
+      ]
+    },
+    {
+      "id": "l06-v47",
+      "word": "养成",
+      "pos": "v",
+      "pinyin": "yǎngchéng",
+      "hanViet": "dưỡng thành",
+      "meaning": "hình thành, rèn được (thói quen)",
+      "example": "我们应该从小养成良好的生活习惯。",
+      "exampleTranslation": "Chúng ta nên rèn thói quen sinh hoạt tốt từ nhỏ.",
+      "collocations": [
+        "养成习惯",
+        "养成好习惯"
+      ]
+    },
+    {
+      "id": "l06-v48",
+      "word": "要是",
+      "pos": "conj",
+      "pinyin": "yàoshi",
+      "hanViet": "yếu thị",
+      "meaning": "nếu, nếu như (khẩu ngữ)",
+      "example": "要是你不舒服，就早点儿回家吧。",
+      "exampleTranslation": "Nếu bạn khó chịu trong người thì về nhà sớm đi.",
+      "collocations": [
+        "要是……就……",
+        "要是……的话"
+      ]
+    },
+    {
+      "id": "l06-v49",
+      "word": "也许",
+      "pos": "adv",
+      "pinyin": "yěxǔ",
+      "hanViet": "dã hứa",
+      "meaning": "có lẽ, có thể",
+      "example": "他今天没来上课，也许是生病了。",
+      "exampleTranslation": "Hôm nay cậu ấy không đi học, có lẽ là bị ốm.",
+      "collocations": [
+        "也许会",
+        "也许是"
+      ]
+    },
+    {
+      "id": "l06-v50",
+      "word": "正常",
+      "pos": "adj",
+      "pinyin": "zhèngcháng",
+      "hanViet": "chính thường",
+      "meaning": "bình thường (đúng mức, không có gì bất thường)",
+      "example": "检查结果很正常，你不用担心。",
+      "exampleTranslation": "Kết quả kiểm tra rất bình thường, bạn không cần lo.",
+      "collocations": [
+        "体温正常",
+        "正常生活"
+      ]
+    },
+    {
+      "id": "l06-v51",
+      "word": "做梦",
+      "pos": "v",
+      "pinyin": "zuòmèng",
+      "hanViet": "tố mộng",
+      "meaning": "nằm mơ, chiêm bao (động từ li hợp: 做了一个梦); mơ tưởng",
+      "example": "压力太大的时候，我常常做梦。",
+      "exampleTranslation": "Khi áp lực quá lớn, tôi thường hay nằm mơ.",
+      "collocations": [
+        "做了一个梦",
+        "做梦也没想到"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l06-apply-1",
+      "title": "Viết đoạn văn về cách giữ gìn sức khỏe (Viết P2)",
+      "mode": "writing",
+      "situation": "Câu lạc bộ tiếng Trung đang làm một tờ tin về lối sống lành mạnh. Mỗi thành viên gửi một đoạn ngắn chia sẻ cách mình giữ sức khỏe.",
+      "prompt": "请以\"怎样保持健康\"为题，写一段话，说说你认为应该养成哪些生活习惯，为什么。要求：不少于80字，用上\"要是……，就……\"和\"否则\"。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "要是…就…",
+        "否则"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Có câu mở đầu nêu ý chính (sức khỏe quan trọng ra sao).",
+        "Nêu ít nhất **hai thói quen cụ thể** (ăn uống, ngủ nghỉ, vận động…).",
+        "Dùng đúng **要是…就…**: 就 đứng **sau** chủ ngữ của vế sau.",
+        "Dùng đúng **否则**: vế trước là việc nên/phải làm, vế sau là **hậu quả xấu**.",
+        "Dùng ít nhất 4 từ của bài (养成, 放松, 压力, 健身, 严重, 体检…)."
+      ],
+      "modelAnswer": "我认为健康是最重要的。要保持健康，首先要养成好习惯：每天按时吃三顿饭，晚上不要睡得太晚，否则第二天会又困又难受。其次，应该经常运动。我每个星期去三次健身房，出一身汗以后，压力也减轻了很多。另外，最好每年体检一次。要是发现身体有问题，就要马上去看大夫，否则小病也许会变成大病。",
+      "modelNotes": "**Mở đoạn** nêu quan điểm; **thân đoạn** chia ý bằng 首先 / 其次 / 另外, mỗi ý có việc làm cụ thể và lý do; dùng **否则** hai lần đúng chỗ (sau lời khuyên, trước hậu quả xấu) và **要是…就…**. Từ của bài: 养成, 顿, 困, 难受, 健身房, 汗, 压力, 减轻, 体检, 大夫, 也许. Khoảng 120 chữ Hán, đủ yêu cầu 80 chữ.",
+      "theoryTags": [
+        "ZH-GR-YAOSHI-JIU-L06",
+        "ZH-GR-FOUZE-L06",
+        "ZH-VO-L06"
+      ]
+    },
+    {
+      "id": "l06-apply-2",
+      "title": "Trả lời câu hỏi về áp lực và cách thư giãn (回答问题)",
+      "mode": "speaking",
+      "situation": "Bạn đang luyện phần 回答问题 của đề nói. Phần này có 2 câu hỏi, mỗi câu nói trong khoảng 2 phút sau thời gian chuẩn bị. Ở đây bạn luyện một câu.",
+      "prompt": "你觉得现在年轻人的压力大吗？压力大的时候，你一般怎么放松？请说说你的看法和经验。",
+      "checklist": [
+        "Trả lời **thẳng câu hỏi** ngay câu đầu (压力大不大).",
+        "Nêu nguyên nhân gây áp lực (学习、工作、考试…).",
+        "Kể ít nhất **hai cách thư giãn** và tác dụng của chúng.",
+        "Dùng được ít nhất 2 cấu trúc của bài (要是…就…, …死了, …得厉害, 也许, 否则).",
+        "Có câu kết đưa ra lời khuyên; cố gắng nói liền mạch gần đủ thời gian."
+      ],
+      "modelAnswer": "我觉得现在很多年轻人的压力都很大。上学的时候要准备考试，工作以后又担心做得不够好。有的人压力大得睡不着觉，有的人经常头痛。我自己也一样。去年找工作的时候，我紧张得厉害，晚上常常做梦，白天又困又累。后来我找到了几个放松的办法。第一个办法是运动。我常去健身房，或者在公园跑步。虽然跑完步累死了，但是出一身汗以后，心情会好很多。第二个办法是跟朋友聊天。要是我有不高兴的事，就给好朋友打电话，说出来以后就没那么难受了。第三个办法是好好睡一觉。也许这些办法很简单，但是对我很有用。最后我想说，压力大的时候一定要想办法放松，否则身体和心情都会出问题。",
+      "modelNotes": "Cấu trúc **quan điểm → nguyên nhân → trải nghiệm riêng → ba cách thư giãn → lời khuyên**. Có từ nối rõ (后来, 第一, 第二, 最后) nên người nghe dễ theo dõi, và dùng tự nhiên các cấu trúc của bài: 紧张得厉害, 累死了, 要是…就…, 也许, 否则.",
+      "theoryTags": [
+        "ZH-GR-COMP-SILE-LIHAI-L06",
+        "ZH-GR-FOUZE-L06",
+        "ZH-VO-L06"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**场** (một trận/đợt: 一场雨, 一场病, 一场比赛), **顿** (bữa ăn, trận mắng: 一顿饭, 批评了一顿), **趟** (một chuyến đi: 去一趟医院).",
+      "**Adj / động từ tâm lý + 死了** (累死了) và **+ 得(很)厉害** (疼得厉害); trước 死了 không thêm 很, 非常.",
+      "**也许** = có lẽ (trung tính); **恐怕** = e rằng (điều không mong muốn, hoặc nói giảm nhẹ).",
+      "**要是…(的话)，(chủ ngữ) 就…**: 就 đứng sau chủ ngữ.",
+      "**…，否则…**: làm việc này, kẻo xảy ra hậu quả kia; không thêm 如果不 sau 否则.",
+      "Từ dễ nhầm: **大夫** (dàifu = bác sĩ), **厉害** (dữ dội / giỏi), **困** (buồn ngủ), **卫生** (sạch sẽ, vệ sinh).",
+      "Viết P1: một câu **ngắn, đủ chủ – vị**, dùng đúng từ cho sẵn, khớp với tranh, có dấu câu."
+    ],
+    "phrases": [
+      {
+        "text": "我下午得去一趟医院。",
+        "pinyin": "Wǒ xiàwǔ děi qù yí tàng yīyuàn.",
+        "translation": "Chiều nay tôi phải đi bệnh viện một chuyến."
+      },
+      {
+        "text": "我的肚子疼得厉害。",
+        "pinyin": "Wǒ de dùzi téng de lìhai.",
+        "translation": "Bụng tôi đau dữ lắm."
+      },
+      {
+        "text": "今天忙了一天，累死了。",
+        "pinyin": "Jīntiān mángle yì tiān, lèi sǐ le.",
+        "translation": "Hôm nay bận cả ngày, mệt chết đi được."
+      },
+      {
+        "text": "他也许感冒了。",
+        "pinyin": "Tā yěxǔ gǎnmào le.",
+        "translation": "Có lẽ anh ấy bị cảm rồi."
+      },
+      {
+        "text": "恐怕我今天不能去上班了。",
+        "pinyin": "Kǒngpà wǒ jīntiān bù néng qù shàngbān le.",
+        "translation": "E là hôm nay tôi không đi làm được."
+      },
+      {
+        "text": "要是你发烧了，就去看大夫吧。",
+        "pinyin": "Yàoshi nǐ fāshāo le, jiù qù kàn dàifu ba.",
+        "translation": "Nếu bạn bị sốt thì đi khám bác sĩ đi."
+      },
+      {
+        "text": "你得好好休息，否则病会更严重。",
+        "pinyin": "Nǐ děi hǎohāo xiūxi, fǒuzé bìng huì gèng yánzhòng.",
+        "translation": "Bạn phải nghỉ ngơi cho tốt, nếu không bệnh sẽ nặng hơn."
+      },
+      {
+        "text": "运动可以减轻压力。",
+        "pinyin": "Yùndòng kěyǐ jiǎnqīng yālì.",
+        "translation": "Vận động có thể giảm áp lực."
+      }
+    ]
+  }
+}

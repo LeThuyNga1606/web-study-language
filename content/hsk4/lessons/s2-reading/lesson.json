@@ -1,0 +1,526 @@
+{
+  "id": "s2-reading",
+  "objectives": [
+    "Phân bổ **30 phút cho 32 câu** theo mốc gợi ý 6 – 22 – 29 phút và không bỏ trống câu nào.",
+    "Làm **Đọc phần 1** theo từ loại và kết hợp từ, nhận ra và loại **từ gây nhiễu** trong ngân hàng 6 từ.",
+    "Trả lời câu hỏi **★** (ý chính, chi tiết, suy luận) ở đoạn ngắn và đoạn dài nhiều câu hỏi.",
+    "Làm **Đọc phần 3**: điền câu vào bài nhờ liên từ, đại từ chỉ lại và mạch ý.",
+    "Đoán nghĩa từ mới bằng chữ đã biết, bộ thủ và manh mối ngữ cảnh.",
+    "Hiểu và dùng được **30 từ nối, từ chỉ quan hệ logic** hay gặp trong bài đọc."
+  ],
+  "warmUp": "Đọc câu này trong 5 giây: 「他虽然很忙，却每天都给妈妈打电话。」 Anh ấy có gọi điện cho mẹ không? Từ nào cho bạn biết hai vế trái chiều nhau? Trong bài này bạn sẽ học cách dựa vào những từ như vậy để đọc nhanh mà vẫn đúng.",
+  "vocab": [
+    {
+      "id": "s2-v01",
+      "word": "由于",
+      "pos": "prep/conj",
+      "pinyin": "yóuyú",
+      "hanViet": "do ư",
+      "meaning": "do, bởi vì (trang trọng, nêu nguyên nhân)",
+      "example": "由于天气不好，飞机晚了两个小时。",
+      "exampleTranslation": "Do thời tiết xấu, máy bay trễ hai tiếng.",
+      "collocations": [
+        "由于…的原因",
+        "由于…，因此…"
+      ]
+    },
+    {
+      "id": "s2-v02",
+      "word": "因此",
+      "pos": "conj",
+      "pinyin": "yīncǐ",
+      "hanViet": "nhân thử",
+      "meaning": "vì vậy, do đó",
+      "example": "他每天练习，因此进步很快。",
+      "exampleTranslation": "Ngày nào anh ấy cũng luyện, vì vậy tiến bộ rất nhanh.",
+      "collocations": [
+        "由于…因此…",
+        "也因此"
+      ]
+    },
+    {
+      "id": "s2-v03",
+      "word": "于是",
+      "pos": "conj",
+      "pinyin": "yúshì",
+      "hanViet": "ư thị",
+      "meaning": "thế là, bèn",
+      "example": "外面下雨了，于是我们决定在家看电影。",
+      "exampleTranslation": "Trời mưa, thế là chúng tôi quyết định ở nhà xem phim.",
+      "collocations": [
+        "…，于是就…",
+        "于是决定"
+      ]
+    },
+    {
+      "id": "s2-v04",
+      "word": "既然",
+      "pos": "conj",
+      "pinyin": "jìrán",
+      "hanViet": "ký nhiên",
+      "meaning": "đã… (thì…)",
+      "example": "既然你不舒服，就早点儿回去休息吧。",
+      "exampleTranslation": "Bạn đã không khỏe thì về nghỉ sớm đi.",
+      "collocations": [
+        "既然…就…",
+        "既然如此"
+      ]
+    },
+    {
+      "id": "s2-v05",
+      "word": "结果",
+      "pos": "n/conj",
+      "pinyin": "jiéguǒ",
+      "hanViet": "kết quả",
+      "meaning": "kết quả; rốt cuộc",
+      "example": "我以为很快就能做完，结果花了一天。",
+      "exampleTranslation": "Tôi tưởng làm xong nhanh, rốt cuộc mất cả ngày.",
+      "collocations": [
+        "考试结果",
+        "结果发现"
+      ]
+    },
+    {
+      "id": "s2-v06",
+      "word": "原因",
+      "pos": "n",
+      "pinyin": "yuányīn",
+      "hanViet": "nguyên nhân",
+      "meaning": "nguyên nhân, lý do",
+      "example": "他迟到的原因是路上堵车。",
+      "exampleTranslation": "Lý do anh ấy đến muộn là tắc đường.",
+      "collocations": [
+        "主要原因",
+        "找出原因"
+      ]
+    },
+    {
+      "id": "s2-v07",
+      "word": "目的",
+      "pos": "n",
+      "pinyin": "mùdì",
+      "hanViet": "mục đích",
+      "meaning": "mục đích",
+      "example": "我学汉语的目的是去中国工作。",
+      "exampleTranslation": "Mục đích tôi học tiếng Trung là sang Trung Quốc làm việc.",
+      "collocations": [
+        "…的目的是…",
+        "达到目的"
+      ]
+    },
+    {
+      "id": "s2-v08",
+      "word": "然而",
+      "pos": "conj",
+      "pinyin": "rán'ér",
+      "hanViet": "nhiên nhi",
+      "meaning": "tuy nhiên (văn viết)",
+      "example": "他准备了很久，然而还是没有成功。",
+      "exampleTranslation": "Anh ấy chuẩn bị rất lâu, tuy nhiên vẫn không thành công.",
+      "collocations": [
+        "然而事实上",
+        "然而问题是"
+      ]
+    },
+    {
+      "id": "s2-v09",
+      "word": "不过",
+      "pos": "conj",
+      "pinyin": "búguò",
+      "hanViet": "bất quá",
+      "meaning": "nhưng, có điều",
+      "example": "这件衣服很好看，不过有点儿贵。",
+      "exampleTranslation": "Chiếc áo này đẹp, có điều hơi đắt.",
+      "collocations": [
+        "…，不过…",
+        "不过话说回来"
+      ]
+    },
+    {
+      "id": "s2-v10",
+      "word": "却",
+      "pos": "adv",
+      "pinyin": "què",
+      "hanViet": "khước",
+      "meaning": "lại, thế mà (đứng sau chủ ngữ)",
+      "example": "大家都走了，他却还在工作。",
+      "exampleTranslation": "Mọi người về hết, anh ấy lại vẫn làm việc.",
+      "collocations": [
+        "虽然…却…",
+        "却发现"
+      ]
+    },
+    {
+      "id": "s2-v11",
+      "word": "尽管",
+      "pos": "conj/adv",
+      "pinyin": "jǐnguǎn",
+      "hanViet": "tận quản",
+      "meaning": "mặc dù; cứ (làm) đi",
+      "example": "尽管很忙，她还是每天锻炼身体。",
+      "exampleTranslation": "Mặc dù rất bận, cô ấy vẫn tập thể dục mỗi ngày.",
+      "collocations": [
+        "尽管…但是…",
+        "尽管说"
+      ]
+    },
+    {
+      "id": "s2-v12",
+      "word": "即使",
+      "pos": "conj",
+      "pinyin": "jíshǐ",
+      "hanViet": "tức sử",
+      "meaning": "cho dù (giả định)",
+      "example": "即使明天下雨，比赛也要进行。",
+      "exampleTranslation": "Cho dù ngày mai mưa, trận đấu vẫn diễn ra.",
+      "collocations": [
+        "即使…也…",
+        "即使这样"
+      ]
+    },
+    {
+      "id": "s2-v13",
+      "word": "无论",
+      "pos": "conj",
+      "pinyin": "wúlùn",
+      "hanViet": "vô luận",
+      "meaning": "bất kể, dù",
+      "example": "无论工作多忙，他都会给父母打电话。",
+      "exampleTranslation": "Dù công việc bận đến đâu, anh ấy cũng gọi điện cho bố mẹ.",
+      "collocations": [
+        "无论…都…",
+        "无论如何"
+      ]
+    },
+    {
+      "id": "s2-v14",
+      "word": "不管",
+      "pos": "conj",
+      "pinyin": "bùguǎn",
+      "hanViet": "bất quản",
+      "meaning": "bất kể (khẩu ngữ)",
+      "example": "不管你去不去，我都要去。",
+      "exampleTranslation": "Bất kể bạn đi hay không, tôi vẫn đi.",
+      "collocations": [
+        "不管…都…",
+        "不管怎么样"
+      ]
+    },
+    {
+      "id": "s2-v15",
+      "word": "否则",
+      "pos": "conj",
+      "pinyin": "fǒuzé",
+      "hanViet": "phủ tắc",
+      "meaning": "nếu không thì",
+      "example": "快点儿走吧，否则就来不及了。",
+      "exampleTranslation": "Đi nhanh lên, nếu không thì không kịp.",
+      "collocations": [
+        "要…，否则…",
+        "否则就会"
+      ]
+    },
+    {
+      "id": "s2-v16",
+      "word": "并且",
+      "pos": "conj",
+      "pinyin": "bìngqiě",
+      "hanViet": "tịnh thả",
+      "meaning": "đồng thời, hơn nữa",
+      "example": "他接受了这份工作，并且做得很好。",
+      "exampleTranslation": "Anh ấy nhận công việc này và còn làm rất tốt.",
+      "collocations": [
+        "…并且…",
+        "不但…并且…"
+      ]
+    },
+    {
+      "id": "s2-v17",
+      "word": "此外",
+      "pos": "conj",
+      "pinyin": "cǐwài",
+      "hanViet": "thử ngoại",
+      "meaning": "ngoài ra",
+      "example": "他会说英语，此外还会一点儿法语。",
+      "exampleTranslation": "Anh ấy nói được tiếng Anh, ngoài ra còn biết chút tiếng Pháp.",
+      "collocations": [
+        "此外还…",
+        "此外，也…"
+      ]
+    },
+    {
+      "id": "s2-v18",
+      "word": "另外",
+      "pos": "conj/pron",
+      "pinyin": "lìngwài",
+      "hanViet": "lánh ngoại",
+      "meaning": "ngoài ra; (cái) khác",
+      "example": "我要买一本词典，另外还要买几支笔。",
+      "exampleTranslation": "Tôi cần mua một quyển từ điển, ngoài ra mua thêm mấy cây bút.",
+      "collocations": [
+        "另外一个",
+        "另外还要"
+      ]
+    },
+    {
+      "id": "s2-v19",
+      "word": "甚至",
+      "pos": "conj",
+      "pinyin": "shènzhì",
+      "hanViet": "thậm chí",
+      "meaning": "thậm chí",
+      "example": "他忙得很，甚至没时间吃午饭。",
+      "exampleTranslation": "Anh ấy bận lắm, thậm chí không có thời gian ăn trưa.",
+      "collocations": [
+        "甚至连…都…",
+        "甚至还"
+      ]
+    },
+    {
+      "id": "s2-v20",
+      "word": "同时",
+      "pos": "n/conj",
+      "pinyin": "tóngshí",
+      "hanViet": "đồng thời",
+      "meaning": "đồng thời, cùng lúc",
+      "example": "运动可以锻炼身体，同时也能让人放松。",
+      "exampleTranslation": "Vận động rèn luyện cơ thể, đồng thời giúp thư giãn.",
+      "collocations": [
+        "同时也…",
+        "在…的同时"
+      ]
+    },
+    {
+      "id": "s2-v21",
+      "word": "首先",
+      "pos": "adv",
+      "pinyin": "shǒuxiān",
+      "hanViet": "thủ tiên",
+      "meaning": "trước hết, thứ nhất",
+      "example": "首先要看清题目，然后再回答。",
+      "exampleTranslation": "Trước hết phải đọc rõ đề, sau đó mới trả lời.",
+      "collocations": [
+        "首先…其次…",
+        "首先要"
+      ]
+    },
+    {
+      "id": "s2-v22",
+      "word": "其次",
+      "pos": "pron",
+      "pinyin": "qícì",
+      "hanViet": "kỳ thứ",
+      "meaning": "thứ hai, tiếp theo",
+      "example": "首先价格不贵，其次质量也很好。",
+      "exampleTranslation": "Thứ nhất giá không đắt, thứ hai chất lượng cũng tốt.",
+      "collocations": [
+        "首先…其次…",
+        "其次是"
+      ]
+    },
+    {
+      "id": "s2-v23",
+      "word": "其中",
+      "pos": "n",
+      "pinyin": "qízhōng",
+      "hanViet": "kỳ trung",
+      "meaning": "trong đó",
+      "example": "班里有三十个学生，其中十个是留学生。",
+      "exampleTranslation": "Lớp có ba mươi học sinh, trong đó mười người là du học sinh.",
+      "collocations": [
+        "其中之一",
+        "其中有"
+      ]
+    },
+    {
+      "id": "s2-v24",
+      "word": "此",
+      "pos": "pron",
+      "pinyin": "cǐ",
+      "hanViet": "thử",
+      "meaning": "này, điều này (văn viết)",
+      "example": "他从此养成了早起的习惯。",
+      "exampleTranslation": "Từ đó anh ấy hình thành thói quen dậy sớm.",
+      "collocations": [
+        "因此",
+        "从此"
+      ]
+    },
+    {
+      "id": "s2-v25",
+      "word": "例如",
+      "pos": "v",
+      "pinyin": "lìrú",
+      "hanViet": "lệ như",
+      "meaning": "ví dụ như",
+      "example": "我喜欢很多运动，例如游泳、打球。",
+      "exampleTranslation": "Tôi thích nhiều môn thể thao, ví dụ bơi, chơi bóng.",
+      "collocations": [
+        "例如…等",
+        "再例如"
+      ]
+    },
+    {
+      "id": "s2-v26",
+      "word": "相反",
+      "pos": "adj/conj",
+      "pinyin": "xiāngfǎn",
+      "hanViet": "tương phản",
+      "meaning": "trái lại; trái ngược",
+      "example": "他没有生气，相反，还笑了起来。",
+      "exampleTranslation": "Anh ấy không giận, trái lại còn bật cười.",
+      "collocations": [
+        "相反的意见",
+        "正好相反"
+      ]
+    },
+    {
+      "id": "s2-v27",
+      "word": "实际上",
+      "pos": "adv",
+      "pinyin": "shíjìshàng",
+      "hanViet": "thực tế thượng",
+      "meaning": "thực ra, trên thực tế",
+      "example": "这道题看起来很难，实际上很简单。",
+      "exampleTranslation": "Câu này trông khó, thực ra rất đơn giản.",
+      "collocations": [
+        "看起来…实际上…",
+        "实际上并不"
+      ]
+    },
+    {
+      "id": "s2-v28",
+      "word": "原来",
+      "pos": "adv/adj",
+      "pinyin": "yuánlái",
+      "hanViet": "nguyên lai",
+      "meaning": "hóa ra; vốn, ban đầu",
+      "example": "原来你也住在这儿啊！",
+      "exampleTranslation": "Hóa ra bạn cũng sống ở đây!",
+      "collocations": [
+        "原来如此",
+        "原来的计划"
+      ]
+    },
+    {
+      "id": "s2-v29",
+      "word": "仅",
+      "pos": "adv",
+      "pinyin": "jǐn",
+      "hanViet": "cận",
+      "meaning": "chỉ",
+      "example": "这次活动仅用了三天就准备好了。",
+      "exampleTranslation": "Hoạt động lần này chỉ mất ba ngày là chuẩn bị xong.",
+      "collocations": [
+        "不仅…还…",
+        "仅有"
+      ]
+    },
+    {
+      "id": "s2-v30",
+      "word": "而",
+      "pos": "conj",
+      "pinyin": "ér",
+      "hanViet": "nhi",
+      "meaning": "mà, còn (nối hai ý)",
+      "example": "哥哥喜欢安静，而弟弟喜欢热闹。",
+      "exampleTranslation": "Anh trai thích yên tĩnh, còn em trai thích náo nhiệt.",
+      "collocations": [
+        "不是…而是…",
+        "为…而…"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "s2-apply-1",
+      "title": "Đọc rồi viết lại ý chính bằng lời của mình",
+      "mode": "writing",
+      "situation": "Bạn cùng lớp chưa kịp đọc đoạn văn dưới đây. Hãy viết lại ý chính và nêu ý kiến của bạn. Đây là cách kiểm tra mình đã hiểu đúng quan hệ giữa các ý, đồng thời luyện Viết phần 2.",
+      "prompt": "请读下面的话，用自己的话写出主要内容，并说说你的看法（不少于80字）：\n很多人喜欢在手机上看文章，因为很方便。然而，手机上的消息太多，人们往往看得很快，看完就忘了。有人建议，重要的文章应该慢慢读，读完以后再想一想它的主要意思。",
+      "register": "formal",
+      "minChars": 80,
+      "mustUse": [
+        "这段话主要说的是…",
+        "然而 / 不过",
+        "因此"
+      ],
+      "checklist": [
+        "Đoạn viết có **từ 80 chữ Hán trở lên**.",
+        "Câu đầu nêu ý chính của đoạn, không chép nguyên cả câu gốc.",
+        "Nêu được cả **mặt tiện lợi**, **vấn đề** và **lời đề nghị**.",
+        "Dùng ít nhất 3 từ nối của bài (然而, 因此, 首先, 其次, 此外…).",
+        "Có một câu nêu ý kiến của riêng bạn kèm lý do."
+      ],
+      "modelAnswer": "这段话主要说的是用手机看文章的好处和问题。用手机阅读很方便，然而消息太多，很多人看得太快，所以记不住内容。因此，有人认为重要的文章应该慢慢看，看完还要想一想。我同意这个看法。首先，认真读才能真正理解；其次，想一想可以帮助我们记得更清楚。以后我打算每天认真读一篇文章。",
+      "modelNotes": "Bố cục: ý chính → vấn đề (然而) → đề nghị (因此) → ý kiến riêng (首先 / 其次). Các từ nối cho thấy rõ quan hệ giữa các ý.",
+      "theoryTags": [
+        "ZH-SK-READ-LONG-S2",
+        "ZH-SK-READ-SENTFILL-S2"
+      ]
+    },
+    {
+      "id": "s2-apply-2",
+      "title": "Nói về cách đọc của bạn (đề nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Luyện dạng trả lời câu hỏi của đề nói. Đề thật cho 2 câu, mỗi câu chuẩn bị 3,5 phút và nói 2 phút. Hãy ghi vài từ khóa rồi nói.",
+      "prompt": "你平时是怎么提高汉语阅读能力的？请说说你的方法。",
+      "register": "informal",
+      "mustUse": [
+        "首先…其次…",
+        "例如",
+        "不过 / 然而"
+      ],
+      "checklist": [
+        "Trả lời thẳng câu hỏi ngay câu đầu.",
+        "Nêu ít nhất **hai** cách, nối bằng **首先… 其次…**.",
+        "Có ví dụ cụ thể bắt đầu bằng **例如** hoặc **比如**.",
+        "Nói một khó khăn bằng **不过** hoặc **然而** và cách bạn giải quyết.",
+        "Có câu kết nhắc lại ý chính."
+      ],
+      "modelAnswer": "为了提高阅读能力，我主要用两个方法。首先，我每天读一篇短文章，例如关于生活或者旅游的内容。读的时候，遇到不认识的词，我不马上查词典，而是先猜一猜它的意思。其次，读完以后，我用自己的话说一说文章主要讲了什么。刚开始的时候，我读得很慢，常常看了后面忘了前面。不过坚持了几个月以后，我的速度快多了，理解得也更清楚了。我觉得学习阅读最重要的是每天坚持，即使每天只读十分钟，时间长了也会有很大的进步。",
+      "modelNotes": "Khung: **câu trả lời chung → 首先 + ví dụ → 其次 → khó khăn (不过) → kết luận**. Có **例如**, **不过** và **即使…也** một cách tự nhiên.",
+      "theoryTags": [
+        "ZH-SK-READ-GUESS-S2",
+        "ZH-SK-READ-SENTFILL-S2"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**30 phút, 32 câu**: mốc gợi ý 6 – 22 – 29; câu khó chọn tạm rồi đi tiếp, phút cuối không bỏ trống.",
+      "**Phần 1**: từ loại → kết hợp từ → đọc lại cả câu; 6 từ cho 5 chỗ, thừa 1 từ gần nghĩa hoặc cùng loại.",
+      "**Câu ★**: đọc câu hỏi trước; đáp án thường đổi cách nói; cẩn thận bẫy trùng chữ, phủ định và từ tuyệt đối.",
+      "**Đoạn dài**: theo khung mở → chuyển (然而, 后来, 其实) → kết (因此); câu ý chính làm sau cùng.",
+      "**Phần 3**: liên từ đi cặp, đại từ chỉ lại, nhân quả, 否则; điền xong đọc lại cả bài.",
+      "**Từ mới**: tách chữ, nhìn bộ thủ, đọc câu giải thích hoặc cặp đối lập; không liên quan thì bỏ qua."
+    ],
+    "phrases": [
+      {
+        "text": "虽然很累，他却不想休息。",
+        "pinyin": "Suīrán hěn lèi, tā què bù xiǎng xiūxi.",
+        "translation": "Tuy rất mệt, anh ấy lại không muốn nghỉ."
+      },
+      {
+        "text": "由于天气不好，因此我们改变了计划。",
+        "pinyin": "Yóuyú tiānqì bù hǎo, yīncǐ wǒmen gǎibiànle jìhuà.",
+        "translation": "Do thời tiết xấu nên chúng tôi đổi kế hoạch."
+      },
+      {
+        "text": "快点儿吧，否则就来不及了。",
+        "pinyin": "Kuài diǎnr ba, fǒuzé jiù láibují le.",
+        "translation": "Nhanh lên đi, nếu không thì không kịp."
+      },
+      {
+        "text": "无论多忙，我每天都看书。",
+        "pinyin": "Wúlùn duō máng, wǒ měi tiān dōu kàn shū.",
+        "translation": "Dù bận đến đâu, ngày nào tôi cũng đọc sách."
+      },
+      {
+        "text": "看起来很难，实际上很简单。",
+        "pinyin": "Kàn qǐlai hěn nán, shíjìshàng hěn jiǎndān.",
+        "translation": "Trông thì khó, thực ra rất đơn giản."
+      }
+    ]
+  }
+}

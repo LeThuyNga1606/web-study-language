@@ -501,11 +501,13 @@ export function SubQuestions({
   value,
   onChange,
   revealed,
+  hidePrompts = false,
 }: {
   questions: Sub[];
   value: Response | undefined;
   onChange: (v: Response) => void;
   revealed: boolean;
+  hidePrompts?: boolean; // phòng thi nghe HSK: câu hỏi chỉ được NGHE, đề chỉ in phương án
 }) {
   const v = (value as Record<string, number> | undefined) ?? {};
   return (
@@ -514,7 +516,7 @@ export function SubQuestions({
         {questions.map((s, n) => (
           <li key={s.id}>
             <p className="font-medium">
-              {n + 1}. <TargetText text={s.prompt} />
+              {n + 1}. {hidePrompts && !revealed ? <span className="text-muted">(nghe câu hỏi)</span> : <TargetText text={s.prompt} />}
             </p>
             <ChoiceList
               options={s.options}

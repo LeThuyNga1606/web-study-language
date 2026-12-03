@@ -1,0 +1,748 @@
+[
+  {
+    "id": "l09-q01",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "从机场到市中心不太远，坐车只要___分钟。",
+    "options": [
+      "二十来个",
+      "二十来",
+      "来二十",
+      "二来十"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "分钟 tự làm lượng từ, không thêm 个.",
+      "2": "来 phải đứng sau con số.",
+      "3": "来 không được chen vào giữa con số 二十."
+    },
+    "explanation": "**Số tròn chục + 来 + đơn vị**: 二十来分钟 (khoảng hai mươi phút).",
+    "theoryTags": [
+      "ZH-GR-LAI-APPROX-L09"
+    ]
+  },
+  {
+    "id": "l09-q02",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "这个假日你出去走走吧，___能认识一些新朋友。",
+    "options": [
+      "舍不得",
+      "怪不得",
+      "恨不得",
+      "说不定"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "舍不得 = không nỡ.",
+      "1": "怪不得 = thảo nào.",
+      "2": "恨不得 = chỉ muốn ngay lập tức, thường nói về mong muốn mạnh của chủ ngữ."
+    },
+    "explanation": "Đoán một kết quả có thể xảy ra sau lời khuyên → **说不定**.",
+    "theoryTags": [
+      "ZH-GR-SHUOBUDING-L09"
+    ]
+  },
+  {
+    "id": "l09-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "我到了景区门口才发现人太多了，___改去附近的公园散步。",
+    "options": [
+      "于是",
+      "即使",
+      "尽管",
+      "否则"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "即使 = cho dù, cần đi với 也.",
+      "2": "尽管 đi với 但是 và đứng ở vế đầu.",
+      "3": "否则 = nếu không thì, nghĩa ngược."
+    },
+    "explanation": "Tình huống đông người dẫn đến hành động đổi chỗ → **于是**.",
+    "theoryTags": [
+      "ZH-GR-YUSHI-L09"
+    ]
+  },
+  {
+    "id": "l09-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "他每年出国不是为了买东西，___为了了解不同的文化。",
+    "options": [
+      "就是",
+      "但是",
+      "而是",
+      "还是"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "不是……就是…… = một trong hai, không hợp khi muốn nêu mục đích thật.",
+      "1": "但是 không ghép với 不是.",
+      "3": "还是 dùng trong câu hỏi lựa chọn hoặc nghĩa \"vẫn\"."
+    },
+    "explanation": "Bác bỏ mục đích mua sắm, nêu mục đích thật → **不是……而是……**.",
+    "theoryTags": [
+      "ZH-GR-BUSHI-ERSHI-L09"
+    ]
+  },
+  {
+    "id": "l09-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "Câu nào có nghĩa “Chỗ đó chẳng có gì đáng chơi”?",
+    "options": [
+      "那个地方玩儿得不好。",
+      "那个地方有很多好玩儿的。",
+      "那个地方不好玩儿什么。",
+      "那个地方没什么好玩儿的。"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Câu này nói việc chơi ở đó không được hay, không có ý \"chẳng có gì đáng chơi\".",
+      "1": "Nghĩa ngược lại: có nhiều thứ vui.",
+      "2": "什么 đặt sai vị trí."
+    },
+    "explanation": "**Chủ đề + 没什么好 + X + 的**.",
+    "theoryTags": [
+      "ZH-GR-YOU-SHENME-HAO-L09"
+    ]
+  },
+  {
+    "id": "l09-q06",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「这次旅行我们一共花了十来天。」 nghĩa là chuyến đi kéo dài khoảng mười ngày.",
+    "answer": true,
+    "explanation": "十来天 = khoảng mười ngày (có thể hơn hoặc kém một chút).",
+    "theoryTags": [
+      "ZH-GR-LAI-APPROX-L09"
+    ]
+  },
+  {
+    "id": "l09-q07",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「下个星期天气好的话，于是我们去海边。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "Đây là giả định về việc chưa xảy ra, không dùng 于是. Nên nói: 下个星期天气好的话，我们就去海边。",
+    "theoryTags": [
+      "ZH-GR-YUSHI-L09"
+    ]
+  },
+  {
+    "id": "l09-q08",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "只是丢了一张车票，有什么好难过___？",
+    "accepted": [
+      "的"
+    ],
+    "explanation": "Mẫu **有什么好 X 的？**: chẳng có gì đáng buồn.",
+    "theoryTags": [
+      "ZH-GR-YOU-SHENME-HAO-L09"
+    ]
+  },
+  {
+    "id": "l09-q09",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "导游还没来，___他在路上遇到什么事了。（có khi, ba chữ）",
+    "accepted": [
+      "说不定"
+    ],
+    "explanation": "**说不定** = có khi, biết đâu: phỏng đoán lý do người hướng dẫn chưa đến.",
+    "theoryTags": [
+      "ZH-GR-SHUOBUDING-L09"
+    ]
+  },
+  {
+    "id": "l09-q10",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "要是护照在国外丢了，应该马上跟___联系。",
+    "options": [
+      "旅馆",
+      "使馆",
+      "大厅",
+      "景区"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Nhà nghỉ không cấp lại hộ chiếu.",
+      "2": "大厅 là một cái sảnh, không phải cơ quan để liên hệ.",
+      "3": "Khu du lịch không xử lý giấy tờ."
+    },
+    "explanation": "Mất hộ chiếu ở nước ngoài → liên hệ **使馆** (đại sứ quán).",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q11",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "没有直接到那儿的航班，我们得在北京___。",
+    "options": [
+      "降落",
+      "安检",
+      "转机",
+      "入住"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "降落 là máy bay hạ cánh; hành khách không dùng 得在北京降落 để nói đổi chuyến.",
+      "1": "安检 không phải việc phát sinh vì không có chuyến thẳng.",
+      "3": "入住 là nhận phòng."
+    },
+    "explanation": "Không có chuyến bay thẳng → phải **转机** (nối chuyến).",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q12",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "我们班有二十来个人去参观。",
+      "说不定他一定在大厅。",
+      "他不是不喜欢旅行，而是工作太忙。",
+      "别担心，没什么好怕的。",
+      "这个城很小，我们走了三来天。"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "「二十来个人」đúng mẫu ước lượng. 「说不定他一定…」sai vì phỏng đoán không đi với 一定. 「不是…而是…」dùng đúng. 「没什么好怕的」đúng. 「三来天」sai vì 三 không phải số tròn chục.",
+    "theoryTags": [
+      "ZH-GR-LAI-APPROX-L09",
+      "ZH-GR-SHUOBUDING-L09",
+      "ZH-GR-BUSHI-ERSHI-L09",
+      "ZH-GR-YOU-SHENME-HAO-L09"
+    ]
+  },
+  {
+    "id": "l09-q13",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "决定",
+      "雨太大了，",
+      "回旅馆休息",
+      "于是",
+      "我们"
+    ],
+    "accepted": [
+      [
+        "雨太大了，",
+        "于是",
+        "我们",
+        "决定",
+        "回旅馆休息"
+      ],
+      [
+        "雨太大了，",
+        "我们",
+        "于是",
+        "决定",
+        "回旅馆休息"
+      ]
+    ],
+    "explanation": "Tình huống đứng trước; **于是** thường mở đầu vế sau, rồi đến chủ ngữ và hành động. Đặt chủ ngữ trước 于是 (我们于是决定…) cũng đúng.",
+    "theoryTags": [
+      "ZH-GR-YUSHI-L09"
+    ]
+  },
+  {
+    "id": "l09-q14",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "而是",
+      "不是机场，",
+      "火车站",
+      "我们现在要去的地方"
+    ],
+    "accepted": [
+      [
+        "我们现在要去的地方",
+        "不是机场，",
+        "而是",
+        "火车站"
+      ]
+    ],
+    "explanation": "**Chủ ngữ + 不是 A，而是 B**.",
+    "theoryTags": [
+      "ZH-GR-BUSHI-ERSHI-L09"
+    ]
+  },
+  {
+    "id": "l09-q15",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "好担心的",
+      "坐国际航班",
+      "什么",
+      "其实没有"
+    ],
+    "accepted": [
+      [
+        "坐国际航班",
+        "其实没有",
+        "什么",
+        "好担心的"
+      ]
+    ],
+    "explanation": "Chủ đề (坐国际航班) đặt trước, sau đó **没有什么好担心的**.",
+    "theoryTags": [
+      "ZH-GR-YOU-SHENME-HAO-L09"
+    ]
+  },
+  {
+    "id": "l09-q16",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺便",
+      "签证",
+      "著名",
+      "错过",
+      "打扰",
+      "景色"
+    ],
+    "prompt": "去这个国家旅行，要提前一个月办___。",
+    "answer": 1,
+    "explanation": "办 + **签证** (làm visa).",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q17",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺便",
+      "签证",
+      "著名",
+      "错过",
+      "打扰",
+      "景色"
+    ],
+    "prompt": "对不起，___您一下，请问安检口在哪儿？",
+    "answer": 4,
+    "explanation": "Câu mở lời lịch sự: **打扰**您一下 (làm phiền một chút).",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q18",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺便",
+      "签证",
+      "著名",
+      "错过",
+      "打扰",
+      "景色"
+    ],
+    "prompt": "快点儿走吧，不然我们会___最后一班车。",
+    "answer": 3,
+    "explanation": "**错过** + chuyến xe = lỡ chuyến.",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q19",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺便",
+      "签证",
+      "著名",
+      "错过",
+      "打扰",
+      "景色"
+    ],
+    "prompt": "这里一年四季的___都不一样，秋天最漂亮。",
+    "answer": 5,
+    "explanation": "Cảnh thay đổi theo mùa → **景色**.",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺便",
+      "签证",
+      "著名",
+      "错过",
+      "打扰",
+      "景色"
+    ],
+    "prompt": "你去大厅的时候，___帮我问问几点吃早饭。",
+    "answer": 0,
+    "explanation": "Nhân tiện làm thêm một việc → **顺便**.",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺利",
+      "快递",
+      "入住",
+      "身份证",
+      "散步",
+      "降落"
+    ],
+    "prompt": "A：您好，我想办理___。\nB：好的，请问您订房间了吗？",
+    "answer": 2,
+    "explanation": "办理 + **入住** (nhận phòng).",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺利",
+      "快递",
+      "入住",
+      "身份证",
+      "散步",
+      "降落"
+    ],
+    "prompt": "A：买了这么多东西，背包里放不下了。\nB：没关系，用___寄回家吧。",
+    "answer": 1,
+    "explanation": "Gửi đồ về nhà → dùng **快递**.",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺利",
+      "快递",
+      "入住",
+      "身份证",
+      "散步",
+      "降落"
+    ],
+    "prompt": "A：吃完晚饭去海边___怎么样？\nB：好啊，海边的夜晚一定很美。",
+    "answer": 4,
+    "explanation": "Ăn tối xong ra biển **散步** (đi dạo).",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q24",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺利",
+      "快递",
+      "入住",
+      "身份证",
+      "散步",
+      "降落"
+    ],
+    "prompt": "A：明天我就要出发去亚洲旅行了。\nB：是吗？祝你一路___！",
+    "answer": 0,
+    "explanation": "Lời chúc: 一路**顺利** (đi đường thuận lợi).",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q25",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺利",
+      "快递",
+      "入住",
+      "身份证",
+      "散步",
+      "降落"
+    ],
+    "prompt": "A：请出示一下您的___。\nB：给您，上面有我的姓名和号码。",
+    "answer": 3,
+    "explanation": "Giấy tờ có họ tên và số, được yêu cầu xuất trình → **身份证**.",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "请带好证件",
+    "passage": "各位旅客请注意：由于天气原因，您乘坐的航班不能按时起飞，预计要晚两个来小时。请大家带好自己的证件和背包，在大厅休息，不要走得太远。开始登机时，我们会再通知您。",
+    "questions": [
+      {
+        "id": "l09-q26-1",
+        "prompt": "★ 根据这段话，旅客应该：",
+        "options": [
+          "马上去登机",
+          "回家等通知",
+          "在大厅等着",
+          "去换另一个航班"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Chuyến bay bị hoãn, chưa bắt đầu lên máy bay.",
+          "1": "Thông báo dặn đừng đi quá xa.",
+          "3": "Không hề nói đổi chuyến."
+        },
+        "explanation": "请大家…在大厅休息，不要走得太远 → ở lại sảnh chờ.",
+        "theoryTags": [
+          "ZH-VO-L09"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l09-q27",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "雨天的收获",
+    "passage": "上个月我和妻子去一个南方小城度假。第三天早晨，我们本来打算去参观那里最著名的景点，可是出门不久就下起了大雨。于是我们走进路边的一家小书店。书店老板很热情，给我们介绍了很多当地的历史，还告诉我们哪里的小吃最好吃。妻子后来说，这次旅行给她印象最深的不是那些著名的景点，而是这家小书店。",
+    "questions": [
+      {
+        "id": "l09-q27-1",
+        "prompt": "★ “我们”为什么走进书店？",
+        "options": [
+          "因为想买旅行用的书",
+          "因为外面下大雨了",
+          "因为认识书店老板",
+          "因为景点关门了"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Không nói họ định mua sách.",
+          "2": "Họ gặp ông chủ sau khi đã vào hiệu sách.",
+          "3": "Không nói điểm tham quan đóng cửa."
+        },
+        "explanation": "下起了大雨。于是我们走进…书店 → vào vì trời mưa to.",
+        "theoryTags": [
+          "ZH-GR-YUSHI-L09"
+        ]
+      },
+      {
+        "id": "l09-q27-2",
+        "prompt": "★ 给妻子印象最深的是：",
+        "options": [
+          "著名的景点",
+          "当地的小吃",
+          "那场大雨",
+          "那家小书店"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đây là ý bị bác bỏ sau 不是.",
+          "1": "Món ăn vặt chỉ được ông chủ giới thiệu.",
+          "2": "Cơn mưa là nguyên nhân vào hiệu sách, không phải ấn tượng sâu nhất."
+        },
+        "explanation": "不是那些著名的景点，**而是**这家小书店.",
+        "theoryTags": [
+          "ZH-GR-BUSHI-ERSHI-L09"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l09-q28",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "第一次坐国际航班",
+    "passage": "很多人第一次坐国际航班时都很紧张，担心听不懂、找不到地方。其实没有什么好担心的。出发前，把护照、签证和机票放在一起；到机场的时间最好比起飞时间早三个小时左右。如果需要转机，下飞机后可以按照机场里的指示牌走，实在找不到，就问问工作人员。只要提前做好准备，一般都能顺利到达目的地。",
+    "questions": [
+      {
+        "id": "l09-q28-1",
+        "prompt": "★ 作者认为第一次坐国际航班：",
+        "options": [
+          "不用太担心",
+          "最好跟导游一起去",
+          "很容易错过航班",
+          "一定要会说外语"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không nhắc đến hướng dẫn viên.",
+          "2": "Tác giả không nói dễ lỡ chuyến.",
+          "3": "Chỉ nói nhiều người lo không nghe hiểu, không nói bắt buộc biết ngoại ngữ."
+        },
+        "explanation": "其实没有什么好担心的 → không cần lo quá.",
+        "theoryTags": [
+          "ZH-GR-YOU-SHENME-HAO-L09"
+        ]
+      },
+      {
+        "id": "l09-q28-2",
+        "prompt": "★ 需要转机时，如果找不到地方，可以：",
+        "options": [
+          "打电话给使馆",
+          "在大厅等着别人来找",
+          "问机场的工作人员",
+          "马上买另一张机票"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đại sứ quán không liên quan đến việc tìm cửa chuyển chuyến.",
+          "1": "Bài không khuyên ngồi chờ.",
+          "3": "Không nhắc đến."
+        },
+        "explanation": "实在找不到，就问问工作人员.",
+        "theoryTags": [
+          "ZH-VO-L09"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l09-q29",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "小王一直想去云南旅行，今年假日终于有时间了。他在网上查了很多景点，[1]。到了那儿的第二天，他发现著名的景区里人特别多，[2]。在村子里，他住在一位老人开的小旅馆里。夜晚，老人给他讲当地的故事；早晨，他一个人到山边散步。回来以后，朋友问他看到了什么美景，他笑着说：“最美的不是风景，[3]。”",
+    "options": [
+      "于是他决定去附近的一个小村子",
+      "做了一个十来天的计划",
+      "而是那里热情的人"
+    ],
+    "answers": [
+      1,
+      0,
+      2
+    ],
+    "explanation": "Chỗ trống đầu: sau việc tra cứu điểm tham quan là lập kế hoạch khoảng mười ngày. Chỗ thứ hai: đông người nên **于是** đổi sang ngôi làng gần đó, khớp với câu tiếp theo 在村子里; câu \"bay về nhà ngay\" mâu thuẫn với phần sau. Chỗ thứ ba: trước đó có **不是**风景, nên chọn câu bắt đầu bằng **而是**.",
+    "theoryTags": [
+      "ZH-GR-LAI-APPROX-L09",
+      "ZH-GR-YUSHI-L09",
+      "ZH-GR-BUSHI-ERSHI-L09"
+    ]
+  },
+  {
+    "id": "l09-q30",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "风景",
+    "sampleAnswers": [
+      "这里的风景真美啊！",
+      "他们一边爬山一边看风景。",
+      "我拍了很多风景照片。"
+    ],
+    "explanation": "Câu nên ngắn, đủ chủ ngữ và vị ngữ. Cách an toàn: nơi chốn + 的风景 + 很/真 + 美.",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q31",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "拍",
+    "sampleAnswers": [
+      "你能帮我们拍一张照片吗？",
+      "她正在给朋友拍照片。",
+      "我在长城上拍了很多照片。"
+    ],
+    "explanation": "**拍 + 照片**; nhờ người khác: 帮我(们)拍一张照片. Nhớ lượng từ 张.",
+    "theoryTags": [
+      "ZH-VO-L09"
+    ]
+  },
+  {
+    "id": "l09-q32",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "hsk4.writing.W2",
+    "prompt": "请写一写你最想去旅行的地方。你为什么想去那儿？打算怎么去？要做哪些准备？（不少于80字）",
+    "minChars": 80,
+    "requiredPoints": [
+      "Nêu nơi muốn đến",
+      "Nêu lý do",
+      "Nêu cách đi và việc cần chuẩn bị"
+    ],
+    "modelAnswers": [
+      {
+        "band": 8,
+        "text": "我最想去的地方是北京。北京是中国的首都，有很多著名的景点，比如长城。我想亲眼看看那里的风景，顺便练习汉语。我打算明年节假日坐飞机去，在那儿玩儿十来天。出发以前，我要办好签证，订好旅馆，还要查一查天气。我相信这一定是一次美好的旅行。",
+        "notes": "Trả lời đủ ba ý của đề, dùng 顺便 và 十来天 tự nhiên, nhiều từ đúng chủ đề (首都, 景点, 签证, 旅馆). Band chỉ là mức ước tính để tự so sánh, không phải thang điểm chính thức."
+      }
+    ],
+    "theoryTags": [
+      "ZH-VO-L09",
+      "ZH-GR-LAI-APPROX-L09"
+    ]
+  }
+]

@@ -1,0 +1,681 @@
+[
+  {
+    "id": "l15-q01",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "A：我今天实在不想做饭了。\nB：___你这么累，我们就出去吃吧。",
+    "options": [
+      "既然",
+      "虽然",
+      "即使",
+      "不但"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "虽然 đi với 但是, không đi với 就.",
+      "2": "即使 đi với 也 và nói chuyện giả định.",
+      "3": "不但 đi với 而且."
+    },
+    "explanation": "Việc B mệt là điều **đã rõ**, vế sau là đề nghị có **就** → **既然**.",
+    "theoryTags": [
+      "ZH-GR-JIRAN-JIU-L15"
+    ]
+  },
+  {
+    "id": "l15-q02",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子是正确的？",
+    "options": [
+      "既然价格这么高，就我们别买了。",
+      "既然价格这么高，所以别买了我们。",
+      "价格这么高既然，我们就别买了。",
+      "既然价格这么高，我们就别买了。"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "就 phải đứng sau chủ ngữ 我们.",
+      "1": "既然 không ghép với 所以, trật tự từ cũng sai.",
+      "2": "既然 không đứng cuối vế."
+    },
+    "explanation": "Mẫu **既然 + sự thật，chủ ngữ + 就 + V**.",
+    "theoryTags": [
+      "ZH-GR-JIRAN-JIU-L15"
+    ]
+  },
+  {
+    "id": "l15-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "A：公司让我周末去上海，可是我真不想去。\nB：这是工作，你___。",
+    "options": [
+      "想去就去，不想去就别去",
+      "去也得去，不去也得去",
+      "去不去都可以",
+      "去了就是去了"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Câu này cho tự do chọn, trái với lý do 这是工作.",
+      "2": "Cũng là cho tự chọn.",
+      "3": "Chỉ nói \"đã đi thì đã đi\", không hợp ngữ cảnh."
+    },
+    "explanation": "Vì là công việc nên không thể từ chối → **去也得去，不去也得去**.",
+    "theoryTags": [
+      "ZH-GR-YEDEI-L15"
+    ]
+  },
+  {
+    "id": "l15-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "A：我怕他不同意我的看法。\nB：他不同意的话，你再跟他商量___。",
+    "options": [
+      "什么的",
+      "得很",
+      "就是了",
+      "不了"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "什么的 dùng sau các ví dụ liệt kê.",
+      "1": "得很 là bổ ngữ mức độ sau tính từ.",
+      "3": "不了 là bổ ngữ khả năng, làm câu thành \"không thể bàn lại\"."
+    },
+    "explanation": "Đưa cách xử lý đơn giản: **……就是了** (cứ bàn lại là được).",
+    "theoryTags": [
+      "ZH-GR-JIUSHILE-L15"
+    ]
+  },
+  {
+    "id": "l15-q05",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「既然你已经决定了，我就不多说了。」 đúng ngữ pháp.",
+    "answer": true,
+    "explanation": "Vế 既然 là sự thật đã xác định, **就** đứng sau chủ ngữ 我.",
+    "theoryTags": [
+      "ZH-GR-JIRAN-JIU-L15"
+    ]
+  },
+  {
+    "id": "l15-q06",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "「这个钱你交也得交，不交也得交。」 nghĩa là người nghe được tự chọn nộp hay không nộp.",
+    "answer": false,
+    "explanation": "Ngược lại: **X也得X，不X也得X** nghĩa là bắt buộc phải làm, không có lựa chọn.",
+    "theoryTags": [
+      "ZH-GR-YEDEI-L15"
+    ]
+  },
+  {
+    "id": "l15-q07",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "你不喜欢这个颜色，换一个就是了。",
+      "这个班他上也得上，不上也得上。",
+      "既然天气不好，就我们明天再去吧。",
+      "钱不够的话，就是了下次买。",
+      "既然来了，就多坐一会儿吧。"
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "\"换一个就是了\", \"上也得上，不上也得上\" và \"既然来了，就多坐一会儿吧\" đúng. \"就我们明天再去\" sai vì 就 phải đứng sau 我们. \"就是了下次买\" sai vì 就是了 phải đứng cuối câu.",
+    "theoryTags": [
+      "ZH-GR-JIRAN-JIU-L15",
+      "ZH-GR-YEDEI-L15",
+      "ZH-GR-JIUSHILE-L15"
+    ]
+  },
+  {
+    "id": "l15-q08",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "这个考试很重要，你参加___得参加，不参加也得参加。（填一个字）",
+    "accepted": [
+      "也"
+    ],
+    "explanation": "Cấu trúc đủ: **X也得X，不X也得X**.",
+    "theoryTags": [
+      "ZH-GR-YEDEI-L15"
+    ]
+  },
+  {
+    "id": "l15-q09",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "有什么不明白的地方，你问我就___了。（填一个字）",
+    "accepted": [
+      "是",
+      "行",
+      "好",
+      "成",
+      "得"
+    ],
+    "explanation": "**问我就是了** = cứ hỏi tôi là được (就行了, 就好了 cũng đúng nghĩa).",
+    "theoryTags": [
+      "ZH-GR-JIUSHILE-L15"
+    ]
+  },
+  {
+    "id": "l15-q10",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "为了让顾客更满意，这家饭馆___了价格，来吃饭的人多了不少。",
+    "options": [
+      "下降",
+      "缺少",
+      "降低",
+      "积累"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "下降 không mang tân ngữ chỉ vật bị làm giảm.",
+      "1": "缺少 là thiếu.",
+      "3": "积累 là tích lũy."
+    },
+    "explanation": "Có người làm giảm và có tân ngữ 价格 → **降低**.",
+    "theoryTags": [
+      "ZH-VO-L15"
+    ]
+  },
+  {
+    "id": "l15-q11",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "这件事看起来很容易，___做起来很难。",
+    "options": [
+      "基本上",
+      "大大",
+      "既然",
+      "实际上"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "基本上 là \"về cơ bản\", không tạo ý đối lập.",
+      "1": "大大 là \"đáng kể\".",
+      "2": "既然 là \"đã… thì\"."
+    },
+    "explanation": "Đối lập giữa vẻ ngoài (看起来) và sự thật → **实际上**.",
+    "theoryTags": [
+      "ZH-VO-L15"
+    ]
+  },
+  {
+    "id": "l15-q12",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "他从来不做计划，___还没到月底，钱就花完了。",
+    "options": [
+      "结果",
+      "总结",
+      "标准",
+      "允许"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "总结 là tổng kết.",
+      "2": "标准 là tiêu chuẩn.",
+      "3": "允许 là cho phép."
+    },
+    "explanation": "**结果** làm liên từ, dẫn đến hậu quả không mong muốn.",
+    "theoryTags": [
+      "ZH-VO-L15"
+    ]
+  },
+  {
+    "id": "l15-q13",
+    "type": "single_choice",
+    "skill": "reading",
+    "difficulty": 3,
+    "prompt": "「我们班原来有四十个人，现在减少到三十个。」 根据这句话，可以知道：",
+    "options": [
+      "现在有七十个人",
+      "现在有三十个人",
+      "现在有十个人",
+      "人数增加了十个"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Số người giảm, không cộng thêm.",
+      "2": "10 là phần giảm đi, không phải số còn lại.",
+      "3": "减少 là giảm, không phải tăng."
+    },
+    "explanation": "**减少到 + số** = giảm còn bấy nhiêu.",
+    "theoryTags": [
+      "ZH-SK-READ-P2-L15"
+    ]
+  },
+  {
+    "id": "l15-q14",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "就",
+      "你",
+      "别买了",
+      "既然不喜欢"
+    ],
+    "accepted": [
+      [
+        "你",
+        "既然不喜欢",
+        "就",
+        "别买了"
+      ],
+      [
+        "既然不喜欢",
+        "你",
+        "就",
+        "别买了"
+      ]
+    ],
+    "explanation": "**(你) 既然…… + 就 + V**: 你既然不喜欢就别买了。",
+    "theoryTags": [
+      "ZH-GR-JIRAN-JIU-L15"
+    ]
+  },
+  {
+    "id": "l15-q15",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "不卖也得卖",
+      "他",
+      "这辆车",
+      "卖也得卖，"
+    ],
+    "accepted": [
+      [
+        "这辆车",
+        "他",
+        "卖也得卖，",
+        "不卖也得卖"
+      ],
+      [
+        "他",
+        "这辆车",
+        "卖也得卖，",
+        "不卖也得卖"
+      ]
+    ],
+    "explanation": "Tân ngữ đưa lên đầu làm chủ đề: **这辆车 + 他 + V也得V，不V也得V**.",
+    "theoryTags": [
+      "ZH-GR-YEDEI-L15"
+    ]
+  },
+  {
+    "id": "l15-q16",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "就是了",
+      "你",
+      "问一下",
+      "向服务员"
+    ],
+    "accepted": [
+      [
+        "你",
+        "向服务员",
+        "问一下",
+        "就是了"
+      ]
+    ],
+    "explanation": "**Chủ ngữ + 向 + người + V + 就是了**: 就是了 đứng cuối câu.",
+    "theoryTags": [
+      "ZH-GR-JIUSHILE-L15"
+    ]
+  },
+  {
+    "id": "l15-q17",
+    "type": "reorder",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "tokens": [
+      "大大",
+      "他的收入",
+      "增加了",
+      "今年"
+    ],
+    "accepted": [
+      [
+        "今年",
+        "他的收入",
+        "大大",
+        "增加了"
+      ],
+      [
+        "他的收入",
+        "今年",
+        "大大",
+        "增加了"
+      ]
+    ],
+    "explanation": "Trạng ngữ thời gian đứng trước hoặc sau chủ ngữ; **大大** đứng ngay trước động từ.",
+    "theoryTags": [
+      "ZH-VO-L15"
+    ]
+  },
+  {
+    "id": "l15-q18",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "收入",
+      "值得",
+      "缺",
+      "标准",
+      "允许",
+      "积累"
+    ],
+    "prompt": "刚工作的时候，重要的不是赚多少钱，而是___经验。",
+    "answer": 5,
+    "explanation": "**积累经验** (tích lũy kinh nghiệm) là kết hợp cố định.",
+    "theoryTags": [
+      "ZH-VO-L15"
+    ]
+  },
+  {
+    "id": "l15-q19",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "收入",
+      "值得",
+      "缺",
+      "标准",
+      "允许",
+      "积累"
+    ],
+    "prompt": "对不起，我们这儿不___抽烟，请您到外面去。",
+    "answer": 4,
+    "explanation": "**不允许** + động từ = không cho phép.",
+    "theoryTags": [
+      "ZH-VO-L15"
+    ]
+  },
+  {
+    "id": "l15-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "收入",
+      "值得",
+      "缺",
+      "标准",
+      "允许",
+      "积累"
+    ],
+    "prompt": "换了工作以后，她每个月的___比以前高多了。",
+    "answer": 0,
+    "explanation": "Sau **每个月的** cần danh từ, và có thể \"cao\" → **收入** (thu nhập).",
+    "theoryTags": [
+      "ZH-VO-L15"
+    ]
+  },
+  {
+    "id": "l15-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "收入",
+      "值得",
+      "缺",
+      "标准",
+      "允许",
+      "积累"
+    ],
+    "prompt": "A：你怎么不买那台电脑了？\nB：我还___两百块钱，下个月再说吧。",
+    "answer": 2,
+    "explanation": "Còn **thiếu** một số tiền cụ thể → **缺**.",
+    "theoryTags": [
+      "ZH-VO-L15"
+    ]
+  },
+  {
+    "id": "l15-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "收入",
+      "值得",
+      "缺",
+      "标准",
+      "允许",
+      "积累"
+    ],
+    "prompt": "A：这个博物馆的票有点儿贵，你觉得呢？\nB：里面的东西很多，我认为___去看看。",
+    "answer": 1,
+    "explanation": "Trước động từ 去看看, ý \"đáng\" → **值得**. Từ **标准** là từ gây nhiễu của cả nhóm.",
+    "theoryTags": [
+      "ZH-VO-L15"
+    ]
+  },
+  {
+    "id": "l15-q23",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文一",
+    "passage": "很多人觉得，只有收入高的人才需要计划怎么花钱。其实不是这样。收入越少，越应该提前做好计划。买东西以前先列一个单子，把需要的和只是喜欢的分开，月底就不容易缺钱了。",
+    "questions": [
+      {
+        "id": "l15-q23-1",
+        "prompt": "★ 这段话主要想告诉我们：",
+        "options": [
+          "收入高的人不用计划花钱",
+          "喜欢的东西都不应该买",
+          "花钱以前应该做好计划",
+          "月底买东西比较便宜"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn không nói người thu nhập cao khỏi cần kế hoạch; đó chỉ là suy nghĩ của nhiều người và bị bác bỏ bằng 其实不是这样.",
+          "1": "Đoạn chỉ bảo **tách riêng** thứ cần và thứ thích, không cấm mua.",
+          "3": "Không có thông tin về giá cuối tháng."
+        },
+        "explanation": "Ý chính ở **收入越少，越应该提前做好计划** và cách làm cụ thể phía sau.",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L15",
+          "ZH-VO-L15"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l15-q24",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文二",
+    "passage": "我们学校对三百名学生的零花钱做了一项调查。结果发现，有百分之六十的人每个月的零花钱在三百元以下。花钱最多的方面是吃东西，其次是买书。只有少数学生会把钱存起来。",
+    "questions": [
+      {
+        "id": "l15-q24-1",
+        "prompt": "★ 根据这项调查，可以知道：",
+        "options": [
+          "多数学生每个月存很多钱",
+          "学生的零花钱主要用来吃东西",
+          "多数学生的零花钱超过三百元",
+          "学生花钱最多的方面是买书"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Ngược lại: chỉ **少数** học sinh để dành tiền.",
+          "2": "60% có tiền tiêu vặt **dưới** 300 tệ (以下).",
+          "3": "Mua sách đứng thứ hai (其次)."
+        },
+        "explanation": "**花钱最多的方面是吃东西**.",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L15"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l15-q25",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文三",
+    "passage": "小王大学毕业以后，在学校旁边开了一家小书店。刚开始，他缺少经验，生意很不好，一天只能卖出几本书。朋友劝他关门，他却说：“既然开了，就要再试一试。”后来他发现，来看书的学生多，买书的少，因为很多学生没有那么多钱。于是他增加了借书的服务，价格很低。半年以后，来店里的人数增加了两倍，买书的人也比以前多了。小王总结说，做生意不能只想着自己要卖什么，还要看别人实际需要什么。",
+    "questions": [
+      {
+        "id": "l15-q25-1",
+        "prompt": "★ 书店刚开始生意不好，一个原因是：",
+        "options": [
+          "小王缺少经验",
+          "书店离学校太远",
+          "朋友不愿意帮忙",
+          "书店每天很早关门"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Hiệu sách ở **ngay cạnh** trường (学校旁边).",
+          "2": "Bạn bè khuyên đóng cửa, đoạn không nói chuyện từ chối giúp.",
+          "3": "Bạn khuyên 关门 (đóng tiệm), không phải đóng cửa sớm mỗi ngày."
+        },
+        "explanation": "**他缺少经验，生意很不好**.",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L15",
+          "ZH-VO-L15"
+        ]
+      },
+      {
+        "id": "l15-q25-2",
+        "prompt": "★ 小王最后明白了什么？",
+        "options": [
+          "书的价格越高越好",
+          "应该听朋友的话关门",
+          "开书店赚钱很容易",
+          "做生意要了解别人的需要"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Anh ấy làm dịch vụ mượn sách giá **thấp**.",
+          "1": "Anh không đóng tiệm và đã cải thiện được.",
+          "2": "Đoạn cho thấy lúc đầu rất khó khăn."
+        },
+        "explanation": "Câu tổng kết: **还要看别人实际需要什么**.",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L15",
+          "ZH-GR-JIRAN-JIU-L15"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l15-q26",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "很多年轻人都有这样的经历：月初刚发工资，觉得自己很有钱；[1]。有人说，这是因为收入太低。实际上，收入增加了以后，[2]。要解决这个问题，可以每次发工资以后先存一部分钱，剩下的再花。开始的时候也许不习惯，[3]。",
+    "options": [
+      "不少人的钱还是不够花",
+      "可是坚持几个月就好了",
+      "还没到月底，钱就花得差不多了"
+    ],
+    "answers": [
+      2,
+      0,
+      1
+    ],
+    "explanation": "Chỗ [1] đối lập với 月初 (đầu tháng) nên nói về cuối tháng đã hết tiền. Chỗ [2] sau 实际上 bác bỏ lý do \"lương thấp\": thu nhập tăng mà nhiều người vẫn không đủ tiêu. Chỗ [3] đáp lại 开始的时候也许不习惯 bằng ý chuyển \"kiên trì vài tháng là quen\".",
+    "theoryTags": [
+      "ZH-VO-L15",
+      "ZH-SK-READ-P2-L15"
+    ]
+  },
+  {
+    "id": "l15-q27",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 2,
+    "word": "赚",
+    "imageAlt": "Một cô gái đang đứng bán hoa quả, tay cầm tiền, vẻ mặt vui.",
+    "sampleAnswers": [
+      "她卖水果赚了不少钱。",
+      "今天生意很好，她赚得很多。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): cô gái bán hoa quả vui vì có tiền. Mẫu an toàn: **Chủ ngữ + làm việc gì + 赚了 + số tiền**.",
+    "theoryTags": [
+      "ZH-VO-L15"
+    ]
+  },
+  {
+    "id": "l15-q28",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "word": "数字",
+    "imageAlt": "Một người đàn ông chăm chú nhìn các con số trên màn hình máy tính.",
+    "sampleAnswers": [
+      "他正在认真地看电脑上的数字。",
+      "这些数字让他很吃惊。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): người đàn ông xem số liệu trên máy tính. Có thể dùng **这些数字** làm chủ ngữ hoặc tân ngữ.",
+    "theoryTags": [
+      "ZH-VO-L15"
+    ]
+  },
+  {
+    "id": "l15-q29",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "prompt": "请以“一次花钱的经历”为题，写一段话，不少于80字。",
+    "minChars": 80,
+    "requiredPoints": [
+      "Nói rõ bạn đã mua gì hoặc tiêu tiền vào việc gì",
+      "Kể kết quả của lần tiêu tiền đó",
+      "Nêu điều bạn rút ra (nên dùng 既然…就…, 值得 hoặc 结果)"
+    ],
+    "modelAnswers": [
+      {
+        "band": 8,
+        "text": "去年年底，商场打折，我看见什么都想买。那天我买了两双鞋和三件衣服，花了差不多一个月的收入。回家以后我才发现，很多东西实际上我并不需要。结果那个月我连吃饭的钱都不够了，只好向姐姐借钱。姐姐对我说：“既然知道错了，下次就先想一想。”现在买东西以前，我都会问自己：这个值得买吗？",
+        "notes": "Đủ ba ý (mua gì, hậu quả, bài học), có **实际上**, **结果**, **既然…就…**, **值得**; hơn 100 chữ."
+      }
+    ],
+    "theoryTags": [
+      "ZH-VO-L15",
+      "ZH-GR-JIRAN-JIU-L15"
+    ]
+  }
+]

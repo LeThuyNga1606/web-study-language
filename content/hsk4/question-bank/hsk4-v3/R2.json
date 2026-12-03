@@ -1,0 +1,822 @@
+[
+  {
+    "id": "hsk-m1-r2-01",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "各位同事：从下个星期开始，公司食堂晚饭的结束时间从六点半推迟到八点，早饭和午饭的时间不变。需要加班的同事，可以先忙完手里的工作再去吃饭。",
+    "questions": [
+      {
+        "id": "hsk-m1-r2-01-1",
+        "prompt": "★ 从下个星期开始，公司食堂：",
+        "options": [
+          "不再提供晚饭",
+          "每天八点开门",
+          "午饭时间变短",
+          "晚饭能晚点儿吃"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bữa tối vẫn có, chỉ lùi giờ kết thúc (结束时间).",
+          "1": "八点 là giờ kết thúc bữa tối, không phải giờ mở cửa.",
+          "2": "Giờ ăn sáng và trưa giữ nguyên (时间不变)."
+        },
+        "explanation": "Thông báo nói 晚饭的结束时间从六点半推迟到八点: bữa tối kết thúc muộn hơn nên có thể ăn muộn hơn.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-r2-02",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "弟弟以前很怕在很多人面前说话，一紧张脸就红。后来他参加了学校的话剧小组，经常上台表演，慢慢地变得大方多了，上个月还主动报名参加了普通话比赛。",
+    "questions": [
+      {
+        "id": "hsk-m1-r2-02-1",
+        "prompt": "★ 弟弟现在：",
+        "options": [
+          "是小组负责人",
+          "比以前自信了",
+          "不再喜欢话剧",
+          "常常紧张脸红"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Không có thông tin cậu phụ trách nhóm kịch.",
+          "2": "Đoạn văn chỉ nói cậu tham gia nhóm kịch và thường lên sân khấu (经常上台表演), không nói hết thích.",
+          "3": "紧张脸红 là chuyện trước đây (以前)."
+        },
+        "explanation": "Cậu em 变得大方多了 và 主动报名参加了普通话比赛, cho thấy đã tự tin hơn trước.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-r2-03",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "王阿姨不工作以后，一点儿也不觉得无聊。她早上去公园散步，下午在小区学画画儿，星期六还去医院帮病人带路。她说现在的生活比上班的时候还有意思。",
+    "questions": [
+      {
+        "id": "hsk-m1-r2-03-1",
+        "prompt": "★ 王阿姨现在的生活：",
+        "options": [
+          "没有变化",
+          "比较辛苦",
+          "十分无聊",
+          "非常丰富"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Cuộc sống đã khác so với hồi đi làm (比上班的时候还有意思).",
+          "1": "Không có chỗ nào nói bà thấy vất vả.",
+          "2": "Đoạn văn nói rõ 一点儿也不觉得无聊."
+        },
+        "explanation": "Bà đi dạo, học vẽ, đến bệnh viện giúp người bệnh và nói 比上班的时候还有意思: cuộc sống rất phong phú.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-r2-04",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "很多人害怕失败，所以不愿意试一试新的事情。其实，每一次失败都能帮助我们发现自己的问题。只要认真总结经验，下一次成功的机会就会更大。",
+    "questions": [
+      {
+        "id": "hsk-m1-r2-04-1",
+        "prompt": "★ 这段话主要想告诉我们：",
+        "options": [
+          "成功主要靠运气",
+          "最好别做新的事情",
+          "失败也有好的作用",
+          "做事以前不用多想"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn văn không nhắc đến may mắn, mà nói cần tổng kết kinh nghiệm (总结经验).",
+          "1": "Tác giả không đồng tình với việc vì sợ thất bại mà không dám thử cái mới.",
+          "3": "Không có lời khuyên làm mà không suy nghĩ."
+        },
+        "explanation": "Căn cứ: 每一次失败都能帮助我们发现自己的问题 và 下一次成功的机会就会更大: thất bại cũng có mặt có ích.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-r2-05",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "各位住户请注意：本楼电梯今天上午九点到十一点进行检查和修理，请大家走楼梯上下楼。行动不方便的老人如果需要帮助，可以给管理办公室打电话。",
+    "questions": [
+      {
+        "id": "hsk-m1-r2-05-1",
+        "prompt": "★ 根据这个通知，今天上午：",
+        "options": [
+          "老人最好别出门",
+          "电梯暂时不能用",
+          "办公室不接电话",
+          "大楼要停水停电"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Thông báo không khuyên người già ở nhà, chỉ nói sẽ hỗ trợ nếu cần.",
+          "2": "Ngược lại, người cần giúp có thể gọi cho văn phòng quản lý (给管理办公室打电话).",
+          "3": "Không hề nhắc đến cắt nước, cắt điện."
+        },
+        "explanation": "Thang máy được 检查和修理 từ 9 đến 11 giờ nên mọi người phải đi thang bộ (请大家走楼梯).",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-r2-06",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "我丈夫做饭有个特点：从来不看时间，放多少盐和糖也全靠感觉。所以同样一个菜，他有时做得特别香，有时却咸得让人受不了。女儿笑着说，吃爸爸做的饭像看比赛，结果很难猜。",
+    "questions": [
+      {
+        "id": "hsk-m1-r2-06-1",
+        "prompt": "★ 丈夫做的菜：",
+        "options": [
+          "花的时间很长",
+          "总是特别咸",
+          "样子很好看",
+          "味道时好时坏"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Anh ấy không xem giờ (从来不看时间), không có ý nấu rất lâu.",
+          "1": "Chỉ 有时 (đôi khi) mới mặn, không phải lúc nào cũng vậy.",
+          "2": "Đoạn văn không nói về hình thức món ăn."
+        },
+        "explanation": "Cùng một món mà 有时做得特别香，有时却咸得让人受不了: mùi vị lúc ngon lúc dở.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-r2-07",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "为了减少塑料垃圾，很多超市不再免费提供塑料袋。刚开始有些顾客觉得很不方便，可是时间长了，越来越多的人出门时会自己带上购物袋。这个小小的改变对保护环境很有好处。",
+    "questions": [
+      {
+        "id": "hsk-m1-r2-07-1",
+        "prompt": "★ 超市的做法使很多人：",
+        "options": [
+          "习惯自带购物袋",
+          "买东西花钱更少",
+          "不愿意去超市了",
+          "开始自己做袋子"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Không có thông tin về việc chi tiêu ít hơn.",
+          "2": "Chỉ là lúc đầu thấy bất tiện (不方便), không nói bỏ đi siêu thị.",
+          "3": "Người ta tự mang túi (自己带), không phải tự làm túi."
+        },
+        "explanation": "Lâu dần 越来越多的人出门时会自己带上购物袋: nhiều người đã quen tự mang túi.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-r2-08",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "中国有句话叫“活到老，学到老”。有些人以为，离开学校以后就不用再学习了。可是社会发展得很快，新的知识和技术越来越多，如果不继续学习，工作和生活中就会遇到很多困难。",
+    "questions": [
+      {
+        "id": "hsk-m1-r2-08-1",
+        "prompt": "★ 这段话主要说的是：",
+        "options": [
+          "老人应该多休息",
+          "应该早点儿参加工作",
+          "人应该一直坚持学习",
+          "科学技术并不重要"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "老 trong câu tục ngữ nói về việc học đến già, không bàn chuyện người già nghỉ ngơi.",
+          "1": "Đoạn văn không khuyên đi làm sớm.",
+          "3": "Ngược lại, tri thức và công nghệ mới ngày càng nhiều nên cần học."
+        },
+        "explanation": "Câu 活到老，学到老 (sống đến già, học đến già) và 如果不继续学习……就会遇到很多困难: phải học suốt đời.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-r2-09",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "很多人学外语时喜欢看外国电视剧，认为这样既轻松又有效。其实，如果只是一边吃零食一边看故事，眼睛一直看着下面的翻译，那么看得再多，听力也很难提高。正确的做法是：选一部内容接近日常生活的电视剧，第一遍先了解故事，第二遍把翻译关掉仔细听，记下常用的句子，然后跟着演员大声地说。",
+    "questions": [
+      {
+        "id": "hsk-m1-r2-09-1",
+        "prompt": "★ 有些人看了很多电视剧，听力却没提高，是因为：",
+        "options": [
+          "看电视剧的时间太少",
+          "选的电视剧太长",
+          "演员说话的速度太快",
+          "只关心故事和翻译"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đoạn văn nói 看得再多 cũng khó tiến bộ, vấn đề không phải xem ít.",
+          "1": "Độ dài của phim không được nhắc tới.",
+          "2": "Không nói diễn viên nói nhanh."
+        },
+        "explanation": "Nguyên nhân nằm ở câu 只是一边吃零食一边看故事，眼睛一直看着下面的翻译: chỉ chú ý cốt truyện và phụ đề dịch, không luyện nghe.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      },
+      {
+        "id": "hsk-m1-r2-09-2",
+        "prompt": "★ 根据这段话，看第二遍的时候应该：",
+        "options": [
+          "关掉翻译仔细听",
+          "先弄清楚故事内容",
+          "一边看一边吃零食",
+          "换一部新的电视剧"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Nắm cốt truyện là việc của lượt xem đầu tiên (第一遍先了解故事).",
+          "2": "Vừa ăn vặt vừa xem là cách làm không hiệu quả được nêu ở đầu đoạn.",
+          "3": "Vẫn xem lại chính bộ phim đó (第二遍), không đổi phim."
+        },
+        "explanation": "Đoạn văn nêu rõ 第二遍把翻译关掉仔细听.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-r2-10",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "小刘是一名快递员。有一天，他给一位老奶奶送东西，敲了半天门也没人开，打电话也没人接。他正准备离开，忽然闻到房间里有东西烧坏了的味道。他一边用力敲门，一边请邻居联系老奶奶的儿子。门打开后，大家发现原来是老奶奶在厨房热着汤，自己却在沙发上睡着了。幸亏发现得及时，才没有着火。从那以后，老奶奶见人就表扬小刘。",
+    "questions": [
+      {
+        "id": "hsk-m1-r2-10-1",
+        "prompt": "★ 小刘为什么没有离开？",
+        "options": [
+          "他闻到了不正常的味道",
+          "邻居请他进屋里坐坐",
+          "老奶奶让他在门口等",
+          "他忘了带要送的东西"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Hàng xóm chỉ được nhờ liên hệ con trai bà cụ (请邻居联系), không mời anh vào ngồi.",
+          "2": "Bà cụ đang ngủ (在沙发上睡着了), không thể dặn anh chờ.",
+          "3": "Anh đến để giao hàng, không có chuyện quên mang."
+        },
+        "explanation": "Đúng lúc định đi thì anh 忽然闻到房间里有东西烧坏了的味道 nên ở lại gõ cửa và nhờ người liên hệ.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      },
+      {
+        "id": "hsk-m1-r2-10-2",
+        "prompt": "★ 老奶奶后来为什么表扬小刘？",
+        "options": [
+          "他说话幽默又有趣",
+          "他帮忙打扫了厨房",
+          "他细心地发现了危险",
+          "他送东西的速度很快"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Không có chi tiết anh nói chuyện hài hước.",
+          "1": "Đoạn văn không nói anh dọn bếp.",
+          "3": "Tốc độ giao hàng không được nhắc đến."
+        },
+        "explanation": "Nhờ anh nhận ra mùi cháy kịp thời nên 才没有着火; vì vậy bà cụ khen anh.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m1-r2-11",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 5,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "如今，在一些大城市，人们开始在楼顶上种花、种菜，这就是“屋顶花园”。它不但让城市看起来更美，而且有很多实际的好处。夏天，这些植物可以挡住强烈的阳光，使顶层房间的温度降低好几度，从而节约用电；下雨时，花园里的土能留住一部分雨水，减轻街道排水的压力。此外，忙了一天的人们还可以到楼顶走一走，放松心情。当然，并不是所有的楼都适合这样做。动手以前，必须请专业人员检查楼顶能不能受得了那么大的重量，以后会不会进水。",
+    "questions": [
+      {
+        "id": "hsk-m1-r2-11-1",
+        "prompt": "★ 夏天，屋顶花园可以：",
+        "options": [
+          "让城市的雨水多一些",
+          "使楼下的街道变宽",
+          "帮住户多赚一些钱",
+          "让顶层房间凉快一些"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đất giữ lại nước mưa (留住一部分雨水), không làm mưa nhiều hơn.",
+          "1": "Chỉ nói giảm áp lực thoát nước cho đường phố (减轻街道排水的压力), không làm đường rộng ra.",
+          "2": "Chỉ nói tiết kiệm điện (节约用电), không nói kiếm thêm tiền."
+        },
+        "explanation": "Đoạn văn nói 使顶层房间的温度降低好几度: phòng tầng trên cùng mát hơn.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      },
+      {
+        "id": "hsk-m1-r2-11-2",
+        "prompt": "★ 建屋顶花园以前，必须：",
+        "options": [
+          "准备好大量的水和土",
+          "学会种菜的专业知识",
+          "得到全部住户的同意",
+          "请专业人员检查楼顶"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Không có yêu cầu chuẩn bị nhiều nước và đất.",
+          "1": "Từ 专业 trong bài đi với người kiểm tra (专业人员), không yêu cầu người trồng phải học.",
+          "2": "Không nhắc đến việc xin ý kiến cư dân."
+        },
+        "explanation": "Câu cuối: 动手以前，必须请专业人员检查楼顶.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      },
+      {
+        "id": "hsk-m1-r2-11-3",
+        "prompt": "★ 这段话主要介绍的是：",
+        "options": [
+          "夏天节约用电的各种办法",
+          "屋顶花园的好处和要求",
+          "城市污染的主要原因",
+          "怎样在家里种花种菜"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Tiết kiệm điện chỉ là một trong các lợi ích.",
+          "2": "Ô nhiễm đô thị không được bàn tới.",
+          "3": "Bài không hướng dẫn cách trồng."
+        },
+        "explanation": "Phần lớn đoạn văn nêu 很多实际的好处, câu cuối nêu điều kiện trước khi làm: giới thiệu lợi ích và yêu cầu của vườn trên mái.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-r2-01",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 1,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "很多人中午喜欢睡一会儿。医生认为，午觉的时间不用太长，二三十分钟最合适。如果睡得太久，醒来以后反而会觉得更累，晚上也可能睡不着。",
+    "questions": [
+      {
+        "id": "hsk-m2-r2-01-1",
+        "prompt": "★ 医生认为，午觉应该：",
+        "options": [
+          "越长越好",
+          "时间短一些",
+          "最好不要睡",
+          "放在晚饭以后"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Trái với câu ngủ quá lâu thì càng mệt (“睡得太久……更累”).",
+          "2": "Bác sĩ không phản đối ngủ trưa, chỉ khuyên đừng ngủ lâu.",
+          "3": "午觉 là giấc ngủ trưa; đoạn văn không nói ngủ sau bữa tối."
+        },
+        "explanation": "Căn cứ: “午觉的时间不用太长，二三十分钟最合适”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-r2-02",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 1,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "春节的时候，很多中国人喜欢在门上贴“福”字，有的人还故意把它倒着贴。这是因为“倒”和“到”读音相同，“福倒了”听起来就像“福到了”，表示幸福来到了家里。",
+    "questions": [
+      {
+        "id": "hsk-m2-r2-02-1",
+        "prompt": "★ 有人把“福”字倒着贴，是为了：",
+        "options": [
+          "希望幸福来到家里",
+          "表示春节已经过完了",
+          "让客人觉得好笑",
+          "看起来更加漂亮"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Chữ Phúc được dán trong dịp Tết, không phải để báo hết Tết.",
+          "2": "Đoạn văn không nói làm vậy để khách buồn cười.",
+          "3": "Lý do được nêu là cách đọc giống nhau, không phải để đẹp hơn."
+        },
+        "explanation": "Căn cứ: “‘福倒了’听起来就像‘福到了’，表示幸福来到了家里”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-r2-03",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "心情不好的时候，有人喜欢一个人在房间里待着，结果越想越难过。心理学家建议，这时不如出去走走，或者做做运动。身体活动起来以后，心里的烦恼往往会减轻不少。",
+    "questions": [
+      {
+        "id": "hsk-m2-r2-03-1",
+        "prompt": "★ 心情不好时，心理学家建议：",
+        "options": [
+          "出门活动活动",
+          "多吃喜欢的东西",
+          "在房间里休息",
+          "认真想想原因"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đoạn văn không nhắc đến ăn uống.",
+          "2": "Đoạn văn nói ở một mình trong phòng thì “越想越难过”.",
+          "3": "Không có lời khuyên suy nghĩ về nguyên nhân; càng nghĩ càng buồn."
+        },
+        "explanation": "Căn cứ: “不如出去走走，或者做做运动”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-r2-04",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "以前过新年的时候，很多人喜欢给远方的朋友寄一张卡片，写上几句祝福的话。现在方便多了，大部分人只要用手机发一条短信，对方马上就能收到。不过，也有人觉得亲手写的卡片更让人感动。",
+    "questions": [
+      {
+        "id": "hsk-m2-r2-04-1",
+        "prompt": "★ 现在过新年时，大部分人：",
+        "options": [
+          "去朋友家里做客",
+          "不再问候朋友",
+          "用手机送去祝福",
+          "喜欢亲手写卡片"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn văn không nhắc đến việc đến nhà bạn chơi.",
+          "1": "Mọi người vẫn chúc mừng, chỉ đổi cách gửi.",
+          "3": "Chỉ “有人” (một số người) thấy thiệp viết tay cảm động hơn, còn phần lớn nhắn tin."
+        },
+        "explanation": "Căn cứ: “现在……大部分人只要用手机发一条短信”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-r2-05",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 2,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "刚学过的知识，如果一直不复习，很快就会忘掉一大部分。因此，与其考试前花一个晚上记很多内容，不如当天就简单复习一下，过几天再看一遍，这样记得更清楚。",
+    "questions": [
+      {
+        "id": "hsk-m2-r2-05-1",
+        "prompt": "★ 这段话主要想告诉我们：",
+        "options": [
+          "考试并不重要",
+          "要及时复习",
+          "考前要早点儿睡觉",
+          "学习内容别太多"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đoạn văn không đánh giá tầm quan trọng của kỳ thi.",
+          "2": "Đoạn văn không bàn về sức khỏe hay thức khuya.",
+          "3": "Không khuyên học ít đi, mà khuyên ôn đúng lúc."
+        },
+        "explanation": "Căn cứ: “不如当天就简单复习一下，过几天再看一遍” (ôn ngay trong ngày rồi vài hôm sau xem lại).",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-r2-06",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "在中国，给客人倒茶是有讲究的：主人一般只把茶倒到七分满。因为热茶倒得太满，客人拿起杯子时手很容易被热水伤到，也不方便喝。留下的三分，表示的是对客人的关心和尊重。",
+    "questions": [
+      {
+        "id": "hsk-m2-r2-06-1",
+        "prompt": "★ 给客人倒茶只倒七分满，主要是因为：",
+        "options": [
+          "茶凉得太快",
+          "想节约茶叶",
+          "要为客人考虑",
+          "希望客人早点儿走"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Vấn đề được nêu là trà nóng dễ làm đau tay, không phải trà mau nguội.",
+          "1": "Đoạn văn không nói đến tiết kiệm trà.",
+          "3": "Ngược lại, cách rót này thể hiện sự quan tâm, tôn trọng khách."
+        },
+        "explanation": "Căn cứ: rót đầy khách dễ bị nước nóng làm đau tay và khó uống; phần chừa lại “表示的是对客人的关心和尊重”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-r2-07",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "很多人喜欢在新年时给自己定一个很大的目标，比如一年读一百本书，可是没过多久就放弃了。其实，把大目标分成一个个容易完成的小目标，每完成一个都能感到快乐，人也就更愿意坚持下去。",
+    "questions": [
+      {
+        "id": "hsk-m2-r2-07-1",
+        "prompt": "★ 怎样做更容易坚持下去？",
+        "options": [
+          "请朋友一起读书",
+          "把目标分小一些",
+          "到新年再做计划",
+          "定一个更大的目标"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đoạn văn không nhắc đến việc làm cùng bạn bè.",
+          "2": "Thời điểm đặt mục tiêu không phải là cách giúp kiên trì.",
+          "3": "Mục tiêu quá lớn khiến nhiều người “没过多久就放弃了”."
+        },
+        "explanation": "Căn cứ: “把大目标分成一个个容易完成的小目标……人也就更愿意坚持下去”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-r2-08",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "夏天，走在没有树的街道上，人们会觉得特别热，而在树多的地方就凉快多了。这不仅是因为树叶不让阳光直接照到地面，还因为树能通过叶子向空气中放出水分，帮助周围降温。所以多种树对城市很有好处。",
+    "questions": [
+      {
+        "id": "hsk-m2-r2-08-1",
+        "prompt": "★ 树能让周围变凉快，原因之一是它：",
+        "options": [
+          "长得特别高",
+          "能放出水分",
+          "能带来大风",
+          "能吸收声音"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Chiều cao của cây không được nhắc tới.",
+          "2": "Đoạn văn không nói cây tạo ra gió.",
+          "3": "Đoạn văn chỉ nói về nhiệt độ, không nói về âm thanh."
+        },
+        "explanation": "Căn cứ: “树能通过叶子向空气中放出水分，帮助周围降温”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-r2-09",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "第一次见面时，人们常常在很短的时间里就对一个人产生了印象，心理学上叫作“第一印象”。穿着是否干净、说话时有没有礼貌、脸上有没有笑容，都会影响别人的判断。第一印象不一定正确，但是产生以后，就不太容易改变。所以参加面试或者认识新朋友时，最好提前做些准备。当然，真正的友谊还需要长时间的互相了解。",
+    "questions": [
+      {
+        "id": "hsk-m2-r2-09-1",
+        "prompt": "★ 关于第一印象，可以知道：",
+        "options": [
+          "需要很长时间形成",
+          "只和穿着有关系",
+          "产生后比较难改变",
+          "总是十分准确"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn văn nói ấn tượng xuất hiện “在很短的时间里”.",
+          "1": "Ngoài ăn mặc còn có phép lịch sự và nụ cười.",
+          "3": "Trái với “第一印象不一定正确”."
+        },
+        "explanation": "Căn cứ: “产生以后，就不太容易改变”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      },
+      {
+        "id": "hsk-m2-r2-09-2",
+        "prompt": "★ 面试以前，最好：",
+        "options": [
+          "先和对方成为朋友",
+          "事先做好准备",
+          "学习一些心理学知识",
+          "买一套很贵的衣服"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đoạn văn không khuyên kết bạn trước với người phỏng vấn.",
+          "2": "Tâm lý học chỉ được nhắc để gọi tên hiện tượng “第一印象”.",
+          "3": "Chỉ nói quần áo sạch sẽ có ảnh hưởng, không nói phải đắt tiền."
+        },
+        "explanation": "Căn cứ: “参加面试或者认识新朋友时，最好提前做些准备”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-r2-10",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "在中国很多地方，过生日时要吃“长寿面”。长寿就是活得很久的意思。因为面条又细又长，人们就用它来表示对健康长寿的美好希望。吃长寿面也有一些讲究：一碗面最好只有一根，吃的时候尽量不要把它弄断。现在年轻人过生日常常吃蛋糕，但是不少家庭仍然保留着这个习惯，父母会在早上亲手为孩子做一碗热热的面条。",
+    "questions": [
+      {
+        "id": "hsk-m2-r2-10-1",
+        "prompt": "★ 生日时吃面条，是因为面条：",
+        "options": [
+          "做起来简单",
+          "价格便宜",
+          "又长又细",
+          "味道很好"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài không nói mì dễ làm.",
+          "1": "Bài không nhắc đến giá cả.",
+          "3": "Lý do trong bài là hình dáng, không phải hương vị."
+        },
+        "explanation": "Căn cứ: “因为面条又细又长，人们就用它来表示对健康长寿的美好希望”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      },
+      {
+        "id": "hsk-m2-r2-10-2",
+        "prompt": "★ 根据这段话，现在：",
+        "options": [
+          "长寿面都是从店里买的",
+          "只有老人过生日吃面",
+          "年轻人都不吃蛋糕",
+          "不少家庭还吃长寿面"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài nói cha mẹ tự tay nấu: “亲手为孩子做”.",
+          "1": "Bài nói cha mẹ nấu mì cho con, không chỉ người già ăn.",
+          "2": "Trái với “年轻人过生日常常吃蛋糕”."
+        },
+        "explanation": "Căn cứ: “不少家庭仍然保留着这个习惯”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-m2-r2-11",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 5,
+    "examPart": "hsk4-v3.reading.R2",
+    "passage": "过去，很多博物馆下午五点就关门了，上班的人只有周末才有时间去参观，而周末人又特别多。最近几年，一些城市的博物馆开始增加开放时间，每个星期五和星期六晚上也欢迎大家参观。这个变化很受年轻人欢迎，他们下班以后就可以进去看看。除了参观，有的博物馆还在晚上举办手工活动，让人们自己动手做一做，更好地了解历史。当然，晚上开门也给工作人员增加了压力。因此，观众最好提前在网上报名，这样不但不用排很长的队，博物馆也能根据人数做好准备。",
+    "questions": [
+      {
+        "id": "hsk-m2-r2-11-1",
+        "prompt": "★ 博物馆增加开放时间以后，上班的人：",
+        "options": [
+          "可以免费参观了",
+          "周末不能再去了",
+          "参观的时间变短了",
+          "下班后也能去参观"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài không nhắc đến việc miễn phí vé.",
+          "1": "Bài chỉ nói mở thêm tối thứ Sáu và thứ Bảy, không đóng cửa cuối tuần.",
+          "2": "Giờ mở cửa được tăng thêm (“增加开放时间”)."
+        },
+        "explanation": "Căn cứ: “他们下班以后就可以进去看看”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      },
+      {
+        "id": "hsk-m2-r2-11-2",
+        "prompt": "★ 除了参观，有的博物馆晚上还：",
+        "options": [
+          "提供免费的晚饭",
+          "教人怎样开公司",
+          "举办手工活动",
+          "放最新的电影"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài không nhắc đến bữa tối.",
+          "1": "Hoạt động nhằm hiểu thêm lịch sử, không dạy mở công ty.",
+          "3": "Bài không nói đến chiếu phim."
+        },
+        "explanation": "Căn cứ: “有的博物馆还在晚上举办手工活动”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      },
+      {
+        "id": "hsk-m2-r2-11-3",
+        "prompt": "★ 观众提前在网上报名，好处是：",
+        "options": [
+          "能得到一件礼物",
+          "不用排很长的队",
+          "门票价格便宜一半",
+          "可以最后一个离开"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bài không nhắc đến quà tặng.",
+          "2": "Bài không nói được giảm giá vé.",
+          "3": "Bài không nói gì về thứ tự ra về."
+        },
+        "explanation": "Căn cứ: “这样不但不用排很长的队”.",
+        "theoryTags": [
+          "ZH-SK-HSK4-R2"
+        ]
+      }
+    ]
+  }
+]

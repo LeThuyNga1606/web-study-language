@@ -1,0 +1,533 @@
+[
+  {
+    "id": "ZH-GR-CLF-CHANG-DUN-TANG-L06",
+    "lessonId": "l06-health",
+    "kind": "grammar",
+    "group": "Lượng từ (量词)",
+    "title": "Động lượng từ 场、顿、趟",
+    "anchor": "dong-luong-tu-chang-dun-tang",
+    "summary": "**场** đếm một trận, một đợt (mưa, ốm, thi đấu, phim); **顿** đếm bữa ăn và lần mắng, phê bình; **趟** đếm một chuyến đi.",
+    "source": "Đại cương thi HSK 3.0 cấp 4 — 量词: 动量词 场、顿、趟.",
+    "intro": "Bạn đã biết 次 và 遍 để đếm số lần. Cấp 4 thêm ba lượng từ **cụ thể hơn**: nói \"mưa **một trận**\", \"ăn **một bữa**\", \"mắng **một trận**\", \"đi **một chuyến**\". Dùng đúng chúng, câu của bạn nghe tự nhiên hơn hẳn so với chỉ dùng 次.",
+    "forms": [
+      { "label": "Vị trí chung", "pattern": "Động từ + (了) + số từ + 场 / 顿 / 趟 + (tân ngữ)" },
+      { "label": "Tân ngữ là đại từ / người", "pattern": "Động từ + (了) + đại từ + số từ + 顿 (批评了他一顿)" },
+      { "label": "Tân ngữ là nơi chốn", "pattern": "去 + 一趟 + nơi chốn  /  去 + nơi chốn + 一趟" },
+      { "label": "Làm lượng từ cho danh từ", "pattern": "一场雨 / 一场病 / 一场比赛 / 一顿饭" }
+    ],
+    "usage": [
+      "**场** (đọc **cháng**): sự việc diễn ra trọn một đợt, thường kéo dài: 下了一场雨, 病了一场, 生了一场大病.",
+      "**场** (đọc **chǎng**): buổi biểu diễn, thi đấu, chiếu phim: 一场比赛, 一场电影, 看一场表演.",
+      "**顿** (dùn): bữa ăn (吃一顿饭, 一天三顿) và hành động trách mắng, phê bình, đánh (说了他一顿, 批评了一顿).",
+      "**趟** (tàng): một lượt đi (thường có đi có về): 去一趟医院, 回一趟家, 跑了两趟. Cũng dùng cho chuyến xe, tàu: 下一趟车.",
+      "Trợ từ 了 đứng ngay sau động từ, **trước** số lượng: 去**了**一趟, không nói 去一趟了 khi muốn kể chuyện đã làm một lần."
+    ],
+    "examples": [
+      { "text": "昨天下了一场大雨。", "pinyin": "Zuótiān xiàle yì cháng dà yǔ.", "translation": "Hôm qua đã mưa một trận lớn." },
+      { "text": "去年他生了一场病，现在身体已经正常了。", "pinyin": "Qùnián tā shēngle yì cháng bìng, xiànzài shēntǐ yǐjīng zhèngcháng le.", "translation": "Năm ngoái anh ấy ốm một trận, giờ sức khỏe đã bình thường.", "note": "场 chỉ cả một đợt ốm." },
+      { "text": "晚上我们一起去看一场足球比赛吧。", "pinyin": "Wǎnshang wǒmen yìqǐ qù kàn yì chǎng zúqiú bǐsài ba.", "translation": "Tối nay chúng ta cùng đi xem một trận bóng đá nhé." },
+      { "text": "他不按时吃药，被大夫说了一顿。", "pinyin": "Tā bù ànshí chī yào, bèi dàifu shuōle yí dùn.", "translation": "Anh ấy không uống thuốc đúng giờ, bị bác sĩ nói cho một trận.", "note": "顿 cho lời trách mắng." },
+      { "text": "为了拿检查结果，我又跑了一趟医院。", "pinyin": "Wèile ná jiǎnchá jiéguǒ, wǒ yòu pǎole yí tàng yīyuàn.", "translation": "Để lấy kết quả kiểm tra, tôi lại phải chạy đến bệnh viện một chuyến." }
+    ],
+    "contrasts": [
+      { "title": "趟 vs 次", "text": "**次** đếm số lần nói chung (去过两次北京). **趟** nhấn mạnh **công đi lại** một chuyến (麻烦你跑一趟). Việc không liên quan đến di chuyển thì không dùng 趟: _看了一趟书_ (sai)." },
+      { "title": "顿 vs 次 khi nói bữa ăn", "text": "**吃一顿饭** = ăn một bữa (đếm bữa ăn). **吃过一次** = đã từng ăn món đó một lần (đếm số lần trải nghiệm)." },
+      { "title": "场 vs 次", "text": "**一场雨 / 一场比赛** coi sự việc là một đợt có bắt đầu, có kết thúc. **次** chỉ đếm lần: 比赛了三次." }
+    ],
+    "commonErrors": [
+      { "wrong": "我昨天去医院了一趟。", "right": "我昨天去了一趟医院。", "explain": "了 đứng ngay sau động từ 去, rồi đến số lượng 一趟, rồi nơi chốn. Cũng có thể nói 我昨天去了医院一趟, nhưng không đặt 了 sau nơi chốn như câu sai." },
+      { "wrong": "妈妈批评了一顿我。", "right": "妈妈批评了我一顿。", "explain": "Tân ngữ là **đại từ** thì đứng **trước** số lượng: 批评了我一顿." },
+      { "wrong": "我每天吃三趟饭。", "right": "我每天吃三顿饭。", "explain": "Bữa ăn dùng **顿**; 趟 chỉ dùng cho chuyến đi." }
+    ],
+    "examTip": "**Đọc P1**: thấy 去 / 回 / 跑 + 一___ thì nghĩ đến **趟**; thấy 吃 / 批评 / 说 thì nghĩ đến **顿**; thấy 雨 / 病 / 比赛 / 电影 thì nghĩ đến **场**.",
+    "scoringPhrases": ["我得去一趟……", "下了一场大雨", "一天吃三顿饭"],
+    "quiz": [
+      {
+        "id": "l06-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "你有时间的话，帮我去___药店，买点儿咳嗽药。",
+        "options": ["一顿", "一场", "一趟", "一遍"],
+        "answer": 2,
+        "optionNotes": {
+          "0": "顿 dùng cho bữa ăn hoặc trận mắng.",
+          "1": "场 dùng cho trận mưa, trận ốm, trận đấu.",
+          "3": "遍 đếm lần làm trọn từ đầu đến cuối (看一遍), không dùng cho chuyến đi."
+        },
+        "explanation": "Đi đến hiệu thuốc rồi về là **một chuyến** → 去一趟药店.",
+        "theoryTags": ["ZH-GR-CLF-CHANG-DUN-TANG-L06"]
+      },
+      {
+        "id": "l06-tq-02",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「爸爸说了他一顿。」 đúng ngữ pháp.",
+        "answer": true,
+        "explanation": "Đại từ 他 đứng trước số lượng: 说了他一顿 = nói cho cậu ấy một trận.",
+        "theoryTags": ["ZH-GR-CLF-CHANG-DUN-TANG-L06"]
+      },
+      {
+        "id": "l06-tq-03",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "上个月奶奶生了一___大病，现在好多了。",
+        "options": ["场", "趟", "顿", "张"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "趟 chỉ chuyến đi.",
+          "2": "顿 dùng cho bữa ăn, trận mắng.",
+          "3": "张 dùng cho vật mỏng, phẳng (giấy, vé, bàn)."
+        },
+        "explanation": "Một **đợt ốm** dùng 场: 生了一场大病.",
+        "theoryTags": ["ZH-GR-CLF-CHANG-DUN-TANG-L06"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-COMP-SILE-LIHAI-L06",
+    "lessonId": "l06-health",
+    "kind": "grammar",
+    "group": "Bổ ngữ (补语)",
+    "title": "Bổ ngữ trình độ: …死了 và …得厉害",
+    "anchor": "bo-ngu-si-le-de-lihai",
+    "summary": "**Tính từ / động từ tâm lý + 死了** = …chết đi được; **+ 得(很)厉害** = …dữ lắm. Cả hai diễn tả mức độ rất cao, thường là cảm giác khó chịu.",
+    "source": "Đại cương thi HSK 3.0 cấp 4 — 补语: 程度补语 (死了, 得厉害).",
+    "intro": "Tiếng Việt nói \"mệt **chết đi được**\", \"đau **dữ dội**\". Tiếng Trung cũng vậy: đặt phần chỉ mức độ **sau** tính từ hoặc động từ. Đây là cách nói rất khẩu ngữ, hay gặp trong hội thoại phần Nghe.",
+    "forms": [
+      { "label": "死了", "pattern": "Adj / động từ tâm lý + 死了 (+ 我了)" },
+      { "label": "得厉害", "pattern": "Adj / động từ + 得 + (很 / 特别) + 厉害" },
+      { "label": "Hỏi mức độ", "pattern": "……得厉害吗？ / ……得厉害不厉害？" }
+    ],
+    "usage": [
+      "**死了** gắn **trực tiếp** sau tính từ hoặc động từ tâm lý, không có 得: 累死了, 饿死了, 气死了, 担心死了.",
+      "死了 cũng dùng cho cảm xúc tích cực khi nói khoa trương: 高兴死了, 开心死了.",
+      "**Không** thêm 很, 非常, 太 trước tính từ đã có 死了.",
+      "**得厉害** bắt buộc có **得**; hay dùng cho triệu chứng, cảm giác khó chịu: 疼得厉害, 咳嗽得很厉害, 紧张得厉害.",
+      "Giữa 得 và 厉害 có thể thêm phó từ mức độ (很, 特别, 更). Tân ngữ không chen vào giữa động từ và 得."
+    ],
+    "examples": [
+      { "text": "今天跑了很多地方，累死了。", "pinyin": "Jīntiān pǎole hěn duō dìfang, lèi sǐ le.", "translation": "Hôm nay chạy nhiều nơi quá, mệt chết đi được." },
+      { "text": "快吃饭吧，我饿死了。", "pinyin": "Kuài chī fàn ba, wǒ è sǐ le.", "translation": "Ăn cơm nhanh đi, tôi đói chết rồi." },
+      { "text": "听说你考上了，妈妈高兴死了。", "pinyin": "Tīngshuō nǐ kǎoshàng le, māma gāoxìng sǐ le.", "translation": "Nghe nói con thi đỗ, mẹ vui chết đi được.", "note": "Dùng cho cảm xúc tích cực." },
+      { "text": "他的牙疼得厉害，一夜没睡。", "pinyin": "Tā de yá téng de lìhai, yí yè méi shuì.", "translation": "Anh ấy đau răng dữ dội, cả đêm không ngủ." },
+      { "text": "孩子咳嗽得很厉害，你带他去看看吧。", "pinyin": "Háizi késou de hěn lìhai, nǐ dài tā qù kànkan ba.", "translation": "Đứa bé ho dữ lắm, bạn đưa nó đi khám đi." }
+    ],
+    "contrasts": [
+      { "title": "死了 vs 得厉害", "text": "**死了** là cách nói khoa trương, cảm thán, dùng được cho cả vui lẫn khó chịu. **得厉害** miêu tả mức độ nặng một cách khách quan hơn, chủ yếu cho điều không dễ chịu, hợp khi kể bệnh với bác sĩ." },
+      { "title": "厉害 làm vị ngữ", "text": "Ngoài làm bổ ngữ, **厉害** còn có nghĩa \"giỏi, cừ\" (你真厉害！) hoặc \"dữ, ghê gớm\". Không phải lúc nào cũng là \"lợi hại\" như tiếng Việt." }
+    ],
+    "commonErrors": [
+      { "wrong": "我今天很累死了。", "right": "我今天累死了。", "explain": "死了 đã chỉ mức cực cao, không thêm 很." },
+      { "wrong": "我的头疼厉害。", "right": "我的头疼得厉害。", "explain": "Bổ ngữ 厉害 cần **得** nối với động từ / tính từ phía trước." },
+      { "wrong": "他咳嗽药得很厉害。", "right": "他咳嗽得很厉害。", "explain": "Không chen danh từ vào giữa động từ và 得." }
+    ],
+    "examTip": "**Nghe**: câu có …死了 thường là **than phiền**; đáp án hay diễn đạt lại bằng 很 / 非常 (累死了 → 很累). Đừng hiểu 死 theo nghĩa đen.",
+    "scoringPhrases": ["……得厉害", "累死了", "高兴死了"],
+    "quiz": [
+      {
+        "id": "l06-tq-04",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Chọn câu **đúng**:",
+        "options": ["我非常饿死了。", "我饿死了。", "我饿得死了厉害。", "我死了饿。"],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Không dùng 非常 cùng với 死了.",
+          "2": "Trộn lẫn hai cấu trúc.",
+          "3": "死了 phải đứng sau tính từ."
+        },
+        "explanation": "**Adj + 死了**: 饿死了.",
+        "theoryTags": ["ZH-GR-COMP-SILE-LIHAI-L06"]
+      },
+      {
+        "id": "l06-tq-05",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「他的肚子疼得很厉害。」 đúng ngữ pháp.",
+        "answer": true,
+        "explanation": "疼 + 得 + 很 + 厉害 là đúng mẫu bổ ngữ trình độ.",
+        "theoryTags": ["ZH-GR-COMP-SILE-LIHAI-L06"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-YEXU-KONGPA-L06",
+    "lessonId": "l06-health",
+    "kind": "grammar",
+    "group": "Phó từ (副词)",
+    "title": "也许 và 恐怕 — phỏng đoán",
+    "anchor": "ye-xu-kong-pa",
+    "summary": "**也许** = có lẽ (trung tính); **恐怕** = e rằng (đoán điều không mong muốn, hoặc nói giảm nhẹ cho lịch sự).",
+    "source": "Đại cương thi HSK 3.0 cấp 4 — 副词: 情态副词 也许、恐怕.",
+    "intro": "Khi chưa chắc chắn, người Trung dùng 也许 hoặc 恐怕. Khác nhau ở **thái độ**: 也许 chỉ nói \"có thể\"; 恐怕 cho thấy người nói **lo** điều đó xảy ra.",
+    "forms": [
+      { "label": "Sau chủ ngữ", "pattern": "Chủ ngữ + 也许 / 恐怕 + vị ngữ" },
+      { "label": "Trước chủ ngữ", "pattern": "也许 / 恐怕 + chủ ngữ + vị ngữ" },
+      { "label": "Từ chối khéo", "pattern": "恐怕不行 / 恐怕不能……了" }
+    ],
+    "usage": [
+      "**也许** dùng cho cả điều tốt lẫn điều xấu: 也许他会来; 也许明天会好一些.",
+      "**恐怕** dùng khi dự đoán điều **bất lợi**: 恐怕要下雨了, 恐怕来不及了.",
+      "恐怕 còn dùng để **nói giảm**, từ chối lịch sự: 这件事我恐怕帮不了你.",
+      "恐怕 cũng dùng khi ước lượng với ý \"e là phải đến\": 他恐怕有五十岁了.",
+      "Câu có 也许 / 恐怕 là câu phỏng đoán, **không** dùng cùng 一定."
+    ],
+    "examples": [
+      { "text": "他今天没来，也许是生病了。", "pinyin": "Tā jīntiān méi lái, yěxǔ shì shēngbìng le.", "translation": "Hôm nay anh ấy không đến, có lẽ là bị ốm." },
+      { "text": "休息两天，也许就好了。", "pinyin": "Xiūxi liǎng tiān, yěxǔ jiù hǎo le.", "translation": "Nghỉ hai ngày, có lẽ là khỏi.", "note": "Điều tốt → 也许." },
+      { "text": "你烧得这么厉害，恐怕得打针。", "pinyin": "Nǐ shāo de zhème lìhai, kǒngpà děi dǎzhēn.", "translation": "Bạn sốt cao thế này, e là phải tiêm.", "note": "Điều không ai muốn → 恐怕." },
+      { "text": "对不起，我今天不舒服，恐怕不能参加比赛了。", "pinyin": "Duìbuqǐ, wǒ jīntiān bù shūfu, kǒngpà bù néng cānjiā bǐsài le.", "translation": "Xin lỗi, hôm nay tôi không khỏe, e là không tham gia thi đấu được.", "note": "Từ chối lịch sự." }
+    ],
+    "contrasts": [
+      { "title": "也许 vs 恐怕", "text": "Cùng là \"có lẽ\", nhưng **恐怕** mang sắc thái lo ngại. Với tin mừng chỉ dùng **也许**: _也许他能得第一名_ (không dùng 恐怕 nếu bạn mong anh ấy đứng nhất)." },
+      { "title": "恐怕 vs 怕", "text": "**怕** là sợ (我怕打针 = tôi sợ tiêm). **恐怕** trong cấp này chủ yếu là phó từ \"e rằng\", không dùng để nói sợ vật gì." }
+    ],
+    "commonErrors": [
+      { "wrong": "太好了，恐怕我的病马上就好了！", "right": "太好了，也许我的病马上就好了！", "explain": "Khỏi bệnh là điều mong muốn nên không dùng 恐怕." },
+      { "wrong": "我恐怕打针。", "right": "我怕打针。", "explain": "Nói \"sợ cái gì\" dùng 怕; 恐怕 là \"e rằng\"." },
+      { "wrong": "他也许一定会来。", "right": "他也许会来。", "explain": "也许 (có lẽ) mâu thuẫn với 一定 (chắc chắn)." }
+    ],
+    "examTip": "**Nghe**: sau lời mời, nếu nghe **恐怕……** thì gần như chắc là người đó **từ chối** hoặc có trở ngại.",
+    "scoringPhrases": ["也许是因为……", "恐怕不行", "恐怕来不及了"],
+    "quiz": [
+      {
+        "id": "l06-tq-06",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "A：周末一起去爬山吧。\nB：我的腿受伤了，___去不了了。",
+        "options": ["一定要", "互相", "恐怕", "故意"],
+        "answer": 2,
+        "optionNotes": {
+          "0": "一定要 (nhất định phải) không đi với 去不了.",
+          "1": "互相 là \"lẫn nhau\".",
+          "3": "故意 là \"cố ý\", không hợp với lý do bị thương."
+        },
+        "explanation": "Từ chối vì trở ngại → **恐怕**去不了了.",
+        "theoryTags": ["ZH-GR-YEXU-KONGPA-L06"]
+      },
+      {
+        "id": "l06-tq-07",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「我很恐怕打针。」 đúng ngữ pháp.",
+        "answer": false,
+        "explanation": "Nói sợ tiêm: 我很怕打针. 恐怕 là phó từ \"e rằng\".",
+        "theoryTags": ["ZH-GR-YEXU-KONGPA-L06"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-YAOSHI-JIU-L06",
+    "lessonId": "l06-health",
+    "kind": "grammar",
+    "group": "Liên từ (关联词)",
+    "title": "要是…，就… — nếu… thì…",
+    "anchor": "yao-shi-jiu",
+    "summary": "Câu phức giả thiết khẩu ngữ: **要是** nêu điều kiện giả định, **就** nêu kết quả. 就 đứng sau chủ ngữ của vế sau.",
+    "source": "Đại cương thi HSK 3.0 cấp 4 — 复句: 假设复句 (要是……，就……).",
+    "intro": "Bạn đã biết **如果…就…**. **要是** có nghĩa tương tự nhưng thân mật, hay dùng khi nói. Điều người Việt hay sai là đặt **就** trước chủ ngữ vì tiếng Việt nói \"**thì** bạn…\".",
+    "forms": [
+      { "label": "Cơ bản", "pattern": "要是 + điều kiện，(chủ ngữ) + 就 + kết quả" },
+      { "label": "Thêm 的话", "pattern": "要是 + điều kiện + 的话，……就……" },
+      { "label": "Phủ định", "pattern": "要是不 / 要是没 + ……，就……" },
+      { "label": "Câu hỏi ở vế sau", "pattern": "要是 + điều kiện，……怎么办？" }
+    ],
+    "usage": [
+      "要是 có thể đứng trước hoặc sau chủ ngữ vế đầu: 要是你累了 / 你要是累了.",
+      "**就** là phó từ nên chỉ đứng **sau chủ ngữ**, trước động từ: 你就回家吧.",
+      "Có thể thêm **的话** cuối vế điều kiện để câu mềm mại hơn.",
+      "Khi vế sau là câu hỏi với 怎么办, 呢 thì thường không cần 就.",
+      "要是 dùng cho giả thiết chưa xảy ra hoặc trái thực tế: 要是我早点儿去体检就好了."
+    ],
+    "examples": [
+      { "text": "要是你头痛，就早点儿睡吧。", "pinyin": "Yàoshi nǐ tóutòng, jiù zǎodiǎnr shuì ba.", "translation": "Nếu bạn đau đầu thì ngủ sớm đi." },
+      { "text": "你要是想减轻体重，就每天运动半个小时。", "pinyin": "Nǐ yàoshi xiǎng jiǎnqīng tǐzhòng, jiù měi tiān yùndòng bàn ge xiǎoshí.", "translation": "Nếu bạn muốn giảm cân thì mỗi ngày vận động nửa tiếng." },
+      { "text": "要是明天还发烧的话，我就去医院。", "pinyin": "Yàoshi míngtiān hái fāshāo de huà, wǒ jiù qù yīyuàn.", "translation": "Nếu mai vẫn sốt thì tôi sẽ đi bệnh viện.", "note": "就 đứng sau chủ ngữ 我." },
+      { "text": "要是半夜病得严重了，怎么办？", "pinyin": "Yàoshi bànyè bìng de yánzhòng le, zěnme bàn?", "translation": "Nếu nửa đêm bệnh trở nặng thì làm sao?" },
+      { "text": "要是我早一点儿去体检就好了。", "pinyin": "Yàoshi wǒ zǎo yìdiǎnr qù tǐjiǎn jiù hǎo le.", "translation": "Giá mà tôi đi khám sức khỏe sớm hơn.", "note": "要是…就好了 = giá mà." }
+    ],
+    "contrasts": [
+      { "title": "要是 vs 如果", "text": "Nghĩa như nhau. **要是** thiên về khẩu ngữ; **如果** dùng được cả nói và viết trang trọng." },
+      { "title": "要是…就… vs 只要…就…", "text": "**要是** nêu giả thiết (nếu). **只要** nêu điều kiện đủ (chỉ cần… là…): 只要休息一下就好了." }
+    ],
+    "commonErrors": [
+      { "wrong": "要是你累了，就你回去休息吧。", "right": "要是你累了，你就回去休息吧。", "explain": "就 là phó từ, phải đứng sau chủ ngữ." },
+      { "wrong": "要是下雨，但是我们就不去了。", "right": "要是下雨，我们就不去了。", "explain": "Quan hệ giả thiết không dùng 但是." },
+      { "wrong": "要是的话你有时间，就来看我。", "right": "要是你有时间的话，就来看我。", "explain": "的话 đứng **cuối** vế điều kiện." }
+    ],
+    "examTip": "**Viết P2**: một câu 要是…就… giúp đoạn khuyên bảo rõ ý. **Nghe**: thông tin trả lời thường nằm ở vế **就**.",
+    "scoringPhrases": ["要是……的话，就……", "要是……就好了"],
+    "quiz": [
+      {
+        "id": "l06-tq-08",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "___你不舒服，就别去健身房了。",
+        "options": ["虽然", "因为", "不但", "要是"],
+        "answer": 3,
+        "optionNotes": {
+          "0": "虽然 đi với 但是.",
+          "1": "因为 đi với 所以.",
+          "2": "不但 đi với 而且."
+        },
+        "explanation": "Vế sau có **就** và là lời khuyên theo điều kiện → **要是**.",
+        "theoryTags": ["ZH-GR-YAOSHI-JIU-L06"]
+      },
+      {
+        "id": "l06-tq-09",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「要是你有问题，就我帮你。」 đúng ngữ pháp.",
+        "answer": false,
+        "explanation": "就 phải đứng sau chủ ngữ: 要是你有问题，我就帮你.",
+        "theoryTags": ["ZH-GR-YAOSHI-JIU-L06"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-FOUZE-L06",
+    "lessonId": "l06-health",
+    "kind": "grammar",
+    "group": "Liên từ (关联词)",
+    "title": "…，否则… và 要是…就…，否则…",
+    "anchor": "fou-ze",
+    "summary": "**否则** = nếu không thì: nối việc nên làm (hoặc điều kiện) với hậu quả khi không làm. Ghép được thành **要是A，(就)B，否则C**.",
+    "source": "Đại cương thi HSK 3.0 cấp 4 — 复句: 假设复句 (……，否则……; 要是……，（就）……，否则……).",
+    "intro": "Bác sĩ hay dặn: \"Anh phải uống thuốc đúng giờ, **nếu không** bệnh sẽ nặng thêm.\" Chữ \"nếu không\" đó là **否则**. Nó gói cả ý \"如果不这样做\" vào một từ.",
+    "forms": [
+      { "label": "Cơ bản", "pattern": "Việc phải / nên làm，否则 + hậu quả xấu" },
+      { "label": "Giải thích lý do", "pattern": "Sự việc đã xảy ra，否则 + điều lẽ ra khác đi" },
+      { "label": "Ghép với 要是", "pattern": "要是 A，(chủ ngữ) 就 B，否则 C" },
+      { "label": "Chủ ngữ ở vế sau", "pattern": "……，否则 + chủ ngữ + 会 / 就……" }
+    ],
+    "usage": [
+      "否则 luôn đứng **đầu vế sau**, trước chủ ngữ của vế đó.",
+      "Vế trước thường có 应该, 必须, 得, 要, 最好 hoặc là câu cầu khiến.",
+      "Vế sau thường có **会 / 就 / 就会**.",
+      "否则 đã mang nghĩa \"nếu không\", nên **không** thêm 如果不 phía sau.",
+      "Trong cấu trúc ghép, 就 B là kết quả khi điều kiện A đúng; 否则 C là điều xảy ra trong **trường hợp còn lại** (hoặc nếu không làm B).",
+      "Khẩu ngữ có thể thay bằng **要不然 / 不然**."
+    ],
+    "examples": [
+      { "text": "你得按时吃药，否则病会更严重。", "pinyin": "Nǐ děi ànshí chī yào, fǒuzé bìng huì gèng yánzhòng.", "translation": "Bạn phải uống thuốc đúng giờ, nếu không bệnh sẽ nặng hơn." },
+      { "text": "最好多穿点儿衣服，否则很容易感冒。", "pinyin": "Zuìhǎo duō chuān diǎnr yīfu, fǒuzé hěn róngyì gǎnmào.", "translation": "Tốt nhất mặc thêm áo, kẻo rất dễ bị cảm." },
+      { "text": "他一定是病了，否则不会不来上班。", "pinyin": "Tā yídìng shì bìng le, fǒuzé bú huì bù lái shàngbān.", "translation": "Chắc chắn anh ấy ốm rồi, nếu không đã chẳng nghỉ làm.", "note": "Dùng để lập luận." },
+      { "text": "要是明天天气好，我们就去爬山，否则就去健身房。", "pinyin": "Yàoshi míngtiān tiānqì hǎo, wǒmen jiù qù pá shān, fǒuzé jiù qù jiànshēnfáng.", "translation": "Nếu mai trời đẹp thì mình đi leo núi, không thì đi phòng tập.", "note": "否则 = trường hợp trời không đẹp." },
+      { "text": "要是发烧了，就马上去医院，否则会有危险。", "pinyin": "Yàoshi fāshāo le, jiù mǎshàng qù yīyuàn, fǒuzé huì yǒu wēixiǎn.", "translation": "Nếu bị sốt thì đi bệnh viện ngay, nếu không sẽ nguy hiểm." }
+    ],
+    "contrasts": [
+      { "title": "否则 vs 要是不…", "text": "**要是不**吃药，病就好不了 (nêu rõ điều kiện phủ định). **你得吃药，否则**病好不了 (nói lời khuyên trước, 否则 thay cho phần \"nếu không uống\")." },
+      { "title": "否则 vs 所以", "text": "**所以** nêu kết quả thật của một nguyên nhân; **否则** nêu kết quả **giả định khi không làm** điều đã nói." }
+    ],
+    "commonErrors": [
+      { "wrong": "你快睡觉吧，否则明天会不困。", "right": "你快睡觉吧，否则明天会很困。", "explain": "Sau 否则 là **hậu quả khi không làm** theo vế trước: không ngủ → buồn ngủ." },
+      { "wrong": "你应该休息，否则如果不休息会病的。", "right": "你应该休息，否则会生病的。", "explain": "否则 đã bao gồm nghĩa \"nếu không nghỉ\", lặp lại là thừa." },
+      { "wrong": "快点儿走，我们否则会迟到。", "right": "快点儿走，否则我们会迟到。", "explain": "否则 là liên từ, đứng trước chủ ngữ vế sau." }
+    ],
+    "examTip": "**Đọc P1**: chỗ trống đứng đầu vế sau, vế trước là lời khuyên, vế sau là điều xấu → **否则**. **Đọc P3**: câu bắt đầu bằng 否则 phải theo ngay sau một yêu cầu hoặc lời khuyên.",
+    "scoringPhrases": ["必须……，否则……", "要是……就……，否则……"],
+    "quiz": [
+      {
+        "id": "l06-tq-10",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "开车的时候一定要小心，___很容易出危险。",
+        "options": ["否则", "而且", "虽然", "尤其"],
+        "answer": 0,
+        "optionNotes": {
+          "1": "而且 thêm ý cùng chiều, nhưng \"cẩn thận\" và \"dễ nguy hiểm\" trái nhau.",
+          "2": "虽然 phải đứng ở vế nhượng bộ và đi với 但是.",
+          "3": "尤其 là \"nhất là\"."
+        },
+        "explanation": "Lời yêu cầu + hậu quả nếu không làm → **否则**.",
+        "theoryTags": ["ZH-GR-FOUZE-L06"]
+      },
+      {
+        "id": "l06-tq-11",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Câu nào đúng?",
+        "options": [
+          "你应该多运动，身体否则会越来越差。",
+          "你应该多运动，否则如果不运动身体会差。",
+          "你应该多运动，否则身体会越来越差。",
+          "你应该多运动，否则身体会越来越好。"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "否则 phải đứng trước chủ ngữ 身体.",
+          "1": "Thừa 如果不运动.",
+          "3": "Sai logic: không vận động thì sức khỏe không thể tốt lên."
+        },
+        "explanation": "**Lời khuyên，否则 + chủ ngữ + hậu quả xấu**.",
+        "theoryTags": ["ZH-GR-FOUZE-L06"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-VO-L06",
+    "lessonId": "l06-health",
+    "kind": "vocabulary",
+    "group": "Từ vựng theo chủ đề",
+    "title": "Cơ thể, triệu chứng, khám bệnh và sống khỏe",
+    "anchor": "tu-vung-suc-khoe",
+    "summary": "Học theo bốn nhóm: **cơ thể – triệu chứng – bệnh viện – thói quen**; chú ý các cặp dễ nhầm và bẫy Hán Việt.",
+    "intro": "51 từ của bài sẽ dễ nhớ hơn nếu xếp thành câu chuyện: **bộ phận nào** bị làm sao → **khám ai, làm gì** → **sau đó sống thế nào**.",
+    "forms": [
+      { "label": "Cơ thể", "pattern": "肚子、胳膊、皮肤、血、汗、全身、身" },
+      { "label": "Triệu chứng", "pattern": "咳嗽、头痛、痛、难受、困、受伤、严重" },
+      { "label": "Khám chữa", "pattern": "大夫、护士、打针、体检、体温、正常、减轻" },
+      { "label": "Sống khỏe", "pattern": "健身、健身房、放松、养成、卫生、体重、压力" }
+    ],
+    "usage": [
+      "Tả chỗ đau: **bộ phận + 疼 / 痛 / 不舒服**: 肚子疼, 胳膊痛. Riêng đầu có từ **头痛** (cũng nói 头疼).",
+      "Kết hợp cố định: **量体温**, **出汗**, **流血**, **减轻压力**, **养成习惯**, **讲卫生**.",
+      "Động từ li hợp: **打针** (打了一针), **理发** (理了一次发), **做梦** (做了一个梦) — số lượng chen vào giữa, không thêm tân ngữ phía sau.",
+      "**生** có hai từ: động từ (生病, 生孩子) và tính từ \"sống, chưa chín\" (生鱼), cũng là \"lạ\" (生词).",
+      "**受不了** là dạng phủ định khả năng: 热得受不了 = nóng chịu không nổi."
+    ],
+    "examples": [
+      { "text": "护士先给我量了体温，然后大夫给我做了检查。", "pinyin": "Hùshi xiān gěi wǒ liángle tǐwēn, ránhòu dàifu gěi wǒ zuòle jiǎnchá.", "translation": "Y tá đo thân nhiệt cho tôi trước, rồi bác sĩ khám cho tôi." },
+      { "text": "饭前洗手是个卫生的好习惯。", "pinyin": "Fàn qián xǐ shǒu shì ge wèishēng de hǎo xíguàn.", "translation": "Rửa tay trước khi ăn là thói quen tốt, hợp vệ sinh." },
+      { "text": "他做了一个很可怕的梦，半夜就醒了。", "pinyin": "Tā zuòle yí ge hěn kěpà de mèng, bànyè jiù xǐng le.", "translation": "Anh ấy mơ một giấc rất đáng sợ, nửa đêm đã tỉnh." },
+      { "text": "屋子里太热了，我受不了。", "pinyin": "Wūzi li tài rè le, wǒ shòubuliǎo.", "translation": "Trong phòng nóng quá, tôi chịu không nổi." },
+      { "text": "刷牙的时候不用放太多牙膏。", "pinyin": "Shuā yá de shíhou búyòng fàng tài duō yágāo.", "translation": "Khi đánh răng không cần lấy quá nhiều kem." }
+    ],
+    "contrasts": [
+      { "title": "疼 / 痛 / 难受", "text": "**疼** (khẩu ngữ) và **痛** (hơi văn viết) đều là đau ở một chỗ. **难受** là khó chịu chung, kể cả trong lòng." },
+      { "title": "困 vs 累", "text": "**困** = buồn ngủ; **累** = mệt. Mệt chưa chắc đã buồn ngủ." },
+      { "title": "咳 vs 咳嗽", "text": "Cùng nghĩa \"ho\". **咳嗽** thông dụng khi nói triệu chứng; **咳** thường đi với bổ ngữ: 咳了几声, 咳个不停." },
+      { "title": "健身 vs 健康", "text": "**健身** là hành động tập luyện; **健康** là khỏe mạnh / sức khỏe." }
+    ],
+    "commonErrors": [
+      { "wrong": "我昨天做梦了一个很好的梦。", "right": "我昨天做了一个很好的梦。", "explain": "做梦 là động từ li hợp; đã có 梦 trong 做梦 thì không thêm 梦 lần nữa." },
+      { "wrong": "护士打针了我。", "right": "护士给我打了一针。", "explain": "打针 không mang tân ngữ phía sau; dùng **给 + người + 打针**." },
+      { "wrong": "他很厉害地生病。", "right": "他病得很厉害。", "explain": "Mức độ bệnh nặng đặt sau động từ bằng 得." },
+      { "wrong": "我很困难，想睡觉。", "right": "我很困，想睡觉。", "explain": "**困难** là khó khăn; buồn ngủ là **困**." }
+    ],
+    "examTip": "Bẫy Hán Việt: **大夫** đọc dàifu là bác sĩ (không phải chức \"đại phu\"); **厉害** không chỉ là \"lợi hại\" mà còn là \"nặng, dữ dội\"; **正常** là \"bình thường\" theo nghĩa không có gì bất ổn; **卫生** còn là tính từ \"sạch sẽ\".",
+    "scoringPhrases": ["养成良好的生活习惯", "减轻压力", "对身体很有好处"],
+    "quiz": [
+      {
+        "id": "l06-tq-12",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 1,
+        "prompt": "「大夫」 trong câu 「你应该去看看大夫。」 nghĩa là gì?",
+        "options": ["quan lại thời xưa", "bác sĩ", "người chồng", "y tá"],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đó là nghĩa cổ, đọc dàfū.",
+          "2": "Người chồng là 丈夫 (zhàngfu).",
+          "3": "Y tá là 护士."
+        },
+        "explanation": "**大夫** (dàifu) = bác sĩ, dùng trong khẩu ngữ.",
+        "theoryTags": ["ZH-VO-L06"]
+      },
+      {
+        "id": "l06-tq-13",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "我昨天夜里两点才睡，现在___得眼睛都睁不开了。",
+        "options": ["活", "生", "吸", "困"],
+        "answer": 3,
+        "optionNotes": {
+          "0": "活 là sống.",
+          "1": "生 là sinh / sống (chưa chín).",
+          "2": "吸 là hít, hút."
+        },
+        "explanation": "Ngủ muộn → mắt không mở nổi → **困** (buồn ngủ).",
+        "theoryTags": ["ZH-VO-L06"]
+      },
+      {
+        "id": "l06-tq-14",
+        "type": "true_false",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "statement": "Có thể nói 「护士给他打了一针。」",
+        "answer": true,
+        "explanation": "打针 là động từ li hợp: số lượng 一 chen vào giữa, người nhận đi với 给.",
+        "theoryTags": ["ZH-VO-L06"]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-WRITE-P1-L06",
+    "lessonId": "l06-health",
+    "kind": "skill",
+    "group": "Kỹ năng Viết",
+    "title": "Viết Phần 1 — nhìn tranh, dùng từ cho sẵn đặt câu",
+    "anchor": "viet-p1-dat-cau",
+    "summary": "Câu 65–69 (看图，用词造句): mỗi câu có một tranh và một từ. Viết **một câu** đúng ngữ pháp, dùng từ đó và khớp với tranh.",
+    "intro": "Đây là phần dễ lấy điểm nếu viết **ngắn mà chắc**. Đừng cố viết câu dài: mỗi chữ thêm vào là thêm một khả năng sai.",
+    "forms": [
+      { "label": "Bước 1", "pattern": "Xác định từ loại của từ cho sẵn" },
+      { "label": "Bước 2", "pattern": "Nhìn tranh: ai? đang làm gì / thế nào? ở đâu?" },
+      { "label": "Bước 3", "pattern": "Chủ ngữ + (trạng ngữ) + từ cho sẵn trong cụm quen + (bổ ngữ / 了 / 着)" },
+      { "label": "Bước 4", "pattern": "Soát: đủ từ cho sẵn? đúng chữ? có dấu câu?" }
+    ],
+    "usage": [
+      "**Động từ**: thêm 正在, 了 hoặc 着 theo tranh: 护士正在给孩子打针.",
+      "**Tính từ**: dùng phó từ mức độ hoặc bổ ngữ: 他看起来很难受.",
+      "**Danh từ**: đặt vào cụm động – tân quen thuộc: 他的胳膊受伤了.",
+      "**Động từ li hợp** (打针, 理发, 做梦): không thêm tân ngữ phía sau.",
+      "Chỉ dùng những chữ bạn **viết chắc**; nếu thi trên máy thì cần chọn đúng chữ từ bộ gõ pinyin."
+    ],
+    "examples": [
+      { "text": "病人正躺在床上休息。", "pinyin": "Bìngrén zhèng tǎng zài chuáng shang xiūxi.", "translation": "Bệnh nhân đang nằm nghỉ trên giường.", "note": "Từ cho sẵn: 躺." },
+      { "text": "护士正在给那个孩子量体温。", "pinyin": "Hùshi zhèngzài gěi nàge háizi liáng tǐwēn.", "translation": "Y tá đang đo thân nhiệt cho đứa bé.", "note": "Từ cho sẵn: 体温." },
+      { "text": "他跑得出了很多汗。", "pinyin": "Tā pǎo de chūle hěn duō hàn.", "translation": "Anh ấy chạy đến ra rất nhiều mồ hôi.", "note": "Từ cho sẵn: 汗." },
+      { "text": "她肚子疼得很厉害。", "pinyin": "Tā dùzi téng de hěn lìhai.", "translation": "Cô ấy đau bụng dữ lắm.", "note": "Từ cho sẵn: 肚子." }
+    ],
+    "contrasts": [
+      { "title": "Viết P1 vs Viết P2", "text": "P1 (65–69) viết **từng câu** theo tranh và từ cho sẵn. P2 (câu 70) viết **một đoạn từ 80 chữ** theo đề." }
+    ],
+    "commonErrors": [
+      { "wrong": "护士打针小孩子。", "right": "护士正在给小孩子打针。", "explain": "打针 không mang tân ngữ; dùng 给 + người." },
+      { "wrong": "他正在躺了床上。", "right": "他正躺在床上。", "explain": "Nơi chốn sau 躺 dẫn bằng **在**; đang diễn ra thì không dùng 了. (Khẩu ngữ có nói 躺床上, nhưng khi viết nên giữ 在.)" },
+      { "wrong": "他很放松音乐。", "right": "他一边听音乐一边放松。", "explain": "放松 không nhận 音乐 làm tân ngữ; nghe nhạc để thư giãn phải nói 听音乐放松." }
+    ],
+    "examTip": "Mẫu an toàn: **Chủ ngữ + 正在 + động từ…** hoặc **Chủ ngữ + 很 + tính từ**. Câu 8–15 chữ là đủ rõ ý.",
+    "scoringPhrases": ["他正在……", "……看起来很……", "……得很厉害"],
+    "quiz": [
+      {
+        "id": "l06-tq-15",
+        "type": "single_choice",
+        "skill": "writing",
+        "difficulty": 2,
+        "prompt": "Tranh: một người đi cắt tóc. Từ cho sẵn: **理发**. Câu nào đúng?",
+        "options": ["他正在理发头发。", "他理发了他的头。", "他正在理发店理发。", "他发理在店里。"],
+        "answer": 2,
+        "optionNotes": {
+          "0": "发 đã là \"tóc\", thêm 头发 là thừa.",
+          "1": "理发 không mang tân ngữ.",
+          "3": "Đảo sai trật tự từ."
+        },
+        "explanation": "理发 là động từ li hợp, nơi chốn đặt trước: 在理发店理发.",
+        "theoryTags": ["ZH-SK-WRITE-P1-L06", "ZH-VO-L06"]
+      },
+      {
+        "id": "l06-tq-16",
+        "type": "true_false",
+        "skill": "writing",
+        "difficulty": 1,
+        "statement": "Ở Viết P1, câu trả lời phải dùng từ cho sẵn và phù hợp với nội dung tranh.",
+        "answer": true,
+        "explanation": "Đề yêu cầu 看图，用词造句: nhìn tranh và dùng từ cho sẵn để đặt câu.",
+        "theoryTags": ["ZH-SK-WRITE-P1-L06"]
+      }
+    ]
+  }
+]

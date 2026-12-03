@@ -1,16 +1,17 @@
 {
   "id": "hsk4-v3",
   "courseId": "hsk4",
-  "name": "HSK 3.0 cấp 4 (新版HSK四级)",
-  "kind": "written",
-  "source": "汉考国际 — 新版HSK（1-6级）考试结构与样题示例, phát hành 12/2025, áp dụng 07/2026",
+  "name": "HSK 3.0 cấp 4 — thi viết & thi nói (HSK四级)",
+  "kind": "full",
+  "source": "汉考国际 — 新版HSK考试结构与样题示例 (12/2025) và HSK（四级）样卷 (xem content/hsk4/SOURCES.md); HSK（四级）口语样卷",
   "verified": true,
-  "totalMinutes": 85,
-  "expectedQuestionCount": 70,
+  "totalMinutes": 105,
+  "expectedQuestionCount": 75,
   "notes": [
-    "Tổng thời gian ~85 phút đã gồm thời gian điền thông tin cá nhân và phiếu trả lời.",
-    "Số lần phát audio chưa có trong tài liệu cấu trúc — tạm để 1 lần, xác nhận lại khi có đề mẫu kèm audio chính thức.",
-    "Điểm đỗ chưa được công bố chính thức (một số nguồn nói 180/300)."
+    "Khoảng 85 phút, gồm 5 phút điền thông tin cá nhân và 5 phút tô phiếu sau phần Nghe.",
+    "Số lần phát audio không ghi trong tài liệu — app phát 1 lần; kiểm tra lại bằng file nghe của đề mẫu chính thức.",
+    "Điểm đỗ chưa được công bố chính thức (một số nguồn nói 180/300).",
+    "Phần Nói thi riêng (đăng ký cùng thi viết): khoảng 20 phút gồm 10 phút chuẩn bị; chấm thang 100, không cộng vào điểm thi viết."
   ],
   "sections": [
     {
@@ -21,8 +22,22 @@
       "lockOnFinish": true,
       "allowBack": false,
       "parts": [
-        { "id": "L1", "name": "第一部分", "type": "listening_group", "questions": 14, "audioPlays": 1, "desc": "Hội thoại ngắn + câu hỏi, chọn A–D" },
-        { "id": "L2", "name": "第二部分", "type": "listening_group", "questions": 18, "audioPlays": 1, "desc": "Đoạn độc thoại / đoạn văn, mỗi đoạn 1–2 câu hỏi" }
+        {
+          "id": "L1",
+          "name": "第一部分",
+          "type": "listening_group",
+          "questions": 14,
+          "audioPlays": 1,
+          "desc": "Hội thoại ngắn + câu hỏi, chọn A–D"
+        },
+        {
+          "id": "L2",
+          "name": "第二部分",
+          "type": "listening_group",
+          "questions": 18,
+          "audioPlays": 1,
+          "desc": "Đoạn độc thoại / đoạn văn, mỗi đoạn 1–2 câu hỏi"
+        }
       ]
     },
     {
@@ -33,9 +48,27 @@
       "lockOnFinish": true,
       "allowBack": true,
       "parts": [
-        { "id": "R1", "name": "第一部分", "type": "word_bank_fill", "questions": 10, "desc": "Chọn từ trong ngân hàng từ điền vào chỗ trống (câu đơn / hội thoại)" },
-        { "id": "R2", "name": "第二部分", "type": "reading_passage", "questions": 15, "desc": "Đọc đoạn ngắn, trả lời câu hỏi" },
-        { "id": "R3", "name": "第三部分", "type": "passage_sentence_fill", "questions": 7, "desc": "Chọn câu điền vào chỗ trống trong bài văn" }
+        {
+          "id": "R1",
+          "name": "第一部分",
+          "type": "word_bank_fill",
+          "questions": 10,
+          "desc": "Chọn từ điền chỗ trống: 5 câu đơn + 5 đoạn đối thoại, mỗi nhóm 6 từ (1 từ gây nhiễu)"
+        },
+        {
+          "id": "R2",
+          "name": "第二部分",
+          "type": "reading_passage",
+          "questions": 15,
+          "desc": "Đọc đoạn ngắn, trả lời câu hỏi"
+        },
+        {
+          "id": "R3",
+          "name": "第三部分",
+          "type": "passage_sentence_fill",
+          "questions": 7,
+          "desc": "Chọn câu điền vào chỗ trống trong bài văn"
+        }
       ]
     },
     {
@@ -46,8 +79,57 @@
       "lockOnFinish": true,
       "allowBack": true,
       "parts": [
-        { "id": "W1", "name": "第一部分", "type": "sentence_with_word", "questions": 5, "desc": "Cho 1 từ (có thể kèm tranh) → viết 1 câu hoàn chỉnh" },
-        { "id": "W2", "name": "第二部分", "type": "short_writing", "questions": 1, "minChars": 80, "desc": "Viết đoạn văn ≥80 chữ theo đề" }
+        {
+          "id": "W1",
+          "name": "第一部分",
+          "type": "sentence_with_word",
+          "questions": 5,
+          "desc": "Nhìn tranh, dùng từ cho sẵn đặt 1 câu"
+        },
+        {
+          "id": "W2",
+          "name": "第二部分",
+          "type": "short_writing",
+          "questions": 1,
+          "minChars": 80,
+          "desc": "Viết đoạn văn ≥80 chữ theo đề"
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "name": "口语",
+      "nameVi": "Nói (ghi âm)",
+      "minutes": 20,
+      "lockOnFinish": true,
+      "allowBack": false,
+      "parts": [
+        {
+          "id": "S1",
+          "name": "第一部分 听后复述",
+          "type": "repeat_after",
+          "questions": 2,
+          "speakSeconds": 40,
+          "desc": "Nghe rồi nhắc lại, mỗi câu 40 giây"
+        },
+        {
+          "id": "S2",
+          "name": "第二部分 看图说话",
+          "type": "picture_talk",
+          "questions": 1,
+          "prepSeconds": 180,
+          "speakSeconds": 120,
+          "desc": "Nhìn tranh nói: chuẩn bị 3 phút, nói 2 phút"
+        },
+        {
+          "id": "S3",
+          "name": "第三部分 回答问题",
+          "type": "open_speaking",
+          "questions": 2,
+          "prepSeconds": 210,
+          "speakSeconds": 120,
+          "desc": "Trả lời 2 câu hỏi: mỗi câu chuẩn bị 3,5 phút, nói 2 phút"
+        }
       ]
     }
   ],

@@ -1,0 +1,797 @@
+{
+  "id": "l17-personality",
+  "objectives": [
+    "Dùng được **48 từ** của bài để miêu tả tính cách, thái độ, ưu điểm và khuyết điểm của một người.",
+    "Hiểu và dùng **câu phản vấn với đại từ nghi vấn** (谁、什么、哪儿、怎么…): hỏi mà không cần trả lời, nghĩa thật ngược với hình thức.",
+    "Diễn đạt quyết tâm hoặc mức tối thiểu bằng **说什么 / 怎么（着）也得 + X**.",
+    "Hiểu và đặt được câu rút gọn **不……也……** (不说也知道、不想去也得去).",
+    "Nghe ra **thái độ thật** của người nói khi họ khen, chê, hỏi ngược trong hội thoại.",
+    "Viết đoạn **≥ 80 chữ** về tính cách của bản thân và trả lời miệng câu hỏi về kiểu người mình muốn kết bạn."
+  ],
+  "warmUp": "Hãy nghĩ ra **hai ưu điểm** và **một khuyết điểm** của bạn, kèm một việc cụ thể chứng minh cho mỗi điều. Bạn của bạn có đồng ý không? Cuối bài, bạn sẽ nói lại bằng tiếng Trung và thử dùng một câu hỏi ngược kiểu **谁没有缺点呢？** (ai mà chẳng có khuyết điểm).",
+  "vocab": [
+    {
+      "id": "l17-v01",
+      "word": "性格",
+      "pos": "n",
+      "pinyin": "xìnggé",
+      "hanViet": "tính cách",
+      "meaning": "tính cách",
+      "example": "我姐姐的性格跟我完全不一样。",
+      "exampleTranslation": "Tính cách chị tôi hoàn toàn khác tôi.",
+      "collocations": [
+        "性格很好",
+        "性格不同"
+      ]
+    },
+    {
+      "id": "l17-v02",
+      "word": "脾气",
+      "pos": "n",
+      "pinyin": "píqi",
+      "hanViet": "tỳ khí",
+      "meaning": "tính khí, tính nết; cơn nóng giận",
+      "example": "爷爷脾气很好，从来不对我们生气。",
+      "exampleTranslation": "Ông tôi rất hiền tính, chưa bao giờ nổi giận với chúng tôi.",
+      "collocations": [
+        "发脾气",
+        "脾气很大"
+      ]
+    },
+    {
+      "id": "l17-v03",
+      "word": "性",
+      "pos": "suf",
+      "pinyin": "xìng",
+      "hanViet": "tính",
+      "meaning": "hậu tố \"tính, độ …\": biến từ đứng trước thành danh từ chỉ tính chất",
+      "example": "这件事的重要性，大家都明白。",
+      "exampleTranslation": "Tầm quan trọng của việc này, mọi người đều hiểu.",
+      "collocations": [
+        "重要性",
+        "可能性"
+      ]
+    },
+    {
+      "id": "l17-v04",
+      "word": "优点",
+      "pos": "n",
+      "pinyin": "yōudiǎn",
+      "hanViet": "ưu điểm",
+      "meaning": "ưu điểm",
+      "example": "他最大的优点是做事认真。",
+      "exampleTranslation": "Ưu điểm lớn nhất của anh ấy là làm việc nghiêm túc.",
+      "collocations": [
+        "主要优点",
+        "优点和缺点"
+      ]
+    },
+    {
+      "id": "l17-v05",
+      "word": "缺点",
+      "pos": "n",
+      "pinyin": "quēdiǎn",
+      "hanViet": "khuyết điểm",
+      "meaning": "khuyết điểm, nhược điểm",
+      "example": "每个人都有缺点，我也一样。",
+      "exampleTranslation": "Ai cũng có khuyết điểm, tôi cũng vậy.",
+      "collocations": [
+        "改掉缺点",
+        "最大的缺点"
+      ]
+    },
+    {
+      "id": "l17-v06",
+      "word": "优秀",
+      "pos": "adj",
+      "pinyin": "yōuxiù",
+      "hanViet": "ưu tú",
+      "meaning": "xuất sắc, ưu tú",
+      "example": "她是我们公司最优秀的职员之一。",
+      "exampleTranslation": "Cô ấy là một trong những nhân viên xuất sắc nhất công ty chúng tôi.",
+      "collocations": [
+        "优秀的学生",
+        "成绩优秀"
+      ]
+    },
+    {
+      "id": "l17-v07",
+      "word": "诚实",
+      "pos": "adj",
+      "pinyin": "chéngshí",
+      "hanViet": "thành thực",
+      "meaning": "trung thực, thật thà",
+      "example": "做一个诚实的人，朋友才会相信你。",
+      "exampleTranslation": "Làm người trung thực thì bạn bè mới tin bạn.",
+      "collocations": [
+        "诚实的孩子",
+        "为人诚实"
+      ]
+    },
+    {
+      "id": "l17-v08",
+      "word": "勇敢",
+      "pos": "adj",
+      "pinyin": "yǒnggǎn",
+      "hanViet": "dũng cảm",
+      "meaning": "dũng cảm",
+      "example": "遇到困难时，我们要勇敢一点儿。",
+      "exampleTranslation": "Khi gặp khó khăn, chúng ta nên mạnh dạn hơn một chút.",
+      "collocations": [
+        "勇敢地面对",
+        "非常勇敢"
+      ]
+    },
+    {
+      "id": "l17-v09",
+      "word": "活泼",
+      "pos": "adj",
+      "pinyin": "huópō",
+      "hanViet": "hoạt bát",
+      "meaning": "hoạt bát, sôi nổi",
+      "example": "她女儿很活泼，见到谁都爱说话。",
+      "exampleTranslation": "Con gái cô ấy rất hoạt bát, gặp ai cũng thích nói chuyện.",
+      "collocations": [
+        "活泼可爱",
+        "性格活泼"
+      ]
+    },
+    {
+      "id": "l17-v10",
+      "word": "幽默",
+      "pos": "adj",
+      "pinyin": "yōumò",
+      "hanViet": "u mặc",
+      "meaning": "hài hước, dí dỏm",
+      "example": "王老师很幽默，上他的课一点儿也不累。",
+      "exampleTranslation": "Thầy Vương rất hài hước, học giờ của thầy không mệt chút nào.",
+      "collocations": [
+        "幽默的人",
+        "说话幽默"
+      ]
+    },
+    {
+      "id": "l17-v11",
+      "word": "帅",
+      "pos": "adj",
+      "pinyin": "shuài",
+      "hanViet": "soái",
+      "meaning": "đẹp trai; phong độ",
+      "example": "他哥哥又高又帅，篮球打得也好。",
+      "exampleTranslation": "Anh trai cậu ấy vừa cao vừa đẹp trai, chơi bóng rổ cũng giỏi.",
+      "collocations": [
+        "长得很帅",
+        "帅小伙子"
+      ]
+    },
+    {
+      "id": "l17-v12",
+      "word": "害羞",
+      "pos": "adj",
+      "pinyin": "hàixiū",
+      "hanViet": "hại tu",
+      "meaning": "xấu hổ, nhút nhát, e thẹn",
+      "example": "弟弟很害羞，在客人面前不敢说话。",
+      "exampleTranslation": "Em trai tôi rất nhút nhát, trước mặt khách không dám nói.",
+      "collocations": [
+        "害羞的小姑娘",
+        "有点儿害羞"
+      ]
+    },
+    {
+      "id": "l17-v13",
+      "word": "笨",
+      "pos": "adj",
+      "pinyin": "bèn",
+      "hanViet": "bổn",
+      "meaning": "ngốc, chậm hiểu; vụng về",
+      "example": "我不笨，只是学得比别人慢一点儿。",
+      "exampleTranslation": "Tôi không ngốc, chỉ là học chậm hơn người khác một chút.",
+      "collocations": [
+        "嘴很笨",
+        "笨办法"
+      ]
+    },
+    {
+      "id": "l17-v14",
+      "word": "懒",
+      "pos": "adj",
+      "pinyin": "lǎn",
+      "hanViet": "lãn",
+      "meaning": "lười",
+      "example": "他太懒了，房间一个月也不打扫一次。",
+      "exampleTranslation": "Anh ta lười quá, phòng cả tháng không dọn lấy một lần.",
+      "collocations": [
+        "很懒",
+        "懒得出门"
+      ]
+    },
+    {
+      "id": "l17-v15",
+      "word": "细心",
+      "pos": "adj",
+      "pinyin": "xìxīn",
+      "hanViet": "tế tâm",
+      "meaning": "cẩn thận, chu đáo, tinh ý",
+      "example": "护士很细心，连病人没睡好都发现了。",
+      "exampleTranslation": "Cô y tá rất chu đáo, đến chuyện bệnh nhân ngủ không ngon cũng nhận ra.",
+      "collocations": [
+        "细心照顾",
+        "细心的人"
+      ]
+    },
+    {
+      "id": "l17-v16",
+      "word": "粗心",
+      "pos": "adj",
+      "pinyin": "cūxīn",
+      "hanViet": "thô tâm",
+      "meaning": "cẩu thả, sơ ý, đãng trí",
+      "example": "我太粗心了，把护照忘在了宾馆。",
+      "exampleTranslation": "Tôi sơ ý quá, để quên hộ chiếu ở khách sạn.",
+      "collocations": [
+        "粗心大意",
+        "太粗心了"
+      ]
+    },
+    {
+      "id": "l17-v17",
+      "word": "仔细",
+      "pos": "adj",
+      "pinyin": "zǐxì",
+      "hanViet": "tử tế",
+      "meaning": "tỉ mỉ, kỹ càng",
+      "example": "交作业以前，请再仔细检查一遍。",
+      "exampleTranslation": "Trước khi nộp bài, hãy kiểm tra kỹ lại một lượt.",
+      "collocations": [
+        "仔细检查",
+        "看得很仔细"
+      ]
+    },
+    {
+      "id": "l17-v18",
+      "word": "耐心",
+      "pos": "adj/n",
+      "pinyin": "nàixīn",
+      "hanViet": "nại tâm",
+      "meaning": "kiên nhẫn; tính kiên nhẫn",
+      "example": "妈妈很耐心地回答了孩子的每一个问题。",
+      "exampleTranslation": "Mẹ kiên nhẫn trả lời từng câu hỏi của con.",
+      "collocations": [
+        "耐心地解释",
+        "没有耐心"
+      ]
+    },
+    {
+      "id": "l17-v19",
+      "word": "冷静",
+      "pos": "adj",
+      "pinyin": "lěngjìng",
+      "hanViet": "lãnh tĩnh",
+      "meaning": "bình tĩnh, điềm tĩnh",
+      "example": "先别生气，冷静下来再说。",
+      "exampleTranslation": "Đừng giận vội, bình tĩnh lại rồi nói.",
+      "collocations": [
+        "保持冷静",
+        "冷静下来"
+      ]
+    },
+    {
+      "id": "l17-v20",
+      "word": "积极",
+      "pos": "adj",
+      "pinyin": "jījí",
+      "hanViet": "tích cực",
+      "meaning": "tích cực, hăng hái; lạc quan",
+      "example": "小李工作很积极，经常第一个到办公室。",
+      "exampleTranslation": "Tiểu Lý làm việc rất hăng hái, thường đến văn phòng đầu tiên.",
+      "collocations": [
+        "积极参加",
+        "态度积极"
+      ]
+    },
+    {
+      "id": "l17-v21",
+      "word": "严格",
+      "pos": "adj/v",
+      "pinyin": "yángé",
+      "hanViet": "nghiêm cách",
+      "meaning": "nghiêm khắc, nghiêm ngặt; yêu cầu nghiêm",
+      "example": "我父亲对我们很严格，但是很公平。",
+      "exampleTranslation": "Bố tôi rất nghiêm khắc với chúng tôi nhưng rất công bằng.",
+      "collocations": [
+        "对……很严格",
+        "严格要求自己"
+      ]
+    },
+    {
+      "id": "l17-v22",
+      "word": "随便",
+      "pos": "adj/v/conj",
+      "pinyin": "suíbiàn",
+      "hanViet": "tùy tiện",
+      "meaning": "tùy ý, thoải mái; qua loa, bừa; bất kể",
+      "example": "这件事很重要，不能随便决定。",
+      "exampleTranslation": "Việc này rất quan trọng, không thể quyết định bừa.",
+      "collocations": [
+        "随便看看",
+        "说话很随便"
+      ]
+    },
+    {
+      "id": "l17-v23",
+      "word": "客气",
+      "pos": "adj/v",
+      "pinyin": "kèqi",
+      "hanViet": "khách khí",
+      "meaning": "khách sáo, lịch sự; làm khách",
+      "example": "都是老朋友了，你别这么客气。",
+      "exampleTranslation": "Bạn bè lâu năm cả rồi, bạn đừng khách sáo thế.",
+      "collocations": [
+        "不客气",
+        "对人很客气"
+      ]
+    },
+    {
+      "id": "l17-v24",
+      "word": "礼貌",
+      "pos": "n/adj",
+      "pinyin": "lǐmào",
+      "hanViet": "lễ mạo",
+      "meaning": "phép lịch sự; lễ phép",
+      "example": "见到老人主动问好是有礼貌的表现。",
+      "exampleTranslation": "Gặp người già chủ động chào hỏi là biểu hiện của sự lễ phép.",
+      "collocations": [
+        "有礼貌",
+        "不礼貌"
+      ]
+    },
+    {
+      "id": "l17-v25",
+      "word": "态度",
+      "pos": "n",
+      "pinyin": "tàidù",
+      "hanViet": "thái độ",
+      "meaning": "thái độ",
+      "example": "那家饭店服务员的态度特别好。",
+      "exampleTranslation": "Thái độ của nhân viên quán ăn đó đặc biệt tốt.",
+      "collocations": [
+        "工作态度",
+        "态度认真"
+      ]
+    },
+    {
+      "id": "l17-v26",
+      "word": "表现",
+      "pos": "v/n",
+      "pinyin": "biǎoxiàn",
+      "hanViet": "biểu hiện",
+      "meaning": "thể hiện; biểu hiện, cách cư xử",
+      "example": "他今天在会议上表现得很好。",
+      "exampleTranslation": "Hôm nay anh ấy thể hiện rất tốt ở cuộc họp.",
+      "collocations": [
+        "表现很好",
+        "表现自己"
+      ]
+    },
+    {
+      "id": "l17-v27",
+      "word": "自信",
+      "pos": "adj/n/v",
+      "pinyin": "zìxìn",
+      "hanViet": "tự tin",
+      "meaning": "tự tin; sự tự tin",
+      "example": "她说汉语的时候越来越自信了。",
+      "exampleTranslation": "Cô ấy ngày càng tự tin khi nói tiếng Trung.",
+      "collocations": [
+        "充满自信",
+        "自信地回答"
+      ]
+    },
+    {
+      "id": "l17-v28",
+      "word": "信心",
+      "pos": "n",
+      "pinyin": "xìnxīn",
+      "hanViet": "tín tâm",
+      "meaning": "niềm tin, lòng tin (vào việc sẽ làm được)",
+      "example": "老师的鼓励让我对考试更有信心了。",
+      "exampleTranslation": "Lời động viên của thầy cô làm tôi tự tin hơn về kỳ thi.",
+      "collocations": [
+        "有信心",
+        "失去信心"
+      ]
+    },
+    {
+      "id": "l17-v29",
+      "word": "骄傲",
+      "pos": "adj/n",
+      "pinyin": "jiāo’ào",
+      "hanViet": "kiêu ngạo",
+      "meaning": "kiêu căng; tự hào; niềm tự hào",
+      "example": "成绩再好也不应该骄傲。",
+      "exampleTranslation": "Thành tích tốt đến đâu cũng không nên kiêu căng.",
+      "collocations": [
+        "为……骄傲",
+        "骄傲自大"
+      ]
+    },
+    {
+      "id": "l17-v30",
+      "word": "得意",
+      "pos": "adj",
+      "pinyin": "déyì",
+      "hanViet": "đắc ý",
+      "meaning": "đắc ý, hả hê, khoái chí",
+      "example": "猜对了答案，他得意地笑了。",
+      "exampleTranslation": "Đoán đúng đáp án, cậu ấy cười đắc ý.",
+      "collocations": [
+        "得意地笑",
+        "很得意"
+      ]
+    },
+    {
+      "id": "l17-v31",
+      "word": "不满",
+      "pos": "adj",
+      "pinyin": "bùmǎn",
+      "hanViet": "bất mãn",
+      "meaning": "không hài lòng, bất mãn",
+      "example": "很多客人对这里的服务表示不满。",
+      "exampleTranslation": "Nhiều khách tỏ ý không hài lòng với dịch vụ ở đây.",
+      "collocations": [
+        "对……不满",
+        "心里不满"
+      ]
+    },
+    {
+      "id": "l17-v32",
+      "word": "面对",
+      "pos": "v",
+      "pinyin": "miànduì",
+      "hanViet": "diện đối",
+      "meaning": "đối mặt, đối diện",
+      "example": "面对困难，他总是很冷静。",
+      "exampleTranslation": "Đối mặt với khó khăn, anh ấy luôn bình tĩnh.",
+      "collocations": [
+        "面对问题",
+        "面对面"
+      ]
+    },
+    {
+      "id": "l17-v33",
+      "word": "点头",
+      "pos": "v",
+      "pinyin": "diǎntóu",
+      "hanViet": "điểm đầu",
+      "meaning": "gật đầu",
+      "example": "听了我的话，爸爸笑着点头同意了。",
+      "exampleTranslation": "Nghe tôi nói xong, bố cười gật đầu đồng ý.",
+      "collocations": [
+        "点头同意",
+        "点了点头"
+      ]
+    },
+    {
+      "id": "l17-v34",
+      "word": "抬头",
+      "pos": "v",
+      "pinyin": "táitóu",
+      "hanViet": "đài đầu",
+      "meaning": "ngẩng đầu",
+      "example": "他害羞得不敢抬头看大家。",
+      "exampleTranslation": "Cậu ấy ngượng đến mức không dám ngẩng đầu nhìn mọi người.",
+      "collocations": [
+        "抬头看",
+        "抬起头来"
+      ]
+    },
+    {
+      "id": "l17-v35",
+      "word": "猜",
+      "pos": "v",
+      "pinyin": "cāi",
+      "hanViet": "sai",
+      "meaning": "đoán",
+      "example": "你猜我昨天在地铁上遇到谁了？",
+      "exampleTranslation": "Bạn đoán xem hôm qua tôi gặp ai trên tàu điện ngầm?",
+      "collocations": [
+        "猜对了",
+        "猜不到"
+      ]
+    },
+    {
+      "id": "l17-v36",
+      "word": "乱",
+      "pos": "adj/adv",
+      "pinyin": "luàn",
+      "hanViet": "loạn",
+      "meaning": "lộn xộn, rối; (làm) bừa, lung tung",
+      "example": "你的桌子太乱了，快收拾一下吧。",
+      "exampleTranslation": "Bàn của bạn bừa quá, mau dọn đi.",
+      "collocations": [
+        "乱放东西",
+        "心里很乱"
+      ]
+    },
+    {
+      "id": "l17-v37",
+      "word": "假",
+      "pos": "adj",
+      "pinyin": "jiǎ",
+      "hanViet": "giả",
+      "meaning": "giả, không thật",
+      "example": "他说话有真有假，你别都相信。",
+      "exampleTranslation": "Anh ta nói có thật có giả, bạn đừng tin hết.",
+      "collocations": [
+        "假话",
+        "假的消息"
+      ]
+    },
+    {
+      "id": "l17-v38",
+      "word": "错误",
+      "pos": "adj/n",
+      "pinyin": "cuòwù",
+      "hanViet": "thác ngộ",
+      "meaning": "sai, sai lầm; lỗi",
+      "example": "承认自己的错误并不丢脸。",
+      "exampleTranslation": "Thừa nhận lỗi của mình chẳng có gì mất mặt.",
+      "collocations": [
+        "改正错误",
+        "错误的看法"
+      ]
+    },
+    {
+      "id": "l17-v39",
+      "word": "正确",
+      "pos": "adj",
+      "pinyin": "zhèngquè",
+      "hanViet": "chính xác",
+      "meaning": "đúng, đúng đắn",
+      "example": "我认为你的选择是正确的。",
+      "exampleTranslation": "Tôi cho rằng lựa chọn của bạn là đúng.",
+      "collocations": [
+        "正确的答案",
+        "正确认识"
+      ]
+    },
+    {
+      "id": "l17-v40",
+      "word": "准确",
+      "pos": "adj",
+      "pinyin": "zhǔnquè",
+      "hanViet": "chuẩn xác",
+      "meaning": "chính xác, khớp với thực tế",
+      "example": "请把准确的时间告诉我。",
+      "exampleTranslation": "Hãy cho tôi biết thời gian chính xác.",
+      "collocations": [
+        "准确的数字",
+        "发音准确"
+      ]
+    },
+    {
+      "id": "l17-v41",
+      "word": "准",
+      "pos": "adj",
+      "pinyin": "zhǔn",
+      "hanViet": "chuẩn",
+      "meaning": "chuẩn, đúng (giờ, trúng); (khẩu ngữ) chắc chắn",
+      "example": "我的手表不太准，每天都慢几分钟。",
+      "exampleTranslation": "Đồng hồ của tôi không chuẩn lắm, ngày nào cũng chậm vài phút.",
+      "collocations": [
+        "看得很准",
+        "说不准"
+      ]
+    },
+    {
+      "id": "l17-v42",
+      "word": "详细",
+      "pos": "adj",
+      "pinyin": "xiángxì",
+      "hanViet": "tường tế",
+      "meaning": "chi tiết, tỉ mỉ, cụ thể",
+      "example": "请你详细介绍一下自己的经历。",
+      "exampleTranslation": "Mời bạn giới thiệu chi tiết về kinh nghiệm của mình.",
+      "collocations": [
+        "详细的说明",
+        "详细地介绍"
+      ]
+    },
+    {
+      "id": "l17-v43",
+      "word": "专门",
+      "pos": "adv/adj",
+      "pinyin": "zhuānmén",
+      "hanViet": "chuyên môn",
+      "meaning": "riêng, đặc biệt (để làm gì); chuyên về",
+      "example": "她今天专门来向你道歉。",
+      "exampleTranslation": "Hôm nay cô ấy đến riêng để xin lỗi bạn.",
+      "collocations": [
+        "专门准备",
+        "专门的人"
+      ]
+    },
+    {
+      "id": "l17-v44",
+      "word": "好好",
+      "pos": "adv/adj",
+      "pinyin": "hǎohǎo",
+      "hanViet": "hảo hảo",
+      "meaning": "cho tử tế, cho đàng hoàng; tốt lành",
+      "example": "你应该好好想想自己错在哪儿。",
+      "exampleTranslation": "Bạn nên nghĩ cho kỹ xem mình sai ở đâu.",
+      "collocations": [
+        "好好学习",
+        "好好休息"
+      ]
+    },
+    {
+      "id": "l17-v45",
+      "word": "不必",
+      "pos": "adv",
+      "pinyin": "búbì",
+      "hanViet": "bất tất",
+      "meaning": "không cần, không nhất thiết",
+      "example": "一点儿小事，你不必放在心上。",
+      "exampleTranslation": "Chuyện nhỏ thôi, bạn không cần để bụng.",
+      "collocations": [
+        "不必担心",
+        "不必客气"
+      ]
+    },
+    {
+      "id": "l17-v46",
+      "word": "不得不",
+      "pos": "adv",
+      "pinyin": "bùdébù",
+      "hanViet": "bất đắc bất",
+      "meaning": "đành phải, buộc phải",
+      "example": "雨下得太大，我们不得不改变计划。",
+      "exampleTranslation": "Mưa to quá, chúng tôi đành phải đổi kế hoạch.",
+      "collocations": [
+        "不得不承认",
+        "不得不放弃"
+      ]
+    },
+    {
+      "id": "l17-v47",
+      "word": "可惜",
+      "pos": "adj",
+      "pinyin": "kěxī",
+      "hanViet": "khả tích",
+      "meaning": "đáng tiếc",
+      "example": "他这么优秀，没参加比赛真可惜。",
+      "exampleTranslation": "Anh ấy giỏi thế mà không dự thi, tiếc thật.",
+      "collocations": [
+        "太可惜了",
+        "可惜的是"
+      ]
+    },
+    {
+      "id": "l17-v48",
+      "word": "巧",
+      "pos": "adj",
+      "pinyin": "qiǎo",
+      "hanViet": "xảo",
+      "meaning": "khéo; tình cờ, đúng lúc",
+      "example": "真巧，我们俩穿的衣服一样！",
+      "exampleTranslation": "Trùng hợp quá, hai chúng ta mặc áo giống hệt nhau!",
+      "collocations": [
+        "真不巧",
+        "手很巧"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l17-apply-1",
+      "title": "Viết đoạn văn về tính cách của bạn (Viết phần 2)",
+      "mode": "writing",
+      "situation": "Bạn đăng ký tham gia một nhóm tình nguyện có nhiều sinh viên quốc tế. Mẫu đăng ký yêu cầu một đoạn ngắn tự giới thiệu về tính cách.",
+      "prompt": "请以“我的性格”为题写一段话：你是个什么样的人，有什么优点和缺点，你打算怎么改。要求：不少于80字。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "优点 / 缺点",
+        "不……也……",
+        "说什么也得 / 反问句"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Câu đầu nói khái quát tính cách (**我是一个……的人**).",
+        "Có ít nhất **một ưu điểm** và **một khuyết điểm**, mỗi điều kèm một biểu hiện cụ thể.",
+        "Dùng ít nhất một trong ba cấu trúc của bài: **câu phản vấn**, **说什么也得…**, **不…也…**.",
+        "Câu kết nêu cách bạn định sửa khuyết điểm.",
+        "Dùng ít nhất 5 từ mới của bài (性格, 耐心, 粗心, 自信, 仔细…)."
+      ],
+      "modelAnswer": "我是一个性格活泼的人，喜欢认识新朋友。朋友们说我最大的优点是积极、热情，遇到问题也能保持冷静。可是谁没有缺点呢？我的缺点是太粗心，做完作业常常不仔细检查，所以经常出现不必要的错误。上个月的考试，我就因为看错了题目丢了很多分，真可惜！从现在开始，说什么我也得改掉这个坏习惯，做事细心一点儿。",
+      "modelNotes": "Bố cục 4 bước: tính cách chung → ưu điểm → khuyết điểm kèm **một sự việc** → quyết tâm sửa. **谁没有缺点呢？** chuyển ý rất tự nhiên từ ưu điểm sang khuyết điểm, **说什么我也得…** làm câu kết mạnh. Đại từ chủ ngữ có thể đứng sau 说什么.",
+      "theoryTags": [
+        "ZH-GR-RHETORICAL-QW-L17",
+        "ZH-GR-ZENME-YE-DEI-L17",
+        "ZH-VO-L17"
+      ]
+    },
+    {
+      "id": "l17-apply-2",
+      "title": "Trả lời câu hỏi về tính cách con người (đề nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Phần cuối đề nói yêu cầu trả lời câu hỏi. Phần này có 2 câu; thời gian chuẩn bị 3,5 phút, nói 2 phút mỗi câu. Hãy luyện một câu: ghi vài từ khóa rồi nói.",
+      "prompt": "你喜欢跟什么性格的人做朋友？为什么？请举一个例子。",
+      "register": "informal",
+      "mustUse": [
+        "不……也……",
+        "反问句（谁 / 怎么）"
+      ],
+      "checklist": [
+        "Câu đầu trả lời thẳng: **我喜欢跟……的人做朋友**.",
+        "Nêu ít nhất **hai** nét tính cách và lý do cho từng nét.",
+        "Có **một ví dụ** về một người bạn: khi nào, chuyện gì, bạn ấy làm gì.",
+        "Có một câu **不…也…** hoặc một câu hỏi ngược để nhấn mạnh.",
+        "Có câu kết tóm lại ý chính; quên từ thì diễn đạt cách khác, không dừng quá lâu."
+      ],
+      "modelAnswer": "我喜欢跟诚实、幽默的人做朋友。首先，朋友之间最重要的是诚实。如果一个人常常说假话，谁还敢相信他呢？其次，幽默的人能让大家的心情变好，跟他们在一起一点儿也不累。比如说，我的好朋友小王就是这样的人。有一次我考试没考好，心里很难过，不想说话。他看见我的样子，不问也猜到了。他没有讲什么大道理，而是给我讲了一个笑话，然后陪我仔细找了找错误。他还告诉我，下次一定会考得更好。听了他的话，我又有了信心。所以我觉得，有这样的朋友，生活怎么会没有意思呢？",
+      "modelNotes": "Khung: **trả lời thẳng → 首先 / 其次 (mỗi ý một lý do) → 比如说 + câu chuyện → 所以 + câu hỏi ngược để kết**. Câu hỏi ngược ở cuối thay cho 生活很有意思, nghe giàu cảm xúc hơn.",
+      "theoryTags": [
+        "ZH-GR-RHETORICAL-QW-L17",
+        "ZH-GR-BU-YE-L17",
+        "ZH-VO-L17"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "Câu phản vấn: **khẳng định về hình thức → phủ định về nghĩa** (谁知道 = không ai biết); **phủ định về hình thức → khẳng định** (谁不知道 = ai cũng biết).",
+      "Mẫu hay gặp: **谁……呢？ / 哪儿……啊？ / 怎么能……呢？ / 有什么……的？**",
+      "**说什么 / 怎么（着）也得 + V** = dù thế nào cũng phải; **怎么（着）也得 + số lượng** = ít nhất cũng phải. Thứ tự **也得**, không đảo.",
+      "**不 A 也 B**: dù không A thì vẫn B (不说也知道, 不想去也得去, 不吃也行).",
+      "Phân biệt: **细心 / 仔细 / 详细**; **自信 / 信心**; **准 / 准确 / 正确**; **客气 / 礼貌**.",
+      "**骄傲** vừa là \"kiêu căng\" (xấu) vừa là \"tự hào\" (为…骄傲); **得意** là đắc ý, không phải \"vừa ý\".",
+      "Bẫy Hán Việt: **随便** không chỉ là \"tùy tiện\" theo nghĩa xấu; **客气** không phải \"khí khách\"; **专门** là \"riêng để\".",
+      "Nghe: gặp câu hỏi ngược thì **đảo nghĩa lại** trước khi chọn đáp án."
+    ],
+    "phrases": [
+      {
+        "text": "谁没有缺点呢？",
+        "pinyin": "Shéi méiyǒu quēdiǎn ne?",
+        "translation": "Ai mà chẳng có khuyết điểm?"
+      },
+      {
+        "text": "我哪儿知道他的脾气这么大！",
+        "pinyin": "Wǒ nǎr zhīdào tā de píqi zhème dà!",
+        "translation": "Tôi đâu biết anh ta nóng tính thế!"
+      },
+      {
+        "text": "你这么优秀，有什么好害羞的？",
+        "pinyin": "Nǐ zhème yōuxiù, yǒu shénme hǎo hàixiū de?",
+        "translation": "Bạn giỏi thế này thì có gì mà phải ngại?"
+      },
+      {
+        "text": "这次说什么我也得向她道歉。",
+        "pinyin": "Zhè cì shuō shénme wǒ yě děi xiàng tā dàoqiàn.",
+        "translation": "Lần này thế nào tôi cũng phải xin lỗi cô ấy."
+      },
+      {
+        "text": "改掉一个坏习惯，怎么也得一个月。",
+        "pinyin": "Gǎidiào yí ge huài xíguàn, zěnme yě děi yí ge yuè.",
+        "translation": "Bỏ một thói xấu ít nhất cũng phải một tháng."
+      },
+      {
+        "text": "看他的表情，不问也知道结果。",
+        "pinyin": "Kàn tā de biǎoqíng, bú wèn yě zhīdào jiéguǒ.",
+        "translation": "Nhìn nét mặt anh ấy, không hỏi cũng biết kết quả."
+      },
+      {
+        "text": "他最大的优点是对人诚实。",
+        "pinyin": "Tā zuì dà de yōudiǎn shì duì rén chéngshí.",
+        "translation": "Ưu điểm lớn nhất của anh ấy là trung thực với mọi người."
+      },
+      {
+        "text": "遇到问题要冷静，不能随便发脾气。",
+        "pinyin": "Yùdào wèntí yào lěngjìng, bù néng suíbiàn fā píqi.",
+        "translation": "Gặp vấn đề phải bình tĩnh, không được tùy tiện nổi nóng."
+      }
+    ]
+  }
+}

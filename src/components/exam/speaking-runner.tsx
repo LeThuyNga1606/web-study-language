@@ -4,12 +4,12 @@ import { useRef, useState } from "react";
 import { Mic, Play, Square, Volume2 } from "lucide-react";
 import type { MockSection } from "@/lib/content/load";
 import { useRecorder } from "@/lib/speech/recorder";
-import { segmentsFor } from "../speaking/speaking-session";
+import { isSpeakingTask, playPrompt, segmentsFor, type Segment } from "@/lib/speech/segments";
 import { useLesson } from "../lesson-context";
 
 export type SpeakingClip = { partId: string; partName: string; question: string; blob: Blob; seconds: number };
 
-type Flat = { partId: string; partName: string; seg: ReturnType<typeof segmentsFor>[number]; intro: boolean };
+type Flat = { partId: string; partName: string; seg: Segment };
 
 const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.max(0, Math.floor(s % 60))).padStart(2, "0")}`;
 
@@ -19,11 +19,9 @@ const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.max(0, Math.floo
  */
 export function SpeakingRunner({ section, onFinish, onSkip }: { section: MockSection; onFinish: (clips: SpeakingClip[]) => void; onSkip: () => void }) {
   const { lang } = useLesson();
-  const flat: Flat[] = section.parts.flatMap((p) => {
-    const t = p.questions[0];
-    if (!t || t.type !== "open_speaking") return [];
-    return segmentsFor(t).map((seg, i) => ({ partId: p.id, partName: p.name, seg, intro: i === 0 }));
-  });
+  const flat: Flat[] = section.parts.flatMap((p) =>
+    p.questions.filter(isSpeakingTask).flatMap((t) => segmentsFor(t).map((seg) => ({ partId: p.id, partName: p.name, seg }))),
+  );
 
   const [phase, setPhase] = useState<"ready" | "say" | "prep" | "record">("ready");
   const [idx, setIdx] = useState(0);
@@ -34,7 +32,7 @@ export function SpeakingRunner({ section, onFinish, onSkip }: { section: MockSec
 
   const r = useRecorder(300, (rec) => {
     const f = flat[idxRef.current];
-    clips.current.push({ partId: f.partId, partName: f.partName, question: f.seg.question, blob: rec.blob, seconds: rec.seconds });
+    clips.current.push({ partId: f.partId, partName: f.partName, question: f.seg.gradeText, blob: rec.blob, seconds: rec.seconds });
     if (idxRef.current + 1 < flat.length) run(idxRef.current + 1);
     else onFinish(clips.current);
   });
@@ -66,24 +64,8 @@ export function SpeakingRunner({ section, onFinish, onSkip }: { section: MockSec
     setIdx(i);
     const { seg } = flat[i];
     const after = () => (seg.prep > 0 ? (setPhase("prep"), countdownThen(seg.prep, () => record(i))) : record(i));
-    if (typeof window !== "undefined" && "speechSynthesis" in window) {
-      setPhase("say");
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(seg.say);
-      u.lang = lang === "zh" ? "zh-CN" : "en-GB";
-      u.rate = 0.95;
-      let done = false;
-      const next = () => {
-        if (!done) {
-          done = true;
-          after();
-        }
-      };
-      u.onend = next;
-      u.onerror = next;
-      window.speechSynthesis.speak(u);
-      setTimeout(next, Math.max(4000, seg.say.length * 90));
-    } else after();
+    setPhase("say");
+    playPrompt(seg, lang === "zh" ? "zh" : "en", after);
   }
 
   const cur = flat[idx];
@@ -118,6 +100,10 @@ export function SpeakingRunner({ section, onFinish, onSkip }: { section: MockSec
           <p lang={lang} className="text-lg font-semibold">
             {cur.seg.question}
           </p>
+          {cur.seg.image && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={`/${cur.seg.image}`} alt="Tranh đề bài" className="mx-auto w-full max-w-md rounded-xl border border-border bg-white" />
+          )}
           {phase === "say" && (
             <p className="inline-flex items-center gap-2 text-accent">
               <Volume2 size={18} className="animate-pulse" /> Giám khảo đang hỏi…

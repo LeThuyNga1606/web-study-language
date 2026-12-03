@@ -1,0 +1,825 @@
+{
+  "id": "l14-relationships",
+  "objectives": [
+    "Dùng được **50 từ** của bài để nói về tâm trạng, tình cảm, mâu thuẫn, xin lỗi và làm hòa.",
+    "Dùng đúng các phó từ ngữ khí **竟然、确实、究竟、到底、难道** và nhận ra thái độ của người nói.",
+    "Đặt và hiểu câu phản vấn **难道……吗？**: hình thức là câu hỏi nhưng ý là khẳng định hoặc phủ định mạnh.",
+    "Phân biệt chuyển ý **尽管……，但是……** (chuyện có thật) với nhượng bộ **即使 / 就是……，也……** (thường là giả định).",
+    "Hiểu và dùng hai khuôn khẩu ngữ **让 / 叫你X你就X** và **你X你的吧**.",
+    "Viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về cách giải quyết hiểu lầm giữa bạn bè."
+  ],
+  "warmUp": "Nhớ lại một lần bạn và người thân hoặc bạn bè **hiểu lầm** nhau. Chuyện gì xảy ra? Ai **xin lỗi** trước? Bạn có **hối hận** không? Hãy kể bằng tiếng Việt trước, cuối bài bạn sẽ kể lại bằng tiếng Trung với **尽管……，但是……** và **即使……，也……**.",
+  "vocab": [
+    {
+      "id": "l14-v01",
+      "word": "抱歉",
+      "pos": "adj",
+      "pinyin": "bàoqiàn",
+      "hanViet": "bão khiểm",
+      "meaning": "áy náy, xin lỗi",
+      "example": "很抱歉，让你等了这么长时间。",
+      "exampleTranslation": "Rất xin lỗi vì để bạn đợi lâu như vậy.",
+      "collocations": [
+        "感到抱歉",
+        "很抱歉"
+      ]
+    },
+    {
+      "id": "l14-v02",
+      "word": "吃惊",
+      "pos": "v",
+      "pinyin": "chījīng",
+      "hanViet": "cật kinh",
+      "meaning": "ngạc nhiên, giật mình",
+      "example": "听说他们分手了，大家都很吃惊。",
+      "exampleTranslation": "Nghe nói họ chia tay, mọi người đều rất ngạc nhiên.",
+      "collocations": [
+        "大吃一惊",
+        "让人吃惊"
+      ]
+    },
+    {
+      "id": "l14-v03",
+      "word": "答应",
+      "pos": "v",
+      "pinyin": "dāying",
+      "hanViet": "đáp ứng",
+      "meaning": "nhận lời, đồng ý, hứa",
+      "example": "爸爸答应周末陪我去动物园。",
+      "exampleTranslation": "Bố hứa cuối tuần đưa tôi đi vườn thú.",
+      "collocations": [
+        "答应别人的要求",
+        "答应帮忙"
+      ]
+    },
+    {
+      "id": "l14-v04",
+      "word": "到底",
+      "pos": "adv",
+      "pinyin": "dàodǐ",
+      "hanViet": "đáo để",
+      "meaning": "rốt cuộc (dùng trong câu hỏi)",
+      "example": "你到底为什么生气？",
+      "exampleTranslation": "Rốt cuộc vì sao bạn giận?",
+      "collocations": [
+        "到底是谁",
+        "到底去不去"
+      ]
+    },
+    {
+      "id": "l14-v05",
+      "word": "道歉",
+      "pos": "v",
+      "pinyin": "dàoqiàn",
+      "hanViet": "đạo khiểm",
+      "meaning": "xin lỗi, tạ lỗi",
+      "example": "这件事是你不对，你应该向她道歉。",
+      "exampleTranslation": "Chuyện này là bạn sai, bạn nên xin lỗi cô ấy.",
+      "collocations": [
+        "向别人道歉",
+        "道个歉"
+      ]
+    },
+    {
+      "id": "l14-v06",
+      "word": "对方",
+      "pos": "n",
+      "pinyin": "duìfāng",
+      "hanViet": "đối phương",
+      "meaning": "phía bên kia, người kia",
+      "example": "聊天儿的时候，要认真听对方说话。",
+      "exampleTranslation": "Khi trò chuyện, phải chăm chú nghe người kia nói.",
+      "collocations": [
+        "理解对方",
+        "对方的感受"
+      ]
+    },
+    {
+      "id": "l14-v07",
+      "word": "烦",
+      "pos": "adj / v",
+      "pinyin": "fán",
+      "hanViet": "phiền",
+      "meaning": "bực, chán; làm phiền",
+      "example": "我心里很烦，想一个人安静一会儿。",
+      "exampleTranslation": "Trong lòng tôi đang rất bực, muốn yên tĩnh một mình một lát.",
+      "collocations": [
+        "心里很烦",
+        "别烦我"
+      ]
+    },
+    {
+      "id": "l14-v08",
+      "word": "烦恼",
+      "pos": "adj",
+      "pinyin": "fánnǎo",
+      "hanViet": "phiền não",
+      "meaning": "buồn phiền, phiền muộn; nỗi phiền",
+      "example": "别为这点儿小事烦恼了。",
+      "exampleTranslation": "Đừng phiền muộn vì chuyện nhỏ này nữa.",
+      "collocations": [
+        "感到烦恼",
+        "生活中的烦恼"
+      ]
+    },
+    {
+      "id": "l14-v09",
+      "word": "反对",
+      "pos": "v",
+      "pinyin": "fǎnduì",
+      "hanViet": "phản đối",
+      "meaning": "phản đối",
+      "example": "父母反对他一个人去外地工作。",
+      "exampleTranslation": "Bố mẹ phản đối việc anh ấy một mình đi làm xa.",
+      "collocations": [
+        "反对意见",
+        "受到反对"
+      ]
+    },
+    {
+      "id": "l14-v10",
+      "word": "感",
+      "pos": "suffix",
+      "pinyin": "gǎn",
+      "hanViet": "cảm",
+      "meaning": "cảm giác, ý thức … (hậu tố)",
+      "example": "他是一个很有责任感的人。",
+      "exampleTranslation": "Anh ấy là người rất có trách nhiệm.",
+      "collocations": [
+        "责任感",
+        "安全感"
+      ]
+    },
+    {
+      "id": "l14-v11",
+      "word": "感动",
+      "pos": "adj / v",
+      "pinyin": "gǎndòng",
+      "hanViet": "cảm động",
+      "meaning": "cảm động; làm xúc động",
+      "example": "朋友的帮助让我很感动。",
+      "exampleTranslation": "Sự giúp đỡ của bạn bè khiến tôi rất cảm động.",
+      "collocations": [
+        "深深地感动",
+        "令人感动"
+      ]
+    },
+    {
+      "id": "l14-v12",
+      "word": "感觉",
+      "pos": "n / v",
+      "pinyin": "gǎnjué",
+      "hanViet": "cảm giác",
+      "meaning": "cảm giác; cảm thấy",
+      "example": "我感觉他今天心情不太好。",
+      "exampleTranslation": "Tôi cảm thấy hôm nay tâm trạng anh ấy không tốt lắm.",
+      "collocations": [
+        "感觉很舒服",
+        "奇怪的感觉"
+      ]
+    },
+    {
+      "id": "l14-v13",
+      "word": "感情",
+      "pos": "n",
+      "pinyin": "gǎnqíng",
+      "hanViet": "cảm tình",
+      "meaning": "tình cảm",
+      "example": "他们俩的感情一直很好。",
+      "exampleTranslation": "Tình cảm của hai người họ luôn rất tốt.",
+      "collocations": [
+        "感情很深",
+        "感情生活"
+      ]
+    },
+    {
+      "id": "l14-v14",
+      "word": "感受",
+      "pos": "v / n",
+      "pinyin": "gǎnshòu",
+      "hanViet": "cảm thụ",
+      "meaning": "cảm nhận; điều cảm nhận được",
+      "example": "在这里，我感受到了家的温暖。",
+      "exampleTranslation": "Ở đây tôi cảm nhận được sự ấm áp của gia đình.",
+      "collocations": [
+        "感受到关心",
+        "谈谈感受"
+      ]
+    },
+    {
+      "id": "l14-v15",
+      "word": "感谢",
+      "pos": "v",
+      "pinyin": "gǎnxiè",
+      "hanViet": "cảm tạ",
+      "meaning": "cảm ơn, biết ơn",
+      "example": "非常感谢你这几年对我的照顾。",
+      "exampleTranslation": "Rất cảm ơn bạn đã chăm sóc tôi mấy năm nay.",
+      "collocations": [
+        "表示感谢",
+        "感谢信"
+      ]
+    },
+    {
+      "id": "l14-v16",
+      "word": "鼓励",
+      "pos": "v",
+      "pinyin": "gǔlì",
+      "hanViet": "cổ lệ",
+      "meaning": "động viên, khích lệ",
+      "example": "每次我想放弃，妈妈都鼓励我。",
+      "exampleTranslation": "Mỗi lần tôi muốn bỏ cuộc, mẹ đều động viên tôi.",
+      "collocations": [
+        "鼓励孩子",
+        "互相鼓励"
+      ]
+    },
+    {
+      "id": "l14-v17",
+      "word": "好笑",
+      "pos": "adj",
+      "pinyin": "hǎoxiào",
+      "hanViet": "hảo tiếu",
+      "meaning": "buồn cười, đáng cười",
+      "example": "这件事现在想起来还很好笑。",
+      "exampleTranslation": "Chuyện này giờ nghĩ lại vẫn thấy buồn cười.",
+      "collocations": [
+        "觉得好笑",
+        "好笑的事"
+      ]
+    },
+    {
+      "id": "l14-v18",
+      "word": "后悔",
+      "pos": "v",
+      "pinyin": "hòuhuǐ",
+      "hanViet": "hậu hối",
+      "meaning": "hối hận, tiếc",
+      "example": "我很后悔对他说了那样的话。",
+      "exampleTranslation": "Tôi rất hối hận vì đã nói với anh ấy những lời như thế.",
+      "collocations": [
+        "感到后悔",
+        "后悔极了"
+      ]
+    },
+    {
+      "id": "l14-v19",
+      "word": "怀疑",
+      "pos": "v",
+      "pinyin": "huáiyí",
+      "hanViet": "hoài nghi",
+      "meaning": "nghi ngờ; ngờ rằng",
+      "example": "你不应该随便怀疑朋友。",
+      "exampleTranslation": "Bạn không nên tùy tiện nghi ngờ bạn bè.",
+      "collocations": [
+        "怀疑别人",
+        "受到怀疑"
+      ]
+    },
+    {
+      "id": "l14-v20",
+      "word": "即使",
+      "pos": "conj",
+      "pinyin": "jíshǐ",
+      "hanViet": "tức sử",
+      "meaning": "cho dù, dù cho (giả định)",
+      "example": "即使工作再忙，他也每天给父母打电话。",
+      "exampleTranslation": "Dù công việc bận đến đâu, anh ấy vẫn gọi cho bố mẹ mỗi ngày.",
+      "collocations": [
+        "即使……也……",
+        "即使这样"
+      ]
+    },
+    {
+      "id": "l14-v21",
+      "word": "交流",
+      "pos": "v",
+      "pinyin": "jiāoliú",
+      "hanViet": "giao lưu",
+      "meaning": "trao đổi, trò chuyện, giao tiếp",
+      "example": "父母应该多跟孩子交流。",
+      "exampleTranslation": "Bố mẹ nên trò chuyện với con nhiều hơn.",
+      "collocations": [
+        "交流经验",
+        "互相交流"
+      ]
+    },
+    {
+      "id": "l14-v22",
+      "word": "接受",
+      "pos": "v",
+      "pinyin": "jiēshòu",
+      "hanViet": "tiếp thụ",
+      "meaning": "nhận, chấp nhận, tiếp thu",
+      "example": "她接受了我的道歉。",
+      "exampleTranslation": "Cô ấy đã chấp nhận lời xin lỗi của tôi.",
+      "collocations": [
+        "接受意见",
+        "接受邀请"
+      ]
+    },
+    {
+      "id": "l14-v23",
+      "word": "解释",
+      "pos": "v",
+      "pinyin": "jiěshì",
+      "hanViet": "giải thích",
+      "meaning": "giải thích",
+      "example": "你听我解释，事情不是那样的。",
+      "exampleTranslation": "Bạn nghe tôi giải thích, sự việc không phải như vậy.",
+      "collocations": [
+        "解释原因",
+        "解释清楚"
+      ]
+    },
+    {
+      "id": "l14-v24",
+      "word": "尽管",
+      "pos": "conj / adv",
+      "pinyin": "jǐnguǎn",
+      "hanViet": "tẫn quản",
+      "meaning": "mặc dù; cứ việc, cứ tự nhiên",
+      "example": "尽管我们常常吵架，但是感情很好。",
+      "exampleTranslation": "Mặc dù chúng tôi hay cãi nhau, nhưng tình cảm rất tốt.",
+      "collocations": [
+        "尽管……但是……",
+        "有问题尽管问"
+      ]
+    },
+    {
+      "id": "l14-v25",
+      "word": "竟然",
+      "pos": "adv",
+      "pinyin": "jìngrán",
+      "hanViet": "cánh nhiên",
+      "meaning": "vậy mà, lại (ngoài dự đoán)",
+      "example": "他竟然忘了自己女朋友的生日。",
+      "exampleTranslation": "Anh ấy vậy mà quên cả sinh nhật bạn gái mình.",
+      "collocations": [
+        "竟然不知道",
+        "竟然忘了"
+      ]
+    },
+    {
+      "id": "l14-v26",
+      "word": "究竟",
+      "pos": "adv",
+      "pinyin": "jiūjìng",
+      "hanViet": "cứu cánh",
+      "meaning": "rốt cuộc, thực ra (câu hỏi)",
+      "example": "你们之间究竟发生了什么事？",
+      "exampleTranslation": "Rốt cuộc giữa các bạn đã xảy ra chuyện gì?",
+      "collocations": [
+        "究竟为什么",
+        "问个究竟"
+      ]
+    },
+    {
+      "id": "l14-v27",
+      "word": "拒绝",
+      "pos": "v",
+      "pinyin": "jùjué",
+      "hanViet": "cự tuyệt",
+      "meaning": "từ chối",
+      "example": "他很客气地拒绝了我的邀请。",
+      "exampleTranslation": "Anh ấy từ chối lời mời của tôi rất lịch sự.",
+      "collocations": [
+        "拒绝邀请",
+        "被拒绝"
+      ]
+    },
+    {
+      "id": "l14-v28",
+      "word": "开玩笑",
+      "pos": "v",
+      "pinyin": "kāi wánxiào",
+      "hanViet": "khai ngoạn tiếu",
+      "meaning": "nói đùa, đùa",
+      "example": "我只是跟你开玩笑，你别生气。",
+      "exampleTranslation": "Tôi chỉ đùa bạn thôi, đừng giận.",
+      "collocations": [
+        "跟别人开玩笑",
+        "开个玩笑"
+      ]
+    },
+    {
+      "id": "l14-v29",
+      "word": "理解",
+      "pos": "v",
+      "pinyin": "lǐjiě",
+      "hanViet": "lý giải",
+      "meaning": "hiểu, thông cảm",
+      "example": "谢谢你这么理解我。",
+      "exampleTranslation": "Cảm ơn bạn đã hiểu cho tôi như vậy.",
+      "collocations": [
+        "互相理解",
+        "理解父母"
+      ]
+    },
+    {
+      "id": "l14-v30",
+      "word": "难道",
+      "pos": "adv",
+      "pinyin": "nándào",
+      "hanViet": "nan đạo",
+      "meaning": "chẳng lẽ, lẽ nào",
+      "example": "难道你一点儿也不关心他吗？",
+      "exampleTranslation": "Chẳng lẽ bạn không quan tâm anh ấy chút nào sao?",
+      "collocations": [
+        "难道……吗",
+        "难道不是吗"
+      ]
+    },
+    {
+      "id": "l14-v31",
+      "word": "内心",
+      "pos": "n",
+      "pinyin": "nèixīn",
+      "hanViet": "nội tâm",
+      "meaning": "trong lòng, nội tâm",
+      "example": "他看起来很高兴，内心却很难过。",
+      "exampleTranslation": "Trông anh ấy rất vui, nhưng trong lòng lại buồn.",
+      "collocations": [
+        "内心世界",
+        "内心深处"
+      ]
+    },
+    {
+      "id": "l14-v32",
+      "word": "确实",
+      "pos": "adv",
+      "pinyin": "quèshí",
+      "hanViet": "xác thực",
+      "meaning": "quả thực, đúng là",
+      "example": "这件事我确实不知道。",
+      "exampleTranslation": "Chuyện này tôi quả thực không biết.",
+      "collocations": [
+        "确实如此",
+        "确实不错"
+      ]
+    },
+    {
+      "id": "l14-v33",
+      "word": "伤心",
+      "pos": "adj",
+      "pinyin": "shāngxīn",
+      "hanViet": "thương tâm",
+      "meaning": "đau lòng, buồn bã",
+      "example": "听到这个消息，她伤心地哭了。",
+      "exampleTranslation": "Nghe tin này, cô ấy buồn bã khóc.",
+      "collocations": [
+        "伤心的事",
+        "让人伤心"
+      ]
+    },
+    {
+      "id": "l14-v34",
+      "word": "商量",
+      "pos": "v",
+      "pinyin": "shāngliang",
+      "hanViet": "thương lượng",
+      "meaning": "bàn bạc",
+      "example": "这么大的事，我得跟家人商量一下。",
+      "exampleTranslation": "Chuyện lớn thế này, tôi phải bàn với người nhà đã.",
+      "collocations": [
+        "跟父母商量",
+        "商量办法"
+      ]
+    },
+    {
+      "id": "l14-v35",
+      "word": "失去",
+      "pos": "v",
+      "pinyin": "shīqù",
+      "hanViet": "thất khứ",
+      "meaning": "mất, đánh mất",
+      "example": "我不想失去你这个朋友。",
+      "exampleTranslation": "Tôi không muốn mất người bạn như bạn.",
+      "collocations": [
+        "失去信心",
+        "失去机会"
+      ]
+    },
+    {
+      "id": "l14-v36",
+      "word": "失望",
+      "pos": "adj / v",
+      "pinyin": "shīwàng",
+      "hanViet": "thất vọng",
+      "meaning": "thất vọng",
+      "example": "你又没来，大家都很失望。",
+      "exampleTranslation": "Bạn lại không đến, mọi người đều thất vọng.",
+      "collocations": [
+        "对他很失望",
+        "让人失望"
+      ]
+    },
+    {
+      "id": "l14-v37",
+      "word": "谈",
+      "pos": "v",
+      "pinyin": "tán",
+      "hanViet": "đàm",
+      "meaning": "nói chuyện, bàn về",
+      "example": "我想找个时间跟你好好儿谈谈。",
+      "exampleTranslation": "Tôi muốn tìm lúc nói chuyện đàng hoàng với bạn.",
+      "collocations": [
+        "谈话",
+        "谈感情"
+      ]
+    },
+    {
+      "id": "l14-v38",
+      "word": "讨论",
+      "pos": "v",
+      "pinyin": "tǎolùn",
+      "hanViet": "thảo luận",
+      "meaning": "thảo luận",
+      "example": "同学们正在讨论怎么交朋友。",
+      "exampleTranslation": "Các bạn học đang thảo luận cách kết bạn.",
+      "collocations": [
+        "讨论问题",
+        "热烈讨论"
+      ]
+    },
+    {
+      "id": "l14-v39",
+      "word": "讨厌",
+      "pos": "adj / v",
+      "pinyin": "tǎoyàn",
+      "hanViet": "thảo yếm",
+      "meaning": "ghét; đáng ghét",
+      "example": "我最讨厌别人骗我。",
+      "exampleTranslation": "Tôi ghét nhất bị người khác lừa.",
+      "collocations": [
+        "讨厌说假话",
+        "讨厌的天气"
+      ]
+    },
+    {
+      "id": "l14-v40",
+      "word": "提醒",
+      "pos": "v",
+      "pinyin": "tíxǐng",
+      "hanViet": "đề tỉnh",
+      "meaning": "nhắc nhở",
+      "example": "幸亏你提醒我，不然我就忘了。",
+      "exampleTranslation": "May mà bạn nhắc, không thì tôi quên mất.",
+      "collocations": [
+        "提醒别人",
+        "提醒一下"
+      ]
+    },
+    {
+      "id": "l14-v41",
+      "word": "误会",
+      "pos": "v / n",
+      "pinyin": "wùhuì",
+      "hanViet": "ngộ hội",
+      "meaning": "hiểu lầm; sự hiểu lầm",
+      "example": "你误会了，我不是那个意思。",
+      "exampleTranslation": "Bạn hiểu lầm rồi, tôi không có ý đó.",
+      "collocations": [
+        "发生误会",
+        "解释误会"
+      ]
+    },
+    {
+      "id": "l14-v42",
+      "word": "羡慕",
+      "pos": "v",
+      "pinyin": "xiànmù",
+      "hanViet": "tiện mộ",
+      "meaning": "ngưỡng mộ, ghen tị (theo nghĩa tốt)",
+      "example": "我很羡慕他有一个这么幸福的家。",
+      "exampleTranslation": "Tôi rất ngưỡng mộ anh ấy có một gia đình hạnh phúc như vậy.",
+      "collocations": [
+        "羡慕别人",
+        "让人羡慕"
+      ]
+    },
+    {
+      "id": "l14-v43",
+      "word": "笑话",
+      "pos": "n / v",
+      "pinyin": "xiàohua",
+      "hanViet": "tiếu thoại",
+      "meaning": "truyện cười; chê cười",
+      "example": "他很会讲笑话，大家都喜欢他。",
+      "exampleTranslation": "Anh ấy rất giỏi kể chuyện cười, ai cũng quý.",
+      "collocations": [
+        "讲笑话",
+        "笑话别人"
+      ]
+    },
+    {
+      "id": "l14-v44",
+      "word": "心",
+      "pos": "n",
+      "pinyin": "xīn",
+      "hanViet": "tâm",
+      "meaning": "tim; lòng, tâm trí",
+      "example": "朋友的话让我心里很温暖。",
+      "exampleTranslation": "Lời của bạn khiến lòng tôi rất ấm áp.",
+      "collocations": [
+        "放心",
+        "用心"
+      ]
+    },
+    {
+      "id": "l14-v45",
+      "word": "心情",
+      "pos": "n",
+      "pinyin": "xīnqíng",
+      "hanViet": "tâm tình",
+      "meaning": "tâm trạng",
+      "example": "今天阳光很好，我的心情也很好。",
+      "exampleTranslation": "Hôm nay trời nắng đẹp, tâm trạng tôi cũng tốt.",
+      "collocations": [
+        "心情愉快",
+        "影响心情"
+      ]
+    },
+    {
+      "id": "l14-v46",
+      "word": "愉快",
+      "pos": "adj",
+      "pinyin": "yúkuài",
+      "hanViet": "du khoái",
+      "meaning": "vui vẻ, dễ chịu",
+      "example": "祝你周末愉快！",
+      "exampleTranslation": "Chúc bạn cuối tuần vui vẻ!",
+      "collocations": [
+        "心情愉快",
+        "愉快的生活"
+      ]
+    },
+    {
+      "id": "l14-v47",
+      "word": "原谅",
+      "pos": "v",
+      "pinyin": "yuánliàng",
+      "hanViet": "nguyên lượng",
+      "meaning": "tha thứ",
+      "example": "请原谅我这一次吧。",
+      "exampleTranslation": "Xin hãy tha thứ cho tôi lần này.",
+      "collocations": [
+        "原谅别人",
+        "请你原谅"
+      ]
+    },
+    {
+      "id": "l14-v48",
+      "word": "约",
+      "pos": "v / adv",
+      "pinyin": "yuē",
+      "hanViet": "ước",
+      "meaning": "hẹn; khoảng chừng",
+      "example": "我约了小王明天一起喝咖啡。",
+      "exampleTranslation": "Tôi hẹn Tiểu Vương mai cùng uống cà phê.",
+      "collocations": [
+        "约朋友",
+        "约两个小时"
+      ]
+    },
+    {
+      "id": "l14-v49",
+      "word": "支持",
+      "pos": "v",
+      "pinyin": "zhīchí",
+      "hanViet": "chi trì",
+      "meaning": "ủng hộ",
+      "example": "不管我做什么决定，家人都支持我。",
+      "exampleTranslation": "Dù tôi quyết định gì, người nhà đều ủng hộ.",
+      "collocations": [
+        "支持我的决定",
+        "得到支持"
+      ]
+    },
+    {
+      "id": "l14-v50",
+      "word": "尊重",
+      "pos": "v / adj",
+      "pinyin": "zūnzhòng",
+      "hanViet": "tôn trọng",
+      "meaning": "tôn trọng",
+      "example": "夫妻之间应该互相尊重。",
+      "exampleTranslation": "Vợ chồng nên tôn trọng lẫn nhau.",
+      "collocations": [
+        "尊重别人",
+        "互相尊重"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "l14-apply-1",
+      "title": "Viết đoạn văn về một lần hiểu lầm (Viết phần 2)",
+      "mode": "writing",
+      "situation": "Trang của câu lạc bộ tiếng Trung đang nhận bài cho chủ đề \"Chuyện tình bạn\". Bạn kể lại một lần hiểu lầm và cách hai người làm hòa.",
+      "prompt": "请以“一次误会”为题写一段话：发生了什么事，你当时的心情怎么样，后来是怎么解决的。要求：不少于80字。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "尽管……但是……",
+        "竟然",
+        "即使……也……"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên**.",
+        "Kể đủ ba ý: chuyện gì xảy ra → tâm trạng lúc đó → cách giải quyết.",
+        "Có **竟然** cho một việc ngoài dự đoán và một câu **尽管……，但是……**.",
+        "Có một câu **即使……，也……** ở phần suy nghĩ cuối bài, 也 đứng **sau** chủ ngữ.",
+        "Dùng ít nhất 5 từ mới của bài (误会, 伤心, 解释, 道歉, 原谅, 后悔, 理解…)."
+      ],
+      "modelAnswer": "上个月，我和好朋友小美之间发生了一次误会。我生日那天，她竟然没有来，也没有给我打电话。我又伤心又生气，好几天都不跟她说话。后来她向我解释，那天她妈妈突然生病住院了。听了她的话，我很后悔，马上向她道歉。尽管我们有过误会，但是现在感情更好了。我明白了：即使再生气，也应该先听对方解释。",
+      "modelNotes": "Bố cục rõ: sự việc → cảm xúc → giải thích, làm hòa → bài học. **竟然** nhấn việc bất ngờ, **尽管……但是……** nói chuyện đã xảy ra thật, **即使……也……** nêu nguyên tắc cho mọi trường hợp giả định.",
+      "theoryTags": [
+        "ZH-GR-TONE-ADV-L14",
+        "ZH-GR-JINGUAN-L14",
+        "ZH-GR-JISHI-L14"
+      ]
+    },
+    {
+      "id": "l14-apply-2",
+      "title": "Trả lời câu hỏi về mâu thuẫn giữa bạn bè (đề nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Phần cuối đề nói yêu cầu trả lời câu hỏi. Đề cho mỗi câu chuẩn bị 3,5 phút, mỗi câu nói trong 2 phút. Hãy luyện một câu: ghi vài từ khóa trong thời gian ngắn rồi nói.",
+      "prompt": "跟好朋友发生误会的时候，你一般会怎么办？请说说你的做法和理由。",
+      "register": "informal",
+      "mustUse": [
+        "即使……也……",
+        "难道……吗",
+        "尽管……但是……"
+      ],
+      "checklist": [
+        "Câu đầu trả lời thẳng câu hỏi (**我一般会……**).",
+        "Nêu ít nhất **hai** bước, nối bằng **首先……，然后……**.",
+        "Có lý do rõ ràng, có thể dùng một câu phản vấn **难道……吗？**.",
+        "Có một câu **即使 / 尽管……** và một ví dụ cụ thể.",
+        "Có câu kết nhắc lại ý chính; quên từ thì diễn đạt cách khác, không dừng lâu."
+      ],
+      "modelAnswer": "跟好朋友发生误会的时候，我一般不会马上生气。首先，我会让自己安静下来，因为心情不好的时候，很容易说错话。然后，我会约朋友出来好好儿谈谈，听听对方的解释。如果是我错了，我就向他道歉；如果是他错了，只要他不是故意的，我也会原谅他。有一次，我的朋友忘了我们的约会，让我在门口等了一个小时。尽管我很生气，但是我还是先问了原因。原来他的手机丢了，没办法联系我。你想想，难道为了这么一件小事，就要失去一个好朋友吗？所以我认为，即使问题再大，两个人也应该多交流、互相理解。",
+      "modelNotes": "Khung: **quan điểm → 首先 / 然后 → ví dụ → 难道……吗 → 所以 kết luận**. Câu phản vấn giúp bài nói có ngữ điệu; ví dụ thật giúp nói đủ thời gian.",
+      "theoryTags": [
+        "ZH-GR-NANDAO-L14",
+        "ZH-GR-JISHI-L14",
+        "ZH-GR-JINGUAN-L14"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "**竟然** = vậy mà (ngoài dự đoán); **确实** = quả thực (xác nhận).",
+      "**究竟 / 到底** = rốt cuộc, dùng trong câu hỏi có từ để hỏi, **A không A** hoặc **还是**; **không dùng với 吗**.",
+      "**难道……吗？** là câu phản vấn: câu hỏi không có 不 / 没 mang ý phủ định, có 不 / 没 mang ý khẳng định.",
+      "**尽管……，但是 / 可是 / 还是……**: vế đầu là **sự thật**. **尽管** + động từ còn nghĩa \"cứ việc\".",
+      "**即使 / 就是……，也……**: cho dù (giả định hoặc cực đoan); 就是 thiên về khẩu ngữ.",
+      "**让 / 叫你X你就X**: được bảo thì cứ làm, đừng lằng nhằng. **你X你的吧**: bạn cứ làm việc của bạn, đừng bận tâm.",
+      "Phân biệt **抱歉 / 道歉**, **感觉 / 感受 / 感情**, **失望 / 伤心 / 后悔**; **笑话** (chê cười) khác **开玩笑** (đùa).",
+      "Nghe phần 1: chú ý **thái độ** (phản vấn, 竟然, 确实) và câu cuối của hội thoại."
+    ],
+    "phrases": [
+      {
+        "text": "这到底是怎么回事？",
+        "pinyin": "Zhè dàodǐ shì zěnme huí shì?",
+        "translation": "Rốt cuộc chuyện này là thế nào?"
+      },
+      {
+        "text": "难道你不相信我吗？",
+        "pinyin": "Nándào nǐ bù xiāngxìn wǒ ma?",
+        "translation": "Chẳng lẽ bạn không tin tôi sao?"
+      },
+      {
+        "text": "这件事确实是我不对。",
+        "pinyin": "Zhè jiàn shì quèshí shì wǒ búduì.",
+        "translation": "Chuyện này đúng là tôi sai."
+      },
+      {
+        "text": "尽管很忙，他还是来看我了。",
+        "pinyin": "Jǐnguǎn hěn máng, tā háishi lái kàn wǒ le.",
+        "translation": "Tuy rất bận, anh ấy vẫn đến thăm tôi."
+      },
+      {
+        "text": "即使你不同意，我也要试试。",
+        "pinyin": "Jíshǐ nǐ bù tóngyì, wǒ yě yào shìshi.",
+        "translation": "Cho dù bạn không đồng ý, tôi cũng muốn thử."
+      },
+      {
+        "text": "让你坐你就坐，别客气。",
+        "pinyin": "Ràng nǐ zuò nǐ jiù zuò, bié kèqi.",
+        "translation": "Bảo ngồi thì cứ ngồi, đừng khách sáo."
+      },
+      {
+        "text": "你忙你的吧，不用管我。",
+        "pinyin": "Nǐ máng nǐ de ba, búyòng guǎn wǒ.",
+        "translation": "Bạn cứ làm việc của bạn đi, không cần lo cho tôi."
+      },
+      {
+        "text": "真抱歉，请你原谅我。",
+        "pinyin": "Zhēn bàoqiàn, qǐng nǐ yuánliàng wǒ.",
+        "translation": "Thật xin lỗi, mong bạn tha thứ cho tôi."
+      }
+    ]
+  }
+}

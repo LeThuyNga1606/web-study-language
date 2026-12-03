@@ -1,0 +1,680 @@
+[
+  {
+    "id": "ZH-GR-RHETORICAL-QW-L17",
+    "lessonId": "l17-personality",
+    "kind": "grammar",
+    "group": "Câu hỏi & câu phản vấn (反问句)",
+    "title": "Câu phản vấn dùng đại từ nghi vấn: 谁、什么、哪儿、怎么",
+    "anchor": "phan-van-dai-tu-nghi-van",
+    "summary": "Hình thức là câu hỏi nhưng **không cần trả lời**; nghĩa thật **ngược** với hình thức: không có 不 / 没 → ý phủ định, có 不 / 没 → ý khẳng định mạnh.",
+    "intro": "Tiếng Việt cũng nói \"Ai mà biết được?\" (= không ai biết), \"Sao lại không đi?\" (= phải đi chứ). Tiếng Trung làm y như vậy với các đại từ nghi vấn **谁、什么、哪儿 / 哪里、哪、怎么**. Câu phản vấn mang cảm xúc: phản bác, trách, khen, an ủi.",
+    "forms": [
+      {
+        "label": "Ai (= không ai / ai cũng)",
+        "pattern": "谁 + V + 呢？ / 谁不 / 谁没 + V + 呢？"
+      },
+      {
+        "label": "Đâu (= không hề)",
+        "pattern": "(S) + 哪儿 / 哪里 + V / Adj + 啊？"
+      },
+      {
+        "label": "Sao (= không thể / dĩ nhiên)",
+        "pattern": "(S) + 怎么 + 能 / 会 + (不) + V + 呢？"
+      },
+      {
+        "label": "Có gì mà (= không đáng)",
+        "pattern": "(这) + 有什么 + (好) + V / Adj + 的？"
+      },
+      {
+        "label": "Làm gì có",
+        "pattern": "哪有 + N / 这么……的 + N？"
+      }
+    ],
+    "usage": [
+      "**Quy tắc đảo nghĩa**: 谁知道？= 没有人知道。谁不知道？= 大家都知道。",
+      "**哪儿 / 哪里** ở đây không hỏi nơi chốn: 我哪儿知道？= 我不知道。",
+      "**怎么能 / 怎么会** dùng để trách hoặc tỏ ý không tin: 你怎么能说假话呢？(không được nói dối).",
+      "**有什么(好)…的** dùng để gạt đi hoặc an ủi: 这有什么好害羞的？(không có gì phải ngại).",
+      "Cuối câu thường có **呢** hoặc **啊**; chấm câu bằng **？** hoặc **！**. Ngữ cảnh và giọng điệu cho biết đây không phải câu hỏi thật."
+    ],
+    "examples": [
+      {
+        "text": "谁没有缺点呢？",
+        "pinyin": "Shéi méiyǒu quēdiǎn ne?",
+        "translation": "Ai mà chẳng có khuyết điểm? (ai cũng có)"
+      },
+      {
+        "text": "他心里想什么，谁猜得到啊？",
+        "pinyin": "Tā xīnli xiǎng shénme, shéi cāi de dào a?",
+        "translation": "Anh ấy nghĩ gì trong lòng, ai mà đoán nổi? (không ai đoán được)"
+      },
+      {
+        "text": "我哪儿懒啊？我只是有点儿累。",
+        "pinyin": "Wǒ nǎr lǎn a? Wǒ zhǐshì yǒudiǎnr lèi.",
+        "translation": "Tôi lười đâu mà lười? Tôi chỉ hơi mệt thôi."
+      },
+      {
+        "text": "你这么粗心，我怎么能放心呢？",
+        "pinyin": "Nǐ zhème cūxīn, wǒ zěnme néng fàngxīn ne?",
+        "translation": "Bạn cẩu thả thế thì tôi yên tâm sao được?"
+      },
+      {
+        "text": "一点儿小事，有什么好生气的？",
+        "pinyin": "Yìdiǎnr xiǎo shì, yǒu shénme hǎo shēngqì de?",
+        "translation": "Chuyện nhỏ xíu, có gì mà phải giận?"
+      },
+      {
+        "text": "世界上哪有没有缺点的人？",
+        "pinyin": "Shìjiè shang nǎ yǒu méiyǒu quēdiǎn de rén?",
+        "translation": "Trên đời làm gì có người không có khuyết điểm?"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Câu hỏi thật và câu phản vấn",
+        "text": "_你哪儿不舒服？_ là hỏi thật (khó chịu ở đâu). _我哪儿不舒服？我好好的！_ là phản vấn (tôi có khó chịu đâu). Phải nhìn **câu trước và câu sau**."
+      },
+      {
+        "title": "怎么 hỏi nguyên nhân và 怎么 phản vấn",
+        "text": "_你怎么没来？_ muốn biết lý do. _这么重要的会，我怎么能不来呢？_ nghĩa là chắc chắn tôi phải đến, không chờ ai trả lời."
+      },
+      {
+        "title": "Phản vấn với 难道 và với đại từ nghi vấn",
+        "text": "**难道……吗？** nhấn mạnh sự nghi ngờ và kết thúc bằng 吗. Câu với **谁 / 哪儿 / 怎么** đã có từ để hỏi nên **không thêm 吗**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "谁不喜欢幽默的人吗？",
+        "right": "谁不喜欢幽默的人呢？",
+        "explain": "Câu đã có từ để hỏi **谁** thì không dùng **吗**. Người Việt hay thêm 吗 vì thấy đó là \"câu hỏi\"."
+      },
+      {
+        "wrong": "这有什么很害羞的？",
+        "right": "这有什么好害羞的？",
+        "explain": "Khuôn là **有什么好 + V / Adj + 的**: dùng **好**, không đổi thành 很."
+      },
+      {
+        "wrong": "他对朋友很诚实，谁相信他呢？（muốn nói: ai cũng tin anh ấy）",
+        "right": "他对朋友很诚实，谁不相信他呢？",
+        "explain": "Muốn nói **ai cũng tin** thì hình thức phản vấn phải là phủ định **谁不**. 谁相信他呢 nghĩa là chẳng ai tin."
+      }
+    ],
+    "examTip": "**Nghe / Đọc**: gặp 谁…呢, 哪儿…啊, 怎么能…, 有什么…的, hãy **viết lại trong đầu thành câu trần thuật** rồi mới so với các đáp án. Đáp án nhiễu thường giữ nguyên nghĩa mặt chữ.",
+    "scoringPhrases": [
+      "谁没有缺点呢？",
+      "这有什么难的？",
+      "我们怎么能随便放弃呢？"
+    ],
+    "quiz": [
+      {
+        "id": "l17-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "「他这么幽默，谁不喜欢跟他聊天儿呢？」这句话的意思是：",
+        "options": [
+          "大家都喜欢跟他聊天儿",
+          "没有人喜欢跟他聊天儿",
+          "说话人想知道谁不喜欢他",
+          "他不喜欢跟别人聊天儿"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đây là phản vấn dạng phủ định nên nghĩa là khẳng định, không phải \"không ai thích\".",
+          "2": "Người nói không chờ câu trả lời.",
+          "3": "Chủ thể của 喜欢 là người khác, không phải anh ấy."
+        },
+        "explanation": "**谁不……呢** = ai cũng…: mọi người đều thích nói chuyện với anh ấy.",
+        "theoryTags": [
+          "ZH-GR-RHETORICAL-QW-L17"
+        ]
+      },
+      {
+        "id": "l17-tq-02",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "这么简单的问题，有什么难___？（một chữ）",
+        "accepted": [
+          "的"
+        ],
+        "explanation": "Khuôn **有什么 + (好) + Adj + 的** = có gì mà khó.",
+        "theoryTags": [
+          "ZH-GR-RHETORICAL-QW-L17"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-ZENME-YE-DEI-L17",
+    "lessonId": "l17-personality",
+    "kind": "grammar",
+    "group": "Cấu trúc cố định (固定格式)",
+    "title": "说什么 / 怎么（着）也得 X — thế nào cũng phải",
+    "anchor": "shuo-shenme-ye-dei",
+    "summary": "**说什么 / 怎么（着）也得 + V** diễn tả quyết tâm hoặc sự bắt buộc: bất kể tình hình thế nào cũng phải làm; **怎么（着）也得 + số lượng** là \"ít nhất cũng phải\".",
+    "intro": "Khi tiếng Việt nói \"thế nào cũng phải đi\", \"nói gì thì nói cũng phải xin lỗi\", tiếng Trung dùng **说什么也得…** hoặc **怎么（着）也得…**. Ở đây 得 đọc là **děi** (phải).",
+    "forms": [
+      {
+        "label": "Quyết tâm / bắt buộc",
+        "pattern": "(S) + 说什么 + 也得 + V"
+      },
+      {
+        "label": "Tương đương, khẩu ngữ",
+        "pattern": "(S) + 怎么（着）+ 也得 + V"
+      },
+      {
+        "label": "Ước lượng tối thiểu",
+        "pattern": "怎么（着）也得 + số lượng / thời gian"
+      },
+      {
+        "label": "Dạng phủ định (kiên quyết không)",
+        "pattern": "(S) + 说什么 + 也不 + V"
+      }
+    ],
+    "usage": [
+      "Chủ ngữ đứng **trước** 说什么 / 怎么, hoặc chen giữa: 说什么**我**也得去。",
+      "**说什么也得** thiên về quyết tâm của người nói hoặc lời khuyên mạnh: 说什么你也得去看看他。",
+      "**怎么着也得** rất khẩu ngữ; còn dùng để ước lượng: 修好这台电脑，怎么着也得两天。",
+      "**也得** là một khối, đặt ngay trước động từ; không đổi thành 得也.",
+      "Muốn nói **nhất quyết không** làm thì dùng **说什么也不 + V**, không thêm 得."
+    ],
+    "examples": [
+      {
+        "text": "明天是妈妈的生日，我说什么也得回家。",
+        "pinyin": "Míngtiān shì māma de shēngrì, wǒ shuō shénme yě děi huí jiā.",
+        "translation": "Mai là sinh nhật mẹ, thế nào con cũng phải về nhà."
+      },
+      {
+        "text": "是你错了，怎么也得跟人家道个歉吧。",
+        "pinyin": "Shì nǐ cuò le, zěnme yě děi gēn rénjia dào ge qiàn ba.",
+        "translation": "Là bạn sai, thế nào cũng phải xin lỗi người ta một tiếng chứ."
+      },
+      {
+        "text": "这次比赛，我怎么着也得进前三名。",
+        "pinyin": "Zhè cì bǐsài, wǒ zěnmezhe yě děi jìn qián sān míng.",
+        "translation": "Cuộc thi lần này, tôi bằng mọi giá phải vào ba hạng đầu."
+      },
+      {
+        "text": "改掉粗心的毛病，怎么也得几个月。",
+        "pinyin": "Gǎidiào cūxīn de máobìng, zěnme yě děi jǐ ge yuè.",
+        "translation": "Sửa tật cẩu thả ít nhất cũng phải vài tháng."
+      },
+      {
+        "text": "他很骄傲，说什么也不承认自己的错误。",
+        "pinyin": "Tā hěn jiāo’ào, shuō shénme yě bù chéngrèn zìjǐ de cuòwù.",
+        "translation": "Anh ta rất kiêu, nhất quyết không chịu nhận lỗi của mình."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "说什么也得 và 不得不",
+        "text": "**说什么也得** thể hiện **ý chí**: quyết phải làm. **不得不** là **bị hoàn cảnh ép**, không muốn mà đành: _下大雨了，我们不得不回家。_"
+      },
+      {
+        "title": "得 děi và 得 de / dé",
+        "text": "Trong khuôn này đọc **děi** (phải). Đọc **de** là trợ từ bổ ngữ (说得好), đọc **dé** là \"được\" (得到)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我说什么得也参加。",
+        "right": "我说什么也得参加。",
+        "explain": "Trật tự cố định là **也得**: 也 đứng trước 得."
+      },
+      {
+        "wrong": "说什么也我得去。",
+        "right": "说什么我也得去。",
+        "explain": "Chủ ngữ phải đứng **trước 也**, không chen giữa 也 và 得."
+      },
+      {
+        "wrong": "他说什么也得不同意。",
+        "right": "他说什么也不同意。",
+        "explain": "Muốn nói \"nhất quyết không\" thì dùng **说什么也不 + V**, bỏ 得."
+      }
+    ],
+    "examTip": "**Nghe**: 说什么也得 / 怎么也得 báo hiệu **quyết định cuối cùng** của người nói, thường chính là đáp án cho câu hỏi \"男的 / 女的打算做什么\". **Viết**: dùng ở câu kết để nêu quyết tâm.",
+    "scoringPhrases": [
+      "从今天起，我说什么也得改掉这个缺点。",
+      "要做好这件事，怎么也得有耐心。"
+    ],
+    "quiz": [
+      {
+        "id": "l17-tq-03",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "医生都说了好几次了，从明天起你___得早点儿睡。",
+        "options": [
+          "说什么着",
+          "什么也",
+          "说什么也",
+          "说也什么"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Không có dạng 说什么着; 着 chỉ đi với 怎么 (怎么着).",
+          "1": "Thiếu 说, không thành khuôn.",
+          "3": "Sai trật tự từ."
+        },
+        "explanation": "Khuôn cố định **说什么也得 + V**: thế nào cũng phải ngủ sớm.",
+        "theoryTags": [
+          "ZH-GR-ZENME-YE-DEI-L17"
+        ]
+      },
+      {
+        "id": "l17-tq-04",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 3,
+        "statement": "Trong câu 「从这儿到机场，怎么也得一个小时。」, 怎么也得 nghĩa là \"ít nhất cũng phải\".",
+        "answer": true,
+        "explanation": "Sau **怎么也得** là một lượng thời gian nên đây là ước lượng **tối thiểu**.",
+        "theoryTags": [
+          "ZH-GR-ZENME-YE-DEI-L17"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-BU-YE-L17",
+    "lessonId": "l17-personality",
+    "kind": "grammar",
+    "group": "Câu phức (复句)",
+    "title": "Câu rút gọn 不……也…… — không… cũng…",
+    "anchor": "bu-ye-rut-gon",
+    "summary": "**不 A 也 B** gộp một câu nhượng bộ thành một cụm ngắn: **cho dù không A thì (vẫn) B**. Ví dụ: 不说也知道, 不想去也得去.",
+    "intro": "Đây là **câu phức rút gọn (紧缩句)**: hai vế viết liền, không có dấu phẩy giữa hai vế ngắn, chủ ngữ thường chỉ nói một lần. Dạng đầy đủ gần nghĩa với **即使不……，也……**.",
+    "forms": [
+      {
+        "label": "Không cần làm cũng biết",
+        "pattern": "不 + V1 + 也 + 知道 / 明白 / 猜得到"
+      },
+      {
+        "label": "Không muốn cũng phải",
+        "pattern": "不想 / 不愿意 + V + 也得 + V"
+      },
+      {
+        "label": "Không làm cũng được",
+        "pattern": "不 + V + 也行 / 也可以 / 也没关系"
+      },
+      {
+        "label": "Nhượng bộ chung",
+        "pattern": "(S) + 不 A + 也 B"
+      }
+    ],
+    "usage": [
+      "**不 + V + 也 + 知道 / 猜得到**: sự việc quá rõ, 他的脸这么红，不问也知道他害羞了。",
+      "**不想 A 也得 A**: buộc phải làm dù không muốn; gần nghĩa với **不得不**.",
+      "**不 A 也行 / 也好**: cho phép hoặc nhượng bộ, giọng nhẹ nhàng.",
+      "**也** luôn đứng **sau chủ ngữ** và trước động từ / tính từ của vế sau.",
+      "Biến điệu: **不** đọc **bú** trước thanh 4 (不看 bú kàn), đọc **bù** trước thanh khác (不说 bù shuō)."
+    ],
+    "examples": [
+      {
+        "text": "看他得意的样子，不问也知道他赢了。",
+        "pinyin": "Kàn tā déyì de yàngzi, bú wèn yě zhīdào tā yíng le.",
+        "translation": "Nhìn vẻ đắc ý của cậu ấy, không hỏi cũng biết là thắng rồi."
+      },
+      {
+        "text": "工作太多了，周末不想加班也得加班。",
+        "pinyin": "Gōngzuò tài duō le, zhōumò bù xiǎng jiābān yě děi jiābān.",
+        "translation": "Việc nhiều quá, cuối tuần không muốn làm thêm cũng phải làm."
+      },
+      {
+        "text": "都是自己人，你不客气也没关系。",
+        "pinyin": "Dōu shì zìjǐ rén, nǐ bú kèqi yě méi guānxi.",
+        "translation": "Toàn người nhà cả, bạn không khách sáo cũng không sao."
+      },
+      {
+        "text": "你不说我也猜得到。",
+        "pinyin": "Nǐ bù shuō wǒ yě cāi de dào.",
+        "translation": "Bạn không nói tôi cũng đoán được."
+      },
+      {
+        "text": "他脾气那么大，那件事不告诉他也好。",
+        "pinyin": "Tā píqi nàme dà, nà jiàn shì bú gàosu tā yě hǎo.",
+        "translation": "Anh ấy nóng tính thế, chuyện đó không nói cho anh ấy biết cũng hay."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "不……也…… và 不……就……",
+        "text": "**不 A 也 B**: không A mà B **vẫn** xảy ra (不吃也行). **不 A 就 B**: nếu không A **thì** dẫn đến B (不快走就晚了). Đổi 也 thành 就 là đổi hẳn quan hệ logic."
+      },
+      {
+        "title": "不想去也得去 và 不得不去",
+        "text": "Cả hai đều là buộc phải đi. **不想去也得去** nói rõ sự **không muốn**; **不得不去** gọn hơn và hợp văn viết."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "不问知道也。",
+        "right": "不问也知道。",
+        "explain": "**也** đứng trước động từ của vế sau, không đặt cuối câu như chữ \"cũng\" đảo vị trí."
+      },
+      {
+        "wrong": "不说也我知道。",
+        "right": "你不说我也知道。",
+        "explain": "Khi hai vế khác chủ ngữ, chủ ngữ vế sau đứng **trước 也**."
+      },
+      {
+        "wrong": "你不想参加也得不参加。",
+        "right": "你不想参加也得参加。",
+        "explain": "Ý \"không muốn cũng phải làm\": sau **也得** là động từ **khẳng định**."
+      }
+    ],
+    "examTip": "**Đọc / Nghe**: 不…也… nhấn mạnh **vế sau**. Gặp 不想…也得… nghĩa là việc đó **vẫn sẽ làm**; gặp 不…也行 nghĩa là việc đó **không bắt buộc**.",
+    "scoringPhrases": [
+      "看他的表现，不问也知道他很有信心。",
+      "有些事情不喜欢也得做。"
+    ],
+    "quiz": [
+      {
+        "id": "l17-tq-05",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "「明天的会议很重要，你不想参加也得参加。」意思是：",
+        "options": [
+          "你可以不参加",
+          "你必须参加",
+          "你很想参加",
+          "会议已经结束了"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Có **得** (phải) nên không được vắng.",
+          "2": "不想参加 là không muốn tham gia.",
+          "3": "明天 cho thấy cuộc họp chưa diễn ra."
+        },
+        "explanation": "**不想……也得……** = dù không muốn vẫn bắt buộc phải làm.",
+        "theoryTags": [
+          "ZH-GR-BU-YE-L17"
+        ]
+      },
+      {
+        "id": "l17-tq-06",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "看她的眼睛这么红，不问___知道她哭过了。（một chữ）",
+        "accepted": [
+          "也"
+        ],
+        "explanation": "Khuôn **不 + V + 也 + 知道**.",
+        "theoryTags": [
+          "ZH-GR-BU-YE-L17"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-VO-L17",
+    "lessonId": "l17-personality",
+    "kind": "vocabulary",
+    "group": "Từ vựng theo chủ đề",
+    "title": "Từ vựng tính cách & thái độ: nhóm từ, từ dễ nhầm, bẫy Hán Việt",
+    "anchor": "tu-vung-tinh-cach",
+    "summary": "Học theo cặp đối lập (细心 / 粗心, 优点 / 缺点…) và phân biệt các nhóm gần nghĩa: 细心 / 仔细 / 详细, 自信 / 信心, 准 / 准确 / 正确, 客气 / 礼貌.",
+    "intro": "Bài này có nhiều từ nhìn âm Hán Việt tưởng hiểu ngay (得意, 骄傲, 随便, 客气, 专门) nhưng cách dùng khác tiếng Việt. Hãy học **kết hợp từ** chứ không chỉ học nghĩa.",
+    "forms": [
+      {
+        "label": "Khen tính cách",
+        "pattern": "诚实、勇敢、活泼、幽默、细心、耐心、冷静、积极、优秀"
+      },
+      {
+        "label": "Chê / hạn chế",
+        "pattern": "懒、笨、粗心、骄傲、害羞、脾气大"
+      },
+      {
+        "label": "Hậu tố 性",
+        "pattern": "重要性、可能性、安全性、积极性"
+      }
+    ],
+    "usage": [
+      "**细心** tả con người chu đáo, tinh ý; **仔细** tả cách làm việc (仔细看、仔细检查); **详细** tả nội dung đầy đủ (详细介绍、详细的地址).",
+      "**自信** chủ yếu là tính từ (很自信); **信心** là danh từ đi với **有 / 没有 / 失去** (对…有信心).",
+      "**正确** = đúng, không sai (看法正确); **准确** = khớp chính xác (时间准确、发音准确); **准** là cách nói ngắn, khẩu ngữ (手表很准).",
+      "**礼貌** là lễ phép, phép tắc; **客气** là khách sáo, lịch sự giữ kẽ, thường gặp trong 别客气.",
+      "**性** đứng sau từ khác để tạo danh từ chỉ tính chất; không đứng một mình để nói \"tính cách\" (phải nói 性格)."
+    ],
+    "examples": [
+      {
+        "text": "护士很细心，把注意事项写得很详细。",
+        "pinyin": "Hùshi hěn xìxīn, bǎ zhùyì shìxiàng xiě de hěn xiángxì.",
+        "translation": "Y tá rất chu đáo, ghi những điều cần chú ý rất chi tiết."
+      },
+      {
+        "text": "你仔细听听他的发音，非常准确。",
+        "pinyin": "Nǐ zǐxì tīngting tā de fāyīn, fēicháng zhǔnquè.",
+        "translation": "Bạn nghe kỹ phát âm của anh ấy xem, rất chuẩn."
+      },
+      {
+        "text": "父母都为这个优秀的女儿感到骄傲。",
+        "pinyin": "Fùmǔ dōu wèi zhège yōuxiù de nǚ’ér gǎndào jiāo’ào.",
+        "translation": "Bố mẹ đều tự hào về cô con gái xuất sắc này."
+      },
+      {
+        "text": "他才赢了一次就这么骄傲，这样不好。",
+        "pinyin": "Tā cái yíngle yí cì jiù zhème jiāo’ào, zhèyàng bù hǎo.",
+        "translation": "Mới thắng một lần mà đã kiêu thế, vậy không hay."
+      },
+      {
+        "text": "你随便坐，不必客气。",
+        "pinyin": "Nǐ suíbiàn zuò, búbì kèqi.",
+        "translation": "Bạn cứ ngồi tự nhiên, không cần khách sáo."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "骄傲: kiêu căng hay tự hào",
+        "text": "_他很骄傲。_ thường là chê (kiêu). _我为你骄傲。_ là khen (tự hào). Nhìn cấu trúc **为…(感到)骄傲** để nhận ra nghĩa tốt."
+      },
+      {
+        "title": "得意 và 满意",
+        "text": "**得意** là đắc ý, khoái chí vì mình hơn người. **满意** là hài lòng với người hoặc việc: _我对你的表现很满意。_"
+      },
+      {
+        "title": "Bẫy Hán Việt",
+        "text": "**随便** có thể rất bình thường (随便看看 = xem thoải mái), không nhất thiết là \"tùy tiện\" xấu. **专门** là \"riêng để, cất công\" (专门来看你), không chỉ là \"chuyên môn\". **表现** là cách thể hiện, cư xử (表现很好), không chỉ là \"biểu hiện bệnh\"."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "他对这次考试很信心。",
+        "right": "他对这次考试很有信心。",
+        "explain": "**信心** là danh từ nên cần **有**; muốn dùng tính từ thì nói 很自信. Người Việt nói \"rất tự tin\" nên dễ bỏ mất 有."
+      },
+      {
+        "wrong": "他的性很好。",
+        "right": "他的性格很好。",
+        "explain": "**性** là hậu tố, không dùng một mình để nói tính cách."
+      },
+      {
+        "wrong": "老师对我的作业很得意。",
+        "right": "老师对我的作业很满意。",
+        "explain": "Hài lòng với việc làm của người khác là **满意**. **得意** là đắc ý, thường nói về thành tích của **chính mình** (他对自己的成绩很得意)."
+      }
+    ],
+    "examTip": "**Đọc**: câu hỏi ★ về tính cách thường không dùng lại đúng từ trong đoạn: 做事总忘东西 → **粗心**; 不愿意动 → **懒**; 说话让人笑 → **幽默**. Hãy luyện nối **hành vi với tính từ**.",
+    "scoringPhrases": [
+      "他最大的优点是做事认真、仔细。",
+      "我对自己的未来充满信心。"
+    ],
+    "quiz": [
+      {
+        "id": "l17-tq-07",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "请把你的计划___地给我们介绍一下。",
+        "options": [
+          "细心",
+          "详细",
+          "得意",
+          "准"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "细心 tả tính người chu đáo, không tả độ đầy đủ của lời giới thiệu.",
+          "2": "得意 là đắc ý.",
+          "3": "准 là chuẩn, trúng; không dùng 准地介绍."
+        },
+        "explanation": "Giới thiệu đầy đủ, cụ thể → **详细地介绍**.",
+        "theoryTags": [
+          "ZH-VO-L17"
+        ]
+      },
+      {
+        "id": "l17-tq-08",
+        "type": "true_false",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "statement": "Trong câu 「全家人都为他感到骄傲。」, 骄傲 mang nghĩa chê là kiêu căng.",
+        "answer": false,
+        "explanation": "Khuôn **为…感到骄傲** nghĩa là **tự hào** về ai, mang nghĩa tốt.",
+        "theoryTags": [
+          "ZH-VO-L17"
+        ]
+      },
+      {
+        "id": "l17-tq-09",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 3,
+        "prompt": "考试前他复习得很好，所以对结果很有___。",
+        "options": [
+          "自信地",
+          "脾气",
+          "礼貌",
+          "信心"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Sau 很有 cần danh từ; 自信地 là trạng ngữ.",
+          "1": "脾气 là tính khí.",
+          "2": "礼貌 là phép lịch sự, không hợp nghĩa."
+        },
+        "explanation": "**对……有信心** = tin tưởng vào điều gì.",
+        "theoryTags": [
+          "ZH-VO-L17"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-LISTEN-ATTITUDE-L17",
+    "lessonId": "l17-personality",
+    "kind": "skill",
+    "group": "Kỹ năng Nghe",
+    "title": "Nghe: nhận ra thái độ và đánh giá về con người",
+    "anchor": "nghe-thai-do",
+    "summary": "Với câu hỏi về **tính cách / thái độ**, nghe từ khóa khen chê, **đảo nghĩa câu phản vấn**, và để ý ý kiến sau 可是 / 不过.",
+    "intro": "Phần Nghe cấp 4 có hội thoại ngắn kèm một câu hỏi và các đoạn dài hơn, chọn A–D. Câu hỏi kiểu **男的是什么意思？/ 他是个什么样的人？** đòi hỏi hiểu ý, không chỉ bắt chữ.",
+    "forms": [
+      {
+        "label": "Bước 1",
+        "pattern": "Đọc 4 đáp án trước: đoán chủ đề (tính cách, thái độ, việc làm)"
+      },
+      {
+        "label": "Bước 2",
+        "pattern": "Nghe hành vi → đổi thành tính từ"
+      },
+      {
+        "label": "Bước 3",
+        "pattern": "Câu phản vấn → đổi thành câu trần thuật"
+      },
+      {
+        "label": "Bước 4",
+        "pattern": "Chốt theo ý sau 可是 / 不过 / 其实"
+      }
+    ],
+    "usage": [
+      "Đáp án thường **diễn đạt lại**: 东西总是找不到 → 他很粗心 / 房间很乱.",
+      "**谁说他懒？** = 他不懒。**他哪儿害羞啊？** = 他一点儿也不害羞。",
+      "Trong hội thoại, lượt thứ hai thường **đồng ý hoặc phản bác** lượt đầu: nghe kỹ lượt này.",
+      "Phân biệt **người được hỏi**: câu hỏi hỏi về 男的, 女的 hay người thứ ba đang được nhắc đến."
+    ],
+    "examples": [
+      {
+        "text": "男：小张是不是太懒了？女：他哪儿懒啊？每天都是最后一个下班。",
+        "pinyin": "Nán: Xiǎo Zhāng shì bu shì tài lǎn le? Nǚ: Tā nǎr lǎn a? Měi tiān dōu shì zuìhòu yí ge xiàbān.",
+        "translation": "Nam: Tiểu Trương lười quá phải không? Nữ: Cậu ấy lười đâu? Ngày nào cũng là người tan làm cuối cùng."
+      },
+      {
+        "text": "女：他又把钥匙忘在办公室了。男：这个人啊，什么时候能细心点儿？",
+        "pinyin": "Nǚ: Tā yòu bǎ yàoshi wàng zài bàngōngshì le. Nán: Zhège rén a, shénme shíhou néng xìxīn diǎnr?",
+        "translation": "Nữ: Anh ấy lại để quên chìa khóa ở văn phòng. Nam: Cái người này, bao giờ mới cẩn thận hơn được?"
+      },
+      {
+        "text": "男：经理好像很严格。女：严格是严格，不过对大家很公平。",
+        "pinyin": "Nán: Jīnglǐ hǎoxiàng hěn yángé. Nǚ: Yángé shì yángé, búguò duì dàjiā hěn gōngpíng.",
+        "translation": "Nam: Giám đốc có vẻ nghiêm. Nữ: Nghiêm thì nghiêm thật, nhưng đối xử với mọi người rất công bằng."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Từ nghe được và ý được hỏi",
+        "text": "Nghe thấy chữ **懒** chưa chắc đáp án là \"lười\": nếu nó nằm trong **哪儿懒啊** thì đáp án là ngược lại."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "听到“谁说她害羞？”就选“她很害羞”。",
+        "right": "“谁说她害羞？”的意思是她不害羞。",
+        "explain": "Chọn theo mặt chữ mà bỏ qua phản vấn là lỗi mất điểm rất phổ biến."
+      }
+    ],
+    "examTip": "Ghi nhanh dấu **+** (khen) hoặc **−** (chê) cạnh đáp án khi nghe. Gặp phản vấn thì **đổi dấu**.",
+    "quiz": [
+      {
+        "id": "l17-tq-10",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 3,
+        "prompt": "（听力原文）男：你妹妹好像很害羞。女：她害羞？在家里数她话最多！\n问：女的是什么意思？",
+        "options": [
+          "妹妹很少说话",
+          "妹妹不在家",
+          "妹妹其实很爱说话",
+          "妹妹很怕男的"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Trái với 话最多 (nói nhiều nhất).",
+          "1": "Không có thông tin này.",
+          "3": "Hội thoại không nhắc việc sợ ai."
+        },
+        "explanation": "**她害羞？** là hỏi ngược để phản bác; câu sau cho bằng chứng: ở nhà cô bé nói nhiều nhất.",
+        "theoryTags": [
+          "ZH-SK-LISTEN-ATTITUDE-L17"
+        ]
+      },
+      {
+        "id": "l17-tq-11",
+        "type": "single_choice",
+        "skill": "listening",
+        "difficulty": 3,
+        "prompt": "（听力原文）女：让小李负责这件事，行吗？男：他做事那么认真，有什么不放心的？\n问：男的觉得小李怎么样？",
+        "options": [
+          "可以放心",
+          "不太认真",
+          "脾气不好",
+          "没有时间"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Người nam nói Tiểu Lý làm việc rất nghiêm túc.",
+          "2": "Không nhắc đến tính nóng.",
+          "3": "Không nhắc đến thời gian."
+        },
+        "explanation": "**有什么不放心的？** = không có gì phải lo → có thể yên tâm.",
+        "theoryTags": [
+          "ZH-SK-LISTEN-ATTITUDE-L17"
+        ]
+      }
+    ]
+  }
+]

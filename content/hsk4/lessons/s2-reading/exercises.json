@@ -1,0 +1,693 @@
+[
+  {
+    "id": "s2-q01",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "天气预报说今天有雨，___我们还是决定去爬山。",
+    "options": [
+      "因此",
+      "否则",
+      "然而",
+      "例如"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "因此 nối kết quả: có mưa thì không thể \"vì vậy vẫn đi\".",
+      "1": "否则 = nếu không; vế trước không phải việc cần làm.",
+      "3": "例如 dùng để nêu ví dụ."
+    },
+    "explanation": "Dự báo có mưa nhưng **vẫn** đi → quan hệ chuyển ý: **然而**, đi với 还是.",
+    "theoryTags": [
+      "ZH-SK-READ-SENTFILL-S2",
+      "ZH-SK-READ-LONG-S2"
+    ]
+  },
+  {
+    "id": "s2-q02",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "Chọn từ đúng từ loại cho chỗ trống: 「听到这个消息，她___地哭了起来。」",
+    "options": [
+      "理由",
+      "感动",
+      "反对",
+      "顺序"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "理由 là danh từ (lý do), không đứng trước 地.",
+      "2": "反对 (phản đối) không miêu tả cách khóc ở đây.",
+      "3": "顺序 là danh từ (thứ tự)."
+    },
+    "explanation": "Trước **地** + động từ cần từ miêu tả trạng thái: **感动地哭了起来** (xúc động bật khóc).",
+    "theoryTags": [
+      "ZH-SK-READ-WORDBANK-S2"
+    ]
+  },
+  {
+    "id": "s2-q03",
+    "type": "single_choice",
+    "skill": "reading",
+    "difficulty": 3,
+    "prompt": "「冬天这里非常冷，河里的水都冻住了，人们可以在上面走路。」 Từ 冻 trong câu nghĩa là gì?",
+    "options": [
+      "Đóng băng",
+      "Chảy đi",
+      "Bị bẩn",
+      "Nóng lên"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "Nước đang chảy thì không đi bộ lên được.",
+      "2": "Nước bẩn không giúp người đi lên trên.",
+      "3": "Trời đang rất lạnh nên không thể nóng lên."
+    },
+    "explanation": "Hai manh mối: trời **rất lạnh** và người **đi được trên mặt sông** → nước đóng băng. Bộ 冫 cũng liên quan đến băng giá.",
+    "theoryTags": [
+      "ZH-SK-READ-GUESS-S2"
+    ]
+  },
+  {
+    "id": "s2-q04",
+    "type": "single_choice",
+    "skill": "reading",
+    "difficulty": 2,
+    "prompt": "Đang làm câu 52 thì đồng hồ báo đã qua 24 phút (còn 6 phút). Nên làm gì?",
+    "options": [
+      "Tiếp tục đọc thật kỹ đến hết phần 2 rồi tính",
+      "Quay lại phần 1 soát từng câu",
+      "Bỏ phần 3 vì không kịp đọc",
+      "Chọn nhanh các câu còn khó ở phần 2 và dành thời gian cho phần 3"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Đọc kỹ tiếp sẽ không còn thời gian cho 7 chỗ trống phần 3.",
+      "1": "Soát lại khi còn nhiều câu chưa làm là không đúng thứ tự ưu tiên.",
+      "2": "Phần 3 vẫn có thể lấy điểm nhờ liên từ và đại từ."
+    },
+    "explanation": "Đã chậm hơn mốc phút 22. Cần **chọn tạm** để còn thời gian cho phần 3 và không bỏ trống câu nào.",
+    "theoryTags": [
+      "ZH-ST-READ-TIME-S2"
+    ]
+  },
+  {
+    "id": "s2-q05",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "经验",
+      "联系",
+      "适合",
+      "经历",
+      "态度",
+      "提前"
+    ],
+    "prompt": "这份工作很___喜欢跟人打交道的年轻人。",
+    "answer": 2,
+    "explanation": "Sau chỗ trống là tân ngữ chỉ người (年轻人), trước có 很 → **适合** (hợp với).",
+    "theoryTags": [
+      "ZH-SK-READ-WORDBANK-S2",
+      "ZH-SK-READ-DISTRACT-S2"
+    ]
+  },
+  {
+    "id": "s2-q06",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "经验",
+      "联系",
+      "适合",
+      "经历",
+      "态度",
+      "提前"
+    ],
+    "prompt": "王老师教了二十年汉语，在教发音方面很有___。",
+    "answer": 0,
+    "explanation": "Khuôn **在…方面很有经验** (rất có kinh nghiệm về…). 经历 là việc đã trải qua, không dùng để nói tay nghề.",
+    "theoryTags": [
+      "ZH-SK-READ-WORDBANK-S2",
+      "ZH-SK-READ-DISTRACT-S2"
+    ]
+  },
+  {
+    "id": "s2-q07",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "经验",
+      "联系",
+      "适合",
+      "经历",
+      "态度",
+      "提前"
+    ],
+    "prompt": "机场离市区很远，我们最好___两个小时出发。",
+    "answer": 5,
+    "explanation": "Khuôn **提前 + khoảng thời gian + động từ**: đi sớm hơn hai tiếng.",
+    "theoryTags": [
+      "ZH-SK-READ-WORDBANK-S2"
+    ]
+  },
+  {
+    "id": "s2-q08",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "经验",
+      "联系",
+      "适合",
+      "经历",
+      "态度",
+      "提前"
+    ],
+    "prompt": "这家饭馆的服务员___很好，对客人总是面带笑容。",
+    "answer": 4,
+    "explanation": "Cần danh từ làm chủ thể cho 很好; vế sau tả cách đối xử với khách → **服务员态度很好**.",
+    "theoryTags": [
+      "ZH-SK-READ-WORDBANK-S2"
+    ]
+  },
+  {
+    "id": "s2-q09",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "经验",
+      "联系",
+      "适合",
+      "经历",
+      "态度",
+      "提前"
+    ],
+    "prompt": "毕业以后我们一直没有___，我不知道他现在在哪儿工作。",
+    "answer": 1,
+    "explanation": "**没有联系** = không liên lạc; vế sau (không biết bạn đang ở đâu) xác nhận. Cả nhóm thừa từ **经历**.",
+    "theoryTags": [
+      "ZH-SK-READ-WORDBANK-S2",
+      "ZH-SK-READ-DISTRACT-S2"
+    ]
+  },
+  {
+    "id": "s2-q10",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺便",
+      "往往",
+      "到底",
+      "重新",
+      "竟然",
+      "按时"
+    ],
+    "prompt": "A：你___想去北京还是上海？别再换来换去了。\nB：好吧，我决定了，去上海。",
+    "answer": 2,
+    "explanation": "Câu hỏi lựa chọn 还是 kèm giọng sốt ruột → **到底** (rốt cuộc).",
+    "theoryTags": [
+      "ZH-SK-READ-DISTRACT-S2"
+    ]
+  },
+  {
+    "id": "s2-q11",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺便",
+      "往往",
+      "到底",
+      "重新",
+      "竟然",
+      "按时"
+    ],
+    "prompt": "A：小张平时总是迟到，今天___第一个到了！\nB：是啊，我也很吃惊。",
+    "answer": 4,
+    "explanation": "Việc trái với thói quen, B còn ngạc nhiên → **竟然** (vậy mà, không ngờ).",
+    "theoryTags": [
+      "ZH-SK-READ-DISTRACT-S2"
+    ]
+  },
+  {
+    "id": "s2-q12",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺便",
+      "往往",
+      "到底",
+      "重新",
+      "竟然",
+      "按时"
+    ],
+    "prompt": "A：我现在去超市，你需要什么吗？\nB：那你___帮我买瓶水吧。",
+    "answer": 0,
+    "explanation": "Nhờ làm thêm một việc nhân chuyến đi của người khác → **顺便** (tiện thể).",
+    "theoryTags": [
+      "ZH-SK-READ-WORDBANK-S2"
+    ]
+  },
+  {
+    "id": "s2-q13",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺便",
+      "往往",
+      "到底",
+      "重新",
+      "竟然",
+      "按时"
+    ],
+    "prompt": "A：医生，这个药应该怎么吃？\nB：一天三次，一定要___吃，别忘了。",
+    "answer": 5,
+    "explanation": "Kết hợp **按时吃药** (uống thuốc đúng giờ).",
+    "theoryTags": [
+      "ZH-SK-READ-WORDBANK-S2"
+    ]
+  },
+  {
+    "id": "s2-q14",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "顺便",
+      "往往",
+      "到底",
+      "重新",
+      "竟然",
+      "按时"
+    ],
+    "prompt": "A：这篇作文里错的地方太多了。\nB：那我___写一遍吧。",
+    "answer": 3,
+    "explanation": "Bài nhiều lỗi nên viết **lại từ đầu**: **重新写一遍**. Cả nhóm thừa từ **往往**, vốn không dùng cho việc sắp làm.",
+    "theoryTags": [
+      "ZH-SK-READ-WORDBANK-S2",
+      "ZH-SK-READ-DISTRACT-S2"
+    ]
+  },
+  {
+    "id": "s2-q15",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文一",
+    "passage": "很多人以为，只要每天运动好几个小时，身体就一定会健康。其实，运动并不是越多越好。运动时间太长，人会很累，甚至会受伤。对大部分人来说，每天锻炼半个小时到一个小时，并且长期坚持下去，效果更好。",
+    "questions": [
+      {
+        "id": "s2-q15-1",
+        "prompt": "★ 这段话主要想说明：",
+        "options": [
+          "运动时间越长越好",
+          "运动要适量，还要坚持",
+          "运动容易受伤，最好别运动",
+          "每个人都应该每天运动几个小时"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Trái ý: đoạn nói 并不是越多越好.",
+          "2": "Chỉ vận động quá lâu mới có thể bị thương; đoạn không khuyên ngừng vận động.",
+          "3": "Đây là suy nghĩ mà đoạn văn bác bỏ (很多人以为)."
+        },
+        "explanation": "Sau **其实** là ý chính: không phải càng nhiều càng tốt; nên tập vừa phải (半个小时到一个小时) và **长期坚持**.",
+        "theoryTags": [
+          "ZH-ST-READ-STAR-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s2-q16",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文二",
+    "passage": "网上购物很方便，不用出门就能买到需要的东西，价格往往也比较便宜。不过，网上的照片有时和真正的东西不太一样。因此，买以前最好先看看别人的评价，这样可以减少不少麻烦。",
+    "questions": [
+      {
+        "id": "s2-q16-1",
+        "prompt": "★ 为了减少麻烦，买东西以前最好：",
+        "options": [
+          "只看商品的照片",
+          "选价格最便宜的",
+          "先去商店比较价格",
+          "看看别人的评价"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đoạn nói ảnh có khi không giống hàng thật.",
+          "1": "Giá rẻ được nhắc như ưu điểm, không phải cách tránh phiền phức.",
+          "2": "Đoạn không nhắc đến việc ra cửa hàng so giá."
+        },
+        "explanation": "Dò từ khóa **减少麻烦**: câu ngay trước là 买以前最好先看看别人的评价.",
+        "theoryTags": [
+          "ZH-ST-READ-STAR-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s2-q17",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文三",
+    "passage": "小林刚到公司的时候，很多事情都不会做，常常要问同事。现在半年过去了，新来的人遇到问题，都喜欢去找她帮忙。经理也说，把重要的工作交给她，自己很放心。",
+    "questions": [
+      {
+        "id": "s2-q17-1",
+        "prompt": "★ 根据这段话，可以知道小林：",
+        "options": [
+          "刚到公司半个月",
+          "现在还是什么都要问别人",
+          "工作能力提高了很多",
+          "打算换一份工作"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn nói đã qua nửa năm (半年), không phải nửa tháng.",
+          "1": "Đó là tình trạng lúc mới đến.",
+          "3": "Đoạn không nhắc ý định đổi việc."
+        },
+        "explanation": "Suy luận từ sự đối lập **刚到公司 / 现在**: người mới tìm cô giúp, quản lý yên tâm giao việc → năng lực đã tăng nhiều.",
+        "theoryTags": [
+          "ZH-ST-READ-STAR-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s2-q18",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文四",
+    "passage": "这个图书馆每天上午九点开门，晚上八点关门，星期一休息。在馆里看书是免费的，但是如果想把书带回家，需要先办一张借书卡。每张卡一次最多可以借五本书，一个月以内要还回来。",
+    "questions": [
+      {
+        "id": "s2-q18-1",
+        "prompt": "★ 关于这个图书馆，下面哪一项是对的？",
+        "options": [
+          "在馆里看书不用花钱",
+          "星期一晚上八点关门",
+          "不办卡也可以把书带回家",
+          "借的书可以两个月以后再还"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Thứ Hai thư viện nghỉ (星期一休息).",
+          "2": "Muốn mang sách về phải làm thẻ trước.",
+          "3": "Phải trả trong vòng một tháng."
+        },
+        "explanation": "**免费** = **不用花钱**: đáp án đổi cách nói. Ba phương án kia trái với bài.",
+        "theoryTags": [
+          "ZH-ST-READ-STAR-S2",
+          "ZH-SK-READ-GUESS-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s2-q19",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文五",
+    "passage": "以前，我总觉得记笔记就是把老师说的话全部写下来。上课的时候我忙着写字，根本没有时间想问题；下课以后看着很厚的笔记，却不知道重点在哪儿。后来，一位同学把他的方法告诉了我：听课的时候只写重要的词，下课以后马上用自己的话整理一遍。我试了一个学期，发现不但记得更清楚，复习的时间也少了很多。",
+    "questions": [
+      {
+        "id": "s2-q19-1",
+        "prompt": "★ 以前“我”记笔记的时候有什么问题？",
+        "options": [
+          "常常忘记带笔记本",
+          "听不懂老师说的话",
+          "忙着写字，没有时间思考",
+          "写的内容太少"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài không nhắc việc quên vở.",
+          "1": "Vấn đề không nằm ở việc nghe không hiểu.",
+          "3": "Ngược lại: ghi quá nhiều, vở dày."
+        },
+        "explanation": "Câu thứ hai: **忙着写字，根本没有时间想问题**; 思考 = 想问题.",
+        "theoryTags": [
+          "ZH-SK-READ-LONG-S2"
+        ]
+      },
+      {
+        "id": "s2-q19-2",
+        "prompt": "★ 那位同学的方法是：",
+        "options": [
+          "先记重要的词，课后用自己的话整理",
+          "只用手机给黑板照相",
+          "上课不记笔记，只认真听",
+          "下课以后借别人的笔记看"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài không nhắc việc chụp ảnh bảng.",
+          "2": "Vẫn ghi, nhưng chỉ ghi từ quan trọng.",
+          "3": "Bài không nói mượn vở người khác."
+        },
+        "explanation": "Sau **后来** và dấu hai chấm là toàn bộ phương pháp: 只写重要的词 + 课后用自己的话整理.",
+        "theoryTags": [
+          "ZH-SK-READ-LONG-S2",
+          "ZH-ST-READ-STAR-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s2-q20",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文六",
+    "passage": "现在很多城市都有“共享自行车”。人们用手机就可以借车，到了目的地，把车停在规定的地方就行了。这种车价格便宜，又不污染空气，所以很受欢迎，特别适合从地铁站到公司这样的短距离。\n然而，问题也跟着出现了。有些人用完车以后到处乱放，影响别人走路；还有些车坏了很长时间也没有人修理。要解决这些问题，不仅需要公司加强管理，使用的人也应该改变自己的习惯。毕竟，方便大家的东西，需要大家一起爱护。",
+    "questions": [
+      {
+        "id": "s2-q20-1",
+        "prompt": "★ 根据这段话，“共享自行车”特别适合：",
+        "options": [
+          "长时间的旅行",
+          "距离比较短的路",
+          "运送很重的东西",
+          "天气不好的时候"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bài nói đến quãng ngắn, ngược với đi xa.",
+          "2": "Bài không nhắc chở đồ.",
+          "3": "Bài không nhắc thời tiết."
+        },
+        "explanation": "**特别适合从地铁站到公司这样的短距离** → quãng đường ngắn.",
+        "theoryTags": [
+          "ZH-SK-READ-LONG-S2",
+          "ZH-ST-READ-STAR-S2"
+        ]
+      },
+      {
+        "id": "s2-q20-2",
+        "prompt": "★ 下面哪个是文中提到的问题？",
+        "options": [
+          "借车的价格太贵",
+          "用手机借车很麻烦",
+          "自行车污染空气",
+          "有的车坏了没人修"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bài nói giá rẻ.",
+          "1": "Bài nói dùng điện thoại là mượn được, không kêu phiền.",
+          "2": "Bài nói xe không gây ô nhiễm không khí."
+        },
+        "explanation": "Sau **然而** liệt kê hai vấn đề: để xe bừa bãi và **xe hỏng lâu không ai sửa**.",
+        "theoryTags": [
+          "ZH-SK-READ-LONG-S2"
+        ]
+      },
+      {
+        "id": "s2-q20-3",
+        "prompt": "★ 这段话最后主要想告诉我们：",
+        "options": [
+          "城市应该不再使用这种车",
+          "只有公司需要负责",
+          "公司和使用者要一起解决问题",
+          "大家应该自己买自行车"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Bài không đề nghị bỏ loại xe này.",
+          "1": "Bài dùng 不仅…，也…: không chỉ riêng công ty.",
+          "3": "Bài không khuyên mua xe riêng."
+        },
+        "explanation": "Câu kết: **不仅需要公司加强管理，使用的人也应该改变习惯** và 需要大家一起爱护.",
+        "theoryTags": [
+          "ZH-SK-READ-LONG-S2",
+          "ZH-SK-READ-SENTFILL-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s2-q21",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R3",
+    "passage": "我的邻居张阿姨不工作以后，生活一点儿也不无聊。她每天早上去公园锻炼身体，[1]。刚开始学画画儿的时候，她画得不太好，[2]。现在，她的画儿越来越漂亮，[3]。她常说，年龄大了没关系，重要的是有自己喜欢做的事。",
+    "options": [
+      "但是她从来没有想过放弃",
+      "甚至还参加了社区的画画儿比赛",
+      "下午还跟别人一起学画画儿"
+    ],
+    "answers": [
+      2,
+      0,
+      1
+    ],
+    "explanation": "Chỗ [1]: **早上**锻炼 đi cặp với **下午**学画画儿, và câu này đưa chuyện học vẽ vào bài. Chỗ [2]: vẽ chưa đẹp **但是** không bỏ cuộc. Chỗ [3]: tranh ngày càng đẹp, tiến thêm một mức **甚至** đi thi.",
+    "theoryTags": [
+      "ZH-SK-READ-SENTFILL-S2"
+    ]
+  },
+  {
+    "id": "s2-q22",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "很多人早上起得晚，常常来不及吃早饭。[1]。其实，早饭对身体非常重要。经过一个晚上，我们的身体早就需要吃东西了，[2]。尤其是学生，如果不吃早饭，上课时就很难认真听讲。当然，早饭也不是随便吃点儿什么都可以，[3]。要是早上实在没有时间，[4]，这样第二天很快就能吃上了。",
+    "options": [
+      "最好吃些鸡蛋、牛奶和水果，少吃太甜的东西",
+      "有的人觉得，少吃一顿没什么关系",
+      "可以在前一天晚上先把东西准备好",
+      "否则一上午都会觉得没有力气"
+    ],
+    "answers": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "explanation": "Chỗ [1]: sau chỗ trống có **其实** bác lại một suy nghĩ → câu nêu suy nghĩ \"ăn ít một bữa không sao\". Chỗ [2]: cơ thể cần ăn, **否则** sẽ không có sức. Chỗ [3]: \"không phải ăn gì cũng được\" → nêu nên ăn gì. Chỗ [4]: **这样第二天很快就能吃上** → chuẩn bị từ tối trước.",
+    "theoryTags": [
+      "ZH-SK-READ-SENTFILL-S2",
+      "ZH-SK-READ-LONG-S2"
+    ]
+  },
+  {
+    "id": "s2-q23",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "___天气很不好，我们还是按时出发了。（điền liên từ chỉ nhượng bộ）",
+    "accepted": [
+      "尽管",
+      "虽然",
+      "虽说"
+    ],
+    "explanation": "Vế sau có **还是** và nói việc vẫn xảy ra → **尽管 / 虽然**. 即使 không hợp vì chuyện đã xảy ra thật và vế sau không phải giả định.",
+    "theoryTags": [
+      "ZH-SK-READ-SENTFILL-S2"
+    ]
+  },
+  {
+    "id": "s2-q24",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "Trong câu 「无论多忙，他每天都要看一会儿书。」, người nói cho biết khi bận thì anh ấy không đọc sách.",
+    "answer": false,
+    "explanation": "**无论…都…** = dù thế nào cũng vậy: bận đến mấy anh ấy vẫn đọc sách mỗi ngày.",
+    "theoryTags": [
+      "ZH-ST-READ-STAR-S2",
+      "ZH-SK-READ-SENTFILL-S2"
+    ]
+  },
+  {
+    "id": "s2-q25",
+    "type": "multi_choice",
+    "skill": "reading",
+    "difficulty": 3,
+    "prompt": "Những từ nào báo hiệu câu sau **đổi hướng hoặc trái** với ý trước? (chọn tất cả)",
+    "options": [
+      "例如",
+      "然而",
+      "并且",
+      "却",
+      "相反",
+      "此外"
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "**然而, 却, 相反** đánh dấu đối lập. 例如 nêu ví dụ; 并且 và 此外 bổ sung cùng chiều.",
+    "theoryTags": [
+      "ZH-SK-READ-LONG-S2",
+      "ZH-SK-READ-SENTFILL-S2"
+    ]
+  },
+  {
+    "id": "s2-q26",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "却",
+      "虽然很累，",
+      "一点儿也",
+      "他",
+      "不想休息"
+    ],
+    "accepted": [
+      [
+        "虽然很累，",
+        "他",
+        "却",
+        "一点儿也",
+        "不想休息"
+      ],
+      [
+        "他",
+        "虽然很累，",
+        "却",
+        "一点儿也",
+        "不想休息"
+      ]
+    ],
+    "explanation": "**虽然…，chủ ngữ + 却…**: 却 là phó từ nên đứng **sau** chủ ngữ; 一点儿也不 đứng trước điều bị phủ định.",
+    "theoryTags": [
+      "ZH-SK-READ-SENTFILL-S2"
+    ]
+  }
+]

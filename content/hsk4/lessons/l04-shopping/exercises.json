@@ -1,0 +1,677 @@
+[
+  {
+    "id": "l04-q01",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 1,
+    "statement": "Câu 「他家有一棵很大的冰箱。」 dùng lượng từ đúng.",
+    "answer": false,
+    "explanation": "棵 dùng cho cây cối. Tủ lạnh là thiết bị: 一**台**很大的冰箱.",
+    "theoryTags": [
+      "ZH-GR-NOUN-MEASURE-L04"
+    ]
+  },
+  {
+    "id": "l04-q02",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「这个商店的东西不怎么贵。」 có nghĩa là đồ ở cửa hàng này không đắt lắm.",
+    "answer": true,
+    "explanation": "**不怎么 + tính từ** = không … lắm.",
+    "theoryTags": [
+      "ZH-GR-BU-ZENME-L04"
+    ]
+  },
+  {
+    "id": "l04-q03",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「请你把这些袋子乱别放。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "**别** phải đứng trước 把, và 乱 đứng ngay trước động từ: 请你别把这些袋子乱放。",
+    "theoryTags": [
+      "ZH-GR-BA-ADVERBIAL-L04"
+    ]
+  },
+  {
+    "id": "l04-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "墙上挂着一___中国地图。",
+    "options": [
+      "台",
+      "棵",
+      "幅",
+      "打"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "台 dùng cho máy móc.",
+      "1": "棵 dùng cho cây.",
+      "3": "打 là tá (12 đơn vị), không hợp với bản đồ treo tường."
+    },
+    "explanation": "Bản đồ, tranh treo tường dùng **幅**.",
+    "theoryTags": [
+      "ZH-GR-NOUN-MEASURE-L04"
+    ]
+  },
+  {
+    "id": "l04-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "他这个人买东西___看牌子，从来不看价钱。",
+    "options": [
+      "共",
+      "至少",
+      "全部",
+      "光"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "共 dùng để tính tổng số.",
+      "1": "至少看牌子 (ít nhất xem hiệu) mâu thuẫn với ý \"không bao giờ xem giá\".",
+      "2": "全部 gom toàn bộ sự vật, không mang nghĩa \"chỉ\"."
+    },
+    "explanation": "Chỉ xem hiệu, không xem giá → **光** (chỉ).",
+    "theoryTags": [
+      "ZH-GR-SCOPE-ADV-L04"
+    ]
+  },
+  {
+    "id": "l04-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "A：你看，这顶帽子要九百块。\nB：___！我还是不买了。",
+    "options": [
+      "够贵的",
+      "不够贵",
+      "贵够了",
+      "够很贵"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "不够贵 = chưa đủ đắt, ngược với việc quyết định không mua.",
+      "2": "Trật tự sai: 够 đứng trước tính từ.",
+      "3": "Không thêm 很 sau 够 và còn thiếu 的."
+    },
+    "explanation": "Cảm thán \"đắt ghê\" → **够贵的**.",
+    "theoryTags": [
+      "ZH-GR-GOU-DE-L04"
+    ]
+  },
+  {
+    "id": "l04-q07",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪个句子是正确的？",
+    "options": [
+      "我把这张广告两遍看了。",
+      "我把这张广告看了两遍。",
+      "我看了两遍把这张广告。",
+      "我把看了两遍这张广告。"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "两遍 phải đứng sau động từ.",
+      "2": "把 + tân ngữ phải đứng trước động từ.",
+      "3": "Ngay sau 把 phải là tân ngữ, không phải động từ."
+    },
+    "explanation": "**S + 把 + O + V + 了 + 两遍**.",
+    "theoryTags": [
+      "ZH-GR-BA-MEASURE-COMPLEMENT-L04"
+    ]
+  },
+  {
+    "id": "l04-q08",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "我妈妈每天早上都很忙，___去市场买菜，就是在家做早饭。",
+    "options": [
+      "虽然",
+      "不但",
+      "不是",
+      "因为"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "虽然 đi với 但是.",
+      "1": "不但 đi với 而且.",
+      "3": "因为 đi với 所以."
+    },
+    "explanation": "Vế sau có **就是** → vế trước là **不是**: không đi chợ thì cũng nấu bữa sáng.",
+    "theoryTags": [
+      "ZH-GR-BUSHI-JIUSHI-L04"
+    ]
+  },
+  {
+    "id": "l04-q09",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "这家公司最近___了一种新手机，很受年轻人欢迎。",
+    "options": [
+      "购买",
+      "支付",
+      "结账",
+      "推出"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "购买 = mua; công ty đưa sản phẩm mới ra chứ không phải mua.",
+      "1": "支付 = chi trả tiền.",
+      "2": "结账 = tính tiền, không mang tân ngữ chỉ sản phẩm."
+    },
+    "explanation": "**推出** + sản phẩm mới = tung ra, cho ra mắt.",
+    "theoryTags": [
+      "ZH-VO-L04"
+    ]
+  },
+  {
+    "id": "l04-q10",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "对不起，我没有___，不能找钱给您，您能扫码吗？",
+    "options": [
+      "零钱",
+      "广告",
+      "商品",
+      "价格"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "广告 = quảng cáo, không dùng để trả lại tiền.",
+      "2": "商品 = hàng hóa.",
+      "3": "价格 = giá cả."
+    },
+    "explanation": "Không thối lại được vì thiếu **零钱** (tiền lẻ).",
+    "theoryTags": [
+      "ZH-VO-L04"
+    ]
+  },
+  {
+    "id": "l04-q11",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "我买了两件毛衣和一双皮鞋，一___花了八百块。（điền 1 chữ: tổng cộng）",
+    "accepted": [
+      "共"
+    ],
+    "explanation": "**一共** = tổng cộng; trong văn viết cũng có thể dùng riêng 共.",
+    "theoryTags": [
+      "ZH-GR-SCOPE-ADV-L04"
+    ]
+  },
+  {
+    "id": "l04-q12",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "周末他很少出门，不是看书，___是看电视。（1 chữ）",
+    "accepted": [
+      "就"
+    ],
+    "explanation": "Cặp **不是…就是…** = không … thì ….",
+    "theoryTags": [
+      "ZH-GR-BUSHI-JIUSHI-L04"
+    ]
+  },
+  {
+    "id": "l04-q13",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "试衣服以前，请先___外套脱下来。（1 chữ）",
+    "accepted": [
+      "把",
+      "将"
+    ],
+    "explanation": "**把 + 外套 + 脱下来**: xử lý một đối tượng xác định.",
+    "theoryTags": [
+      "ZH-GR-BA-ADVERBIAL-L04",
+      "ZH-VO-L04"
+    ]
+  },
+  {
+    "id": "l04-q14",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "这些袜子全卖完了。",
+      "我不怎么很喜欢网购。",
+      "他把现金往包里一放，就走了。",
+      "买一台新电脑至少要三千元。",
+      "今天超市里的人够很多的。"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Đúng: 全 đứng sau chủ ngữ số nhiều; 把 + O + trạng ngữ + 一 + V; 至少 đứng trước 要. Sai: sau 不怎么 không thêm 很; 够…的 không đi với 很.",
+    "theoryTags": [
+      "ZH-GR-SCOPE-ADV-L04",
+      "ZH-GR-BA-ADVERBIAL-L04",
+      "ZH-GR-BU-ZENME-L04",
+      "ZH-GR-GOU-DE-L04"
+    ]
+  },
+  {
+    "id": "l04-q15",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "试了",
+      "那件外套",
+      "两次",
+      "把",
+      "她"
+    ],
+    "accepted": [
+      [
+        "她",
+        "把",
+        "那件外套",
+        "试了",
+        "两次"
+      ]
+    ],
+    "explanation": "**她 + 把 + 那件外套 + 试了 + 两次** (bổ ngữ động lượng đứng sau động từ).",
+    "theoryTags": [
+      "ZH-GR-BA-MEASURE-COMPLEMENT-L04"
+    ]
+  },
+  {
+    "id": "l04-q16",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "到处",
+      "把纸巾",
+      "扔",
+      "别",
+      "你"
+    ],
+    "accepted": [
+      [
+        "你",
+        "别",
+        "把纸巾",
+        "到处",
+        "扔"
+      ]
+    ],
+    "explanation": "**你 + 别 + 把 + O + trạng ngữ + V**: 你别把纸巾到处扔。",
+    "theoryTags": [
+      "ZH-GR-BA-ADVERBIAL-L04"
+    ]
+  },
+  {
+    "id": "l04-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "喜欢",
+      "我爸爸",
+      "逛街",
+      "不怎么"
+    ],
+    "accepted": [
+      [
+        "我爸爸",
+        "不怎么",
+        "喜欢",
+        "逛街"
+      ]
+    ],
+    "explanation": "**S + 不怎么 + 喜欢 + O**.",
+    "theoryTags": [
+      "ZH-GR-BU-ZENME-L04"
+    ]
+  },
+  {
+    "id": "l04-q18",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 4,
+    "tokens": [
+      "就是帽子",
+      "不是袜子",
+      "他送给我的礼物",
+      "每次"
+    ],
+    "accepted": [
+      [
+        "他送给我的礼物",
+        "每次",
+        "不是袜子",
+        "就是帽子"
+      ],
+      [
+        "每次",
+        "他送给我的礼物",
+        "不是袜子",
+        "就是帽子"
+      ]
+    ],
+    "explanation": "Chủ ngữ + **不是 A，就是 B**; 每次 có thể đứng đầu câu hoặc sau chủ ngữ. 就是 luôn đi sau 不是.",
+    "theoryTags": [
+      "ZH-GR-BUSHI-JIUSHI-L04"
+    ]
+  },
+  {
+    "id": "l04-q19",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "打折",
+      "质量",
+      "现金",
+      "适合",
+      "广告",
+      "免费"
+    ],
+    "prompt": "这家店的东西虽然便宜，可是___不太好，用了两次就坏了。",
+    "answer": 1,
+    "explanation": "\"Dùng hai lần đã hỏng\" → **质量** (chất lượng) không tốt.",
+    "theoryTags": [
+      "ZH-VO-L04"
+    ]
+  },
+  {
+    "id": "l04-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "打折",
+      "质量",
+      "现金",
+      "适合",
+      "广告",
+      "免费"
+    ],
+    "prompt": "商场里的毛衣最近都在___，比上个月便宜多了。",
+    "answer": 0,
+    "explanation": "Rẻ hơn nhiều so với tháng trước → đang **打折**.",
+    "theoryTags": [
+      "ZH-VO-L04"
+    ]
+  },
+  {
+    "id": "l04-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "打折",
+      "质量",
+      "现金",
+      "适合",
+      "广告",
+      "免费"
+    ],
+    "prompt": "在我们店购物满两百元，可以___送货到家，您一分钱也不用多花。",
+    "answer": 5,
+    "explanation": "\"Không phải tốn thêm đồng nào\" → **免费**送货.",
+    "theoryTags": [
+      "ZH-VO-L04"
+    ]
+  },
+  {
+    "id": "l04-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "打折",
+      "质量",
+      "现金",
+      "适合",
+      "广告",
+      "免费"
+    ],
+    "prompt": "现在很多人出门只带手机，身上一点儿___也没有。",
+    "answer": 2,
+    "explanation": "Chỉ mang điện thoại → không có **现金** (tiền mặt) trong người.",
+    "theoryTags": [
+      "ZH-VO-L04"
+    ]
+  },
+  {
+    "id": "l04-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "打折",
+      "质量",
+      "现金",
+      "适合",
+      "广告",
+      "免费"
+    ],
+    "prompt": "这个颜色很___你，你穿上显得更年轻了。",
+    "answer": 3,
+    "explanation": "**很适合 + người** = rất hợp với ai.",
+    "theoryTags": [
+      "ZH-VO-L04"
+    ]
+  },
+  {
+    "id": "l04-q24",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "passage": "很多人看到“买一送一”就马上把东西买回家，可是有些东西买回去以后根本用不上，最后只能扔掉。所以购物以前最好先想一想自己到底需要什么，不要光看价钱。",
+    "questions": [
+      {
+        "id": "l04-q24-1",
+        "prompt": "★ 这段话主要想告诉我们：",
+        "options": [
+          "买东西要看自己需不需要",
+          "“买一送一”的东西质量都很差",
+          "应该多买便宜的东西",
+          "用不上的东西可以送给别人"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đoạn văn không nói gì về chất lượng hàng khuyến mãi.",
+          "2": "Ngược ý: đoạn văn khuyên đừng chỉ nhìn giá.",
+          "3": "Đoạn văn nói cuối cùng phải vứt đi, không nhắc việc tặng người khác."
+        },
+        "explanation": "Câu kết: trước khi mua nên nghĩ xem **mình thật sự cần gì**, đừng chỉ nhìn giá.",
+        "theoryTags": [
+          "ZH-GR-SCOPE-ADV-L04",
+          "ZH-VO-L04"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l04-q25",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "passage": "以前我不怎么网购，总觉得看不到东西，不放心。周末我不是逛商场，就是去市场，常常走一天，回到家够累的。后来工作忙了，朋友让我试试网购。第一次，我在网上买了一台洗衣机。我先把别人的评价看了好几遍，又比较了三个牌子的价格，最后选了一个。两天以后，洗衣机就送到了家里，送货是免费的，价钱还比商场便宜两百块。不过，网购也不是什么都好。上个月我买了一双皮鞋，样子跟图片上一样，可是穿着不舒服，只好换了一次。现在我买家里用的东西常常上网，买鞋和衣服还是愿意去商店试一试。",
+    "questions": [
+      {
+        "id": "l04-q25-1",
+        "prompt": "★ “我”以前为什么不怎么网购？",
+        "options": [
+          "网上的东西太贵",
+          "看不到东西，不放心",
+          "送货要收费",
+          "工作太忙，没时间"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Về sau máy giặt mua mạng còn rẻ hơn; đoạn không nói đồ mạng đắt.",
+          "2": "Đoạn nói giao hàng miễn phí.",
+          "3": "Bận việc là lý do **bắt đầu** mua mạng."
+        },
+        "explanation": "Câu đầu: 总觉得看不到东西，不放心.",
+        "theoryTags": [
+          "ZH-GR-BU-ZENME-L04"
+        ]
+      },
+      {
+        "id": "l04-q25-2",
+        "prompt": "★ 关于那台洗衣机，可以知道：",
+        "options": [
+          "比商场贵两百块",
+          "是朋友帮“我”选的",
+          "送货不用花钱",
+          "“我”后来换了一次"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Ngược lại: rẻ hơn trung tâm thương mại 200 tệ.",
+          "1": "Bạn chỉ khuyên thử mua mạng; \"tôi\" tự so sánh và chọn.",
+          "3": "Thứ phải đổi là đôi giày da."
+        },
+        "explanation": "送货是免费的 = giao hàng không mất tiền.",
+        "theoryTags": [
+          "ZH-VO-L04",
+          "ZH-GR-BA-MEASURE-COMPLEMENT-L04"
+        ]
+      },
+      {
+        "id": "l04-q25-3",
+        "prompt": "★ 现在“我”买衣服的时候愿意怎么做？",
+        "options": [
+          "只在网上买",
+          "让朋友帮忙买",
+          "等打折的时候买",
+          "去商店试一试"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Mua mạng thường là đồ dùng trong nhà.",
+          "1": "Đoạn không nhắc nhờ bạn mua.",
+          "2": "Đoạn không nhắc đợi giảm giá."
+        },
+        "explanation": "Câu cuối: 买鞋和衣服还是愿意去商店试一试.",
+        "theoryTags": [
+          "ZH-VO-L04"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l04-q26",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "小美很喜欢购物，周末的时候，她不是逛商场，[1]。上个星期，一家商店推出了打折活动，全部商品都打五折。小美觉得太便宜了，[2]。回到家以后，她把买来的东西数了一遍，发现光帽子就有六顶。妈妈看了笑着说：“你只有一个头，买这么多帽子做什么？”小美这才明白，便宜的东西不一定都需要，[3]。",
+    "options": [
+      "所以买东西以前应该先想清楚",
+      "仅仅一个小时就花了两千多块钱",
+      "就是在手机上看各种商品"
+    ],
+    "answers": [
+      2,
+      1,
+      0
+    ],
+    "explanation": "Chỗ [1]: sau 不是 phải là **就是…**, và câu mở đầu nói cô ấy thích mua sắm nên chọn \"xem hàng trên điện thoại\" (而是 làm đảo nghĩa). Chỗ [2]: thấy rẻ quá → **仅仅一个小时** đã tiêu hơn 2000 tệ. Chỗ [3]: rút ra bài học → \"trước khi mua nên nghĩ kỹ\".",
+    "theoryTags": [
+      "ZH-GR-BUSHI-JIUSHI-L04",
+      "ZH-GR-SCOPE-ADV-L04"
+    ]
+  },
+  {
+    "id": "l04-q27",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "打折",
+    "sampleAnswers": [
+      "这家商店的衣服正在打折。",
+      "今天超市里的水果都打八折。"
+    ],
+    "explanation": "Mẫu an toàn: **nơi chốn + 的 + hàng hóa + 正在打折** hoặc **打 + số + 折**. Nhớ 打八折 = còn 80% giá.",
+    "theoryTags": [
+      "ZH-VO-L04"
+    ]
+  },
+  {
+    "id": "l04-q28",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "戴",
+    "sampleAnswers": [
+      "那个戴眼镜的男人是我的老师。",
+      "天气很热，出门别忘了戴帽子。"
+    ],
+    "explanation": "**戴** đi với mũ, kính, đồng hồ. Có thể viết **戴着 + đồ vật** để tả người trong tranh.",
+    "theoryTags": [
+      "ZH-VO-L04"
+    ]
+  },
+  {
+    "id": "l04-q29",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 4,
+    "examPart": "hsk4.writing.W1",
+    "word": "把",
+    "sampleAnswers": [
+      "请你把这件毛衣试一下。",
+      "他把现金往包里一放就走了。"
+    ],
+    "explanation": "Câu 把 cần **tân ngữ xác định** và động từ phải có thành phần đi kèm: bổ ngữ lượng (试一下) hoặc trạng ngữ (往包里一放).",
+    "theoryTags": [
+      "ZH-GR-BA-MEASURE-COMPLEMENT-L04",
+      "ZH-GR-BA-ADVERBIAL-L04"
+    ]
+  },
+  {
+    "id": "l04-q30",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "A：你好，请问这里停车怎么___？\nB：第一个小时免费，以后一个小时五元。",
+    "options": [
+      "降价",
+      "收费",
+      "购买",
+      "打折"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "降价 = hạ giá, không dùng để hỏi cách tính tiền đỗ xe.",
+      "2": "购买 = mua.",
+      "3": "打折 = giảm giá; câu trả lời nói về cách thu tiền."
+    },
+    "explanation": "Trả lời nêu mức tiền theo giờ → hỏi cách **收费** (thu phí).",
+    "theoryTags": [
+      "ZH-VO-L04"
+    ]
+  }
+]

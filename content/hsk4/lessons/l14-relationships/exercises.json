@@ -1,0 +1,748 @@
+[
+  {
+    "id": "l14-q01",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "我以为他会很生气，没想到他___笑了。",
+    "options": [
+      "难道",
+      "究竟",
+      "竟然",
+      "即使"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "难道 dùng trong câu phản vấn.",
+      "1": "究竟 dùng trong câu hỏi.",
+      "3": "即使 là liên từ nhượng bộ, cần vế có 也."
+    },
+    "explanation": "Việc trái với dự đoán (没想到) → **竟然**.",
+    "theoryTags": [
+      "ZH-GR-TONE-ADV-L14"
+    ]
+  },
+  {
+    "id": "l14-q02",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "A：我跟你说了半天，你___听没听见？\nB：听见了，听见了。",
+    "options": [
+      "到底",
+      "竟然",
+      "确实",
+      "难道"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "竟然 không dùng để truy hỏi.",
+      "2": "确实 là xác nhận, không hợp với câu truy hỏi.",
+      "3": "难道 không đi với dạng A没A."
+    },
+    "explanation": "Truy hỏi với dạng **听没听见** → **到底**.",
+    "theoryTags": [
+      "ZH-GR-TONE-ADV-L14"
+    ]
+  },
+  {
+    "id": "l14-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "他___帮过我很多忙，这一点我不会忘记。",
+    "options": [
+      "究竟",
+      "确实",
+      "难道",
+      "尽管"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "究竟 dùng để hỏi.",
+      "2": "难道 mở đầu câu phản vấn.",
+      "3": "尽管 nêu chuyển ý, nhưng vế sau không có gì trái ngược."
+    },
+    "explanation": "Khẳng định một sự thật → **确实**.",
+    "theoryTags": [
+      "ZH-GR-TONE-ADV-L14"
+    ]
+  },
+  {
+    "id": "l14-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "「难道你不想知道他的看法吗？」 Người nói nghĩ gì?",
+    "options": [
+      "Người nghe không muốn biết",
+      "Người nói không muốn biết",
+      "Không ai biết ý kiến của anh ấy",
+      "Người nghe hẳn là muốn biết"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Phản vấn có 不 mang ý khẳng định, không phải phủ định.",
+      "1": "Chủ ngữ của câu là 你, không phải người nói.",
+      "2": "Câu không nói về việc không ai biết."
+    },
+    "explanation": "**难道…不…吗** mang ý khẳng định: hẳn là muốn.",
+    "theoryTags": [
+      "ZH-GR-NANDAO-L14"
+    ]
+  },
+  {
+    "id": "l14-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "___他很喜欢那个姑娘，但是一直不敢告诉她。",
+    "options": [
+      "即使",
+      "不管",
+      "尽管",
+      "只要"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "即使 đi với 也, không đi với 但是.",
+      "1": "不管 cần từ để hỏi hoặc A不A, thường đi với 都.",
+      "3": "只要 đi với 就."
+    },
+    "explanation": "Sự thật + **但是** → **尽管**.",
+    "theoryTags": [
+      "ZH-GR-JINGUAN-L14"
+    ]
+  },
+  {
+    "id": "l14-q06",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "___以后我们不在一个城市工作，我也会常常跟你联系。",
+    "options": [
+      "尽管",
+      "即使",
+      "虽然",
+      "因为"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "尽管 dùng cho sự thật và đi với 但是 / 还是.",
+      "2": "虽然 nêu sự thật; ở đây là giả định về sau này.",
+      "3": "因为 nêu nguyên nhân, đi với 所以."
+    },
+    "explanation": "Giả định về tương lai + **也** → **即使**.",
+    "theoryTags": [
+      "ZH-GR-JISHI-L14",
+      "ZH-GR-JINGUAN-L14"
+    ]
+  },
+  {
+    "id": "l14-q07",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "就是工作再忙，他___会回家陪父母过节。",
+    "accepted": [
+      "也",
+      "都"
+    ],
+    "explanation": "Khuôn **就是……，也……**: dù bận đến đâu cũng… (khẩu ngữ cũng nói **就是……，都……** nên 都 được chấp nhận).",
+    "theoryTags": [
+      "ZH-GR-JIUSHI-L14"
+    ]
+  },
+  {
+    "id": "l14-q08",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「你到底愿意不愿意原谅他？」 đúng ngữ pháp.",
+    "answer": true,
+    "explanation": "到底 đi với dạng **A不A** là đúng; chỉ không đi với câu hỏi 吗.",
+    "theoryTags": [
+      "ZH-GR-TONE-ADV-L14"
+    ]
+  },
+  {
+    "id": "l14-q09",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "尽管他道歉了，可是她还是不高兴。",
+      "即使你不愿意，也你应该听他解释。",
+      "就是再好的朋友，也需要互相尊重。",
+      "你究竟为什么拒绝吗？",
+      "难道你一点儿也不后悔吗？"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Ba câu đúng dùng chuẩn các cặp **尽管…可是**, **就是…也** và **难道…吗**. Câu có \"也你应该\" đặt sai vị trí 也 (phải là 你也应该). Câu \"你究竟为什么拒绝吗\" sai vì đã có 究竟 và 为什么 thì không thêm 吗.",
+    "theoryTags": [
+      "ZH-GR-JINGUAN-L14",
+      "ZH-GR-JISHI-L14",
+      "ZH-GR-JIUSHI-L14",
+      "ZH-GR-NANDAO-L14",
+      "ZH-GR-TONE-ADV-L14"
+    ]
+  },
+  {
+    "id": "l14-q10",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "A：这么贵的礼物，我不能收。\nB：___，别跟我客气。",
+    "options": [
+      "你忙你的吧",
+      "难道你要收吗",
+      "尽管你收了",
+      "让你收你就收"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "你忙你的吧 là bảo cứ làm việc của mình, không liên quan đến món quà.",
+      "1": "Câu phản vấn này ngụ ý không nên nhận, trái với 别客气.",
+      "2": "Chỉ có vế 尽管, câu không trọn ý."
+    },
+    "explanation": "Giục người ta nhận quà → **让你X你就X**.",
+    "theoryTags": [
+      "ZH-GR-RANG-NI-JIU-L14"
+    ]
+  },
+  {
+    "id": "l14-q11",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "A：妈，我帮你洗碗吧。\nB：不用，___，明天不是要考试吗？",
+    "options": [
+      "让你洗你就洗",
+      "你复习你的吧",
+      "你到底复习什么",
+      "难道你不洗吗"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Câu này giục con rửa bát, trái với 不用.",
+      "2": "Câu truy hỏi không hợp với lời từ chối nhẹ nhàng.",
+      "3": "Câu này trách con không rửa, trái với 不用."
+    },
+    "explanation": "Mẹ bảo con cứ lo ôn bài → **你X你的吧**.",
+    "theoryTags": [
+      "ZH-GR-NI-X-NIDE-L14"
+    ]
+  },
+  {
+    "id": "l14-q12",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "这么简单的道理，___你不明白吗？",
+    "accepted": [
+      "难道"
+    ],
+    "explanation": "Câu chất vấn kết thúc bằng **吗** → **难道**.",
+    "theoryTags": [
+      "ZH-GR-NANDAO-L14"
+    ]
+  },
+  {
+    "id": "l14-q13",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "忘了",
+      "吗",
+      "难道",
+      "我们的约会",
+      "你"
+    ],
+    "accepted": [
+      [
+        "难道",
+        "你",
+        "忘了",
+        "我们的约会",
+        "吗"
+      ],
+      [
+        "你",
+        "难道",
+        "忘了",
+        "我们的约会",
+        "吗"
+      ]
+    ],
+    "explanation": "难道 đứng trước hoặc sau chủ ngữ, câu kết bằng **吗**.",
+    "theoryTags": [
+      "ZH-GR-NANDAO-L14"
+    ]
+  },
+  {
+    "id": "l14-q14",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "也",
+      "父母反对，",
+      "要跟他结婚",
+      "即使",
+      "她"
+    ],
+    "accepted": [
+      [
+        "即使",
+        "父母反对，",
+        "她",
+        "也",
+        "要跟他结婚"
+      ],
+      [
+        "她",
+        "即使",
+        "父母反对，",
+        "也",
+        "要跟他结婚"
+      ]
+    ],
+    "explanation": "**即使 + S1…，S2 + 也 + V**.",
+    "theoryTags": [
+      "ZH-GR-JISHI-L14"
+    ]
+  },
+  {
+    "id": "l14-q15",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "拒绝他",
+      "为什么",
+      "你",
+      "到底"
+    ],
+    "accepted": [
+      [
+        "你",
+        "到底",
+        "为什么",
+        "拒绝他"
+      ],
+      [
+        "到底",
+        "你",
+        "为什么",
+        "拒绝他"
+      ]
+    ],
+    "explanation": "**到底** đứng trước từ để hỏi 为什么, câu không dùng 吗.",
+    "theoryTags": [
+      "ZH-GR-TONE-ADV-L14"
+    ]
+  },
+  {
+    "id": "l14-q16",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "吧，",
+      "你的书",
+      "我来打扫房间",
+      "看",
+      "你"
+    ],
+    "accepted": [
+      [
+        "你",
+        "看",
+        "你的书",
+        "吧，",
+        "我来打扫房间"
+      ]
+    ],
+    "explanation": "**你 + V + 你的 + O + 吧**, sau đó là lý do người nghe không cần bận tâm.",
+    "theoryTags": [
+      "ZH-GR-NI-X-NIDE-L14"
+    ]
+  },
+  {
+    "id": "l14-q17",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "这件事是你不对，快去向他___吧。",
+    "options": [
+      "感谢",
+      "抱歉",
+      "道歉",
+      "原谅"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "感谢 là cảm ơn, không hợp khi mình làm sai.",
+      "1": "抱歉 là tính từ, không dùng làm hành động sau 向他.",
+      "3": "原谅 là tha thứ; người làm sai không phải người tha thứ."
+    },
+    "explanation": "**向 + người + 道歉**.",
+    "theoryTags": [
+      "ZH-VO-L14"
+    ]
+  },
+  {
+    "id": "l14-q18",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "孩子遇到困难时，父母应该多___他，让他有信心。",
+    "options": [
+      "鼓励",
+      "怀疑",
+      "羡慕",
+      "笑话"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "怀疑 (nghi ngờ) làm trẻ mất tự tin.",
+      "2": "羡慕 là ngưỡng mộ, không hợp.",
+      "3": "笑话 là chê cười."
+    },
+    "explanation": "Giúp con có lòng tin → **鼓励**.",
+    "theoryTags": [
+      "ZH-VO-L14"
+    ]
+  },
+  {
+    "id": "l14-q19",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "prompt": "离开家乡以后，我深深地___到了父母对我的爱。",
+    "options": [
+      "感动",
+      "感情",
+      "感谢",
+      "感受"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "感动 (xúc động) không dùng theo khuôn V + 到 + tân ngữ này.",
+      "1": "感情 là danh từ, không đứng sau 深深地 làm vị ngữ.",
+      "2": "感谢 là cảm ơn, không đi với 到."
+    },
+    "explanation": "**感受到 + tân ngữ** = cảm nhận được.",
+    "theoryTags": [
+      "ZH-VO-L14"
+    ]
+  },
+  {
+    "id": "l14-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "原谅",
+      "商量",
+      "拒绝",
+      "竟然",
+      "误会",
+      "羡慕"
+    ],
+    "prompt": "昨天的事完全是个___，大家说清楚就好了。",
+    "answer": 4,
+    "explanation": "Sau **个** cần danh từ; nói rõ là xong → **误会** (hiểu lầm).",
+    "theoryTags": [
+      "ZH-VO-L14"
+    ]
+  },
+  {
+    "id": "l14-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "原谅",
+      "商量",
+      "拒绝",
+      "竟然",
+      "误会",
+      "羡慕"
+    ],
+    "prompt": "换工作这么大的事，你最好先跟家里人___一下。",
+    "answer": 1,
+    "explanation": "Khuôn **跟 + người + 商量一下**: bàn bạc trước.",
+    "theoryTags": [
+      "ZH-VO-L14"
+    ]
+  },
+  {
+    "id": "l14-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "原谅",
+      "商量",
+      "拒绝",
+      "竟然",
+      "误会",
+      "羡慕"
+    ],
+    "prompt": "他们结婚二十年了，感情还那么好，真让人___。",
+    "answer": 5,
+    "explanation": "Khuôn **让人羡慕**: khiến người ta ngưỡng mộ.",
+    "theoryTags": [
+      "ZH-VO-L14"
+    ]
+  },
+  {
+    "id": "l14-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "原谅",
+      "商量",
+      "拒绝",
+      "竟然",
+      "误会",
+      "羡慕"
+    ],
+    "prompt": "A：对不起，我昨天不应该对你发脾气。\nB：没关系，我早就___你了。",
+    "answer": 0,
+    "explanation": "Đáp lại lời xin lỗi bằng 没关系 → đã **原谅** (tha thứ) từ lâu.",
+    "theoryTags": [
+      "ZH-VO-L14"
+    ]
+  },
+  {
+    "id": "l14-q24",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "原谅",
+      "商量",
+      "拒绝",
+      "竟然",
+      "误会",
+      "羡慕"
+    ],
+    "prompt": "A：我们是这么多年的朋友，你___忘了我的生日！\nB：真抱歉，我最近太忙了。",
+    "answer": 3,
+    "explanation": "Trước động từ 忘了 cần phó từ, giọng trách vì bất ngờ → **竟然**. Từ không dùng đến trong nhóm là 拒绝.",
+    "theoryTags": [
+      "ZH-VO-L14",
+      "ZH-GR-TONE-ADV-L14"
+    ]
+  },
+  {
+    "id": "l14-q25",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文一",
+    "passage": "很多人认为，好朋友之间什么玩笑都可以开。其实不是这样。有些玩笑你觉得很好笑，对方听了却可能很伤心。所以开玩笑以前应该想一想对方的感受。如果发现对方不高兴了，就要马上道歉。",
+    "questions": [
+      {
+        "id": "l14-q25-1",
+        "prompt": "★ 这段话主要告诉我们：",
+        "options": [
+          "好朋友之间不能开玩笑",
+          "开玩笑要考虑对方的感受",
+          "好笑的话可以让人愉快",
+          "朋友生气了不用管他"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đoạn văn không cấm đùa, chỉ nhắc phải nghĩ trước.",
+          "2": "Đoạn không bàn về lợi ích của chuyện cười.",
+          "3": "Ngược lại: phải xin lỗi ngay."
+        },
+        "explanation": "Câu chính: 开玩笑以前应该想一想对方的感受.",
+        "theoryTags": [
+          "ZH-VO-L14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l14-q26",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文二",
+    "passage": "小时候，我常常觉得妈妈很烦：出门前她提醒我多穿衣服，吃饭时又让我别看手机。现在我一个人在外地生活，没有人再对我说这些话了。有时候遇到烦恼，我多么希望她就在身边啊。到现在我才理解，那些话里都是她对我的爱。",
+    "questions": [
+      {
+        "id": "l14-q26-1",
+        "prompt": "★ 关于“我”，可以知道：",
+        "options": [
+          "现在还跟妈妈住在一起",
+          "从小就很喜欢听妈妈提醒",
+          "现在仍然觉得妈妈很烦",
+          "现在明白了妈妈的爱"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Người viết đang sống một mình ở nơi khác.",
+          "1": "Hồi nhỏ người viết thấy mẹ phiền.",
+          "2": "Bây giờ người viết lại mong có mẹ bên cạnh."
+        },
+        "explanation": "Câu cuối: 到现在我才理解……对我的爱.",
+        "theoryTags": [
+          "ZH-VO-L14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l14-q27",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文三",
+    "passage": "大明和小刚是十几年的好朋友。去年，两个人一起开了一家小饭馆。刚开始生意很好，后来赚的钱越来越少，大明竟然怀疑是小刚把钱拿走了。小刚没有解释，只是很失望地离开了。几个月以后，大明才发现，是自己算错了。他非常后悔，好几次想给小刚打电话，又怕被拒绝。妻子对他说：“难道面子比朋友还重要吗？即使他不原谅你，你也应该向他道歉。”那天晚上，大明终于打了那个电话。",
+    "questions": [
+      {
+        "id": "l14-q27-1",
+        "prompt": "★ 小刚为什么离开了？",
+        "options": [
+          "大明怀疑他拿了钱",
+          "他借了钱不想还",
+          "他不喜欢开饭馆",
+          "他把钱算错了"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đoạn văn không nói có vay mượn.",
+          "2": "Không có chi tiết nào cho thấy 小刚 chán mở quán.",
+          "3": "Người tính sai là 大明."
+        },
+        "explanation": "大明竟然怀疑是小刚把钱拿走了 → bị bạn nghi ngờ nên 小刚 bỏ đi.",
+        "theoryTags": [
+          "ZH-GR-TONE-ADV-L14",
+          "ZH-VO-L14"
+        ]
+      },
+      {
+        "id": "l14-q27-2",
+        "prompt": "★ 妻子的意思是：",
+        "options": [
+          "面子比朋友重要",
+          "应该等小刚先打电话",
+          "不管结果怎么样，都应该道歉",
+          "小刚一定不会原谅大明"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "难道……吗 là phản vấn, ý ngược lại.",
+          "1": "Cô khuyên chồng chủ động xin lỗi.",
+          "3": "即使 chỉ là giả định, không khẳng định chắc chắn."
+        },
+        "explanation": "**难道…吗** cộng với **即使…也** → dù thế nào cũng nên xin lỗi.",
+        "theoryTags": [
+          "ZH-GR-NANDAO-L14",
+          "ZH-GR-JISHI-L14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l14-q28",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "朋友之间发生误会是很正常的事。重要的不是有没有误会，[1]。有些人生气以后就不再联系对方，时间长了，[2]。其实，尽管主动开口有点儿难，[3]。一句简单的话，常常就能让两个人重新笑起来。",
+    "options": [
+      "可能就会失去一个好朋友",
+      "但是只要你愿意谈，问题往往就能解决",
+      "而是发生以后怎么解决"
+    ],
+    "answers": [
+      2,
+      0,
+      1
+    ],
+    "explanation": "Chỗ [1]: khuôn **不是…，而是…**. Chỗ [2]: kết quả của việc lâu ngày không liên lạc là mất bạn. Chỗ [3]: vế trước có **尽管** nên vế sau bắt đầu bằng **但是**.",
+    "theoryTags": [
+      "ZH-GR-JINGUAN-L14",
+      "ZH-VO-L14"
+    ]
+  },
+  {
+    "id": "l14-q29",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 2,
+    "word": "道歉",
+    "imageAlt": "Một chàng trai cúi đầu xin lỗi cô bạn đang giận.",
+    "sampleAnswers": [
+      "他正在向女朋友道歉。",
+      "他低着头跟她道歉，希望她别生气了。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): một người đang xin lỗi bạn mình. Mẫu an toàn: **向 / 跟 + người + 道歉**.",
+    "theoryTags": [
+      "ZH-VO-L14"
+    ]
+  },
+  {
+    "id": "l14-q30",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "word": "伤心",
+    "imageAlt": "Một cô gái ngồi một mình và khóc, tay cầm điện thoại.",
+    "sampleAnswers": [
+      "接了电话以后，她伤心地哭了。",
+      "她看起来很伤心，可能遇到了不好的事情。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): một cô gái ngồi khóc. Dùng **很伤心** hoặc **伤心地 + V**.",
+    "theoryTags": [
+      "ZH-VO-L14"
+    ]
+  },
+  {
+    "id": "l14-q31",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "prompt": "请以“我最想感谢的一个朋友”为题，写一段话，不少于80字。",
+    "minChars": 80,
+    "requiredPoints": [
+      "Nói người đó là ai, quan hệ thế nào với bạn",
+      "Kể một việc cụ thể khiến bạn cảm động",
+      "Nêu cảm nghĩ (nên dùng 尽管…但是… hoặc 即使…也…)"
+    ],
+    "modelAnswers": [
+      {
+        "band": 8,
+        "text": "我最想感谢的朋友是我的大学同学小林。有一段时间，我找不到工作，心情很不好，竟然连门都不想出。尽管她自己也很忙，但是每个周末都来看我，鼓励我，还帮我准备面试。她的支持让我非常感动。现在我们在不同的城市工作，可是我相信，即使很长时间不见面，我们的感情也不会变。",
+        "notes": "Đủ ba ý (người, việc cụ thể, cảm nghĩ), dùng đúng **竟然**, **尽管…但是…**, **即使…也…**; hơn 100 chữ."
+      }
+    ],
+    "theoryTags": [
+      "ZH-VO-L14",
+      "ZH-GR-JINGUAN-L14",
+      "ZH-GR-JISHI-L14",
+      "ZH-GR-TONE-ADV-L14"
+    ]
+  }
+]

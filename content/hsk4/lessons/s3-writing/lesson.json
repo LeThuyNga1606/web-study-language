@@ -1,0 +1,530 @@
+{
+  "id": "s3-writing",
+  "objectives": [
+    "Đặt được **một câu đúng, khớp tranh** cho câu 65–69 bằng khung an toàn theo từ loại (động từ, tính từ, danh từ, lượng từ).",
+    "Dùng đúng câu **把, 被, 比** và biết khi nào không nên dùng.",
+    "Lập dàn ý trong 1–2 phút và viết đoạn **≥ 80 chữ** cho câu 70, có mở, thân, kết và 3–4 từ nối.",
+    "Dùng đúng **dấu câu tiếng Trung** và tránh các lỗi trật tự từ, 了, 的 / 地 / 得 thường gặp ở người Việt.",
+    "Chia **25 phút** hợp lý và tự soát bài, đặc biệt là chữ đồng âm khi gõ pinyin."
+  ],
+  "warmUp": "Hãy nhìn quanh nơi bạn đang ngồi, chọn một đồ vật và nói một câu tiếng Trung về nó bằng **S + 很 + Adj** hoặc **S + 正在 + V + O**. Sau đó thử đổi thành câu **把**. Câu nào bạn thấy chắc chắn hơn?",
+  "vocab": [
+    {
+      "id": "s3-v01",
+      "word": "首先",
+      "pos": "phr",
+      "pinyin": "shǒuxiān",
+      "hanViet": "thủ tiên",
+      "meaning": "trước hết, thứ nhất",
+      "example": "首先，跑步对身体很好。",
+      "exampleTranslation": "Trước hết, chạy bộ rất tốt cho sức khỏe.",
+      "collocations": [
+        "首先要说明",
+        "首先……其次……"
+      ]
+    },
+    {
+      "id": "s3-v02",
+      "word": "其次",
+      "pos": "phr",
+      "pinyin": "qícì",
+      "hanViet": "kỳ thứ",
+      "meaning": "thứ hai, tiếp đến (khi liệt kê lý do)",
+      "example": "其次，这样做可以节约时间。",
+      "exampleTranslation": "Thứ hai, làm thế này tiết kiệm được thời gian.",
+      "collocations": [
+        "其次还要",
+        "首先……其次……"
+      ]
+    },
+    {
+      "id": "s3-v03",
+      "word": "然后",
+      "pos": "conj",
+      "pinyin": "ránhòu",
+      "hanViet": "nhiên hậu",
+      "meaning": "sau đó",
+      "example": "我先复习生词，然后做练习。",
+      "exampleTranslation": "Tôi ôn từ mới trước, sau đó làm bài tập.",
+      "collocations": [
+        "先……然后……",
+        "然后再说"
+      ]
+    },
+    {
+      "id": "s3-v04",
+      "word": "最后",
+      "pos": "n/adv",
+      "pinyin": "zuìhòu",
+      "hanViet": "tối hậu",
+      "meaning": "cuối cùng",
+      "example": "最后，别忘了检查一下。",
+      "exampleTranslation": "Cuối cùng, đừng quên kiểm tra một chút.",
+      "collocations": [
+        "最后一天",
+        "最后决定"
+      ]
+    },
+    {
+      "id": "s3-v05",
+      "word": "另外",
+      "pos": "conj",
+      "pinyin": "lìngwài",
+      "hanViet": "lánh ngoại",
+      "meaning": "ngoài ra",
+      "example": "另外，这里的环境也很不错。",
+      "exampleTranslation": "Ngoài ra, môi trường ở đây cũng rất ổn.",
+      "collocations": [
+        "另外还有",
+        "另外一个"
+      ]
+    },
+    {
+      "id": "s3-v06",
+      "word": "比如",
+      "pos": "v",
+      "pinyin": "bǐrú",
+      "hanViet": "tỷ như",
+      "meaning": "ví dụ như",
+      "example": "我喜欢运动，比如游泳和爬山。",
+      "exampleTranslation": "Tôi thích thể thao, ví dụ như bơi và leo núi.",
+      "collocations": [
+        "比如说",
+        "比如……等等"
+      ]
+    },
+    {
+      "id": "s3-v07",
+      "word": "因此",
+      "pos": "conj",
+      "pinyin": "yīncǐ",
+      "hanViet": "nhân thử",
+      "meaning": "vì thế, do đó",
+      "example": "他每天练习，因此进步很快。",
+      "exampleTranslation": "Ngày nào anh ấy cũng luyện, vì thế tiến bộ rất nhanh.",
+      "collocations": [
+        "因此决定",
+        "也因此"
+      ]
+    },
+    {
+      "id": "s3-v08",
+      "word": "于是",
+      "pos": "conj",
+      "pinyin": "yúshì",
+      "hanViet": "ư thị",
+      "meaning": "thế là",
+      "example": "外面下雨了，于是我们没出门。",
+      "exampleTranslation": "Bên ngoài mưa, thế là chúng tôi không ra khỏi nhà.",
+      "collocations": [
+        "于是决定",
+        "于是就"
+      ]
+    },
+    {
+      "id": "s3-v09",
+      "word": "虽然……但是……",
+      "pos": "conj",
+      "pinyin": "suīrán…dànshì…",
+      "hanViet": "tuy nhiên … đãn thị",
+      "meaning": "tuy … nhưng …",
+      "example": "虽然很难，但是很有意思。",
+      "exampleTranslation": "Tuy khó nhưng rất thú vị.",
+      "collocations": [
+        "虽然累，但是高兴",
+        "虽然……可是……"
+      ]
+    },
+    {
+      "id": "s3-v10",
+      "word": "不但……而且……",
+      "pos": "conj",
+      "pinyin": "búdàn…érqiě…",
+      "hanViet": "bất đãn … nhi thả",
+      "meaning": "không những … mà còn …",
+      "example": "她不但会唱歌，而且会跳舞。",
+      "exampleTranslation": "Cô ấy không những biết hát mà còn biết nhảy.",
+      "collocations": [
+        "不但便宜，而且好用",
+        "不但……还……"
+      ]
+    },
+    {
+      "id": "s3-v11",
+      "word": "只要……就……",
+      "pos": "conj",
+      "pinyin": "zhǐyào…jiù…",
+      "hanViet": "chỉ yếu … tựu",
+      "meaning": "chỉ cần … là …",
+      "example": "只要有时间，我就去看书。",
+      "exampleTranslation": "Chỉ cần có thời gian là tôi đi đọc sách.",
+      "collocations": [
+        "只要努力就行",
+        "只要你愿意，就可以"
+      ]
+    },
+    {
+      "id": "s3-v12",
+      "word": "对……来说",
+      "pos": "phr",
+      "pinyin": "duì…lái shuō",
+      "hanViet": "đối … lai thuyết",
+      "meaning": "đối với … mà nói",
+      "example": "对我来说，写汉字不太容易。",
+      "exampleTranslation": "Đối với tôi, viết chữ Hán không dễ lắm.",
+      "collocations": [
+        "对我来说",
+        "对学生来说"
+      ]
+    },
+    {
+      "id": "s3-v13",
+      "word": "总之",
+      "pos": "conj",
+      "pinyin": "zǒngzhī",
+      "hanViet": "tổng chi",
+      "meaning": "tóm lại",
+      "example": "总之，这次旅行很难忘。",
+      "exampleTranslation": "Tóm lại, chuyến đi lần này rất khó quên.",
+      "collocations": [
+        "总之一句话",
+        "总之，我认为"
+      ]
+    },
+    {
+      "id": "s3-v14",
+      "word": "记得",
+      "pos": "v",
+      "pinyin": "jìde",
+      "hanViet": "ký đắc",
+      "meaning": "nhớ, còn nhớ",
+      "example": "记得有一次，我坐错了车。",
+      "exampleTranslation": "Nhớ có một lần tôi đi nhầm xe.",
+      "collocations": [
+        "记得有一次",
+        "还记得"
+      ]
+    },
+    {
+      "id": "s3-v15",
+      "word": "从那以后",
+      "pos": "phr",
+      "pinyin": "cóng nà yǐhòu",
+      "hanViet": "tòng na dĩ hậu",
+      "meaning": "từ đó về sau",
+      "example": "从那以后，我再也不迟到了。",
+      "exampleTranslation": "Từ đó về sau tôi không đi muộn nữa.",
+      "collocations": [
+        "从那以后，我就",
+        "从那以后一直"
+      ]
+    },
+    {
+      "id": "s3-v16",
+      "word": "难忘",
+      "pos": "adj",
+      "pinyin": "nánwàng",
+      "hanViet": "nan vong",
+      "meaning": "khó quên",
+      "example": "那是一个难忘的生日。",
+      "exampleTranslation": "Đó là một sinh nhật khó quên.",
+      "collocations": [
+        "难忘的经历",
+        "令人难忘"
+      ]
+    },
+    {
+      "id": "s3-v17",
+      "word": "经历",
+      "pos": "n/v",
+      "pinyin": "jīnglì",
+      "hanViet": "kinh lịch",
+      "meaning": "trải nghiệm; trải qua",
+      "example": "这次经历让我长大了很多。",
+      "exampleTranslation": "Trải nghiệm này khiến tôi trưởng thành hơn nhiều.",
+      "collocations": [
+        "难忘的经历",
+        "经历过困难"
+      ]
+    },
+    {
+      "id": "s3-v18",
+      "word": "印象",
+      "pos": "n",
+      "pinyin": "yìnxiàng",
+      "hanViet": "ấn tượng",
+      "meaning": "ấn tượng",
+      "example": "这个城市给我留下了很好的印象。",
+      "exampleTranslation": "Thành phố này để lại cho tôi ấn tượng rất tốt.",
+      "collocations": [
+        "留下印象",
+        "第一印象"
+      ]
+    },
+    {
+      "id": "s3-v19",
+      "word": "通过",
+      "pos": "prep",
+      "pinyin": "tōngguò",
+      "hanViet": "thông qua",
+      "meaning": "thông qua, nhờ",
+      "example": "通过这件事，我明白了很多道理。",
+      "exampleTranslation": "Qua việc này, tôi hiểu ra nhiều điều.",
+      "collocations": [
+        "通过学习",
+        "通过考试"
+      ]
+    },
+    {
+      "id": "s3-v20",
+      "word": "值得",
+      "pos": "v",
+      "pinyin": "zhídé",
+      "hanViet": "trị đắc",
+      "meaning": "đáng, xứng đáng",
+      "example": "这本书很值得看一看。",
+      "exampleTranslation": "Cuốn sách này rất đáng xem.",
+      "collocations": [
+        "值得学习",
+        "值得一去"
+      ]
+    },
+    {
+      "id": "s3-v21",
+      "word": "坚持",
+      "pos": "v",
+      "pinyin": "jiānchí",
+      "hanViet": "kiên trì",
+      "meaning": "kiên trì, duy trì",
+      "example": "我坚持每天写一百个汉字。",
+      "exampleTranslation": "Ngày nào tôi cũng kiên trì viết một trăm chữ Hán.",
+      "collocations": [
+        "坚持锻炼",
+        "坚持下来"
+      ]
+    },
+    {
+      "id": "s3-v22",
+      "word": "养成",
+      "pos": "v",
+      "pinyin": "yǎngchéng",
+      "hanViet": "dưỡng thành",
+      "meaning": "hình thành, tạo (thói quen)",
+      "example": "我们应该养成早睡早起的习惯。",
+      "exampleTranslation": "Chúng ta nên tạo thói quen ngủ sớm dậy sớm.",
+      "collocations": [
+        "养成习惯",
+        "养成好习惯"
+      ]
+    },
+    {
+      "id": "s3-v23",
+      "word": "提高",
+      "pos": "v",
+      "pinyin": "tígāo",
+      "hanViet": "đề cao",
+      "meaning": "nâng cao",
+      "example": "多听多说可以提高汉语水平。",
+      "exampleTranslation": "Nghe nhiều nói nhiều có thể nâng cao trình độ tiếng Trung.",
+      "collocations": [
+        "提高水平",
+        "提高成绩"
+      ]
+    },
+    {
+      "id": "s3-v24",
+      "word": "好处",
+      "pos": "n",
+      "pinyin": "hǎochù",
+      "hanViet": "hảo xứ",
+      "meaning": "ích lợi, điểm tốt",
+      "example": "走路对身体有很多好处。",
+      "exampleTranslation": "Đi bộ có nhiều ích lợi cho sức khỏe.",
+      "collocations": [
+        "有好处",
+        "带来好处"
+      ]
+    },
+    {
+      "id": "s3-v25",
+      "word": "发现",
+      "pos": "v",
+      "pinyin": "fāxiàn",
+      "hanViet": "phát hiện",
+      "meaning": "phát hiện, nhận ra",
+      "example": "我发现汉语越学越有意思。",
+      "exampleTranslation": "Tôi nhận ra tiếng Trung càng học càng thú vị.",
+      "collocations": [
+        "发现问题",
+        "忽然发现"
+      ]
+    },
+    {
+      "id": "s3-v26",
+      "word": "终于",
+      "pos": "adv",
+      "pinyin": "zhōngyú",
+      "hanViet": "chung ư",
+      "meaning": "cuối cùng cũng",
+      "example": "经过半年的努力，我终于通过了考试。",
+      "exampleTranslation": "Sau nửa năm cố gắng, cuối cùng tôi cũng đỗ kỳ thi.",
+      "collocations": [
+        "终于完成了",
+        "终于明白了"
+      ]
+    },
+    {
+      "id": "s3-v27",
+      "word": "越来越",
+      "pos": "adv",
+      "pinyin": "yuè lái yuè",
+      "hanViet": "việt lai việt",
+      "meaning": "ngày càng",
+      "example": "天气越来越暖和了。",
+      "exampleTranslation": "Thời tiết ngày càng ấm.",
+      "collocations": [
+        "越来越好",
+        "越来越多"
+      ]
+    },
+    {
+      "id": "s3-v28",
+      "word": "一边……一边……",
+      "pos": "adv",
+      "pinyin": "yìbiān…yìbiān…",
+      "hanViet": "nhất biên … nhất biên",
+      "meaning": "vừa … vừa … (hai hành động cùng lúc)",
+      "example": "他们一边吃饭一边聊天儿。",
+      "exampleTranslation": "Họ vừa ăn vừa trò chuyện.",
+      "collocations": [
+        "一边走一边唱",
+        "一边听一边写"
+      ]
+    },
+    {
+      "id": "s3-v29",
+      "word": "检查",
+      "pos": "v",
+      "pinyin": "jiǎnchá",
+      "hanViet": "kiểm tra",
+      "meaning": "kiểm tra, soát lại",
+      "example": "写完以后要认真检查一遍。",
+      "exampleTranslation": "Viết xong phải soát kỹ một lượt.",
+      "collocations": [
+        "检查作业",
+        "检查一遍"
+      ]
+    },
+    {
+      "id": "s3-v30",
+      "word": "标点符号",
+      "pos": "n",
+      "pinyin": "biāodiǎn fúhào",
+      "hanViet": "tiêu điểm phù hiệu",
+      "meaning": "dấu câu",
+      "example": "写作文时要注意标点符号。",
+      "exampleTranslation": "Khi viết văn phải chú ý dấu câu.",
+      "collocations": [
+        "使用标点符号",
+        "注意标点符号"
+      ]
+    }
+  ],
+  "apply": [
+    {
+      "id": "s3-apply-1",
+      "title": "Viết đoạn kể một trải nghiệm khó quên (Viết phần 2)",
+      "mode": "writing",
+      "situation": "Nhóm học tiếng Trung của bạn làm một tập bài \"Chuyện của tôi\". Hãy góp một đoạn ngắn. Đặt giờ 12 phút: lập dàn ý, viết, rồi soát lại.",
+      "prompt": "请以“一次难忘的经历”为题写一段话：什么时候，发生了什么，你有什么感受。要求：不少于80字。",
+      "register": "informal",
+      "minChars": 80,
+      "mustUse": [
+        "虽然……但是……",
+        "把 / 被",
+        "从那以后"
+      ],
+      "checklist": [
+        "Đoạn văn có **từ 80 chữ Hán trở lên** (nên 90–110).",
+        "Câu mở nêu **thời gian và sự việc**; câu kết nêu cảm nghĩ hoặc bài học.",
+        "Các việc được kể theo trình tự, có **3–4 từ nối** đúng cặp.",
+        "Nếu dùng **把 / 被**, sau động từ có thành phần khác.",
+        "Dấu câu toàn hình, mỗi ý kết thúc bằng **。**.",
+        "Đã soát chữ đồng âm: 在/再, 的/地/得, 他/她."
+      ],
+      "modelAnswer": "去年秋天，我第一次一个人坐火车去看朋友。那天我起晚了，到车站的时候非常着急。上车以后，我才发现把手机忘在出租车上了。虽然我很担心，但是我还是告诉自己不要着急。幸好旁边的一位阿姨把她的手机借给我打电话，司机后来把手机送到了车站。从那以后，我出门前都会认真检查自己的东西。这次经历让我明白了，遇到问题不能只着急。",
+      "modelNotes": "Bố cục: thời gian và việc → khó khăn → cách giải quyết → thay đổi và bài học. Có **虽然…但是**, ba câu **把** đầy đủ thành phần sau động từ, **从那以后** và câu kết với **让我明白了**.",
+      "theoryTags": [
+        "ZH-ST-WRITE-OUTLINE-S3",
+        "ZH-ST-WRITE-LINKERS-S3",
+        "ZH-GR-WRITE-BA-BEI-BI-S3",
+        "ZH-ST-WRITE-CHECK-TYPING-S3"
+      ]
+    },
+    {
+      "id": "s3-apply-2",
+      "title": "Nói: gõ máy hay viết tay? (đề nói: 回答问题)",
+      "mode": "speaking",
+      "situation": "Luyện dạng trả lời câu hỏi của đề nói bằng chính chủ đề viết chữ. Đề thật cho 2 câu, mỗi câu chuẩn bị 3,5 phút và nói 2 phút; ở đây hãy luyện một câu.",
+      "prompt": "现在很多人常常用电脑打字，很少用手写字。你觉得这样好不好？为什么？",
+      "register": "informal",
+      "mustUse": [
+        "首先……其次……",
+        "虽然……但是……",
+        "对我来说"
+      ],
+      "checklist": [
+        "Nêu **quan điểm** ngay trong một, hai câu đầu.",
+        "Có ít nhất **hai lý do**, nối bằng 首先 / 其次.",
+        "Có thừa nhận mặt còn lại bằng **虽然…但是…**.",
+        "Có **ví dụ của bản thân** (对我来说…, 比如…).",
+        "Có câu kết bắt đầu bằng **所以** hoặc **总之**."
+      ],
+      "modelAnswer": "我觉得用电脑打字很方便，但是我们也不应该忘了用手写字。首先，打字的速度比写字快得多，写错了也很容易改，所以工作和学习的时候，大家都喜欢用电脑。其次，用电脑可以马上把写好的东西发给别人，能节约很多时间。虽然打字有这么多好处，但是如果一直不用手写字，很多汉字我们就会忘记。对我来说，这个问题很明显。比如，上个星期我想给朋友写一张生日卡片，有几个很简单的字，我想了半天也写不出来，只好看手机。从那以后，我每天晚上都用笔写十分钟汉字。总之，打字和写字都很重要，我们可以平时多用电脑，有时间的时候也练习写一写。",
+      "modelNotes": "Trả lời thẳng → hai lý do → mặt hạn chế → chuyện của bản thân → kết luận. Câu chuyện cụ thể giúp nói đủ thời gian.",
+      "theoryTags": [
+        "ZH-ST-WRITE-OUTLINE-S3",
+        "ZH-ST-WRITE-LINKERS-S3",
+        "ZH-GR-WRITE-BA-BEI-BI-S3"
+      ]
+    }
+  ],
+  "summary": {
+    "keyPoints": [
+      "Câu 65–69: xác định **từ loại** → khung quen → câu ngắn, có đúng từ, khớp tranh.",
+      "**把 / 被**: sau động từ phải có thành phần khác; phủ định đứng trước 把 / 被. **比**: không dùng 很.",
+      "Câu 70: **mở → 2–3 ý → chi tiết → cảm nghĩ**, nhắm 90–110 chữ.",
+      "Từ nối đi đủ cặp: 虽然…但是, 不但…而且, 只要…就, 因为…所以.",
+      "Dấu toàn hình; liệt kê dùng **、**; hết ý dùng **。**.",
+      "Thời gian, nơi chốn, đối tượng đứng **trước** động từ; phân biệt **的 / 地 / 得**.",
+      "Gợi ý chia giờ: khoảng 10 + 12 + 3 phút; soát chữ đồng âm sau khi gõ pinyin."
+    ],
+    "phrases": [
+      {
+        "text": "她正在收拾行李呢。",
+        "pinyin": "Tā zhèngzài shōushi xíngli ne.",
+        "translation": "Cô ấy đang thu dọn hành lý."
+      },
+      {
+        "text": "他把房间打扫得干干净净。",
+        "pinyin": "Tā bǎ fángjiān dǎsǎo de gāngānjìngjìng.",
+        "translation": "Anh ấy dọn phòng sạch bong."
+      },
+      {
+        "text": "对我来说，这是一次难忘的经历。",
+        "pinyin": "Duì wǒ lái shuō, zhè shì yí cì nánwàng de jīnglì.",
+        "translation": "Đối với tôi, đây là một trải nghiệm khó quên."
+      },
+      {
+        "text": "从那以后，我每天都坚持练习。",
+        "pinyin": "Cóng nà yǐhòu, wǒ měi tiān dōu jiānchí liànxí.",
+        "translation": "Từ đó về sau, ngày nào tôi cũng kiên trì luyện tập."
+      },
+      {
+        "text": "总之，这个习惯给我带来了很多好处。",
+        "pinyin": "Zǒngzhī, zhège xíguàn gěi wǒ dàiláile hěn duō hǎochù.",
+        "translation": "Tóm lại, thói quen này mang lại cho tôi nhiều ích lợi."
+      }
+    ]
+  }
+}

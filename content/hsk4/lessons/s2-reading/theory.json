@@ -1,0 +1,911 @@
+[
+  {
+    "id": "ZH-ST-READ-TIME-S2",
+    "lessonId": "s2-reading",
+    "kind": "strategy",
+    "group": "Chiến thuật Đọc",
+    "title": "Phân bổ 30 phút cho 32 câu",
+    "anchor": "phan-bo-thoi-gian",
+    "summary": "Đọc gồm 3 phần, 32 câu (câu 33–64), 30 phút. Mốc gợi ý: **xong phần 1 ở phút 6, phần 2 ở phút 22, phần 3 ở phút 29**, phút cuối điền hết chỗ trống.",
+    "source": "Cấu trúc đề HSK 4 (3.0), phần Đọc",
+    "intro": "30 phút cho 32 câu là **chưa đến 1 phút một câu**, tính cả thời gian đọc đoạn văn. Bạn không thể đọc chậm từng chữ. Cần một **ngân sách thời gian** cho từng phần và một quy tắc rõ ràng khi gặp câu khó. Các mốc dưới đây là **gợi ý luyện tập** của bài học, không phải quy định của đề; hãy chỉnh theo tốc độ của bạn.",
+    "forms": [
+      {
+        "label": "Phần 1 (câu 33–42, 10 câu)",
+        "pattern": "khoảng 6 phút · hơn 30 giây một câu"
+      },
+      {
+        "label": "Phần 2 (câu 43–57, 15 câu)",
+        "pattern": "khoảng 16 phút · khoảng 1 phút một câu"
+      },
+      {
+        "label": "Phần 3 (câu 58–64, 7 chỗ trống)",
+        "pattern": "khoảng 7 phút"
+      },
+      {
+        "label": "Mốc cộng dồn",
+        "pattern": "6 → 22 → 29 → phút cuối soát và điền hết"
+      }
+    ],
+    "usage": [
+      "**Phần 1 làm nhanh**: câu chỉ dài một hai dòng. Từ nào không chắc thì chọn tạm, làm tiếp, quay lại sau.",
+      "**Phần 2 chiếm nhiều thời gian nhất**: đoạn ngắn (43–50) cố làm khoảng 45 giây một đoạn để dành thời gian cho đoạn dài (51–57).",
+      "**Đừng để phần 3 đến phút cuối**: điền câu cần đọc cả bài, làm vội rất dễ sai dây chuyền.",
+      "**Ngưỡng dừng**: một câu quá khoảng 1,5 phút mà chưa chắc thì chọn đáp án khả dĩ nhất, ghi số câu lại (nếu được phát giấy nháp) và đi tiếp.",
+      "**Phút cuối**: kiểm tra xem còn câu nào chưa chọn. Đừng để trống.",
+      "Khi luyện ở nhà, **bấm giờ từng phần** để biết mình thường chậm ở đâu."
+    ],
+    "examples": [
+      {
+        "text": "这个问题太难了，我先做下一个。",
+        "pinyin": "Zhège wèntí tài nán le, wǒ xiān zuò xià yí ge.",
+        "translation": "Câu này khó quá, mình làm câu tiếp trước.",
+        "note": "Câu tự nhủ khi vượt ngưỡng dừng."
+      },
+      {
+        "text": "还有时间的话，我再回来看看。",
+        "pinyin": "Hái yǒu shíjiān dehuà, wǒ zài huílai kànkan.",
+        "translation": "Nếu còn thời gian, mình sẽ quay lại xem.",
+        "note": "…的话 = nếu…"
+      },
+      {
+        "text": "离考试结束只有一分钟了，不能有空着的题。",
+        "pinyin": "Lí kǎoshì jiéshù zhǐ yǒu yì fēnzhōng le, bù néng yǒu kòngzhe de tí.",
+        "translation": "Chỉ còn một phút là hết giờ, không được bỏ trống câu nào."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Chia đều 10 phút mỗi phần và chia theo số câu",
+        "text": "Phần 2 có 15 câu và phải đọc nhiều chữ nhất, nên cần nhiều thời gian hơn hẳn phần 1. Chia đều sẽ khiến bạn thừa giờ ở phần 1 và thiếu giờ ở phần 2."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Dịch cả câu sang tiếng Việt rồi mới chọn.",
+        "right": "Đọc theo cụm ý, chỉ dừng ở từ quyết định đáp án.",
+        "explain": "Dịch từng chữ làm tốc độ giảm một nửa mà không giúp chọn đúng hơn."
+      },
+      {
+        "wrong": "Gặp một từ lạ là đọc đi đọc lại cả đoạn.",
+        "right": "Đọc câu hỏi, xem từ lạ có liên quan không; nếu không thì bỏ qua.",
+        "explain": "Nhiều từ lạ không ảnh hưởng gì đến câu hỏi."
+      },
+      {
+        "wrong": "Ngồi mãi ở một câu phần 1 vì tiếc.",
+        "right": "Chọn tạm rồi đi tiếp, quay lại khi còn giờ.",
+        "explain": "Thời gian mất ở đây là thời gian của đoạn văn dài phía sau."
+      }
+    ],
+    "examTip": "Viết ba mốc **6 – 22 – 29** lên giấy nháp (nếu có) hoặc nhẩm nhớ trước khi bắt đầu phần Đọc.",
+    "scoringPhrases": [
+      "Mốc 6 – 22 – 29",
+      "Chọn tạm, đi tiếp",
+      "Phút cuối: không bỏ trống"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-01",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 1,
+        "prompt": "Phần Đọc của đề HSK 4 (3.0) có bao nhiêu câu và bao nhiêu thời gian?",
+        "options": [
+          "32 câu, 30 phút",
+          "32 câu, 45 phút",
+          "40 câu, 30 phút",
+          "25 câu, 25 phút"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Thời gian phần Đọc là 30 phút.",
+          "2": "Phần Đọc từ câu 33 đến câu 64, tức 32 câu.",
+          "3": "Số câu và thời gian đều không khớp cấu trúc đề."
+        },
+        "explanation": "Câu 33–64 là **32 câu**, làm trong **30 phút**.",
+        "theoryTags": [
+          "ZH-ST-READ-TIME-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-02",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Đến phút 14 bạn mới làm tới câu 36. Cách xử lý hợp lý nhất là gì?",
+        "options": [
+          "Làm tiếp thật kỹ từng câu cho chắc",
+          "Dịch từng đoạn ở phần 2 để khỏi sai",
+          "Bỏ hẳn phần 3 để làm lại phần 1",
+          "Chọn tạm các câu khó ở phần 1 và chuyển nhanh sang phần 2"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bạn đang chậm xa mốc phút 6, làm kỹ thêm sẽ mất nhiều câu phía sau.",
+          "2": "Phần 3 có 7 chỗ trống, không nên bỏ.",
+          "1": "Dịch từng đoạn càng làm chậm hơn."
+        },
+        "explanation": "Đã chậm nhiều so với mốc thì phải **tăng tốc**: chọn tạm và đi tiếp.",
+        "theoryTags": [
+          "ZH-ST-READ-TIME-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-READ-WORDBANK-S2",
+    "lessonId": "s2-reading",
+    "kind": "skill",
+    "group": "Chiến thuật Đọc",
+    "title": "Phần 1: chọn từ theo từ loại và kết hợp từ",
+    "anchor": "chon-tu-theo-tu-loai",
+    "summary": "Nhìn chữ trước và sau chỗ trống để đoán **từ loại**, rồi tìm **kết hợp từ** quen thuộc (积累经验, 态度很好, 按时吃药).",
+    "source": "Đọc phần 1 (câu 33–42)",
+    "intro": "Phần 1 gồm hai nhóm: câu 33–37 là câu đơn, câu 38–42 là đối thoại A/B. Mỗi nhóm cho 6 từ A–F, trong đó **một từ gây nhiễu**. Đáp án được quyết định bởi hai thứ: chỗ trống cần **loại từ gì**, và từ đó **hay đi với từ nào**.",
+    "forms": [
+      {
+        "label": "Danh từ",
+        "pattern": "的 + ___ · số + lượng từ + ___ · V + 了 + ___"
+      },
+      {
+        "label": "Động từ",
+        "pattern": "能 / 要 / 想 + ___ · ___ + 了 / 过 / 着 + tân ngữ"
+      },
+      {
+        "label": "Tính từ",
+        "pattern": "很 / 十分 / 比较 + ___ · ___ + 的 + danh từ · ___ + 地 + động từ"
+      },
+      {
+        "label": "Phó từ",
+        "pattern": "chủ ngữ + ___ + động từ / tính từ"
+      }
+    ],
+    "usage": [
+      "**Bước 1**: đọc 6 từ, tự ghi nhanh trong đầu: danh, động, tính hay phó từ.",
+      "**Bước 2**: nhìn ngay trước và sau chỗ trống để biết cần loại từ nào. Thường chỉ còn 1–3 từ phù hợp.",
+      "**Bước 3**: tìm kết hợp từ: **积累经验**, **服务态度**, **保持联系**, **按时吃药**, **提前出发**.",
+      "**Bước 4**: đọc lại cả câu (với đối thoại, đọc cả lượt A và B) để kiểm tra nghĩa.",
+      "Làm câu chắc trước để ngân hàng từ ngắn lại."
+    ],
+    "examples": [
+      {
+        "text": "她工作了很多年，积累了丰富的经验。",
+        "pinyin": "Tā gōngzuòle hěn duō nián, jīlěile fēngfù de jīngyàn.",
+        "translation": "Cô ấy làm việc nhiều năm, tích lũy được kinh nghiệm phong phú.",
+        "note": "Sau 丰富的 cần danh từ."
+      },
+      {
+        "text": "请大家按时完成作业。",
+        "pinyin": "Qǐng dàjiā ànshí wánchéng zuòyè.",
+        "translation": "Mọi người hãy hoàn thành bài tập đúng hạn.",
+        "note": "Giữa chủ ngữ và động từ → phó từ."
+      },
+      {
+        "text": "他认真地回答了每一个问题。",
+        "pinyin": "Tā rènzhēn de huídále měi yí ge wèntí.",
+        "translation": "Anh ấy nghiêm túc trả lời từng câu hỏi.",
+        "note": "Trước 地 + động từ thường là tính từ."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Phó từ và tính từ",
+        "text": "**重新** chỉ đứng trước động từ (重新写); không thể nói 很重新. **认真** là tính từ nên nói được 很认真 và 认真地写."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "他对这件事的态度很认真地。",
+        "right": "他对这件事的态度很认真。",
+        "explain": "地 chỉ dùng khi tính từ bổ nghĩa cho động từ đứng sau; cuối câu vị ngữ không thêm 地."
+      },
+      {
+        "wrong": "我们应该经验别人的好方法。",
+        "right": "我们应该学习别人的好方法。",
+        "explain": "经验 là danh từ, không mang tân ngữ như động từ. Tiếng Việt \"trải nghiệm\" dễ khiến dùng sai."
+      },
+      {
+        "wrong": "请你时间按时来。",
+        "right": "请你按时来。",
+        "explain": "按时 đã mang nghĩa \"đúng giờ\", không cần thêm 时间."
+      }
+    ],
+    "examTip": "Nếu hai từ cùng từ loại đều có vẻ được, hãy thử **ghép riêng từ đó với danh từ / động từ bên cạnh** xem cụm nào bạn đã gặp.",
+    "scoringPhrases": [
+      "Từ loại → kết hợp từ → đọc lại cả câu",
+      "6 từ, 5 chỗ trống"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-03",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "Chỗ trống trong 「他做事很___，从来不出错。」 cần loại từ nào?",
+        "options": [
+          "Danh từ",
+          "Lượng từ",
+          "Tính từ",
+          "Liên từ"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Sau 很 không đặt danh từ ở cấu trúc này.",
+          "1": "Lượng từ đứng sau số hoặc 这 / 那.",
+          "3": "Liên từ nối hai vế, không đứng sau 很."
+        },
+        "explanation": "Sau **很** làm vị ngữ → **tính từ** (如 认真, 仔细).",
+        "theoryTags": [
+          "ZH-SK-READ-WORDBANK-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-04",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "Từ nào kết hợp tự nhiên nhất trong 「毕业后我们一直保持___。」?",
+        "options": [
+          "联系",
+          "态度",
+          "经历",
+          "顺序"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "2": "经历 là điều đã trải qua, không đi với 保持.",
+          "3": "保持顺序 không hợp ngữ cảnh bạn bè sau tốt nghiệp.",
+          "1": "Không nói 保持态度 theo nghĩa giữ quan hệ."
+        },
+        "explanation": "**保持联系** = giữ liên lạc.",
+        "theoryTags": [
+          "ZH-SK-READ-WORDBANK-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-READ-DISTRACT-S2",
+    "lessonId": "s2-reading",
+    "kind": "skill",
+    "group": "Chiến thuật Đọc",
+    "title": "Phần 1: loại từ gây nhiễu và từ gần nghĩa",
+    "anchor": "loai-tu-nhieu",
+    "summary": "Từ gây nhiễu thường **cùng từ loại** hoặc **gần nghĩa** với đáp án. Phân biệt bằng **tân ngữ đi kèm, vị trí và sắc thái**.",
+    "source": "Đọc phần 1 (câu 33–42)",
+    "intro": "Ngân hàng 6 từ luôn thừa 1 từ. Nhiều cặp từ dịch sang tiếng Việt giống hệt nhau (kinh nghiệm / trải nghiệm, thích hợp / phù hợp, tưởng / cho rằng) nhưng cách dùng khác. Đừng loại hoặc chọn chỉ vì nghĩa tiếng Việt.",
+    "forms": [
+      {
+        "label": "经验 / 经历",
+        "pattern": "经验 = kinh nghiệm rút ra (积累经验) · 经历 = việc đã trải qua (一次难忘的经历)"
+      },
+      {
+        "label": "适合 / 合适",
+        "pattern": "适合 + tân ngữ (适合老人) · 合适 không mang tân ngữ (很合适)"
+      },
+      {
+        "label": "以为 / 认为",
+        "pattern": "以为 = tưởng (thường tưởng sai) · 认为 = cho rằng (ý kiến)"
+      },
+      {
+        "label": "参观 / 参加",
+        "pattern": "参观 = tham quan nơi chốn · 参加 = tham gia hoạt động"
+      }
+    ],
+    "usage": [
+      "**Kiểm tra tân ngữ**: từ này có mang được tân ngữ đứng sau không?",
+      "**Kiểm tra đối tượng**: từ này đi với người, sự việc hay nơi chốn?",
+      "**Kiểm tra sắc thái**: 竟然 (ngoài dự đoán), 到底 (gặng hỏi), 往往 (thường xảy ra theo quy luật).",
+      "Sau khi điền đủ 5 chỗ, **thử từ còn thừa** vào câu bạn ít chắc nhất. Nếu nó cũng hợp thì phải xét lại cả hai.",
+      "Không dùng một từ cho hai chỗ trong cùng một nhóm."
+    ],
+    "examples": [
+      {
+        "text": "我以为今天是星期六，原来是星期五。",
+        "pinyin": "Wǒ yǐwéi jīntiān shì xīngqīliù, yuánlái shì xīngqīwǔ.",
+        "translation": "Tôi tưởng hôm nay là thứ Bảy, hóa ra là thứ Sáu.",
+        "note": "以为 đi với sự thật khác đi (原来)."
+      },
+      {
+        "text": "这本书适合刚开始学汉语的人。",
+        "pinyin": "Zhè běn shū shìhé gāng kāishǐ xué Hànyǔ de rén.",
+        "translation": "Cuốn sách này hợp với người mới học tiếng Trung.",
+        "note": "适合 + đối tượng."
+      },
+      {
+        "text": "那次旅行是一次难忘的经历。",
+        "pinyin": "Nà cì lǚxíng shì yí cì nánwàng de jīnglì.",
+        "translation": "Chuyến đi đó là một trải nghiệm khó quên.",
+        "note": "Có 一次 → 经历."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "往往 và 常常",
+        "text": "**往往** nói quy luật rút ra từ nhiều lần, thường kèm điều kiện (天气不好的时候，他往往不出门); không dùng cho yêu cầu hay kế hoạch tương lai. **常常** dùng rộng hơn (以后要常常联系)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "这件衣服很适合。",
+        "right": "这件衣服很合适。",
+        "explain": "适合 cần tân ngữ (适合你); không có tân ngữ thì dùng 合适."
+      },
+      {
+        "wrong": "昨天我们参加了历史博物馆。",
+        "right": "昨天我们参观了历史博物馆。",
+        "explain": "Nơi chốn để xem thì dùng 参观; 参加 đi với hoạt động, cuộc thi, cuộc họp."
+      },
+      {
+        "wrong": "以后请往往给我打电话。",
+        "right": "以后请常常给我打电话。",
+        "explain": "往往 không dùng trong câu yêu cầu về tương lai."
+      }
+    ],
+    "examTip": "Khi phân vân giữa hai từ, hãy tìm trong câu **dấu hiệu riêng**: tân ngữ, 原来, 一次, 很…",
+    "scoringPhrases": [
+      "Nghĩa giống nhau, cách dùng khác nhau",
+      "Thử lại từ thừa trước khi chốt"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-05",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 3,
+        "prompt": "「这种运动很___老年人。」Điền từ nào?",
+        "options": [
+          "合适",
+          "舒服",
+          "方便",
+          "适合"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "合适 không mang tân ngữ trực tiếp.",
+          "1": "舒服 không đi trước tân ngữ chỉ người.",
+          "2": "方便 không có nghĩa \"hợp với ai\"."
+        },
+        "explanation": "Sau chỗ trống có tân ngữ 老年人 → **适合**.",
+        "theoryTags": [
+          "ZH-SK-READ-DISTRACT-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-06",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 3,
+        "prompt": "「我___他已经走了，没想到他还在办公室。」Điền từ nào?",
+        "options": [
+          "认为",
+          "以为",
+          "表示",
+          "证明"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "认为 nêu ý kiến, không hợp khi sự thật đã cho thấy mình lầm.",
+          "2": "表示 là bày tỏ, không phải nghĩ trong đầu.",
+          "3": "证明 là chứng minh."
+        },
+        "explanation": "Có **没想到** phía sau, chứng tỏ nghĩ sai → **以为**.",
+        "theoryTags": [
+          "ZH-SK-READ-DISTRACT-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-ST-READ-STAR-S2",
+    "lessonId": "s2-reading",
+    "kind": "strategy",
+    "group": "Chiến thuật Đọc",
+    "title": "Câu hỏi ★: đọc câu hỏi trước, tìm đúng chỗ",
+    "anchor": "cau-hoi-sao",
+    "summary": "Đọc **câu ★ và 4 phương án trước**, xác định loại câu hỏi (ý chính, chi tiết, suy luận), rồi đọc đoạn văn để tìm căn cứ.",
+    "source": "Đọc phần 2 (câu 43–57)",
+    "intro": "Ở phần 2, câu hỏi được đánh dấu **★**. Câu 43–50 là đoạn ngắn với 1 câu hỏi; câu 51–57 là đoạn dài hơn với 2–3 câu hỏi. Biết trước câu hỏi giúp bạn đọc có mục tiêu thay vì cố nhớ cả đoạn.",
+    "forms": [
+      {
+        "label": "Ý chính",
+        "pattern": "这段话主要想说什么 / 主要告诉我们 → xem câu đầu, câu cuối, câu sau 其实 / 所以"
+      },
+      {
+        "label": "Chi tiết",
+        "pattern": "关于…，下面哪个是对的 / 他为什么… → dò từ khóa, đọc kỹ đúng câu đó"
+      },
+      {
+        "label": "Suy luận",
+        "pattern": "根据这段话，可以知道… → chọn điều đoạn văn chứng minh được, dù không nói y nguyên"
+      },
+      {
+        "label": "Chỉ định",
+        "pattern": "文中“…”指的是什么 → xem câu liền trước"
+      }
+    ],
+    "usage": [
+      "**Khoanh từ khóa** trong câu hỏi (người, thời gian, từ phủ định).",
+      "**Tìm từ đồng nghĩa**: đáp án hiếm khi chép y nguyên. 不花钱 = 免费; 很受欢迎 = 很多人喜欢.",
+      "**Cẩn thận bẫy trùng chữ**: phương án lặp lại nhiều chữ trong bài nhưng đổi quan hệ nguyên nhân, thời gian hoặc phủ định.",
+      "**Cẩn thận từ tuyệt đối**: 一定, 都, 只, 最 trong phương án thường mạnh hơn điều bài nói.",
+      "**Không dùng hiểu biết riêng**: đúng ngoài đời nhưng đoạn không nói thì không chọn."
+    ],
+    "examples": [
+      {
+        "text": "很多人以为运动越多越好，其实不是这样。",
+        "pinyin": "Hěn duō rén yǐwéi yùndòng yuè duō yuè hǎo, qíshí bú shì zhèyàng.",
+        "translation": "Nhiều người tưởng vận động càng nhiều càng tốt, thật ra không phải vậy.",
+        "note": "Sau 其实 thường là ý chính."
+      },
+      {
+        "text": "这个公园不用买票就能进去。",
+        "pinyin": "Zhège gōngyuán búyòng mǎi piào jiù néng jìnqù.",
+        "translation": "Công viên này không cần mua vé cũng vào được.",
+        "note": "Phương án đúng có thể viết là 进公园是免费的."
+      },
+      {
+        "text": "并不是所有的广告都不可信。",
+        "pinyin": "Bìng bú shì suǒyǒu de guǎnggào dōu bù kěxìn.",
+        "translation": "Không phải mọi quảng cáo đều không đáng tin.",
+        "note": "Phủ định hai lần: vẫn có quảng cáo tin được."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Ý chính và chi tiết",
+        "text": "Phương án nói **đúng một chi tiết** vẫn là sai nếu câu hỏi hỏi 主要想说. Ý chính phải bao được cả đoạn."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Hiểu 「他差点儿没赶上火车」 là anh ấy lỡ tàu.",
+        "right": "Anh ấy suýt không kịp, nhưng **đã kịp** tàu.",
+        "explain": "差点儿没 + việc mong muốn = suýt không được, thực tế vẫn được."
+      },
+      {
+        "wrong": "Hiểu 「不一定贵的就好」 là đồ đắt thì không tốt.",
+        "right": "Đồ đắt **chưa chắc** đã tốt.",
+        "explain": "不一定 chỉ phủ định sự chắc chắn, không khẳng định điều ngược lại."
+      },
+      {
+        "wrong": "Hiểu 「我不是不喜欢，是没时间」 là người nói không thích.",
+        "right": "Người nói **thích** (hoặc không ghét), chỉ là không có thời gian.",
+        "explain": "不是不 là phủ định của phủ định."
+      }
+    ],
+    "examTip": "Với câu ý chính, thử tự hỏi: **nếu chỉ được giữ một câu của đoạn, mình giữ câu nào?**",
+    "scoringPhrases": [
+      "Câu hỏi trước, đoạn văn sau",
+      "其实 / 但是 / 所以 báo ý chính"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-07",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Câu hỏi 「这段话主要想告诉我们什么？」 yêu cầu gì?",
+        "options": [
+          "Tìm ý bao quát cả đoạn",
+          "Tìm một con số trong đoạn",
+          "Đoán nghĩa một từ",
+          "Tìm tên người nói"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "2": "Đoán nghĩa từ thường hỏi 指的是什么.",
+          "3": "Câu hỏi không hỏi về người.",
+          "1": "Con số là chi tiết."
+        },
+        "explanation": "**主要** = chủ yếu → hỏi ý chính của cả đoạn.",
+        "theoryTags": [
+          "ZH-ST-READ-STAR-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-08",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 3,
+        "prompt": "Đoạn văn viết 「他差点儿迟到」. Điều nào đúng?",
+        "options": [
+          "Anh ấy đến muộn rất lâu",
+          "Anh ấy không đến",
+          "Anh ấy suýt muộn nhưng không muộn",
+          "Anh ấy đến rất sớm"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "差点儿 cho biết việc muộn chưa xảy ra.",
+          "1": "Câu không nói anh ấy vắng mặt.",
+          "3": "Suýt muộn thì không thể là rất sớm."
+        },
+        "explanation": "**差点儿 + việc không mong muốn** = suýt xảy ra nhưng đã không xảy ra.",
+        "theoryTags": [
+          "ZH-ST-READ-STAR-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-READ-LONG-S2",
+    "lessonId": "s2-reading",
+    "kind": "skill",
+    "group": "Chiến thuật Đọc",
+    "title": "Đoạn dài nhiều câu hỏi (câu 51–57)",
+    "anchor": "doan-dai-nhieu-cau",
+    "summary": "Đọc câu hỏi trước, đọc đoạn theo **khung: mở đầu → chuyển ý → kết luận**, trả lời lần lượt; câu ý chính làm sau cùng.",
+    "source": "Đọc phần 2 (câu 51–57)",
+    "intro": "Đoạn dài thường kể một câu chuyện hoặc bàn một hiện tượng, kèm 2–3 câu ★. Thông tin trả lời thường rải ở các phần khác nhau của đoạn, nên đọc theo khung sẽ giúp quay lại đúng chỗ rất nhanh.",
+    "forms": [
+      {
+        "label": "Kể chuyện",
+        "pattern": "以前… → 后来… → 现在 / 从那以后…"
+      },
+      {
+        "label": "Vấn đề",
+        "pattern": "hiện tượng → 然而 / 但是 + vấn đề → 要解决… + cách làm"
+      },
+      {
+        "label": "Nêu quan điểm",
+        "pattern": "很多人认为… → 其实… → 因此 / 所以…"
+      }
+    ],
+    "usage": [
+      "Đọc lướt **cả 2–3 câu hỏi** trước khi đọc đoạn.",
+      "Đọc đến đâu, trả lời được câu nào thì **chọn luôn** câu đó.",
+      "Đánh chú ý vào từ chuyển ý: **然而, 不过, 但是, 其实, 后来** thường mở ra thông tin được hỏi.",
+      "Câu hỏi về **cả đoạn** (主要想说, 最后想告诉我们) để cuối cùng, và xem kỹ câu kết.",
+      "Thứ tự câu hỏi thường gần với thứ tự thông tin, nhưng đừng coi đó là chắc chắn."
+    ],
+    "examples": [
+      {
+        "text": "以前我很怕说汉语，后来慢慢习惯了。",
+        "pinyin": "Yǐqián wǒ hěn pà shuō Hànyǔ, hòulái mànmàn xíguàn le.",
+        "translation": "Trước đây tôi rất sợ nói tiếng Trung, về sau dần quen.",
+        "note": "以前 / 后来 đánh dấu sự thay đổi."
+      },
+      {
+        "text": "手机让生活更方便了，然而也带来了一些问题。",
+        "pinyin": "Shǒujī ràng shēnghuó gèng fāngbiàn le, rán'ér yě dàilaile yìxiē wèntí.",
+        "translation": "Điện thoại khiến cuộc sống tiện hơn, tuy nhiên cũng đem đến một số vấn đề.",
+        "note": "然而 báo hiệu đoạn sắp nói vấn đề."
+      },
+      {
+        "text": "要解决这个问题，需要大家一起努力。",
+        "pinyin": "Yào jiějué zhège wèntí, xūyào dàjiā yìqǐ nǔlì.",
+        "translation": "Muốn giải quyết vấn đề này, cần mọi người cùng cố gắng.",
+        "note": "Câu kiểu này thường là kết luận."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Điều trước đây và điều hiện nay",
+        "text": "Bài kể thay đổi hay đặt bẫy thời gian: phương án nói đúng về **以前** nhưng câu hỏi lại hỏi **现在**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Hiểu 「本来想去，后来没去」 là cuối cùng đã đi.",
+        "right": "Ban đầu định đi, **sau đó không đi**.",
+        "explain": "本来 nói dự định ban đầu, thường bị vế sau thay đổi."
+      },
+      {
+        "wrong": "Hiểu 「原来是你！」 là \"trước đây là bạn\".",
+        "right": "**Hóa ra** là bạn!",
+        "explain": "原来 trước một phát hiện có nghĩa \"hóa ra\"."
+      },
+      {
+        "wrong": "Hiểu 「结果他没来」 là một danh từ \"kết quả\".",
+        "right": "**Rốt cuộc** anh ấy không đến.",
+        "explain": "结果 đứng đầu vế sau làm từ nối chỉ kết cục."
+      }
+    ],
+    "examTip": "Gạch trong đầu mỗi phần một cụm ngắn (\"vấn đề\", \"cách làm\") để quay lại tìm mà không đọc lại từ đầu.",
+    "scoringPhrases": [
+      "Khung: mở → chuyển → kết",
+      "Câu hỏi cả đoạn làm sau cùng"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-09",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Từ nào trong đoạn văn thường báo rằng ý sắp đổi hướng?",
+        "options": [
+          "例如",
+          "并且",
+          "然而",
+          "首先"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "例如 đưa ví dụ cho ý vừa nói.",
+          "1": "并且 bổ sung cùng chiều.",
+          "3": "首先 mở đầu danh sách."
+        },
+        "explanation": "**然而** = tuy nhiên → ý đối lập sắp xuất hiện.",
+        "theoryTags": [
+          "ZH-SK-READ-LONG-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-10",
+        "type": "true_false",
+        "skill": "reading",
+        "difficulty": 2,
+        "statement": "Với đoạn có ba câu hỏi, câu hỏi về ý chính của cả đoạn nên làm sau khi đã trả lời các câu chi tiết.",
+        "answer": true,
+        "explanation": "Làm xong câu chi tiết thì bạn đã nắm gần hết đoạn, câu ý chính sẽ nhanh và chắc hơn.",
+        "theoryTags": [
+          "ZH-SK-READ-LONG-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-READ-SENTFILL-S2",
+    "lessonId": "s2-reading",
+    "kind": "skill",
+    "group": "Chiến thuật Đọc",
+    "title": "Phần 3: điền câu theo liên từ và đại từ",
+    "anchor": "dien-cau-vao-bai",
+    "summary": "Tìm **liên từ đi cặp, đại từ chỉ lại, chủ ngữ và trình tự thời gian** ở hai bên chỗ trống; chọn xong đọc lại cả bài.",
+    "source": "Đọc phần 3 (câu 58–64)",
+    "intro": "Phần 3 cho bài văn khuyết câu: câu 58–60 là bài 3 chỗ trống, câu 61–64 là bài 4 chỗ trống. Bạn không cần đoán nội dung từ đầu: mỗi câu được chọn đều phải **khớp với câu trước và câu sau**.",
+    "forms": [
+      {
+        "label": "Liên từ đi cặp",
+        "pattern": "虽然…但是 · 不仅…还 / 甚至 · 即使…也 · 不是…而是 · 首先…其次"
+      },
+      {
+        "label": "Đại từ chỉ lại",
+        "pattern": "这 / 这样 / 这种 / 此 / 它 / 他们 → phải có đối tượng ở câu trước"
+      },
+      {
+        "label": "Nhân quả",
+        "pattern": "因此 / 所以 / 于是 → trước đó phải là nguyên nhân"
+      },
+      {
+        "label": "Điều kiện ngược",
+        "pattern": "否则 → trước đó là việc nên làm, sau đó là hậu quả xấu"
+      }
+    ],
+    "usage": [
+      "**Đọc lướt cả bài** một lượt để biết đang nói chuyện gì.",
+      "**Đọc các câu lựa chọn**, chú ý chữ đầu câu: 但是, 甚至, 否则, 因此 cho biết câu đó phải đứng sau loại ý nào.",
+      "Ở mỗi chỗ trống, xem **dấu câu**: sau chỗ trống là 。thì câu thường kết ý; là ，thì còn nối tiếp.",
+      "Làm chỗ có dấu hiệu rõ nhất trước, rồi loại câu đã dùng.",
+      "Theo đề mẫu chính thức, số câu cho sẵn **đúng bằng** số chỗ trống: mỗi câu dùng một lần, nên làm chỗ chắc trước để thu hẹp lựa chọn."
+    ],
+    "examples": [
+      {
+        "text": "他每天练习写汉字，因此现在写得很漂亮。",
+        "pinyin": "Tā měi tiān liànxí xiě Hànzì, yīncǐ xiànzài xiě de hěn piàoliang.",
+        "translation": "Ngày nào anh ấy cũng luyện viết chữ Hán, vì vậy bây giờ viết rất đẹp.",
+        "note": "因此 nối nguyên nhân với kết quả."
+      },
+      {
+        "text": "出门前要看看天气，否则下雨了就麻烦了。",
+        "pinyin": "Chūmén qián yào kànkan tiānqì, fǒuzé xià yǔ le jiù máfan le.",
+        "translation": "Trước khi ra ngoài nên xem thời tiết, nếu không lỡ mưa thì phiền.",
+        "note": "否则 = nếu không làm điều vừa nói."
+      },
+      {
+        "text": "很多人喜欢网上购物，这种方式既方便又省时间。",
+        "pinyin": "Hěn duō rén xǐhuan wǎngshàng gòuwù, zhè zhǒng fāngshì jì fāngbiàn yòu shěng shíjiān.",
+        "translation": "Nhiều người thích mua sắm trên mạng, cách này vừa tiện vừa đỡ tốn thời gian.",
+        "note": "这种方式 chỉ lại 网上购物."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "于是 và 因此",
+        "text": "**于是** nhấn việc xảy ra tiếp theo do tình huống trước (下雨了，于是我们回家了). **因此** nhấn quan hệ nguyên nhân – kết quả, hơi trang trọng, dùng được cho nhận xét chung."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "虽然天气很冷，所以他还是去游泳。",
+        "right": "虽然天气很冷，但是他还是去游泳。",
+        "explain": "虽然 đi với 但是 / 可是 / 却, không đi với 所以."
+      },
+      {
+        "wrong": "你应该早点儿出发，否则不会迟到。",
+        "right": "你应该早点儿出发，否则会迟到。",
+        "explain": "否则 đã mang nghĩa \"nếu không\"; vế sau là hậu quả xảy ra khi không làm."
+      },
+      {
+        "wrong": "即使下雨，但是我们也要去。",
+        "right": "即使下雨，我们也要去。",
+        "explain": "即使 đi với 也, không thêm 但是."
+      }
+    ],
+    "examTip": "Sau khi điền đủ, **đọc liền cả bài một lần**. Chỗ nào đọc thấy đứt mạch thì đổi.",
+    "scoringPhrases": [
+      "Liên từ – đại từ – chủ ngữ – thời gian",
+      "Điền xong đọc lại cả bài"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-11",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "Một câu bắt đầu bằng 「否则」 thì câu đứng trước nó thường nói gì?",
+        "options": [
+          "Một ví dụ",
+          "Một con số thống kê",
+          "Tên của một người",
+          "Việc cần làm hoặc điều kiện cần có"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Ví dụ được dẫn bằng 例如 / 比如.",
+          "2": "Tên người không tạo quan hệ điều kiện.",
+          "1": "Con số không giải thích được \"nếu không\"."
+        },
+        "explanation": "**A，否则 B** = phải A, nếu không thì B.",
+        "theoryTags": [
+          "ZH-SK-READ-SENTFILL-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-12",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 3,
+        "prompt": "「他不仅会说汉语，___。」Câu nào nối hợp lý nhất?",
+        "options": [
+          "所以他不会说汉语",
+          "否则他很喜欢中国",
+          "还能用汉语写文章",
+          "虽然他学过汉语"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Trái hẳn vế trước.",
+          "1": "否则 không đi sau 不仅 và nghĩa không liên quan.",
+          "3": "虽然 không đáp lại 不仅."
+        },
+        "explanation": "**不仅…，还…**: vế sau tăng tiến.",
+        "theoryTags": [
+          "ZH-SK-READ-SENTFILL-S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-READ-GUESS-S2",
+    "lessonId": "s2-reading",
+    "kind": "skill",
+    "group": "Chiến thuật Đọc",
+    "title": "Gặp từ mới: đoán nghĩa từ chữ và ngữ cảnh",
+    "anchor": "doan-nghia-tu-moi",
+    "summary": "Đoán bằng **bộ thủ, chữ đã biết trong từ** và **manh mối trong câu** (giải thích, ví dụ, đối lập); chỉ đoán khi câu hỏi cần đến.",
+    "source": "Đọc phần 2 và 3",
+    "intro": "Đoạn văn có thể chứa từ bạn chưa học. Không cần hiểu chính xác 100%: chỉ cần biết từ đó **tốt hay xấu, là vật, người hay hành động** là thường đủ để trả lời.",
+    "forms": [
+      {
+        "label": "Bộ thủ",
+        "pattern": "氵 (nước) · 忄 (cảm xúc) · 扌 (động tác tay) · 疒 (bệnh) · 饣 (ăn uống)"
+      },
+      {
+        "label": "Chữ đã biết",
+        "pattern": "停车场 = 停 + 车 + 场 · 售票员 = bán + vé + người làm"
+      },
+      {
+        "label": "Giải thích",
+        "pattern": "…就是… / 也就是说… / ，即…"
+      },
+      {
+        "label": "Ví dụ, đối lập",
+        "pattern": "例如 / 比如 liệt kê loại · 但是 / 而 cho nghĩa trái"
+      }
+    ],
+    "usage": [
+      "**Tách từ** thành các chữ đã học rồi ghép nghĩa: **报名费** = tiền đăng ký.",
+      "**Đọc câu sau**: tác giả hay giải thích lại bằng từ dễ hơn.",
+      "**Nhìn cặp đối lập**: 他平时很马虎，但这次很仔细 → 马虎 trái nghĩa 仔细.",
+      "**Cẩn thận Hán Việt**: âm Hán Việt giúp nhớ nhưng có thể đánh lừa (xem phần phân biệt bên dưới).",
+      "Từ không liên quan đến câu hỏi thì **bỏ qua**."
+    ],
+    "examples": [
+      {
+        "text": "他很节约，从来不浪费一分钱。",
+        "pinyin": "Tā hěn jiéyuē, cónglái bú làngfèi yì fēn qián.",
+        "translation": "Anh ấy rất tiết kiệm, không bao giờ phí một xu.",
+        "note": "Vế sau giải thích 节约."
+      },
+      {
+        "text": "她很马虎，经常忘记带钥匙。",
+        "pinyin": "Tā hěn mǎhu, jīngcháng wàngjì dài yàoshi.",
+        "translation": "Cô ấy rất đãng trí, cẩu thả, thường quên mang chìa khóa.",
+        "note": "Ví dụ phía sau cho biết 马虎 là tính xấu."
+      },
+      {
+        "text": "这家商店的东西很便宜，而那家的却很贵。",
+        "pinyin": "Zhè jiā shāngdiàn de dōngxi hěn piányi, ér nà jiā de què hěn guì.",
+        "translation": "Đồ ở cửa hàng này rẻ, còn ở cửa hàng kia thì đắt.",
+        "note": "而…却 đặt hai nghĩa trái nhau."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Âm Hán Việt và nghĩa thật",
+        "text": "**方便** đọc \"phương tiện\" nhưng nghĩa là **thuận tiện** (còn nói \"phương tiện giao thông\" là 交通工具). **困难** là **khó khăn**, không phải \"khốn nạn\"."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Hiểu 「我想方便一下」 là \"tôi muốn có phương tiện\".",
+        "right": "Là cách nói lịch sự **đi vệ sinh**.",
+        "explain": "方便 trong khẩu ngữ còn có nghĩa này."
+      },
+      {
+        "wrong": "Hiểu 「他很小心」 là anh ấy nhỏ nhen.",
+        "right": "Anh ấy **cẩn thận**.",
+        "explain": "Ghép từng chữ \"tiểu tâm\" theo kiểu Hán Việt sẽ sai."
+      },
+      {
+        "wrong": "Hiểu 「这件事很麻烦」 là việc này làm tê và buồn.",
+        "right": "Việc này **phiền phức**.",
+        "explain": "麻烦 là một từ, không dịch tách từng chữ."
+      }
+    ],
+    "examTip": "Thử thay từ lạ bằng 「好」 hoặc 「不好」: câu nào đọc xuôi thì bạn đã biết sắc thái của từ.",
+    "scoringPhrases": [
+      "Tách chữ – đọc câu sau – tìm cặp đối lập"
+    ],
+    "quiz": [
+      {
+        "id": "s2-tq-13",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "「他很节约，从来不浪费。」 节约 nghĩa là gì?",
+        "options": [
+          "Tiết kiệm",
+          "Hay đến muộn",
+          "Tiêu tiền thoải mái",
+          "Ít nói"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Câu không nhắc thời gian.",
+          "3": "Câu không nói về việc nói năng.",
+          "2": "Trái với 不浪费."
+        },
+        "explanation": "Vế **从来不浪费** giải thích cho 节约 → tiết kiệm.",
+        "theoryTags": [
+          "ZH-SK-READ-GUESS-S2"
+        ]
+      },
+      {
+        "id": "s2-tq-14",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 3,
+        "prompt": "Chữ có bộ 疒 thường liên quan đến điều gì?",
+        "options": [
+          "Nước",
+          "Bệnh tật, đau ốm",
+          "Lời nói",
+          "Cây cối"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Bộ chỉ nước là 氵.",
+          "2": "Bộ chỉ lời nói là 讠.",
+          "3": "Bộ chỉ cây là 木."
+        },
+        "explanation": "**疒** xuất hiện trong 病, 疼 → liên quan bệnh, đau.",
+        "theoryTags": [
+          "ZH-SK-READ-GUESS-S2"
+        ]
+      }
+    ]
+  }
+]

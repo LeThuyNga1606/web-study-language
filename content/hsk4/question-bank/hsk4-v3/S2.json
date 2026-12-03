@@ -1,0 +1,48 @@
+[
+  {
+    "id": "hsk-m1-s2-01",
+    "type": "picture_talk",
+    "skill": "speaking",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.speaking.S2",
+    "image": "images/hsk4/hsk-m1-s2.svg",
+    "imageAlt": "三张从上到下排列的图片。图1：晴天，爸爸拿着工具在草地上种树，穿着红裙子的小女儿在旁边用两只手拿着一棵很小的树。图2：小女孩一个人在给小树浇水，小树比以前长高了一些。图3：很多年以后，小树变成了结着果子的大树，长大了的女儿坐在树下看书，头发白了、戴着眼镜的老爸爸站在旁边，笑着看着她。",
+    "prompt": "请根据三张图片讲一个故事。",
+    "prepSeconds": 180,
+    "speakSeconds": 120,
+    "outline": [
+      "Tranh 1: thời gian, nhân vật, việc làm - hồi nhỏ, một ngày nắng đẹp, bố đào đất, con gái giữ cây non cùng trồng.",
+      "Tranh 2: sau đó con gái thường xuyên tưới nước, chăm cây; cây lớn dần (越来越……).",
+      "Tranh 3: nhiều năm sau (很多年过去了) cây thành cây to ra quả; con gái đã lớn ngồi đọc sách dưới gốc, bố đã già.",
+      "Kết: nêu cảm nghĩ - cây lớn lên cùng con; tình cảm cha con, sự kiên trì."
+    ],
+    "sampleAnswer": "小美七岁那年春天，有一天天气特别好，爸爸带着她在家门口种树。爸爸忙着把土准备好，小美在旁边用两只手拿着小树。爸爸笑着对她说：“这棵树是你的朋友，你要好好照顾它。”从那以后，不管学习多忙，小美都记得给小树浇水，小树长得越来越高。很多年过去了，小树变成了一棵大树，树上有很多果子。小美也长大了，她最喜欢坐在树下看书。爸爸的头发白了，但看到女儿和大树，他心里非常幸福。这棵树让小美明白了：只有坚持，才能看到结果。",
+    "sampleNotes": "Mỗi tranh được kể thành một đoạn có mốc thời gian (那年的春天, 从那以后, 很多年过去了), có đặt tên nhân vật và thêm lời thoại cho sinh động. Dùng 不管……都, 越来越, 只有……才 và kết bằng một ý nghĩa rút ra.",
+    "theoryTags": [
+      "ZH-SK-HSK4-S2"
+    ]
+  },
+  {
+    "id": "hsk-m2-s2-01",
+    "type": "picture_talk",
+    "skill": "speaking",
+    "difficulty": 3,
+    "examPart": "hsk4-v3.speaking.S2",
+    "image": "images/hsk4/hsk-m2-s2.svg",
+    "imageAlt": "三张从上到下排列的图片。图一：晚上，一个很胖的男人坐在沙发上一边看电视一边吃零食，地上扔着垃圾和饮料瓶。图二：早上太阳出来了，这个男人在公园里跑步，身上出了很多汗。图三：这个男人瘦了，他站着量体重，高兴地举起手表示满意，旁边挂着一张他以前很胖时的照片。",
+    "prompt": "请根据三张图片讲一个故事。",
+    "prepSeconds": 180,
+    "speakSeconds": 120,
+    "outline": [
+      "Tranh 1: nhân vật là ai, buổi tối thường làm gì (vừa xem TV vừa ăn vặt, ngủ muộn, lười vận động) và hậu quả (ngày càng béo, sức khỏe kém).",
+      "Tranh 2: vì sao quyết định thay đổi (bác sĩ khuyên, leo cầu thang thấy mệt...), sáng nào cũng ra công viên chạy bộ; lúc đầu vất vả nhưng vẫn kiên trì.",
+      "Tranh 3: kết quả sau vài tháng (gầy đi, cân nặng giảm, nhìn ảnh cũ), cảm xúc và bài học rút ra.",
+      "Dùng từ nối thời gian: 以前……, 有一天……, 从那以后……, 半年以后……, 现在……"
+    ],
+    "sampleAnswer": "小王以前有一个很不好的习惯。每天晚上下班回家以后，他都坐在沙发上，一边看电视一边吃零食，常常很晚才睡觉。他很少运动，所以变得越来越胖。有一天，他去医院检查身体，大夫告诉他，如果再这样生活下去，他的健康一定会出问题。小王听了以后很担心，决定改变自己。从那以后，他每天早上六点起床，去公园跑步。刚开始的时候，他觉得非常累，跑几分钟就出一身汗，好几次都想放弃，可是最后还是坚持下来了。半年以后，小王瘦了很多。看着以前的照片，他高兴极了。现在他不但身体好了，而且对自己更有信心了。",
+    "sampleNotes": "Kể đủ ba tranh theo trình tự, thêm chi tiết hợp lý (bác sĩ khuyên) để nối tranh 1 sang tranh 2, nêu cảm xúc và kết quả. Dùng tốt “一边……一边……”, “越来越……”, “从那以后”, “不但……而且……”.",
+    "theoryTags": [
+      "ZH-SK-HSK4-S2"
+    ]
+  }
+]

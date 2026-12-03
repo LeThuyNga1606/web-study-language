@@ -1,0 +1,738 @@
+[
+  {
+    "id": "l08-q01",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "天气太热了，他一口气喝了___果汁。",
+    "options": [
+      "一杯大",
+      "一大杯",
+      "很大一杯的",
+      "大一杯"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "Tính từ phải đứng trước lượng từ 杯, không đứng sau.",
+      "2": "Không thêm 很 và 的 trong cụm số lượng này.",
+      "3": "Số từ phải đứng đầu cụm."
+    },
+    "explanation": "Thứ tự: **số từ + 大 + lượng từ + danh từ** → 一大杯果汁.",
+    "theoryTags": [
+      "ZH-GR-NUM-ADJ-MW-L08"
+    ]
+  },
+  {
+    "id": "l08-q02",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "你别担心，这附近好吃的饭馆___，我们换一家吧。",
+    "options": [
+      "没几家",
+      "有一点儿",
+      "有的是",
+      "很有的是"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "\"Chẳng có mấy quán\" thì không thể trấn an và rủ đổi quán.",
+      "1": "有一点儿 chỉ mức độ nhẹ, không dùng để đếm quán.",
+      "3": "有的是 không đi với 很."
+    },
+    "explanation": "Quán ngon **thiếu gì** → 有的是.",
+    "theoryTags": [
+      "ZH-GR-YOUDESHI-L08"
+    ]
+  },
+  {
+    "id": "l08-q03",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "这种辣菜连爱吃辣的人都受不了，我___受不了了。",
+    "options": [
+      "更",
+      "刚",
+      "互相",
+      "按时"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "刚 chỉ việc vừa xảy ra.",
+      "2": "互相 là \"lẫn nhau\", ở đây chỉ có một phía.",
+      "3": "按时 là \"đúng giờ\"."
+    },
+    "explanation": "Khung **连……都……，……更……**: người quen ăn cay còn chịu, tôi càng chịu.",
+    "theoryTags": [
+      "ZH-GR-LIAN-GENG-L08"
+    ]
+  },
+  {
+    "id": "l08-q04",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "这家餐厅的菜好吃___好吃，就是价格太高了。",
+    "options": [
+      "就",
+      "和",
+      "又",
+      "是"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "就 không đứng giữa hai từ lặp trong khung này.",
+      "1": "和 nối hai thành phần ngang hàng, không tạo ý nhượng bộ.",
+      "2": "又 dùng trong 又……又……, hai tính từ khác nhau."
+    },
+    "explanation": "Khung nhượng bộ **X是X，就是……**.",
+    "theoryTags": [
+      "ZH-GR-SHI-JIUSHI-L08"
+    ]
+  },
+  {
+    "id": "l08-q05",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "老板对朋友说：\"朋友是朋友，生意是生意，饭钱还是要付的。\"老板是什么意思？",
+    "options": [
+      "朋友吃饭可以不给钱",
+      "他不想再跟这个朋友来往",
+      "不能因为是朋友就不付钱",
+      "朋友之间最好一起做生意"
+    ],
+    "answer": 2,
+    "optionNotes": {
+      "0": "Ngược lại: câu sau nói tiền cơm vẫn phải trả.",
+      "1": "Câu không nói chuyện cắt đứt quan hệ.",
+      "3": "Không có ý rủ hợp tác làm ăn."
+    },
+    "explanation": "**X是X，Y是Y** = tình bạn ra tình bạn, buôn bán ra buôn bán.",
+    "theoryTags": [
+      "ZH-GR-X-SHI-X-L08"
+    ]
+  },
+  {
+    "id": "l08-q06",
+    "type": "single_choice",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "经常不吃早餐，对身体有很多___。",
+    "options": [
+      "好处",
+      "味道",
+      "座位",
+      "坏处"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "Bỏ bữa sáng không đem lại lợi ích.",
+      "1": "味道 là hương vị.",
+      "2": "座位 là chỗ ngồi."
+    },
+    "explanation": "Bỏ ăn sáng → có **坏处** (tác hại).",
+    "theoryTags": [
+      "ZH-VO-L08"
+    ]
+  },
+  {
+    "id": "l08-q07",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「妈妈做了一大桌子好菜。」 đúng ngữ pháp.",
+    "answer": true,
+    "explanation": "桌子 được mượn làm lượng từ, 大 đứng giữa 一 và 桌子: cả một bàn đầy món ngon.",
+    "theoryTags": [
+      "ZH-GR-NUM-ADJ-MW-L08"
+    ]
+  },
+  {
+    "id": "l08-q08",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「他太忙了，连午饭没吃。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "Thiếu **都 / 也**: 连午饭**都**没吃.",
+    "theoryTags": [
+      "ZH-GR-LIAN-GENG-L08"
+    ]
+  },
+  {
+    "id": "l08-q09",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 2,
+    "statement": "Câu 「这个城市很有的是美食。」 đúng ngữ pháp.",
+    "answer": false,
+    "explanation": "有的是 đã mang nghĩa \"rất nhiều\", không thêm 很: 这个城市**有的是**美食.",
+    "theoryTags": [
+      "ZH-GR-YOUDESHI-L08"
+    ]
+  },
+  {
+    "id": "l08-q10",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "快餐方便___方便，不过吃多了对身体不好。",
+    "accepted": [
+      "是"
+    ],
+    "explanation": "Khung **X是X，不过……**: tiện thì tiện thật, nhưng…",
+    "theoryTags": [
+      "ZH-GR-SHI-JIUSHI-L08"
+    ]
+  },
+  {
+    "id": "l08-q11",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 2,
+    "prompt": "这道菜很简单，___我弟弟都会做。(đến cả)",
+    "accepted": [
+      "连"
+    ],
+    "explanation": "**连** + người ít ngờ nhất + 都 + V.",
+    "theoryTags": [
+      "ZH-GR-LIAN-GENG-L08"
+    ]
+  },
+  {
+    "id": "l08-q12",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "prompt": "盐放得太多了，这个汤太___了。(mặn)",
+    "accepted": [
+      "咸"
+    ],
+    "explanation": "Nhiều muối → **咸** (mặn).",
+    "theoryTags": [
+      "ZH-VO-L08"
+    ]
+  },
+  {
+    "id": "l08-q13",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "他只吃了一小块蛋糕。",
+      "门口站着一长排人。",
+      "我们有的是很多时间。",
+      "请给我大一碗汤。",
+      "超市里水果有的是。"
+    ],
+    "answers": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "Đúng: 一小块蛋糕, 一长排人 (tính từ đứng giữa số từ và lượng từ), 水果有的是 (danh từ đứng trước). Sai: 有的是 không đi kèm 很多; 大一碗 sai trật tự, phải là 一大碗.",
+    "theoryTags": [
+      "ZH-GR-NUM-ADJ-MW-L08",
+      "ZH-GR-YOUDESHI-L08"
+    ]
+  },
+  {
+    "id": "l08-q14",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "这种葡萄甜是甜，就是有点儿贵。",
+      "连他自己都不知道，别人更不知道了。",
+      "规定是规定，大家都应该排队。",
+      "汤好喝是好喝，所以太咸了。",
+      "连厨师都没办法，更我没办法。"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Đúng: câu nhượng bộ với 就是, câu 连……都……更…… và câu 规定是规定. Sai: sau X是X phải chuyển ý bằng 就是 / 不过, không dùng 所以; 更 phải đứng sau chủ ngữ (我更没办法).",
+    "theoryTags": [
+      "ZH-GR-SHI-JIUSHI-L08",
+      "ZH-GR-X-SHI-X-L08",
+      "ZH-GR-LIAN-GENG-L08"
+    ]
+  },
+  {
+    "id": "l08-q15",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "一大碗",
+      "他",
+      "热汤",
+      "喝了"
+    ],
+    "accepted": [
+      [
+        "他",
+        "喝了",
+        "一大碗",
+        "热汤"
+      ],
+      [
+        "热汤",
+        "他",
+        "喝了",
+        "一大碗"
+      ]
+    ],
+    "explanation": "Chủ ngữ + động từ + **số từ + 大 + lượng từ** + danh từ.",
+    "theoryTags": [
+      "ZH-GR-NUM-ADJ-MW-L08"
+    ]
+  },
+  {
+    "id": "l08-q16",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "太辣了",
+      "好吃是好吃",
+      "这个菜",
+      "就是"
+    ],
+    "accepted": [
+      [
+        "这个菜",
+        "好吃是好吃",
+        "就是",
+        "太辣了"
+      ]
+    ],
+    "explanation": "Chủ đề đứng đầu, rồi **X是X**, **就是** và điểm trừ.",
+    "theoryTags": [
+      "ZH-GR-SHI-JIUSHI-L08"
+    ]
+  },
+  {
+    "id": "l08-q17",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "都没喝",
+      "连",
+      "他",
+      "一口水"
+    ],
+    "accepted": [
+      [
+        "他",
+        "连",
+        "一口水",
+        "都没喝"
+      ],
+      [
+        "连",
+        "一口水",
+        "他",
+        "都没喝"
+      ]
+    ],
+    "explanation": "**连** + tân ngữ nhấn mạnh + **都** + 没 + V: đến một ngụm nước cũng chưa uống.",
+    "theoryTags": [
+      "ZH-GR-LIAN-GENG-L08"
+    ]
+  },
+  {
+    "id": "l08-q18",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "有的是",
+      "好吃的小吃",
+      "这条街上"
+    ],
+    "accepted": [
+      [
+        "这条街上",
+        "好吃的小吃",
+        "有的是"
+      ],
+      [
+        "这条街上",
+        "有的是",
+        "好吃的小吃"
+      ],
+      [
+        "好吃的小吃",
+        "这条街上",
+        "有的是"
+      ]
+    ],
+    "explanation": "**有的是** đứng trước hoặc sau danh từ đều được; nơi chốn thường đứng đầu câu.",
+    "theoryTags": [
+      "ZH-GR-YOUDESHI-L08"
+    ]
+  },
+  {
+    "id": "l08-q19",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "不应该",
+      "浪费",
+      "我们",
+      "任何食物"
+    ],
+    "accepted": [
+      [
+        "我们",
+        "不应该",
+        "浪费",
+        "任何食物"
+      ]
+    ],
+    "explanation": "Chủ ngữ + 不应该 + động từ 浪费 + tân ngữ.",
+    "theoryTags": [
+      "ZH-VO-L08"
+    ]
+  },
+  {
+    "id": "l08-q20",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "排队",
+      "节约",
+      "丰富",
+      "味道",
+      "订",
+      "闻"
+    ],
+    "prompt": "这家饭馆周末客人很多，最好提前打电话___个座位。",
+    "answer": 4,
+    "explanation": "**订座位** (đặt chỗ) là cụm cố định, đi với 提前 (trước).",
+    "theoryTags": [
+      "ZH-VO-L08"
+    ]
+  },
+  {
+    "id": "l08-q21",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "排队",
+      "节约",
+      "丰富",
+      "味道",
+      "订",
+      "闻"
+    ],
+    "prompt": "我们学校食堂的早餐很___，有馒头、鸡蛋、牛奶和水果。",
+    "answer": 2,
+    "explanation": "Sau 很 cần tính từ; liệt kê nhiều món → **丰富** (phong phú).",
+    "theoryTags": [
+      "ZH-VO-L08"
+    ]
+  },
+  {
+    "id": "l08-q22",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "排队",
+      "节约",
+      "丰富",
+      "味道",
+      "订",
+      "闻"
+    ],
+    "prompt": "那家小吃店太受欢迎了，门口每天都有很多人___。",
+    "answer": 0,
+    "explanation": "Quán được ưa chuộng nên trước cửa nhiều người **排队** (xếp hàng).",
+    "theoryTags": [
+      "ZH-VO-L08"
+    ]
+  },
+  {
+    "id": "l08-q23",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "排队",
+      "节约",
+      "丰富",
+      "味道",
+      "订",
+      "闻"
+    ],
+    "prompt": "妈妈做的鱼汤___好极了，我一连喝了两大碗。",
+    "answer": 3,
+    "explanation": "鱼汤 + **味道** + 好极了: hương vị món canh.",
+    "theoryTags": [
+      "ZH-VO-L08"
+    ]
+  },
+  {
+    "id": "l08-q24",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "排队",
+      "节约",
+      "丰富",
+      "味道",
+      "订",
+      "闻"
+    ],
+    "prompt": "为了___，吃不完的菜我们常常打包带回家。",
+    "answer": 1,
+    "explanation": "Mang đồ ăn thừa về là để **节约** (tiết kiệm).",
+    "theoryTags": [
+      "ZH-VO-L08"
+    ]
+  },
+  {
+    "id": "l08-q25",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "干杯",
+      "凉",
+      "辣",
+      "浪费",
+      "好处",
+      "熟"
+    ],
+    "prompt": "A：快来喝汤吧。\nB：现在太热了，等___一点儿我再喝。",
+    "answer": 1,
+    "explanation": "Canh đang nóng, chờ **凉** (nguội) bớt: 凉一点儿.",
+    "theoryTags": [
+      "ZH-VO-L08"
+    ]
+  },
+  {
+    "id": "l08-q26",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "干杯",
+      "凉",
+      "辣",
+      "浪费",
+      "好处",
+      "熟"
+    ],
+    "prompt": "A：你怎么一直喝水啊？\nB：这个菜太___了，我的嘴都疼了。",
+    "answer": 2,
+    "explanation": "Phải uống nước liên tục và rát miệng → món **辣** (cay).",
+    "theoryTags": [
+      "ZH-VO-L08"
+    ]
+  },
+  {
+    "id": "l08-q27",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "干杯",
+      "凉",
+      "辣",
+      "浪费",
+      "好处",
+      "熟"
+    ],
+    "prompt": "A：你为什么每天都喝一杯酸奶？\nB：听说这样对肚子有___。",
+    "answer": 4,
+    "explanation": "**对……有好处** = có lợi cho…",
+    "theoryTags": [
+      "ZH-VO-L08"
+    ]
+  },
+  {
+    "id": "l08-q28",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "passage": "很多年轻人工作太忙，常常用饼干和别的零食代替午餐。这些东西虽然方便，味道也不错，但是里面的油、盐或者糖往往很多，对身体有用的东西却很少。时间长了，坏处就会慢慢出现。所以再忙也应该好好吃饭。",
+    "questions": [
+      {
+        "id": "l08-q28-1",
+        "prompt": "★ 这段话主要想告诉我们：",
+        "options": [
+          "零食的味道越来越好",
+          "年轻人的工作比以前忙",
+          "做饭时应该少放油和盐",
+          "不应该用零食代替正餐"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Đoạn chỉ nói vị cũng được, không nói ngày càng ngon.",
+          "1": "Bận rộn chỉ là bối cảnh, không phải ý chính, cũng không so với trước.",
+          "2": "Dầu muối nói về đồ ăn vặt, không phải lời dặn khi nấu."
+        },
+        "explanation": "Câu kết **所以再忙也应该好好吃饭** cho ý chính: không nên ăn vặt thay bữa chính.",
+        "theoryTags": [
+          "ZH-VO-L08"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l08-q29",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "一家小饭馆",
+    "passage": "我家附近有一家小饭馆，座位不多，一共只有六张桌子，可是一到吃饭的时间，门口就站着一长排人。老板自己就是厨师，他每天很早就去市场买菜，所以菜和鱼都很新鲜。这里最有名的是西红柿牛肉汤，一大碗只要二十块钱，又香又好喝。老板还有一个习惯：客人点菜太多的时候，他会请客人少点一些。有人问他：\"客人多点菜，你不是能多赚钱吗？\"他笑着说：\"钱当然想赚，可是让客人浪费食物的钱，我不想赚。\"",
+    "questions": [
+      {
+        "id": "l08-q29-1",
+        "prompt": "★ 这家饭馆的菜为什么新鲜？",
+        "options": [
+          "老板每天很早去市场买菜",
+          "饭馆自己种菜、养鱼",
+          "客人很少，菜剩得不多",
+          "市场就开在饭馆里面"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Bài không nói quán tự trồng rau, nuôi cá.",
+          "2": "Quán rất đông, người xếp hàng dài.",
+          "3": "Ông chủ phải đi chợ, chợ không nằm trong quán."
+        },
+        "explanation": "他每天很早就去市场买菜，所以菜和鱼都很新鲜.",
+        "theoryTags": [
+          "ZH-VO-L08"
+        ]
+      },
+      {
+        "id": "l08-q29-2",
+        "prompt": "★ 关于西红柿牛肉汤，可以知道什么？",
+        "options": [
+          "价格很高",
+          "味道很酸，很多人不喜欢",
+          "分量大，价格不高",
+          "只有周末才能喝到"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Một bát to chỉ 20 tệ, không đắt.",
+          "1": "Bài khen thơm và ngon, là món nổi tiếng nhất.",
+          "3": "Bài không nói chỉ bán cuối tuần."
+        },
+        "explanation": "**一大碗**只要二十块钱: lượng nhiều mà giá rẻ.",
+        "theoryTags": [
+          "ZH-GR-NUM-ADJ-MW-L08"
+        ]
+      },
+      {
+        "id": "l08-q29-3",
+        "prompt": "★ 老板最后那句话是什么意思？",
+        "options": [
+          "他不需要赚钱",
+          "他不希望客人浪费食物",
+          "他觉得菜卖得太便宜了",
+          "他不欢迎点菜少的客人"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Ông nói tiền thì dĩ nhiên muốn kiếm.",
+          "2": "Không bàn đến việc giá rẻ hay đắt.",
+          "3": "Ngược lại, ông khuyên khách gọi bớt."
+        },
+        "explanation": "钱当然想赚，可是……浪费食物的钱，我不想赚: ông không muốn khách gọi thừa rồi bỏ phí.",
+        "theoryTags": [
+          "ZH-VO-L08"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l08-q30",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "中国人很重视跟家人一起吃饭。每到过节，一家人常常聚在一起，[1]。中秋节的晚上，大家一边看月亮，一边吃月饼。月饼的味道很多样，有甜的，也有咸的，[2]。不过月饼好吃是好吃，[3]，所以一次不能吃得太多。很多人喜欢一边喝茶一边吃，[4]。",
+    "options": [
+      "就是里面的糖和油太多了",
+      "这样吃起来就没有那么甜了",
+      "做一大桌子好菜",
+      "每个人都能找到自己喜欢的那一种"
+    ],
+    "answers": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "explanation": "[1] cả nhà tụ họp rồi cùng làm gì → 做一大桌子好菜. [2] nhiều vị (ngọt, mặn) → ai cũng tìm được loại mình thích. [3] khung **好吃是好吃，就是……** cần một điểm trừ, khớp với câu sau \"không thể ăn nhiều\". [4] vừa uống trà vừa ăn → như vậy bớt ngọt.",
+    "theoryTags": [
+      "ZH-GR-SHI-JIUSHI-L08",
+      "ZH-GR-NUM-ADJ-MW-L08",
+      "ZH-VO-L08"
+    ]
+  },
+  {
+    "id": "l08-q31",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "排队",
+    "sampleAnswers": [
+      "很多人在排队买早餐。",
+      "大家正在餐厅门口排队。",
+      "买小吃的人很多，他们排着长长的队。"
+    ],
+    "explanation": "排队 là động từ ly hợp: dùng **在排队 + mục đích** hoặc **排着……队**, không đặt tân ngữ ngay sau 排队.",
+    "theoryTags": [
+      "ZH-SK-WRITE-P1-L08",
+      "ZH-VO-L08"
+    ]
+  },
+  {
+    "id": "l08-q32",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "examPart": "hsk4.writing.W1",
+    "word": "香",
+    "sampleAnswers": [
+      "妈妈做的菜真香啊！",
+      "这碗汤闻起来很香。",
+      "刚烤好的面包又香又好吃。"
+    ],
+    "explanation": "香 là tính từ: **sự vật + 真/很 + 香**, hoặc **又香又……**.",
+    "theoryTags": [
+      "ZH-SK-WRITE-P1-L08",
+      "ZH-VO-L08"
+    ]
+  }
+]

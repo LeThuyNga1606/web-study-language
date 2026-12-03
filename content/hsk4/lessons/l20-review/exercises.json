@@ -1,0 +1,903 @@
+[
+  {
+    "id": "l20-q01",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "重新",
+      "尊重",
+      "否则",
+      "按时",
+      "适应",
+      "竟然"
+    ],
+    "prompt": "医生让他___吃药，一天三次，不能忘了。",
+    "answer": 3,
+    "explanation": "Uống thuốc đúng giờ như đã dặn → **按时**.",
+    "theoryTags": [
+      "ZH-GR-TIME-ADV-L03",
+      "ZH-VO-L20"
+    ]
+  },
+  {
+    "id": "l20-q02",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "重新",
+      "尊重",
+      "否则",
+      "按时",
+      "适应",
+      "竟然"
+    ],
+    "prompt": "这篇作文的问题太多了，请你___写一遍。",
+    "answer": 0,
+    "explanation": "Làm lại từ đầu, đứng trước động từ → **重新**.",
+    "theoryTags": [
+      "ZH-GR-FREQUENCY-L02",
+      "ZH-GR-ADV-REVIEW-L20"
+    ]
+  },
+  {
+    "id": "l20-q03",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "重新",
+      "尊重",
+      "否则",
+      "按时",
+      "适应",
+      "竟然"
+    ],
+    "prompt": "他学汉语还不到一年，___能看懂中文报纸了，真让人吃惊。",
+    "answer": 5,
+    "explanation": "Vế sau 真让人吃惊 cho thấy điều ngoài dự đoán → **竟然**.",
+    "theoryTags": [
+      "ZH-GR-TONE-ADV-L14",
+      "ZH-GR-ADV-REVIEW-L20"
+    ]
+  },
+  {
+    "id": "l20-q04",
+    "type": "word_bank_fill",
+    "skill": "grammar",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "重新",
+      "尊重",
+      "否则",
+      "按时",
+      "适应",
+      "竟然"
+    ],
+    "prompt": "大家最好早点儿出发，___很可能赶不上飞机。",
+    "answer": 2,
+    "explanation": "Việc nên làm, rồi đến hậu quả nếu không làm → **否则**.",
+    "theoryTags": [
+      "ZH-GR-FOUZE-L06",
+      "ZH-GR-COMPLEX-SENT-L20"
+    ]
+  },
+  {
+    "id": "l20-q05",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "重新",
+      "尊重",
+      "否则",
+      "按时",
+      "适应",
+      "竟然"
+    ],
+    "prompt": "刚到北方的时候，我很不___这里的气候，常常感冒。",
+    "answer": 4,
+    "explanation": "Thích nghi với khí hậu → **适应** + 气候.",
+    "theoryTags": [
+      "ZH-VO-L20",
+      "ZH-VO-L18"
+    ]
+  },
+  {
+    "id": "l20-q06",
+    "type": "word_bank_fill",
+    "skill": "grammar",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "恐怕",
+      "到底",
+      "来不及",
+      "打折",
+      "适合",
+      "顺便"
+    ],
+    "prompt": "A：电影七点就开始了，我们吃了饭再去吧？\nB：___了，买点儿面包路上吃吧。",
+    "answer": 2,
+    "explanation": "Không còn đủ thời gian để ăn → **来不及了**.",
+    "theoryTags": [
+      "ZH-GR-LAIDEJI-L07",
+      "ZH-GR-COMP-PATTERN-L20"
+    ]
+  },
+  {
+    "id": "l20-q07",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "恐怕",
+      "到底",
+      "来不及",
+      "打折",
+      "适合",
+      "顺便"
+    ],
+    "prompt": "A：你看我穿这件红色的毛衣怎么样？\nB：不错，这个颜色很___你。",
+    "answer": 4,
+    "explanation": "Cần động từ mang tân ngữ 你, nghĩa hợp với ai → **适合**.",
+    "theoryTags": [
+      "ZH-VO-L20",
+      "ZH-VO-L04"
+    ]
+  },
+  {
+    "id": "l20-q08",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "恐怕",
+      "到底",
+      "来不及",
+      "打折",
+      "适合",
+      "顺便"
+    ],
+    "prompt": "A：明天下午的活动你能参加吗？\nB：___不行，我得去机场接人。",
+    "answer": 0,
+    "explanation": "Nói giảm khi báo điều không như mong muốn → **恐怕不行**.",
+    "theoryTags": [
+      "ZH-GR-YEXU-KONGPA-L06",
+      "ZH-GR-ADV-REVIEW-L20"
+    ]
+  },
+  {
+    "id": "l20-q09",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "恐怕",
+      "到底",
+      "来不及",
+      "打折",
+      "适合",
+      "顺便"
+    ],
+    "prompt": "A：我下楼扔垃圾，一会儿就回来。\nB：那你___帮我买瓶水吧。",
+    "answer": 5,
+    "explanation": "Nhân tiện đang xuống lầu thì làm thêm việc khác → **顺便**.",
+    "theoryTags": [
+      "ZH-VO-L09",
+      "ZH-GR-ADV-REVIEW-L20"
+    ]
+  },
+  {
+    "id": "l20-q10",
+    "type": "word_bank_fill",
+    "skill": "vocabulary",
+    "difficulty": 2,
+    "examPart": "hsk4.reading.R1",
+    "bank": [
+      "恐怕",
+      "到底",
+      "来不及",
+      "打折",
+      "适合",
+      "顺便"
+    ],
+    "prompt": "A：你一会儿说去，一会儿说不去，___去不去？\nB：好吧，我去。",
+    "answer": 1,
+    "explanation": "Hỏi dồn cho rõ trong câu A不A → **到底**.",
+    "theoryTags": [
+      "ZH-GR-TONE-ADV-L14",
+      "ZH-GR-ADV-REVIEW-L20"
+    ]
+  },
+  {
+    "id": "l20-q11",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文一",
+    "passage": "很多人觉得学外语最难的是记生词。其实，比记生词更难的是坚持。有的人开始时每天学三个小时，可是几天以后就放弃了；有的人每天只学二十分钟，却能一直学下去，最后进步反而更大。",
+    "questions": [
+      {
+        "id": "l20-q11-1",
+        "prompt": "★ 这段话主要想说明：",
+        "options": [
+          "学外语要每天学三个小时",
+          "记生词是最难的事",
+          "坚持比一次学很久更重要",
+          "学得越少进步越大"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Người học ba tiếng một ngày trong đoạn lại bỏ cuộc sau vài ngày.",
+          "1": "Đoạn văn bác lại ý này bằng 其实.",
+          "3": "Ý đúng là học đều đặn, không phải học càng ít càng tốt."
+        },
+        "explanation": "Câu chủ đề nằm sau **其实**: khó hơn nhớ từ là **坚持**.",
+        "theoryTags": [
+          "ZH-GR-COMPLEX-SENT-L20",
+          "ZH-GR-QUE-L16"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l20-q12",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文二",
+    "passage": "本图书馆从下个月起，开门时间由原来的上午九点提前到八点，关门时间不变。另外，周末来看书的人比较多，请大家不要用书包占座位。离开超过半个小时的，请把自己的东西带走。",
+    "questions": [
+      {
+        "id": "l20-q12-1",
+        "prompt": "★ 根据这段话，下个月开始：",
+        "options": [
+          "图书馆开门更早了",
+          "图书馆关门更晚了",
+          "周末图书馆不开门",
+          "离开座位就要带走东西"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "关门时间不变: giờ đóng cửa không đổi.",
+          "2": "Đoạn chỉ nói cuối tuần đông người đến đọc.",
+          "3": "Chỉ khi rời đi quá nửa tiếng mới phải mang đồ theo."
+        },
+        "explanation": "**提前到八点**: mở cửa sớm hơn một tiếng.",
+        "theoryTags": [
+          "ZH-GR-PREP-REVIEW-L20",
+          "ZH-GR-ZI-YOU-L07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l20-q13",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文三",
+    "passage": "一项调查发现，在这个城市，百分之六十的年轻人每天花在路上的时间超过一个小时。他们当中，大约三分之一的人会利用这段时间听新闻或者学外语，其他人大多在看视频、玩儿游戏。",
+    "questions": [
+      {
+        "id": "l20-q13-1",
+        "prompt": "★ 根据这段话，可以知道：",
+        "options": [
+          "所有年轻人都在路上学外语",
+          "大部分年轻人每天在路上超过一个小时",
+          "大部分年轻人在路上学外语",
+          "年轻人在路上的时间都不到一个小时"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Chỉ khoảng một phần ba (trong số đi đường lâu) nghe tin hoặc học ngoại ngữ.",
+          "2": "Một phần ba không phải đa số.",
+          "3": "Trái với con số 超过一个小时."
+        },
+        "explanation": "**百分之六十** là quá nửa, tức phần lớn.",
+        "theoryTags": [
+          "ZH-GR-NUM-MW-L20",
+          "ZH-GR-NUMBERS-L19"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l20-q14",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文四",
+    "passage": "小陈毕业以后在一家公司找到了工作。刚开始，他对什么都不熟悉，经常出错。他的经理姓高，对工作要求很严格，可是从来不当着别人的面批评他，而是下班后耐心地告诉他应该怎么改。半年以后，小陈不仅能自己完成任务，还常常帮助新来的同事。他说，是高经理让他明白了：批评人的时候，也应该尊重对方。",
+    "questions": [
+      {
+        "id": "l20-q14-1",
+        "prompt": "★ 高经理批评小陈的方式是：",
+        "options": [
+          "开会时当着大家批评他",
+          "从来不指出他的问题",
+          "下班后耐心地告诉他怎么改",
+          "让别的同事去告诉他"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Đoạn nói 从来不当着别人的面批评.",
+          "1": "Giám đốc vẫn chỉ ra cách sửa.",
+          "3": "Đoạn không nhắc việc nhờ người khác nói."
+        },
+        "explanation": "Khung **从来不…，而是…** cho biết cách làm thật.",
+        "theoryTags": [
+          "ZH-GR-BUSHI-ERSHI-L09",
+          "ZH-GR-COMPLEX-SENT-L20"
+        ]
+      },
+      {
+        "id": "l20-q14-2",
+        "prompt": "★ 小陈从这件事中明白了什么？",
+        "options": [
+          "批评别人时要尊重对方",
+          "工作要求不应该太严格",
+          "新同事不需要帮助",
+          "毕业后找工作很难"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đoạn không chê việc yêu cầu nghiêm.",
+          "2": "Trái lại, anh ấy thường giúp đồng nghiệp mới.",
+          "3": "Đoạn không nói tìm việc khó."
+        },
+        "explanation": "Câu cuối nêu trực tiếp điều anh ấy hiểu ra.",
+        "theoryTags": [
+          "ZH-GR-SHI-RANG-L01",
+          "ZH-VO-L20"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l20-q15",
+    "type": "reading_passage",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R2",
+    "title": "短文五",
+    "passage": "以前，爷爷最不喜欢在网上买东西。他总说：“看不见、摸不着，买回来不合适怎么办？”去年冬天下了很大的雪，出门很不方便，我只好帮他在网上买米和菜。东西很快就送到了家门口，又新鲜又便宜。从那以后，爷爷竟然自己学起网购来了。现在他买得比我还多，有时候连牙膏、毛巾也要在网上买。",
+    "questions": [
+      {
+        "id": "l20-q15-1",
+        "prompt": "★ 爷爷以前为什么不喜欢网购？",
+        "options": [
+          "他觉得网上的东西太贵",
+          "他怕买到不合适的东西",
+          "他出门很不方便",
+          "送东西的时间太长"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Ông không nói về giá.",
+          "2": "Ra ngoài bất tiện là do trận tuyết, không phải lý do ông ghét mua trên mạng.",
+          "3": "Hàng được giao rất nhanh."
+        },
+        "explanation": "Lời ông: **买回来不合适怎么办**.",
+        "theoryTags": [
+          "ZH-GR-RHETORICAL-QW-L17",
+          "ZH-VO-L04"
+        ]
+      },
+      {
+        "id": "l20-q15-2",
+        "prompt": "★ 关于爷爷，现在可以知道：",
+        "options": [
+          "他还是不相信网购",
+          "他只在下雪天网购",
+          "他常让“我”帮他买毛巾",
+          "他很喜欢在网上买东西"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Ông đã tự học mua hàng trên mạng.",
+          "1": "Trận tuyết chỉ là lần đầu.",
+          "2": "Ông tự mua, thậm chí cả kem đánh răng, khăn mặt."
+        },
+        "explanation": "**买得比我还多** và **连…也…** cho thấy ông rất thích mua trên mạng.",
+        "theoryTags": [
+          "ZH-GR-LIAN-GENG-L08",
+          "ZH-GR-TONE-ADV-L14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l20-q16",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 3,
+    "examPart": "hsk4.reading.R3",
+    "passage": "很多人想锻炼身体，却总是说没有时间。其实，锻炼不一定要去健身房，[1]。比如上下班的时候，如果路不远，可以走路去；到了公司，也可以不坐电梯走楼梯。刚开始可能会觉得累，[2]。只要坚持几个星期，你就会发现，自己不仅睡得比以前好了，[3]。",
+    "options": [
+      "但是过一段时间就习惯了",
+      "工作时的精神也更好了",
+      "生活中到处都是锻炼的机会"
+    ],
+    "answers": [
+      2,
+      0,
+      1
+    ],
+    "explanation": "Chỗ [1]: sau \"không nhất thiết đến phòng tập\" là ý thay thế, và câu 比如 phía sau nêu ví dụ cho **机会**. Chỗ [2]: sau **刚开始可能…** là vế chuyển ý **但是…就…**. Chỗ [3]: vế trước có **不仅** nên vế này có **也**.",
+    "theoryTags": [
+      "ZH-GR-COMPLEX-SENT-L20",
+      "ZH-SK-READ-P3-L12"
+    ]
+  },
+  {
+    "id": "l20-q17",
+    "type": "passage_sentence_fill",
+    "skill": "reading",
+    "difficulty": 4,
+    "examPart": "hsk4.reading.R3",
+    "passage": "我和妻子第一次租房子的时候，只看价格，别的都没考虑。那间房子便宜是便宜，[1]，每天上班要花两个小时。后来我们决定搬家。这次我们先把要求写下来：首先要离公司近，[2]。看了十来套房子以后，终于找到了一套满意的。虽然房租比原来高一些，[3]。这件事让我们明白，做决定以前一定要想清楚自己最需要什么，[4]。",
+    "options": [
+      "但是每天能多睡一个小时，我们觉得很值得",
+      "就是离公司太远了",
+      "否则很容易后悔",
+      "其次周围买东西要方便"
+    ],
+    "answers": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "explanation": "Chỗ [1]: khung **X是X，就是…**. Chỗ [2]: có **首先** thì tiếp theo là **其次**. Chỗ [3]: **虽然…但是…**. Chỗ [4]: sau việc **一定要** làm là hậu quả nếu không làm, mở bằng **否则**.",
+    "theoryTags": [
+      "ZH-GR-COMPLEX-SENT-L20",
+      "ZH-GR-SHI-JIUSHI-L08",
+      "ZH-GR-SHOUXIAN-L02",
+      "ZH-GR-FOUZE-L06"
+    ]
+  },
+  {
+    "id": "l20-q18",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "放好",
+      "护照和机票",
+      "请你",
+      "把"
+    ],
+    "accepted": [
+      [
+        "请你",
+        "把",
+        "护照和机票",
+        "放好"
+      ]
+    ],
+    "explanation": "Khung **请你 + 把 + O + V + bổ ngữ**: 请你把护照和机票放好。",
+    "theoryTags": [
+      "ZH-GR-SPECIAL-SENT-L20",
+      "ZH-GR-BA-ADVERBIAL-L04"
+    ]
+  },
+  {
+    "id": "l20-q19",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "弟弟",
+      "骑走了",
+      "我的自行车",
+      "叫"
+    ],
+    "accepted": [
+      [
+        "我的自行车",
+        "叫",
+        "弟弟",
+        "骑走了"
+      ]
+    ],
+    "explanation": "Bị động: **vật chịu tác động + 叫 + người + V + bổ ngữ**.",
+    "theoryTags": [
+      "ZH-GR-SPECIAL-SENT-L20",
+      "ZH-GR-BEI-JIAO-RANG-L05"
+    ]
+  },
+  {
+    "id": "l20-q20",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 2,
+    "tokens": [
+      "很失望",
+      "让",
+      "他的回答",
+      "大家"
+    ],
+    "accepted": [
+      [
+        "他的回答",
+        "让",
+        "大家",
+        "很失望"
+      ]
+    ],
+    "explanation": "Câu kiêm ngữ: **sự việc + 让 + người + phó từ + tính từ**.",
+    "theoryTags": [
+      "ZH-GR-SPECIAL-SENT-L20",
+      "ZH-GR-SHI-RANG-L01"
+    ]
+  },
+  {
+    "id": "l20-q21",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "增加了",
+      "房租",
+      "百分之十",
+      "跟去年相比，"
+    ],
+    "accepted": [
+      [
+        "跟去年相比，",
+        "房租",
+        "增加了",
+        "百分之十"
+      ],
+      [
+        "房租",
+        "跟去年相比，",
+        "增加了",
+        "百分之十"
+      ]
+    ],
+    "explanation": "**跟…相比** nêu mốc so sánh, sau đó **增加了 + phần tăng thêm**.",
+    "theoryTags": [
+      "ZH-GR-NUM-MW-L20",
+      "ZH-GR-XIANGBI-L19"
+    ]
+  },
+  {
+    "id": "l20-q22",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "坚持",
+      "他",
+      "即使工作再忙，",
+      "每天锻炼身体",
+      "也"
+    ],
+    "accepted": [
+      [
+        "即使工作再忙，",
+        "他",
+        "也",
+        "坚持",
+        "每天锻炼身体"
+      ],
+      [
+        "他",
+        "即使工作再忙，",
+        "也",
+        "坚持",
+        "每天锻炼身体"
+      ]
+    ],
+    "explanation": "**即使…再…，chủ ngữ + 也 + V**: 也 đứng sau chủ ngữ.",
+    "theoryTags": [
+      "ZH-GR-COMPLEX-SENT-L20",
+      "ZH-GR-JISHI-L14"
+    ]
+  },
+  {
+    "id": "l20-q23",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "跟同事",
+      "从来没",
+      "发过脾气",
+      "我"
+    ],
+    "accepted": [
+      [
+        "我",
+        "从来没",
+        "跟同事",
+        "发过脾气"
+      ],
+      [
+        "我",
+        "跟同事",
+        "从来没",
+        "发过脾气"
+      ],
+      [
+        "跟同事",
+        "我",
+        "从来没",
+        "发过脾气"
+      ]
+    ],
+    "explanation": "Phó từ và cụm giới từ đều đứng **trước động từ**: 我从来没跟同事发过脾气。",
+    "theoryTags": [
+      "ZH-GR-PREP-REVIEW-L20",
+      "ZH-GR-TIME-ADV-L03"
+    ]
+  },
+  {
+    "id": "l20-q24",
+    "type": "reorder",
+    "skill": "grammar",
+    "difficulty": 3,
+    "tokens": [
+      "这么多菜",
+      "肯定",
+      "我们两个人",
+      "吃不了"
+    ],
+    "accepted": [
+      [
+        "我们两个人",
+        "肯定",
+        "吃不了",
+        "这么多菜"
+      ],
+      [
+        "这么多菜",
+        "我们两个人",
+        "肯定",
+        "吃不了"
+      ]
+    ],
+    "explanation": "Bổ ngữ khả năng **V不了** + số lượng: ăn không hết nhiều thế này.",
+    "theoryTags": [
+      "ZH-GR-COMP-PATTERN-L20",
+      "ZH-GR-DE-BU-LIAO-L05"
+    ]
+  },
+  {
+    "id": "l20-q25",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "word": "擦",
+    "imageAlt": "Một người đàn ông đang lau cửa sổ.",
+    "sampleAnswers": [
+      "他正在认真地擦窗户。",
+      "爸爸把窗户擦得很干净。"
+    ],
+    "explanation": "Tình huống gợi ý (đề thật cho tranh): một người đang lau cửa sổ. An toàn: **S + 正在 + 擦 + O**; nâng cao: **把 + O + 擦得很干净**.",
+    "theoryTags": [
+      "ZH-GR-SPECIAL-SENT-L20",
+      "ZH-SK-WRITE-P1-L00"
+    ]
+  },
+  {
+    "id": "l20-q26",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "word": "抬",
+    "imageAlt": "Hai người đang cùng khiêng một cái bàn.",
+    "sampleAnswers": [
+      "他们两个人正在抬桌子。",
+      "这张桌子太重了，一个人抬不了。"
+    ],
+    "explanation": "Tình huống gợi ý: hai người khiêng bàn. Có thể dùng **正在 + V** hoặc bổ ngữ khả năng **抬不了**.",
+    "theoryTags": [
+      "ZH-GR-COMP-PATTERN-L20",
+      "ZH-SK-WRITE-P1-L05"
+    ]
+  },
+  {
+    "id": "l20-q27",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "word": "扫码",
+    "imageAlt": "Một cô gái dùng điện thoại quét mã để trả tiền ở cửa hàng.",
+    "sampleAnswers": [
+      "她正在用手机扫码付钱。",
+      "在这家商店买东西，扫码就可以付钱。"
+    ],
+    "explanation": "Tình huống gợi ý: quét mã thanh toán. Khung **用 + công cụ** đặt trước hành động.",
+    "theoryTags": [
+      "ZH-GR-PREP-REVIEW-L20",
+      "ZH-SK-WRITE-P1-L00"
+    ]
+  },
+  {
+    "id": "l20-q28",
+    "type": "sentence_with_word",
+    "skill": "writing",
+    "difficulty": 3,
+    "word": "祝贺",
+    "imageAlt": "Một người đang bắt tay chúc mừng bạn mình vừa đoạt giải.",
+    "sampleAnswers": [
+      "祝贺你在比赛中得了第一名！",
+      "大家都向他表示祝贺。"
+    ],
+    "explanation": "Tình huống gợi ý: chúc mừng đoạt giải. **祝贺 + người + (việc)** hoặc **向 + người + 表示祝贺**.",
+    "theoryTags": [
+      "ZH-VO-L20",
+      "ZH-GR-PREP-REVIEW-L20"
+    ]
+  },
+  {
+    "id": "l20-q29",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "A：昨天下午你怎么没在办公室？\nB：我去了___医院，看一个生病的朋友。",
+    "options": [
+      "一顿",
+      "一场",
+      "一幅",
+      "一趟"
+    ],
+    "answer": 3,
+    "optionNotes": {
+      "0": "顿 dùng cho bữa ăn, trận mắng.",
+      "1": "场 dùng cho trận mưa, trận ốm, trận đấu.",
+      "2": "幅 là lượng từ của tranh."
+    },
+    "explanation": "Một chuyến đi → **去了一趟医院**.",
+    "theoryTags": [
+      "ZH-GR-NUM-MW-L20",
+      "ZH-GR-CLF-CHANG-DUN-TANG-L06"
+    ]
+  },
+  {
+    "id": "l20-q30",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "这么简单的道理，___你不明白吗？",
+    "options": [
+      "难道",
+      "到底",
+      "究竟",
+      "多么"
+    ],
+    "answer": 0,
+    "optionNotes": {
+      "1": "到底 không dùng trong câu hỏi kết thúc bằng 吗.",
+      "2": "究竟 cũng không đi với 吗.",
+      "3": "多么 dùng trong câu cảm thán, đi trước tính từ."
+    },
+    "explanation": "Câu phản vấn **难道…吗**: lẽ nào bạn không hiểu.",
+    "theoryTags": [
+      "ZH-GR-ADV-REVIEW-L20",
+      "ZH-GR-NANDAO-L14"
+    ]
+  },
+  {
+    "id": "l20-q31",
+    "type": "single_choice",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "选出正确的句子：",
+    "options": [
+      "我明天要见面一位老朋友。",
+      "我明天要跟一位老朋友见面。",
+      "我明天要见面跟一位老朋友。",
+      "我跟明天要一位老朋友见面。"
+    ],
+    "answer": 1,
+    "optionNotes": {
+      "0": "见面 không mang tân ngữ.",
+      "2": "Cụm 跟 + người phải đứng trước 见面.",
+      "3": "跟 bị tách khỏi người đi cùng nó."
+    },
+    "explanation": "Động từ ly hợp: **跟 + người + 见面**.",
+    "theoryTags": [
+      "ZH-GR-VN-ERRORS-L20",
+      "ZH-VO-L00"
+    ]
+  },
+  {
+    "id": "l20-q32",
+    "type": "multi_choice",
+    "skill": "grammar",
+    "difficulty": 4,
+    "prompt": "下面哪些句子是正确的？（多选）",
+    "options": [
+      "他把房间收拾得干干净净的。",
+      "这个电影我看不懂得。",
+      "不管多忙，他都给家里打电话。",
+      "今天比昨天很冷。",
+      "老师表扬他主动帮助同学。"
+    ],
+    "answers": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Câu 把 có bổ ngữ trạng thái, câu **不管多…都…** và câu kiêm ngữ **表扬 + người + V** đều đúng. \"看不懂得\" thừa 得 (phải là 看不懂). \"比昨天很冷\" sai vì câu 比 không dùng 很.",
+    "theoryTags": [
+      "ZH-GR-VN-ERRORS-L20",
+      "ZH-GR-SPECIAL-SENT-L20",
+      "ZH-GR-WULUN-BUGUAN-L12",
+      "ZH-GR-BIAOYANG-L02"
+    ]
+  },
+  {
+    "id": "l20-q33",
+    "type": "true_false",
+    "skill": "grammar",
+    "difficulty": 3,
+    "statement": "「我差点儿没赶上火车。」的意思是：我最后赶上火车了。",
+    "answer": true,
+    "explanation": "Việc mong muốn (kịp tàu) + **差点儿没** = suýt không được, tức là **đã kịp**.",
+    "theoryTags": [
+      "ZH-GR-ADV-REVIEW-L20",
+      "ZH-GR-QIANWAN-CHADIAN-L07"
+    ]
+  },
+  {
+    "id": "l20-q34",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "difficulty": 3,
+    "prompt": "___天气好不好，爷爷每天早上都去公园散步。（填一个连词）",
+    "accepted": [
+      "不管",
+      "无论",
+      "不论"
+    ],
+    "explanation": "Sau chỗ trống là dạng **A不A** và vế sau có **都** → **不管 / 无论 / 不论**.",
+    "theoryTags": [
+      "ZH-GR-COMPLEX-SENT-L20",
+      "ZH-GR-WULUN-BUGUAN-L12"
+    ]
+  },
+  {
+    "id": "l20-q35",
+    "type": "short_writing",
+    "skill": "writing",
+    "difficulty": 4,
+    "prompt": "请以“一件让我改变看法的事”为题，写一段话，不少于80字。",
+    "minChars": 80,
+    "requiredPoints": [
+      "Nói rõ trước đây bạn nghĩ thế nào",
+      "Kể sự việc khiến bạn đổi ý",
+      "Nêu suy nghĩ hiện nay (nên dùng 本来 / 原来, 让, 不是…而是…)"
+    ],
+    "modelAnswers": [
+      {
+        "band": 8,
+        "text": "我本来觉得打扫房间是一件很无聊的事，所以屋子里总是很乱。有一次，朋友来我家玩儿，找了半天也没找到可以坐的地方，我感到十分不好意思。那天晚上，我把房间从里到外收拾了一遍。看着干净的屋子，我的心情也好了起来。原来，打扫不是浪费时间，而是让生活更舒服的好办法。现在我每个周末都按时打扫房间。",
+        "notes": "Đủ ba ý theo trình tự **trước đây → sự việc → hiện nay**; dùng **本来**, câu **把** có bổ ngữ động lượng, **原来**, **不是…而是…**; hơn 100 chữ."
+      }
+    ],
+    "theoryTags": [
+      "ZH-GR-COMPLEX-SENT-L20",
+      "ZH-GR-SPECIAL-SENT-L20",
+      "ZH-VO-L20"
+    ]
+  }
+]

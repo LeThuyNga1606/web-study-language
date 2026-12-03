@@ -1,0 +1,807 @@
+[
+  {
+    "id": "ZH-GR-BURU-L19",
+    "lessonId": "l19-science",
+    "kind": "grammar",
+    "group": "Câu so sánh (比较句)",
+    "title": "A不如B（+ tính từ）— A không bằng B",
+    "anchor": "so-sanh-buru",
+    "summary": "**A不如B** nghĩa là A kém B. Có thể thêm **（这么 / 那么）+ tính từ** để nói kém ở mặt nào: 走路不如骑车快.",
+    "intro": "Tiếng Việt nói \"A không **nhanh** bằng B\", tính từ nằm **giữa**. Tiếng Trung đặt **B ngay sau 不如**, còn tính từ xuống **cuối câu**. Nắm đúng trật tự này là làm được câu sắp xếp từ dạng so sánh.",
+    "forms": [
+      {
+        "label": "Không bằng (nói chung)",
+        "pattern": "A + 不如 + B"
+      },
+      {
+        "label": "Không bằng ở một mặt",
+        "pattern": "A + 不如 + B + (这么 / 那么) + tính từ"
+      },
+      {
+        "label": "So cách làm một việc",
+        "pattern": "A + V + 得 + 不如 + B (+ tính từ)"
+      },
+      {
+        "label": "Chi bằng (đề nghị)",
+        "pattern": "（……，）不如 + cụm động từ"
+      }
+    ],
+    "usage": [
+      "**A不如B** đã hàm ý B tốt hơn: 我的汉语不如他 = tiếng Trung của tôi không bằng anh ấy.",
+      "Tính từ đi sau thường mang nghĩa **tích cực hoặc được mong muốn**: 好, 高, 快, 方便, 舒服, 有效. Ít khi nói 他不如我矮.",
+      "**这么 / 那么** có thể thêm trước tính từ: 这里不如北京那么热闹.",
+      "Từ chỉ thời gian, mức độ chênh lệch đứng **trước 不如**: 现在不如以前, 远远不如 (kém xa).",
+      "Khi mở đầu vế đề nghị, **不如** nghĩa là \"chi bằng, hay là\": 今天太累了，不如明天再去吧.",
+      "Câu quen thuộc: **百闻不如一见** (trăm nghe không bằng một thấy)."
+    ],
+    "examples": [
+      {
+        "text": "走路不如坐地铁快。",
+        "pinyin": "Zǒulù bùrú zuò dìtiě kuài.",
+        "translation": "Đi bộ không nhanh bằng đi tàu điện ngầm."
+      },
+      {
+        "text": "这台旧电脑的速度不如那台新的。",
+        "pinyin": "Zhè tái jiù diànnǎo de sùdù bùrú nà tái xīn de.",
+        "translation": "Tốc độ máy tính cũ này không bằng cái mới kia."
+      },
+      {
+        "text": "我做饭做得不如妈妈好吃。",
+        "pinyin": "Wǒ zuò fàn zuò de bùrú māma hǎochī.",
+        "translation": "Tôi nấu ăn không ngon bằng mẹ."
+      },
+      {
+        "text": "这种方法远远不如那种有效。",
+        "pinyin": "Zhè zhǒng fāngfǎ yuǎnyuǎn bùrú nà zhǒng yǒuxiào.",
+        "translation": "Cách này kém hiệu quả hơn cách kia rất nhiều."
+      },
+      {
+        "text": "外面下雨了，不如在家看电影吧。",
+        "pinyin": "Wàimiàn xià yǔ le, bùrú zài jiā kàn diànyǐng ba.",
+        "translation": "Ngoài trời mưa rồi, chi bằng ở nhà xem phim.",
+        "note": "不如 = chi bằng"
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "不如 và 没有",
+        "text": "**A没有B（那么）+ tính từ** gần như đồng nghĩa: 今天没有昨天那么冷. Khác ở chỗ **不如** có thể dùng không cần tính từ (我不如他), còn **没有** trong câu so sánh thường phải có phần nói rõ so về mặt nào."
+      },
+      {
+        "title": "不如 và 不比",
+        "text": "**A不比B + tính từ** là phủ nhận \"A hơn B\", A có thể **bằng** B: 他不比我高. **A不如B高** thì chắc chắn A thấp hơn."
+      },
+      {
+        "title": "不如 (so sánh) và 不如 (đề nghị)",
+        "text": "So sánh: hai đối tượng **A** và **B** đều được nêu. Đề nghị: **不如** đứng trước việc nên làm, cuối câu hay có **吧**."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "我不如高他。",
+        "right": "我不如他高。",
+        "explain": "Người Việt đặt tính từ ngay sau phần \"không\" (không cao bằng). Trong tiếng Trung, **đối tượng được so (他)** đứng ngay sau 不如, tính từ ở cuối."
+      },
+      {
+        "wrong": "这个手机不如那个很好。",
+        "right": "这个手机不如那个好。",
+        "explain": "Câu so sánh không dùng **很, 非常** trước tính từ; chỉ có thể thêm 这么 / 那么."
+      },
+      {
+        "wrong": "今天不如昨天更热。",
+        "right": "今天不如昨天热。",
+        "explain": "**更** dùng với 比 (昨天比今天更热), không đi trong khung A不如B + tính từ kiểu này."
+      },
+      {
+        "wrong": "他跑得快不如我。",
+        "right": "他跑得不如我快。",
+        "explain": "Với động từ có bổ ngữ **得**, đặt **不如 + B** sau 得 rồi mới đến tính từ."
+      }
+    ],
+    "examTip": "**Nghe**: nghe **A不如B** phải đảo ngay trong đầu thành **B hơn A**. Đáp án đúng thường viết lại bằng 比: 坐车不如走路快 → 走路比坐车快.",
+    "scoringPhrases": [
+      "在家待着不如出去走走。",
+      "百闻不如一见。"
+    ],
+    "quiz": [
+      {
+        "id": "l19-tq-01",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "选择语序正确的句子。",
+        "options": [
+          "我哥哥高不如我爸爸。",
+          "我哥哥不如高我爸爸。",
+          "我哥哥不如我爸爸高。",
+          "我哥哥不如我爸爸很高。"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Tính từ không đứng trước 不如.",
+          "1": "Đối tượng được so phải đứng ngay sau 不如, trước tính từ.",
+          "3": "Câu so sánh không dùng 很."
+        },
+        "explanation": "Trật tự: **A + 不如 + B + tính từ**.",
+        "theoryTags": [
+          "ZH-GR-BURU-L19"
+        ]
+      },
+      {
+        "id": "l19-tq-02",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "「坐公共汽车不如骑车快。」 是什么意思？",
+        "options": [
+          "坐公共汽车比骑车快。",
+          "骑车比坐公共汽车快。",
+          "坐车和骑车一样快。",
+          "坐车和骑车都不快。"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Ngược nghĩa: 不如 cho biết vế trước kém hơn.",
+          "2": "不如 khẳng định có chênh lệch.",
+          "3": "Câu chỉ so sánh, không nói cả hai đều chậm."
+        },
+        "explanation": "**A不如B快** = **B比A快**.",
+        "theoryTags": [
+          "ZH-GR-BURU-L19"
+        ]
+      },
+      {
+        "id": "l19-tq-03",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu 「今天天气很好，不如我们去爬山吧。」, 不如 mang nghĩa \"không bằng chúng ta\".",
+        "answer": false,
+        "explanation": "Ở đây **不如** mở đầu lời đề nghị, nghĩa là \"chi bằng, hay là\".",
+        "theoryTags": [
+          "ZH-GR-BURU-L19"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-XIANGBI-L19",
+    "lessonId": "l19-science",
+    "kind": "grammar",
+    "group": "Câu so sánh (比较句)",
+    "title": "跟……相比 — so với…",
+    "anchor": "so-sanh-gen-xiangbi",
+    "summary": "**跟 / 和 / 与 B 相比，A……**: nêu mốc so sánh trước, vế sau nhận xét về A bằng 更, 多了, 一些 hoặc số liệu.",
+    "intro": "Giống \"so với B thì A…\" của tiếng Việt, nhưng tiếng Trung cần **đủ hai mảnh**: giới từ **跟 / 和 / 与** đứng trước B và **相比** đứng sau B. Khuôn này rất tiện khi nói về số liệu, thay đổi theo thời gian.",
+    "forms": [
+      {
+        "label": "Cơ bản",
+        "pattern": "跟 / 和 / 与 + B + 相比，A + (更 / 比较) + tính từ"
+      },
+      {
+        "label": "Có mức chênh",
+        "pattern": "跟 + B + 相比，A + tính từ + 多了 / 一些 / 一点儿"
+      },
+      {
+        "label": "Số liệu",
+        "pattern": "与 + mốc cũ + 相比，…… 增加了 / 减少了 + số"
+      },
+      {
+        "label": "Nối với câu trước",
+        "pattern": "（câu nêu B。）相比之下，A……"
+      }
+    ],
+    "usage": [
+      "**与** trang trọng hơn **跟 / 和**, hay gặp trong bài đọc, báo cáo.",
+      "Chủ ngữ A có thể đứng **trước** cả khung: 现在的手机跟以前的相比，作用大多了.",
+      "Vế nhận xét **không cần 比** nữa: dùng 更, 比较, tính từ + 多了, 要……一些.",
+      "So hai thứ cùng loại: **giá** với giá, **thời điểm** với thời điểm. Có thể nói gọn: 跟他相比，我的汉语差得远.",
+      "**相比之下** (so ra thì) đứng đầu câu sau khi B đã được nhắc ở trước.",
+      "Khẩu ngữ cũng nói **和……比起来** với nghĩa tương tự."
+    ],
+    "examples": [
+      {
+        "text": "跟以前相比，现在上网方便多了。",
+        "pinyin": "Gēn yǐqián xiāngbǐ, xiànzài shàngwǎng fāngbiàn duō le.",
+        "translation": "So với trước đây, bây giờ lên mạng tiện hơn nhiều."
+      },
+      {
+        "text": "跟纸书相比，电子书更便于带在身上。",
+        "pinyin": "Gēn zhǐshū xiāngbǐ, diànzǐshū gèng biànyú dài zài shēnshang.",
+        "translation": "So với sách giấy, sách điện tử tiện mang theo hơn."
+      },
+      {
+        "text": "与去年相比，今年的人数增加了百分之十。",
+        "pinyin": "Yǔ qùnián xiāngbǐ, jīnnián de rénshù zēngjiāle bǎi fēnzhī shí.",
+        "translation": "So với năm ngoái, số người năm nay tăng 10%."
+      },
+      {
+        "text": "这种材料和普通塑料相比，要轻一些。",
+        "pinyin": "Zhè zhǒng cáiliào hé pǔtōng sùliào xiāngbǐ, yào qīng yìxiē.",
+        "translation": "Vật liệu này so với nhựa thường thì nhẹ hơn một chút."
+      },
+      {
+        "text": "坐火车要十个小时。相比之下，坐飞机快得多。",
+        "pinyin": "Zuò huǒchē yào shí ge xiǎoshí. Xiāngbǐ zhīxià, zuò fēijī kuài de duō.",
+        "translation": "Đi tàu mất mười tiếng. So ra thì đi máy bay nhanh hơn nhiều."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "跟……相比 và 比",
+        "text": "**A比B + tính từ** gói gọn trong một câu. **跟B相比，A……** tách thành khung và nhận xét, nên vế sau tự do hơn (更喜欢…, 增加了…, 有很大区别)."
+      },
+      {
+        "title": "跟……相比 và 跟……一样 / 相同",
+        "text": "**跟……相比** mở đầu một nhận xét so sánh, thường chỉ ra điểm **khác**; **跟……一样 / 相同** nói **giống nhau**."
+      },
+      {
+        "title": "相比 và 区别",
+        "text": "**相比** là việc đem so; **区别** là sự khác nhau tìm ra: 跟旧的相比，新的有什么区别？"
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "相比跟以前，现在方便多了。",
+        "right": "跟以前相比，现在方便多了。",
+        "explain": "Trật tự cố định: **跟 + B + 相比**. Đừng đưa 相比 lên đầu theo thói quen nói \"so với\" của tiếng Việt."
+      },
+      {
+        "wrong": "跟他相比，我比他很高。",
+        "right": "跟他相比，我比较高。",
+        "explain": "Đã có khung 相比 thì vế sau không lặp **比他**; câu 比 cũng không dùng 很."
+      },
+      {
+        "wrong": "跟北京相比，河内很热多了。",
+        "right": "跟北京相比，河内热多了。",
+        "explain": "**多了** đã chỉ mức chênh lớn, không thêm 很 trước tính từ."
+      },
+      {
+        "wrong": "他的房间相比我的房间大。",
+        "right": "跟我的房间相比，他的房间更大。",
+        "explain": "相比 không đứng giữa A và B như 比; phải có 跟 / 和 / 与."
+      }
+    ],
+    "examTip": "**Đọc phần 3**: câu bắt đầu bằng **相比之下** phải đứng **sau** câu đã giới thiệu đối tượng còn lại. Dùng dấu hiệu này để chọn câu cho chỗ trống.",
+    "scoringPhrases": [
+      "跟以前相比，现在的生活方便多了。",
+      "相比之下，我更喜欢这个办法。"
+    ],
+    "quiz": [
+      {
+        "id": "l19-tq-04",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "___去年相比，今年冬天暖和多了。",
+        "options": [
+          "对",
+          "把",
+          "从",
+          "跟"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "对 chỉ đối tượng của thái độ, không tạo khung với 相比.",
+          "1": "把 dùng cho câu xử lý tân ngữ.",
+          "2": "从 chỉ điểm xuất phát, không đi với 相比."
+        },
+        "explanation": "Khung **跟……相比**.",
+        "theoryTags": [
+          "ZH-GR-XIANGBI-L19"
+        ]
+      },
+      {
+        "id": "l19-tq-05",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "跟走路相比，骑车___。",
+        "options": [
+          "快多了",
+          "很快得多",
+          "比走路很快",
+          "不如快"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "很 và 得多 không đi cùng nhau.",
+          "2": "Đã có mốc so sánh, không lặp 比走路 và không dùng 很.",
+          "3": "不如 cần B đứng ngay sau."
+        },
+        "explanation": "Vế nhận xét: **tính từ + 多了**.",
+        "theoryTags": [
+          "ZH-GR-XIANGBI-L19"
+        ]
+      },
+      {
+        "id": "l19-tq-06",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「与十年前相比，这里的变化很大。」 đúng ngữ pháp.",
+        "answer": true,
+        "explanation": "**与……相比** là cách nói trang trọng của 跟……相比. \"变化很大\" là lời nhận xét, không phải câu 比 nên dùng 很 được.",
+        "theoryTags": [
+          "ZH-GR-XIANGBI-L19"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-GR-NUMBERS-L19",
+    "lessonId": "l19-science",
+    "kind": "grammar",
+    "group": "Số và lượng (数量表达)",
+    "title": "Số thập phân, phân số, phần trăm, bội số (小数、分数、百分数、倍数)",
+    "anchor": "so-thap-phan-phan-so-boi-so",
+    "summary": "Thập phân đọc bằng **点**; phân số **mẫu + 分之 + tử**; phần trăm **百分之 + số**; bội số dùng **倍**, chú ý **增加了** khác **增加到**.",
+    "intro": "Đoạn văn về khoa học, đời sống thường có số liệu. Người Việt hay nhầm vì tiếng Trung đọc **mẫu số trước, tử số sau**, ngược với \"hai phần ba\".",
+    "forms": [
+      {
+        "label": "Thập phân (小数)",
+        "pattern": "phần nguyên + 点 + từng chữ số：3.14 → 三点一四"
+      },
+      {
+        "label": "Phân số (分数)",
+        "pattern": "mẫu số + 分之 + tử số：2/3 → 三分之二"
+      },
+      {
+        "label": "Phần trăm (百分数)",
+        "pattern": "百分之 + số：45% → 百分之四十五"
+      },
+      {
+        "label": "Bội số (倍数)",
+        "pattern": "A + 是 + B + 的 + n 倍"
+      },
+      {
+        "label": "Tăng",
+        "pattern": "增加了 + n 倍（phần thêm）· 增加到 + kết quả"
+      },
+      {
+        "label": "Giảm",
+        "pattern": "减少了 + phân số / phần trăm / 一半 · 减少到 + kết quả"
+      }
+    ],
+    "usage": [
+      "Sau **点** đọc **từng chữ số**: 12.35 → 十二点三五; 0.5 → 零点五.",
+      "**百分之百** = 100%. Phân số, phần trăm đứng trước danh từ thì thêm **的**: 百分之八十的人.",
+      "Nói một phần của tổng thể: **……，其中三分之一是学生**.",
+      "**是……的两倍** = bằng 2 lần; **是原来的三倍** = bằng 3 lần ban đầu.",
+      "**增加了两倍**: phần **tăng thêm** bằng 2 lần ban đầu, kết quả là **3 lần**. **增加到原来的两倍**: kết quả là **2 lần**.",
+      "**倍 dùng cho tăng**; giảm thì nói bằng phân số, phần trăm hoặc 一半: 减少了一半, 减少了百分之二十.",
+      "Đơn vị đo: **克** (g), **千克 / 公斤** (kg), **两** (50 g), **秒** (giây)."
+    ],
+    "examples": [
+      {
+        "text": "他跑一百米只用了十二点五秒。",
+        "pinyin": "Tā pǎo yìbǎi mǐ zhǐ yòngle shí'èr diǎn wǔ miǎo.",
+        "translation": "Anh ấy chạy 100 m chỉ mất 12,5 giây."
+      },
+      {
+        "text": "地球上大约三分之二的地方是海洋。",
+        "pinyin": "Dìqiú shang dàyuē sān fēnzhī èr de dìfang shì hǎiyáng.",
+        "translation": "Khoảng 2/3 bề mặt Trái Đất là đại dương."
+      },
+      {
+        "text": "调查发现，百分之七十的人睡觉前看手机。",
+        "pinyin": "Diàochá fāxiàn, bǎi fēnzhī qīshí de rén shuìjiào qián kàn shǒujī.",
+        "translation": "Khảo sát cho thấy 70% số người xem điện thoại trước khi ngủ."
+      },
+      {
+        "text": "现在的速度是原来的三倍。",
+        "pinyin": "Xiànzài de sùdù shì yuánlái de sān bèi.",
+        "translation": "Tốc độ hiện nay gấp ba ban đầu."
+      },
+      {
+        "text": "学生从一百人增加到二百人，增加了一倍。",
+        "pinyin": "Xuésheng cóng yìbǎi rén zēngjiā dào èrbǎi rén, zēngjiāle yí bèi.",
+        "translation": "Học sinh từ 100 tăng lên 200, tức tăng thêm một lần (gấp đôi)."
+      },
+      {
+        "text": "用了新技术以后，用水量减少了一半。",
+        "pinyin": "Yòngle xīn jìshù yǐhòu, yòngshuǐliàng jiǎnshǎole yíbàn.",
+        "translation": "Sau khi dùng công nghệ mới, lượng nước dùng giảm một nửa."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "增加了 và 增加到",
+        "text": "Từ 20 lên 60: **增加了四十** hoặc **增加了两倍** (phần thêm); **增加到六十** hoặc **增加到原来的三倍** (kết quả)."
+      },
+      {
+        "title": "两 và 二",
+        "text": "Trước 倍 thường nói **两倍**. Trong số thập phân, phân số thì đọc **二**: 二点五, 三分之二."
+      },
+      {
+        "title": "两 (lạng) của Trung Quốc",
+        "text": "**一两 = 50 克**, **一斤 = 十两 = 500 克**, **一千克 = 两斤**. \"Lạng\" tiếng Việt là 100 g nên đừng quy đổi theo thói quen."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "二分之三的学生喜欢科学课。（muốn nói 2/3）",
+        "right": "三分之二的学生喜欢科学课。",
+        "explain": "Mẫu số đọc **trước** 分之: \"hai phần ba\" là 三分之二, ngược trật tự tiếng Việt."
+      },
+      {
+        "wrong": "二十百分的人不同意。",
+        "right": "百分之二十的人不同意。",
+        "explain": "\"20 phần trăm\" phải nói **百分之二十**: 百分之 đứng trước con số, không đứng sau như \"phần trăm\"."
+      },
+      {
+        "wrong": "价钱减少了两倍。",
+        "right": "价钱减少了一半。",
+        "explain": "Giảm không dùng 倍; dùng **một nửa, phân số** hoặc **phần trăm**."
+      },
+      {
+        "wrong": "三点十四（muốn nói 3.14）",
+        "right": "三点一四",
+        "explain": "Sau dấu thập phân đọc từng chữ số, không đọc thành \"mười bốn\"."
+      }
+    ],
+    "examTip": "**Nghe / Đọc**: ghi lại **mốc ban đầu** và **kết quả**. Nếu đề hỏi 现在是多少, phải xem câu dùng **增加了** (còn phải cộng thêm) hay **增加到** (đã là đáp số).",
+    "scoringPhrases": [
+      "百分之八十以上的人都同意。",
+      "现在是原来的两倍。"
+    ],
+    "quiz": [
+      {
+        "id": "l19-tq-07",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "「四分之三」 是多少？",
+        "options": [
+          "4/3",
+          "3/4",
+          "4.3",
+          "43%"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Số đứng trước 分之 là mẫu số, không phải tử số.",
+          "2": "Số thập phân đọc bằng 点.",
+          "3": "Phần trăm bắt đầu bằng 百分之."
+        },
+        "explanation": "**mẫu + 分之 + tử** → 3/4.",
+        "theoryTags": [
+          "ZH-GR-NUMBERS-L19"
+        ]
+      },
+      {
+        "id": "l19-tq-08",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "去年有五十个学生，今年增加了两倍。今年有多少个学生？",
+        "options": [
+          "一百个",
+          "五十二个",
+          "一百五十个",
+          "二百五十个"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "100 là kết quả của 增加到原来的两倍 hoặc 增加了一倍.",
+          "1": "倍 là số lần, không phải số người cộng thêm.",
+          "3": "250 là trường hợp tăng thêm bốn lần."
+        },
+        "explanation": "**增加了两倍**: thêm 2 × 50 = 100, tổng **150**.",
+        "theoryTags": [
+          "ZH-GR-NUMBERS-L19"
+        ]
+      },
+      {
+        "id": "l19-tq-09",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "哪个是「12.08」的正确读法？",
+        "options": [
+          "十二点八",
+          "十二分之八",
+          "一二点零八",
+          "十二点零八"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Bỏ mất số 0 sau dấu thập phân.",
+          "1": "分之 dùng cho phân số.",
+          "2": "Phần nguyên đọc như số thường: 十二."
+        },
+        "explanation": "Phần nguyên đọc bình thường, sau **点** đọc từng chữ số.",
+        "theoryTags": [
+          "ZH-GR-NUMBERS-L19"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-VO-L19",
+    "lessonId": "l19-science",
+    "kind": "vocabulary",
+    "group": "Từ vựng theo chủ đề",
+    "title": "Từ vựng: khoa học, đo lường và các cặp dễ nhầm",
+    "anchor": "tu-vung-khoa-hoc-doi-song",
+    "summary": "Học theo nhóm: **khoa học, cách dùng đồ vật, đo lường, so sánh, nêu ví dụ**. Cẩn thận 困难, 两, 普通 / 普遍, 用来 / 用于, 原来.",
+    "intro": "Danh sách đầy đủ (pinyin, Hán Việt, nghĩa, ví dụ) nằm ở phần **Từ mới**. Ở đây gom nhóm cho dễ nhớ và chỉ ra những cặp hay nhầm.",
+    "forms": [
+      {
+        "label": "Khoa học, nghiên cứu",
+        "pattern": "科学 · 科技 · 技术 · 研究 · 调查 · 过程 · 材料 · 塑料 · 效果 · 作用"
+      },
+      {
+        "label": "Dùng đồ vật",
+        "pattern": "使用 · 用来 · 用于 · 说明书 · 便于 · 有效 · 速度 · 快速"
+      },
+      {
+        "label": "Đo lường",
+        "pattern": "克 · 千克 · 两 · 秒 · 倍 · 量 · 深"
+      },
+      {
+        "label": "So sánh, phân loại",
+        "pattern": "相比 · 不如 · 区别 · 相同 · 同样 · 分为 · 其中 · 另 · 所有"
+      },
+      {
+        "label": "Trình bày tình hình",
+        "pattern": "例如 · 例子 · 举例 · 情况 · 普遍 · 普通 · 少见 · 原来"
+      }
+    ],
+    "usage": [
+      "**研究** + vấn đề, vật liệu (tìm hiểu sâu); **调查** + tình hình, ý kiến của nhiều người.",
+      "**产生** đi với điều trừu tượng: 产生兴趣, 产生影响, 产生问题.",
+      "**有着** mang tính văn viết, đi với danh từ trừu tượng: 有着重要的作用, 有着很深的关系. Không nói 我有着一个手机.",
+      "**例如** đứng trước phần liệt kê; **举例** là hành động nêu ví dụ (举例说明); **例子** là danh từ (举个例子).",
+      "**交** + thứ phải nộp: 交作业, 交钱, 交电费; **交朋友** là kết bạn.",
+      "**待** (dāi) là ở lại một nơi: 在家待了一天."
+    ],
+    "examples": [
+      {
+        "text": "请你举例说明这两个词的区别。",
+        "pinyin": "Qǐng nǐ jǔlì shuōmíng zhè liǎng ge cí de qūbié.",
+        "translation": "Hãy nêu ví dụ để giải thích sự khác nhau giữa hai từ này."
+      },
+      {
+        "text": "这种塑料可以用来做瓶子。",
+        "pinyin": "Zhè zhǒng sùliào kěyǐ yònglái zuò píngzi.",
+        "translation": "Loại nhựa này có thể dùng để làm chai."
+      },
+      {
+        "text": "老人不会用手机，是一种很普遍的情况。",
+        "pinyin": "Lǎorén bú huì yòng shǒujī, shì yì zhǒng hěn pǔbiàn de qíngkuàng.",
+        "translation": "Người già không biết dùng điện thoại là tình trạng rất phổ biến."
+      },
+      {
+        "text": "研究的过程中，他们遇到了很多困难。",
+        "pinyin": "Yánjiū de guòchéng zhōng, tāmen yùdàole hěn duō kùnnan.",
+        "translation": "Trong quá trình nghiên cứu, họ gặp nhiều khó khăn."
+      },
+      {
+        "text": "我原来不会用这台机器，看了说明书才会了。",
+        "pinyin": "Wǒ yuánlái bú huì yòng zhè tái jīqì, kànle shuōmíngshū cái huì le.",
+        "translation": "Ban đầu tôi không biết dùng máy này, đọc hướng dẫn mới biết."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "科学 / 科技 / 技术",
+        "text": "**科学**: khoa học, tri thức (còn là tính từ \"khoa học, hợp lý\"). **科技**: khoa học và công nghệ nói gộp. **技术**: kỹ thuật, tay nghề (开车技术很好)."
+      },
+      {
+        "title": "普通 / 普遍",
+        "text": "**普通** = bình thường, không đặc biệt (普通人). **普遍** = rộng khắp, nhiều nơi, nhiều người có (很普遍的问题)."
+      },
+      {
+        "title": "相同 / 同样",
+        "text": "**相同** hay làm vị ngữ: 看法相同. **同样** hay đứng trước danh từ (同样的问题), làm trạng ngữ hoặc mở đầu vế bổ sung (同样，……)."
+      },
+      {
+        "title": "用来 / 用于",
+        "text": "**用来 + việc làm** (用来做饭), thông dụng trong khẩu ngữ. **用于 + lĩnh vực, mục đích** (用于医学研究), văn viết."
+      },
+      {
+        "title": "原来",
+        "text": "Ba cách dùng: **ban đầu** (原来的样子), **trước đây vốn** (我原来住在北京), **hóa ra** (原来是你！)."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "他骗老人的钱，真是太困难了！（muốn chửi \"khốn nạn\"）",
+        "right": "他骗老人的钱，真是太坏了！",
+        "explain": "**困难** đọc Hán Việt gần giống \"khốn nạn\" nhưng chỉ có nghĩa **khó khăn**."
+      },
+      {
+        "wrong": "我们的看法很同样。",
+        "right": "我们的看法完全相同。",
+        "explain": "**同样** không làm vị ngữ kiểu này; dùng 相同 hoặc 一样."
+      },
+      {
+        "wrong": "现在用手机付钱很普通。（muốn nói \"phổ biến\"）",
+        "right": "现在用手机付钱很普遍。",
+        "explain": "**普通** là \"bình thường, không có gì đặc biệt\"; \"phổ biến\" là 普遍."
+      },
+      {
+        "wrong": "这台机器是打扫房间用来的。",
+        "right": "这台机器是用来打扫房间的。",
+        "explain": "Nói công dụng theo khuôn **是 + 用来 + V + 的**; 用来 đứng trước việc làm."
+      }
+    ],
+    "examTip": "**Đọc phần 1**: trước chỗ trống là **对……** và sau là **兴趣** thì nghĩ đến 产生; sau chỗ trống là **重要的作用** thì nghĩ đến 有着.",
+    "scoringPhrases": [
+      "科技对生活有着重要的作用。",
+      "举个例子来说，……"
+    ],
+    "quiz": [
+      {
+        "id": "l19-tq-10",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "他只是一个___人，没有什么特别的。",
+        "options": [
+          "普遍",
+          "普通",
+          "少见",
+          "复杂"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "普遍 nói hiện tượng rộng khắp, không tả một người bình thường.",
+          "2": "少见 (hiếm) trái với ý \"không có gì đặc biệt\".",
+          "3": "复杂 (phức tạp) không hợp với vế sau."
+        },
+        "explanation": "**普通人** = người bình thường.",
+        "theoryTags": [
+          "ZH-VO-L19"
+        ]
+      },
+      {
+        "id": "l19-tq-11",
+        "type": "single_choice",
+        "skill": "vocabulary",
+        "difficulty": 2,
+        "prompt": "「二两米饭」 的米饭大约有多少？",
+        "options": [
+          "20克",
+          "200克",
+          "100克",
+          "1000克"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "20 g quá ít, không phải giá trị của 二两.",
+          "1": "Đây là cách hiểu theo \"lạng\" Việt Nam (100 g mỗi lạng).",
+          "3": "1000 g là 一千克."
+        },
+        "explanation": "Một **两** Trung Quốc = 50 g, nên 二两 = 100 g.",
+        "theoryTags": [
+          "ZH-VO-L19"
+        ]
+      },
+      {
+        "id": "l19-tq-12",
+        "type": "true_false",
+        "skill": "vocabulary",
+        "difficulty": 1,
+        "statement": "Trong câu 「原来是你给我打的电话！」, 原来 nghĩa là \"hóa ra\".",
+        "answer": true,
+        "explanation": "Câu diễn tả việc vừa phát hiện ra sự thật → **原来** = hóa ra.",
+        "theoryTags": [
+          "ZH-VO-L19"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ZH-SK-READ-P2-L19",
+    "lessonId": "l19-science",
+    "kind": "skill",
+    "group": "Kỹ năng Đọc",
+    "title": "Đọc phần 2: đoạn văn có số liệu và so sánh",
+    "anchor": "doc-p2-so-lieu",
+    "summary": "Câu 43–57: đọc **câu hỏi ★ trước**, rồi tìm trong đoạn **con số + đơn vị + đối tượng** hoặc quan hệ so sánh.",
+    "intro": "Đọc phần 2 gồm đoạn ngắn một câu hỏi (43–50) và đoạn dài hơn có 2–3 câu hỏi (51–57), mỗi câu chọn A–D. Với đoạn phổ biến khoa học có số liệu, cần đề phòng lựa chọn **đổi chỗ đối tượng** hoặc **đổi chiều tăng giảm**.",
+    "forms": [
+      {
+        "label": "Bước 1",
+        "pattern": "Đọc câu hỏi ★ và 4 lựa chọn, gạch từ khóa"
+      },
+      {
+        "label": "Bước 2",
+        "pattern": "Đọc đoạn, khoanh số liệu và các từ 不如 / 相比 / 倍 / 分之"
+      },
+      {
+        "label": "Bước 3",
+        "pattern": "Ghi nhanh: ai hơn ai, tăng thêm hay tăng đến"
+      },
+      {
+        "label": "Bước 4",
+        "pattern": "Đối chiếu từng lựa chọn, loại điều đoạn văn không nói"
+      }
+    ],
+    "usage": [
+      "Câu hỏi **ý chính** (主要谈的是什么): chú ý câu đầu, câu cuối và phần sau **其实, 但是, 所以**.",
+      "Câu **根据这段话，可以知道** hỏi chi tiết: kiểm tra từng lựa chọn với đoạn văn.",
+      "Lựa chọn dùng **所有, 都, 只, 一定** cần đọc kỹ: đoạn văn có thể chỉ nói 很多, 大部分, 常常.",
+      "Đáp án đúng hay **diễn đạt lại**: 百分之五十 → 一半; A不如B快 → B比A快.",
+      "Không dùng hiểu biết riêng; chỉ chọn điều đoạn văn cho biết."
+    ],
+    "examples": [
+      {
+        "text": "百分之五十的人，就是一半的人。",
+        "pinyin": "Bǎi fēnzhī wǔshí de rén, jiù shì yíbàn de rén.",
+        "translation": "50% số người tức là một nửa số người.",
+        "note": "Cách diễn đạt lại hay gặp."
+      },
+      {
+        "text": "纸书不如电子书便宜，也就是说，电子书更便宜。",
+        "pinyin": "Zhǐshū bùrú diànzǐshū piányi, yě jiù shì shuō, diànzǐshū gèng piányi.",
+        "translation": "Sách giấy không rẻ bằng sách điện tử, tức là sách điện tử rẻ hơn.",
+        "note": "Đảo chiều so sánh."
+      },
+      {
+        "text": "时间从十分钟减少到五分钟，少了一半。",
+        "pinyin": "Shíjiān cóng shí fēnzhōng jiǎnshǎo dào wǔ fēnzhōng, shǎole yíbàn.",
+        "translation": "Thời gian từ 10 phút giảm còn 5 phút, bớt một nửa.",
+        "note": "减少到 cho biết kết quả."
+      }
+    ],
+    "contrasts": [
+      {
+        "title": "Đoạn ngắn và đoạn dài",
+        "text": "Đoạn ngắn (43–50) chỉ có một câu hỏi, nên đọc cả đoạn. Đoạn dài (51–57) có 2–3 câu hỏi, đọc hết các câu hỏi trước rồi vừa đọc đoạn vừa tìm."
+      }
+    ],
+    "commonErrors": [
+      {
+        "wrong": "Thấy lựa chọn có con số giống trong bài thì chọn ngay.",
+        "right": "Kiểm tra con số đó đang nói về đối tượng nào.",
+        "explain": "Đáp án gây nhiễu có thể dùng đúng số nhưng gắn sai người hoặc sai việc."
+      },
+      {
+        "wrong": "Dừng lâu ở từng chữ lạ.",
+        "right": "Nắm câu hỏi, tìm câu chứa từ khóa, đoán từ lạ qua ngữ cảnh.",
+        "explain": "Đọc phần 2 có 15 câu, cần giữ nhịp để còn thời gian cho phần 3."
+      }
+    ],
+    "examTip": "Gặp nhiều số liệu, đừng tính vội: đọc câu hỏi để biết **cần con số nào**. Nhiều khi chỉ cần biết **nhiều hơn hay ít hơn**.",
+    "quiz": [
+      {
+        "id": "l19-tq-13",
+        "type": "single_choice",
+        "skill": "reading",
+        "difficulty": 2,
+        "prompt": "「调查中，百分之二十五的人每天看书。」 哪句话和它意思相同？",
+        "options": [
+          "四分之一的人每天看书",
+          "一半的人每天看书",
+          "二十五个人每天看书",
+          "大部分人每天看书"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Một nửa là 50%.",
+          "2": "25% là tỉ lệ, không phải số người.",
+          "3": "25% là thiểu số."
+        },
+        "explanation": "**百分之二十五 = 四分之一**.",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L19"
+        ]
+      },
+      {
+        "id": "l19-tq-14",
+        "type": "true_false",
+        "skill": "reading",
+        "difficulty": 2,
+        "statement": "Nếu đoạn văn viết 「很多老人不如年轻人会使用手机」, ta có thể kết luận 「所有老人都不会使用手机」.",
+        "answer": false,
+        "explanation": "Đoạn nói **nhiều** người già dùng không thạo bằng người trẻ, không nói **tất cả** đều không biết dùng.",
+        "theoryTags": [
+          "ZH-SK-READ-P2-L19"
+        ]
+      }
+    ]
+  }
+]

@@ -32,6 +32,14 @@ const RULES: Record<string, string[]> = {
   grammar: ["Chọn đáp án đúng nhất cho từng câu. Được quay lại câu trước."],
 };
 
+/** Quy định riêng của HSK 4 (theo đề mẫu chính thức). */
+const HSK_RULES: Record<string, string[]> = {
+  ...RULES,
+  reading: ["32 câu trong 30 phút: chọn từ điền chỗ trống, đọc hiểu, chọn câu điền vào bài văn.", "Được quay lại các câu trước trong phần này; đánh dấu 🚩 câu cần xem lại.", "Hết giờ hệ thống tự nộp phần Đọc."],
+  writing: ["5 câu nhìn tranh dùng từ đặt câu + 1 đoạn văn ≥80 chữ, tổng 25 phút.", "Thi trên máy: gõ chữ Hán bằng bộ gõ pinyin — hãy cài và tập bộ gõ trước.", "Không có gợi ý hay dàn ý. Hết giờ hệ thống tự nộp."],
+  speaking: ["3 phần, 5 câu: nghe nhắc lại, nhìn tranh nói, trả lời câu hỏi.", "Có thời gian chuẩn bị ở phần 2 và 3; hệ thống tự ghi âm và tự dừng khi hết giờ. Cần cho phép micro.", "Bài nói được chấm bằng AI ở báo cáo (cần đăng nhập)."],
+};
+
 export function ExamRunner({ bundle, kind, lessons = [] }: { bundle: MockBundle; kind: Kind; lessons?: { id: string; title: string }[] }) {
   const { courseId } = useLesson();
   const data = useCourseData(courseId);
@@ -92,7 +100,7 @@ function Lobby({ bundle, kind, hasHistory }: { bundle: MockBundle; kind: Kind; h
   const [full, setFull] = useState(false);
 
   const chosen = bundle.sections.filter((s) => picked.includes(s.id));
-  const total = chosen.reduce((n, s) => n + (s.id === "speaking" ? 12 : s.minutes), 0);
+  const total = chosen.reduce((n, s) => n + s.minutes, 0);
 
   function start() {
     if (!chosen.length) return;
@@ -158,7 +166,7 @@ function Lobby({ bundle, kind, hasHistory }: { bundle: MockBundle; kind: Kind; h
                   {s.parts.reduce((n, p) => n + p.questions.reduce((m, q) => m + ("questions" in q ? q.questions.length : 1), 0), 0)} {s.id === "writing" || s.id === "speaking" ? "bài" : "câu"}
                 </span>
               </span>
-              <span className="text-sm text-muted">~{s.id === "speaking" ? 12 : s.minutes} phút</span>
+              <span className="text-sm text-muted">~{s.minutes} phút</span>
             </label>
           </li>
         ))}
@@ -299,7 +307,7 @@ function ActiveAttempt({ attempt, bundle }: { attempt: AttemptRecord; bundle: Mo
         <div className="rounded-xl bg-accent-soft/50 p-4">
           <p className="font-semibold">Quy định phần này</p>
           <ul className="mt-1 list-disc space-y-1 pl-5 text-sm">
-            {(RULES[section.id] ?? RULES.grammar).map((r, i) => (
+            {((bundle.exam.id.startsWith("hsk") ? HSK_RULES : RULES)[section.id] ?? RULES.grammar).map((r, i) => (
               <li key={i}>{r}</li>
             ))}
             {exam && section.id !== "listening" && section.id !== "speaking" && <li>Thời gian: {section.minutes} phút. Hết giờ hệ thống tự nộp bài.</li>}
