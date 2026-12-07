@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { COURSES, isCourseSlug } from "@/lib/courses";
 import { getCourse, getOfflinePack } from "@/lib/content";
-import { AccountPanel, BackupPanel, CourseSettingsPanel, OfflinePanel, ResetPanel } from "@/components/settings-panels";
+import { AccountPanel, BackupPanel, CourseSettingsPanel, OfflinePanel, ResetPanel, VoicePanel } from "@/components/settings-panels";
 import { PageHeader } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Cài đặt" };
@@ -26,6 +26,7 @@ async function SettingsPageContent({ params }: PageProps<"/[course]/settings">) 
       <PageHeader title="Cài đặt" />
       <div className="flex flex-col gap-4">
         <CourseSettingsPanel courseId={COURSES[course].id} />
+        <VoicePanel courseId={COURSES[course].id} />
         <OfflinePanel pack={pack} />
         <AccountPanel />
         <BackupPanel />

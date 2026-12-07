@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Headphones, Volume2 } from "lucide-react";
 import type { MockSection } from "@/lib/content/load";
 import type { Response } from "@/lib/grading/objective";
+import { useVoiceSrc } from "@/lib/audio/use-voice";
 import { AudioPlayer } from "../audio-player";
 import { SubQuestions } from "../questions/question-card";
 import { useLesson } from "../lesson-context";
@@ -52,6 +53,7 @@ function AutoListening({ groups, start, answers, onAnswer, onFinish }: Props & {
   const [needTap, setNeedTap] = useState(false);
   const audio = useRef<HTMLAudioElement>(null);
   const g = groups[gi];
+  const url = useVoiceSrc(g.q.audio);
   const many = g.q.questions.length >= 4;
   const readSecs = many ? 15 : 6;
   const answerSecs = many ? 12 : 6;
@@ -102,7 +104,7 @@ function AutoListening({ groups, start, answers, onAnswer, onFinish }: Props & {
       <audio
         ref={audio}
         key={g.q.id}
-        src={`/${g.q.audio}`}
+        src={url}
         preload="auto"
         onEnded={() => setPhase("answer")}
         onError={() => setPhase("answer")}

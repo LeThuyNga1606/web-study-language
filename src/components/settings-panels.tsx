@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
-import { CloudDownload, CloudOff, Download, LogOut, RefreshCw, Trash2, Upload } from "lucide-react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { CloudDownload, CloudOff, Download, LogOut, RefreshCw, Trash2, Upload, Volume2 } from "lucide-react";
+import { DEFAULT_VOICE, VOICE_COURSE_ID, VOICE_OPTIONS, voiceSrc } from "@/lib/audio/voices";
 import { COURSES } from "@/lib/courses";
 import { clearPack, downloadPack, offlineSupported, packStatus, type Pack, type PackProgress, type PackStatus } from "@/lib/offline/pack";
 import { updateSettings, useSettings } from "@/lib/store/actions";
@@ -74,6 +75,60 @@ export function CourseSettingsPanel({ courseId }: { courseId: string }) {
         </div>
       </fieldset>
       <p className="mt-3 text-sm text-muted">Tự lưu. Kế hoạch từng ngày xem ở mục &quot;Kế hoạch&quot;.</p>
+    </Panel>
+  );
+}
+
+/** Đoạn hội thoại dùng để nghe thử từng giọng. */
+const VOICE_SAMPLE = "/audio/vstep/vstep-l2-01.mp3";
+
+export function VoicePanel({ courseId }: { courseId: string }) {
+  const s = useSettings(courseId);
+  const player = useRef<HTMLAudioElement | null>(null);
+  const [playing, setPlaying] = useState<string | null>(null);
+  const [msg, setMsg] = useState<string | null>(null);
+
+  useEffect(() => () => player.current?.pause(), []);
+
+  if (courseId !== VOICE_COURSE_ID || !s) return null;
+  const current = s.voice ?? DEFAULT_VOICE;
+
+  function preview(id: string) {
+    player.current?.pause();
+    setMsg(null);
+    if (playing === id) return setPlaying(null);
+    const a = new Audio(voiceSrc(VOICE_SAMPLE, id));
+    player.current = a;
+    a.onended = () => setPlaying(null);
+    setPlaying(id);
+    a.play().catch(() => {
+      if (player.current !== a) return; // đã chuyển sang nghe giọng khác
+      setPlaying(null);
+      setMsg("Không phát được — kiểm tra mạng rồi thử lại.");
+    });
+  }
+
+  return (
+    <Panel title="Giọng đọc bài Nghe">
+      <fieldset className="flex flex-col gap-2">
+        <legend className="sr-only">Chọn giọng đọc</legend>
+        {VOICE_OPTIONS.map((v) => (
+          <div key={v.id} className={`flex items-center gap-2 rounded-xl border-2 px-3 py-2 ${current === v.id ? "border-accent bg-accent-soft/50" : "border-border"}`}>
+            <label className="flex flex-1 cursor-pointer items-center gap-3">
+              <input type="radio" name="voice" checked={current === v.id} onChange={() => updateSettings(courseId, { voice: v.id })} className="accent-[var(--accent)]" />
+              <span>
+                <span className="block font-medium">{v.label}</span>
+                <span className="block text-xs text-muted">{v.accent}</span>
+              </span>
+            </label>
+            <button type="button" onClick={() => preview(v.id)} aria-label={`Nghe thử ${v.label}`} className="inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1.5 text-sm font-semibold text-accent hover:bg-card">
+              <Volume2 size={16} className={playing === v.id ? "animate-pulse" : ""} /> {playing === v.id ? "Dừng" : "Nghe thử"}
+            </button>
+          </div>
+        ))}
+      </fieldset>
+      <p className="mt-3 text-sm text-muted">Áp dụng cho bài nghe trong bài học, đề luyện và thi thử. Đổi giọng xong, nếu học offline thì tải lại gói offline.</p>
+      {msg && <p className="mt-2 text-sm text-danger">{msg}</p>}
     </Panel>
   );
 }
@@ -168,7 +223,10 @@ export function AccountPanel() {
   );
 }
 
-export function OfflinePanel({ pack }: { pack: Pack }) {
+export function OfflinePanel({ pack: basePack }: { pack: Pack }) {
+  // chỉ tải bộ audio của giọng đang chọn
+  const voice = useSettings(VOICE_COURSE_ID)?.voice;
+  const pack = useMemo(() => ({ ...basePack, audio: basePack.audio.map((u) => voiceSrc(u, voice)) }), [basePack, voice]);
   const [status, setStatus] = useState<PackStatus | null>(null);
   const [progress, setProgress] = useState<PackProgress | null>(null);
   const [msg, setMsg] = useState<string | null>(null);

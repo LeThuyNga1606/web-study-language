@@ -8,6 +8,9 @@ import { QuickCheck } from "./questions/question-card";
 
 type Lang = "en" | "zh";
 
+/** Cho phép xuống dòng sau "/" (am/is/are) và giữ liền "V-ing", để ô bảng hẹp không cắt đôi từ. */
+const breakable = (text: string) => text.replaceAll("/", "/\u200B").replaceAll("V-", "V\u2011");
+
 const KIND_LABEL: Record<TheoryPoint["kind"], string> = {
   grammar: "Ngữ pháp",
   vocabulary: "Từ vựng",
@@ -115,9 +118,12 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
             {t.forms.map((f, i) => (
               <li key={i} className="rounded-xl border-l-4 border-accent bg-accent-soft/50 px-4 py-2.5">
                 {f.label && <span className="block text-xs font-semibold text-muted">{f.label}</span>}
-                <span lang={lang} className="grammar-pattern mt-1 block font-medium">
-                  <RichText text={f.pattern} />
-                </span>
+                {/* nhiều mẫu câu viết chung bằng " · " → mỗi mẫu một dòng */}
+                {f.pattern.split(/\s+·\s+/).map((line, k) => (
+                  <span key={k} lang={lang} className={`grammar-pattern block font-medium ${k === 0 ? "mt-1" : "mt-2 border-t border-border pt-2"}`}>
+                    <RichText text={line} />
+                  </span>
+                ))}
               </li>
             ))}
           </ul>
@@ -149,6 +155,50 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
       {t.kind === "vocabulary" && vocab && vocab.length > 0 && (
         <Block title={`Danh sách từ vựng (${vocab.length} từ) — bấm 🔊 để nghe`}>
           <VocabList vocab={vocab} lang={lang} />
+        </Block>
+      )}
+
+      {t.tables.length > 0 && (
+        <Block title="Bảng so sánh">
+          <div className="flex flex-col gap-4">
+            {t.tables.map((table, i) => (
+              <figure key={i}>
+                <figcaption className="mb-1.5 font-semibold">
+                  <RichText text={table.title} />
+                </figcaption>
+                <div className="overflow-x-auto rounded-xl border border-border">
+                  <table className="w-full border-collapse text-left text-[13px] break-words sm:text-sm">
+                    <thead className="bg-accent-soft">
+                      <tr>
+                        {table.columns.map((c, k) => (
+                          <th key={k} scope="col" className="border-l border-border px-2 py-2 align-top sm:px-2.5 font-bold first:border-l-0">
+                            <RichText text={c} />
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {table.rows.map((row, r) => (
+                        <tr key={r} className="border-t border-border even:bg-accent-soft/30">
+                          {row.map((cell, k) =>
+                            k === 0 ? (
+                              <th key={k} scope="row" className="w-1/5 px-2 py-2 sm:px-2.5 align-top font-semibold text-accent">
+                                <RichText text={breakable(cell)} />
+                              </th>
+                            ) : (
+                              <td key={k} className="border-l border-border px-2 py-2 align-top sm:px-2.5">
+                                <RichText text={breakable(cell)} />
+                              </td>
+                            ),
+                          )}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </figure>
+            ))}
+          </div>
         </Block>
       )}
 

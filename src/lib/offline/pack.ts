@@ -5,7 +5,7 @@
  */
 export const PAGE_CACHE = "wsl-pages-v2";
 export const STATIC_CACHE = "wsl-static-v2";
-export const AUDIO_CACHE = "wsl-audio-v2";
+export const AUDIO_CACHE = "wsl-audio-v3";
 
 export type Pack = { pages: string[]; audio: string[] };
 export type PackProgress = { done: number; total: number; label: string };

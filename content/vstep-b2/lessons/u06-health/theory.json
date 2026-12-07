@@ -8,40 +8,37 @@
     "anchor": "suy-doan-hien-tai",
     "summary": "Dùng động từ khuyết thiếu để nói mức độ chắc chắn về hiện tại: must + V (chắc chắn đúng), may / might / could + V (có thể, khoảng 50%), can't / couldn't + V (chắc chắn không). Đang diễn ra → must be + V-ing.",
     "source": "English Grammar Profile: Modal verbs — deduction / speculation (B1–B2)",
-    "intro": "Tiếng Việt diễn đạt mức độ chắc chắn bằng các từ như _chắc là, chắc hẳn, có lẽ, có thể, không thể nào_. Tiếng Anh dùng **một thang đo** các động từ khuyết thiếu: càng chắc chắn thì dùng động từ càng “mạnh”. Điều quan trọng: suy đoán luôn dựa trên **bằng chứng** bạn nhìn thấy/nghe thấy (đèn còn sáng, ai đó ho liên tục…), chứ không phải thông tin bạn đã biết chắc.",
+    "intro": "Khi **không biết chắc** một điều, ta suy đoán từ bằng chứng trước mắt. Tiếng Việt dùng _chắc là, có lẽ, không thể nào_; tiếng Anh dùng **động từ khuyết thiếu**, mỗi từ ứng với một mức chắc chắn: _must_ (hẳn là), _may / might / could_ (có thể), _can't_ (không thể nào). Đây là nghĩa khác với nghĩa quen thuộc (must = phải, can = biết làm). Mẹo nhận ra: câu đi kèm một bằng chứng (“ho suốt”, “đèn còn sáng”). Nếu đã biết chắc thì nói thẳng: _She **is** ill._",
     "forms": [
       {
-        "label": "Chắc chắn đúng (~95%)",
-        "pattern": "S + must + V (must be, must have, must feel…)"
+        "label": "Suy đoán về trạng thái: modal + be",
+        "pattern": "must be → _You **must be** tired._ · may / might / could be → _It **might be** a virus._ · can't / couldn't be → _That **can't be** true._ · may not / might not be → _He **might not be** at home._"
       },
       {
-        "label": "Có thể đúng (~50%)",
-        "pattern": "S + may / might / could + V"
+        "label": "Suy đoán về thói quen, sự thật: modal + V",
+        "pattern": "(+) S + must / may / might / could + V → _She **must know** a lot about nutrition._ · (−) S + can't / may not / might not + V → _He **can't earn** much._"
       },
       {
-        "label": "Chắc chắn không đúng",
-        "pattern": "S + can't / couldn't + V (KHÔNG dùng mustn't)"
+        "label": "Việc đang diễn ra: modal + be + V-ing",
+        "pattern": "(+) S + modal + be + V-ing → _She **must be studying**._ · (−) S + can't / might not + be + V-ing → _He **can't be sleeping**; I can hear him._ · (?) Could + S + be + V-ing? → _**Could** they **be waiting** outside?_"
       },
       {
-        "label": "Có thể không đúng",
-        "pattern": "S + may not / might not + V (could not ít dùng cho nghĩa này)"
+        "label": "Câu hỏi suy đoán và trả lời ngắn",
+        "pattern": "Could / Can + S + be…? → _**Could** it **be** the flu?_ · Wh- + can / could + S + be? → _**What can** it **be**?_ · Trả lời ngắn → _Yes, it **could**. / It **might**. / No, it **can't be**._"
       },
       {
-        "label": "Đang diễn ra lúc nói",
-        "pattern": "S + must / might / can't + be + V-ing"
-      },
-      {
-        "label": "Dự đoán hợp lý (~80%)",
-        "pattern": "S + should / will + V (She should be home by now. / That will be the postman.)"
+        "label": "Quy tắc chung của modal",
+        "pattern": "Không thêm -s ở ngôi thứ ba → _He **must** be ill._ · Sau modal là V nguyên mẫu không to → _She **may know**._ · not đứng ngay sau modal → _might **not**, can**not** / can't_"
       }
     ],
     "usage": [
-      "**must + V**: bạn **gần như chắc chắn** vì có bằng chứng rõ ràng — _You've been working for 12 hours. You must be tired._",
-      "**may / might / could + V**: **có thể**, bạn không chắc — _He might be at the gym. / It could be a virus._ Mức độ may ≈ might ≈ could; _might_ hơi kém chắc hơn.",
-      "**can't / couldn't + V**: bạn **chắc chắn điều đó không đúng** (bằng chứng ngược lại) — _He can't be ill — I saw him running this morning._",
-      "**may not / might not**: _có thể không_ — _She might not know about the test._ Khác hoàn toàn với _can't_ (chắc chắn không).",
-      "Hành động **đang diễn ra** dùng **be + V-ing**: _The light is on. She must be studying._",
-      "**mustn't** là **cấm đoán** (_You mustn't smoke here_), KHÔNG dùng để suy đoán. Muốn nói “chắc chắn không phải” → **can't**. **can** không dùng để suy đoán khẳng định: nói _It could be_, không nói _It can be a virus_ (nghĩa suy đoán)."
+      "**① must — gần như chắc chắn đúng.** _You've been working for twelve hours. You **must be** exhausted._ (Chắc bạn mệt lử.) Dấu hiệu: bằng chứng rõ ràng.",
+      "**② may / might / could — có thể đúng.** _I'm not sure. He **might be** at the gym._ (Có lẽ anh ấy ở phòng tập.) Dấu hiệu: I'm not sure, perhaps. _might_ và _could_ thường nghe dè dặt hơn _may_ một chút.",
+      "**③ can't / couldn't — chắc chắn không đúng.** _He **can't be** ill — I saw him running this morning._ (Không thể nào ốm được.)",
+      "**④ may not / might not — có thể không.** _She **might not know** about the test._ (Có thể cô ấy không biết.) Lưu ý: _couldn't_ lại mang nghĩa “không thể nào”.",
+      "**⑤ should / will — dự đoán theo lẽ thường:** _She **should be** home by now._ (Giờ này chắc cô ấy về rồi.) _That **will be** the doctor._ (Chắc là bác sĩ đấy.)",
+      "**Lưu ý:** phủ định của suy đoán _must_ thường là **can't**. Tiếng Anh Mỹ cũng dùng _must not_ (viết đầy đủ) với nghĩa “chắc là không”, còn _mustn't_ thường được hiểu là **cấm**.",
+      "**can** nói khả năng chung (_Stress **can cause** headaches_). Đoán về một trường hợp cụ thể thì dùng _could / may / might_."
     ],
     "examples": [
       {
@@ -73,25 +70,11 @@
         "translation": "Loại thuốc này có thể không phù hợp với trẻ em."
       }
     ],
-    "contrasts": [
-      {
-        "title": "can't vs mustn't",
-        "text": "**can't be** = chắc chắn không phải (suy đoán): _That can't be his sister — she's much too young._ **mustn't** = bị cấm: _You mustn't take this tablet on an empty stomach._ Người Việt hay dịch “chắc chắn không” thành _mustn't_ — đây là lỗi nặng."
-      },
-      {
-        "title": "may not / might not vs can't",
-        "text": "_He might not be ill_ = có thể anh ấy không bị ốm (chưa chắc). _He can't be ill_ = chắc chắn anh ấy không ốm (có bằng chứng). Mức độ chắc chắn hoàn toàn khác nhau."
-      },
-      {
-        "title": "must (suy đoán) vs have to (bắt buộc)",
-        "text": "_You must be tired_ = suy đoán. _You have to rest_ = bắt buộc / cần thiết. Phủ định của suy đoán must là **can't**, còn phủ định của bắt buộc là **don't have to** (không cần)."
-      }
-    ],
     "commonErrors": [
       {
         "wrong": "She mustn't be at home — the lights are off.",
         "right": "She can't be at home — the lights are off.",
-        "explain": "Muốn nói “chắc chắn không” khi suy đoán phải dùng **can't**; _mustn't_ chỉ có nghĩa cấm đoán."
+        "explain": "Muốn nói “chắc chắn không” khi suy đoán phải dùng **can't**; _mustn't_ thường được hiểu là cấm đoán."
       },
       {
         "wrong": "He musts be very tired.",
@@ -99,9 +82,9 @@
         "explain": "Động từ khuyết thiếu **không thêm -s** ở ngôi thứ ba và theo sau là động từ nguyên mẫu."
       },
       {
-        "wrong": "It can be a symptom of stress. (nghĩa: có thể là…)",
-        "right": "It could / may / might be a symptom of stress.",
-        "explain": "Khi suy đoán khả năng “có thể là…”, dùng **may / might / could**. _can_ chỉ khả năng/năng lực chung chung."
+        "wrong": "Where's Nam? — I'm not sure. He can be at the clinic.",
+        "right": "Where's Nam? — I'm not sure. He could / might be at the clinic.",
+        "explain": "Đoán về một trường hợp cụ thể thì không dùng _can_ khẳng định. (_can_ vẫn đúng khi nói khả năng chung: _Stress can cause headaches._)"
       },
       {
         "wrong": "They must to be at the hospital now.",
@@ -186,9 +169,122 @@
         "difficulty": 3,
         "statement": "Câu “You mustn't be tired — you slept for ten hours!” dùng đúng để nói “Chắc chắn bạn không thể mệt”.",
         "answer": false,
-        "explanation": "Sai. Suy đoán chắc chắn không phải dùng **can't**: _You can't be tired — you slept for ten hours!_ _mustn't_ chỉ có nghĩa cấm đoán.",
+        "explanation": "Sai. Suy đoán chắc chắn không phải dùng **can't**: _You can't be tired — you slept for ten hours!_ _mustn't_ thường được hiểu là cấm đoán.",
         "theoryTags": [
           "EN-GR-MODAL-DEDUCT-PRES"
+        ]
+      },
+      {
+        "id": "u06-tq24",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Don't knock. His light is off and I can hear him snoring, so he ___.",
+        "options": [
+          "can sleeping",
+          "must be sleeping",
+          "must sleeping",
+          "must to sleep"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Thiếu _be_, và _can_ không dùng để đoán kiểu này.",
+          "2": "Thiếu _be_ trước V-ing.",
+          "3": "Sau must không có to."
+        },
+        "explanation": "Đoán việc **đang diễn ra** → **must be + V-ing**.",
+        "theoryTags": [
+          "EN-GR-MODAL-DEDUCT-PRES"
+        ]
+      },
+      {
+        "id": "u06-tq25",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "“Is Hoa a doctor?” — “She ___ be. I've seen her at the hospital, but she could also be a nurse.”",
+        "options": [
+          "can't",
+          "must",
+          "mustn't",
+          "might"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "_can't_ là chắc chắn không, trái với việc còn để ngỏ khả năng.",
+          "1": "_must_ là gần như chắc, mâu thuẫn với “cũng có thể là y tá”.",
+          "2": "_mustn't_ là cấm đoán."
+        },
+        "explanation": "Còn hai khả năng → chưa chắc → **might (be)**.",
+        "theoryTags": [
+          "EN-GR-MODAL-DEDUCT-PRES"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Thang mức độ chắc chắn ở hiện tại",
+        "columns": [
+          "Mức độ",
+          "Dùng",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Hẳn là đúng",
+            "must",
+            "_She **must be** ill._"
+          ],
+          [
+            "Đúng theo lẽ thường",
+            "should",
+            "_The results **should be** ready._"
+          ],
+          [
+            "Có thể đúng",
+            "may / might / could",
+            "_It **could be** an allergy._"
+          ],
+          [
+            "Có thể không",
+            "may not / might not",
+            "_It **may not be** serious._"
+          ],
+          [
+            "Không thể nào",
+            "can't / couldn't",
+            "_It **can't be** the flu._"
+          ]
+        ]
+      },
+      {
+        "title": "Nghĩa suy đoán và nghĩa khác",
+        "columns": [
+          "Từ",
+          "Suy đoán",
+          "Nghĩa khác"
+        ],
+        "rows": [
+          [
+            "must",
+            "_You **must be** tired._\nchắc là mệt",
+            "_You **must** rest._\nphải nghỉ"
+          ],
+          [
+            "can't",
+            "_It **can't be** true._\nkhông thể đúng",
+            "_I **can't** swim._\nkhông biết bơi"
+          ],
+          [
+            "mustn't",
+            "Thường không dùng để đoán",
+            "_You **mustn't** smoke._\ncấm"
+          ],
+          [
+            "don't have to",
+            "Không dùng để đoán",
+            "_You **don't have to** come._\nkhông cần"
+          ]
         ]
       }
     ]
@@ -202,36 +298,41 @@
     "anchor": "suy-doan-qua-khu",
     "summary": "Muốn đoán về một việc đã xảy ra, thêm have + V3 sau động từ khuyết thiếu: must have V3 (chắc hẳn đã), may / might / could have V3 (có lẽ đã), can't / couldn't have V3 (chắc chắn đã không). Đã diễn ra kéo dài → must have been + V-ing.",
     "source": "English Grammar Profile: Modal perfect — past deduction (B2)",
-    "intro": "Tiếng Việt chỉ cần thêm _đã_: _chắc hẳn anh ấy **đã** quên_. Tiếng Anh phải đổi hẳn cấu trúc thành **modal + have + V3** (V3 là quá khứ phân từ: _forgotten, broken, caught, eaten_…). Giống như ở hiện tại, mức độ chắc chắn thể hiện qua động từ khuyết thiếu, và bạn cần có **bằng chứng ở hiện tại** để suy ra việc trong quá khứ (cái ly vỡ → ai đó đã làm vỡ).",
+    "intro": "Đây là cách **suy đoán về chuyện đã qua** dựa trên bằng chứng bạn có. Công thức chỉ có một khung: **modal + have + V3**. Modal quyết định mức chắc chắn (giống ở hiện tại), còn _have + V3_ đưa sự việc về quá khứ — modal không bao giờ thêm -ed. Mẹo nhận ra: tiếng Việt có _chắc hẳn đã, có lẽ đã, không thể nào đã_. Nếu bạn tận mắt thấy hoặc biết chắc thì chỉ cần quá khứ đơn.",
     "forms": [
       {
-        "label": "Chắc hẳn đã",
-        "pattern": "S + must have + V3"
+        "label": "Khẳng định",
+        "pattern": "S + must have + V3 → _He **must have forgotten**._ · S + may / might / could have + V3 → _She **might have caught** a cold._"
       },
       {
-        "label": "Có lẽ đã",
-        "pattern": "S + may / might / could have + V3"
+        "label": "Phủ định",
+        "pattern": "S + can't / couldn't have + V3 → _They **can't have left** already._ · S + may not / might not have + V3 → _He **might not have seen** the message._"
       },
       {
-        "label": "Chắc chắn đã không",
-        "pattern": "S + can't / couldn't have + V3"
+        "label": "Nghi vấn và trả lời ngắn",
+        "pattern": "Could / Can + S + have + V3? → _**Could** she **have taken** the wrong pills?_ · Wh- + could + S + have + V3? → _**What could have caused** the pain?_ · Trả lời ngắn → _Yes, she **could have**. / She **might have**. / No, she **can't have**._"
       },
       {
-        "label": "Có lẽ đã không",
-        "pattern": "S + may not / might not have + V3"
+        "label": "Việc đang diễn ra / kéo dài lúc đó",
+        "pattern": "modal + have been + V-ing → _You **must have been working** all night._ · Phủ định → _He **can't have been driving**; his car was here._"
       },
       {
-        "label": "Đã kéo dài / đang diễn ra lúc đó",
-        "pattern": "S + must / might / can't have been + V-ing"
+        "label": "Trạng thái và bị động",
+        "pattern": "modal + have been + adj / N → _It **must have been** painful._ · modal + have been + V3 → _The illness **may have been caused** by dirty water._"
+      },
+      {
+        "label": "Phát âm khi nói",
+        "pattern": "have thường đọc nhẹ /əv/ → _must have_ /ˈmʌst əv/ · Khi viết vẫn là **have**, không viết “must of”."
       }
     ],
     "usage": [
-      "**must have + V3**: suy luận gần như chắc chắn từ bằng chứng — _The window is broken. Someone must have broken in._",
-      "**may / might / could have + V3**: khả năng, chưa chắc — _She might have caught the infection at the gym._",
-      "**can't / couldn't have + V3**: chắc chắn việc đó **đã không** xảy ra — _He can't have taken the medicine; the box is still full._",
-      "**might not have + V3**: có thể đã không — _They might not have received my message._ Chú ý: **couldn't have** (chắc chắn không) ≠ **might not have** (có thể không).",
-      "Muốn nhấn mạnh việc **kéo dài** trong quá khứ: **must have been + V-ing** — _You look exhausted. You must have been working all night._",
-      "Chỉ dùng cho **suy đoán**. Nếu bạn **biết chắc** sự việc, dùng thì quá khứ bình thường: _He took the medicine_ (không phải _He must have taken_ khi chính bạn thấy)."
+      "**① must have — hẳn là đã.** _The window is broken. Someone **must have broken** in._ (Chắc có người đột nhập.) Dấu hiệu: kết quả rõ ràng trước mắt.",
+      "**② may / might / could have — có lẽ đã.** _She **might have caught** the infection at the gym._ (Có lẽ cô ấy lây ở phòng tập.) Dấu hiệu: I'm not sure, perhaps.",
+      "**③ can't / couldn't have — không thể nào đã.** _He **can't have taken** the medicine; the box is still full._ (Hộp còn nguyên nên chắc chắn chưa uống.)",
+      "**④ may not / might not have — có lẽ đã không.** _They **might not have received** my message._ (Có thể họ chưa nhận được.)",
+      "**⑤ must have been + V-ing — hẳn đã làm suốt một lúc.** _Your eyes are red. You **must have been crying**._ (Chắc bạn đã khóc.)",
+      "**Lưu ý:** _could have + V3_ còn có nghĩa “đã có thể làm mà không làm” (_You **could have asked** me_). Ngữ cảnh quyết định nghĩa.",
+      "Biết chắc thì dùng quá khứ đơn: _I saw it — he **took** the medicine._"
     ],
     "examples": [
       {
@@ -259,20 +360,6 @@
         "translation": "Có thể chúng ta đã không nhận ra những triệu chứng đầu tiên."
       }
     ],
-    "contrasts": [
-      {
-        "title": "could have: suy đoán vs cơ hội bị bỏ lỡ",
-        "text": "_She could have missed the bus_ = **có lẽ** cô ấy đã lỡ xe (suy đoán). _You could have asked me for help_ = bạn **đã có thể** nhờ mình (nhưng đã không) — nghĩa “cơ hội bị bỏ lỡ”, hơi trách nhẹ. Ngữ cảnh quyết định nghĩa."
-      },
-      {
-        "title": "couldn't have vs might not have",
-        "text": "_He couldn't have called — his phone was off._ (chắc chắn không gọi). _He might not have called._ (có thể không gọi, chưa chắc)."
-      },
-      {
-        "title": "Hiện tại vs quá khứ",
-        "text": "_He must be ill._ (bây giờ, chắc là ốm) vs _He must have been ill._ (lúc đó chắc là ốm / chắc đã ốm). _He must have been ill_ KHÔNG có nghĩa “bây giờ đang ốm”."
-      }
-    ],
     "commonErrors": [
       {
         "wrong": "She must have went to the doctor.",
@@ -290,9 +377,9 @@
         "explain": "Động từ khuyết thiếu **không chia thì**. Quá khứ được thể hiện bằng **have + V3**, không phải thêm -ed vào modal."
       },
       {
-        "wrong": "It mustn't have been easy for him.",
-        "right": "It can't have been easy for him.",
-        "explain": "Chắc chắn không (suy đoán) → **can't have**; _mustn't have_ gần như không dùng trong nghĩa suy đoán."
+        "wrong": "He must had forgotten the appointment.",
+        "right": "He must have forgotten the appointment.",
+        "explain": "Sau modal luôn là **have** nguyên mẫu, không dùng _had_."
       }
     ],
     "examTip": "Ở **Speaking Part 3**, khi giải thích nguyên nhân của một tình huống bằng _He must have…, She might have…_ cho thấy bạn dùng ngữ pháp B2. Ở **Writing**, dùng _may have contributed to…, might have been caused by…_ để diễn đạt nguyên nhân một cách thận trọng. Trong **bài Nghe**, người nói hay đoán: _They must have missed the bus_ — hãy chú ý mức độ chắc chắn.",
@@ -334,14 +421,14 @@
         "prompt": "I'm sure Lan didn't see the doctor yesterday — the clinic was closed all day. She ___ the doctor.",
         "options": [
           "must have seen",
-          "mustn't have seen",
+          "should have seen",
           "might have seen",
           "can't have seen"
         ],
         "answer": 3,
         "optionNotes": {
           "0": "_must have seen_ = chắc hẳn đã gặp — ngược nghĩa.",
-          "1": "_mustn't have_ gần như không dùng cho suy đoán; dùng _can't have_.",
+          "1": "_should have seen_ = đáng lẽ nên đi gặp — là đánh giá, không phải suy đoán rằng việc đó đã không xảy ra.",
           "2": "_might have seen_ = có thể đã gặp — trái với “chắc chắn không”."
         },
         "explanation": "“Chắc chắn đã không” → **can't have + V3**: _can't have seen_.",
@@ -375,6 +462,113 @@
           "EN-GR-MODAL-DEDUCT-PAST",
           "EN-GR-MODAL-DEDUCT-PRES"
         ]
+      },
+      {
+        "id": "u06-tq26",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "The ground is completely dry, so it ___ last night.",
+        "options": [
+          "can't have rained",
+          "must have rained",
+          "can't rain",
+          "mustn't rain"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Đất khô thì không thể kết luận là hẳn đã mưa.",
+          "2": "Thiếu _have + V3_ nên không nói về đêm qua.",
+          "3": "_mustn't_ là cấm đoán."
+        },
+        "explanation": "Bằng chứng ngược lại, chuyện đã qua → **can't have + V3**.",
+        "theoryTags": [
+          "EN-GR-MODAL-DEDUCT-PAST"
+        ]
+      },
+      {
+        "id": "u06-tq27",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "___ the seafood have made them all sick?",
+        "options": [
+          "Must to",
+          "Did",
+          "Could",
+          "Has"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Sau must không có to.",
+          "1": "_Did_ không đi với _have made_.",
+          "3": "_Has_ không đứng trước chủ ngữ khi sau đó còn _have made_."
+        },
+        "explanation": "Câu hỏi suy đoán quá khứ: **Could + S + have + V3?**",
+        "theoryTags": [
+          "EN-GR-MODAL-DEDUCT-PAST"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Suy đoán hiện tại và quá khứ",
+        "columns": [
+          "Mức độ",
+          "Hiện tại",
+          "Quá khứ"
+        ],
+        "rows": [
+          [
+            "Hẳn là",
+            "_He **must be** ill._",
+            "_He **must have been** ill._"
+          ],
+          [
+            "Có thể",
+            "_He **might know**._",
+            "_He **might have known**._"
+          ],
+          [
+            "Không thể nào",
+            "_He **can't be** serious._",
+            "_He **can't have been** serious._"
+          ],
+          [
+            "Đang diễn ra",
+            "_He **must be sleeping**._",
+            "_He **must have been sleeping**._"
+          ]
+        ]
+      },
+      {
+        "title": "Các câu dễ nhầm",
+        "columns": [
+          "Câu",
+          "Nghĩa"
+        ],
+        "rows": [
+          [
+            "_He **couldn't have called**._",
+            "Chắc chắn đã không gọi"
+          ],
+          [
+            "_He **might not have called**._",
+            "Có lẽ đã không gọi"
+          ],
+          [
+            "_She **could have missed** the bus._",
+            "Có lẽ đã lỡ xe (đoán)"
+          ],
+          [
+            "_She **could have taken** a taxi._",
+            "Đã có thể đi taxi mà không đi (cũng có thể là đoán, tùy ngữ cảnh)"
+          ],
+          [
+            "_He **had to** stay in bed._",
+            "Đã buộc phải nằm nghỉ (không phải đoán)"
+          ]
+        ]
       }
     ]
   },
@@ -387,36 +581,40 @@
     "anchor": "should-have-neednt-have",
     "summary": "should have + V3 = đáng lẽ nên làm (nhưng đã không); shouldn't have + V3 = đáng lẽ không nên làm (nhưng đã làm). needn't have + V3 = đã làm rồi nhưng hóa ra không cần; didn't need to + V = không cần làm (không nói đã làm hay chưa).",
     "source": "English Grammar Profile: should have / ought to have / needn't have (B2)",
-    "intro": "Cả nhóm này nói về **quá khứ không thể thay đổi**: bày tỏ sự tiếc nuối, phê bình nhẹ, hoặc nhận ra mình đã làm thừa. Tiếng Việt dùng _đáng lẽ, lẽ ra, biết vậy…_. Người học thường nhầm V3 và nhầm **needn't have** với **didn't need to** — đây là điểm phân biệt hay được kiểm tra khi luyện ngữ pháp và rất hữu ích khi viết thư hoặc nói về trải nghiệm.",
+    "intro": "Nhóm này **nhìn lại một việc đã qua và đánh giá nó**: nên làm mà không làm, không nên mà đã làm, hay làm thừa. Khung chung là **modal + have + V3**. Điều quan trọng là câu thường **ngược với sự thật**: _I **should have** slept_ nghĩa là thật ra tôi **không** ngủ. Riêng _didn't need to + V_ không theo khung này: nó chỉ nói việc đó không cần, còn có làm hay không phải xem ngữ cảnh.",
     "forms": [
       {
-        "label": "Đáng lẽ nên (đã không làm)",
-        "pattern": "S + should / ought to have + V3"
+        "label": "should have / ought to have — đáng lẽ nên",
+        "pattern": "S + should have + V3 → _I **should have seen** a doctor._ · S + ought to have + V3 → _I **ought to have rested**._"
       },
       {
-        "label": "Đáng lẽ không nên (đã làm)",
-        "pattern": "S + shouldn't / ought not to have + V3"
+        "label": "shouldn't have — đáng lẽ không nên",
+        "pattern": "S + shouldn't have + V3 → _You **shouldn't have eaten** so much._ · S + ought not to have + V3 → _He **ought not to have driven**._"
       },
       {
-        "label": "Làm thừa (đã làm, không cần)",
-        "pattern": "S + needn't have + V3 (didn't need to + V — không nói đã làm hay không)"
+        "label": "Câu hỏi và trả lời ngắn",
+        "pattern": "Should + S + have + V3? → _**Should** I **have called** an ambulance?_ · Wh- + should + S + have + V3? → _**What should** we **have done**?_ · Trả lời ngắn → _Yes, you **should have**. / No, you **shouldn't have**._"
       },
       {
-        "label": "Cơ hội bị bỏ lỡ",
-        "pattern": "S + could have + V3 (có thể đã làm, nhưng đã không)"
+        "label": "needn't have — làm rồi mới biết là thừa",
+        "pattern": "S + needn't have + V3 → _We **needn't have hurried**._"
       },
       {
-        "label": "Nghi vấn",
-        "pattern": "Should + S + have + V3 …? (Should I have called the doctor?)"
+        "label": "didn't need to / didn't have to — không cần",
+        "pattern": "(−) S + didn't need to + V → _I **didn't need to take** medicine._ · (?) Did + S + need to + V? → _**Did** you **need to stay** in hospital?_"
+      },
+      {
+        "label": "could have — đã có thể (mà không làm)",
+        "pattern": "S + could have + V3 → _You **could have called** me._"
       }
     ],
     "usage": [
-      "**should have + V3**: việc đáng làm nhưng bạn đã **không** làm → _I should have gone to bed earlier_ (nhưng tôi đã thức khuya).",
-      "**shouldn't have + V3**: việc không nên làm nhưng đã làm → _You shouldn't have eaten so much_ (nhưng bạn đã ăn quá nhiều).",
-      "**ought to have / ought not to have** có nghĩa tương tự, trang trọng hơn một chút. Chú ý **ought to** có _to_, còn **should** thì không.",
-      "**needn't have + V3**: bạn **đã làm** nhưng sau đó thấy **không cần thiết** → _I needn't have brought an umbrella_ (tôi đã mang ô nhưng trời không mưa).",
-      "**didn't need to + V**: **không cần** làm; có thể bạn đã làm hoặc không → _I didn't need to wake up early_ (hôm đó tôi được nghỉ — có thể tôi vẫn dậy sớm, có thể không).",
-      "Với người khác, **should have** mang sắc thái **phê bình** (_You should have told me!_). Hãy dùng khi viết thư thân mật, kèm giọng quan tâm để không bị nặng lời."
+      "**① should have — tiếc vì đã không làm.** _I **should have gone** to bed earlier._ (Đáng lẽ nên đi ngủ sớm, nhưng tôi đã thức khuya.) Dấu hiệu: hậu quả thấy được (now I'm tired).",
+      "**② shouldn't have — tiếc hoặc trách vì đã làm.** _You **shouldn't have ignored** the pain._ (Đáng lẽ không nên bỏ qua cơn đau.) Nói với người khác có thể nghe như trách, nên thêm lời cảm thông.",
+      "**③ needn't have — đã làm nhưng thừa.** _I **needn't have brought** an umbrella._ (Đã mang ô nhưng trời không mưa.) Dấu hiệu: but it turned out…",
+      "**④ didn't need to — không cần.** _It was Sunday, so I **didn't need to get** up early._ (Không cần dậy sớm; thường hiểu là đã không dậy sớm, trừ khi nói thêm _but I did_.)",
+      "**⑤ could have — bỏ lỡ cơ hội.** _You **could have told** me!_ (Bạn đã có thể báo mình mà!)",
+      "Ngoài ra _should have + V3_ còn dùng để nói điều lẽ ra giờ đã xảy ra: _The results **should have arrived** by now._"
     ],
     "examples": [
       {
@@ -444,20 +642,6 @@
       {
         "text": "Should I have taken more rest before the match?",
         "translation": "Đáng lẽ tôi có nên nghỉ ngơi nhiều hơn trước trận đấu không?"
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "needn't have V3 vs didn't need to V",
-        "text": "**needn't have bought** = đã mua rồi, hóa ra không cần. **didn't need to buy** = không cần mua (chưa chắc có mua). Nếu câu sau nói rõ hành động **đã diễn ra** (_but I did_) dùng needn't have; nếu nói **không làm** (_so I didn't_) dùng didn't need to."
-      },
-      {
-        "title": "should have vs had to",
-        "text": "_I should have studied harder._ = đáng lẽ nên (nhưng không). _I had to study hard._ = bắt buộc phải học (và đã học)."
-      },
-      {
-        "title": "should have + V3 vs should + V",
-        "text": "_You should rest._ = lời khuyên cho hiện tại/tương lai. _You should have rested._ = đáng lẽ đã nên nghỉ (chuyện đã qua)."
       }
     ],
     "commonErrors": [
@@ -562,6 +746,130 @@
         "theoryTags": [
           "EN-GR-SHOULD-HAVE"
         ]
+      },
+      {
+        "id": "u06-tq28",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "“I stayed up all night and couldn't concentrate.” Câu nào diễn đạt đúng sự tiếc nuối?",
+        "options": [
+          "I should sleep.",
+          "I should have slept.",
+          "I needn't have slept.",
+          "I must have slept."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Đây là lời khuyên cho hiện tại, không phải chuyện đã qua.",
+          "2": "Nghĩa là đã ngủ nhưng thừa — trái với việc thức trắng.",
+          "3": "Nghĩa là chắc hẳn đã ngủ — trái với sự thật."
+        },
+        "explanation": "Việc nên làm mà đã không làm → **should have + V3**.",
+        "theoryTags": [
+          "EN-GR-SHOULD-HAVE"
+        ]
+      },
+      {
+        "id": "u06-tq29",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "My appointment was cancelled, so I ___ to the clinic; I stayed at home.",
+        "options": [
+          "needn't have gone",
+          "shouldn't have gone",
+          "mustn't go",
+          "didn't need to go"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "_needn't have gone_ nghĩa là đã đi rồi (mà không cần), trái với _stayed at home_.",
+          "1": "_shouldn't have gone_ nghĩa là đã đi dù không nên.",
+          "2": "_mustn't_ là cấm, không nói chuyện đã qua."
+        },
+        "explanation": "Không cần đi và đã không đi (_stayed at home_) → **didn't need to + V**.",
+        "theoryTags": [
+          "EN-GR-SHOULD-HAVE"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Câu nói và sự thật phía sau",
+        "columns": [
+          "Câu",
+          "Thực tế",
+          "Sắc thái"
+        ],
+        "rows": [
+          [
+            "_I **should have** rested._",
+            "Không nghỉ",
+            "Tiếc"
+          ],
+          [
+            "_I **shouldn't have** smoked._",
+            "Đã hút",
+            "Hối hận"
+          ],
+          [
+            "_I **needn't have** worried._",
+            "Đã lo",
+            "Hóa ra thừa"
+          ],
+          [
+            "_I **didn't need to** pay._",
+            "Không cần trả (thường là không trả)",
+            "Trung tính"
+          ],
+          [
+            "_I **could have** helped._",
+            "Không giúp",
+            "Bỏ lỡ cơ hội"
+          ]
+        ]
+      },
+      {
+        "title": "needn't have và didn't need to",
+        "columns": [
+          "Tiêu chí",
+          "needn't have + V3",
+          "didn't need to + V"
+        ],
+        "rows": [
+          [
+            "Có làm không",
+            "Đã làm",
+            "Tùy ngữ cảnh, thường là không"
+          ],
+          [
+            "Ví dụ",
+            "_I **needn't have cooked**._\nNấu rồi mới biết thừa",
+            "_I **didn't need to cook**._\nKhông cần nấu"
+          ]
+        ]
+      },
+      {
+        "title": "Hiện tại và quá khứ",
+        "columns": [
+          "Nói bây giờ",
+          "Nói chuyện đã qua"
+        ],
+        "rows": [
+          [
+            "_You **should** rest._\nlời khuyên",
+            "_You **should have** rested._\nđáng lẽ nên nghỉ"
+          ],
+          [
+            "_You **needn't** come._\nkhông cần đến",
+            "_You **needn't have** come._\nđã đến, hóa ra thừa"
+          ],
+          [
+            "_You **have to** rest._\nphải nghỉ",
+            "_You **had to** rest._\nđã phải nghỉ (chuyện có thật)"
+          ]
+        ]
       }
     ]
   },
@@ -574,40 +882,37 @@
     "anchor": "loi-khuyen",
     "summary": "Lời khuyên có nhiều mức độ: should / ought to + V (khuyên chung), had better + V (khuyên mạnh, có hệ quả), If I were you, I would + V (khuyên lịch sự), Why don't you…? / It might be a good idea to… (gợi ý nhẹ). Sau modal là động từ nguyên mẫu không to (trừ ought to).",
     "source": "English Grammar Profile: should / ought to / had better — advice (B1–B2)",
-    "intro": "Thư khuyên nhủ (Writing Task 1) và phần Nói đòi hỏi bạn đưa **nhiều lời khuyên** mà không lặp lại _should_ mãi. Mỗi cấu trúc có sắc thái và mức độ mạnh yếu khác nhau; biết chọn đúng sẽ giúp bài viết vừa tự nhiên vừa đa dạng — đúng tiêu chí Ngữ pháp và Từ vựng.",
+    "intro": "Lời khuyên trong tiếng Anh có nhiều **mức độ mạnh nhẹ**, giống tiếng Việt phân biệt _hay là thử_, _nên_, _tốt hơn hết là_, _phải_. Chọn quá mạnh thì nghe áp đặt, chọn quá nhẹ thì không thể hiện được sự khẩn cấp. Điểm cần để ý là **dạng đi sau**: có cấu trúc dùng V nguyên mẫu, có cấu trúc dùng _to V_, có cấu trúc dùng _V-ing_. Khi viết thư, hãy đổi cấu trúc giữa các lời khuyên và kèm lý do.",
     "forms": [
       {
-        "label": "Khuyên chung",
-        "pattern": "S + should / ought to + V (You should drink more water.)"
+        "label": "should / ought to — khuyên chung",
+        "pattern": "(+) S + should + V → _You **should drink** more water._ · (+) S + ought to + V → _You **ought to see** a dentist._ · (−) S + shouldn't + V → _You **shouldn't skip** meals._ · (?) Should + S + V? → _**Should** I **take** vitamins?_ · Wh- + should + S + V? → _**What should** I **do**?_ · Trả lời ngắn → _Yes, you **should**. / No, you **shouldn't**._"
       },
       {
-        "label": "Khuyên mạnh, có hệ quả",
-        "pattern": "S + had better (not) + V (You'd better see a doctor.)"
+        "label": "had better — khuyên mạnh",
+        "pattern": "(+) S + had better + V → _You**'d better see** a doctor._ · (−) S + had better not + V → _You**'d better not go** out._"
       },
       {
-        "label": "Khuyên lịch sự, đặt mình vào vị trí người kia",
-        "pattern": "If I were you, I would / 'd + V"
+        "label": "If I were you — đặt mình vào vị trí người kia",
+        "pattern": "(+) If I were you, I would + V → _If I were you, I**'d take** a break._ · (−) If I were you, I wouldn't + V → _If I were you, I **wouldn't drink** that._"
       },
       {
-        "label": "Gợi ý nhẹ nhàng",
-        "pattern": "Why don't you + V? / Have you thought about + V-ing? / It might be a good idea to + V"
+        "label": "Gợi ý nhẹ",
+        "pattern": "Why don't you + V? → _**Why don't you try** yoga?_ · How / What about + V-ing? → _**How about walking** to work?_ · Have you thought about + V-ing? → _**Have you thought about joining** a gym?_ · It might be a good idea to + V → _It might be a good idea **to keep** a diary._"
       },
       {
-        "label": "Khuyên trang trọng/mạnh",
-        "pattern": "I (strongly) recommend / advise + V-ing; I would recommend that you + V"
-      },
-      {
-        "label": "Cảnh báo",
-        "pattern": "Whatever you do, don't + V / You'd better not + V"
+        "label": "recommend / advise — trang trọng",
+        "pattern": "I recommend + V-ing → _I **recommend taking** regular breaks._ · I advise you to + V → _I **advise you to see** a specialist._ · I recommend that you (should) + V → _I recommend that you **(should) rest**._"
       }
     ],
     "usage": [
-      "**should / ought to + V**: lời khuyên **thông thường**, thể hiện ý kiến của bạn — _You should get more sleep._ (_ought to_ trang trọng hơn một chút, có _to_.)",
-      "**had better + V** (không có to): khuyên **mạnh**, ngụ ý **nếu không làm sẽ có hậu quả xấu**, thường nói về việc cụ thể, sắp tới — _You'd better take an umbrella, or you'll get wet._ Phủ định: **had better not + V**.",
-      "**If I were you, I would/'d + V**: lịch sự, nhẹ nhàng, thường dùng cho bạn bè — _If I were you, I'd cut down on coffee._ Dùng **were** cho mọi ngôi sau _If I_.",
-      "**Why don't you + V?** / **Have you thought about + V-ing?**: gợi ý thân mật, dạng câu hỏi — _Why don't you try yoga?_ / _Have you thought about walking to work?_",
-      "**It might be a good idea to + V** / **It would be better to + V**: gợi ý **mềm**, phù hợp khi bạn không muốn tỏ ra áp đặt.",
-      "Khi viết thư, **mỗi lời khuyên nên kèm lý do** ngắn bằng _because / as / since / so that_: _You should leave work on time, as your body needs time to recover._ Có lý do bài mới thuyết phục và đạt điểm cao hơn."
+      "**① should / ought to — lời khuyên thông thường:** _You **should get** more sleep._ (Bạn nên ngủ nhiều hơn.) _ought to_ trang trọng hơn một chút.",
+      "**② had better — nên làm ngay, nếu không sẽ có hậu quả:** _You**'d better take** a coat, or you'll catch a cold._ (Mang áo đi kẻo cảm.) Dù có _had_, nghĩa là hiện tại / tương lai.",
+      "**③ If I were you — mềm mỏng, thân tình:** _If I were you, I**'d cut** down on coffee._ (Là bạn thì tôi giảm cà phê.) _was_ cũng gặp khi nói thân mật, nhưng _were_ là dạng nên dùng trong bài thi.",
+      "**④ Why don't you…? / How about…? — gợi ý:** _**Why don't you** try swimming?_ (Sao không thử bơi?)",
+      "**⑤ It might be a good idea to… — rất dè dặt**, hợp với vấn đề nhạy cảm: _It might be a good idea to **talk** to a counsellor._ (Có lẽ nên nói chuyện với chuyên viên tư vấn.)",
+      "**⑥ must — rất mạnh, gần như yêu cầu:** _You **must see** a doctor about that._ (Nhất định phải đi khám.)",
+      "Mỗi lời khuyên nên kèm lý do với _because / as / so that_: _You should leave work on time, **as** your body needs rest._"
     ],
     "examples": [
       {
@@ -635,20 +940,6 @@
         "translation": "Dù làm gì thì cũng đừng bỏ bữa sáng."
       }
     ],
-    "contrasts": [
-      {
-        "title": "should vs had better",
-        "text": "_You should exercise more._ (khuyên chung chung, không gấp). _You'd better exercise more._ (khuyên mạnh, ngầm hiểu nếu không sẽ có chuyện). Dùng had better khi tình huống cấp bách; không dùng cho lời khuyên mang tính nguyên tắc chung."
-      },
-      {
-        "title": "should vs must",
-        "text": "**must** mạnh hơn nhiều, gần như bắt buộc: _You must stop smoking_ (bác sĩ yêu cầu). Trong thư cho bạn bè, **should / ought to** là lựa chọn tự nhiên hơn, ít áp đặt."
-      },
-      {
-        "title": "had better vs would rather",
-        "text": "_You'd better go_ = bạn nên đi (lời khuyên). _I'd rather go_ = tôi thích đi hơn (sở thích của mình). 'd trong cả hai đều là viết tắt nhưng nghĩa khác nhau."
-      }
-    ],
     "commonErrors": [
       {
         "wrong": "You should to drink more water.",
@@ -661,9 +952,9 @@
         "explain": "**had better** + V (không to). Phủ định đặt not sau better: _You had better not wait._"
       },
       {
-        "wrong": "If I was you, I would call him.",
+        "wrong": "If I were you, I will call him.",
         "right": "If I were you, I would call him.",
-        "explain": "Dạng lời khuyên chuẩn dùng **were** cho mọi ngôi (_If I were you_)."
+        "explain": "Giả định không có thật → vế chính dùng **would**, không dùng will."
       },
       {
         "wrong": "You should better sleep early.",
@@ -751,6 +1042,123 @@
         "explanation": "Sai. **should** là động từ khuyết thiếu nên **không có to** phía sau: _You should take more exercise._ (Chỉ **ought to** có to.)",
         "theoryTags": [
           "EN-GR-ADVICE-MODALS"
+        ]
+      },
+      {
+        "id": "u06-tq30",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "How about ___ a short walk after dinner?",
+        "options": [
+          "take",
+          "to take",
+          "taking",
+          "you to take"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Sau giới từ _about_ không dùng V nguyên mẫu.",
+          "1": "Sau _about_ không dùng to V.",
+          "3": "_How about_ không đi với O + to V."
+        },
+        "explanation": "**How about + V-ing** để gợi ý.",
+        "theoryTags": [
+          "EN-GR-ADVICE-MODALS"
+        ]
+      },
+      {
+        "id": "u06-tq31",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Your friend has had chest pain since this morning. Which advice sounds the most urgent?",
+        "options": [
+          "You'd better see a doctor now.",
+          "Have you thought about seeing a doctor one day?",
+          "It might be a good idea to see a doctor sometime.",
+          "How about seeing a doctor next year?"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Câu hỏi gợi ý và _one day_ quá nhẹ.",
+          "2": "Rất dè dặt, _sometime_ không thể hiện sự khẩn cấp.",
+          "3": "Thời điểm quá xa."
+        },
+        "explanation": "Tình huống cấp bách → **had better** + _now_.",
+        "theoryTags": [
+          "EN-GR-ADVICE-MODALS"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Mức độ mạnh nhẹ",
+        "columns": [
+          "Mức độ",
+          "Cấu trúc",
+          "Sau đó là"
+        ],
+        "rows": [
+          [
+            "Rất mạnh",
+            "must",
+            "V"
+          ],
+          [
+            "Mạnh, có hệ quả",
+            "had better",
+            "V"
+          ],
+          [
+            "Vừa phải",
+            "should\nought to",
+            "V"
+          ],
+          [
+            "Mềm",
+            "If I were you, I'd",
+            "V"
+          ],
+          [
+            "Gợi ý",
+            "Why don't you\nHow about",
+            "V\nV-ing"
+          ],
+          [
+            "Rất nhẹ",
+            "It might be a good idea",
+            "to V"
+          ]
+        ]
+      },
+      {
+        "title": "should, had better và would rather",
+        "columns": [
+          "Tiêu chí",
+          "should",
+          "had better",
+          "would rather"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "nên",
+            "nên (kẻo…)",
+            "thích… hơn"
+          ],
+          [
+            "Dạng tắt",
+            "không có",
+            "'d better",
+            "'d rather"
+          ],
+          [
+            "Ví dụ",
+            "_You **should** go._",
+            "_You**'d better** go._",
+            "_I**'d rather** go._\nsở thích, không phải lời khuyên"
+          ]
         ]
       }
     ]

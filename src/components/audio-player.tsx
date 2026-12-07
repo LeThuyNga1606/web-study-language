@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Gauge, Pause, Play, RotateCcw } from "lucide-react";
+import { useVoiceSrc } from "@/lib/audio/use-voice";
 
 /**
  * Trình phát bài nghe (plan.md F13, F16).
@@ -16,6 +17,7 @@ export function AudioPlayer({ src, maxPlays }: { src: string; maxPlays: number |
   const [duration, setDuration] = useState(0);
   const [rate, setRate] = useState(1);
   const [error, setError] = useState(false);
+  const url = useVoiceSrc(src);
   const strict = maxPlays !== null;
   const left = strict ? Math.max(0, maxPlays - plays) : Infinity;
 
@@ -74,7 +76,7 @@ export function AudioPlayer({ src, maxPlays }: { src: string; maxPlays: number |
 
   return (
     <div className="flex flex-wrap items-center gap-3 rounded-xl bg-linear-to-r from-accent-soft to-card p-3 ring-1 ring-border">
-      <audio ref={ref} src={`/${src}`} preload="metadata" />
+      <audio ref={ref} src={url} preload="metadata" />
       <button
         type="button"
         onClick={toggle}

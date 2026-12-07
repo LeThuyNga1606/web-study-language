@@ -11,34 +11,38 @@
     "intro": "Tiếng Việt chỉ cần “ước gì… / giá mà…” cho mọi tình huống, nên người học thường giữ nguyên thì hiện tại sau wish (_I wish I have more time_). Tiếng Anh áp dụng nguyên tắc **“lùi một thì”**: điều ước càng **không có thật** thì động từ càng **lùi** về quá khứ. Ước về hiện tại dùng quá khứ đơn, ước về quá khứ dùng quá khứ hoàn thành, và muốn ai đó/cái gì thay đổi thì dùng **would**. Chủ đề gia đình – xã hội (xa cách giữa các thế hệ, tiếc vì không dành thời gian cho người thân, phàn nàn về hàng xóm…) là nơi cấu trúc này xuất hiện rất tự nhiên trong Writing Task 1 (thư xin lỗi) và Speaking.",
     "forms": [
       {
-        "label": "Ước ở hiện tại (không có thật)",
-        "pattern": "S + wish(es) + S + quá khứ đơn (be → were): I wish I lived closer to my parents."
+        "label": "Ước ở hiện tại: quá khứ đơn",
+        "pattern": "(+) S + wish(es) + S + V2 / were → _I **wish** I **lived** closer to my parents._ · (−) S + wish(es) + S + didn't + V / weren't → _She **wishes** her job **weren't** so busy._ · (?) Do/Does + S + wish + S + V2? → _**Do** you **wish** you **had** a sister?_"
       },
       {
-        "label": "Ước về quá khứ (tiếc nuối)",
-        "pattern": "S + wish(es) + S + had + V3: I wish I had called my grandmother more often."
+        "label": "Ước về quá khứ: had + V3",
+        "pattern": "(+) S + wish(es) + S + had + V3 → _I wish I **had called** my grandmother._ · (−) S + wish(es) + S + hadn't + V3 → _I wish I **hadn't shouted** at him._ · (?) Do/Does + S + wish + S + had V3? → _**Do** you **wish** you **had studied** harder?_"
       },
       {
-        "label": "Muốn ai/cái gì thay đổi",
-        "pattern": "S + wish(es) + S2 + would (not) + V: I wish my neighbours would turn the music down."
+        "label": "Mong người / vật khác thay đổi: would",
+        "pattern": "(+) S + wish(es) + S2 + would + V → _I wish my neighbours **would turn** the music down._ · (−) S + wish(es) + S2 + wouldn't + V → _I wish you **wouldn't interrupt** me._"
       },
       {
-        "label": "Khả năng",
-        "pattern": "S + wish + S + could (+ V / have V3): I wish I could attend your wedding."
+        "label": "Ước về khả năng: could",
+        "pattern": "Hiện tại, tương lai: wish + S + could + V → _I wish I **could attend** your wedding._ · Quá khứ: wish + S + could have + V3 → _I wish I **could have come** last night._"
       },
       {
-        "label": "Nhấn mạnh",
-        "pattern": "If only + S + quá khứ đơn / had V3 / would + V: If only I had listened to my parents!"
+        "label": "If only",
+        "pattern": "If only + S + V2 → _**If only** I **had** more time!_ · If only + S + had + V3 → _**If only** we **had talked**!_ · If only + S + would + V → _**If only** it **would stop** raining!_"
+      },
+      {
+        "label": "Câu hỏi Wh- và trả lời ngắn",
+        "pattern": "Wh- + do + S + wish + …? → _What do you wish you **had done** differently?_ · _Do you wish you lived with your parents?_ → _Yes, I **do**. / No, I **don't**._"
       }
     ],
     "usage": [
-      "**Hiện tại/tương lai không có thật** → quá khứ đơn: _I wish I had a brother_ (thực tế: tôi không có anh/em trai). Với **be**, văn viết dùng **were** cho mọi ngôi (_I wish I were older_); văn nói thân mật có thể dùng _was_.",
-      "**Quá khứ** → had V3: _I wish I had apologised sooner_ (thực tế: tôi đã không xin lỗi sớm hơn).",
-      "**wish + would** dùng để **phàn nàn hoặc mong người/vật khác thay đổi** hành vi gây phiền: _I wish you would stop interrupting me_. Chủ ngữ của _would_ phải **khác** chủ ngữ của _wish_ (không nói _I wish I would_).",
-      "**Không** dùng would với động từ trạng thái nói về bản thân/điều vô tình: nói _I wish I were taller_ chứ không nói _I wish I would be taller_.",
-      "**If only** = _wish_ nhưng cảm xúc mạnh hơn; có thể đứng độc lập như một câu cảm thán: _If only I had more time!_ Sau if only động từ lùi thì giống wish.",
-      "**wish vs hope**: **hope** nói về điều **có thể xảy ra** (_I hope you will feel better_ – có thể thành hiện thực); **wish** nói điều trái thực tế hoặc khó xảy ra. Sau **hope** dùng thì bình thường, không lùi thì.",
-      "Để chúc ai điều gì (cho tương lai), dùng _I wish you all the best_ / _I wish you a speedy recovery_ (wish + tân ngữ + danh từ) — đây là cách dùng khác, dùng trong thư."
+      "① **Tiếc về hiện tại** (thực tế trái ngược): _I wish I **had** a brother._ (Ước gì tôi có anh em trai.) Dấu hiệu: now, these days, hoặc tình huống đang đúng lúc nói.",
+      "② **Tiếc về quá khứ**: _I wish I **had apologised** sooner._ (Giá mà tôi xin lỗi sớm hơn.) Dấu hiệu: yesterday, last year, when I was younger.",
+      "③ **Phàn nàn, mong ai đó thay đổi**: _I wish you **would stop** interrupting me._ (Ước gì bạn thôi ngắt lời tôi.) Chủ ngữ trước would thường **khác** chủ ngữ của wish: không nói “I wish I would”.",
+      "④ **Nhấn cảm xúc** bằng **If only**: _**If only** I **had listened** to my parents!_ (Giá như tôi đã nghe lời bố mẹ!)",
+      "⑤ **Lời chúc** (cách dùng khác, không lùi thì): wish + người + danh từ: _I **wish you** a speedy recovery._ (Chúc bạn mau khỏe.)",
+      "**be thành were** cho mọi ngôi trong văn viết (_I wish I **were** older_). Trong văn nói, _was_ cũng được chấp nhận với I / he / she / it.",
+      "**Không dùng would** cho đặc điểm không thể tự thay đổi: nói _I wish I **were** taller_."
     ],
     "examples": [
       {
@@ -77,18 +81,71 @@
         "note": "hope: điều có thể xảy ra, không lùi thì."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "wish + quá khứ đơn vs wish + had V3",
-        "text": "**Quá khứ đơn** nói về hiện tại: _I wish I knew the answer_ (bây giờ tôi không biết). **had V3** nói về quá khứ: _I wish I had known the answer_ (lúc đó tôi đã không biết). Hỏi mình: tiếc về **bây giờ** hay về **chuyện đã qua**?"
+        "title": "Ba dạng wish",
+        "columns": [
+          "Tiêu chí",
+          "wish + V2",
+          "wish + had V3",
+          "wish + would"
+        ],
+        "rows": [
+          [
+            "Nói về",
+            "Hiện tại",
+            "Quá khứ",
+            "Điều muốn thay đổi"
+          ],
+          [
+            "Cảm xúc",
+            "Tiếc, mong khác đi",
+            "Tiếc nuối, ân hận",
+            "Khó chịu, sốt ruột"
+          ],
+          [
+            "Thực tế",
+            "I don't know.",
+            "I didn't know.",
+            "He keeps smoking."
+          ],
+          [
+            "Câu ước",
+            "I wish I knew.",
+            "I wish I had known.",
+            "I wish he would stop."
+          ]
+        ]
       },
       {
-        "title": "wish + would vs wish + quá khứ đơn",
-        "text": "**would** dành cho **hành vi/sự việc có thể thay đổi** (và gây khó chịu): _I wish the neighbours would be quieter_. **Quá khứ đơn** nói về **trạng thái/hoàn cảnh cố định**: _I wish I were taller._ Không dùng would nói về chính mình khi điều đó không phụ thuộc ý muốn."
-      },
-      {
-        "title": "wish vs hope",
-        "text": "_I hope it doesn’t rain_ (có thể xảy ra, bạn vẫn chờ kết quả) ≠ _I wish it weren’t raining_ (nhưng trời đang mưa rồi). Bài thi hay đặt hai từ này cạnh nhau trong câu chọn đáp án."
+        "title": "wish và hope",
+        "columns": [
+          "Tiêu chí",
+          "hope",
+          "wish"
+        ],
+        "rows": [
+          [
+            "Khả năng xảy ra",
+            "Có thể xảy ra",
+            "Trái thực tế hoặc khó xảy ra"
+          ],
+          [
+            "Thì phía sau",
+            "Hiện tại / will",
+            "Lùi thì hoặc would"
+          ],
+          [
+            "Ví dụ",
+            "I hope it doesn't rain.",
+            "I wish it weren't raining."
+          ],
+          [
+            "Lời chúc",
+            "I hope you have a nice day.",
+            "I wish you a nice day."
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -113,12 +170,12 @@
         "explain": "Sau if only nói về hiện tại không có thật dùng quá khứ đơn; would chỉ dùng cho hành vi của người/vật khác."
       },
       {
-        "wrong": "I wish I was there, if I was you…",
-        "right": "I wish I were there; if I were you, …",
-        "explain": "Trong văn viết thi, dùng **were** cho mọi ngôi sau wish và trong If I were you."
+        "wrong": "I wish you have a happy new year.",
+        "right": "I wish you a happy new year. / I hope you have a happy new year.",
+        "explain": "Lời chúc dùng wish + người + danh từ. Muốn dùng mệnh đề thì dùng hope."
       }
     ],
-    "examTip": "Trong **Grammar/Reading điền từ**, tìm mốc thời gian: _now, at the moment, today_ → quá khứ đơn; _yesterday, last year, at that time_ → had V3; có từ phàn nàn như _always, constantly, keeps_ → would. Trong **Writing Task 1** (thư xin lỗi), một câu như _I wish I had been more careful_ vừa thể hiện sự hối lỗi vừa ghi điểm ngữ pháp.",
+    "examTip": "Khi làm câu **điền từ / chọn đáp án** về câu ước, tìm mốc thời gian: _now, at the moment, today_ → quá khứ đơn; _yesterday, last year, at that time_ → had V3; có từ phàn nàn như _always, constantly, keeps_ → would. Trong **Writing Task 1** (thư xin lỗi), một câu như _I wish I had been more careful_ vừa thể hiện sự hối lỗi vừa ghi điểm ngữ pháp.",
     "scoringPhrases": [
       "I wish I had + V3 — bày tỏ hối tiếc trong thư xin lỗi",
       "If only I had listened to …",
@@ -175,6 +232,52 @@
         "theoryTags": [
           "EN-GR-WISH-U12"
         ]
+      },
+      {
+        "id": "u12-tq-wish-4",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "My neighbour plays the drums at midnight. I wish he ___ that.",
+        "options": [
+          "stops doing",
+          "wouldn't do",
+          "doesn't do",
+          "won't do"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Sau wish không dùng hiện tại đơn.",
+          "2": "Sau wish phải lùi thì, không dùng _doesn't_.",
+          "3": "Không dùng will / won't sau wish."
+        },
+        "explanation": "Phàn nàn, mong người khác thay đổi → **wish + would / wouldn't + V**.",
+        "theoryTags": [
+          "EN-GR-WISH-U12"
+        ]
+      },
+      {
+        "id": "u12-tq-wish-5",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Your cousin is taking an exam next week. What do you say to him?",
+        "options": [
+          "I wish you will pass the exam.",
+          "I wish you passed the exam.",
+          "I hope you pass the exam.",
+          "I hope you had passed the exam."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Không dùng will sau wish trong lời chúc này.",
+          "1": "Nói như thể việc đỗ là trái thực tế, không hợp để chúc.",
+          "3": "_had passed_ nói về quá khứ."
+        },
+        "explanation": "Điều còn có thể xảy ra → **hope** + hiện tại (hoặc will).",
+        "theoryTags": [
+          "EN-GR-WISH-U12"
+        ]
       }
     ]
   },
@@ -187,32 +290,35 @@
     "anchor": "its-time-qua-khu-don",
     "summary": "It’s time + S + quá khứ đơn = đã đến lúc ai đó phải làm việc gì (hàm ý hơi muộn, có chút phê phán); nghĩa là hiện tại/tương lai, không phải quá khứ. high / about làm ý mạnh hơn. Cùng nghĩa: It’s time (for sb) to + V.",
     "source": "English Grammar Profile: It’s time + past simple (B2)",
-    "intro": "Điểm khó cho người Việt là dùng **quá khứ đơn** nhưng nghĩa lại ở **hiện tại**: _It’s time we left_ = “đã đến lúc chúng ta nên đi (ngay bây giờ)”. Đây là cùng nguyên tắc “lùi thì” của wish: tình huống chưa xảy ra nên động từ lùi về quá khứ. Cấu trúc này hay dùng để kêu gọi hành động xã hội (_It’s high time the government did something_) hoặc góp ý với người thân.",
+    "intro": "Cấu trúc này dùng để nói **“đã đến lúc phải làm rồi”**. Điểm khó cho người Việt: động từ ở **quá khứ đơn** nhưng nghĩa là **hiện tại hoặc tương lai gần**: _It's time we left_ = chúng ta nên đi ngay bây giờ. Lùi thì ở đây giống wish: việc đó **chưa xảy ra**. Khi có chủ ngữ riêng, câu thường hàm ý hơi muộn hoặc trách nhẹ; khi chỉ báo đến giờ, dùng _It's time to + V_. Cấu trúc này hay dùng để kêu gọi hành động xã hội hoặc góp ý với người thân.",
     "forms": [
       {
-        "label": "Đã đến lúc ai đó làm gì",
-        "pattern": "It’s (high / about) time + S + quá khứ đơn: It’s high time you told your parents the truth."
+        "label": "Có chủ ngữ riêng: quá khứ đơn",
+        "pattern": "It's time + S + V2 → _**It's time** you **told** your parents the truth._ · Với be, chủ ngữ số nhiều → _It's time the children **were** in bed._ · Với I / he / she / it + be → _It's time I **was** going._"
       },
       {
-        "label": "Cùng nghĩa, ngắn gọn",
-        "pattern": "It’s time (for sb) + to + V: It’s time for us to leave."
+        "label": "Nhấn mạnh",
+        "pattern": "It's about time + S + V2 → _**It's about time** you **apologised**._ · It's high time + S + V2 → _**It's high time** the city **built** more nurseries._"
       },
       {
-        "label": "Nói chung (không nhấn người làm)",
-        "pattern": "It’s time + to + V: It’s time to say goodbye."
+        "label": "Dùng to V",
+        "pattern": "It's time + to + V → _**It's time to** say goodbye._ · It's time + for + người + to + V → _**It's time for us to** leave._"
       },
       {
-        "label": "Đã đến lúc ngừng làm gì",
-        "pattern": "It’s time + S + stopped + V-ing: It’s time we stopped wasting food."
+        "label": "Ý ngừng một việc",
+        "pattern": "It's time + S + stopped + V-ing → _It's time we **stopped wasting** food._ · It's time + to stop + V-ing → _It's time **to stop wasting** food._"
+      },
+      {
+        "label": "Câu hỏi gợi ý",
+        "pattern": "Isn't it time + S + V2? → _**Isn't it time** you **called** your mother?_ · Isn't it time to + V? → _**Isn't it time to** go?_"
       }
     ],
     "usage": [
-      "**It’s time + S + quá khứ đơn** → nghĩa **hiện tại**: ai đó **nên** làm việc đó **ngay** (đã hơi chậm).",
-      "**high / about** nhấn mạnh sự cấp bách: _It’s high time_ mạnh hơn _It’s about time_ (thường mang sắc thái phàn nàn hoặc thúc giục).",
-      "Khi chỉ nói chung về giờ giấc, không phê phán: dùng **to + V**: _It’s time to go to bed._",
-      "Với **be**, dùng dạng quá khứ _was / were_: _It’s time I was going._ / _It’s time the children were in bed._",
-      "Không dùng **will** hoặc **would** sau _It’s time_: _It’s time he will start_ là sai.",
-      "Có thể thêm **now**, **we**, **you** để làm câu thân mật hơn: _It’s about time you apologised to her._"
+      "① **Thúc giục việc đáng lẽ nên làm rồi**: _**It's time** we **talked** about the housework._ (Đã đến lúc chúng ta bàn về việc nhà.)",
+      "② **Phàn nàn, phê bình**: _**It's about time** you **tidied** your room._ (Đến lúc con phải dọn phòng rồi đấy.) Dấu hiệu: about time, high time.",
+      "③ **Kêu gọi hành động xã hội** (rất hợp bài luận): _**It is high time** the government **did** something about lonely elderly people._ (Đã đến lúc chính phủ phải làm gì đó cho người già cô đơn.)",
+      "④ **Chỉ thông báo đến giờ**, không trách ai: _**It's time to** have dinner._ (Đến giờ ăn tối rồi.)",
+      "**Lưu ý**: V2 sau It's time **không** chỉ quá khứ. Trong văn chuẩn không dùng will, would hay hiện tại đơn ở vị trí này."
     ],
     "examples": [
       {
@@ -239,16 +345,66 @@
         "text": "It’s time to say thank you to everyone who helped us.",
         "translation": "Đã đến lúc nói lời cảm ơn mọi người đã giúp chúng ta.",
         "note": "It’s time to + V."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "It’s time + S + quá khứ đơn vs It’s time to + V",
-        "text": "_It’s time we left_ nhấn mạnh **chúng ta nên** đi và có thể ngầm trách đã chậm. _It’s time to leave_ chỉ thông báo **đến giờ** đi. Có chủ ngữ riêng → quá khứ đơn; không nhấn chủ ngữ → to + V."
       },
       {
-        "title": "It’s time vs had better",
-        "text": "**had better + V** (không to) = nên làm (nếu không sẽ gặp hậu quả): _You’d better apologise._ **It’s time + S + quá khứ** = đã đến lúc làm, không nói rõ hậu quả. Cả hai đều chỉ **hiện tại/tương lai**."
+        "text": "Isn't it time you called your mother?",
+        "translation": "Chẳng phải đến lúc bạn gọi cho mẹ rồi sao?"
+      }
+    ],
+    "tables": [
+      {
+        "title": "Ba cách nói “đã đến lúc”",
+        "columns": [
+          "Tiêu chí",
+          "It's time to V",
+          "It's time for sb to V",
+          "It's time + S + V2"
+        ],
+        "rows": [
+          [
+            "Người làm",
+            "Không nêu",
+            "Nêu sau for",
+            "Làm chủ ngữ"
+          ],
+          [
+            "Sắc thái",
+            "Thông báo đến giờ",
+            "Trung tính",
+            "Nên làm rồi, hơi trễ"
+          ],
+          [
+            "Ví dụ",
+            "It's time to go.",
+            "It's time for us to go.",
+            "It's time we went."
+          ]
+        ]
+      },
+      {
+        "title": "Phân biệt với cấu trúc gần nghĩa",
+        "columns": [
+          "Cấu trúc",
+          "Dạng động từ",
+          "Nghĩa"
+        ],
+        "rows": [
+          [
+            "It's time + S",
+            "V2",
+            "Đã đến lúc làm"
+          ],
+          [
+            "had better",
+            "V nguyên mẫu",
+            "Nên làm, kẻo có hậu quả"
+          ],
+          [
+            "should",
+            "V nguyên mẫu",
+            "Lời khuyên chung"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -268,9 +424,9 @@
         "explain": "Không dùng will sau _It’s time_."
       },
       {
-        "wrong": "It was time I apologised → hiểu là “bây giờ đã đến lúc”.",
-        "right": "It’s time I apologised.",
-        "explain": "Muốn nói “bây giờ đã đến lúc”, dùng **is** (It’s). _It was time_ kể lại một thời điểm trong quá khứ."
+        "wrong": "It's time for we to apologise.",
+        "right": "It's time for us to apologise. / It's time we apologised.",
+        "explain": "Sau for dùng đại từ tân ngữ (us, him, her, them)."
       }
     ],
     "examTip": "Trong câu **chọn đáp án**, thấy _It’s (high) time_ + chủ ngữ riêng thì chọn **quá khứ đơn**, loại ngay hiện tại đơn, will, to + V. Trong **Writing Task 2**, câu _It is high time that governments took action_ là câu mở/kết bài mạnh mẽ.",
@@ -329,6 +485,52 @@
         "theoryTags": [
           "EN-GR-ITS-TIME-U12"
         ]
+      },
+      {
+        "id": "u12-tq-time-4",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "It's time ___ to take care of our elderly parents.",
+        "options": [
+          "for us",
+          "we",
+          "us",
+          "that we"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Có _to take_ thì cần _for us_, không dùng _we_.",
+          "2": "Thiếu _for_ trước _us_.",
+          "3": "Sau _that we_ cần động từ chia quá khứ, không dùng _to_."
+        },
+        "explanation": "**It's time for + người + to + V**.",
+        "theoryTags": [
+          "EN-GR-ITS-TIME-U12"
+        ]
+      },
+      {
+        "id": "u12-tq-time-5",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Young people spend too long on their phones at dinner. It's time they ___ that.",
+        "options": [
+          "stop",
+          "will stop",
+          "stopped",
+          "to stop"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Không dùng hiện tại đơn sau _It's time_ + chủ ngữ.",
+          "1": "Không dùng will.",
+          "3": "Đã có chủ ngữ _they_ nên không dùng to V."
+        },
+        "explanation": "**It's time + S + V2** → _they stopped_.",
+        "theoryTags": [
+          "EN-GR-ITS-TIME-U12"
+        ]
       }
     ]
   },
@@ -344,33 +546,37 @@
     "intro": "**would rather** (= _would sooner_) là cách nói tự nhiên để diễn tả sự lựa chọn và mong muốn, rất hay dùng trong **Speaking Part 1–3** (_I’d rather stay at home than go out_) và khi từ chối lịch sự. Có hai cấu trúc tách biệt: nếu **cùng chủ ngữ** thì theo sau là **động từ nguyên mẫu không to**; nếu **hai chủ ngữ khác nhau** thì động từ phía sau **lùi thì** (giống wish).",
     "forms": [
       {
-        "label": "Cùng chủ ngữ — hiện tại/tương lai",
-        "pattern": "S + would rather (not) + V (nguyên mẫu): I’d rather live with my parents."
+        "label": "Cùng chủ ngữ: hiện tại, tương lai",
+        "pattern": "(+) S + would rather + V → _I**'d rather live** with my parents._ · (−) S + would rather not + V → _I**'d rather not talk** about it._ · (?) Would + S + rather + V? → _**Would** you **rather eat** at home?_"
       },
       {
         "label": "So sánh hai lựa chọn",
-        "pattern": "S + would rather + V + than + V: I’d rather walk than take the bus."
+        "pattern": "S + would rather + V + than + V → _I**'d rather walk than take** the bus._ · Would + S + rather + V + A or B? → _**Would** you **rather** have tea **or** coffee?_"
       },
       {
-        "label": "Khác chủ ngữ — hiện tại/tương lai",
-        "pattern": "S1 + would rather + S2 + quá khứ đơn: I’d rather you didn’t smoke here."
+        "label": "Cùng chủ ngữ: quá khứ",
+        "pattern": "S + would rather + have + V3 → _I**'d rather have stayed** at home._ · S + would rather not + have + V3 → _She**'d rather not have heard** that._"
       },
       {
-        "label": "Khác chủ ngữ — quá khứ",
-        "pattern": "S1 + would rather + S2 + had V3: I’d rather you hadn’t told her."
+        "label": "Khác chủ ngữ: hiện tại, tương lai",
+        "pattern": "S1 + would rather + S2 + V2 → _I**'d rather** you **came** tomorrow._ · S1 + would rather + S2 + didn't + V → _I**'d rather** you **didn't smoke** here._"
       },
       {
-        "label": "Cùng chủ ngữ — quá khứ",
-        "pattern": "S + would rather + have V3: I’d rather have stayed at home."
+        "label": "Khác chủ ngữ: quá khứ",
+        "pattern": "S1 + would rather + S2 + had + V3 → _She**'d rather** her son **had told** the truth._ · S1 + would rather + S2 + hadn't + V3 → _I**'d rather** you **hadn't told** her._"
+      },
+      {
+        "label": "Wh- và trả lời ngắn",
+        "pattern": "Wh- + would + S + rather + V? → _Where **would** you **rather live**?_ · _Would you rather stay in?_ → _Yes, I **would**. / No, I**'d rather not**._"
       }
     ],
     "usage": [
-      "**Sau would rather** là V nguyên mẫu **không to** khi cùng chủ ngữ: _I’d rather eat out_ (không nói _would rather to eat_).",
-      "**Phủ định** đặt not **sau rather**: _I’d rather not talk about it._",
-      "**would rather + S2 + quá khứ đơn** nói về **hiện tại hoặc tương lai**: _I’d rather you came tomorrow_ (nghĩa tương lai, dùng quá khứ để nói lịch sự).",
-      "**would rather + S2 + had V3** nói về **quá khứ**: _She’d rather he hadn’t lied._",
-      "**would rather … than …**: hai động từ cùng dạng nguyên mẫu: _I’d rather study at home than go to a café._",
-      "Dùng để **từ chối/đề nghị lịch sự**: _I’d rather not, thanks._ / _Would you rather have tea or coffee?_"
+      "① **Nói sở thích, lựa chọn của mình**: _I**'d rather cook** than eat out._ (Tôi thích nấu ăn hơn đi ăn ngoài.) Sau would rather là V nguyên mẫu **không to**.",
+      "② **Từ chối lịch sự**: _Do you want to talk about it? I**'d rather not**._ (Mình không muốn nói.)",
+      "③ **Muốn người khác làm / không làm gì**: _I**'d rather** you **didn't read** my messages._ (Tôi mong bạn đừng đọc tin nhắn của tôi.) Dùng V2 nhưng nghĩa hiện tại hoặc tương lai.",
+      "④ **Không hài lòng về việc đã qua**: _I**'d rather** you **had asked** me first._ (Giá mà bạn hỏi tôi trước.)",
+      "**Cách chọn dạng**: nhìn ngay sau would rather. Có **chủ ngữ mới** (you, he, my son…) thì lùi thì; không có thì dùng V nguyên mẫu.",
+      "**'d rather** là would rather, còn **'d better** là had better."
     ],
     "examples": [
       {
@@ -404,18 +610,66 @@
         "note": "Ngôi thứ ba: would rather không đổi."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "would rather vs prefer",
-        "text": "**prefer + V-ing / N / to V**: _I prefer cycling to driving._ **would rather + V**: _I’d rather cycle than drive._ Hai cách đều đúng nhưng cấu trúc khác nhau — không trộn lẫn (_I’d rather to cycle_ là sai)."
+        "title": "would rather: chọn dạng động từ",
+        "columns": [
+          "Thời gian",
+          "Cùng chủ ngữ",
+          "Khác chủ ngữ"
+        ],
+        "rows": [
+          [
+            "Hiện tại, tương lai",
+            "would rather + V\nI'd rather go.",
+            "would rather + S + V2\nI'd rather you went."
+          ],
+          [
+            "Quá khứ",
+            "would rather + have V3\nI'd rather have gone.",
+            "would rather + S + had V3\nI'd rather you had gone."
+          ],
+          [
+            "Phủ định",
+            "would rather not + V",
+            "S + didn't V / hadn't V3"
+          ]
+        ]
       },
       {
-        "title": "would rather + quá khứ đơn vs wish + quá khứ đơn",
-        "text": "_I’d rather you stayed_ = tôi **muốn** bạn ở lại (nhấn **sở thích/yêu cầu**, có thể còn khả năng). _I wish you stayed_ không tự nhiên; dùng _I wish you would stay_. Wish thường là tiếc nuối hoặc phàn nàn, would rather là **lựa chọn**."
-      },
-      {
-        "title": "would rather vs had better",
-        "text": "**had better + V**: lời khuyên có hậu quả (_You’d better apologise or she’ll be angry_). **would rather**: mong muốn cá nhân (_I’d rather you apologised_)."
+        "title": "would rather, prefer, had better",
+        "columns": [
+          "Tiêu chí",
+          "would rather",
+          "prefer",
+          "had better"
+        ],
+        "rows": [
+          [
+            "Dạng đi sau",
+            "V nguyên mẫu",
+            "to V / V-ing / danh từ",
+            "V nguyên mẫu"
+          ],
+          [
+            "So sánh",
+            "than",
+            "prefer A to B",
+            "Không dùng"
+          ],
+          [
+            "Nghĩa",
+            "Muốn chọn",
+            "Thích hơn",
+            "Nên làm, kẻo có hậu quả"
+          ],
+          [
+            "Ví dụ",
+            "I'd rather cycle than drive.",
+            "I prefer cycling to driving.",
+            "You'd better apologise."
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -498,6 +752,43 @@
         "theoryTags": [
           "EN-GR-WOULD-RATHER-U12"
         ]
+      },
+      {
+        "id": "u12-tq-rather-3",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "I'd rather you ___ my sister about the party yesterday, but you did.",
+        "options": [
+          "didn't tell",
+          "hadn't told",
+          "wouldn't tell",
+          "not tell"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "_didn't tell_ dùng cho hiện tại, tương lai; _yesterday_ là quá khứ.",
+          "2": "Không dùng would sau would rather + S.",
+          "3": "Thiếu dạng chia sau chủ ngữ mới."
+        },
+        "explanation": "Việc đã qua, khác chủ ngữ → **would rather + S + had V3**.",
+        "theoryTags": [
+          "EN-GR-WOULD-RATHER-U12"
+        ]
+      },
+      {
+        "id": "u12-tq-rather-4",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "My father prefers newspapers, but I would rather ___ (read) the news online.",
+        "accepted": [
+          "read"
+        ],
+        "explanation": "Cùng chủ ngữ → **would rather + V nguyên mẫu**.",
+        "theoryTags": [
+          "EN-GR-WOULD-RATHER-U12"
+        ]
       }
     ]
   },
@@ -510,33 +801,40 @@
     "anchor": "gia-dinh-subjunctive",
     "summary": "S + suggest/recommend/insist/demand/propose + (that) + S + (should) + V nguyên mẫu (không chia ngôi). as if / as though + quá khứ đơn / had V3 khi điều đó không có thật. Suppose / supposing + quá khứ = “giả sử… thì sao?”.",
     "source": "English Grammar Profile: subjunctive & unreal comparisons (B2–C1)",
-    "intro": "Ngoài wish, it’s time và would rather, B2 còn có một nhóm **giả định** nữa. Điểm chung: động từ **không chia theo ngôi/thì thông thường**. Sau các động từ đề nghị, yêu cầu (suggest, insist, demand, recommend, propose, require), mệnh đề that dùng **nguyên mẫu** (kiểu Mỹ) hoặc **should + V** (kiểu Anh). Sau **as if / as though**, khi điều so sánh **trái thực tế**, động từ lùi thì giống wish.",
+    "intro": "**Giả định** là cách nói về điều **được yêu cầu, đề nghị** hoặc **không có thật**, chứ không phải kể một sự việc đang đúng. Vì vậy động từ không chia như bình thường. Sau suggest, insist, demand, recommend (nghĩa đề nghị, yêu cầu), động từ giữ **nguyên mẫu** kể cả với he / she / it, hoặc dùng **should + V** (phổ biến trong tiếng Anh Anh). Sau **as if / as though** và **suppose**, ta lùi thì khi tình huống trái thực tế hoặc chỉ là giả sử.",
     "forms": [
       {
-        "label": "Đề nghị/yêu cầu + that",
-        "pattern": "S + suggest/recommend/insist/demand/require/propose + (that) + S + (should) + V: She suggested that he apologise."
+        "label": "Đề nghị, yêu cầu",
+        "pattern": "(+) S + suggest / recommend / insist / demand + that + S + V nguyên mẫu → _She suggested that he **apologise**._ · Kiểu có should → _She suggested that he **should apologise**._ · (−) S + V + that + S + not + V → _The doctor recommended that he **not eat** sweets._ · (?) Did + S + suggest + that + S + V? → _**Did** she **suggest** that he **apologise**?_"
       },
       {
-        "label": "Tính từ + that",
-        "pattern": "It is essential/important/vital/necessary + (that) + S + (should) + V: It is vital that every child be heard."
+        "label": "Sau tính từ chỉ sự cần thiết",
+        "pattern": "It is essential / important / vital + that + S + (should) + V → _It is vital that every child **be** heard._ · Phủ định → _It is important that he **not miss** the meeting._"
       },
       {
-        "label": "as if / as though (không có thật)",
-        "pattern": "S + V + as if/as though + S + quá khứ đơn (hiện tại) / had V3 (quá khứ): He talks as if he knew everything."
+        "label": "Dạng bị động",
+        "pattern": "S + demand / require + that + S + be + V3 → _They demanded that the law **be changed**._"
+      },
+      {
+        "label": "suggest + V-ing",
+        "pattern": "S + suggest + V-ing → _I suggest **talking** to your parents._"
+      },
+      {
+        "label": "as if / as though",
+        "pattern": "Trái thực tế ở hiện tại: as if + S + V2 / were → _He talks **as if** he **knew** everything._ · Trái thực tế ở quá khứ: as if + S + had V3 → _He behaved **as if** nothing **had happened**._ · Có thể đúng: as if + thì bình thường → _It looks **as if** it**'s going to** rain._"
       },
       {
         "label": "Suppose / supposing",
-        "pattern": "Suppose/Supposing + S + quá khứ đơn, … would …?: Suppose your parents found out?"
+        "pattern": "Suppose + S + V2, what would + S + V? → _**Suppose** you **lost** your job, what **would** you **do**?_ · Về quá khứ: Suppose + S + had V3, what would + S + have V3? → _**Suppose** you **had missed** the train, what **would** you **have done**?_"
       }
     ],
     "usage": [
-      "Sau suggest, recommend, insist, demand, require, propose, advise (that), mệnh đề that dùng **V nguyên mẫu** hoặc **should + V**: _They insisted that she stay._ → động từ **không thêm -s/-ed**. Lưu ý: khi _suggest_ nghĩa là “cho thấy/ngụ ý” hoặc _insist_ nghĩa là “khăng khăng rằng điều gì là thật”, chia thì bình thường: _The evidence suggests that he is right._ / _He insists that he was at home._",
-      "Phủ định đặt **not** trước động từ: _The doctor recommended that he not eat sweets._",
-      "Với **be**, dùng **be**: _It is essential that she be present._",
-      "**suggest + V-ing** (cùng chủ ngữ gợi ý chung) khác **suggest that + S + V**: _I suggest going out_ / _I suggest (that) you go out._",
-      "**as if / as though** + quá khứ đơn nếu nội dung **không đúng ở hiện tại**: _She acts as if she owned the house_ (thực tế không phải). Nếu nội dung có thật, dùng thì bình thường: _It looks as if it’s going to rain._",
-      "**as if + had V3**: so sánh trái thực tế ở quá khứ: _He behaved as if nothing had happened._",
-      "**Suppose/supposing** đưa ra tình huống giả định: _Suppose you lost your job, what would you do?_"
+      "① **Đề nghị, yêu cầu người khác**: _My mother insisted that I **take** an umbrella._ (Mẹ cứ bắt tôi mang ô.) Dấu hiệu: suggest, recommend, insist, demand, require, propose.",
+      "② **Nêu điều cần thiết** (trang trọng): _It is essential that every member **be** respected._ (Điều thiết yếu là mọi thành viên được tôn trọng.)",
+      "③ **So sánh trái thực tế**: _She acts **as if** she **owned** the house._ (Cô ta làm như thể nhà này của mình.)",
+      "④ **Đặt giả sử**: _**Supposing** your neighbours **complained**, what would you say?_ (Giả sử hàng xóm phàn nàn thì bạn nói gì?)",
+      "**Ngoại lệ quan trọng**: khi _suggest_ = cho thấy, hoặc _insist_ = khăng khăng một điều là thật, chia thì bình thường: _The evidence suggests that he **is** right._ / _He insists that he **was** at home._",
+      "Trong văn nói thân mật có thể gặp _as if he is…_ dù điều đó không thật; trong bài thi nên dùng dạng lùi thì."
     ],
     "examples": [
       {
@@ -570,18 +868,81 @@
         "note": "Suppose + quá khứ đơn."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "suggest that + S + V (nguyên mẫu) vs suggest + V-ing",
-        "text": "**suggest that she come** (đề nghị người khác làm) và **suggest coming** (gợi ý chung, người nói cũng tham gia) đều đúng; không nói _suggest to come_ hoặc _suggest her to come_."
+        "title": "Thì thường và dạng giả định",
+        "columns": [
+          "Tình huống",
+          "Thì thường",
+          "Giả định"
+        ],
+        "rows": [
+          [
+            "Ngôi thứ ba",
+            "He takes a rest.",
+            "I suggest that he take a rest."
+          ],
+          [
+            "to be",
+            "She is present.",
+            "It is vital that she be present."
+          ],
+          [
+            "Phủ định",
+            "He doesn't smoke.",
+            "I insist that he not smoke."
+          ],
+          [
+            "Sau động từ quá khứ",
+            "He left.",
+            "She demanded that he leave."
+          ]
+        ]
       },
       {
-        "title": "as if + quá khứ vs as if + hiện tại",
-        "text": "_He looks as if he is tired_ (nhận xét có thể đúng) ≠ _He talks as if he were a doctor_ (thực tế không phải bác sĩ). Hỏi: điều so sánh có thật không?"
+        "title": "suggest, insist, recommend",
+        "columns": [
+          "Động từ",
+          "Không nêu chủ ngữ mới",
+          "Có chủ ngữ mới"
+        ],
+        "rows": [
+          [
+            "suggest",
+            "suggest going",
+            "suggest that she go"
+          ],
+          [
+            "insist",
+            "insist on paying",
+            "insist that he pay"
+          ],
+          [
+            "recommend",
+            "recommend going",
+            "recommend that she go"
+          ]
+        ]
       },
       {
-        "title": "insist on + V-ing vs insist that",
-        "text": "_She insisted on paying_ (cùng chủ ngữ) và _She insisted that he pay_ (hai chủ ngữ khác nhau)."
+        "title": "as if: có thể đúng hay trái thực tế",
+        "columns": [
+          "Thời gian",
+          "Có thể đúng",
+          "Trái thực tế"
+        ],
+        "rows": [
+          [
+            "Hiện tại",
+            "He looks as if he is tired.",
+            "He talks as if he were a doctor."
+          ],
+          [
+            "Quá khứ",
+            "He looked as if he was tired.",
+            "He talked as if he had seen it."
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -596,9 +957,9 @@
         "explain": "Suggest không đi với tân ngữ + to V."
       },
       {
-        "wrong": "He acts as if he is my boss (nhưng không phải).",
-        "right": "He acts as if he were my boss.",
-        "explain": "Điều so sánh không có thật → văn viết/bài thi lùi thì (were). (Khi nói thân mật có thể gặp _is_.)"
+        "wrong": "She suggested to visit our grandparents.",
+        "right": "She suggested visiting our grandparents. / She suggested that we visit our grandparents.",
+        "explain": "suggest không đi với to V."
       },
       {
         "wrong": "It is important that he to be present.",
@@ -646,6 +1007,52 @@
         "statement": "Câu “He talks as if he were a famous singer” ngụ ý rằng anh ấy thực sự là ca sĩ nổi tiếng.",
         "answer": false,
         "explanation": "Sai: **as if + were/quá khứ** diễn tả điều **không có thật**, tức là anh ấy **không** phải ca sĩ nổi tiếng nhưng nói như thể mình là vậy.",
+        "theoryTags": [
+          "EN-GR-SUBJUNCTIVE-U12"
+        ]
+      },
+      {
+        "id": "u12-tq-subj-3",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "It is essential that every child ___ the chance to go to school.",
+        "options": [
+          "having",
+          "to have",
+          "have",
+          "will have"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "V-ing không làm động từ chính của mệnh đề.",
+          "1": "Đã có chủ ngữ nên không dùng to V.",
+          "3": "Không dùng will trong mệnh đề giả định."
+        },
+        "explanation": "**It is essential that + S + V nguyên mẫu** → _every child have_.",
+        "theoryTags": [
+          "EN-GR-SUBJUNCTIVE-U12"
+        ]
+      },
+      {
+        "id": "u12-tq-subj-4",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "My aunt suggested me to join a club.",
+          "My aunt suggested that I join a club.",
+          "My aunt suggested to join a club.",
+          "My aunt suggested me joining a club."
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "suggest không đi với người + to V.",
+          "2": "suggest không đi với to V.",
+          "3": "Không chen _me_ giữa suggest và V-ing."
+        },
+        "explanation": "**suggest that + S + V nguyên mẫu**.",
         "theoryTags": [
           "EN-GR-SUBJUNCTIVE-U12"
         ]

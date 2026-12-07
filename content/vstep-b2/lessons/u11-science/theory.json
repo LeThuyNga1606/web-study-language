@@ -12,33 +12,36 @@
     "forms": [
       {
         "label": "Sau động từ",
-        "pattern": "S + say / think / believe / show / find / suggest / prove / discover + (that) + S + V"
+        "pattern": "S + V (say, think, believe, show, find, prove…) + that + S + V → _Scientists **believe that** water **exists** on Mars._ · Phủ định trong mệnh đề that → _The study shows **that** the drug **does not work**._ · Phủ định ở động từ chính (tự nhiên hơn với think, believe) → _I **don't think** the theory is correct._ · Hỏi → _**Do** you **think that** robots will replace doctors?_"
       },
       {
         "label": "Sau tính từ",
-        "pattern": "It is + clear / obvious / true / likely / essential + that + S + V"
+        "pattern": "It + be + adj / V3 + that + S + V → _**It is clear that** we need more data._ · S + be + adj chỉ cảm xúc, sự chắc chắn + that + S + V → _I **am sure that** the result is correct._"
       },
       {
-        "label": "Sau danh từ (đồng vị)",
-        "pattern": "the fact / idea / belief / claim / evidence + that + S + V"
+        "label": "Sau danh từ (mệnh đề đồng vị)",
+        "pattern": "the fact / idea / belief / claim + that + S + V → _**The idea that** plants can feel pain is controversial._ · There is + evidence / proof + that + S + V → _**There is proof that** the method works._"
       },
       {
-        "label": "Làm chủ ngữ",
-        "pattern": "That + S + V + is / seems / remains + adj / noun (trang trọng, ít dùng)"
+        "label": "Làm chủ ngữ (trang trọng, ít dùng)",
+        "pattern": "That + S + V + động từ số ít → _**That** the drug works **is** clear._ · Dạng tự nhiên hơn với It giả → _**It is** clear **that** the drug works._"
       },
       {
         "label": "Bỏ that",
-        "pattern": "được phép bỏ that sau động từ/tính từ thông dụng: I think (that) …, She said (that) …"
+        "pattern": "Sau động từ thông dụng → _I think **(that)** she is right._ · Sau tính từ → _I'm glad **(that)** you came._ · Không bỏ khi mệnh đề đứng đầu câu; sau danh từ như fact, idea, evidence nên giữ → _the fact **that** he lied_"
+      },
+      {
+        "label": "Trả lời ngắn, thay cho mệnh đề that",
+        "pattern": "think / hope / believe + so → _Is it true?_ _I **think so**._ · Phủ định → _I **don't think so**. / I **hope not**._"
       }
     ],
     "usage": [
-      "**Sau động từ**: _The study shows **that** regular sleep improves memory._ Với các động từ thông dụng (say, think, know, believe, find, hope) có thể **bỏ that** trong văn nói và văn viết thường.",
-      "**Không được bỏ that** khi mệnh đề that làm **chủ ngữ** (_That the drug works is clear_) hoặc đứng sau **danh từ** như fact, idea, evidence, claim (_the evidence that smoking causes cancer_).",
-      "**Sau tính từ** cảm xúc/đánh giá: _I am glad that…, It is essential that…, It is surprising that…_",
-      "**It + be + adj + that…**: dùng chữ **It** làm chủ ngữ giả để câu gọn hơn: _It is widely believed that…_ thay cho _That… is widely believed_.",
-      "**Mệnh đề đồng vị** (appositive): that-clause giải thích nội dung của danh từ đứng trước: _The belief **that** the Earth is flat was common._",
-      "Sau **that** luôn là một mệnh đề **đầy đủ chủ ngữ + động từ** (khác với _what_ có thể làm chủ ngữ của chính mệnh đề, xem mục wh-).",
-      "**Thì trong mệnh đề that** theo logic bình thường; khi động từ chính ở quá khứ (_She said_), động từ trong that-clause thường lùi thì, trừ khi nói về sự thật còn đúng: _Galileo showed that the Earth moves._"
+      "① **Nêu kết quả, ý kiến, niềm tin** (sau động từ): _The study shows **that** regular sleep improves memory._ (Nghiên cứu cho thấy rằng ngủ đều đặn cải thiện trí nhớ.) Dấu hiệu: show, find, prove, believe, argue, suggest (= cho thấy).",
+      "② **Đánh giá một sự việc** với **It + be + adj / V3 + that**: _**It is widely believed that** science improves our lives._ (Nhiều người tin rằng khoa học làm cuộc sống tốt hơn.) _It_ chỉ là chủ ngữ giả, nội dung thật nằm sau that.",
+      "③ **Cảm xúc, sự chắc chắn của một người**: _I'm **glad that** the test was successful._ (Tôi mừng vì thử nghiệm thành công.) Dấu hiệu: glad, sorry, sure, aware, afraid.",
+      "④ **Giải thích nội dung của danh từ**: _The belief **that** the Earth is flat was once common._ (Niềm tin rằng Trái Đất phẳng từng phổ biến.) Dấu hiệu: fact, idea, belief, claim, evidence, hope.",
+      "⑤ **Lùi thì** khi động từ chính ở quá khứ: _She said that the machine **was** broken._ (Cô ấy nói máy bị hỏng.) Với sự thật vẫn còn đúng, có thể **giữ hiện tại**: _Galileo showed that the Earth **moves**._",
+      "**Mẹo nhận biết**: sau that là một câu **đã đủ** chủ ngữ, động từ (và tân ngữ nếu động từ cần). Nếu phần sau còn thiếu một thành phần, hãy nghĩ đến **what**."
     ],
     "examples": [
       {
@@ -64,7 +67,7 @@
       {
         "text": "There is strong evidence that the climate is warming.",
         "translation": "Có bằng chứng mạnh mẽ cho thấy khí hậu đang nóng lên.",
-        "note": "that sau danh từ evidence — không được bỏ that."
+        "note": "that sau danh từ evidence — nên giữ that."
       },
       {
         "text": "That the results were published so quickly surprised many experts.",
@@ -72,18 +75,71 @@
         "note": "that-clause làm chủ ngữ (trang trọng)."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "that vs what",
-        "text": "**that** chỉ là từ nối, sau nó là một mệnh đề **đủ** S + V: _I know **that** she made a discovery._ **what** vừa là từ nối vừa giữ **vai trò (chủ ngữ/tân ngữ)** trong mệnh đề, nghĩa “điều mà/cái mà”: _I know **what** she discovered._ (discovered thiếu tân ngữ vì what đã là tân ngữ)."
+        "title": "that, what và whether / if",
+        "columns": [
+          "Tiêu chí",
+          "that",
+          "what",
+          "whether / if"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "rằng",
+            "điều mà, cái gì",
+            "liệu, có… hay không"
+          ],
+          [
+            "Mệnh đề phía sau",
+            "Đủ thành phần",
+            "Thiếu chủ ngữ hoặc tân ngữ",
+            "Đủ thành phần"
+          ],
+          [
+            "Ví dụ",
+            "I know that she found a cure.",
+            "I know what she found.",
+            "I wonder whether she found a cure."
+          ],
+          [
+            "Bỏ được?",
+            "Thường được, sau động từ thông dụng",
+            "Không",
+            "Không"
+          ]
+        ]
       },
       {
-        "title": "that-clause vs mệnh đề quan hệ that",
-        "text": "_The fact **that** he lied is shocking_ (that-clause: _he lied_ đã đủ S + V, that **không** thay danh từ). _The book **that** he wrote is famous_ (quan hệ: that thay _the book_ làm tân ngữ của wrote, nên _he wrote_ thiếu tân ngữ). Mẹo: nếu mệnh đề sau that đã đủ S + V + tân ngữ thì đó là mệnh đề danh ngữ."
-      },
-      {
-        "title": "that vs if/whether",
-        "text": "**that** nêu sự việc được coi là **có thật/được tin**; **whether/if** nêu **sự không chắc chắn** (có hay không). _She knows that it works_ (cô ấy biết nó hiệu quả) ≠ _She wonders whether it works_ (cô ấy băn khoăn liệu nó có hiệu quả không)."
+        "title": "that của mệnh đề danh ngữ và that quan hệ",
+        "columns": [
+          "Tiêu chí",
+          "that danh ngữ",
+          "that quan hệ"
+        ],
+        "rows": [
+          [
+            "Ví dụ",
+            "the fact that he lied",
+            "the book that he wrote"
+          ],
+          [
+            "Vai trò của that",
+            "Chỉ để nối",
+            "Thay cho danh từ đứng trước"
+          ],
+          [
+            "Phần sau that",
+            "he lied: đã đủ ý",
+            "he wrote: thiếu tân ngữ"
+          ],
+          [
+            "Thay bằng which?",
+            "Không",
+            "Được (the book which he wrote)"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -98,9 +154,9 @@
         "explain": "Sau **that** cần có **chủ ngữ + động từ**; không đưa to-V trực tiếp sau that."
       },
       {
-        "wrong": "The evidence the Earth is warming is strong.",
-        "right": "The evidence that the Earth is warming is strong.",
-        "explain": "Sau danh từ trừu tượng (evidence, fact, idea…) phải giữ **that**."
+        "wrong": "The Earth is warming is a fact.",
+        "right": "That the Earth is warming is a fact. / It is a fact that the Earth is warming.",
+        "explain": "Mệnh đề đứng đầu câu làm chủ ngữ phải có **that**, không được bỏ."
       },
       {
         "wrong": "I am agree that science is important.",
@@ -145,9 +201,9 @@
         "type": "true_false",
         "skill": "grammar",
         "difficulty": 2,
-        "statement": "Có thể bỏ that trong câu: “There is clear evidence that smoking harms health.”",
+        "statement": "Có thể bỏ that trong câu: “That smoking harms health is well known.”",
         "answer": false,
-        "explanation": "Sai: that đứng sau danh từ trừu tượng **evidence** (mệnh đề đồng vị) nên **không được bỏ**.",
+        "explanation": "Sai: **that** mở đầu mệnh đề làm **chủ ngữ** của câu nên **không được bỏ**.",
         "theoryTags": [
           "EN-GR-NOUN-CLAUSE-THAT-U11"
         ]
@@ -162,6 +218,52 @@
           "that"
         ],
         "explanation": "Cấu trúc **It is + p.p./adj + that + S + V** → _It is widely believed **that**…_",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-THAT-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-n1-4",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "The idea ___ machines can think like humans worries some people.",
+        "options": [
+          "what",
+          "that",
+          "whether if",
+          "of that"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "_what_ phải giữ vai trò trong mệnh đề, nhưng phần sau đã đủ ý.",
+          "2": "Không ghép _whether_ với _if_.",
+          "3": "Không dùng giới từ _of_ ngay trước _that_."
+        },
+        "explanation": "Mệnh đề giải thích nội dung của danh từ **idea** → **that**.",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-THAT-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-n1-5",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "“Will the new vaccine be available this year?” “___.”",
+        "options": [
+          "I hope that",
+          "I hope it",
+          "I hope so",
+          "I so hope that"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "_that_ không đứng một mình để thay cả mệnh đề.",
+          "1": "Không dùng _it_ để thay mệnh đề sau _hope_.",
+          "3": "Câu bỏ lửng, thiếu mệnh đề sau _that_."
+        },
+        "explanation": "Trả lời ngắn thay cho mệnh đề that: **I hope so**.",
         "theoryTags": [
           "EN-GR-NOUN-CLAUSE-THAT-U11"
         ]
@@ -180,34 +282,42 @@
     "intro": "Câu hỏi trực tiếp có đảo ngữ (_Where **is** the laboratory?_). Khi câu hỏi **nằm trong** một câu khác (_Could you tell me …_, _I wonder …_, _Nobody knows …_), nó trở thành **mệnh đề danh ngữ** và quay về **trật tự khẳng định**. Đây là lỗi người Việt rất hay mắc (_Do you know where is he?_). Dạng này còn dùng để diễn đạt sự **không chắc chắn** trong văn khoa học: _It remains unclear whether…_",
     "forms": [
       {
-        "label": "Có / không",
-        "pattern": "… whether / if + S + V …  (I wonder whether it will work.)"
+        "label": "Câu hỏi Yes/No dùng whether / if",
+        "pattern": "S + V + whether / if + S + V → _I wonder **whether it will** work._ · Phủ định → _She asked **if** I **had not** seen the results._ · Hỏi → _Do you know **if** the lab **is** open?_"
       },
       {
-        "label": "Từ để hỏi",
-        "pattern": "… what / who / which / where / when / why / how (many, much, long…) + S + V …"
+        "label": "Câu hỏi có từ để hỏi",
+        "pattern": "S + V + wh- + S + V → _I don't know **where the lab is**._ · how + adj / adv / many / much + S + V → _Nobody knows **how long it will take**._"
       },
       {
-        "label": "wh- làm chủ ngữ",
-        "pattern": "… what / who + V … (không có S riêng): I know who discovered penicillin."
+        "label": "Từ để hỏi làm chủ ngữ",
+        "pattern": "S + V + who / what + V → _I know **who discovered** penicillin._ · Hỏi lịch sự → _Can you tell me **what happened**?_"
       },
       {
         "label": "Hỏi lịch sự",
-        "pattern": "Could you tell me / Do you know / I'd like to know + wh- + S + V …?"
+        "pattern": "Could you tell me + wh- / if + S + V? → _**Could you tell me** what time the lecture starts?_ · I'd like to know + wh- / if + S + V → _**I'd like to know** how this works._"
       },
       {
-        "label": "wh- + to V",
-        "pattern": "S + V + whether / what / how / where + to V (We don't know what to do.)"
+        "label": "Bỏ do / does / did, chia thì vào động từ chính",
+        "pattern": "does + start thành starts: _Where does it start?_ → _I know where it **starts**._ · did + stop thành stopped: _Why did it stop?_ → _I know why it **stopped**._"
+      },
+      {
+        "label": "Rút gọn với to V",
+        "pattern": "whether / what / how / where + to V → _We don't know **what to do**._ · Phủ định → _She wondered **whether not to** publish the results._"
+      },
+      {
+        "label": "Trả lời ngắn",
+        "pattern": "_Do you know where the lab is?_ → _Yes, I **do**. It's on the second floor._ · Không biết → _No, I'm afraid I **don't**._"
       }
     ],
     "usage": [
-      "**Trật tự khẳng định**: _I don't know **how long the experiment will take**._ (không viết _how long will the experiment take_).",
-      "**Không dùng do/does/did**: _Nobody knows **why the signal stopped**._ (không phải _why did the signal stop_). Thì của động từ chính mang luôn thông tin thì.",
-      "**Câu hỏi Yes/No** → dùng **whether** hoặc **if**: _She asked **whether** the sample was clean._ **Chỉ dùng whether** (không dùng if) khi: đứng **đầu câu** làm chủ ngữ, **sau giới từ**, đi với **to V**, hoặc có **or not** ngay sau: _Whether it works is unknown. / The debate is about whether to build it._",
-      "**Dấu câu**: nếu câu ngoài là câu hỏi (_Do you know…?_) thì kết thúc bằng **?**; nếu câu ngoài là câu khẳng định (_I wonder …_) thì dùng dấu chấm.",
-      "**wh- làm chủ ngữ của mệnh đề**: giữ nguyên, không đảo: _Do you know **who invented** the telephone?_",
-      "**Câu tường thuật**: câu hỏi trực tiếp → mệnh đề danh ngữ + lùi thì khi động từ tường thuật ở quá khứ: _“Where is the lab?” → She asked where the lab was._",
-      "**Wh-ever**: _whatever, whoever, whichever_ mở mệnh đề danh ngữ với nghĩa “bất cứ điều gì/ai”: _Scientists should publish **whatever** they discover._"
+      "① **Hỏi thông tin một cách lịch sự**: _Could you tell me **where the library is**?_ (Bạn cho tôi hỏi thư viện ở đâu?) Dấu hiệu: Could you tell me, Do you know, I'd like to know.",
+      "② **Nói về điều chưa biết, chưa chắc**: _It remains unclear **whether** the method is safe._ (Vẫn chưa rõ phương pháp đó có an toàn không.) Dấu hiệu: wonder, not sure, unclear, nobody knows.",
+      "③ **Giải thích cách thức, nguyên nhân**: _The report explains **how** the virus spreads._ (Báo cáo giải thích virus lây lan thế nào.)",
+      "④ **Tường thuật câu hỏi**: _“Where is the lab?”_ thành _She asked **where the lab was**._ (Cô ấy hỏi phòng thí nghiệm ở đâu.) Lùi thì khi động từ tường thuật ở quá khứ.",
+      "⑤ **whatever / whoever / whichever** = bất cứ điều gì / ai / cái nào: _Scientists should publish **whatever** they find._ (Nhà khoa học nên công bố bất cứ điều gì họ tìm thấy.)",
+      "**Dấu câu**: kết thúc bằng **?** nếu phần chính là câu hỏi (_Do you know…?_), bằng dấu chấm nếu phần chính là câu kể (_I wonder…_).",
+      "**Dùng whether, không dùng if** khi mệnh đề đứng đầu câu, sau giới từ, trước to V, hoặc đi liền _or not_ (_whether or not_). Vẫn có thể nói _if it works or not_."
     ],
     "examples": [
       {
@@ -241,18 +351,81 @@
         "note": "whether + to V."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "whether vs if",
-        "text": "Nghĩa gần nhau, nhưng **if** chỉ dùng sau động từ/tính từ như ask, wonder, know, see, not sure… Với chủ ngữ đứng đầu câu, sau giới từ, trước **to V** hoặc **or not** thì bắt buộc **whether**: _The question is **whether** to continue_; _It depends on **whether** it rains._"
+        "title": "Câu hỏi trực tiếp và khi nằm trong câu khác",
+        "columns": [
+          "Loại",
+          "Câu hỏi trực tiếp",
+          "Trong câu khác"
+        ],
+        "rows": [
+          [
+            "to be",
+            "Where is the lab?",
+            "… where the lab is"
+          ],
+          [
+            "do / does",
+            "What does it do?",
+            "… what it does"
+          ],
+          [
+            "did",
+            "Why did it stop?",
+            "… why it stopped"
+          ],
+          [
+            "will / can",
+            "When will it end?",
+            "… when it will end"
+          ],
+          [
+            "have + V3",
+            "Has she left?",
+            "… whether she has left"
+          ],
+          [
+            "Hỏi chủ ngữ",
+            "Who invented it?",
+            "… who invented it"
+          ]
+        ]
       },
       {
-        "title": "Câu hỏi trực tiếp vs gián tiếp",
-        "text": "Trực tiếp: _What time **does the lecture start**?_ → Gián tiếp: _Do you know what time **the lecture starts**?_ Bỏ trợ động từ **does**, động từ trở lại dạng **starts**."
-      },
-      {
-        "title": "what vs that (nhắc lại)",
-        "text": "_I know **what** she found_ (found cần tân ngữ → what là tân ngữ) và _I know **that** she found a cure_ (found đã có tân ngữ _a cure_ → that chỉ là từ nối)."
+        "title": "whether và if",
+        "columns": [
+          "Vị trí",
+          "whether",
+          "if"
+        ],
+        "rows": [
+          [
+            "Sau ask, wonder, know, not sure",
+            "Được",
+            "Được"
+          ],
+          [
+            "Đầu câu, làm chủ ngữ",
+            "Được",
+            "Không"
+          ],
+          [
+            "Sau giới từ",
+            "Được",
+            "Không (văn chuẩn)"
+          ],
+          [
+            "Trước to V",
+            "Được",
+            "Không"
+          ],
+          [
+            "Liền với or not",
+            "whether or not",
+            "Không nói “if or not”"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -348,6 +521,43 @@
         "theoryTags": [
           "EN-GR-NOUN-CLAUSE-WH-U11"
         ]
+      },
+      {
+        "id": "u11-tq-n2-4",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Could you tell me how much ___?",
+        "options": [
+          "does this microscope cost",
+          "costs this microscope",
+          "this microscope costs",
+          "this microscope does cost it"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Không dùng trợ động từ _does_ trong câu hỏi gián tiếp.",
+          "1": "Không đảo động từ lên trước chủ ngữ.",
+          "3": "Thừa _does_ và _it_."
+        },
+        "explanation": "Trật tự S + V: _how much **this microscope costs**_.",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-WH-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-n2-5",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "The team has not decided ___ to continue the experiment or stop it. (có hay không)",
+        "accepted": [
+          "whether"
+        ],
+        "explanation": "Trước **to V** dùng **whether**, không dùng if.",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-WH-U11"
+        ]
       }
     ]
   },
@@ -363,38 +573,38 @@
     "intro": "Muốn dùng mệnh đề danh ngữ linh hoạt, hãy nhớ nguyên tắc **thay bằng một danh từ**: nếu thay cả mệnh đề bằng _it_, _this_ hoặc _the answer_ mà câu vẫn đúng, đó là mệnh đề danh ngữ. Bài này giúp bạn dùng chúng ở **mọi vị trí** trong câu và biết khi nào dùng **it** làm chủ ngữ giả, rất hữu ích trong bài luận và bài nói B2.",
     "forms": [
       {
-        "label": "Chủ ngữ",
-        "pattern": "What / That / Whether / How … + V (số ít) …: What scientists need is more time."
+        "label": "Làm chủ ngữ",
+        "pattern": "What + (S) + V + động từ số ít → _**What scientists need is** more time._ · How / Why / Whether + S + V + động từ số ít → _**Whether** life exists on Mars **is** still unknown._"
       },
       {
-        "label": "Tân ngữ",
-        "pattern": "S + V + (that / whether / wh-) + S + V: I realised what the data meant."
+        "label": "Làm tân ngữ",
+        "pattern": "S + V + that / whether / wh- + S + V → _I realised **what the data meant**._ · Phủ định → _We don't know **why the test failed**._ · Hỏi → _Did you hear **that** they found a new planet?_"
       },
       {
-        "label": "Bổ ngữ (sau be)",
-        "pattern": "S + be + that / whether / wh- clause: The problem is that funding is limited."
+        "label": "Làm bổ ngữ (sau be)",
+        "pattern": "S + be + that + S + V → _The problem **is that** funding is limited._ · S + be + whether / wh- + S + V → _The question **is whether** it is safe._ · This is why + S + V → _This **is why** research matters._"
       },
       {
         "label": "Sau giới từ",
-        "pattern": "S + V + prep + whether / wh-clause (không dùng that): We talked about how it works."
-      },
-      {
-        "label": "Chủ ngữ giả It",
-        "pattern": "It + be + adj / p.p. + that / whether / wh-: It is not known whether …"
+        "pattern": "giới từ + wh- / whether + S + V → _We talked **about how** it works._ · giới từ + wh- / whether + to V → _They argued **about what to do**._"
       },
       {
         "label": "Sau tính từ",
-        "pattern": "S + be + adj (sure, aware, afraid, certain) + that / wh- …"
+        "pattern": "S + be + sure / aware / certain + that + S + V → _We are **aware that** there are risks._ · S + be + not sure + whether / wh- + S + V → _I'm **not sure whether** this is right._"
+      },
+      {
+        "label": "It làm chủ ngữ giả",
+        "pattern": "It + be + adj / V3 + that / whether / wh- → _**It is not known whether** the effect lasts._"
       }
     ],
     "usage": [
-      "**Chủ ngữ**: mệnh đề danh ngữ làm chủ ngữ thường đi với **động từ số ít** (khi thi hãy dùng số ít): _What scientists discover **is** often unexpected._",
-      "**Bổ ngữ** sau **be**: _The main problem **is that** …; The question **is whether** …; The result **was what** we expected._ Cấu trúc _The problem is that…_ rất tự nhiên trong bài luận vấn đề – giải pháp.",
-      "**Sau giới từ**: chỉ dùng **whether / wh-** (không dùng that và thường tránh if): _They argued **about what** to do next; She is interested **in how** the brain stores memories._ Ngoại lệ hiếm: _except that, in that, given that_.",
-      "**Sau tính từ**: _I'm not sure **whether** the result is reliable; We are aware **that** funding is limited._ Có thể dùng that hoặc wh- tùy nghĩa.",
-      "**Wh- + to V**: rút gọn mệnh đề danh ngữ khi chủ ngữ giống nhau: _She didn't know **what to say**._ = _She didn't know what she should say._",
-      "**Rút ngắn câu** bằng cách gộp hai câu: _Scientists discovered something. It surprised everyone._ → _What scientists discovered surprised everyone._",
-      "**Dấu câu**: không đặt dấu phẩy giữa động từ và mệnh đề danh ngữ: ✗ _I know, that he is right._ ✓ _I know that he is right._"
+      "① **Chủ ngữ**: _**What the researchers found** surprised everyone._ (Điều các nhà nghiên cứu tìm thấy làm mọi người bất ngờ.) Dấu hiệu: mệnh đề đứng đầu, sau nó còn một động từ chính.",
+      "② **Tân ngữ**: _Our teacher explained **how vaccines work**._ (Thầy giải thích vắc-xin hoạt động thế nào.) Dấu hiệu: đứng sau explain, realise, discover, know.",
+      "③ **Bổ ngữ**: _The biggest problem **is that** young people are losing interest in science._ (Vấn đề lớn nhất là người trẻ đang mất hứng thú với khoa học.) Rất hợp cho bài luận vấn đề, giải pháp.",
+      "④ **Sau giới từ**: dùng **whether / wh-**, thường không dùng that: _It depends **on whether** we get funding._ (Còn tùy có được cấp vốn không.) Một số cụm cố định vẫn đi với that: in that, except that.",
+      "⑤ **Sau tính từ**: _I'm certain **that** the result is reliable._ (Tôi chắc chắn rằng kết quả đáng tin.)",
+      "**Hòa hợp chủ vị**: mệnh đề làm chủ ngữ thường đi với **động từ số ít**. Ngoại lệ: khi _what_ chỉ nhiều vật và sau be là danh từ số nhiều, có thể dùng số nhiều (_What we need **are** more laboratories_).",
+      "**Dấu câu**: không đặt dấu phẩy giữa động từ và mệnh đề danh ngữ (sau _I know_ không có dấu phẩy)."
     ],
     "examples": [
       {
@@ -428,18 +638,71 @@
         "note": "wh- + to V sau tính từ."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "Mệnh đề danh ngữ vs mệnh đề quan hệ",
-        "text": "_The thing **that** impressed me was the speed_ (quan hệ, bổ nghĩa cho the thing) ≈ _**What** impressed me was the speed_ (danh ngữ, tự mang nghĩa “điều mà”). **what** = **the thing that**: không cần danh từ đứng trước."
+        "title": "Mỗi vị trí dùng từ nối nào",
+        "columns": [
+          "Vị trí",
+          "that",
+          "whether",
+          "wh-"
+        ],
+        "rows": [
+          [
+            "Chủ ngữ",
+            "Được (trang trọng)",
+            "Được",
+            "Được"
+          ],
+          [
+            "Tân ngữ của động từ",
+            "Được",
+            "Được (cả if)",
+            "Được"
+          ],
+          [
+            "Bổ ngữ sau be",
+            "Được",
+            "Được",
+            "Được"
+          ],
+          [
+            "Sau giới từ",
+            "Thường không",
+            "Được",
+            "Được"
+          ]
+        ]
       },
       {
-        "title": "Chủ ngữ giả It vs chủ ngữ thật",
-        "text": "_That the experiment failed was a surprise_ (trang trọng, chủ ngữ dài) = _It was a surprise **that** the experiment failed_ (tự nhiên hơn). Cả hai đều đúng; trong văn nói và bài thi nên ưu tiên dạng có **It**."
-      },
-      {
-        "title": "what + V vs that + S + V",
-        "text": "_What matters is quality_ (what làm chủ ngữ của matters) ≠ _The fact is that quality matters_ (that nối, quality là chủ ngữ riêng)."
+        "title": "Bốn cách nói dễ lẫn",
+        "columns": [
+          "Cách nói",
+          "Ví dụ",
+          "Đặc điểm"
+        ],
+        "rows": [
+          [
+            "what + V",
+            "What impressed me was the speed.",
+            "what = the thing that, không có danh từ phía trước"
+          ],
+          [
+            "danh từ + that quan hệ",
+            "The thing that impressed me was the speed.",
+            "that bổ nghĩa cho the thing"
+          ],
+          [
+            "That + mệnh đề",
+            "That the test failed was a surprise.",
+            "Trang trọng, chủ ngữ dài"
+          ],
+          [
+            "It giả",
+            "It was a surprise that the test failed.",
+            "Tự nhiên hơn"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -503,18 +766,64 @@
         "difficulty": 2,
         "prompt": "The main problem is ___ many students find physics too difficult.",
         "options": [
-          "that",
           "because",
+          "that",
           "whether",
           "what"
         ],
-        "answer": 0,
+        "answer": 1,
         "optionNotes": {
-          "1": "Không dùng _because_ sau _The problem is_ (lỗi dịch “vì”).",
+          "0": "Không dùng _because_ sau _The problem is_ (lỗi dịch “vì”).",
           "2": "_whether_ nói về sự không chắc chắn, không hợp nghĩa.",
           "3": "_what_ cần đóng vai trò trong mệnh đề."
         },
         "explanation": "Bổ ngữ sau **be** nêu một sự thật → **that**.",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-ROLE-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-n3-3",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Success depends on ___ the government is willing to invest in research.",
+        "options": [
+          "that",
+          "if",
+          "whether",
+          "what"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "_that_ thường không đứng sau giới từ.",
+          "1": "Sau giới từ dùng _whether_, không dùng _if_ trong văn chuẩn.",
+          "3": "Phần sau đã đủ ý nên không cần _what_."
+        },
+        "explanation": "Sau giới từ **on** với nghĩa “có… hay không” → **whether**.",
+        "theoryTags": [
+          "EN-GR-NOUN-CLAUSE-ROLE-U11"
+        ]
+      },
+      {
+        "id": "u11-tq-n3-4",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "___ worries many experts is the speed of technological change.",
+        "options": [
+          "Whether",
+          "That",
+          "It",
+          "What"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "_Whether_ không làm chủ ngữ của _worries_ được.",
+          "1": "_That_ chỉ để nối, nhưng mệnh đề đang thiếu chủ ngữ của _worries_.",
+          "2": "Dùng _It_ thì câu có hai động từ chính, sai."
+        },
+        "explanation": "**What** vừa mở mệnh đề vừa làm chủ ngữ của _worries_.",
         "theoryTags": [
           "EN-GR-NOUN-CLAUSE-ROLE-U11"
         ]

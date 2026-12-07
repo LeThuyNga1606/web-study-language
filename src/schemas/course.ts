@@ -58,6 +58,14 @@ export const TheoryPointSchema = z.object({
   usage: z.array(z.string().min(1)).default([]),
   examples: z.array(ExampleSchema).default([]),
   contrasts: z.array(z.object({ title: z.string().min(1), text: z.string().min(1) })).default([]),
+  /** Bảng so sánh: cột đầu là tiêu chí, các cột sau là từng cấu trúc được so sánh. */
+  tables: z
+    .array(
+      z
+        .object({ title: z.string().min(1), columns: z.array(z.string()).min(2).max(5), rows: z.array(z.array(z.string())).min(1) })
+        .refine((t) => t.rows.every((r) => r.length === t.columns.length), { message: "mỗi dòng phải đủ số cột", path: ["rows"] }),
+    )
+    .default([]),
   commonErrors: z
     .array(z.object({ wrong: z.string().min(1), right: z.string().min(1), explain: z.string().min(1) }))
     .default([]),

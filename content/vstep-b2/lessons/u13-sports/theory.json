@@ -11,33 +11,41 @@
     "intro": "Tiếng Việt không có cấu trúc tương tự, nên người học thường học thuộc “nghĩa” mà quên **vị trí của tân ngữ**. Trong tiếng Anh, thêm một tiểu từ vào sau động từ có thể đổi hẳn nghĩa (_give_ = cho, _give up_ = từ bỏ). Cụm động từ xuất hiện dày đặc trong bài Nghe và Speaking của VSTEP, và cũng là chỗ dễ nhầm khi đọc hiểu và làm bài tập. Chủ đề thể thao – giải trí có rất nhiều cụm hữu ích (_take up, work out, call off, drop out of_).",
     "forms": [
       {
-        "label": "Nội động từ",
-        "pattern": "S + V + particle (không tân ngữ): The match kicked off. / Tickets sold out."
+        "label": "Nội động từ (không tân ngữ)",
+        "pattern": "(+) S + V + tiểu từ → _The match **kicked off** at seven._ · (−) S + do/does/did + not + V + tiểu từ → _He **doesn't work out** on Sundays._ · (?) Do/Does/Did + S + V + tiểu từ? → _**Did** many fans **turn up**?_"
       },
       {
-        "label": "Ngoại động từ tách được",
-        "pattern": "S + V + O (danh từ) + particle  hoặc  S + V + particle + O: She turned the offer down / turned down the offer."
+        "label": "Tách được, tân ngữ là danh từ",
+        "pattern": "V + tiểu từ + danh từ → _They **called off** the match._ · V + danh từ + tiểu từ → _They **called** the match **off**._"
       },
       {
-        "label": "Tách được + đại từ",
-        "pattern": "S + V + pronoun + particle (bắt buộc): She turned it down. (không viết turned down it)"
+        "label": "Tách được, tân ngữ là đại từ",
+        "pattern": "V + đại từ + tiểu từ (bắt buộc) → _They **called it off**._ · (?) Did + S + V + đại từ + tiểu từ? → _**Did** they **call it off**?_ · Wh- → _Why **did** they **call it off**?_"
       },
       {
         "label": "Không tách được",
-        "pattern": "S + V + particle + O (luôn): They look after the young players. / He got over his injury."
+        "pattern": "V + tiểu từ + danh từ → _She **looks after** the young players._ · V + tiểu từ + đại từ → _She **looks after** them._"
       },
       {
         "label": "Ba thành phần",
-        "pattern": "S + V + particle + preposition + O (không tách): I'm looking forward to the final. / keep up with, put up with, come up with, cut down on"
+        "pattern": "V + tiểu từ + giới từ + O → _I can't **keep up with** him._ · Sau giới từ to là danh từ hoặc V-ing → _I'm **looking forward to playing**._ · Câu hỏi, giới từ ở cuối → _What are you **looking forward to**?_"
+      },
+      {
+        "label": "Chia động từ",
+        "pattern": "Chỉ chia phần động từ, tiểu từ giữ nguyên → _takes up, **took up**, has **taken up**, is **taking up**_"
+      },
+      {
+        "label": "Bị động",
+        "pattern": "be + V3 + tiểu từ → _The match **was called off**._ · Giữ cả giới từ đi kèm → _The children **are looked after** by the coach._"
       }
     ],
     "usage": [
-      "**Nội động từ** không có tân ngữ: _The match kicked off_, _Fans turned up early_, _She works out every morning_.",
-      "**Tách được** (_turn down, put off, call off, take up, set up, pick up, give up, carry out_): nếu tân ngữ là **danh từ ngắn**, có thể đứng giữa hoặc sau tiểu từ; nếu tân ngữ là **đại từ** (_it, them, him_) thì **bắt buộc** đứng giữa.",
-      "Nếu tân ngữ là **cụm danh từ dài**, nên đặt sau tiểu từ: _She took up a challenging new sport_ (nghe tự nhiên hơn _took a challenging new sport up_).",
-      "**Không tách được** (_look after, get over, run into, come across, take after_): tân ngữ luôn đứng sau tiểu từ, kể cả đại từ: _look after them_, _get over it_.",
-      "**Ba thành phần** (_look forward to, put up with, keep up with, come up with, cut down on, drop out of_): không tách; sau cụm là tân ngữ. Với _look forward to_, _to_ là **giới từ**, nên theo sau là **danh từ hoặc V-ing**.",
-      "Cụm động từ khác **động từ + giới từ** thông thường (_look at, depend on_): ở cụm động từ, nghĩa thường là nghĩa bóng, không đoán được từ nghĩa từng từ (_give up_ ≠ cho lên)."
+      "① **Nội động từ**: _Fans **turned up** early._ (Người hâm mộ đến sớm.) Sau cụm không có tân ngữ, chỉ có thể có trạng ngữ.",
+      "② **Tách được** (turn down, put off, call off, take up, set up, pick up, give up): _She **turned** the offer **down**._ (Cô ấy từ chối lời đề nghị.) Gặp **it / them / me** thì phải đặt giữa.",
+      "③ **Tân ngữ dài** nên đặt sau tiểu từ: _He **took up** a challenging new sport._ (Anh ấy bắt đầu chơi một môn mới đầy thử thách.)",
+      "④ **Không tách được** (look after, get over, run into, come across, take after): _He **got over** his injury._ (Anh ấy đã hồi phục chấn thương.)",
+      "⑤ **Ba thành phần** (look forward to, put up with, keep up with, come up with, cut down on): _We need to **come up with** a new plan._ (Chúng ta cần nghĩ ra kế hoạch mới.) Giữ tiểu từ và giới từ đi liền nhau.",
+      "**Mẹo tra từ điển**: _turn **sth** down_ (sth ở giữa) là tách được; _look after **sb**_ (sb ở sau) là không tách."
     ],
     "examples": [
       {
@@ -46,7 +54,7 @@
         "note": "Nội động từ: không có tân ngữ."
       },
       {
-        "text": "She turned the offer down, but I would have turned it down too.",
+        "text": "She turned the offer down, and I would have turned it down too.",
         "translation": "Cô ấy đã từ chối lời đề nghị, và tôi cũng sẽ từ chối nó.",
         "note": "Tách được: tân ngữ danh từ đứng giữa; đại từ it bắt buộc đứng giữa."
       },
@@ -71,14 +79,66 @@
         "note": "to là giới từ nên theo sau là V-ing."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "Tách được vs không tách được",
-        "text": "Thử thay tân ngữ bằng đại từ. **turn it down** (đúng) → tách được; **look after it** (đúng, không phải _look it after_) → không tách. Khi tra từ điển, ký hiệu _sth_ hoặc _sb_ nằm giữa (_turn sth down_) cho biết cụm tách được."
+        "title": "Bốn kiểu cụm động từ",
+        "columns": [
+          "Kiểu",
+          "Tân ngữ danh từ",
+          "Tân ngữ đại từ",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Nội động từ",
+            "Không có",
+            "Không có",
+            "The match kicked off."
+          ],
+          [
+            "Tách được",
+            "Giữa hoặc sau",
+            "Chỉ ở giữa",
+            "turn it down"
+          ],
+          [
+            "Không tách",
+            "Sau tiểu từ",
+            "Sau tiểu từ",
+            "look after them"
+          ],
+          [
+            "Ba thành phần",
+            "Sau giới từ",
+            "Sau giới từ",
+            "keep up with them"
+          ]
+        ]
       },
       {
-        "title": "Cụm động từ vs động từ + giới từ",
-        "text": "_She **looked up** the word in a dictionary_ (tra cứu = cụm động từ, nghĩa bóng, tách được: _looked it up_) khác _She **looked up** at the sky_ (nhìn lên: động từ + trạng từ chỉ hướng, nghĩa đen). Đừng suy luận nghĩa từ từng từ; hãy xét cả ngữ cảnh."
+        "title": "Cụm động từ và nghĩa đen",
+        "columns": [
+          "Tiêu chí",
+          "Cụm động từ",
+          "Động từ + từ chỉ hướng"
+        ],
+        "rows": [
+          [
+            "Ví dụ",
+            "look up a word (tra từ)",
+            "look up at the sky (nhìn lên)"
+          ],
+          [
+            "Nghĩa",
+            "Khó đoán từ từng từ",
+            "Đoán được"
+          ],
+          [
+            "Với đại từ",
+            "look it up",
+            "look up at it"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -174,6 +234,52 @@
         "theoryTags": [
           "EN-GR-PHRASAL-U13"
         ]
+      },
+      {
+        "id": "u13-tq-ph1-4",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Football training is hard for me, but I try to ___ the others.",
+        "options": [
+          "keep up",
+          "keep with up",
+          "keep up with",
+          "keep up to with"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Thiếu giới từ _with_ trước tân ngữ.",
+          "1": "Sai thứ tự: tiểu từ _up_ đứng trước giới từ _with_.",
+          "3": "Thừa giới từ _to_."
+        },
+        "explanation": "**keep up with + người** = theo kịp.",
+        "theoryTags": [
+          "EN-GR-PHRASAL-U13"
+        ]
+      },
+      {
+        "id": "u13-tq-ph1-5",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "The club needs a website, so two members will ___ this weekend.",
+        "options": [
+          "set it out up",
+          "set to up it",
+          "set it up",
+          "set up it"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Chuỗi từ này thừa tiểu từ.",
+          "1": "Sai trật tự và thừa _to_.",
+          "3": "Đại từ _it_ phải đứng giữa."
+        },
+        "explanation": "**set up** tách được; với đại từ: _set it up_.",
+        "theoryTags": [
+          "EN-GR-PHRASAL-U13"
+        ]
       }
     ]
   },
@@ -190,31 +296,35 @@
     "forms": [
       {
         "label": "work out",
-        "pattern": "1) tập luyện (nội động từ): He works out daily. 2) tìm ra, giải quyết (tách được): work out a solution. 3) diễn ra tốt (nội động từ): Everything worked out."
+        "pattern": "Tập thể dục (nội động từ) → _He **works out** daily._ · Tìm ra, tính ra (tách được) → _We **worked out** a solution. We **worked it out**._ · Diễn ra tốt đẹp (nội động từ) → _Everything **worked out**._"
       },
       {
         "label": "take up",
-        "pattern": "1) bắt đầu theo (môn, sở thích): take up golf. 2) chiếm (thời gian, chỗ): Training takes up most of my evenings."
+        "pattern": "Bắt đầu một môn, sở thích → _She **took up** golf._ · Chiếm thời gian, chỗ → _Training **takes up** my evenings._"
       },
       {
         "label": "turn out",
-        "pattern": "1) hóa ra là: It turned out to be a good idea. 2) kết quả là: It all turned out well. 3) có mặt, đến dự: Thousands turned out to watch."
+        "pattern": "turn out to be + adj / N (hóa ra) → _It **turned out to be** a good idea._ · It turns out that + S + V → _**It turned out that** he was injured._ · Đến dự đông → _Thousands **turned out** to watch._"
+      },
+      {
+        "label": "take off",
+        "pattern": "Cất cánh → _The plane **took off**._ · Phát triển nhanh → _The sport has **taken off**._ · Cởi ra (tách được) → _**Take** your shoes **off**._"
       },
       {
         "label": "pay off / sell out",
-        "pattern": "pay off: mang lại kết quả (nội động từ): Hard work pays off. sell out: bán hết vé: The concert sold out in minutes."
+        "pattern": "Mang lại kết quả → _Hard work **pays off**._ · Bán hết → _The concert **sold out** in minutes._"
       },
       {
-        "label": "Bảng thay thế trang trọng",
-        "pattern": "call off → cancel; put off → postpone; carry out → conduct; set up → establish; look into → investigate; put up with → tolerate; turn down → reject / decline; bring about → cause; go up → increase; take part in → participate in"
+        "label": "Đổi sang văn trang trọng",
+        "pattern": "call off thành cancel → _The race was **cancelled**._ · put off thành postpone → _They **postponed** the game._ · carry out thành conduct → _They **conducted** a survey._"
       }
     ],
     "usage": [
-      "**Đoán nghĩa theo ngữ cảnh**: nhìn tân ngữ và chủ ngữ. _work out_ có tân ngữ _a solution/the answer_ → “tìm ra”; không có tân ngữ và chủ ngữ là người → “tập luyện”; chủ ngữ là _the plan_ → “diễn ra tốt”.",
-      "**Nghĩa đen vs nghĩa bóng**: _take off_ có nghĩa đen là cất cánh (_The plane took off_), nghĩa bóng là phát triển nhanh (_The club's popularity took off_).",
-      "**Trong Task 2** (trang trọng): dùng _cancel, postpone, conduct, establish, investigate, tolerate, reject, cause, increase, participate in_ thay cho cụm động từ thông tục tương ứng.",
-      "**Trong Speaking và thư thân mật**: cụm động từ giúp lời nói tự nhiên, nhưng nên dùng những cụm bạn chắc chắn về nghĩa và vị trí tân ngữ.",
-      "Một số cụm động từ ở thể **bị động** vẫn tự nhiên: _The match was called off_, _The event has been put off_ — thường dùng khi không rõ ai thực hiện hành động."
+      "① **Đoán nghĩa theo tân ngữ**: _The coach **worked out** a new plan._ (Huấn luyện viên nghĩ ra kế hoạch mới.) Khi không có tân ngữ, _He works out_ là anh ấy tập thể dục.",
+      "② **Đoán nghĩa theo chủ ngữ**: _The plan **worked out** well._ (Kế hoạch diễn ra tốt đẹp.) Chủ ngữ là sự việc, không phải người đang tập.",
+      "③ **Nghĩa bóng**: _The club's popularity **took off**._ (Câu lạc bộ nhanh chóng được ưa chuộng.) Dấu hiệu: chủ ngữ trừu tượng như popularity, business, sales.",
+      "④ **Viết luận trang trọng**: ưu tiên động từ đơn: _The authorities **cancelled** the festival._ (Chính quyền đã hủy lễ hội.) Cụm động từ không sai ngữ pháp, chỉ thường kém trang trọng hơn.",
+      "⑤ **Nói và thư thân mật**: cụm động từ nghe tự nhiên: _The match was **called off**, so we stayed in._ (Trận đấu bị hủy nên chúng tôi ở nhà.)"
     ],
     "examples": [
       {
@@ -248,26 +358,108 @@
         "note": "Dạng trang trọng của put up with."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "put off vs call off",
-        "text": "**put off** = hoãn lại sang lúc khác (_The match was put off until Saturday_); **call off** = hủy hẳn hoặc dừng (_The match was called off_). Một số người dùng lẫn lộn; trong bài thi hãy phân biệt: hoãn = _postpone_, hủy = _cancel_."
+        "title": "Cụm động từ và từ trang trọng tương đương",
+        "columns": [
+          "Cụm động từ",
+          "Trang trọng",
+          "Nghĩa"
+        ],
+        "rows": [
+          [
+            "call off",
+            "cancel",
+            "hủy"
+          ],
+          [
+            "put off",
+            "postpone",
+            "hoãn"
+          ],
+          [
+            "carry out",
+            "conduct",
+            "tiến hành"
+          ],
+          [
+            "set up",
+            "establish",
+            "thành lập"
+          ],
+          [
+            "look into",
+            "investigate",
+            "điều tra"
+          ],
+          [
+            "put up with",
+            "tolerate",
+            "chịu đựng"
+          ],
+          [
+            "turn down",
+            "reject / decline",
+            "từ chối"
+          ],
+          [
+            "bring about",
+            "cause",
+            "gây ra"
+          ],
+          [
+            "go up",
+            "increase",
+            "tăng"
+          ],
+          [
+            "take part in",
+            "participate in",
+            "tham gia"
+          ]
+        ]
       },
       {
-        "title": "give up vs give in",
-        "text": "**give up** = từ bỏ, thôi không làm nữa (_give up smoking_); **give in** = chịu thua, nhượng bộ (_The goalkeeper never gave in to pressure_). _give up_ có tân ngữ, _give in_ thường dùng không tân ngữ hoặc với _to_."
+        "title": "Cặp dễ nhầm",
+        "columns": [
+          "Cụm",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "put off",
+            "Hoãn, làm sau",
+            "put the match off until Friday"
+          ],
+          [
+            "call off",
+            "Hủy",
+            "call off the match"
+          ],
+          [
+            "give up",
+            "Bỏ cuộc, thôi làm",
+            "give up smoking"
+          ],
+          [
+            "give in",
+            "Chịu thua, nhượng bộ",
+            "give in to pressure"
+          ]
+        ]
       }
     ],
     "commonErrors": [
       {
-        "wrong": "The match was put off forever because of the war.",
-        "right": "The match was called off because of the war.",
-        "explain": "_put off_ chỉ hoãn tạm thời; hủy hẳn thì dùng _call off_ (hoặc _cancel_)."
+        "wrong": "The match was put off, so it will never be played.",
+        "right": "The match was called off, so it will never be played.",
+        "explain": "put off là hoãn (sẽ tổ chức sau), không hợp với ý không bao giờ diễn ra."
       },
       {
-        "wrong": "The authorities decided to call off the sports festival. (bài viết trang trọng)",
-        "right": "The authorities decided to cancel the sports festival.",
-        "explain": "Câu gốc không sai ngữ pháp, nhưng trong Task 2 nên ưu tiên động từ đơn trang trọng; _call off_ hợp với lời nói hơn."
+        "wrong": "The club will look into to the problem.",
+        "right": "The club will look into the problem.",
+        "explain": "look into đã có giới từ into, không thêm to."
       },
       {
         "wrong": "I will carry out my dream of becoming a professional player.",
@@ -275,9 +467,9 @@
         "explain": "_carry out_ đi với kế hoạch, thí nghiệm, nghiên cứu, hướng dẫn; “theo đuổi ước mơ” là _pursue_."
       },
       {
-        "wrong": "The team put up with a new coach.",
-        "right": "The team came up with a new training plan. / The team put up with a difficult coach.",
-        "explain": "_come up with_ = nghĩ ra; _put up with_ = chịu đựng. Hai cụm khác hẳn nghĩa dù cùng có _up_."
+        "wrong": "After a long meeting, we finally put up with a new training plan.",
+        "right": "After a long meeting, we finally came up with a new training plan.",
+        "explain": "put up with = chịu đựng; nghĩ ra ý tưởng, kế hoạch là come up with."
       }
     ],
     "examTip": "Trong bài **Reading**, câu hỏi “closest in meaning to” thường kiểm tra cụm động từ nghĩa bóng. Thay thử từng phương án vào câu, đọc lại cả câu. Trong **Task 2**, một vài từ trang trọng (_cancel, tolerate, conduct_) kết hợp với một vài cụm động từ chính xác trong ví dụ cá nhân sẽ cho thấy vốn từ đa dạng mà vẫn đúng văn phong.",
@@ -346,6 +538,52 @@
         "theoryTags": [
           "EN-GR-PHRASAL-MEANING-U13"
         ]
+      },
+      {
+        "id": "u13-tq-pm-4",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Karate has really ___ in our town; three new clubs opened this year.",
+        "options": [
+          "taken off",
+          "taken after",
+          "taken over from",
+          "taken down"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_take after_ = giống (bố mẹ).",
+          "2": "_take over from_ = thay thế vị trí của ai.",
+          "3": "_take down_ = tháo xuống, ghi chép."
+        },
+        "explanation": "**take off** (nghĩa bóng) = trở nên phổ biến, phát triển nhanh.",
+        "theoryTags": [
+          "EN-GR-PHRASAL-MEANING-U13"
+        ]
+      },
+      {
+        "id": "u13-tq-pm-5",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "The verb “postpone” is closest in meaning to ___.",
+        "options": [
+          "call off",
+          "put up",
+          "carry on",
+          "put off"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "_call off_ = hủy.",
+          "1": "_put up_ = dựng lên, treo lên.",
+          "2": "_carry on_ = tiếp tục."
+        },
+        "explanation": "**put off** = **postpone** = hoãn.",
+        "theoryTags": [
+          "EN-GR-PHRASAL-MEANING-U13"
+        ]
       }
     ]
   },
@@ -361,32 +599,36 @@
     "intro": "Học thuộc hàng trăm cụm động từ là không thực tế. Cách hiệu quả hơn là nhận ra **hình ảnh của tiểu từ**: _up_ thường là “hướng lên, tăng, hoàn tất”, _out_ là “ra ngoài, hết”, _off_ là “rời khỏi, bắt đầu, ngắt”. Khi gặp cụm mới, bạn có thể đoán nghĩa gần đúng rồi xác nhận bằng ngữ cảnh. Bài này giúp hệ thống hóa các cụm ở chủ đề thể thao – giải trí.",
     "forms": [
       {
-        "label": "up",
-        "pattern": "bắt đầu / tăng / hoàn tất: take up (a sport), speed up, warm up, set up (a club), use up"
+        "label": "up: tăng, hoàn tất, bắt đầu",
+        "pattern": "speed up (tăng tốc) → _The runners **sped up**._ · use up (dùng hết) → _We **used up** our energy._ · set up (thành lập) → _They **set up** a club._"
       },
       {
-        "label": "out",
-        "pattern": "ra ngoài / cạn / giải quyết: work out, run out of, sell out, carry out, find out, drop out of"
+        "label": "out: ra ngoài, hết, làm rõ",
+        "pattern": "sell out (bán hết) → _The tickets **sold out**._ · find out (tìm hiểu ra) → _I **found out** the score._ · drop out of (bỏ giữa chừng) → _He **dropped out of** the race._"
       },
       {
-        "label": "off",
-        "pattern": "rời đi / hủy / khởi đầu / ngắt: call off, kick off, set off, put off, take off"
+        "label": "off: rời đi, bắt đầu, hủy, hoãn",
+        "pattern": "set off (khởi hành) → _We **set off** at dawn._ · kick off (khai cuộc) → _The final **kicks off** at eight._ · put off (hoãn) → _They **put off** the game._"
       },
       {
-        "label": "down",
-        "pattern": "giảm / từ chối / hỏng: cut down on, turn down, slow down, break down, let down"
+        "label": "down: giảm, dừng hoạt động",
+        "pattern": "slow down (chậm lại) → _She **slowed down**._ · cut down on (cắt giảm) → _I'm **cutting down on** sugar._ · break down (hỏng) → _The bus **broke down**._"
       },
       {
-        "label": "on / back / in",
-        "pattern": "on: carry on, keep on, hold on; back: fight back, cut back on, bounce back; in: join in, give in, sign in"
+        "label": "on: tiếp tục",
+        "pattern": "carry on + V-ing → _She **carried on** running._ · keep on + V-ing → _He **kept on** trying._"
+      },
+      {
+        "label": "back / in",
+        "pattern": "bounce back (hồi phục) → _He **bounced back** from injury._ · join in (cùng tham gia) → _Everyone **joined in**._ · give in (chịu thua) → _They never **gave in**._"
       }
     ],
     "usage": [
-      "**Đoán nghĩa**: gặp cụm lạ, hãy nghĩ tới tiểu từ (_cut down on sugar_ → giảm; _warm up_ → làm nóng, chuẩn bị) rồi kiểm tra bằng ngữ cảnh.",
-      "**Học theo nhóm chủ đề**: thể thao (_warm up, work out, kick off, drop out of, sign up for, cheer on_), giải trí (_sell out, turn up, join in, show off_).",
-      "**Cụm đồng nghĩa dùng thay thế**: _give up_ ≈ _quit_; _carry on_ ≈ _continue_; _find out_ ≈ _discover_; _run out of_ ≈ _use up_ (nhưng _use up_ là tách được, _run out of_ thì không).",
-      "Một số cụm chỉ dùng với nghĩa **không tách**: _drop out of, run out of, sign up for, get over_ — hãy ghi nhớ giới từ đi kèm.",
-      "Ghi vào **sổ từ vựng** cụm + ví dụ + ký hiệu (T = tách được / K = không tách / 3 = ba thành phần) để lúc ôn không phải đoán lại."
+      "① **Đoán nghĩa cụm lạ** nhờ hình ảnh tiểu từ: _You should **cut down on** sugar._ (Bạn nên giảm đường.) Đây chỉ là **gợi ý**, không phải quy tắc: luôn kiểm tra lại bằng ngữ cảnh (_turn up_ có thể là đến, xuất hiện).",
+      "② **Học theo chủ đề thể thao**: _Players **warm up** while fans **cheer** them **on**._ (Cầu thủ khởi động còn người hâm mộ cổ vũ.)",
+      "③ **Học kèm giới từ**: _She **signed up for** a swimming class._ (Cô ấy đăng ký lớp bơi.) Nhớ cả giới từ: drop out **of**, run out **of**, sign up **for**.",
+      "④ **Dùng cụm gần nghĩa** để đa dạng cách nói: _He **carried on** training._ (= continued) Tương tự: give up gần với quit, find out gần với discover.",
+      "**Ghi sổ từ**: cụm + ví dụ + loại (tách được, không tách, ba thành phần) để khỏi đoán lại khi ôn."
     ],
     "examples": [
       {
@@ -420,14 +662,96 @@
         "note": "back: trở lại."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "take off vs kick off vs set off",
-        "text": "**take off**: máy bay cất cánh / phát triển nhanh; **kick off**: trận đấu (hoặc sự kiện) bắt đầu; **set off**: bắt đầu hành trình, khởi hành (_We set off at dawn for the stadium_)."
+        "title": "Tiểu từ và ý hay gặp",
+        "columns": [
+          "Tiểu từ",
+          "Ý thường gặp",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "up",
+            "tăng, hoàn tất",
+            "speed up, use up"
+          ],
+          [
+            "out",
+            "ra ngoài, hết",
+            "sell out, run out of"
+          ],
+          [
+            "off",
+            "rời đi, ngắt, hủy",
+            "set off, call off"
+          ],
+          [
+            "down",
+            "giảm, hỏng",
+            "slow down, break down"
+          ],
+          [
+            "on",
+            "tiếp tục",
+            "carry on, keep on"
+          ],
+          [
+            "back",
+            "trở lại, đáp trả",
+            "bounce back, fight back"
+          ]
+        ]
       },
       {
-        "title": "run out of vs use up",
-        "text": "**run out of** + danh từ (không tách; chủ ngữ là người cạn): _We ran out of time_. **use up** (tách được): _We used up all the time_. Chủ ngữ của _run out_ (không giới từ) có thể là thứ cạn: _Time ran out_."
+        "title": "Ba cách nói “bắt đầu”",
+        "columns": [
+          "Cụm",
+          "Dùng cho",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "take off",
+            "máy bay; thứ phát triển nhanh",
+            "The sport took off."
+          ],
+          [
+            "kick off",
+            "trận đấu, sự kiện",
+            "The match kicks off at 8."
+          ],
+          [
+            "set off",
+            "chuyến đi",
+            "We set off early."
+          ]
+        ]
+      },
+      {
+        "title": "run out, run out of, use up",
+        "columns": [
+          "Cụm",
+          "Chủ ngữ",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "run out",
+            "Thứ bị hết",
+            "Time ran out."
+          ],
+          [
+            "run out of",
+            "Người bị thiếu",
+            "We ran out of time."
+          ],
+          [
+            "use up (tách được)",
+            "Người dùng hết",
+            "We used it all up."
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -447,9 +771,9 @@
         "explain": "Thiếu tiểu từ **up**; _warm_ một mình có nghĩa khác (ấm lên)."
       },
       {
-        "wrong": "Don't let me down it.",
-        "right": "Don't let me down.",
-        "explain": "_let down_ tách được nhưng tân ngữ là người (me); không thêm đại từ thứ hai."
+        "wrong": "The coach will never let down us.",
+        "right": "The coach will never let us down.",
+        "explain": "let down tách được, đại từ us phải đứng giữa."
       }
     ],
     "examTip": "Khi gặp cụm động từ lạ trong **Reading**, đừng bỏ qua: tách tiểu từ, nghĩ hình ảnh của nó, rồi nhìn câu trước/sau để kiểm chứng. Trong **Listening**, cụm động từ thường xuất hiện ở dạng viết tắt tự nhiên (_I'm gonna sign up for…_ ), nên cần nghe nhận ra cả tiểu từ. Trong **Writing/Speaking**, chỉ dùng cụm bạn nhớ chắc cả giới từ đi kèm.",
@@ -494,6 +818,52 @@
           "out"
         ],
         "explanation": "**run out of** + danh từ = cạn kiệt, hết: _ran out of time_.",
+        "theoryTags": [
+          "EN-GR-PHRASAL-PARTICLE-U13"
+        ]
+      },
+      {
+        "id": "u13-tq-pt-3",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "You should ___ fast food if you want to improve your fitness.",
+        "options": [
+          "cut down",
+          "cut on down",
+          "cut down on",
+          "cut off in"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Thiếu _on_ trước tân ngữ.",
+          "1": "Sai thứ tự tiểu từ và giới từ.",
+          "3": "_cut off in_ không phải cụm mang nghĩa giảm."
+        },
+        "explanation": "**cut down on + danh từ** = giảm bớt.",
+        "theoryTags": [
+          "EN-GR-PHRASAL-PARTICLE-U13"
+        ]
+      },
+      {
+        "id": "u13-tq-pt-4",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "She was exhausted, but she ___ running until she reached the finish line.",
+        "options": [
+          "carried on",
+          "carried out",
+          "carried off",
+          "carried up"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "_carry out_ = tiến hành.",
+          "2": "_carry off_ = làm thành công, giành được; không đi với V-ing theo nghĩa tiếp tục.",
+          "3": "_carry up_ = mang lên."
+        },
+        "explanation": "**carry on + V-ing** = tiếp tục làm.",
         "theoryTags": [
           "EN-GR-PHRASAL-PARTICLE-U13"
         ]

@@ -8,37 +8,42 @@
     "anchor": "cau-dieu-kien-0-1",
     "summary": "Loại 0: sự thật hiển nhiên, quy luật — If + hiện tại đơn, hiện tại đơn. Loại 1: tình huống có thể xảy ra ở hiện tại/tương lai — If + hiện tại đơn, will/can/may + V. Không dùng will trong mệnh đề if.",
     "source": "English Grammar Profile: Conditionals – zero and first (A2–B1)",
-    "intro": "Tiếng Việt chỉ cần “nếu… thì…” cho mọi trường hợp, nên người Việt thường dùng _will_ ở cả hai vế (“nếu trời sẽ mưa…”). Tiếng Anh phân biệt mức độ **có thật/có khả năng**: loại 0 nói về điều **luôn đúng**, loại 1 nói về điều **có thể xảy ra** và kết quả của nó. Khi viết về môi trường, loại 0 dùng để nêu quy luật tự nhiên (băng tan thì mực nước biển dâng) và loại 1 dùng để cảnh báo hậu quả hoặc đề xuất giải pháp.",
+    "intro": "Câu điều kiện gồm hai vế: **vế if** nêu điều kiện, **vế chính** nêu kết quả. Tiếng Việt chỉ cần “nếu… thì…” cho mọi trường hợp, còn tiếng Anh dùng dạng động từ để cho biết điều đó **luôn đúng** (loại 0) hay **có thể xảy ra** trong một tình huống cụ thể (loại 1). Điểm dễ sai nhất: dù nói về tương lai, vế if vẫn dùng **hiện tại đơn**, còn _will_ nằm ở vế chính. Mẹo nhận ra: nếu thay _if_ bằng _every time_ mà nghĩa vẫn ổn thì thường là loại 0.",
     "forms": [
       {
-        "label": "Loại 0",
-        "pattern": "If + S + hiện tại đơn, S + hiện tại đơn"
+        "label": "Loại 0 — điều luôn đúng",
+        "pattern": "(+) If + S + V(s/es), S + V(s/es) → _If you **heat** ice, it **melts**._ · (−) If + S + do/does not + V, S + V → _If plants **don't get** water, they **die**._ · (?) Do/Does + S + V + if + S + V? → _**Does** water **boil** if you **heat** it to 100°C?_"
       },
       {
-        "label": "Loại 1",
-        "pattern": "If + S + hiện tại đơn, S + will / can / may / must + V (nguyên mẫu)"
+        "label": "Loại 1 — khả năng ở hiện tại / tương lai",
+        "pattern": "(+) If + S + V(s/es), S + will + V → _If it **rains**, the streets **will flood**._ · (−) If + S + do/does not + V, S + will not + V → _If we **don't act**, things **won't improve**._ · (?) Will + S + V + if + S + V(s/es)? → _**Will** you **join** us if we **organise** a clean-up?_"
       },
       {
-        "label": "Loại 1 (mệnh lệnh)",
-        "pattern": "If + S + hiện tại đơn, + V (mệnh lệnh): If you see litter, pick it up."
+        "label": "Câu hỏi Wh- và trả lời ngắn",
+        "pattern": "Wh- + will + S + V + if + S + V? → _**What will** you **do** if the river **floods**?_ · Wh- là chủ ngữ → _**What will happen** if the ice **melts**?_ · Trả lời ngắn → _Will you come if it rains? Yes, I **will**. / No, I **won't**._"
       },
       {
-        "label": "Đảo vị trí vế",
-        "pattern": "Mệnh đề chính + if + mệnh đề if (không có dấu phẩy): The river will flood if it rains heavily."
+        "label": "Thay will bằng động từ khác ở vế chính",
+        "pattern": "can (có thể làm được) → _If you cycle, you **can save** money._ · may / might (chưa chắc) → _If it gets hotter, some species **may disappear**._ · should / must (khuyên, bắt buộc) → _If you see a fire, you **must report** it._ · Mệnh lệnh → _If you see litter, **pick** it up._"
+      },
+      {
+        "label": "Vị trí hai vế và dấu phẩy",
+        "pattern": "Vế if đứng trước: **có** dấu phẩy → _If it rains heavily, the river will flood._ · Vế if đứng sau: thường **không** có dấu phẩy → _The river will flood if it rains heavily._"
       }
     ],
     "usage": [
-      "**Loại 0** — quy luật khoa học, sự thật chung: _If you heat ice, it melts._ Có thể thay **if** bằng **when/whenever** mà nghĩa gần như không đổi.",
-      "**Loại 1** — khả năng thực tế: _If we cut down more trees, the soil will become dry._ Vế chính có thể dùng **can / may / might / must** để giảm hoặc tăng mức chắc chắn.",
-      "Mệnh đề **if** luôn ở **hiện tại đơn** (kể cả nói về tương lai): _If it rains tomorrow, …_ — không viết _If it will rain_.",
-      "Ngoại lệ hiếm: **will** xuất hiện sau if khi là lời đề nghị lịch sự (_If you will wait here, I'll call the manager_) hoặc khi nói về hệ quả (_If that will help, I'll do it_). Trong bài thi, hãy giữ nguyên tắc “không will sau if”.",
-      "Câu chính có thể là **mệnh lệnh**: _If you are not sure how to recycle this, ask the staff._",
-      "Dùng dấu phẩy khi mệnh đề if đứng **đầu** câu; không dùng dấu phẩy khi mệnh đề if đứng **cuối** câu."
+      "**Loại 0 ① — quy luật khoa học, sự thật chung.** _If you **mix** oil and water, they **separate**._ (Trộn dầu với nước thì chúng tách lớp.) Dấu hiệu: câu nói về mọi lần, không riêng lần nào.",
+      "**Loại 0 ② — thói quen, phản ứng lặp lại.** _If I **have** time, I usually **walk** to work._ (Hễ có thời gian là tôi thường đi bộ đi làm.) Dấu hiệu: usually, always.",
+      "**Loại 1 ① — dự đoán, cảnh báo hậu quả.** _If we **cut down** more trees, the soil **will become** poorer._ (Nếu chặt thêm cây, đất sẽ bạc màu hơn.) Dấu hiệu: tomorrow, next year, soon.",
+      "**Loại 1 ② — đề xuất giải pháp.** _If the city **builds** more bike lanes, more people **will cycle**._ (Nếu thành phố làm thêm làn xe đạp, nhiều người sẽ đạp xe hơn.)",
+      "**Loại 1 ③ — lời hứa, đề nghị, cảnh cáo.** _If you **bring** the bags, I**'ll collect** the rubbish._ (Bạn mang túi thì tôi nhặt rác.)",
+      "**Vế if** nói về tương lai vẫn dùng thì hiện tại: _If it **rains** tomorrow…_ Cũng có thể dùng hiện tại tiếp diễn hoặc hiện tại hoàn thành: _If you**'re going** out, take a mask._ / _If you **have finished**, you can leave._",
+      "**Ngoại lệ:** _will_ có thể đứng sau _if_ khi mang nghĩa **đề nghị lịch sự / chịu làm** (_If you **will** wait here, I'll call the manager_). Với điều kiện thông thường thì không thêm will."
     ],
     "examples": [
       {
-        "text": "If the ice in the Arctic melts, sea levels rise.",
-        "translation": "Nếu băng ở Bắc Cực tan, mực nước biển dâng lên.",
+        "text": "If the ice in Greenland melts, sea levels rise.",
+        "translation": "Nếu băng ở Greenland tan, mực nước biển dâng lên.",
         "note": "Loại 0: quy luật tự nhiên."
       },
       {
@@ -67,16 +72,6 @@
         "note": "Vế chính là mệnh lệnh."
       }
     ],
-    "contrasts": [
-      {
-        "title": "if vs when",
-        "text": "**if** = có thể xảy ra, có thể không; **when** = chắc chắn sẽ xảy ra. _If it rains, …_ (chưa biết mưa không) ≠ _When it rains, …_ (mưa là chuyện mà ai cũng biết sẽ tới)."
-      },
-      {
-        "title": "Loại 0 vs loại 1",
-        "text": "Loại 0 vế chính ở **hiện tại đơn** (kết quả luôn xảy ra). Loại 1 vế chính có **will/can/may** (kết quả là dự đoán, có thể chưa xảy ra). _If you mix oil and water, they separate_ (quy luật) ≠ _If you pour oil into the river, the fish will die_ (dự đoán)."
-      }
-    ],
     "commonErrors": [
       {
         "wrong": "If it will rain tomorrow, the beach clean-up will be cancelled.",
@@ -92,6 +87,11 @@
         "wrong": "If you will heat water to 100°C, it boils.",
         "right": "If you heat water to 100°C, it boils.",
         "explain": "Loại 0 dùng hiện tại đơn ở cả hai vế."
+      },
+      {
+        "wrong": "If we don't protect this forest, many animals lose their homes next year.",
+        "right": "If we don't protect this forest, many animals will lose their homes next year.",
+        "explain": "Dự đoán cho một thời điểm tương lai (_next year_) → vế chính cần **will / may + V**; hiện tại đơn ở vế chính dành cho quy luật chung."
       }
     ],
     "examTip": "Trong **Writing Task 2**, mỗi đề xuất giải pháp có thể viết thành một câu loại 1 (_If the government invests in public transport, fewer people will use private cars._) — vừa thể hiện ngữ pháp, vừa lập luận nguyên nhân – hậu quả. VSTEP không có phần thi ngữ pháp riêng; câu điều kiện được đánh giá ở tiêu chí **Ngữ pháp** khi Viết và Nói.",
@@ -159,6 +159,124 @@
         "theoryTags": [
           "EN-GR-COND-0-1"
         ]
+      },
+      {
+        "id": "u05-tq-c01-4",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "What ___ if the sea level rises by one metre?",
+        "options": [
+          "happened",
+          "will happen",
+          "would have happened",
+          "will it happen"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Quá khứ đơn không đi với mệnh đề if ở hiện tại đơn khi nói về tương lai.",
+          "2": "Đây là dạng của loại 3 (quá khứ).",
+          "3": "_What_ đã là chủ ngữ nên không thêm _it_."
+        },
+        "explanation": "Câu hỏi loại 1 với _What_ làm chủ ngữ: **What will happen if…?**",
+        "theoryTags": [
+          "EN-GR-COND-0-1"
+        ]
+      },
+      {
+        "id": "u05-tq-c01-5",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "If the government ___ (not / ban) plastic bags, the beaches will stay dirty.",
+        "accepted": [
+          "does not ban",
+          "doesn't ban"
+        ],
+        "explanation": "Vế if của loại 1 dùng hiện tại đơn; _the government_ là số ít → **does not ban**.",
+        "theoryTags": [
+          "EN-GR-COND-0-1"
+        ]
+      },
+      {
+        "id": "u05-tq-c01-6",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Chọn câu dùng **dấu câu và thì** đúng.",
+        "options": [
+          "The air will be cleaner, if people will drive less.",
+          "If people drive less the air, will be cleaner.",
+          "If people will drive less, the air is cleaner.",
+          "If people drive less, the air will be cleaner."
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Vế if không dùng will theo nghĩa điều kiện thông thường.",
+          "1": "Dấu phẩy đặt sai chỗ; phải đặt sau cả vế if.",
+          "2": "will nằm nhầm vế."
+        },
+        "explanation": "Vế if đứng trước → có dấu phẩy; **If + hiện tại đơn, will + V**.",
+        "theoryTags": [
+          "EN-GR-COND-0-1"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "So sánh loại 0 và loại 1",
+        "columns": [
+          "Tiêu chí",
+          "Loại 0",
+          "Loại 1"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "Luôn đúng: hễ… thì…",
+            "Có thể xảy ra: nếu… sẽ…"
+          ],
+          [
+            "Vế if",
+            "Hiện tại đơn",
+            "Hiện tại đơn"
+          ],
+          [
+            "Vế chính",
+            "Hiện tại đơn",
+            "will / can / may + V"
+          ],
+          [
+            "Thay if bằng when",
+            "Nghĩa gần như giữ nguyên",
+            "Đổi nghĩa: coi như chắc chắn xảy ra"
+          ],
+          [
+            "Ví dụ",
+            "_If you **pour** oil on water, it **floats**._\nQuy luật",
+            "_If the tanker **leaks**, many fish **will die**._\nDự đoán một vụ cụ thể"
+          ]
+        ]
+      },
+      {
+        "title": "if và when",
+        "columns": [
+          "Tiêu chí",
+          "if",
+          "when"
+        ],
+        "rows": [
+          [
+            "Người nói nghĩ gì",
+            "Có thể xảy ra, có thể không",
+            "Chắc là sẽ xảy ra"
+          ],
+          [
+            "Ví dụ",
+            "_**If** he comes, we'll start._\nChưa biết anh ấy có đến không",
+            "_**When** he comes, we'll start._\nBiết là anh ấy sẽ đến"
+          ]
+        ]
       }
     ]
   },
@@ -171,33 +289,41 @@
     "anchor": "cau-dieu-kien-2-3",
     "summary": "Loại 2 (giả định không có thật ở hiện tại): If + quá khứ đơn, would/could/might + V; dùng were cho mọi ngôi. Loại 3 (không có thật ở quá khứ, tiếc nuối, phê phán): If + had V3, would/could/might have V3.",
     "source": "English Grammar Profile: Conditionals – second and third (B1–B2)",
-    "intro": "Loại 2 và loại 3 nói về những điều **trái với thực tế**. Điểm khó là **lùi thì**: quá khứ đơn dùng để nói về hiện tại/tương lai không có thật, quá khứ hoàn thành dùng để nói về quá khứ không có thật. Nhờ đó người viết có thể đưa ra giả định (_If I were the mayor…_) và phân tích nguyên nhân – hậu quả của những sai lầm trong quá khứ (_If the forest had been protected…_).",
+    "intro": "Loại 2 và loại 3 dùng để nói điều **trái với thực tế** hoặc chỉ là tưởng tượng. Cách làm là **lùi thì**: dùng quá khứ đơn để nói về **hiện tại / tương lai** giả định (loại 2), dùng quá khứ hoàn thành để nói về **quá khứ** đã không xảy ra như vậy (loại 3). Quá khứ đơn ở vế if của loại 2 không mang nghĩa thời gian quá khứ, nó chỉ báo hiệu “giả định”. Mẹo: hỏi “chuyện này đã xong chưa?” — nếu đã xong và không đổi được nữa thì dùng loại 3.",
     "forms": [
       {
-        "label": "Loại 2",
-        "pattern": "If + S + quá khứ đơn (were), S + would / could / might + V"
-      },
-      {
-        "label": "Loại 3",
-        "pattern": "If + S + had + V3, S + would / could / might + have + V3"
-      },
-      {
-        "label": "Phủ định",
-        "pattern": "If + S + had not (hadn't) + V3, S + would not (wouldn't) have + V3"
+        "label": "Loại 2 — giả định ở hiện tại / tương lai",
+        "pattern": "(+) If + S + V2/V-ed, S + would + V → _If I **had** more money, I **would buy** an electric car._ · (−) If + S + did not + V, S + would not + V → _If people **didn't drive** so much, the air **wouldn't be** so dirty._ · (?) Would + S + V + if + S + V2? → _**Would** you **cycle** if there **were** bike lanes?_"
       },
       {
         "label": "Loại 2 với to be",
-        "pattern": "If I / he / she / it + were … (trang trọng; was cũng gặp trong văn nói)"
+        "pattern": "If + I / he / she / it + **were** (trang trọng, nên dùng khi viết) → _If I **were** the mayor, I would plant more trees._ · **was** cũng được dùng trong văn nói và văn thân mật → _If it **was** cheaper, I'd buy it._"
+      },
+      {
+        "label": "Loại 3 — giả định ở quá khứ",
+        "pattern": "(+) If + S + had + V3, S + would have + V3 → _If we **had acted**, we **would have saved** the forest._ · (−) If + S + had not + V3, S + would not have + V3 → _If it **hadn't rained**, the fire **wouldn't have stopped**._ · (?) Would + S + have + V3 + if + S + had + V3? → _**Would** you **have helped** if they **had asked**?_"
+      },
+      {
+        "label": "Câu hỏi Wh- và trả lời ngắn",
+        "pattern": "Wh- + would + S + V + if…? → _**What would** you **do** if you **saw** someone dumping waste?_ · Wh- + would + S + have + V3 + if…? → _**What would** you **have done** if the dam **had broken**?_ · Trả lời ngắn (loại 2) → _Yes, I **would**. / No, I **wouldn't**._ · Trả lời ngắn (loại 3) → _Yes, I **would have**. / No, I **wouldn't have**._"
+      },
+      {
+        "label": "could / might thay cho would",
+        "pattern": "could = có khả năng làm → _If they had more funding, they **could develop** a better filter._ · might = có lẽ → _If we had known, we **might have stopped** it._"
+      },
+      {
+        "label": "Viết tắt",
+        "pattern": "'d trong vế if của loại 3 = **had** → _If I**'d** known…_ · 'd trong vế chính = **would** → _I**'d** have come._"
       }
     ],
     "usage": [
-      "**Loại 2 — hiện tại/tương lai không có thật hoặc khó xảy ra**: _If I were the mayor, I would ban private cars from the city centre._ (tôi không phải thị trưởng)",
-      "**Loại 2 — lời khuyên**: _If I were you, I would cut down on single-use plastic._",
-      "Vế chính loại 2 dùng **would** (chắc chắn hơn), **could** (có khả năng), **might** (có thể).",
-      "**Loại 3 — quá khứ không có thật**: _If the factory had not dumped waste into the river, the fish would not have died._ (nhà máy đã xả thải, cá đã chết)",
-      "Loại 3 hay dùng để **tiếc nuối** (_If we had known, we would have acted earlier_) hoặc **phê phán** (_If the council had listened, the flood would not have happened_).",
-      "Trong văn viết trang trọng, dùng **were** cho mọi ngôi ở loại 2: _If the government were to ban plastic bags, …_",
-      "Không dùng **would / would have** trong mệnh đề **if** (người Việt rất hay mắc): _If I would have time, …_ ✗."
+      "**Loại 2 ① — giả định trái với hiện tại.** _If I **were** the mayor, I **would ban** private cars from the centre._ (Tôi không phải thị trưởng.)",
+      "**Loại 2 ② — tưởng tượng, khó xảy ra.** _If every household **installed** solar panels, emissions **would fall** sharply._ (Khó có chuyện nhà nào cũng lắp.)",
+      "**Loại 2 ③ — lời khuyên:** _**If I were you**, I would stop buying bottled water._ (Nếu là bạn, tôi sẽ thôi mua nước đóng chai.)",
+      "**Loại 3 ① — giả định trái với quá khứ.** _If the factory **hadn't dumped** waste, the fish **wouldn't have died**._ (Thực tế: đã xả thải, cá đã chết.) Dấu hiệu: last year, yesterday, in 1990.",
+      "**Loại 3 ② — tiếc nuối:** _If we **had known**, we **would have acted** earlier._ (Tiếc là lúc đó không biết.)",
+      "**Loại 3 ③ — phê bình:** _If the council **had listened**, the damage **might have been** smaller._ (Đáng lẽ hội đồng nên nghe.)",
+      "**Vế if** thường không dùng _would / would have_. (_would_ vẫn xuất hiện sau if trong lời đề nghị lịch sự như _If you would follow me…_.)"
     ],
     "examples": [
       {
@@ -231,20 +357,6 @@
         "note": "Mệnh đề if ở quá khứ đơn (saw, had), vế chính dùng would."
       }
     ],
-    "contrasts": [
-      {
-        "title": "Loại 1 vs loại 2",
-        "text": "Loại 1 = khả năng **thực tế**: _If we plant more trees, the air will improve._ (có thể làm). Loại 2 = **giả định / khó xảy ra**: _If we planted a billion trees, the air would improve dramatically._ (rất khó thực hiện, hoặc người nói chưa/không làm). Chọn loại nào phụ thuộc vào cách người nói nhìn nhận khả năng."
-      },
-      {
-        "title": "Loại 2 vs loại 3",
-        "text": "Loại 2 nói về **hiện tại** (_If I were rich, I would donate…_ — tôi không giàu bây giờ). Loại 3 nói về **quá khứ** đã xong (_If I had been rich, I would have donated…_ — lúc đó tôi không giàu). Thấy mốc quá khứ (_last year, in 1990, yesterday_) → nghĩ tới loại 3."
-      },
-      {
-        "title": "could / might thay cho would",
-        "text": "_would_ = kết quả chắc chắn; _could_ = có khả năng/khả năng làm; _might_ = có thể. _If they had more funding, the scientists could develop a better filter._"
-      }
-    ],
     "commonErrors": [
       {
         "wrong": "If I would be the mayor, I would plant more trees.",
@@ -252,14 +364,19 @@
         "explain": "Không dùng **would** trong mệnh đề if. Dùng quá khứ đơn (were) cho loại 2."
       },
       {
-        "wrong": "If the company didn't pollute the river, the fish wouldn't have died.",
+        "wrong": "If the company hadn't polluted the river, the fish wouldn't died.",
         "right": "If the company hadn't polluted the river, the fish wouldn't have died.",
-        "explain": "Vế chính là loại 3 (_wouldn't have died_) nên mệnh đề if phải là **had + V3**."
+        "explain": "Vế chính loại 3 phải đủ **would (not) have + V3**; thiếu _have_ là sai."
       },
       {
         "wrong": "If I was a scientist, I will find a cure for pollution.",
         "right": "If I were a scientist, I would find a way to reduce pollution.",
         "explain": "Loại 2 phải đi cùng **would**, không dùng will; và nên dùng **were** trong bài thi."
+      },
+      {
+        "wrong": "If we would have known, we would have acted earlier.",
+        "right": "If we had known, we would have acted earlier.",
+        "explain": "Vế if loại 3 dùng **had + V3**, không dùng _would have_ (cách này gặp trong văn nói thân mật nhưng không được coi là chuẩn khi viết bài thi)."
       }
     ],
     "examTip": "Ở **Writing Task 2** nên dùng ít nhất **một câu loại 2** (đề xuất giả định, ví dụ _If governments were to tax plastic packaging, manufacturers would look for alternatives_) và nếu cần, **một câu loại 3** để nêu bài học (_If the forests had been protected, …_). Trong **Speaking Part 3**, câu hỏi “What would you do if…?” gợi ý trả lời bằng loại 2: _If I had more money, I would…_",
@@ -280,13 +397,13 @@
           "would be",
           "are",
           "were",
-          "had been"
+          "will be"
         ],
         "answer": 2,
         "optionNotes": {
           "0": "Không dùng _would_ trong mệnh đề if.",
           "1": "_are_ dùng cho loại 1; vế chính có _would be_ nên mệnh đề if phải ở quá khứ đơn.",
-          "3": "_had been_ dành cho loại 3; vế chính loại 3 là _would have been_."
+          "3": "_will be_ không đứng sau if ở đây; vế chính _would be_ cần quá khứ đơn trong mệnh đề if."
         },
         "explanation": "Vế chính _would be cleaner_ là loại 2 → mệnh đề if ở quá khứ đơn: _If cars were banned…_ (dạng bị động của _ban_).",
         "theoryTags": [
@@ -319,6 +436,139 @@
         "theoryTags": [
           "EN-GR-COND-2-3"
         ]
+      },
+      {
+        "id": "u05-tq-c23-4",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "If the town ___ more bins last summer, there would have been less litter.",
+        "options": [
+          "had provided",
+          "provided",
+          "would provide",
+          "has provided"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "Quá khứ đơn là vế if của loại 2, không khớp với _last summer_ và _would have been_.",
+          "2": "Vế if không dùng would theo nghĩa này.",
+          "3": "Hiện tại hoàn thành không dùng cho giả định quá khứ."
+        },
+        "explanation": "_last summer_ và _would have been_ → loại 3: **had + V3**.",
+        "theoryTags": [
+          "EN-GR-COND-2-3"
+        ]
+      },
+      {
+        "id": "u05-tq-c23-5",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Sự thật: “I don't live near my office, so I drive.” Câu nào diễn đạt đúng giả định?",
+        "options": [
+          "If I live near my office, I won't drive.",
+          "If I had lived near my office, I wouldn't have driven.",
+          "If I lived near my office, I wouldn't drive.",
+          "If I didn't live near my office, I would drive."
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Loại 1 coi đây là khả năng thật, không phải giả định trái hiện tại.",
+          "1": "Loại 3 nói về quá khứ, trong khi sự thật đang ở hiện tại.",
+          "3": "Giữ nguyên phủ định nên chỉ lặp lại sự thật, không phải giả định ngược lại."
+        },
+        "explanation": "Sự thật ở hiện tại → loại 2, và đảo phủ định thành khẳng định: **If I lived…, I wouldn't drive**.",
+        "theoryTags": [
+          "EN-GR-COND-2-3"
+        ]
+      },
+      {
+        "id": "u05-tq-c23-6",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "What would you do if you ___ (find) an injured bird in your garden?",
+        "accepted": [
+          "found"
+        ],
+        "explanation": "Câu hỏi giả định loại 2: vế if dùng quá khứ đơn → **found**.",
+        "theoryTags": [
+          "EN-GR-COND-2-3"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "So sánh loại 1, loại 2 và loại 3",
+        "columns": [
+          "Tiêu chí",
+          "Loại 1",
+          "Loại 2",
+          "Loại 3"
+        ],
+        "rows": [
+          [
+            "Thời gian",
+            "Hiện tại, tương lai",
+            "Hiện tại, tương lai",
+            "Quá khứ"
+          ],
+          [
+            "Thực tế",
+            "Có thể xảy ra",
+            "Giả định, khó xảy ra",
+            "Đã không xảy ra như vậy"
+          ],
+          [
+            "Vế if",
+            "V(s/es)",
+            "V2 / were",
+            "had + V3"
+          ],
+          [
+            "Vế chính",
+            "will + V",
+            "would + V",
+            "would have + V3"
+          ],
+          [
+            "Ví dụ",
+            "_If I **have** time, I **will help**._",
+            "_If I **had** time, I **would help**._",
+            "_If I **had had** time, I **would have helped**._"
+          ]
+        ]
+      },
+      {
+        "title": "Từ sự thật sang câu giả định (đảo khẳng định / phủ định)",
+        "columns": [
+          "Sự thật",
+          "Câu điều kiện",
+          "Loại"
+        ],
+        "rows": [
+          [
+            "I don't have a car, so I walk.",
+            "_If I **had** a car, I **wouldn't walk**._",
+            "2"
+          ],
+          [
+            "The air is dirty, so people get ill.",
+            "_If the air **weren't** dirty, people **wouldn't get** ill._",
+            "2"
+          ],
+          [
+            "We didn't plant trees, so the area flooded.",
+            "_If we **had planted** trees, the area **wouldn't have flooded**._",
+            "3"
+          ],
+          [
+            "They cut the forest, so animals left.",
+            "_If they **hadn't cut** the forest, animals **wouldn't have left**._",
+            "3"
+          ]
+        ]
       }
     ]
   },
@@ -331,36 +581,36 @@
     "anchor": "cau-dieu-kien-hon-hop",
     "summary": "Hỗn hợp trộn hai thời: If + had V3, would + V (nguyên nhân quá khứ → kết quả hiện tại) và If + quá khứ đơn, would have V3 (tình trạng hiện tại → kết quả quá khứ). Đảo ngữ (Were / Had / Should) thay if, dùng trong văn trang trọng.",
     "source": "English Grammar Profile: Mixed conditionals; inversion in conditionals (B2)",
-    "intro": "Không phải lúc nào mệnh đề if và mệnh đề chính cũng cùng một mốc thời gian. Ví dụ, một việc **đã không làm trong quá khứ** (loại 3) có thể gây ra tình trạng **ở hiện tại** (loại 2). Khi hai vế khác mốc thời gian, ta trộn hai loại — gọi là câu điều kiện hỗn hợp. Cách chọn đơn giản: **hỏi mỗi vế nói về thời nào**, rồi dùng cấu trúc của thời đó.",
+    "intro": "Hai vế của câu điều kiện không nhất thiết cùng một mốc thời gian: một việc **trong quá khứ** có thể để lại kết quả **ở hiện tại**, hoặc một đặc điểm **hiện tại** có thể giải thích chuyện **đã qua**. Khi đó ta ghép vế của loại 2 với vế của loại 3 — gọi là câu điều kiện hỗn hợp. Cách làm: xét **từng vế riêng**, vế nói về hiện tại thì dùng dạng loại 2, vế nói về quá khứ thì dùng dạng loại 3. **Đảo ngữ** không đổi nghĩa, chỉ bỏ _if_ và đưa _were / had / should_ lên đầu để câu trang trọng hơn.",
     "forms": [
       {
-        "label": "Loại 3 → hiện tại",
-        "pattern": "If + S + had + V3 (quá khứ), S + would / could + V (hiện tại)"
+        "label": "Hỗn hợp ① — nguyên nhân quá khứ, kết quả hiện tại",
+        "pattern": "(+) If + S + had + V3, S + would + V → _If I **had studied** ecology, I **would work** in a national park now._ · (−) If + S + had not + V3, S + would not + V → _If they **hadn't built** the dam, the village **wouldn't be** dry today._ · (?) Would + S + V + if + S + had + V3? → _**Would** the air **be** cleaner now if we **had acted**?_ · Kết quả đang diễn ra: would be + V-ing → _We **wouldn't be facing** this today._"
       },
       {
-        "label": "Hiện tại → loại 3",
-        "pattern": "If + S + quá khứ đơn (hiện tại/luôn đúng), S + would have + V3 (quá khứ)"
+        "label": "Hỗn hợp ② — tình trạng hiện tại, kết quả quá khứ",
+        "pattern": "(+) If + S + V2 / were, S + would have + V3 → _If he **cared** about nature, he **would have joined** us last week._ · (−) If + S + weren't…, S + would not have + V3 → _If she **weren't** so busy, she **wouldn't have missed** the event._"
       },
       {
-        "label": "Đảo ngữ loại 2",
-        "pattern": "Were + S + (to V) …, S + would + V"
+        "label": "Đảo ngữ loại 1 (should)",
+        "pattern": "Should + S + V, S + will / mệnh lệnh → _**Should** you **see** a fire, call 114._ · Phủ định: Should + S + not + V → _**Should** it **not rain**, the crops will fail._"
       },
       {
-        "label": "Đảo ngữ loại 3",
-        "pattern": "Had + S + V3 …, S + would have + V3"
+        "label": "Đảo ngữ loại 2 (were)",
+        "pattern": "Were + S + adj / N, S + would + V → _**Were** I the mayor, I would act._ · Were + S + to V, S + would + V → _**Were** the city **to ban** cars, the air would improve._ · Phủ định: Were + S + not + … → _**Were** it **not** for volunteers, the beach would be filthy._"
       },
       {
-        "label": "Đảo ngữ loại 1",
-        "pattern": "Should + S + V …, S + will / can / imperative"
+        "label": "Đảo ngữ loại 3 (had)",
+        "pattern": "Had + S + V3, S + would have + V3 → _**Had** we **known**, we would have acted._ · Phủ định: Had + S + not + V3 → _**Had** we **not acted**, the species would have died out._"
       }
     ],
     "usage": [
-      "**Nguyên nhân quá khứ → kết quả hiện tại**: _If we had invested in renewable energy decades ago, we would have cleaner air today._ (Quá khứ: đã không đầu tư; hiện tại: không khí chưa sạch.)",
-      "**Đặc điểm hiện tại → kết quả quá khứ**: _If he cared more about nature, he would have joined the clean-up last Saturday._ (Hiện tại: anh ấy không quan tâm; quá khứ: anh ấy đã không đi.)",
-      "Dấu hiệu hay gặp: mốc quá khứ ở vế if (_in 1990, years ago_) + mốc hiện tại ở vế chính (_now, today, at the moment_) → hỗn hợp loại 3 → hiện tại.",
-      "**Đảo ngữ** bỏ **if** và đưa trợ động từ ra trước chủ ngữ: _If I were you_ → _Were I you_; _If we had known_ → _Had we known_; _If you should need help_ → _Should you need help_.",
-      "Đảo ngữ **phủ định** giữ **not** sau chủ ngữ: _Had we **not** acted, …_ (không viết _Hadn't we acted_ trong văn trang trọng).",
-      "Chỉ nên dùng 1–2 câu đảo ngữ trong bài viết; dùng đúng và tự nhiên còn quan trọng hơn dùng nhiều."
+      "**① Quá khứ → hiện tại:** _If we **had invested** in clean energy decades ago, we **would be breathing** cleaner air today._ (Đã không đầu tư nên giờ không khí chưa sạch.) Dấu hiệu: vế chính có now, today, still.",
+      "**② Hiện tại → quá khứ:** _If he **cared** more about nature, he **would have joined** the clean-up last Saturday._ (Anh ấy vốn không quan tâm nên hôm đó không đi.) Dấu hiệu: vế chính có mốc quá khứ, vế if nói về tính cách, tình trạng lâu dài.",
+      "**③ Đảo ngữ should** — thông báo, thư trang trọng: _**Should** you have any questions, please contact us._ (Nếu có thắc mắc, xin liên hệ.)",
+      "**④ Đảo ngữ were / had** — văn viết trang trọng: _**Had** the council listened, the flood would have caused less damage._ (Giá mà hội đồng nghe theo.)",
+      "**Lưu ý:** đảo ngữ phủ định để **not** sau chủ ngữ (_Had we **not** acted_), không rút gọn thành _Hadn't we_. Chỉ đảo được với _should / were / had_.",
+      "Trong bài viết, 1–2 câu đảo ngữ đúng chỗ là đủ."
     ],
     "examples": [
       {
@@ -394,16 +644,6 @@
         "note": "Đảo ngữ loại 1 (trang trọng, thường gặp trong thông báo)."
       }
     ],
-    "contrasts": [
-      {
-        "title": "Loại 3 thuần vs hỗn hợp",
-        "text": "_If we had planted trees, the floods would **have been** less serious._ (cả hai vế đều ở quá khứ) ≠ _If we had planted trees, the floods **would be** less serious now._ (vế chính ở hiện tại: có từ **now/today**)."
-      },
-      {
-        "title": "Dạng đầy đủ vs đảo ngữ",
-        "text": "_If I were you, I would recycle more._ = _Were I you, I would recycle more._ Đảo ngữ nghe trang trọng hơn, thường dùng trong văn viết học thuật."
-      }
-    ],
     "commonErrors": [
       {
         "wrong": "If we had invested in public transport earlier, the traffic would have been better now.",
@@ -419,6 +659,11 @@
         "wrong": "Hadn't we protected the forest, …",
         "right": "Had we not protected the forest, …",
         "explain": "Trong đảo ngữ, **not** đứng sau chủ ngữ; không rút gọn _hadn't_ ở đầu câu."
+      },
+      {
+        "wrong": "Did the government ban plastic, shops would find alternatives.",
+        "right": "Were the government to ban plastic, shops would find alternatives.",
+        "explain": "Không đảo bằng _did_. Với động từ thường ở loại 2, dùng **Were + S + to V**."
       }
     ],
     "examTip": "VSTEP không có phần thi ngữ pháp riêng; câu hỗn hợp và đảo ngữ giúp bạn đa dạng cấu trúc khi **Viết** và **Nói**. Cách chọn dạng đúng: gạch chân dấu thời gian ở **từng vế** (_ago, last year_ → quá khứ; _now, today, still_ → hiện tại), rồi chọn dạng động từ tương ứng cho **từng vế riêng**.",
@@ -466,6 +711,119 @@
           "EN-GR-COND-MIXED",
           "EN-GR-COND-2-3"
         ]
+      },
+      {
+        "id": "u05-tq-cm-3",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "If she ___ so afraid of water, she would have joined the river clean-up yesterday.",
+        "options": [
+          "hasn't been",
+          "weren't",
+          "wouldn't be",
+          "isn't"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "Hiện tại hoàn thành không dùng cho giả định trái thực tế.",
+          "2": "Vế if không dùng would theo nghĩa này.",
+          "3": "Hiện tại đơn là loại 1, không đi với _would have joined_."
+        },
+        "explanation": "Nỗi sợ là đặc điểm lâu dài, việc không tham gia thuộc quá khứ → **If she weren't…, she would have joined**.",
+        "theoryTags": [
+          "EN-GR-COND-MIXED"
+        ]
+      },
+      {
+        "id": "u05-tq-cm-4",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "___ you find any illegal traps, please contact the park rangers.",
+        "options": [
+          "Had",
+          "Were",
+          "Would",
+          "Should"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "_Had_ cần V3 theo sau, không đi với _find_.",
+          "1": "_Were_ cần _to find_.",
+          "2": "_Would_ không dùng để đảo ngữ điều kiện."
+        },
+        "explanation": "Đảo ngữ loại 1: **Should + S + V nguyên mẫu**.",
+        "theoryTags": [
+          "EN-GR-COND-MIXED"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Loại 2, loại 3 và hai kiểu hỗn hợp",
+        "columns": [
+          "Kiểu",
+          "Vế if",
+          "Vế chính",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Loại 2",
+            "Hiện tại\nV2",
+            "Hiện tại\nwould + V",
+            "_If I **were** rich, I **would donate**._"
+          ],
+          [
+            "Loại 3",
+            "Quá khứ\nhad + V3",
+            "Quá khứ\nwould have + V3",
+            "_If I **had been** rich, I **would have donated**._"
+          ],
+          [
+            "Hỗn hợp ①",
+            "Quá khứ\nhad + V3",
+            "Hiện tại\nwould + V",
+            "_If we **had planted** trees, it **would be** cooler now._"
+          ],
+          [
+            "Hỗn hợp ②",
+            "Hiện tại\nV2",
+            "Quá khứ\nwould have + V3",
+            "_If I **liked** hiking, I **would have gone** yesterday._"
+          ]
+        ]
+      },
+      {
+        "title": "Chuyển câu có if sang đảo ngữ",
+        "columns": [
+          "Loại",
+          "Có if",
+          "Đảo ngữ"
+        ],
+        "rows": [
+          [
+            "1",
+            "_If you **should need** help,…_\n_If you **need** help,…_",
+            "_**Should** you **need** help,…_"
+          ],
+          [
+            "2 (to be)",
+            "_If I **were** you,…_",
+            "_**Were** I you,…_"
+          ],
+          [
+            "2 (động từ thường)",
+            "_If they **banned** cars,…_",
+            "_**Were** they **to ban** cars,…_"
+          ],
+          [
+            "3",
+            "_If we **had not known**,…_",
+            "_**Had** we **not known**,…_"
+          ]
+        ]
       }
     ]
   },
@@ -478,37 +836,33 @@
     "anchor": "unless-provided-that-as-long-as",
     "summary": "unless = if … not (mệnh đề sau unless ở dạng khẳng định); provided/providing (that), as long as, so long as = chỉ khi, với điều kiện; in case = phòng khi (không phải if); otherwise = nếu không thì. Các từ này đi với thì giống loại 0/1 (và loại 2 trong vài trường hợp).",
     "source": "English Grammar Profile: Conditional conjunctions (B1–B2)",
-    "intro": "Ngoài **if**, tiếng Anh còn nhiều từ nối điều kiện với sắc thái khác nhau. Người Việt thường nhầm vì dịch cùng một chữ “nếu”/“trừ khi”: _unless_ không phải _if_ + phủ định về hình thức (không cần not), _in case_ không phải _if_ (nó nói về chuẩn bị trước), _as long as_ nhấn mạnh **điều kiện cần**. Chọn đúng từ giúp bài viết chính xác và tăng điểm Ngữ pháp & Từ nối.",
+    "intro": "Ngoài _if_, tiếng Anh có nhiều cách nêu điều kiện, mỗi cách một sắc thái. **unless** là “trừ khi” và đã chứa sẵn nghĩa phủ định; **provided that / as long as** là “miễn là, với điều kiện là”; **in case** là “phòng khi” (chuẩn bị trước, chưa biết chuyện có xảy ra không); **otherwise** là “nếu không thì” và nối sang hậu quả. Mẹo chọn giữa _if_ và _in case_: hành động ở vế chính làm **sau khi** chuyện xảy ra (if) hay làm **trước** để đề phòng (in case).",
     "forms": [
       {
-        "label": "unless",
-        "pattern": "Unless + S + V (khẳng định), S + will + V (= If + S + do not + V, …)"
+        "label": "unless = if … not",
+        "pattern": "Unless + S + V (khẳng định), S + will + V → _**Unless** we **act**, the species will die out._ · S + won't + V + unless + S + V → _The air **won't improve** **unless** we **drive** less._ · Câu hỏi: Will + S + V + unless…? → _**Will** they change **unless** they are fined?_"
       },
       {
-        "label": "provided that",
-        "pattern": "S + will + V + provided / providing (that) + S + V (hiện tại đơn)"
-      },
-      {
-        "label": "as long as",
-        "pattern": "As long as + S + V (hiện tại đơn), S + will / can + V"
+        "label": "provided / providing (that), as long as, so long as",
+        "pattern": "S + will / can + V + provided (that) + S + V(s/es) → _The plan will work **provided that** locals **support** it._ · As long as + S + V(s/es), S + will / can + V → _**As long as** you **don't litter**, you can camp here._"
       },
       {
         "label": "in case",
-        "pattern": "S + V (hành động chuẩn bị) + in case + S + V (hiện tại đơn / quá khứ đơn)"
+        "pattern": "Hành động chuẩn bị + in case + S + V(s/es) → _Take a raincoat **in case** it **rains**._ · Kể chuyện quá khứ: in case + S + V2 → _I took a raincoat **in case** it **rained**._ · in case of + danh từ (trang trọng) → _**In case of** fire, use the stairs._"
       },
       {
-        "label": "otherwise",
-        "pattern": "Mệnh đề 1. Otherwise, + S + will / would + V. (= nếu không thì)"
+        "label": "otherwise / or else",
+        "pattern": "Câu 1; otherwise, S + will / would + V → _Recycle batteries; **otherwise**, they **will pollute** the soil._ · Mệnh lệnh + or (else) + S + will + V → _Hurry up, **or else** we'll miss the bus._"
       }
     ],
     "usage": [
-      "**unless** = **if … not**: _Unless we act now, the species will die out_ = _If we do not act now, the species will die out._ Mệnh đề sau unless ở **khẳng định**.",
-      "**unless** chủ yếu dùng cho điều kiện **“trừ khi”** có thể xảy ra (loại 0, 1, đôi khi 2). **Tránh** dùng cho loại 3 hoặc khi nói về điều tiếc nuối: _If I had known, …_ (✗ _Unless I had known_).",
-      "**provided (that) / providing (that)** = chỉ khi, với điều kiện là; trang trọng hơn **if** và nhấn mạnh điều kiện **bắt buộc**: _The plan will work provided that local people support it._",
-      "**as long as / so long as** = miễn là: _You can use the old bags as long as they are clean._ Có thể chỉ thời gian khi đi với _as long as + khoảng thời gian_ — nhưng ở đây dùng để chỉ điều kiện.",
-      "**in case** = **phòng khi**; hành động chuẩn bị xảy ra **trước**: _Take a raincoat in case it rains._ (đem áo để phòng mưa; không phải “nếu mưa thì mang áo”).",
-      "**otherwise** = **nếu không thì**; mở đầu một mệnh đề/câu mới, hoặc sau dấu chấm phẩy: _We must cut emissions; otherwise, the glaciers will disappear._",
-      "Sau **unless / provided that / as long as / in case**, dùng **hiện tại đơn** cho tương lai — không dùng will."
+      "**① unless — trừ khi.** _**Unless** we reduce waste, the landfill will be full soon._ (Trừ khi giảm rác, bãi chôn lấp sẽ sớm đầy.) Vế sau unless thường ở dạng khẳng định.",
+      "**② provided (that) — với điều kiện bắt buộc**, hơi trang trọng: _The factory may stay open **provided that** it cuts emissions._ (miễn là cắt giảm khí thải)",
+      "**③ as long as / so long as — miễn là:** _You can swim here **as long as** you stay near the shore._ (miễn là ở gần bờ)",
+      "**④ in case — phòng khi.** _Take a reusable bag **in case** you buy something._ (Mang sẵn túi phòng khi mua đồ.) Hành động chuẩn bị xảy ra trước.",
+      "**⑤ otherwise — nếu không thì**, đứng đầu câu mới hoặc sau dấu chấm phẩy: _We must cut emissions; **otherwise**, the glaciers will disappear._",
+      "Sau **unless / provided that / as long as / in case**, dùng **thì hiện tại** để nói tương lai, không thêm will.",
+      "**Lưu ý:** unless chủ yếu đi với điều kiện có thể xảy ra. Khi giả định trái thực tế hoặc nói cảm xúc do một việc **không** xảy ra, _if … not_ tự nhiên hơn: _I'll be sad **if** you **don't** come._"
     ],
     "examples": [
       {
@@ -542,24 +896,6 @@
         "note": "Câu có thể dùng trong bài Task 2."
       }
     ],
-    "contrasts": [
-      {
-        "title": "unless vs if … not",
-        "text": "_Unless you recycle, the bins will overflow_ = _If you do not recycle, the bins will overflow._ Hai câu cùng nghĩa, nhưng **unless** mạnh hơn (“trừ khi”). Không dùng unless khi muốn nói “nếu không… thì có vẻ buồn/lạ”: _I'll be sad if you don't come_ (✗ _unless you come_)."
-      },
-      {
-        "title": "in case vs if",
-        "text": "_Take an umbrella **if** it rains_ (chỉ mang khi đã mưa) ≠ _Take an umbrella **in case** it rains_ (mang sẵn từ trước, đề phòng). _in case_ nói về **sự chuẩn bị**."
-      },
-      {
-        "title": "as long as vs provided that vs if",
-        "text": "_if_ trung tính; **as long as / provided that** nhấn mạnh đó là điều kiện **cần** (chỉ khi điều kiện này đúng thì kết quả mới xảy ra). _provided that_ trang trọng hơn _as long as_."
-      },
-      {
-        "title": "otherwise vs or else vs unless",
-        "text": "_otherwise_ / _or else_ đứng đầu mệnh đề mới và nghĩa là “nếu không thì”: _Hurry up, or else we'll miss the bus._ _unless_ đi trước mệnh đề điều kiện."
-      }
-    ],
     "commonErrors": [
       {
         "wrong": "Unless you don't reduce waste, the landfill will be full.",
@@ -567,9 +903,9 @@
         "explain": "**unless** đã mang nghĩa phủ định (= if … not) nên mệnh đề sau nó ở dạng **khẳng định**."
       },
       {
-        "wrong": "Unless we had known about the danger, we would have acted.",
-        "right": "If we had known about the danger, we would have acted.",
-        "explain": "Không dùng **unless** để nói tiếc nuối/giả định trái thực tế ở quá khứ như câu này; hãy dùng **if** (hoặc if … not)."
+        "wrong": "We must act now, unless many species will disappear.",
+        "right": "We must act now; otherwise, many species will disappear.",
+        "explain": "Ý là “nếu không thì” → **otherwise / or else**. _unless_ (“trừ khi”) đứng trước **điều kiện**, không đứng trước hậu quả."
       },
       {
         "wrong": "As long as people will cooperate, the project will succeed.",
@@ -622,18 +958,134 @@
         "options": [
           "Unless you recycle, the bins will overflow.",
           "Unless you don't recycle, the bins will overflow.",
-          "Unless you had recycled, the bins would overflow.",
-          "If you won't recycle, the bins will overflow."
+          "Unless you recycled, the bins will overflow.",
+          "Unless you recycling, the bins will overflow."
         ],
         "answer": 0,
         "optionNotes": {
           "1": "Hai phủ định: _Unless_ + _don't_ sai.",
-          "2": "_unless_ không dùng cho loại 3.",
-          "3": "Không dùng _won't_ sau if (trừ khi _won't_ = không chịu)."
+          "2": "Lệch thì: vế _unless_ ở quá khứ đơn không đi với vế chính _will_ khi nói về tương lai.",
+          "3": "Sau _unless_ cần mệnh đề có động từ chia thì (_you recycle_), không dùng V-ing một mình."
         },
         "explanation": "**Unless + khẳng định** (_Unless you recycle_) + vế chính will → câu loại 1 đúng.",
         "theoryTags": [
           "EN-GR-COND-UNLESS"
+        ]
+      },
+      {
+        "id": "u05-tq-un-3",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "I always carry a spare bag ___ I need to buy something on the way home.",
+        "options": [
+          "unless",
+          "in case",
+          "otherwise",
+          "so that"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "_unless_ cho nghĩa “mang túi trừ khi cần mua” — ngược logic.",
+          "2": "_otherwise_ nghĩa là “nếu không thì”, không nối kiểu này.",
+          "3": "_so that_ chỉ mục đích (“để cho tôi cần mua”) — vô lý."
+        },
+        "explanation": "Mang túi sẵn để **đề phòng** → **in case**.",
+        "theoryTags": [
+          "EN-GR-COND-UNLESS"
+        ]
+      },
+      {
+        "id": "u05-tq-un-4",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "We need to protect the coral reefs; ___, they may be gone within decades.",
+        "accepted": [
+          "otherwise"
+        ],
+        "explanation": "Nối sang hậu quả “nếu không thì”, đứng sau dấu chấm phẩy và trước dấu phẩy → **otherwise**.",
+        "theoryTags": [
+          "EN-GR-COND-UNLESS"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Chọn từ nối điều kiện",
+        "columns": [
+          "Từ nối",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "if",
+            "nếu (trung tính)",
+            "_We'll go **if** it's sunny._"
+          ],
+          [
+            "unless",
+            "trừ khi (= if… not)",
+            "_We'll go **unless** it rains._"
+          ],
+          [
+            "provided that",
+            "với điều kiện là (trang trọng)",
+            "_You may enter **provided that** you have a permit._"
+          ],
+          [
+            "as long as",
+            "miễn là",
+            "_You can stay **as long as** you keep quiet._"
+          ],
+          [
+            "in case",
+            "phòng khi",
+            "_Take a torch **in case** it gets dark._"
+          ],
+          [
+            "otherwise",
+            "nếu không thì",
+            "_Wear a mask; **otherwise**, you'll cough._"
+          ]
+        ]
+      },
+      {
+        "title": "in case và if",
+        "columns": [
+          "Tiêu chí",
+          "in case",
+          "if"
+        ],
+        "rows": [
+          [
+            "Khi nào hành động",
+            "Trước, để đề phòng",
+            "Khi điều kiện xảy ra"
+          ],
+          [
+            "Ví dụ",
+            "_I'll take an umbrella **in case** it rains._\nMang sẵn dù mưa hay không",
+            "_I'll take an umbrella **if** it rains._\nChỉ mang khi trời mưa"
+          ]
+        ]
+      },
+      {
+        "title": "Chuyển if… not sang unless",
+        "columns": [
+          "if … not",
+          "unless"
+        ],
+        "rows": [
+          [
+            "_If you **don't** hurry, you'll be late._",
+            "_**Unless** you hurry, you'll be late._"
+          ],
+          [
+            "_We can't save the reef if we **don't** act._",
+            "_We can't save the reef **unless** we act._"
+          ]
         ]
       }
     ]

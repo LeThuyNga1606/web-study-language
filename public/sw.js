@@ -9,7 +9,7 @@
 const VERSION = "v2";
 const STATIC_CACHE = `wsl-static-${VERSION}`;
 const PAGE_CACHE = `wsl-pages-${VERSION}`;
-const AUDIO_CACHE = `wsl-audio-${VERSION}`;
+const AUDIO_CACHE = "wsl-audio-v3";
 const KEEP = [STATIC_CACHE, PAGE_CACHE, AUDIO_CACHE];
 const NAV_TIMEOUT_MS = 4000;
 

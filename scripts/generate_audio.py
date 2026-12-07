@@ -25,11 +25,19 @@ PUBLIC = ROOT / "public"
 MANIFEST = PUBLIC / "audio" / "manifest.json"
 
 # Giọng theo khóa & người nói (giọng neural miễn phí của Microsoft Edge)
-VOICES = {
-    "vstep-b2": {"N": "en-US-AriaNeural", "M": "en-GB-RyanNeural", "W": "en-GB-SoniaNeural"},
-    "hsk4": {"N": "zh-CN-YunxiNeural", "M": "zh-CN-YunjianNeural", "W": "zh-CN-XiaoxiaoNeural"},
+# Mỗi khóa có một hay nhiều bộ giọng. Bộ "" ghi đúng đường dẫn trong nội dung; bộ khác ghi vào thư mục con
+# cùng tên (người học chọn trong Cài đặt — id phải khớp src/lib/audio/voices.ts).
+VOICE_SETS = {
+    "vstep-b2": {
+        "": {"N": "en-US-EmmaMultilingualNeural", "M": "en-US-AndrewMultilingualNeural", "W": "en-US-AvaMultilingualNeural"},
+        "b": {"N": "en-US-AvaMultilingualNeural", "M": "en-US-BrianMultilingualNeural", "W": "en-US-EmmaMultilingualNeural"},
+        "c": {"N": "en-GB-SoniaNeural", "M": "en-GB-ThomasNeural", "W": "en-GB-LibbyNeural"},
+        "d": {"N": "en-US-AriaNeural", "M": "en-US-GuyNeural", "W": "en-US-JennyNeural"},
+        "e": {"N": "en-US-AriaNeural", "M": "en-US-ChristopherNeural", "W": "en-US-MichelleNeural"},
+    },
+    "hsk4": {"": {"N": "zh-CN-YunxiNeural", "M": "zh-CN-YunjianNeural", "W": "zh-CN-XiaoxiaoNeural"}},
 }
-RATE = {"vstep-b2": "-4%", "hsk4": "-8%"}
+RATE = {"vstep-b2": "-12%", "hsk4": "-8%"}
 PAUSE_BETWEEN_TURNS = 0.7  # giây
 LEAD_IN = 0.6  # giây im lặng đầu bài
 
@@ -80,8 +88,8 @@ async def speak(text: str, voice: str, rate: str) -> bytes:
     return bytes(data)
 
 
-async def build(item: dict, course: str) -> bytes:
-    voices, rate = VOICES[course], RATE[course]
+async def build(item: dict, course: str, voices: dict) -> bytes:
+    rate = RATE[course]
     parts: list[bytes] = []
     for line in item["transcript"].splitlines():
         line = line.strip()
@@ -89,12 +97,12 @@ async def build(item: dict, course: str) -> bytes:
             continue
         speaker, _, text = line.partition(": ")
         voice = voices.get(speaker, voices["N"])
-        for attempt in range(3):
+        for attempt in range(5):
             try:
                 parts.append(await speak(text, voice, rate))
                 break
             except Exception as e:  # mạng chập chờn → thử lại
-                if attempt == 2:
+                if attempt == 4:
                     raise
                 print(f"    thử lại ({e})")
                 await asyncio.sleep(2 * (attempt + 1))
@@ -102,8 +110,8 @@ async def build(item: dict, course: str) -> bytes:
     return silence(parts[0], LEAD_IN) + gap.join(parts) + silence(parts[0], 0.4)
 
 
-def fingerprint(item: dict, course: str) -> str:
-    key = json.dumps([item["transcript"], VOICES[course], RATE[course], PAUSE_BETWEEN_TURNS], ensure_ascii=False)
+def fingerprint(item: dict, course: str, voices: dict) -> str:
+    key = json.dumps([item["transcript"], voices, RATE[course], PAUSE_BETWEEN_TURNS], ensure_ascii=False)
     return hashlib.sha256(key.encode()).hexdigest()[:16]
 
 
@@ -117,22 +125,40 @@ async def main():
             find_listening(json.loads(f.read_text("utf-8")), found)
         items += [(course_dir.name, it) for it in found]
 
-    made = skipped = 0
+    jobs: list[tuple[str, dict, str, dict]] = []  # (khóa, bài, đường dẫn xuất, bộ giọng)
     for course, it in items:
-        out = PUBLIC / it["audio"]
-        fp = fingerprint(it, course)
-        if not force and out.exists() and manifest.get(it["audio"]) == fp:
+        folder, _, name = it["audio"].rpartition("/")
+        for set_id, voices in VOICE_SETS[course].items():
+            path = f"{folder}/{set_id}/{name}" if set_id else it["audio"]
+            jobs.append((course, it, path, voices))
+
+    made = skipped = 0
+    limit = asyncio.Semaphore(4)
+
+    async def run(course: str, it: dict, path: str, voices: dict):
+        nonlocal made, skipped
+        out = PUBLIC / path
+        fp = fingerprint(it, course, voices)
+        if not force and out.exists() and manifest.get(path) == fp:
             skipped += 1
-            continue
-        print(f"  ♪ {it['audio']}")
-        audio = await build(it, course)
+            return
+        async with limit:
+            audio = await build(it, course, voices)
+        print(f"  ♪ {path}", flush=True)
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_bytes(audio)
-        manifest[it["audio"]] = fp
+        manifest[path] = fp
         made += 1
         MANIFEST.parent.mkdir(parents=True, exist_ok=True)
         MANIFEST.write_text(json.dumps(manifest, indent=1, sort_keys=True), "utf-8")
-    print(f"Xong: tạo {made} file, giữ nguyên {skipped} file.")
+
+    results = await asyncio.gather(*(run(*j) for j in jobs), return_exceptions=True)
+    failed = [(j[2], r) for j, r in zip(jobs, results) if isinstance(r, BaseException)]
+    for path, err in failed:
+        print(f"  LỖI {path}: {err}")
+    print(f"Xong: tạo {made} file, giữ nguyên {skipped} file, lỗi {len(failed)}.")
+    if failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

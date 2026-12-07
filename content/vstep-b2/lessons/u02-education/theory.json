@@ -8,40 +8,41 @@
     "anchor": "hien-tai-hoan-thanh",
     "summary": "Hiện tại hoàn thành (have/has + V3) nối quá khứ với hiện tại: kinh nghiệm, kết quả còn đến nay, khoảng thời gian chưa kết thúc. Quá khứ đơn dùng cho thời điểm đã kết thúc (yesterday, in 2020, last year, … ago).",
     "source": "English Grammar Profile: Present perfect simple (B1–B2)",
-    "intro": "Tiếng Việt không chia động từ theo thì — ta chỉ thêm _đã, rồi, chưa, từng_. Vì vậy người Việt hay dùng lẫn hiện tại hoàn thành với quá khứ đơn. Câu hỏi then chốt để chọn đúng: **thời gian của hành động đã kết thúc hay còn kéo dài tới bây giờ?** Nếu câu có (hoặc ngầm hiểu) một mốc quá khứ đã xong → quá khứ đơn. Nếu không nói khi nào, hoặc khoảng thời gian vẫn đang tiếp diễn → hiện tại hoàn thành.",
+    "intro": "**Hiện tại hoàn thành** nhìn một việc trong quá khứ từ **vị trí hiện tại**: kinh nghiệm bạn đang có, kết quả đang thấy, hay một việc kéo dài đến tận bây giờ. **Quá khứ đơn** đặt sự việc hẳn vào một **thời điểm đã khép lại**. Tiếng Việt chỉ thêm _đã, rồi, chưa, từng_ nên người Việt hay dùng lẫn hai thì. Câu hỏi then chốt để chọn: **khoảng thời gian đang nói đã kết thúc chưa?** Mẹo nhận ra: thấy _yesterday, in 2020, … ago, When…?_ thì dùng quá khứ đơn; thấy _since, so far, yet_ thì thường là hiện tại hoàn thành.",
     "forms": [
       {
-        "label": "Khẳng định",
-        "pattern": "S + have/has + V3 (past participle)"
+        "label": "Hiện tại hoàn thành",
+        "pattern": "(+) S + have/has + V3 → _She **has finished** her thesis._ · (−) S + have/has + not + V3 → _I **haven't received** my results._ · (?) Have/Has + S + V3? → _**Have** you **taken** the test?_ · (Wh-) Wh- + have/has + S + V3? → _**How many** courses **have** you **taken**?_ · Trả lời ngắn → _Yes, I **have**. / No, I **haven't**._"
       },
       {
-        "label": "Phủ định",
-        "pattern": "S + have/has + not + V3 (haven't / hasn't)"
+        "label": "Quá khứ đơn (để so sánh)",
+        "pattern": "(+) S + V-ed / V2 → _I **graduated** in 2020._ · (−) S + didn't + V → _I **didn't pass** last year._ · (?) Did + S + V? → _**Did** you **pass**?_ · (Wh-) Wh- + did + S + V? → _**When did** you **start**?_"
       },
       {
-        "label": "Nghi vấn",
-        "pattern": "Have/Has + S + V3 …?"
+        "label": "Cách tạo V3 (past participle)",
+        "pattern": "Động từ có quy tắc: thêm **-ed** → _study → studied, plan → planned_ · Bất quy tắc phải học thuộc → _take → taken, write → written, teach → taught_ · **has** đi với he, she, it, danh từ số ít; **have** đi với I, you, we, they và số nhiều"
       },
       {
-        "label": "Khoảng thời gian",
-        "pattern": "… for + khoảng thời gian (for three years) / since + mốc thời gian (since 2019, since I was a child)"
+        "label": "for / since",
+        "pattern": "for + khoảng thời gian → _**for** three years_ · since + mốc bắt đầu → _**since** 2019_ · since + mệnh đề quá khứ đơn → _**since** I **started** university_ · How long + have/has + S + V3? → _**How long have** you **been** a student?_"
       },
       {
-        "label": "Lần đầu tiên",
-        "pattern": "This is the first/second time + S + have/has + V3"
+        "label": "Vị trí trạng từ",
+        "pattern": "just / already / never / ever đứng giữa have và V3 → _I've **just** finished._ · yet thường đứng cuối câu phủ định, câu hỏi → _Have you registered **yet**?_ · still đứng trước haven't/hasn't → _I **still** haven't decided._"
       },
       {
-        "label": "Quá khứ đơn (so sánh)",
-        "pattern": "S + V2/V-ed + mốc đã kết thúc (yesterday, last year, in 2020, two years ago, when I was …)"
+        "label": "Lần thứ mấy",
+        "pattern": "This is the first/second time + S + have/has + V3 → _This is the first time I**'ve studied** online._"
       }
     ],
     "usage": [
-      "**Kinh nghiệm** (không nói khi nào): _I have taken two IELTS mock tests._ — thường đi với **ever** (câu hỏi), **never**, **before**, **so far**.",
-      "**Kết quả còn ở hiện tại**: _I have lost my student card_ (bây giờ vẫn chưa có thẻ). Đi với **just** (vừa mới), **already** (đã… rồi — câu khẳng định), **yet** (chưa/chưa? — câu phủ định & câu hỏi, đặt cuối câu).",
-      "**Hành động/trạng thái bắt đầu trong quá khứ và còn tiếp tục đến nay**: dùng **for** + khoảng thời gian, **since** + mốc thời gian: _She has taught at this school since 2015._",
-      "**Khoảng thời gian chưa kết thúc**: _today, this week, this term, this year, so far, recently, lately_: _We have had three tests this term._",
-      "Sau **This is the first/second… time** luôn dùng hiện tại hoàn thành: _This is the first time I have studied online._",
-      "**Quá khứ đơn** khi có mốc thời gian đã kết thúc hoặc khi kể chuyện chi tiết đã xong: _I graduated in 2020._ / _When did you start learning English?_ (câu hỏi **When** → quá khứ đơn)."
+      "**Hiện tại hoàn thành ① — kinh nghiệm,** không nói rõ khi nào: _I **have taken** two mock tests._ (Tôi từng thi thử hai lần.) Dấu hiệu: ever, never, before, so far.",
+      "**Hiện tại hoàn thành ② — kết quả còn đến hiện tại:** _I **have lost** my student card._ (Giờ vẫn chưa có thẻ.) Dấu hiệu: just, already, yet.",
+      "**Hiện tại hoàn thành ③ — việc/trạng thái kéo dài đến nay:** _She **has taught** here since 2015._ (Giờ vẫn dạy.) Dấu hiệu: for, since, How long…?",
+      "**Hiện tại hoàn thành ④ — khoảng thời gian chưa kết thúc:** _We **have had** three tests this term._ (Học kỳ này chưa hết.) Dấu hiệu: today, this week, this year, recently, lately.",
+      "**Quá khứ đơn ① — có mốc đã kết thúc:** _I **graduated** in 2020._ (Tôi tốt nghiệp năm 2020.) Dấu hiệu: yesterday, last…, in + năm đã qua, … ago, when I was…",
+      "**Quá khứ đơn ② — hỏi hoặc kể về thời điểm cụ thể:** _**When did** you **enrol**?_ (Bạn đăng ký khi nào?) Câu hỏi _When…?_ về việc đã xảy ra dùng quá khứ đơn.",
+      "**Lưu ý:** tiếng Anh Mỹ hay dùng quá khứ đơn với just / already / yet (_I already ate_); cách này không sai. Khi viết bài thi, dùng hiện tại hoàn thành là lựa chọn an toàn."
     ],
     "examples": [
       {
@@ -72,24 +73,6 @@
         "note": "Câu hỏi When… hỏi mốc cụ thể → quá khứ đơn."
       }
     ],
-    "contrasts": [
-      {
-        "title": "for vs since",
-        "text": "**for** + _khoảng_ thời gian (for two years, for a long time); **since** + _mốc_ bắt đầu (since 2019, since Monday, since I left school). Mẹo: nếu trả lời được câu hỏi “bao lâu?” → for; “từ khi nào?” → since."
-      },
-      {
-        "title": "gone to vs been to",
-        "text": "_He has **gone** to Australia to study_ = anh ấy đang ở Úc (chưa về). _He has **been** to Australia_ = anh ấy từng đến Úc (đã về)."
-      },
-      {
-        "title": "already / yet / still",
-        "text": "**already**: khẳng định, thường đứng giữa have và V3 (_I have already submitted it_). **yet**: phủ định & câu hỏi, cuối câu (_I haven't submitted it yet_). **still** + phủ định nhấn mạnh sự chậm trễ (_I still haven't submitted it_)."
-      },
-      {
-        "title": "Hiện tại hoàn thành vs quá khứ đơn với cùng một sự việc",
-        "text": "Câu mở đầu thông báo tin tức thường dùng hiện tại hoàn thành, các câu kể chi tiết sau dùng quá khứ đơn: _I **have passed** my driving test! I **took** it yesterday and the examiner **said** I drove very well._"
-      }
-    ],
     "commonErrors": [
       {
         "wrong": "I have graduated in 2020.",
@@ -112,7 +95,7 @@
         "explain": "Sau _This is the first time…_ luôn dùng hiện tại hoàn thành vì ý nghĩa là “tính đến bây giờ, chưa từng trước đây”."
       }
     ],
-    "examTip": "VSTEP **không có phần thi ngữ pháp riêng**; thì hoàn thành được chấm gián tiếp ở tiêu chí **Ngữ pháp** của Viết & Nói. Trong **Writing Task 1** (thư hỏi thông tin, xin việc) câu giới thiệu bản thân gần như luôn cần hiện tại hoàn thành: _I have been learning English for…, I have worked as… since…_. Trong **Speaking Part 1**, câu hỏi _Have you ever…?_ phải trả lời bằng hiện tại hoàn thành rồi chuyển sang quá khứ đơn khi kể chi tiết. Ở bài Đọc/Nghe, nhận ra since/for/so far giúp hiểu đúng điều gì **vẫn còn đúng** ở hiện tại.",
+    "examTip": "VSTEP **không có phần thi ngữ pháp riêng**; thì hoàn thành được chấm gián tiếp ở tiêu chí **Ngữ pháp** của Viết & Nói. Trong **Writing Task 1** (thư hỏi thông tin, xin việc) câu giới thiệu bản thân gần như luôn cần hiện tại hoàn thành: _I have been learning English for…, I have worked as… since…_. Trong **Speaking Part 1**, câu hỏi _Have you ever…?_ nên trả lời bằng hiện tại hoàn thành rồi chuyển sang quá khứ đơn khi kể chi tiết. Ở bài Đọc/Nghe, nhận ra since/for/so far giúp hiểu đúng điều gì **vẫn còn đúng** ở hiện tại.",
     "scoringPhrases": [
       "I have been interested in … since I was at secondary school.",
       "Over the past few years, online learning has become increasingly popular.",
@@ -192,6 +175,151 @@
         "theoryTags": [
           "EN-GR-PRES-PERF"
         ]
+      },
+      {
+        "id": "u02-tq21",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "___ you ___ your application yet?",
+        "options": [
+          "Did / sent",
+          "Have / sent",
+          "Do / sent",
+          "Are / sent"
+        ],
+        "answer": 1,
+        "explanation": "**yet** hỏi về việc tính đến bây giờ; với V3 _sent_ ta có **Have you sent…?**",
+        "theoryTags": [
+          "EN-GR-PRES-PERF"
+        ]
+      },
+      {
+        "id": "u02-tq22",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "We moved to this town three years ___.",
+        "options": [
+          "since",
+          "for",
+          "ago",
+          "during"
+        ],
+        "answer": 2,
+        "explanation": "Khoảng thời gian + **ago** đếm ngược từ hiện tại, đi với quá khứ đơn _moved_.",
+        "theoryTags": [
+          "EN-GR-PRES-PERF"
+        ]
+      },
+      {
+        "id": "u02-tq23",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 1,
+        "statement": "“My teacher has gone to Hue” nghĩa là cô đã đi Huế và hiện đã quay về.",
+        "answer": false,
+        "explanation": "**has gone to** = đã đi và chưa quay về. Muốn nói đã đến rồi về, dùng **has been to**.",
+        "theoryTags": [
+          "EN-GR-PRES-PERF"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Hiện tại hoàn thành và quá khứ đơn",
+        "columns": [
+          "Tiêu chí",
+          "Hiện tại hoàn thành",
+          "Quá khứ đơn"
+        ],
+        "rows": [
+          [
+            "Cách nhìn",
+            "Nối quá khứ với bây giờ",
+            "Đã xong, tách khỏi bây giờ"
+          ],
+          [
+            "Cấu trúc",
+            "have/has + V3",
+            "V-ed / V2"
+          ],
+          [
+            "Thời gian",
+            "Không nói rõ, hoặc chưa kết thúc",
+            "Mốc đã kết thúc"
+          ],
+          [
+            "Dấu hiệu",
+            "since, for, yet, ever, so far",
+            "yesterday, ago, last…, in 2020"
+          ],
+          [
+            "Ví dụ",
+            "_I**'ve written** two essays today._\nHôm nay chưa hết",
+            "_I **wrote** two essays yesterday._\nHôm qua đã hết"
+          ],
+          [
+            "Tin tức rồi chi tiết",
+            "_I**'ve passed** my test!_",
+            "_I **took** it yesterday._"
+          ]
+        ]
+      },
+      {
+        "title": "for, since, ago, during",
+        "columns": [
+          "Từ",
+          "Đi với",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "for",
+            "khoảng thời gian",
+            "_for two years_"
+          ],
+          [
+            "since",
+            "mốc bắt đầu",
+            "_since 2019_"
+          ],
+          [
+            "ago",
+            "khoảng thời gian đứng trước, dùng quá khứ đơn",
+            "_two years ago_"
+          ],
+          [
+            "during",
+            "tên một giai đoạn",
+            "_during the course_"
+          ]
+        ]
+      },
+      {
+        "title": "Cặp dễ nhầm",
+        "columns": [
+          "Cặp",
+          "Cách 1",
+          "Cách 2"
+        ],
+        "rows": [
+          [
+            "gone to / been to",
+            "_He's **gone** to Australia._\nĐã đi, chưa về",
+            "_He's **been** to Australia._\nTừng đến, đã về"
+          ],
+          [
+            "already / yet",
+            "already: khẳng định\n_I've **already** paid._",
+            "yet: phủ định, hỏi\n_I haven't paid **yet**._"
+          ],
+          [
+            "for + thì",
+            "_I studied there **for** a year._\nĐã học xong",
+            "_I've studied here **for** a year._\nVẫn đang học"
+          ]
+        ]
       }
     ]
   },
@@ -204,27 +332,33 @@
     "anchor": "hien-tai-hoan-thanh-tiep-dien",
     "summary": "Have/has been + V-ing nhấn mạnh quá trình, độ dài của hành động kéo dài đến nay (how long?) hoặc hành động vừa dừng để lại dấu hiệu nhìn thấy được. Have/has + V3 nhấn mạnh kết quả, số lượng đã làm được (how many/much?).",
     "source": "English Grammar Profile: Present perfect continuous (B1–B2)",
-    "intro": "Cả hai thì đều nối quá khứ với hiện tại, nên khác biệt nằm ở **điều bạn muốn nhấn mạnh**. Hỏi “đã làm _bao lâu_ rồi?” → thường dùng tiếp diễn. Hỏi “đã làm _được bao nhiêu_, đã _xong_ chưa?” → dùng hoàn thành đơn. Ngoài ra, các **động từ trạng thái** (know, believe, understand, own, belong, like…) không dùng ở dạng tiếp diễn.",
+    "intro": "**Hiện tại hoàn thành tiếp diễn** nhấn vào **quá trình**: một hoạt động bắt đầu trước đây và kéo dài đến bây giờ, hoặc vừa mới dừng. **Hiện tại hoàn thành đơn** nhấn vào **kết quả**: đã xong chưa, được bao nhiêu. Tiếng Việt nói _tôi học ba tiếng rồi_ mà không đổi dạng động từ nên người học khó thấy khác biệt. Mẹo nhận ra: hỏi _bao lâu?_ thì thường dùng tiếp diễn, còn hỏi _bao nhiêu, mấy lần?_ thì dùng dạng đơn. Động từ trạng thái như know, own, believe thường không dùng dạng tiếp diễn.",
     "forms": [
       {
-        "label": "Khẳng định",
-        "pattern": "S + have/has + been + V-ing"
+        "label": "Cấu trúc",
+        "pattern": "(+) S + have/has + been + V-ing → _I**'ve been revising** all day._ · (−) S + haven't/hasn't + been + V-ing → _He **hasn't been attending** class._ · (?) Have/Has + S + been + V-ing? → _**Have** you **been studying**?_"
       },
       {
-        "label": "Phủ định",
-        "pattern": "S + haven't/hasn't + been + V-ing"
+        "label": "Câu hỏi Wh- và trả lời ngắn",
+        "pattern": "How long + have/has + S + been + V-ing? → _**How long have** you **been learning** English?_ · What + have/has + S + been + V-ing? → _**What have** you **been doing** lately?_ · Trả lời ngắn → _Yes, I **have**. / No, I **haven't**._"
       },
       {
-        "label": "Nghi vấn",
-        "pattern": "(How long) + have/has + S + been + V-ing …?"
+        "label": "Cách thêm -ing",
+        "pattern": "Bỏ -e câm → _write → writing, prepare → preparing_ · Gấp đôi phụ âm cuối khi từ một âm tiết (hoặc nhấn âm cuối) có dạng nguyên âm + phụ âm → _sit → sitting, plan → planning_ (nhưng _open → opening_) · -ie đổi thành -y → _lie → lying_"
+      },
+      {
+        "label": "Từ chỉ thời gian",
+        "pattern": "for + khoảng thời gian → _**for** two hours_ · since + mốc → _**since** 8 a.m._ · all + buổi/ngày, không cần for → _**all morning**_"
       }
     ],
     "usage": [
-      "**Độ dài của hành động** bắt đầu trong quá khứ, vẫn đang tiếp tục: _I have been preparing for the VSTEP exam for three months._",
-      "**Hành động vừa mới dừng, kết quả còn thấy được**: _Your eyes are red. Have you been studying all night?_",
-      "Nhấn mạnh **tính liên tục / lặp lại** gần đây: _Recently, more students have been choosing online courses._",
-      "Dùng **hiện tại hoàn thành đơn** khi nói **số lượng / kết quả hoàn tất**: _She has written three essays this week_ (KHÔNG dùng _has been writing three essays_).",
-      "**Động từ trạng thái** (know, understand, believe, own, belong, want, prefer, need, mean…) dùng hoàn thành đơn: _I have known my tutor since Year 10._"
+      "**Tiếp diễn ① — việc kéo dài đến nay và còn tiếp tục:** _I **have been preparing** for the exam for three months._ (Tôi ôn thi ba tháng nay.) Dấu hiệu: for, since, How long…?",
+      "**Tiếp diễn ② — việc vừa dừng, còn thấy dấu vết:** _Your eyes are red. **Have** you **been studying** all night?_ (Bạn học cả đêm à?)",
+      "**Tiếp diễn ③ — hoạt động lặp lại gần đây:** _More students **have been choosing** online courses._ (Gần đây nhiều người chọn học trực tuyến.) Dấu hiệu: recently, lately.",
+      "**Đơn ① — số lượng, số lần:** _She **has written** three essays this week._ (Đã viết xong ba bài.)",
+      "**Đơn ② — việc đã hoàn tất:** _I**'ve done** my homework, so I can relax._ (Làm xong rồi.)",
+      "**Đơn ③ — động từ trạng thái** (know, understand, believe, own, belong, need): _I **have known** my tutor since Year 10._ (Tôi quen thầy từ lớp 10.)",
+      "**Gần như cùng nghĩa:** với live, work, study, teach + for/since, hai dạng đều đúng: _She **has taught** / **has been teaching** here since 2015._"
     ],
     "examples": [
       {
@@ -249,16 +383,11 @@
         "text": "I have known my English tutor since I was in Year 10.",
         "translation": "Tôi quen thầy dạy kèm tiếng Anh từ hồi lớp 10.",
         "note": "know là động từ trạng thái → không dùng been knowing."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "Quá trình vs kết quả",
-        "text": "_I **have been reading** this textbook_ (đọc dở, nhấn mạnh việc đọc) ↔ _I **have read** this textbook_ (đã đọc xong). _I have been reading it **for two hours**_ ↔ _I have read **50 pages**_."
       },
       {
-        "title": "Động từ dùng được cả hai với nghĩa gần giống nhau",
-        "text": "Với **live, work, study, teach** + for/since, hai thì gần như cùng nghĩa: _She has taught / has been teaching here since 2015._ Dạng tiếp diễn nghe tự nhiên hơn khi nhấn mạnh tính tạm thời hoặc liên tục."
+        "text": "I haven't been sleeping well since the exams started.",
+        "translation": "Từ khi bắt đầu thi đến giờ tôi ngủ không ngon.",
+        "note": "Tình trạng lặp lại, kéo dài đến nay."
       }
     ],
     "commonErrors": [
@@ -273,9 +402,14 @@
         "explain": "**know** là động từ trạng thái, không chia tiếp diễn."
       },
       {
-        "wrong": "This week I have been writing three essays.",
+        "wrong": "This week I have been writing three essays. (ý là đã viết xong cả ba)",
         "right": "This week I have written three essays.",
         "explain": "Có **số lượng** cụ thể (three essays) → nhấn mạnh kết quả → hiện tại hoàn thành đơn."
+      },
+      {
+        "wrong": "How long are you studying at this university?",
+        "right": "How long have you been studying at this university?",
+        "explain": "Hỏi khoảng thời gian **tính đến bây giờ** → hiện tại hoàn thành (tiếp diễn), không dùng hiện tại tiếp diễn."
       }
     ],
     "examTip": "Trong **Speaking Part 1**, câu hỏi _How long have you been studying…?_ là cơ hội “ăn điểm” ngữ pháp: trả lời bằng _I've been studying… for…_ và thêm một câu hoàn thành đơn về kết quả (_and I've already completed…_). Trong **Writing Task 1**, dùng dạng tiếp diễn để giới thiệu: _I have been working as… for…_. Giám khảo đánh giá cao việc dùng **đúng và đa dạng** các thì.",
@@ -343,6 +477,109 @@
         "theoryTags": [
           "EN-GR-PRES-PERF-CONT"
         ]
+      },
+      {
+        "id": "u02-tq24",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "How long ___ for the scholarship interview?",
+        "options": [
+          "do you been waiting",
+          "are you waited",
+          "did you been waiting",
+          "have you been waiting"
+        ],
+        "answer": 3,
+        "explanation": "**How long** tính đến hiện tại → **have you been waiting**.",
+        "theoryTags": [
+          "EN-GR-PRES-PERF-CONT"
+        ]
+      },
+      {
+        "id": "u02-tq25",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "I'm so happy: I ___ all my assignments, so I'm free this weekend.",
+        "options": [
+          "have finished",
+          "have been finishing",
+          "am finishing",
+          "finish"
+        ],
+        "answer": 0,
+        "explanation": "Nhấn vào **kết quả đã xong** → hiện tại hoàn thành đơn.",
+        "theoryTags": [
+          "EN-GR-PRES-PERF-CONT"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Hoàn thành đơn và hoàn thành tiếp diễn",
+        "columns": [
+          "Tiêu chí",
+          "Hoàn thành đơn",
+          "Hoàn thành tiếp diễn"
+        ],
+        "rows": [
+          [
+            "Cấu trúc",
+            "have/has + V3",
+            "have/has been + V-ing"
+          ],
+          [
+            "Nhấn vào",
+            "Kết quả, số lượng",
+            "Quá trình, độ dài"
+          ],
+          [
+            "Câu hỏi",
+            "Bao nhiêu? Xong chưa?",
+            "Bao lâu? Làm gì suốt thời gian qua?"
+          ],
+          [
+            "Đọc sách",
+            "_I**'ve read** the book._\nĐọc xong",
+            "_I**'ve been reading** the book._\nThường là còn dở"
+          ],
+          [
+            "Con số",
+            "_I**'ve read** 50 pages._",
+            "_I**'ve been reading** for two hours._"
+          ],
+          [
+            "Động từ trạng thái",
+            "_I**'ve known** her for years._",
+            "Thường không dùng"
+          ]
+        ]
+      },
+      {
+        "title": "Ba cách nói về việc “học”",
+        "columns": [
+          "Thì",
+          "Ví dụ",
+          "Nghĩa"
+        ],
+        "rows": [
+          [
+            "Hiện tại tiếp diễn",
+            "_I**'m studying** now._",
+            "Đang học lúc này"
+          ],
+          [
+            "Hoàn thành tiếp diễn",
+            "_I**'ve been studying** for an hour._",
+            "Học một tiếng tính đến giờ"
+          ],
+          [
+            "Quá khứ đơn",
+            "_I **studied** for an hour last night._",
+            "Học xong, đã qua"
+          ]
+        ]
       }
     ]
   },
@@ -355,32 +592,33 @@
     "anchor": "qua-khu-hoan-thanh",
     "summary": "Had + V3 diễn tả hành động xảy ra trước một hành động/mốc khác trong quá khứ (“quá khứ của quá khứ”). Had been + V-ing nhấn mạnh quá trình kéo dài đến mốc quá khứ đó.",
     "source": "English Grammar Profile: Past perfect simple & continuous (B1–B2)",
-    "intro": "Khi kể chuyện bằng quá khứ đơn (đã học ở Unit 1), đôi khi bạn cần “lùi” thêm một bước để nói về việc đã xảy ra **trước đó**. Tiếng Việt dùng _đã… rồi, trước đó_; tiếng Anh dùng **quá khứ hoàn thành**. Chỉ dùng khi thật sự có **hai mốc quá khứ** — nếu chỉ có một sự việc trong quá khứ, dùng quá khứ đơn.",
+    "intro": "**Quá khứ hoàn thành** là “quá khứ của quá khứ”: nó chỉ một việc đã xảy ra **trước một việc hoặc một mốc khác cũng ở quá khứ**. Nhờ vậy bạn có thể kể không theo thứ tự thời gian mà người nghe vẫn hiểu việc nào trước. Tiếng Việt dùng _đã… rồi, trước đó_ còn tiếng Anh đổi hẳn dạng động từ. Mẹo nhận ra: tìm **hai mốc quá khứ**; nếu chỉ có một việc, hoặc các việc được kể đúng thứ tự, thì thường chỉ cần quá khứ đơn.",
     "forms": [
       {
         "label": "Quá khứ hoàn thành",
-        "pattern": "S + had (not) + V3"
+        "pattern": "(+) S + had + V3 → _The class **had started**._ · (−) S + had not (hadn't) + V3 → _I **hadn't revised**._ · (?) Had + S + V3? → _**Had** you **studied** French before?_ · (Wh-) Wh- + had + S + V3? → _**What had** she **done** before that?_ · Trả lời ngắn → _Yes, I **had**. / No, I **hadn't**._"
       },
       {
         "label": "Quá khứ hoàn thành tiếp diễn",
-        "pattern": "S + had (not) + been + V-ing"
+        "pattern": "(+) S + had been + V-ing → _She **had been studying** all night._ · (−) S + hadn't been + V-ing → _He **hadn't been sleeping** well._ · (?) Had + S + been + V-ing? → _**Had** they **been waiting** long?_"
       },
       {
-        "label": "By the time",
-        "pattern": "By the time + S + V2, S + had + V3"
+        "label": "Nối hai mệnh đề",
+        "pattern": "By the time + S + V2, S + had + V3 → _By the time I arrived, the test **had begun**._ · When + S + V2, S + had + V3 → _When I got there, she **had left**._ · After + S + had + V3, S + V2 → _After he **had graduated**, he moved to Hue._ · S + had + V3 + before + S + V2 → _I **had finished** before the bell rang._"
       },
       {
-        "label": "Before / after / when",
-        "pattern": "When/Before + S + V2, S + had + V3 · After + S + had V3, S + V2"
+        "label": "Viết tắt",
+        "pattern": "'d + V3 = had → _I**'d finished**._ · 'd + V nguyên mẫu = would → _I**'d finish**._"
       }
     ],
     "usage": [
-      "Hành động **xảy ra trước** một hành động khác trong quá khứ: _When I arrived, the test **had** already **started**_ (bài thi bắt đầu trước khi tôi đến).",
-      "**By the time** + quá khứ đơn → mệnh đề chính thường dùng quá khứ hoàn thành.",
-      "Với **after / before**, thứ tự đã rõ nên quá khứ hoàn thành **không bắt buộc**: _After the students (had) handed in their papers, the teacher left._",
-      "Kinh nghiệm **tính đến một mốc quá khứ**: _She had never studied abroad before she won the scholarship._",
-      "**Quá khứ hoàn thành tiếp diễn**: quá trình kéo dài đến một mốc quá khứ, thường để giải thích nguyên nhân: _He was exhausted because he had been studying all night._",
-      "Trong **câu tường thuật** (sẽ học kỹ ở Unit 7), hiện tại hoàn thành/quá khứ đơn lùi thành quá khứ hoàn thành: _My teacher told me that I had made great progress._"
+      "**① Việc xảy ra trước một việc khác trong quá khứ:** _When I arrived, the test **had** already **started**._ (Tôi đến thì bài thi đã bắt đầu.) Dấu hiệu: when, by the time, already.",
+      "**② Kinh nghiệm tính đến một mốc quá khứ:** _She **had never studied** abroad before she won the scholarship._ (Trước đó cô chưa từng du học.)",
+      "**③ Giải thích nguyên nhân:** _He failed because he **had missed** many classes._ (Nghỉ học trước, trượt sau.)",
+      "**④ Quá trình kéo dài đến một mốc quá khứ (tiếp diễn):** _He was exhausted because he **had been studying** all night._ (Học suốt đêm nên kiệt sức.) Dấu hiệu: for, since, all night.",
+      "**⑤ Câu tường thuật** (học kỹ ở Unit 7): _My teacher said that I **had made** progress._ (Cô nói tôi đã tiến bộ.)",
+      "**Không bắt buộc:** với before / after, thứ tự đã rõ nên quá khứ đơn cũng dùng được: _After the students **(had) handed in** their papers, the teacher left._",
+      "**Không dùng** khi chỉ có một sự việc: _I **studied** at that school from 2015 to 2018._"
     ],
     "examples": [
       {
@@ -402,16 +640,10 @@
       {
         "text": "My teacher told me that I had made great progress in writing.",
         "translation": "Cô giáo bảo tôi rằng tôi đã tiến bộ nhiều về kỹ năng viết."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "When I arrived, the lecture started / had started",
-        "text": "_When I arrived, the lecture **started**_ = tôi đến rồi bài giảng mới bắt đầu (gần như cùng lúc). _When I arrived, the lecture **had started**_ = bài giảng bắt đầu trước, tôi đến muộn. Thì quyết định nghĩa!"
       },
       {
-        "title": "Quá khứ hoàn thành vs hiện tại hoàn thành",
-        "text": "Hiện tại hoàn thành nối quá khứ với **bây giờ** (_I have never failed an exam_ — tính đến nay). Quá khứ hoàn thành nối quá khứ xa với **một mốc quá khứ** (_I had never failed an exam until last year_)."
+        "text": "After I had checked my answers twice, I handed in the paper.",
+        "translation": "Sau khi soát đáp án hai lần, tôi nộp bài."
       }
     ],
     "commonErrors": [
@@ -421,7 +653,7 @@
         "explain": "Việc giải thích xảy ra **trước** khi tôi đến → cần quá khứ hoàn thành. Người Việt chỉ thêm “đã… rồi” mà quên đổi thì."
       },
       {
-        "wrong": "I had studied at Le Loi High School from 2015 to 2018.",
+        "wrong": "I had studied at Le Loi High School from 2015 to 2018. (chỉ kể một việc, không có mốc quá khứ nào sau đó)",
         "right": "I studied at Le Loi High School from 2015 to 2018.",
         "explain": "Chỉ có **một** mốc quá khứ, không có sự việc nào khác để so sánh → dùng quá khứ đơn. Lạm dụng quá khứ hoàn thành để “nghe cho quá khứ hơn” là lỗi phổ biến."
       },
@@ -429,6 +661,11 @@
         "wrong": "By the time the teacher came back, we finished the test.",
         "right": "By the time the teacher came back, we had finished the test.",
         "explain": "Sau **By the time + quá khứ đơn**, việc hoàn tất trước đó dùng quá khứ hoàn thành."
+      },
+      {
+        "wrong": "By the time we arrived, the lecture has already finished.",
+        "right": "By the time we arrived, the lecture had already finished.",
+        "explain": "Mốc so sánh là một thời điểm **quá khứ** (_we arrived_) nên dùng _had_, không dùng _has_ (hiện tại hoàn thành tính đến bây giờ)."
       }
     ],
     "examTip": "Trong bài **Đọc** VSTEP, quá khứ hoàn thành báo hiệu **trình tự thời gian** — câu hỏi chi tiết hay hỏi “điều gì xảy ra trước”. Trong **Viết/Nói**, dùng quá khứ hoàn thành khi kể trải nghiệm học tập (_Before I joined the course, I had never…_) giúp thể hiện độ đa dạng ngữ pháp. Chỉ dùng khi có hai mốc quá khứ để không bị trừ điểm vì dùng sai.",
@@ -498,6 +735,108 @@
         "theoryTags": [
           "EN-GR-PAST-PERF"
         ]
+      },
+      {
+        "id": "u02-tq26",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "After Mai ___ her application, she realised she had forgotten to attach her certificate.",
+        "options": [
+          "would send",
+          "has sent",
+          "had sent",
+          "sends"
+        ],
+        "answer": 2,
+        "explanation": "Gửi hồ sơ xảy ra **trước** khi nhận ra → **had sent**.",
+        "theoryTags": [
+          "EN-GR-PAST-PERF"
+        ]
+      },
+      {
+        "id": "u02-tq27",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu “I'd finished the exercise”, dạng viết tắt 'd là “would”.",
+        "answer": false,
+        "explanation": "Sau 'd là V3 (_finished_) nên 'd = **had**. Nếu sau 'd là động từ nguyên mẫu thì mới là would.",
+        "theoryTags": [
+          "EN-GR-PAST-PERF"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Quá khứ đơn và quá khứ hoàn thành",
+        "columns": [
+          "Tiêu chí",
+          "Quá khứ đơn",
+          "Quá khứ hoàn thành"
+        ],
+        "rows": [
+          [
+            "Cấu trúc",
+            "V-ed / V2",
+            "had + V3"
+          ],
+          [
+            "Vai trò",
+            "Mốc chính của câu chuyện",
+            "Việc xảy ra trước mốc đó"
+          ],
+          [
+            "Ví dụ",
+            "_When I arrived, the lecture **started**._\nTôi đến rồi mới bắt đầu",
+            "_When I arrived, the lecture **had started**._\nBắt đầu trước, tôi đến muộn"
+          ]
+        ]
+      },
+      {
+        "title": "Ba mốc của thì hoàn thành",
+        "columns": [
+          "Thì",
+          "Tính đến",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Hiện tại hoàn thành",
+            "Bây giờ",
+            "_I **have passed** two exams._"
+          ],
+          [
+            "Quá khứ hoàn thành",
+            "Một mốc quá khứ",
+            "_I **had passed** two exams by 2020._"
+          ],
+          [
+            "Tương lai hoàn thành",
+            "Một mốc tương lai",
+            "_I **will have passed** them by June._"
+          ]
+        ]
+      },
+      {
+        "title": "Hoàn thành đơn và tiếp diễn ở quá khứ",
+        "columns": [
+          "Tiêu chí",
+          "had + V3",
+          "had been + V-ing"
+        ],
+        "rows": [
+          [
+            "Nhấn vào",
+            "Kết quả, số lượng",
+            "Quá trình, độ dài"
+          ],
+          [
+            "Ví dụ",
+            "_She **had written** three essays._",
+            "_She **had been writing** for hours._"
+          ]
+        ]
       }
     ]
   },
@@ -510,45 +849,42 @@
     "anchor": "dien-dat-tuong-lai",
     "summary": "will (quyết định tức thời, dự đoán theo ý kiến, hứa), be going to (dự định có sẵn, dự đoán có dấu hiệu), hiện tại tiếp diễn (lịch hẹn đã sắp xếp), hiện tại đơn (thời khóa biểu; sau when/as soon as), will be V-ing (đang diễn ra tại một thời điểm tương lai), will have V3 (hoàn tất trước một mốc tương lai).",
     "source": "English Grammar Profile: Future forms (B1–B2)",
-    "intro": "Tiếng Việt chỉ cần “sẽ” cho mọi trường hợp, nên người Việt thường dùng **will** cho tất cả. Tiếng Anh có nhiều cách nói về tương lai; chọn cách nào phụ thuộc vào **việc đã được quyết định/sắp xếp chưa**, **có căn cứ không**, và **góc nhìn thời gian** (đang diễn ra hay đã hoàn tất tại một mốc).",
+    "intro": "Tiếng Anh có nhiều cách nói về tương lai, mỗi cách cho biết **người nói nhìn việc đó thế nào**: vừa quyết định, đã định sẵn, đã sắp xếp, hay theo lịch. Ngoài ra còn hai dạng đặt bạn vào một mốc tương lai: việc **đang diễn ra** lúc đó hoặc **đã xong** trước đó. Tiếng Việt chỉ cần _sẽ_ nên người học thường dùng will cho mọi trường hợp. Mẹo chọn: tự hỏi “quyết định từ khi nào, đã hẹn chưa, có dấu hiệu gì không?”. Nhiều tình huống chấp nhận hơn một dạng, chỉ khác sắc thái.",
     "forms": [
       {
         "label": "will",
-        "pattern": "S + will ('ll) + V"
+        "pattern": "(+) S + will ('ll) + V → _I**'ll help** you._ · (−) S + will not (won't) + V → _I **won't be** late._ · (?) Will + S + V? → _**Will** you **join** us?_"
       },
       {
         "label": "be going to",
-        "pattern": "S + am/is/are + going to + V"
+        "pattern": "(+) S + am/is/are + going to + V → _She**'s going to apply**._ · (−) S + am/is/are + not + going to + V → _I**'m not going to give** up._ · (?) Am/Is/Are + S + going to + V? → _**Are** you **going to take** the test?_"
       },
       {
-        "label": "Hiện tại tiếp diễn (lịch hẹn)",
-        "pattern": "S + am/is/are + V-ing + thời gian tương lai"
-      },
-      {
-        "label": "Hiện tại đơn (lịch trình)",
-        "pattern": "S + V(s/es) + thời gian (The course starts on 5 September.)"
+        "label": "Hiện tại tiếp diễn và hiện tại đơn",
+        "pattern": "Lịch hẹn: S + am/is/are + V-ing → _I**'m meeting** my tutor at 3._ · Lịch trình: S + V / V-s,es → _The term **starts** on 5 September._ · Wh- (lịch hẹn) → _**What are** you **doing** tonight?_ · Wh- (lịch trình) → _**When does** the class **start**?_"
       },
       {
         "label": "Tương lai tiếp diễn",
-        "pattern": "S + will be + V-ing (this time tomorrow, at 9 a.m. on Monday…)"
+        "pattern": "(+) S + will be + V-ing → _I**'ll be taking** the test at 9._ · (−) S + won't be + V-ing → _I **won't be working** then._ · (?) Will + S + be + V-ing? → _**Will** you **be using** the library?_"
       },
       {
         "label": "Tương lai hoàn thành",
-        "pattern": "S + will have + V3 (by + mốc tương lai, by the time + hiện tại đơn)"
+        "pattern": "(+) S + will have + V3 → _I**'ll have finished** by Friday._ · (−) S + won't have + V3 → _We **won't have completed** it by then._ · (?) Will + S + have + V3? → _**Will** you **have graduated** by 2030?_"
       },
       {
         "label": "Mệnh đề thời gian",
-        "pattern": "when / as soon as / before / after / until + hiện tại đơn (KHÔNG dùng will)"
+        "pattern": "when / as soon as / before / after / until + hiện tại đơn → _when I **get** the results_ · Dùng hiện tại hoàn thành để nhấn việc xong trước → _after I**'ve finished**_"
       }
     ],
     "usage": [
-      "**will**: quyết định ngay lúc nói (_I'll help you with that_), lời hứa/đề nghị, dự đoán dựa trên ý kiến (_I think online learning will become more popular_).",
-      "**be going to**: dự định đã có từ trước (_I'm going to apply for a master's next year_); dự đoán có dấu hiệu ở hiện tại (_He hasn't revised at all — he's going to fail_).",
-      "**Hiện tại tiếp diễn**: kế hoạch đã **sắp xếp cụ thể** (có giờ, có người hẹn): _I'm meeting my academic advisor at 3 p.m. tomorrow._",
-      "**Hiện tại đơn**: lịch trình cố định, thời khóa biểu: _The new semester starts on 2 September._",
-      "**Tương lai tiếp diễn**: hành động **đang diễn ra** tại một thời điểm trong tương lai: _This time tomorrow, I'll be taking the speaking test._",
-      "**Tương lai hoàn thành**: hành động **đã xong trước** một mốc tương lai: _By the end of this course, you will have learnt over 2,000 words._",
-      "Sau **when, as soon as, before, after, until, once** nói về tương lai → dùng **hiện tại đơn** (hoặc hiện tại hoàn thành), không dùng will."
+      "**will ① — quyết định ngay lúc nói, đề nghị, lời hứa:** _That looks heavy. I**'ll help** you._ (Để tôi giúp.)",
+      "**will ② — dự đoán theo ý kiến:** _I think online learning **will become** more popular._ (Tôi nghĩ học trực tuyến sẽ phổ biến hơn.) Dấu hiệu: I think, probably, perhaps.",
+      "**be going to ① — dự định có từ trước:** _I**'m going to apply** for a master's next year._ (Tôi đã định.)",
+      "**be going to ② — dự đoán có dấu hiệu trước mắt:** _He hasn't revised at all. He**'s going to fail**._ (Thế nào cũng trượt.)",
+      "**Hiện tại tiếp diễn — việc đã sắp xếp** (đã hẹn, đặt chỗ): _I**'m meeting** my advisor at 3 p.m. tomorrow._ (Đã có lịch hẹn.)",
+      "**Hiện tại đơn — lịch trình, thời khóa biểu:** _The semester **starts** on 2 September._ (Theo lịch của trường.)",
+      "**Tương lai tiếp diễn — đang diễn ra tại một thời điểm tương lai:** _This time tomorrow, I**'ll be taking** the speaking test._ Dấu hiệu: this time tomorrow, at 9 a.m. on Monday.",
+      "**Tương lai hoàn thành — xong trước một mốc tương lai:** _By June, you **will have learnt** 2,000 words._ Dấu hiệu: by…, by the time…"
     ],
     "examples": [
       {
@@ -574,20 +910,10 @@
       {
         "text": "I'll call you as soon as I get my results.",
         "translation": "Mình sẽ gọi cho bạn ngay khi có kết quả."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "will vs be going to",
-        "text": "A: _We've run out of paper._ B: _I'**ll** buy some._ (quyết định ngay lúc nói). ↔ _I'**m going to** buy a new laptop for university_ (đã định từ trước)."
       },
       {
-        "title": "be going to vs hiện tại tiếp diễn",
-        "text": "**be going to** = ý định (có thể chưa sắp xếp). **Hiện tại tiếp diễn** = đã sắp xếp xong (đặt lịch, mua vé, hẹn người): _I'm going to learn Korean one day_ ↔ _I'm starting a Korean course on Monday — I've already paid._"
-      },
-      {
-        "title": "Tương lai tiếp diễn vs tương lai hoàn thành",
-        "text": "_At 10 a.m. I'll **be writing** my essay_ (đang viết lúc 10 giờ) ↔ _By 10 a.m. I'll **have written** my essay_ (đã viết xong trước 10 giờ)."
+        "text": "Don't phone at nine. I'll be sitting the listening test then.",
+        "translation": "Đừng gọi lúc chín giờ. Lúc đó tôi đang thi nghe."
       }
     ],
     "commonErrors": [
@@ -605,6 +931,11 @@
         "wrong": "Don't worry, I'm going to help you with your homework. (vừa nghe bạn kêu khó)",
         "right": "Don't worry, I'll help you with your homework.",
         "explain": "Lời đề nghị/quyết định **ngay lúc nói** dùng **will**, không dùng be going to."
+      },
+      {
+        "wrong": "By the end of this year, I will study here for three years.",
+        "right": "By the end of this year, I will have studied here for three years.",
+        "explain": "Muốn nói việc **hoàn tất trước** một mốc (_by the end of this year_) thì dùng tương lai hoàn thành _will have + V3_."
       }
     ],
     "examTip": "VSTEP chấm ngữ pháp trong **Viết & Nói**: dùng đúng nhiều dạng tương lai là cách dễ thể hiện “độ đa dạng”. **Speaking Part 1** hay hỏi về kế hoạch (_What are you going to do after you finish your course?_) → trả lời bằng _I'm going to…/I'm planning to…_ thay vì chỉ _I will…_. **Speaking Part 3** và **Writing Task 2** dự đoán xu hướng: _In the next ten years, more people **will be studying** online…; by 2035, AI **will have changed**…_. Trong **Writing Task 1**, câu hỏi về lịch học dùng hiện tại đơn: _Could you tell me when the course **starts**?_",
@@ -675,6 +1006,113 @@
         "explanation": "**By + mốc tương lai** và hành động **hoàn tất trước** mốc đó → tương lai hoàn thành _will have finished_.",
         "theoryTags": [
           "EN-GR-FUTURE-FORMS"
+        ]
+      },
+      {
+        "id": "u02-tq28",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Look at the time! The library closes in two minutes and we haven't returned the books. We ___ a fine.",
+        "options": [
+          "are going to get",
+          "are getting to",
+          "get",
+          "will have got to"
+        ],
+        "answer": 0,
+        "explanation": "Dự đoán dựa trên **dấu hiệu ngay trước mắt** → **be going to**.",
+        "theoryTags": [
+          "EN-GR-FUTURE-FORMS"
+        ]
+      },
+      {
+        "id": "u02-tq29",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "I'll send you my notes as soon as I ___ home.",
+        "options": [
+          "will get",
+          "would get",
+          "am going to get",
+          "get"
+        ],
+        "answer": 3,
+        "explanation": "Sau **as soon as** nói về tương lai dùng **hiện tại đơn**.",
+        "theoryTags": [
+          "EN-GR-FUTURE-FORMS"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Chọn cách nói tương lai",
+        "columns": [
+          "Tình huống",
+          "Dùng",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Vừa quyết định",
+            "will",
+            "_I'll call her now._"
+          ],
+          [
+            "Đã định từ trước",
+            "be going to",
+            "_I'm going to study law._"
+          ],
+          [
+            "Đã hẹn, đặt chỗ",
+            "hiện tại tiếp diễn",
+            "_I'm seeing her at 5._"
+          ],
+          [
+            "Lịch cố định",
+            "hiện tại đơn",
+            "_The exam begins at 8._"
+          ],
+          [
+            "Đoán theo ý kiến",
+            "will",
+            "_I think it'll be easy._"
+          ],
+          [
+            "Đoán theo dấu hiệu",
+            "be going to",
+            "_Look at those clouds. It's going to rain._"
+          ]
+        ]
+      },
+      {
+        "title": "will, will be V-ing, will have V3",
+        "columns": [
+          "Tiêu chí",
+          "will + V",
+          "will be + V-ing",
+          "will have + V3"
+        ],
+        "rows": [
+          [
+            "Ý nghĩa",
+            "Việc sẽ xảy ra",
+            "Đang diễn ra lúc đó",
+            "Đã xong trước đó"
+          ],
+          [
+            "Mốc hay gặp",
+            "tomorrow, next year",
+            "at 10 a.m. tomorrow",
+            "by 10 a.m."
+          ],
+          [
+            "Ví dụ",
+            "_I'll write it._",
+            "_I'll be writing it._",
+            "_I'll have written it._"
+          ]
         ]
       }
     ]
@@ -957,20 +1395,6 @@
         "translation": "Cảm ơn quý trung tâm đã dành thời gian. Tôi mong sớm nhận được hồi âm."
       }
     ],
-    "contrasts": [
-      {
-        "title": "Yours faithfully vs Yours sincerely",
-        "text": "**Dear Sir or Madam** (không biết tên người nhận) → **Yours faithfully**. **Dear Mr Tran / Dear Ms Brown** (biết tên) → **Yours sincerely**. Dùng sai cặp là lỗi giám khảo nhận ra ngay."
-      },
-      {
-        "title": "Câu hỏi trực tiếp vs gián tiếp",
-        "text": "Trực tiếp (kém trang trọng): _How much does the course cost?_ → Gián tiếp (trang trọng): _Could you tell me how much the course costs?_ / _I would be grateful if you could inform me of the total cost of the course._"
-      },
-      {
-        "title": "Trang trọng vs thân mật",
-        "text": "Thân mật: _Hi! I'm keen to join your course. Can you tell me…? Thanks a lot!_ → Trang trọng: _I am interested in joining your course. I would be grateful if you could… Thank you for your assistance._"
-      }
-    ],
     "commonErrors": [
       {
         "wrong": "Could you tell me when does the course start?",
@@ -1059,6 +1483,58 @@
         "explanation": "Thư trang trọng **không dùng dạng viết tắt** (I'm, don't, can't). Viết đầy đủ _I am writing…_ là một dấu hiệu giọng văn trang trọng mà giám khảo kiểm tra ở tiêu chí Hoàn thành nhiệm vụ.",
         "theoryTags": [
           "EN-WR-T1-FORMAL-REQUEST"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Cặp chào đầu và kết thư",
+        "columns": [
+          "Tiêu chí",
+          "Không biết tên",
+          "Biết tên"
+        ],
+        "rows": [
+          [
+            "Chào đầu",
+            "_Dear Sir or Madam_",
+            "_Dear Mr Tran / Dear Ms Brown_"
+          ],
+          [
+            "Kết thư",
+            "_Yours faithfully_",
+            "_Yours sincerely_"
+          ]
+        ]
+      },
+      {
+        "title": "Trang trọng và thân mật",
+        "columns": [
+          "Mục đích",
+          "Thân mật",
+          "Trang trọng"
+        ],
+        "rows": [
+          [
+            "Mở ý",
+            "_I'm keen to join your course._",
+            "_I am interested in joining your course._"
+          ],
+          [
+            "Hỏi học phí",
+            "_How much does the course cost?_",
+            "_Could you tell me how much the course costs?_"
+          ],
+          [
+            "Nhờ giúp",
+            "_Can you tell me…?_",
+            "_I would be grateful if you could…_"
+          ],
+          [
+            "Cảm ơn",
+            "_Thanks a lot!_",
+            "_Thank you for your assistance._"
+          ]
         ]
       }
     ]

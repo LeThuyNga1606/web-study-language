@@ -8,27 +8,52 @@
     "anchor": "hien-tai-don-vs-hien-tai-tiep-dien",
     "summary": "Hiện tại đơn cho sự thật, thói quen, tình huống lâu dài; hiện tại tiếp diễn cho việc đang diễn ra / tạm thời / đang thay đổi. Động từ trạng thái (know, believe, belong…) thường không dùng dạng -ing.",
     "source": "English Grammar Profile: present simple & present continuous (A2–B1), stative verbs, always + present continuous (B1–B2)",
-    "intro": "Tiếng Việt không chia thì theo động từ — ta chỉ thêm _đang_, _thường_… hoặc không thêm gì. Vì vậy người Việt hay dùng lẫn hai thì này. Ở bậc B2, giám khảo không chỉ xem bạn chia đúng mà còn xem bạn **chọn thì để thể hiện ý nghĩa** (lâu dài hay tạm thời, trung tính hay phàn nàn).",
+    "intro": "Hai thì này đều nói về **hiện tại**, nhưng nhìn sự việc theo hai cách khác nhau. **Hiện tại đơn** coi sự việc là **ổn định, lặp lại, luôn đúng**. **Hiện tại tiếp diễn** coi sự việc là **đang dở dang, tạm thời, đang thay đổi**. Tiếng Việt chỉ thêm _đang_, _thường_ hoặc không thêm gì, nên người Việt hay dùng lẫn. Ở bậc B2, giám khảo xem bạn có **chọn thì đúng với ý định nói** hay không.",
     "forms": [
       {
-        "label": "Hiện tại đơn",
-        "pattern": "S + V(s/es) · S + do/does not + V · Do/Does + S + V?"
+        "label": "Hiện tại đơn — động từ thường",
+        "pattern": "(+) S + V / V-s,es → _She **works** in a bank._ · (−) S + do/does + not + V → _She **doesn't work** on Sundays._ · (?) Do/Does + S + V? → _**Does** she **work** here?_"
+      },
+      {
+        "label": "Hiện tại đơn — động từ to be",
+        "pattern": "(+) S + am/is/are → _My parents **are** retired._ · (−) S + am/is/are + not → _I **am not** an only child._ · (?) Am/Is/Are + S…? → _**Is** your sister a nurse?_"
+      },
+      {
+        "label": "Thêm -s / -es khi chủ ngữ là he, she, it, danh từ số ít",
+        "pattern": "Phần lớn thêm **-s**: work → works · Tận cùng **-s, -z, -sh, -ch, -x, -o** thêm **-es**: watch → watches, go → goes · Phụ âm + **y** đổi thành **-ies**: study → studies (nhưng play → plays) · Riêng: have → **has**"
       },
       {
         "label": "Hiện tại tiếp diễn",
-        "pattern": "S + am/is/are + V-ing · S + am/is/are not + V-ing · Am/Is/Are + S + V-ing?"
+        "pattern": "(+) S + am/is/are + V-ing → _I**'m staying** with my aunt._ · (−) S + am/is/are + not + V-ing → _He **isn't working** this week._ · (?) Am/Is/Are + S + V-ing? → _**Are** you **studying** now?_"
       },
       {
-        "label": "Phàn nàn",
-        "pattern": "S + am/is/are + always / constantly / forever + V-ing"
+        "label": "Cách thêm -ing",
+        "pattern": "Phần lớn thêm **-ing**: read → reading · Bỏ **-e** câm: live → living · Từ một âm tiết (hoặc nhấn âm cuối) kết thúc bằng một nguyên âm + một phụ âm (trừ w, x, y): **gấp đôi phụ âm**: sit → sitting, begin → beginning (nhưng open → opening) · **-ie** đổi thành **-y**: lie → lying"
+      },
+      {
+        "label": "Câu hỏi có từ để hỏi (Wh-) — cả hai thì",
+        "pattern": "Wh- + do/does + S + V? → _**Where do** your parents **live**?_ · Wh- + am/is/are + S + V-ing? → _**What are** you **reading** these days?_ · Hỏi về chủ ngữ thì **không** thêm do/does: _**Who lives** with you?_"
+      },
+      {
+        "label": "Trả lời ngắn",
+        "pattern": "_Do you have siblings?_ → _Yes, I **do**. / No, I **don't**._ · _Is she working now?_ → _Yes, she **is**. / No, she **isn't**._"
+      },
+      {
+        "label": "Vị trí trạng từ tần suất (always, usually, often, never…)",
+        "pattern": "**Trước** động từ thường: _I **often call** her._ · **Sau** to be: _He **is always** late._ · **Sau** trợ động từ: _I **don't usually** cook._"
       }
     ],
     "usage": [
-      "**Hiện tại đơn**: sự thật, tính cách, thói quen, tình huống lâu dài — _My parents live in Hai Phong._ (đó là nhà của họ).",
-      "**Hiện tại tiếp diễn**: hành động đang diễn ra lúc nói hoặc trong giai đoạn này — _I'm staying with my aunt this month._ (tạm thời).",
-      "Hiện tại tiếp diễn diễn tả **xu hướng đang thay đổi**: _More young people are choosing to live alone._",
-      "**Động từ trạng thái** (know, believe, understand, belong, own, seem, prefer, mean, need, want, love, hate…) chỉ trạng thái chứ không phải hành động → thường dùng hiện tại đơn dù đang ở 'lúc này'.",
-      "**always / constantly + V-ing** diễn tả một thói quen khiến người nói **khó chịu, bực mình** (đôi khi là ngạc nhiên): _My brother is always borrowing my things!_"
+      "**Hiện tại đơn ① — thói quen, việc lặp lại.** _I **call** my parents every weekend._ (Cuối tuần nào tôi cũng gọi cho bố mẹ.) Hay đi với: always, usually, often, sometimes, rarely, never, every day, twice a week.",
+      "**Hiện tại đơn ② — sự thật, tình huống lâu dài.** _My parents **live** in Hai Phong._ (Đó là nhà của họ.) _Children **learn** languages quickly._ (đúng nói chung)",
+      "**Hiện tại đơn ③ — tính cách, đặc điểm, nghề nghiệp.** _My best friend **teaches** English and she **is** very patient._",
+      "**Hiện tại đơn ④ — lịch trình cố định** (tàu xe, lớp học), dù nói về tương lai: _The class **starts** at 7 p.m. tomorrow._",
+      "**Hiện tại tiếp diễn ① — đang diễn ra ngay lúc nói.** _Sorry, I can't talk. I**'m driving**._ Hay đi với: now, right now, at the moment, Look!, Listen!",
+      "**Hiện tại tiếp diễn ② — tạm thời trong một giai đoạn,** không nhất thiết đang làm đúng giây này: _I**'m reading** a book about friendship this month._",
+      "**Hiện tại tiếp diễn ③ — xu hướng đang thay đổi:** _More and more young people **are choosing** to live alone._ Rất hữu ích để mở bài luận Task 2.",
+      "**Hiện tại tiếp diễn ④ — kế hoạch đã sắp xếp** trong tương lai gần: _I**'m meeting** my cousins on Saturday._",
+      "**Hiện tại tiếp diễn ⑤ — phàn nàn** với always / constantly / forever: _My brother **is always borrowing** my things!_ (bực mình).",
+      "**Động từ trạng thái** thường KHÔNG chia tiếp diễn: nhận thức (know, understand, believe, remember, mean), cảm xúc (like, love, hate, prefer, want, need), sở hữu (have = có, own, belong), giác quan/vẻ ngoài (seem, sound, look = trông có vẻ). Nói _I **know** her_, không nói “I am knowing her”."
     ],
     "examples": [
       {
@@ -182,6 +207,157 @@
         "theoryTags": [
           "EN-GR-PRES-SIMPLE-CONT"
         ]
+      },
+      {
+        "id": "u01-tq21",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "_Is your brother living with you now?_ — “Yes, ___.”",
+        "options": [
+          "he does",
+          "he is",
+          "he lives",
+          "he's"
+        ],
+        "answer": 1,
+        "explanation": "Trả lời ngắn lặp lại trợ động từ của câu hỏi (_Is_) → **Yes, he is.** Trong câu trả lời ngắn khẳng định không viết tắt.",
+        "theoryTags": [
+          "EN-GR-PRES-SIMPLE-CONT"
+        ]
+      },
+      {
+        "id": "u01-tq22",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Chọn câu đặt trạng từ tần suất đúng vị trí.",
+        "options": [
+          "She visits often her grandparents.",
+          "She is visit often her grandparents.",
+          "She often visits her grandparents.",
+          "Often she does visits her grandparents."
+        ],
+        "answer": 2,
+        "explanation": "Trạng từ tần suất đứng **trước động từ thường**: _She **often visits**…_",
+        "theoryTags": [
+          "EN-GR-PRES-SIMPLE-CONT"
+        ]
+      },
+      {
+        "id": "u01-tq23",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Từ nào có đuôi -es được đọc là /ɪz/?",
+        "options": [
+          "goes",
+          "works",
+          "lives",
+          "watches"
+        ],
+        "answer": 3,
+        "explanation": "_watch_ kết thúc bằng âm /tʃ/ nên đuôi đọc là **/ɪz/**.",
+        "theoryTags": [
+          "EN-GR-PRES-SIMPLE-CONT"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "So sánh hiện tại đơn và hiện tại tiếp diễn",
+        "columns": [
+          "Tiêu chí",
+          "Hiện tại đơn",
+          "Hiện tại tiếp diễn"
+        ],
+        "rows": [
+          [
+            "Cách nhìn",
+            "Ổn định, lâu dài, lặp lại",
+            "Tạm thời, đang dở dang, đang đổi"
+          ],
+          [
+            "Cấu trúc",
+            "S + V(s/es)",
+            "S + am/is/are + V-ing"
+          ],
+          [
+            "Dấu hiệu",
+            "always, usually, often, every…, once a week",
+            "now, at the moment, this week, these days, Look!"
+          ],
+          [
+            "Nơi ở",
+            "_I **live** in Hanoi._\nSống lâu dài",
+            "_I**'m living** in Hanoi._\nỞ tạm một thời gian"
+          ],
+          [
+            "Công việc",
+            "_She **works** at a school._\nNghề của cô ấy",
+            "_She**'s working** at a café this summer._\nViệc làm tạm"
+          ],
+          [
+            "always",
+            "_He **always calls** on Sunday._\nThói quen (trung tính)",
+            "_He**'s always calling** at night._\nPhàn nàn"
+          ]
+        ]
+      },
+      {
+        "title": "Động từ đổi nghĩa khi chia tiếp diễn",
+        "columns": [
+          "Động từ",
+          "Hiện tại đơn (trạng thái)",
+          "Tiếp diễn (hành động)"
+        ],
+        "rows": [
+          [
+            "think",
+            "_I **think** he's honest._\ncho rằng",
+            "_I**'m thinking** about calling him._\nđang cân nhắc"
+          ],
+          [
+            "have",
+            "_She **has** two brothers._\ncó",
+            "_She**'s having** lunch._\nđang ăn"
+          ],
+          [
+            "see",
+            "_I **see** what you mean._\nhiểu",
+            "_I**'m seeing** a dentist today._\nhẹn gặp"
+          ],
+          [
+            "look",
+            "_You **look** tired._\ntrông có vẻ",
+            "_I**'m looking** at the photos._\nđang nhìn"
+          ]
+        ]
+      },
+      {
+        "title": "Phát âm đuôi -s / -es (cần cho phần Nói)",
+        "columns": [
+          "Đọc là",
+          "Khi từ kết thúc bằng âm",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "/s/",
+            "/p/, /t/, /k/, /f/, /θ/",
+            "stops, gets, works, laughs, months"
+          ],
+          [
+            "/ɪz/",
+            "/s/, /z/, /ʃ/, /ʒ/, /tʃ/, /dʒ/",
+            "misses, rises, washes, watches, changes"
+          ],
+          [
+            "/z/",
+            "Các âm còn lại (nguyên âm và phụ âm rung)",
+            "goes, plays, lives, calls, needs"
+          ]
+        ]
       }
     ]
   },
@@ -194,31 +370,49 @@
     "anchor": "qua-khu-don-vs-qua-khu-tiep-dien",
     "summary": "Quá khứ đơn cho hành động đã hoàn tất (thường là chuỗi sự kiện chính); quá khứ tiếp diễn cho hành động đang diễn ra tại một thời điểm trong quá khứ, làm bối cảnh hoặc bị một hành động khác cắt ngang (when/while).",
     "source": "English Grammar Profile: past continuous for background & interrupted actions (A2–B1), while + past continuous (B1)",
-    "intro": "Khi kể chuyện (Speaking Part 1–3, hay thư kể chuyện ở Writing Task 1), bạn cần hai lớp thông tin: **bối cảnh** (chuyện gì đang diễn ra) và **sự kiện chính** (chuyện gì xảy ra). Tiếng Việt dùng _đang_ / _thì_ để phân biệt, tiếng Anh dùng hai thì khác nhau.",
+    "intro": "Cả hai thì đều nói về **quá khứ**. **Quá khứ đơn** kể một việc đã **xong hẳn** — nhìn việc đó như một điểm trọn vẹn. **Quá khứ tiếp diễn** cho thấy một việc **đang dở dang** tại một lúc nào đó — như đang quay chậm. Khi kể chuyện (Speaking, thư Task 1), quá khứ tiếp diễn dựng **bối cảnh**, quá khứ đơn kể **sự kiện chính**: _It **was raining** (bối cảnh) when I **met** her (sự kiện)._",
     "forms": [
       {
-        "label": "Quá khứ đơn",
-        "pattern": "S + V-ed / V2 · S + did not + V · Did + S + V?"
+        "label": "Quá khứ đơn — động từ thường",
+        "pattern": "(+) S + V-ed / V2 → _We **visited** my grandma._ · (−) S + did not (didn't) + V → _I **didn't see** him._ · (?) Did + S + V? → _**Did** you **call** her?_"
+      },
+      {
+        "label": "Quá khứ đơn — to be",
+        "pattern": "(+) I/He/She/It + **was**; You/We/They + **were** · (−) wasn't / weren't · (?) Was / Were + S…? → _**Were** you at home?_"
+      },
+      {
+        "label": "Quy tắc thêm -ed (động từ có quy tắc)",
+        "pattern": "Phần lớn thêm **-ed**: talk → talked · Tận cùng **-e** thêm **-d**: love → loved · Phụ âm + y → **-ied**: study → studied · Từ một âm tiết (hoặc nhấn âm cuối) dạng nguyên âm + phụ âm (trừ w, x, y) thì gấp đôi: stop → stopped, prefer → preferred (nhưng visit → visited) · Bất quy tắc phải thuộc: go → went, meet → met, take → took"
       },
       {
         "label": "Quá khứ tiếp diễn",
-        "pattern": "S + was/were + V-ing · S + was/were not + V-ing · Was/Were + S + V-ing?"
+        "pattern": "(+) S + was/were + V-ing → _I **was cooking** at 7._ · (−) S + was/were + not + V-ing → _They **weren't listening**._ · (?) Was/Were + S + V-ing? → _**Were** you **sleeping**?_"
       },
       {
-        "label": "Bị cắt ngang",
-        "pattern": "S + was/were + V-ing + when + S + V2  ·  While + S + was/were + V-ing, S + V2"
+        "label": "Kết hợp ① — việc đang diễn ra thì việc khác chen vào",
+        "pattern": "S + was/were + V-ing **when** S + V2 → _I **was walking** home **when** my phone **rang**._ · **While** S + was/were + V-ing, S + V2 → _**While** I **was walking** home, my phone **rang**._"
       },
       {
-        "label": "Hai việc song song",
-        "pattern": "While + S + was/were + V-ing, S + was/were + V-ing"
+        "label": "Kết hợp ② — hai việc song song",
+        "pattern": "**While** S + was/were + V-ing, S + was/were + V-ing → _**While** Mum **was cooking**, Dad **was reading**._"
+      },
+      {
+        "label": "Câu hỏi có từ để hỏi (Wh-)",
+        "pattern": "Wh- + did + S + V? → _**When did** you **meet** him?_ · Wh- + was/were + S + V-ing? → _**What were** you **doing** at 8?_ · Hỏi về chủ ngữ thì **không** dùng did: _**Who called** you?_"
+      },
+      {
+        "label": "Trả lời ngắn",
+        "pattern": "_Did you see him?_ → _Yes, I **did**. / No, I **didn't**._ · _Were they sleeping?_ → _Yes, they **were**. / No, they **weren't**._"
       }
     ],
     "usage": [
-      "**Quá khứ đơn**: hành động hoàn tất tại thời điểm xác định, hoặc chuỗi hành động nối tiếp nhau: _I met Hoa, we talked for an hour, and then we exchanged numbers._",
-      "**Quá khứ tiếp diễn**: hành động đang diễn ra tại một thời điểm cụ thể: _At 8 p.m. yesterday, we were having dinner with my in-laws._",
-      "**Hành động dài bị hành động ngắn cắt ngang**: việc dài → quá khứ tiếp diễn; việc ngắn chen vào → quá khứ đơn.",
-      "**when** thường đi với hành động ngắn (quá khứ đơn); **while** thường đi với hành động kéo dài (quá khứ tiếp diễn).",
-      "Quá khứ tiếp diễn dùng để **dựng bối cảnh** ở đầu câu chuyện: _It was raining and everyone was rushing home…_"
+      "**Quá khứ đơn ① — việc đã xong tại thời điểm xác định:** _I **met** my best friend in 2019._ Hay đi với: yesterday, last week, in 2019, two days ago, when I was a child.",
+      "**Quá khứ đơn ② — chuỗi việc nối tiếp nhau:** _I **got** home, **had** dinner and **went** to bed._ (xong việc này mới đến việc kia)",
+      "**Quá khứ đơn ③ — thói quen hoặc trạng thái trong quá khứ:** _We **played** football every afternoon._ _He **was** very shy._",
+      "**Quá khứ tiếp diễn ① — đang diễn ra tại một mốc giờ cụ thể:** _**At 8 p.m. yesterday**, we **were having** dinner._ (lúc 8 giờ bữa ăn đang dở)",
+      "**Quá khứ tiếp diễn ② — việc dài bị việc ngắn cắt ngang:** việc dài chia tiếp diễn, việc ngắn chia quá khứ đơn.",
+      "**Quá khứ tiếp diễn ③ — dựng bối cảnh mở đầu câu chuyện:** _The sun **was shining** and people **were walking** along the lake._",
+      "**Động từ trạng thái** vẫn không chia tiếp diễn: _I **knew** the answer_ (không nói “I was knowing”)."
     ],
     "examples": [
       {
@@ -325,6 +519,293 @@
         "theoryTags": [
           "EN-GR-PAST-SIMPLE-CONT"
         ]
+      },
+      {
+        "id": "u01-tq24",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "___ you the good news yesterday? — My sister did.",
+        "options": [
+          "Who told",
+          "Who did tell",
+          "Who did told",
+          "Who was tell"
+        ],
+        "answer": 0,
+        "explanation": "Hỏi về **chủ ngữ** thì không dùng _did_: _**Who told** you…?_",
+        "theoryTags": [
+          "EN-GR-PAST-SIMPLE-CONT"
+        ]
+      },
+      {
+        "id": "u01-tq25",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Đuôi -ed trong từ nào được đọc là /ɪd/?",
+        "options": [
+          "talked",
+          "called",
+          "visited",
+          "watched"
+        ],
+        "answer": 2,
+        "explanation": "Động từ kết thúc bằng âm /t/ hoặc /d/ (_visit_) thì -ed đọc là **/ɪd/**.",
+        "theoryTags": [
+          "EN-GR-PAST-SIMPLE-CONT"
+        ]
+      },
+      {
+        "id": "u01-tq26",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "We lost touch after school, but I ___ (keep) all her letters.",
+        "accepted": [
+          "kept"
+        ],
+        "explanation": "_keep_ là động từ bất quy tắc: keep – **kept** – kept.",
+        "theoryTags": [
+          "EN-GR-PAST-SIMPLE-CONT"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "So sánh quá khứ đơn và quá khứ tiếp diễn",
+        "columns": [
+          "Tiêu chí",
+          "Quá khứ đơn",
+          "Quá khứ tiếp diễn"
+        ],
+        "rows": [
+          [
+            "Cách nhìn",
+            "Việc đã xong, trọn vẹn",
+            "Việc đang dở dang lúc đó"
+          ],
+          [
+            "Cấu trúc",
+            "S + V-ed / V2",
+            "S + was/were + V-ing"
+          ],
+          [
+            "Dấu hiệu",
+            "yesterday, ago, last…, in 2019",
+            "at 8 p.m. yesterday, at that time, while, all evening"
+          ],
+          [
+            "Vai trò khi kể",
+            "Sự kiện chính, việc chen vào",
+            "Bối cảnh, việc đang diễn ra"
+          ],
+          [
+            "Ví dụ",
+            "_I **cooked** dinner last night._\nĐã nấu xong",
+            "_I **was cooking** at 7 last night._\nLúc 7 giờ đang nấu"
+          ]
+        ]
+      },
+      {
+        "title": "Cùng câu, khác thì → khác trình tự sự việc",
+        "columns": [
+          "Câu",
+          "Việc nào trước?",
+          "Nghĩa"
+        ],
+        "rows": [
+          [
+            "_When I arrived, they **were having** dinner._",
+            "Họ ăn **trước** khi tôi đến",
+            "Tôi đến thì họ đang ăn dở"
+          ],
+          [
+            "_When I arrived, they **had** dinner._",
+            "Tôi đến **trước**, rồi mới ăn",
+            "Tôi đến xong họ mới ăn"
+          ]
+        ]
+      },
+      {
+        "title": "when và while",
+        "columns": [
+          "Từ nối",
+          "Thường đi với",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "when",
+            "Việc ngắn, xảy ra tức thì (quá khứ đơn)",
+            "_…**when** the phone **rang**._"
+          ],
+          [
+            "while",
+            "Việc kéo dài (quá khứ tiếp diễn)",
+            "_**While** I **was studying**,…_"
+          ]
+        ]
+      },
+      {
+        "title": "Phát âm đuôi -ed (cần cho phần Nói)",
+        "columns": [
+          "Đọc là",
+          "Khi động từ kết thúc bằng âm",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "/ɪd/",
+            "/t/ hoặc /d/",
+            "wanted, visited, needed, decided"
+          ],
+          [
+            "/t/",
+            "Phụ âm vô thanh khác /t/: /p/, /k/, /f/, /θ/, /s/, /ʃ/, /tʃ/",
+            "stopped, talked, laughed, missed, washed, watched"
+          ],
+          [
+            "/d/",
+            "Các âm còn lại",
+            "called, lived, played, moved, enjoyed"
+          ]
+        ]
+      },
+      {
+        "title": "Động từ bất quy tắc hay dùng khi kể về gia đình, bạn bè",
+        "columns": [
+          "Nguyên mẫu",
+          "Quá khứ (V2)",
+          "Nghĩa"
+        ],
+        "rows": [
+          [
+            "be",
+            "was / were",
+            "thì, là, ở"
+          ],
+          [
+            "become",
+            "became",
+            "trở thành"
+          ],
+          [
+            "bring",
+            "brought",
+            "mang đến"
+          ],
+          [
+            "come",
+            "came",
+            "đến"
+          ],
+          [
+            "fall",
+            "fell",
+            "ngã; _fall out_: cãi nhau"
+          ],
+          [
+            "feel",
+            "felt",
+            "cảm thấy"
+          ],
+          [
+            "find",
+            "found",
+            "tìm thấy"
+          ],
+          [
+            "get",
+            "got",
+            "nhận, trở nên"
+          ],
+          [
+            "give",
+            "gave",
+            "cho, tặng"
+          ],
+          [
+            "go",
+            "went",
+            "đi"
+          ],
+          [
+            "grow",
+            "grew",
+            "lớn lên"
+          ],
+          [
+            "have",
+            "had",
+            "có"
+          ],
+          [
+            "keep",
+            "kept",
+            "giữ; _keep in touch_"
+          ],
+          [
+            "know",
+            "knew",
+            "biết, quen"
+          ],
+          [
+            "leave",
+            "left",
+            "rời đi"
+          ],
+          [
+            "lose",
+            "lost",
+            "mất; _lose touch_"
+          ],
+          [
+            "make",
+            "made",
+            "làm, tạo; _make friends_"
+          ],
+          [
+            "meet",
+            "met",
+            "gặp"
+          ],
+          [
+            "say",
+            "said",
+            "nói"
+          ],
+          [
+            "see",
+            "saw",
+            "thấy, gặp"
+          ],
+          [
+            "spend",
+            "spent",
+            "dành (thời gian)"
+          ],
+          [
+            "take",
+            "took",
+            "lấy, đưa đi"
+          ],
+          [
+            "tell",
+            "told",
+            "kể, bảo"
+          ],
+          [
+            "think",
+            "thought",
+            "nghĩ"
+          ],
+          [
+            "write",
+            "wrote",
+            "viết"
+          ]
+        ]
       }
     ]
   },
@@ -337,31 +818,38 @@
     "anchor": "used-to-would-be-used-to",
     "summary": "used to + V và would + V nói về thói quen trong quá khứ nay không còn (would không dùng với động từ trạng thái). be used to + V-ing/N = đã quen với; get used to + V-ing/N = dần quen với.",
     "source": "English Grammar Profile: used to (A2–B1), would for past habits (B1–B2), be/get used to + -ing (B2)",
-    "intro": "Ba cấu trúc nhìn giống nhau nhưng khác hẳn nghĩa và dạng động từ phía sau. Đây là cặp 'phân biệt' kinh điển và là cấu trúc rất tiện khi nói về bản thân, gia đình, tuổi thơ — chủ đề quen thuộc của VSTEP Speaking Part 1 và thư thân mật Task 1.",
+    "intro": "Ba nhóm này nhìn giống nhau vì đều có chữ _used_, nhưng nghĩa khác hẳn. **used to + V** nói về **quá khứ đã khác bây giờ** (trước đây thì có, giờ không). **be used to + V-ing** nói về việc **đã quen** (không còn thấy lạ). **get used to + V-ing** nói về **quá trình làm quen**. Mẹo nhận biết: chỉ có **used to** đứng ngay sau chủ ngữ; hai cái còn lại luôn có **be** hoặc **get** phía trước.",
     "forms": [
       {
-        "label": "Thói quen/trạng thái trong quá khứ",
-        "pattern": "S + used to + V · S + didn't use to + V · Did + S + use to + V?"
+        "label": "used to + V (nguyên mẫu)",
+        "pattern": "(+) S + used to + V → _I **used to walk** to school._ · (−) S + didn't use to + V → _I **didn't use to like** him._ · (?) Did + S + use to + V? → _**Did** you **use to** live here?_ · Lưu ý: sau **did / didn't** viết **use to** (không có d)"
       },
       {
-        "label": "Hành động lặp lại trong quá khứ",
-        "pattern": "S + would + V (chỉ với động từ hành động)"
+        "label": "would + V (kể lại việc lặp đi lặp lại)",
+        "pattern": "S + would (’d) + V → _Every summer we **would swim** in the river._ · Chỉ dùng với động từ **hành động**, không dùng với be, have (có), live, like, know"
       },
       {
-        "label": "Đã quen với",
-        "pattern": "S + am/is/are/was/were (not) used to + V-ing / N"
+        "label": "be used to + V-ing / danh từ",
+        "pattern": "(+) S + am/is/are/was/were used to + V-ing / N → _I**'m used to living** alone._ · (−) → _She **isn't used to** the noise._ · (?) → _**Are** you **used to getting** up early?_"
       },
       {
-        "label": "Dần quen với",
-        "pattern": "S + get/got/is getting/will get used to + V-ing / N"
+        "label": "get used to + V-ing / danh từ",
+        "pattern": "S + get / got / am getting / will get used to + V-ing / N → _You**'ll get used to** the new job._ · Chia **get** theo thì cần dùng"
+      },
+      {
+        "label": "Phát âm",
+        "pattern": "**used to** (đã từng / quen với) đọc là /ˈjuːst tə/, âm **s** · Động từ **use** (sử dụng) và **used** (đã sử dụng) đọc âm **z**: /juːz/, /juːzd/ · _I **used** /juːzd/ a map._ khác _I **used to** /ˈjuːst tə/ live there._"
       }
     ],
     "usage": [
-      "**used to + V**: điều từng đúng/thường xảy ra trong quá khứ và **nay không còn** — dùng được cho cả hành động (_I used to walk to school_) lẫn trạng thái (_We used to live in Hue_).",
-      "**would + V**: hành động lặp lại trong quá khứ, hay dùng khi kể kỷ niệm, thường sau khi đã mở đầu bằng used to. **Không** dùng would với động từ trạng thái (live, have, be, know, like…).",
-      "**be used to + V-ing / N**: đã quen, không còn thấy lạ hay khó: _I'm used to living alone._",
-      "**get used to + V-ing / N**: quá trình làm quen dần: _It took me months to get used to my new colleagues._",
-      "Sau **be/get used to**, _to_ là **giới từ** → theo sau là V-ing hoặc danh từ, KHÔNG phải động từ nguyên mẫu."
+      "**used to ① — thói quen cũ nay không còn:** _My dad **used to smoke**._ (giờ bỏ rồi)",
+      "**used to ② — tình trạng cũ nay đã khác:** _We **used to be** neighbours._ (giờ không còn là hàng xóm)",
+      "**would — kể kỷ niệm:** mở đầu bằng used to để nói rõ là chuyện xưa, rồi dùng would cho các hành động tiếp theo: _I **used to** stay with my grandma. She **would tell** me stories every night._",
+      "**be used to — đã quen:** việc từng lạ hoặc khó, giờ thấy bình thường: _Nurses **are used to working** at night._",
+      "**get used to — đang quen dần:** _It took me months to **get used to** my new colleagues._",
+      "Sau **be / get used to**, chữ **to** là **giới từ** → theo sau là **V-ing** hoặc **danh từ**: _used to **the weather**_, _used to **driving**_.",
+      "Không có **use to** ở hiện tại. Muốn nói thói quen hiện nay, dùng **usually**: _I **usually** walk to work._",
+      "**Dấu hiệu nhận biết:** _used to_ hay đi với when I was a child, in the past, but now…, anymore: _I **used to** be shy, **but now** I'm not._"
     ],
     "examples": [
       {
@@ -499,6 +987,104 @@
         "explanation": "_have a dog_ là **sở hữu (trạng thái)**, không phải hành động lặp lại → không dùng would. Chỉ được nói _we used to have a dog_.",
         "theoryTags": [
           "EN-GR-USED-TO"
+        ]
+      },
+      {
+        "id": "u01-tq27",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Trong câu “I used to live near my cousins.”, cụm _used to_ thường được đọc thế nào?",
+        "options": [
+          "/ˈjuːzd tuː/",
+          "/ˈjuːst tə/",
+          "/ʌst tə/",
+          "/juːz tə/"
+        ],
+        "answer": 1,
+        "explanation": "**used to** (đã từng) đọc với âm **s**: /ˈjuːst tə/. Âm z dành cho động từ _use_ nghĩa “sử dụng”.",
+        "theoryTags": [
+          "EN-GR-USED-TO"
+        ]
+      },
+      {
+        "id": "u01-tq28",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 1,
+        "prompt": "Did you ___ to share a room with your sister?",
+        "options": [
+          "used",
+          "using",
+          "be used",
+          "use"
+        ],
+        "answer": 3,
+        "explanation": "Sau **did** động từ trở về dạng không có d: _**Did** you **use to**…?_",
+        "theoryTags": [
+          "EN-GR-USED-TO"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "So sánh ba cấu trúc",
+        "columns": [
+          "Tiêu chí",
+          "used to + V",
+          "be used to + V-ing",
+          "get used to + V-ing"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "Trước đây từng…",
+            "Đã quen với…",
+            "Dần quen với…"
+          ],
+          [
+            "Thời gian",
+            "Chỉ quá khứ",
+            "Mọi thì",
+            "Mọi thì"
+          ],
+          [
+            "Sau đó là",
+            "Động từ nguyên mẫu",
+            "V-ing / danh từ",
+            "V-ing / danh từ"
+          ],
+          [
+            "Ví dụ",
+            "_I **used to live** alone._\nXưa sống một mình, nay không",
+            "_I**'m used to living** alone._\nĐang sống một mình và thấy bình thường",
+            "_I**'m getting used to living** alone._\nChưa quen hẳn, đang quen dần"
+          ]
+        ]
+      },
+      {
+        "title": "used to và would",
+        "columns": [
+          "Loại động từ",
+          "used to",
+          "would"
+        ],
+        "rows": [
+          [
+            "Hành động lặp lại (play, walk, visit)",
+            "✓ _We used to play chess._",
+            "✓ _We would play chess._"
+          ],
+          [
+            "Trạng thái (be, have, live, know)",
+            "✓ _I used to have long hair._",
+            "✗ “I would have long hair.”"
+          ],
+          [
+            "Việc chỉ xảy ra một lần",
+            "✗ (dùng quá khứ đơn)",
+            "✗ (dùng quá khứ đơn)"
+          ]
         ]
       }
     ]

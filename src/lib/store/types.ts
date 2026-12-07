@@ -128,6 +128,7 @@ export type CourseSettings = {
   newCardsPerDay: number;
   minutesPerDay: number;
   restDays?: number[]; // ngày nghỉ trong tuần (0 = Chủ nhật … 6 = Thứ bảy) — kế hoạch học bỏ qua
+  voice?: string; // giọng đọc bài Nghe (src/lib/audio/voices.ts)
 };
 
 export const DEFAULT_SETTINGS: CourseSettings = { newCardsPerDay: 20, minutesPerDay: 45 };

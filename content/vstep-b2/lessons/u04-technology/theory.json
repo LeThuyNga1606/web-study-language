@@ -8,41 +8,41 @@
     "anchor": "menh-de-quan-he-xac-dinh",
     "summary": "Mệnh đề quan hệ xác định (không có dấu phẩy) cho biết người/vật nào đang được nói tới: who/that (người), which/that (vật), whose (sở hữu), where (nơi chốn), when (thời gian). Khi đại từ là tân ngữ thì có thể bỏ; khi là chủ ngữ thì phải giữ.",
     "source": "English Grammar Profile: Relative clauses — defining (B1–B2)",
-    "intro": "Tiếng Việt dùng chữ “mà” (_cái điện thoại mà tôi mua_) và đặt mệnh đề phụ sau danh từ — gần giống tiếng Anh. Điểm khác là tiếng Anh phải **chọn đại từ theo danh từ đứng trước** (người hay vật) và **theo vai trò trong mệnh đề** (chủ ngữ, tân ngữ, sở hữu). Một lỗi cực kỳ phổ biến của người Việt là **nhắc lại đại từ/tân ngữ** (_the app which I use it_) vì tiếng Việt vẫn nói được “cái ứng dụng mà tôi dùng nó”.",
+    "intro": "**Mệnh đề quan hệ xác định** đứng ngay sau danh từ để cho biết bạn đang nói về **người nào, cái nào**. Bỏ nó đi thì ý bị mơ hồ, vì thế nó không được tách bằng dấu phẩy. Đại từ được chọn theo **danh từ đứng trước** (người, vật, nơi chốn) và theo **vai trò** của nó trong mệnh đề. Khác với tiếng Việt vẫn nói được _cái ứng dụng mà tôi dùng nó_, tiếng Anh không nhắc lại _it_ vì đại từ quan hệ đã giữ vai trò đó. Mẹo: sau đại từ là một chủ ngữ mới thì đại từ thường là tân ngữ và bỏ được.",
     "forms": [
       {
-        "label": "Người – chủ ngữ",
-        "pattern": "N (người) + who/that + V … (The engineer who designed the app …)"
+        "label": "Đại từ làm chủ ngữ (không bỏ)",
+        "pattern": "người + who/that + V → _the engineer **who designed** the app_ · vật + which/that + V → _a device **which monitors** sleep_"
       },
       {
-        "label": "Vật – chủ ngữ",
-        "pattern": "N (vật) + which/that + V … (A device which monitors your sleep …)"
-      },
-      {
-        "label": "Tân ngữ",
-        "pattern": "N + who(m)/which/that + S + V … — đại từ có thể BỎ (The phone (that) I bought …)"
+        "label": "Đại từ làm tân ngữ (bỏ được)",
+        "pattern": "người + (who/whom/that) + S + V → _the tutor **(that) I met**_ · vật + (which/that) + S + V → _the phone **(that) I bought**_"
       },
       {
         "label": "Sở hữu",
-        "pattern": "N + whose + N2 + V … (Users whose accounts were hacked …)"
+        "pattern": "N + whose + N2 + V → _users **whose accounts were** hacked_ · N + whose + N2 + S + V → _a man **whose app I use**_"
       },
       {
-        "label": "Nơi chốn / thời gian / lý do",
-        "pattern": "N + where / when / (the reason) why + S + V … (the lab where the robot was built; the day when I got my first phone)"
+        "label": "Nơi chốn, thời gian, lý do",
+        "pattern": "nơi + where + S + V → _the lab **where** it was built_ · thời gian + when + S + V → _the day **when** I got my phone_ · the reason + why + S + V → _the reason **why** people shop online_"
       },
       {
-        "label": "Giới từ",
-        "pattern": "the app (that) I told you about (thường ngày) / the app about which I told you (rất trang trọng)"
+        "label": "Vị trí giới từ",
+        "pattern": "Cuối mệnh đề (tự nhiên) → _the app (that) I told you **about**_ · Trước which/whom (rất trang trọng) → _the app **about which** I told you_ · Không đặt giới từ ngay trước that hoặc who"
+      },
+      {
+        "label": "Hòa hợp động từ",
+        "pattern": "Động từ chia theo danh từ đứng trước → _people who **use** it_ · Danh từ số ít → _a person who **uses** it_"
       }
     ],
     "usage": [
-      "**who** hoặc **that** cho người, **which** hoặc **that** cho vật. Trong văn viết trang trọng nên ưu tiên **who** (người) và **which** (vật); **that** phổ biến hơn trong nói.",
-      "Ưu tiên **that** (thay vì which) sau **all, everything, something, nothing, the only, the first, so sánh nhất** (nếu chỉ người vẫn dùng được who): _Everything that you see online is not true._, _the best app that I have ever used_.",
-      "**Bỏ được đại từ** khi nó là **tân ngữ** của động từ trong mệnh đề (sau đại từ là một chủ ngữ mới): _The tablet (that) she gave me is useless._ **Không bỏ được** khi nó là chủ ngữ (sau đại từ là động từ): _The tablet **that** broke yesterday …_",
-      "**whose** + danh từ thay cho tính từ sở hữu (his/her/their/its): _a company whose website crashes often_ — luôn có **danh từ** theo ngay sau _whose_.",
-      "**where** thay cho _in/at which_ (nơi chốn), **when** thay cho _on/in which_ (thời gian), **why** đứng sau _the reason_: _the day when I got my first smartphone_, _the reason why many people prefer online shopping_.",
-      "Mệnh đề xác định **không có dấu phẩy**; bỏ nó đi thì câu mất nghĩa vì không biết đang nói về ai/cái gì.",
-      "**Không** nhắc lại chủ ngữ/tân ngữ trong mệnh đề: đại từ quan hệ **đã đảm nhận vai trò** đó rồi."
+      "**① Chỉ rõ người:** _The students **who** use this app learn faster._ (Những sinh viên dùng ứng dụng này học nhanh hơn.)",
+      "**② Chỉ rõ vật:** _Software **which** blocks viruses is essential._ (Phần mềm chặn vi-rút là thiết yếu.)",
+      "**③ Sở hữu:** _a company **whose** website often crashes_ (công ty có trang web hay sập). Sau whose là danh từ.",
+      "**④ Nơi chốn, thời gian, lý do:** _the city **where** I work_ (thành phố nơi tôi làm việc), _the year **when** I graduated_ (năm tôi tốt nghiệp).",
+      "**⑤ Bỏ đại từ tân ngữ:** _The tablet **she gave me** is useful._ (Chiếc máy tính bảng cô ấy tặng tôi rất hữu ích.)",
+      "**that thường được ưa dùng** sau all, everything, something, nothing, the only, the first, so sánh nhất: _the best app **that** I have used_. Với người vẫn dùng được who.",
+      "**who hay that:** cả hai đúng cho người; văn viết trang trọng thường chọn who."
     ],
     "examples": [
       {
@@ -73,21 +73,7 @@
       {
         "text": "Everything that you post online can be seen by strangers.",
         "translation": "Mọi thứ bạn đăng lên mạng đều có thể bị người lạ nhìn thấy.",
-        "note": "Sau everything dùng that."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "who vs which vs that",
-        "text": "Người → **who** (hoặc that). Vật/con vật → **which** (hoặc that). **that** không bao giờ đi sau dấu phẩy (xem điểm Mệnh đề không xác định). Không dùng **what** làm đại từ quan hệ: _what_ = _the thing that_ (_What I need is a faster laptop_)."
-      },
-      {
-        "title": "who vs whose",
-        "text": "**who** thay cho **người** và đứng trước **động từ** (_the girl who won_). **whose** thay cho **sự sở hữu** và đứng trước **danh từ** (_the girl whose app won_). Mẹo: có thể thay bằng _his/her/their + N_ thì dùng whose."
-      },
-      {
-        "title": "which vs where",
-        "text": "_The lab where the robot was built_ = _the lab in which the robot was built_. Nếu dùng **which/that** thì phải có giới từ: _the lab (which) the robot was built **in**_. Không nói _the lab which the robot was built_ (thiếu giới từ)."
+        "note": "Sau everything thường dùng that, không dùng what."
       }
     ],
     "commonErrors": [
@@ -183,6 +169,129 @@
         "theoryTags": [
           "EN-GR-REL-DEFINING"
         ]
+      },
+      {
+        "id": "u04-tq18",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "This is the website ___ I usually download free e-books.",
+        "options": [
+          "which",
+          "whose",
+          "where",
+          "who"
+        ],
+        "answer": 2,
+        "explanation": "Sau chỗ trống đã đủ chủ ngữ, động từ, tân ngữ; _website_ là nơi diễn ra việc tải → **where** (= from which).",
+        "theoryTags": [
+          "EN-GR-REL-DEFINING"
+        ]
+      },
+      {
+        "id": "u04-tq19",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu “The man who fixed my laptop is very skilled”, có thể bỏ “who”.",
+        "answer": false,
+        "explanation": "_who_ đang làm **chủ ngữ** của _fixed_ nên không bỏ được.",
+        "theoryTags": [
+          "EN-GR-REL-DEFINING"
+        ]
+      },
+      {
+        "id": "u04-tq20",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "The programmer ___ app won the prize is only 19.",
+        "options": [
+          "whose",
+          "who",
+          "which",
+          "whom"
+        ],
+        "answer": 0,
+        "explanation": "Sau chỗ trống là danh từ _app_ thuộc về lập trình viên → **whose**.",
+        "theoryTags": [
+          "EN-GR-REL-DEFINING"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Chọn đại từ quan hệ",
+        "columns": [
+          "Danh từ trước",
+          "Chủ ngữ",
+          "Tân ngữ",
+          "Sở hữu"
+        ],
+        "rows": [
+          [
+            "Người",
+            "who, that",
+            "who, whom, that, hoặc bỏ",
+            "whose"
+          ],
+          [
+            "Vật",
+            "which, that",
+            "which, that, hoặc bỏ",
+            "whose"
+          ]
+        ]
+      },
+      {
+        "title": "who, whose, where, which",
+        "columns": [
+          "Từ",
+          "Sau nó là",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "who",
+            "động từ, hoặc S + V",
+            "_the girl **who won**_"
+          ],
+          [
+            "whose",
+            "danh từ",
+            "_the girl **whose app** won_"
+          ],
+          [
+            "where",
+            "S + V đã đủ ý",
+            "_the lab **where** we work_"
+          ],
+          [
+            "which",
+            "V, hoặc S + V còn thiếu tân ngữ",
+            "_the lab **which** we visited_"
+          ]
+        ]
+      },
+      {
+        "title": "where / when và giới từ + which",
+        "columns": [
+          "Cách ngắn",
+          "Tương đương",
+          "Lưu ý"
+        ],
+        "rows": [
+          [
+            "_the lab **where** it was built_",
+            "_the lab **in which** it was built_",
+            "Không nói “the lab which it was built”"
+          ],
+          [
+            "_the day **when** we met_",
+            "_the day **on which** we met_",
+            "Có thể bỏ when"
+          ]
+        ]
       }
     ]
   },
@@ -195,36 +304,40 @@
     "anchor": "menh-de-quan-he-khong-xac-dinh",
     "summary": "Mệnh đề không xác định chỉ thêm thông tin phụ về danh từ đã rõ nghĩa, được ngăn bằng dấu phẩy hai đầu. Dùng who, whom, which, whose, where, when — không dùng that, không được bỏ đại từ. , which còn có thể nói về cả mệnh đề đứng trước.",
     "source": "English Grammar Profile: Relative clauses — non-defining (B2)",
-    "intro": "Cách phân biệt: nếu bỏ mệnh đề đi mà **câu vẫn rõ nghĩa** (danh từ đã đủ xác định: tên riêng, vật duy nhất, hoặc đã có từ my/this/that) thì đó là mệnh đề **không xác định** và phải có **dấu phẩy**. Trong văn viết học thuật, kiểu mệnh đề này giúp thêm thông tin, nhận xét hoặc kết quả mà không phải tách thành câu mới — rất hợp với bài luận Task 2. Khi nói, ta **ngắt hơi** ở chỗ dấu phẩy.",
+    "intro": "**Mệnh đề quan hệ không xác định** chỉ **bổ sung thông tin** về một đối tượng đã rõ, như tên riêng hay vật duy nhất. Bỏ nó đi, câu chính vẫn đủ nghĩa, nên nó được tách bằng **dấu phẩy**. Khi đọc, ta ngắt hơi ở chỗ phẩy, giống như chen vào một lời giải thích. Nó khác loại xác định ở hai điểm: **không dùng that** và **không bỏ đại từ**. Loại này còn có _, which_ để nhận xét về cả ý đứng trước.",
     "forms": [
       {
         "label": "Người",
-        "pattern": "N, who + V …, / N, whom + S + V …, (trang trọng) / N, whose + N2 + V …,"
+        "pattern": "N, who + V, → _My cousin, **who works** in IT, is here._ · N, whom + S + V, (trang trọng) → _Mr An, **whom I met** in May, is a designer._ · N, whose + N2 + V, → _Lan, **whose blog** is popular, studies IT._"
       },
       {
         "label": "Vật",
-        "pattern": "N, which + V …, / N, which + S + V …,"
+        "pattern": "N, which + V, → _Python, **which is** easy to learn, is popular._ · N, which + S + V, → _My laptop, **which I bought** in 2022, is slow._"
       },
       {
-        "label": "Nơi chốn / thời gian",
-        "pattern": "Da Nang, where I grew up, … / In 2007, when the first iPhone was released, …"
+        "label": "Nơi chốn, thời gian",
+        "pattern": "N, where + S + V, → _Da Nang, **where I grew up**, is changing._ · N, when + S + V, → _In 2007, **when the iPhone appeared**, few expected this._"
       },
       {
-        "label": "Chỉ cả mệnh đề",
-        "pattern": "Mệnh đề chính, which + V … (She lost her phone, which upset her.)"
+        "label": "Chỉ cả mệnh đề trước",
+        "pattern": "Mệnh đề chính, which + V số ít → _She lost her phone, **which upset** her._"
       },
       {
-        "label": "Số lượng + giới từ (trang trọng)",
-        "pattern": "all / many / some / most / none + of which/whom + V … (He has 500 followers, most of whom he has never met.)"
+        "label": "Số lượng + of",
+        "pattern": "N, all/many/some/most/none + of whom + V → _The app has many users, **most of whom** are teens._ · N, all/many/some/most/none + of which + V → _I tried five apps, **none of which** was free._"
+      },
+      {
+        "label": "Vị trí dấu phẩy",
+        "pattern": "Mệnh đề giữa câu: có phẩy cả trước và sau · Mệnh đề cuối câu: một phẩy phía trước, kết thúc bằng dấu chấm"
       }
     ],
     "usage": [
-      "**Luôn có dấu phẩy** trước đại từ quan hệ và sau mệnh đề (nếu mệnh đề nằm giữa câu): _My laptop, which I bought in 2022, is already slow._",
-      "**Không dùng that** và **không bỏ đại từ** trong mệnh đề không xác định, kể cả khi đại từ là tân ngữ.",
-      "Dùng với **tên riêng**, vật duy nhất, hoặc danh từ đã có _my/your/this/that_: _Hanoi, which is the capital of Vietnam, …_; _My brother, who works in IT, …_ (anh/em duy nhất).",
-      "**, which** có thể chỉ **cả ý của mệnh đề trước**, mang nghĩa “điều đó/ việc đó”: _Many people check their phones in bed, which can damage their sleep._",
-      "**whom** (tân ngữ, trang trọng) và cấu trúc **many of whom / all of which** thường thấy trong văn viết: _The app has two million users, many of whom are teenagers._",
-      "Trong **Viết Task 2**, dùng mệnh đề không xác định để thêm **nhận xét, kết quả hay số liệu** sau luận điểm: _Online shopping, which has grown rapidly in recent years, saves customers time._"
+      "**① Bổ sung về tên riêng, vật duy nhất:** _Hanoi, **which is the capital**, has many start-ups._ (Hà Nội, vốn là thủ đô, có nhiều công ty khởi nghiệp.)",
+      "**② Bổ sung về đối tượng đã xác định** bằng my, this, that: _My mother, **who is 50**, loves video calls._ (Mẹ tôi, năm nay 50 tuổi, thích gọi video.)",
+      "**③ Nhận xét hoặc nêu hệ quả của cả ý trước:** _People use phones in bed, **which can damage** their sleep._ (Điều đó có thể hại giấc ngủ.)",
+      "**④ Nêu số liệu:** _The firm employs 3,000 people, **most of whom** work remotely._ (Phần lớn trong số đó làm từ xa.)",
+      "**⑤ Gộp câu trong bài luận:** _Online shopping, **which has grown** rapidly, saves time._",
+      "**Phát âm:** ngắt hơi nhẹ ở dấu phẩy và thường hạ giọng ở phần chen vào."
     ],
     "examples": [
       {
@@ -252,20 +365,6 @@
       {
         "text": "In 2007, when the first iPhone was released, few people expected such a big change.",
         "translation": "Năm 2007, khi chiếc iPhone đầu tiên ra mắt, ít ai ngờ có thay đổi lớn đến vậy."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "Xác định vs không xác định",
-        "text": "_Students who spend too much time online often sleep badly._ (chỉ **những** sinh viên nào — thông tin cần thiết, **không** phẩy) ≠ _Students, who spend too much time online, often sleep badly._ (**tất cả** sinh viên đều như vậy — thông tin phụ, **có** phẩy). Dấu phẩy thay đổi nghĩa!"
-      },
-      {
-        "title": "which (cả mệnh đề) vs which (một danh từ)",
-        "text": "_He bought a new phone, which was expensive._ — which = chiếc điện thoại. _He bought a new phone, which surprised everyone._ — which = việc anh ấy mua điện thoại mới. Khi **which chỉ cả mệnh đề**, động từ sau luôn chia số ít."
-      },
-      {
-        "title": "which vs that",
-        "text": "Sau dấu phẩy chỉ dùng **which**: _The laptop, which I use for work, is old._ ✓ — _The laptop, that I use for work, is old._ ✗. Ở mệnh đề xác định, which/that đổi chỗ được cho nhau."
       }
     ],
     "commonErrors": [
@@ -347,6 +446,124 @@
         "theoryTags": [
           "EN-GR-REL-NONDEFINING"
         ]
+      },
+      {
+        "id": "u04-tq21",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "The school has 40 computers, most of ___ are quite new.",
+        "options": [
+          "them",
+          "which",
+          "what",
+          "that"
+        ],
+        "answer": 1,
+        "explanation": "Nối hai mệnh đề sau dấu phẩy → **most of which**. Dùng _them_ sẽ thành hai câu chỉ dính nhau bằng dấu phẩy.",
+        "theoryTags": [
+          "EN-GR-REL-NONDEFINING"
+        ]
+      },
+      {
+        "id": "u04-tq22",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "My father, ___ hates technology, has finally bought a smartphone.",
+        "options": [
+          "that",
+          "which",
+          "whom",
+          "who"
+        ],
+        "answer": 3,
+        "explanation": "Chỉ người, làm chủ ngữ, sau dấu phẩy → **who**.",
+        "theoryTags": [
+          "EN-GR-REL-NONDEFINING"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Xác định và không xác định",
+        "columns": [
+          "Tiêu chí",
+          "Xác định",
+          "Không xác định"
+        ],
+        "rows": [
+          [
+            "Chức năng",
+            "Cho biết người/vật nào",
+            "Thêm thông tin"
+          ],
+          [
+            "Dấu phẩy",
+            "Không",
+            "Có"
+          ],
+          [
+            "that",
+            "Dùng được",
+            "Không dùng"
+          ],
+          [
+            "Bỏ đại từ tân ngữ",
+            "Được",
+            "Không được"
+          ],
+          [
+            "Ví dụ",
+            "_Students **who sleep little** feel tired._\nChỉ nhóm ngủ ít",
+            "_The students, **who sleep little**, feel tired._\nCả nhóm đang nói tới đều ngủ ít"
+          ]
+        ]
+      },
+      {
+        "title": "which chỉ cái gì?",
+        "columns": [
+          "Câu",
+          "which là",
+          "Cách nhận ra"
+        ],
+        "rows": [
+          [
+            "_He bought a phone, which was expensive._",
+            "chiếc điện thoại",
+            "Nói tính chất của vật"
+          ],
+          [
+            "_He bought a phone, which surprised us._",
+            "việc anh ấy mua",
+            "Hiểu là “điều đó”"
+          ]
+        ]
+      },
+      {
+        "title": "which, that, what",
+        "columns": [
+          "Từ",
+          "Dùng khi",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "which",
+            "sau danh từ, hoặc chỉ cả mệnh đề",
+            "_He was late, **which** annoyed her._"
+          ],
+          [
+            "that",
+            "mệnh đề xác định",
+            "_the app **that** I use_"
+          ],
+          [
+            "what",
+            "không có danh từ đứng trước",
+            "_**What** I need is time._"
+          ]
+        ]
       }
     ]
   },
@@ -359,37 +576,37 @@
     "anchor": "rut-gon-menh-de-quan-he",
     "summary": "Khi đại từ quan hệ là chủ ngữ, có thể rút gọn: bỏ đại từ + trợ động từ, giữ V-ing (chủ động), V-ed/V3 (bị động); dùng to V sau the first/last/only/so sánh nhất; hoặc bỏ cả who is/which is trước cụm giới từ/tính từ. Mệnh đề không xác định có thể rút thành cụm danh từ đồng vị.",
     "source": "English Grammar Profile: Reduced relative clauses / participle clauses (B2)",
-    "intro": "Rút gọn làm câu **ngắn gọn, tự nhiên** hơn, rất hay gặp trong văn viết học thuật và đề Đọc. Điều kiện cốt lõi: **đại từ quan hệ phải là chủ ngữ** của mệnh đề. Nếu đại từ là tân ngữ (_the app which I use_) thì không rút gọn mà **bỏ đại từ**. Quy tắc nhanh: **chủ động → V-ing; bị động → V-ed**.",
+    "intro": "**Rút gọn mệnh đề quan hệ** là bỏ đại từ quan hệ (và thường cả _be_), giữ lại phần mang thông tin để câu gọn hơn. Cách rút gọn thành V-ing, V3 hay to V quen thuộc nhất áp dụng khi **đại từ là chủ ngữ**. Muốn chọn dạng, hãy hỏi: danh từ **tự làm** hành động hay **bị tác động**? Tự làm thì dùng V-ing, bị tác động thì dùng V3. Nếu đại từ là tân ngữ thì chỉ bỏ đại từ, động từ giữ nguyên.",
     "forms": [
       {
         "label": "Chủ động → V-ing",
-        "pattern": "N + who/which + V … → N + V-ing … (The people who live in cities → The people living in cities)"
+        "pattern": "N + who/which + V → N + V-ing → _people who live in cities → people **living** in cities_ · N + not + V-ing (phủ định) → _users **not having** an account_"
       },
       {
-        "label": "Bị động → V-ed (V3)",
-        "pattern": "N + who/which + be + V3 … → N + V3 … (Apps which are designed for kids → Apps designed for kids)"
+        "label": "Bị động → V3",
+        "pattern": "N + who/which + be + V3 → N + V3 → _apps which are designed for kids → apps **designed** for kids_ · N + being + V3 (đang được làm) → _the system **being tested** now_ · N + not + V3 (phủ định) → _files **not saved** yesterday_"
       },
       {
         "label": "Bỏ who/which + be",
-        "pattern": "N + who/which + be + adj / prep phrase / N → N + adj / prep phrase (The girl who is in the red shirt → The girl in the red shirt)"
+        "pattern": "N + cụm giới từ → _the laptop **on the desk**_ · N + cụm tính từ → _students **interested in** technology_"
       },
       {
         "label": "to V",
-        "pattern": "the first/second/last/only/best + N + to V (She was the first student to build a robot.)"
+        "pattern": "the first/last/only + N + to V → _the first student **to build** a robot_ · so sánh nhất + N + to V → _the youngest person **to win**_ · to be + V3 (bị động) → _the first woman **to be chosen**_"
       },
       {
         "label": "Cụm đồng vị",
-        "pattern": "N, who/which is + N2, … → N, N2, … (Tim, who is a software engineer, → Tim, a software engineer,)"
+        "pattern": "N, who/which is + cụm danh từ, → N, cụm danh từ, → _Tim, **a software engineer**, works here._"
       }
     ],
     "usage": [
-      "**V-ing** thay mệnh đề **chủ động** có nghĩa **đang/thường xuyên** (không phải một việc đã xong): _the students using this software_ = _the students who use / are using this software_.",
-      "**V-ed (V3)** thay mệnh đề **bị động**: _a message sent last night_ = _a message which was sent last night_; _products made in Vietnam_.",
-      "Với **động từ chỉ trạng thái hoặc thói quen** (live, work, have…) vẫn rút được bằng V-ing: _people living in big cities_, _employees working remotely_.",
-      "Sau **the first, the second, the last, the only, so sánh nhất** thường rút thành **to V**: _the first company to launch a 5G phone_.",
-      "Có thể **bỏ who is/which is** khi theo sau là **cụm giới từ hoặc tính từ**: _the laptop on the desk_, _students interested in technology_.",
-      "Mệnh đề **không xác định** rút gọn vẫn giữ dấu phẩy: _My sister, working as a programmer, …_; _Hanoi, the capital of Vietnam, …_",
-      "Trong **Viết Task 2**, cụm rút gọn giúp tránh lặp _who/which_ và làm câu gọn: _Children spending hours on games_, _a child sharing personal information with strangers_, _time spent in front of a screen_."
+      "**① V-ing cho hành động chủ động** đang diễn ra, lặp lại hoặc là trạng thái: _the man **sitting** there_ (người đàn ông đang ngồi đó), _people **living** in big cities_.",
+      "**② V3 cho nghĩa bị động:** _a message **sent** last night_ (tin nhắn được gửi tối qua). Có mốc quá khứ vẫn dùng V3 được.",
+      "**③ to V** sau the first, the last, the only, so sánh nhất: _the first company **to launch** a 5G phone_ (công ty đầu tiên ra mắt điện thoại 5G).",
+      "**④ Cụm giới từ, tính từ:** _the files **in this folder**_, _the seats **available**_.",
+      "**⑤ Đồng vị:** _Hanoi, **the capital of Vietnam**, is growing fast._ (Giữ dấu phẩy.)",
+      "**Cẩn thận:** một việc đã xong, chỉ xảy ra một lần (_the man who won the prize last year_) thường không rút thành V-ing; hãy giữ nguyên mệnh đề.",
+      "**Trong bài luận:** _children **spending** hours online_, _time **spent** in front of a screen_."
     ],
     "examples": [
       {
@@ -419,20 +636,6 @@
         "text": "Python, a programming language first released in 1991, is popular among beginners.",
         "translation": "Python, một ngôn ngữ lập trình được phát hành lần đầu năm 1991, rất phổ biến với người mới học.",
         "note": "Cụm đồng vị + rút gọn bị động (released…)."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "V-ing vs V-ed",
-        "text": "Danh từ **tự làm** hành động → **V-ing**: _the robot cleaning the house_ (robot dọn nhà). Danh từ **bị tác động** → **V-ed**: _the house cleaned by the robot_ (ngôi nhà được robot dọn). Hỏi: “danh từ làm hay bị làm?”"
-      },
-      {
-        "title": "Rút gọn vs bỏ đại từ",
-        "text": "**Chủ ngữ** → có thể rút gọn: _the man who lives next door_ → _the man living next door_. **Tân ngữ** → chỉ bỏ đại từ, KHÔNG thêm V-ing: _the book which I read_ → _the book I read_ (không phải _the book reading_)."
-      },
-      {
-        "title": "Việc đã xong vs việc đang/thường xảy ra",
-        "text": "_The man who won the lottery_ (việc đã xong, một lần) **không** rút thành _the man winning the lottery_ (nghĩa là đang trúng?). Dạng V-ing chỉ hợp khi hành động **đang diễn ra hoặc lặp lại/trạng thái**: _people living in cities_, _a device monitoring your sleep_."
       }
     ],
     "commonErrors": [
@@ -481,7 +684,7 @@
         "answer": 0,
         "optionNotes": {
           "1": "Câu đã có động từ chính _contained_; _was sent_ sẽ tạo hai động từ chính liền nhau, sai cấu trúc (trừ khi có who/which).",
-          "2": "_to send_ chỉ dùng sau the first/last/only…, không hợp ở đây.",
+          "2": "_to send_ mang nghĩa “để gửi / cần gửi”, không hợp với email đã được gửi hôm qua.",
           "3": "_sending_ là chủ động — email không tự gửi đi; nó **được gửi**."
         },
         "explanation": "Rút gọn từ _the email **which was sent** to all staff yesterday_ → bị động → **V-ed (sent)**.",
@@ -522,6 +725,119 @@
         "explanation": "Sai. _who won … last year_ là **việc đã xong một lần** trong quá khứ; V-ing diễn tả việc **đang diễn ra hoặc thường xuyên** nên làm đổi nghĩa. Giữ nguyên: _The man who won the lottery last year…_",
         "theoryTags": [
           "EN-GR-REL-REDUCED"
+        ]
+      },
+      {
+        "id": "u04-tq23",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "The new system ___ at the moment will replace the old software.",
+        "options": [
+          "testing",
+          "to testing",
+          "being tested",
+          "is tested"
+        ],
+        "answer": 2,
+        "explanation": "Hệ thống **đang được** thử → **being + V3**.",
+        "theoryTags": [
+          "EN-GR-REL-REDUCED"
+        ]
+      },
+      {
+        "id": "u04-tq24",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Neil Armstrong was the first person ___ on the Moon.",
+        "options": [
+          "to walk",
+          "walk",
+          "walks",
+          "to walking"
+        ],
+        "answer": 0,
+        "explanation": "Sau **the first + danh từ** dùng **to V**.",
+        "theoryTags": [
+          "EN-GR-REL-REDUCED"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Các cách rút gọn",
+        "columns": [
+          "Đầy đủ",
+          "Rút gọn",
+          "Quy tắc"
+        ],
+        "rows": [
+          [
+            "_the man who **lives** here_",
+            "_the man **living** here_",
+            "chủ động → V-ing"
+          ],
+          [
+            "_the car which **was made** here_",
+            "_the car **made** here_",
+            "bị động → V3"
+          ],
+          [
+            "_the girl who **is in** red_",
+            "_the girl **in** red_",
+            "bỏ who + be"
+          ],
+          [
+            "_the only one who **knew**_",
+            "_the only one **to know**_",
+            "the only → to V"
+          ],
+          [
+            "_Tim, who **is** a coder,_",
+            "_Tim, a coder,_",
+            "đồng vị"
+          ]
+        ]
+      },
+      {
+        "title": "V-ing và V3",
+        "columns": [
+          "Tiêu chí",
+          "V-ing",
+          "V3"
+        ],
+        "rows": [
+          [
+            "Danh từ",
+            "Tự làm hành động",
+            "Chịu tác động"
+          ],
+          [
+            "Ví dụ",
+            "_the robot **cleaning** the house_",
+            "_the house **cleaned** by the robot_"
+          ]
+        ]
+      },
+      {
+        "title": "Rút gọn hay bỏ đại từ?",
+        "columns": [
+          "Vai trò đại từ",
+          "Cách làm",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Chủ ngữ",
+            "Rút gọn",
+            "_the man who lives here → the man **living** here_"
+          ],
+          [
+            "Tân ngữ",
+            "Chỉ bỏ đại từ",
+            "_the book which I read → the book **I read**_"
+          ]
         ]
       }
     ]
@@ -824,16 +1140,6 @@
         "translation": "Tóm lại, dù điện thoại thông minh mang lại cơ hội học tập quý giá, rủi ro đối với trẻ nhỏ là đáng kể."
       }
     ],
-    "contrasts": [
-      {
-        "title": "Advantages–disadvantages vs Discuss both views vs Opinion",
-        "text": "**Advantages–disadvantages**: bàn **lợi/hại** của một xu hướng, thường có quan điểm ở kết. **Discuss both views**: bàn **hai quan điểm** trái ngược của người khác rồi nêu ý kiến mình. **Opinion** (agree/disagree): trình bày **một lập trường** xuyên suốt. Đọc kỹ câu lệnh để chọn đúng dạng."
-      },
-      {
-        "title": "Ý đúng vs ý chung chung",
-        "text": "Chung chung: _Technology is good because it is useful._ Cụ thể: _Online banking saves customers time because they can pay bills from home instead of queuing at a branch._ Luôn thêm **lý do hoặc ví dụ**."
-      }
-    ],
     "commonErrors": [
       {
         "wrong": "Chỉ viết ưu điểm hoặc để phần nhược điểm 1–2 câu.",
@@ -922,6 +1228,50 @@
         "explanation": "Hai vế nêu **lợi ích** rồi **rủi ro** → từ nối **đối lập**: **However**.",
         "theoryTags": [
           "EN-WR-T2-ADV-DISADV"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Ba dạng đề luận",
+        "columns": [
+          "Dạng",
+          "Bàn về",
+          "Ý kiến riêng"
+        ],
+        "rows": [
+          [
+            "Advantages and disadvantages",
+            "Lợi và hại của một xu hướng",
+            "Thường nêu ở kết bài, tùy câu lệnh"
+          ],
+          [
+            "Discuss both views",
+            "Hai quan điểm trái ngược",
+            "Nêu khi đề yêu cầu"
+          ],
+          [
+            "Agree or disagree",
+            "Một nhận định",
+            "Lập trường nhất quán xuyên suốt"
+          ]
+        ]
+      },
+      {
+        "title": "Ý chung chung và ý cụ thể",
+        "columns": [
+          "Loại",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Chung chung",
+            "_Technology is good because it is useful._"
+          ],
+          [
+            "Cụ thể",
+            "_Online banking saves customers time because they can pay bills from home._"
+          ]
         ]
       }
     ]
