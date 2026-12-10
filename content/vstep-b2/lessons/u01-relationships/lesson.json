@@ -7,6 +7,200 @@
     "Tìm ý chính của đoạn văn và bài đọc VSTEP, loại được phương án quá hẹp, quá rộng.",
     "Viết email thân mật VSTEP Task 1 (≥120 từ) trả lời đủ mọi yêu cầu của đề, đúng giọng văn."
   ],
+  "mindmap": {
+    "center": "Các mối quan hệ",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Hòa hợp, bất hòa",
+            "children": [
+              "get on (well) with",
+              "fall out (with)",
+              "have an argument (with)",
+              "make up (with)"
+            ]
+          },
+          {
+            "text": "Tin cậy, liên lạc",
+            "children": [
+              "look up to",
+              "rely on",
+              "confide in",
+              "keep in touch (with)",
+              "lose touch (with)"
+            ]
+          },
+          {
+            "text": "Tính cách",
+            "children": [
+              "trustworthy",
+              "reliable",
+              "supportive",
+              "considerate",
+              "self-centred"
+            ]
+          },
+          {
+            "text": "Gia đình",
+            "children": [
+              "close-knit",
+              "extended family",
+              "generation gap",
+              "upbringing",
+              "sibling rivalry"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Thì hiện tại và quá khứ",
+        "nodes": [
+          {
+            "text": "Hiện tại đơn: S + V / V-s,es",
+            "children": [
+              "thói quen, sự thật, lâu dài",
+              "lịch trình cố định",
+              "I call my parents every weekend."
+            ]
+          },
+          {
+            "text": "Hiện tại tiếp diễn: am/is/are + V-ing",
+            "children": [
+              "đang diễn ra, tạm thời",
+              "xu hướng đang thay đổi",
+              "kế hoạch đã sắp xếp",
+              "always + V-ing: phàn nàn"
+            ]
+          },
+          {
+            "text": "Quá khứ đơn: V-ed / V2",
+            "children": [
+              "việc đã xong, chuỗi sự việc",
+              "thói quen, trạng thái cũ"
+            ]
+          },
+          {
+            "text": "Quá khứ tiếp diễn: was/were + V-ing",
+            "children": [
+              "tại một mốc giờ, dựng bối cảnh",
+              "was walking when the phone rang",
+              "While A was V-ing, B was V-ing"
+            ]
+          },
+          {
+            "text": "Động từ trạng thái: ít dùng -ing",
+            "children": [
+              "know, understand, believe, belong"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "used to / would",
+        "nodes": [
+          {
+            "text": "used to + V",
+            "children": [
+              "thói quen, trạng thái nay không còn",
+              "didn’t use to / Did you use to…?"
+            ]
+          },
+          {
+            "text": "would + V",
+            "children": [
+              "hành động lặp lại trong quá khứ",
+              "không dùng với động từ trạng thái"
+            ]
+          },
+          {
+            "text": "be used to + V-ing/N",
+            "children": [
+              "đã quen; to là giới từ"
+            ]
+          },
+          {
+            "text": "get used to + V-ing/N",
+            "children": [
+              "dần quen"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Đọc tìm ý chính",
+        "nodes": [
+          {
+            "text": "Xem câu chủ đề",
+            "children": [
+              "câu đầu / câu cuối đoạn",
+              "sau However / But"
+            ]
+          },
+          {
+            "text": "Loại phương án",
+            "children": [
+              "quá hẹp, quá rộng",
+              "chép từ trong bài nhưng sai ý"
+            ]
+          },
+          {
+            "text": "Đáp án đúng",
+            "children": [
+              "bao quát cả bài",
+              "thường được paraphrase"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Viết Task 1: thư thân mật",
+        "nodes": [
+          {
+            "text": "Dàn bài 5 phần",
+            "children": [
+              "Chào: Hi Anna, / Dear Tom,",
+              "Mở: Thanks for your email.",
+              "Thân: mỗi gạch đầu dòng = 1 đoạn",
+              "Kết: Write back soon!",
+              "Best wishes, / Take care, + tên"
+            ]
+          },
+          {
+            "text": "Giọng thân mật",
+            "children": [
+              "viết tắt, cụm động từ",
+              "Anyway, By the way"
+            ]
+          },
+          {
+            "text": "Độ dài: ≥120 từ (nên 130–160)"
+          }
+        ]
+      },
+      {
+        "label": "Lỗi cần tránh",
+        "nodes": [
+          {
+            "text": "rely on, không phải rely in"
+          },
+          {
+            "text": "He works, không phải He work"
+          },
+          {
+            "text": "I’m used to getting up early",
+            "children": [
+              "sau be used to dùng V-ing"
+            ]
+          },
+          {
+            "text": "Không bỏ sót yêu cầu của đề"
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Hãy nghĩ về một người bạn hoặc người thân mà bạn rất thân. Hai người quen nhau như thế nào, và mối quan hệ đó đã thay đổi ra sao so với 5 năm trước? Thử nói 3–4 câu bằng tiếng Anh trước khi học bài.",
   "vocab": [
     { "id": "u01-v01", "word": "get on (well) with", "pos": "phr v", "ipa": "/ɡet ˈɒn wɪð/", "meaning": "hòa hợp, hợp tính với ai", "example": "I get on really well with my younger brother, even though we're very different.", "exampleTranslation": "Tôi rất hợp với em trai, dù hai anh em rất khác nhau.", "collocations": ["get on well with", "get on brilliantly with", "not get on with"] },

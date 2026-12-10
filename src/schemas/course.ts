@@ -112,10 +112,27 @@ export const ApplyTaskSchema = z.object({
 
 export type ApplyTask = z.infer<typeof ApplyTaskSchema>;
 
+/** Sơ đồ tư duy tổng hợp một bài: chủ đề → 3–6 nhánh → ý chính (có thể kèm ý con). */
+export const MindmapSchema = z.object({
+  center: z.string().min(1),
+  branches: z
+    .array(
+      z.object({
+        label: z.string().min(1),
+        nodes: z.array(z.object({ text: z.string().min(1), children: z.array(z.string().min(1)).max(5).default([]) })).min(1).max(7),
+      }),
+    )
+    .min(3)
+    .max(6),
+});
+
+export type Mindmap = z.infer<typeof MindmapSchema>;
+
 /** lesson.json — phần còn lại của bài (lý thuyết ở theory.json, bài tập ở exercises.json). */
 export const LessonSchema = z.object({
   id: z.string().min(1),
   objectives: z.array(z.string().min(1)).min(1),
+  mindmap: MindmapSchema.optional(),
   warmUp: z.string().optional(),
   vocab: z.array(VocabItemSchema).default([]),
   apply: z.array(ApplyTaskSchema).default([]),

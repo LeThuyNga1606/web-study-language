@@ -190,14 +190,6 @@
     ],
     "contrasts": [
       {
-        "title": "然后 · 后来",
-        "text": "**然后** dùng được cho cả chuyện đã qua và việc sắp làm (我们先吃饭，然后看电影). **后来** chỉ dùng cho quá khứ."
-      },
-      {
-        "title": "最后 · 终于",
-        "text": "**最后** chỉ vị trí cuối trong trình tự. **终于** nhấn rằng điều mong đợi sau nhiều cố gắng đã đến (终于找到了)."
-      },
-      {
         "title": "Tả tranh · Kể chuyện",
         "text": "“图片上有一个人，有一辆车” chỉ liệt kê. Kể chuyện nói được **nguyên nhân – hành động – kết quả**."
       }
@@ -273,6 +265,38 @@
           "ZH-ST-SPEAK-PICTURE-S4"
         ]
       }
+    ],
+    "tables": [
+      {
+        "title": "然后, 后来, 最后, 终于",
+        "columns": [
+          "Từ",
+          "Dùng để",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "然后",
+            "việc tiếp theo, cả quá khứ và sắp làm",
+            "先吃饭，然后看电影。"
+          ],
+          [
+            "后来",
+            "về sau, chỉ chuyện đã qua",
+            "后来他明白了。"
+          ],
+          [
+            "最后",
+            "vị trí cuối trong trình tự",
+            "最后我们回家了。"
+          ],
+          [
+            "终于",
+            "điều mong đợi đã đến",
+            "终于找到了！"
+          ]
+        ]
+      }
     ]
   },
   {
@@ -336,16 +360,7 @@
         "translation": "Tóm lại, tôi cho rằng làm việc có kế hoạch rất quan trọng."
       }
     ],
-    "contrasts": [
-      {
-        "title": "认为 · 以为",
-        "text": "**认为** là quan điểm của mình (我认为……). **以为** thường chỉ điều **tưởng lầm** (我以为今天是星期六). Đừng mở bài bằng 我以为."
-      },
-      {
-        "title": "首先 · 第一次",
-        "text": "**首先** dùng để xếp ý (trước hết). **第一次** là “lần đầu tiên” trong trải nghiệm."
-      }
-    ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "我以为大学生应该多运动。（ý muốn nói: tôi cho rằng）",
@@ -417,6 +432,38 @@
           "ZH-ST-SPEAK-OPINION-S4"
         ]
       }
+    ],
+    "tables": [
+      {
+        "title": "认为 và 以为; 首先 và 第一次",
+        "columns": [
+          "Từ",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "认为",
+            "quan điểm của mình",
+            "我认为很重要。"
+          ],
+          [
+            "以为",
+            "thường là tưởng lầm",
+            "我以为今天是星期六。"
+          ],
+          [
+            "首先",
+            "trước hết (xếp ý)",
+            "首先，要有时间。"
+          ],
+          [
+            "第一次",
+            "lần đầu tiên",
+            "我第一次来北京。"
+          ]
+        ]
+      }
     ]
   },
   {
@@ -485,20 +532,7 @@
         "note": "词 cí khác 是 shì: lưỡi phẳng và cong lưỡi"
       }
     ],
-    "contrasts": [
-      {
-        "title": "问 wèn · 吻 wěn",
-        "text": "问 (thanh 4) là hỏi; 吻 (thanh 3) là hôn. Sai thanh là đổi nghĩa."
-      },
-      {
-        "title": "买 mǎi · 卖 mài",
-        "text": "买 là mua (thanh 3), 卖 là bán (thanh 4)."
-      },
-      {
-        "title": "四 sì · 是 shì · 十 shí",
-        "text": "四 khác 是 ở đầu lưỡi (s / sh); 是 khác 十 ở thanh điệu (4 / 2)."
-      }
-    ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "大家 đọc thành “tà cha” (thanh huyền + thanh ngang thấp)",
@@ -581,6 +615,53 @@
           "ZH-PR-SPEAK-TONES-S4"
         ]
       }
+    ],
+    "tables": [
+      {
+        "title": "Sai âm, sai thanh là đổi nghĩa",
+        "columns": [
+          "Chữ",
+          "Thanh / âm cần chú ý",
+          "Nghĩa"
+        ],
+        "rows": [
+          [
+            "问",
+            "thanh 4",
+            "hỏi"
+          ],
+          [
+            "吻",
+            "thanh 3",
+            "hôn"
+          ],
+          [
+            "买",
+            "thanh 3",
+            "mua"
+          ],
+          [
+            "卖",
+            "thanh 4",
+            "bán"
+          ],
+          [
+            "四",
+            "s, thanh 4",
+            "bốn"
+          ],
+          [
+            "是",
+            "sh, thanh 4",
+            "là"
+          ],
+          [
+            "十",
+            "sh, thanh 2",
+            "mười"
+          ]
+        ]
+      }
     ]
   },
   {
@@ -640,12 +721,7 @@
         "translation": "Ý tôi là có khỏe mạnh mới làm việc tốt được."
       }
     ],
-    "contrasts": [
-      {
-        "title": "也就是说 · 比如说",
-        "text": "**也就是说** nói lại cùng một ý cho rõ. **比如说** đưa ra một trường hợp cụ thể."
-      }
-    ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "怎么说吗……",
@@ -703,6 +779,28 @@
         "explanation": "Sai: lạm dụng câu đệm làm bài rời rạc.",
         "theoryTags": [
           "ZH-SK-SPEAK-FILLERS-S4"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "也就是说 và 比如说",
+        "columns": [
+          "Tiêu chí",
+          "也就是说",
+          "比如说"
+        ],
+        "rows": [
+          [
+            "Dùng để",
+            "nói lại cùng một ý cho rõ",
+            "đưa một trường hợp cụ thể"
+          ],
+          [
+            "Ví dụ",
+            "他每天都练，也就是说，他很认真。",
+            "我喜欢运动，比如说跑步。"
+          ]
         ]
       }
     ]

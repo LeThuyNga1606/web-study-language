@@ -8,6 +8,161 @@
     "Hiểu và dùng hai khuôn khẩu ngữ **让 / 叫你X你就X** và **你X你的吧**.",
     "Viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về cách giải quyết hiểu lầm giữa bạn bè."
   ],
+  "mindmap": {
+    "center": "Quan hệ & ứng xử",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Cảm xúc",
+            "children": [
+              "感动",
+              "伤心",
+              "失望",
+              "后悔",
+              "羡慕"
+            ]
+          },
+          {
+            "text": "Mâu thuẫn, làm hòa",
+            "children": [
+              "误会",
+              "怀疑",
+              "解释",
+              "道歉",
+              "原谅"
+            ]
+          },
+          {
+            "text": "Giao tiếp",
+            "children": [
+              "交流",
+              "商量",
+              "讨论",
+              "提醒",
+              "开玩笑"
+            ]
+          },
+          {
+            "text": "Thái độ",
+            "children": [
+              "支持",
+              "反对",
+              "鼓励",
+              "尊重",
+              "拒绝"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Thái độ người nói",
+        "nodes": [
+          {
+            "text": "Phó từ ngữ khí",
+            "children": [
+              "竟然: vậy mà",
+              "确实: quả thực",
+              "到底 / 究竟 + A不A (không 吗)"
+            ]
+          },
+          {
+            "text": "难道…吗: phản vấn",
+            "children": [
+              "Không có 不 → ý phủ định",
+              "Có 不 / 没 → ý khẳng định"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Nhượng bộ",
+        "nodes": [
+          {
+            "text": "尽管…但是 / 还是",
+            "children": [
+              "Vế đầu là sự thật",
+              "尽管 + V = cứ việc"
+            ]
+          },
+          {
+            "text": "即使…也",
+            "children": [
+              "Giả định, kết quả không đổi",
+              "即使再忙，也…"
+            ]
+          },
+          {
+            "text": "就是…也",
+            "children": [
+              "Khẩu ngữ của “dù… cũng”"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Khuôn khẩu ngữ",
+        "nodes": [
+          {
+            "text": "让你X你就X",
+            "children": [
+              "Bảo làm thì cứ làm",
+              "让你坐你就坐"
+            ]
+          },
+          {
+            "text": "你X你的吧",
+            "children": [
+              "Cứ làm việc của bạn",
+              "你睡你的觉吧"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Nghe phần 1",
+        "nodes": [
+          {
+            "text": "Bắt thái độ và ý ngầm",
+            "children": [
+              "Đảo ý câu phản vấn",
+              "Nghe sau 但是, 不过",
+              "Chú ý hỏi 男的 hay 女的"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lỗi cần tránh",
+        "nodes": [
+          {
+            "text": "Cặp dễ nhầm",
+            "children": [
+              "抱歉 áy náy / 道歉 xin lỗi",
+              "感觉 / 感受 / 感情",
+              "笑话 chê cười / 开玩笑 đùa"
+            ]
+          },
+          {
+            "text": "Cấu trúc",
+            "children": [
+              "到底…吗",
+              "即使…但是",
+              "尽管多忙 → 不管多忙"
+            ]
+          },
+          {
+            "text": "Dùng từ",
+            "children": [
+              "道歉他 → 向他道歉",
+              "很感情 → 很有感情"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Nhớ lại một lần bạn và người thân hoặc bạn bè **hiểu lầm** nhau. Chuyện gì xảy ra? Ai **xin lỗi** trước? Bạn có **hối hận** không? Hãy kể bằng tiếng Việt trước, cuối bài bạn sẽ kể lại bằng tiếng Trung với **尽管……，但是……** và **即使……，也……**.",
   "vocab": [
     {

@@ -8,6 +8,162 @@
     "Làm quen **Viết P1** (đặt câu với từ cho sẵn) và viết đoạn **≥ 80 chữ** về cách giữ gìn sức khỏe (Viết P2).",
     "Trả lời miệng dạng **回答问题** về áp lực và cách thư giãn."
   ],
+  "mindmap": {
+    "center": "Sức khỏe",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Cơ thể",
+            "children": [
+              "肚子",
+              "胳膊",
+              "皮肤",
+              "血",
+              "汗"
+            ]
+          },
+          {
+            "text": "Triệu chứng",
+            "children": [
+              "咳嗽",
+              "头痛",
+              "难受",
+              "困",
+              "受伤"
+            ]
+          },
+          {
+            "text": "Khám chữa bệnh",
+            "children": [
+              "大夫",
+              "护士",
+              "打针",
+              "体检",
+              "体温"
+            ]
+          },
+          {
+            "text": "Sống khỏe",
+            "children": [
+              "健身房",
+              "放松",
+              "养成",
+              "卫生",
+              "体重"
+            ]
+          },
+          {
+            "text": "Tình trạng",
+            "children": [
+              "严重",
+              "正常",
+              "危险",
+              "减轻",
+              "压力"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ngữ pháp",
+        "nodes": [
+          {
+            "text": "场 / 顿 / 趟",
+            "children": [
+              "场: một đợt, một trận",
+              "顿: bữa ăn, trận mắng",
+              "趟: một chuyến đi"
+            ]
+          },
+          {
+            "text": "…死了 / …得厉害",
+            "children": [
+              "累死了",
+              "疼得很厉害",
+              "Không thêm 很 trước tính từ"
+            ]
+          },
+          {
+            "text": "也许 / 恐怕",
+            "children": [
+              "也许: trung tính",
+              "恐怕: e rằng, từ chối khéo"
+            ]
+          },
+          {
+            "text": "要是…就…",
+            "children": [
+              "要是…(的话)，S + 就…",
+              "要是…就好了"
+            ]
+          },
+          {
+            "text": "…，否则…",
+            "children": [
+              "việc nên làm，否则 + hậu quả",
+              "要是A，就B，否则C"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lỗi cần tránh",
+        "nodes": [
+          {
+            "text": "就 đặt trước chủ ngữ",
+            "children": [
+              "“就你回去” → 你就回去"
+            ]
+          },
+          {
+            "text": "打针 không mang tân ngữ",
+            "children": [
+              "给 + người + 打针"
+            ]
+          },
+          {
+            "text": "困 khác 困难",
+            "children": [
+              "困: buồn ngủ",
+              "困难: khó khăn"
+            ]
+          },
+          {
+            "text": "恐怕 không phải động từ sợ",
+            "children": [
+              "我怕打针"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Kỹ năng Viết P1",
+        "nodes": [
+          {
+            "text": "Xác định từ loại của từ cho sẵn",
+            "children": []
+          },
+          {
+            "text": "Nhìn tranh: ai, làm gì, ở đâu",
+            "children": []
+          },
+          {
+            "text": "Mẫu an toàn",
+            "children": [
+              "S + 正在 + V",
+              "S + 很 + Adj"
+            ]
+          },
+          {
+            "text": "Viết câu ngắn, có dấu câu",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Lần gần nhất bạn bị ốm là khi nào? Hãy thử nghĩ cách nói bằng tiếng Trung: \"Tôi **đi** bệnh viện **một chuyến**\", \"đầu đau **chết đi được**\", \"**nếu** không nghỉ ngơi **thì** bệnh sẽ nặng thêm\". Bạn nói được câu nào rồi?",
   "vocab": [
     {

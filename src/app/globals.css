@@ -85,8 +85,16 @@ h3 {
 }
 
 /* Bật/tắt pinyin toàn trang */
-[data-pinyin="off"] .pinyin {
+[data-pinyin="off"] .pinyin,
+[data-ipa="off"] .ipa {
   display: none;
+}
+/* pinyin trên đầu chữ Hán */
+rt.pinyin {
+  font-size: 0.62em;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--accent);
 }
 
 /* Cuộn tới mục lý thuyết: chừa chỗ cho thanh tiêu đề */

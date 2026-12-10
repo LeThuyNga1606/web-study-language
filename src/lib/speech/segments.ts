@@ -1,3 +1,4 @@
+import { currentVoiceSrc } from "@/lib/audio/use-voice";
 import type { Question } from "@/schemas/question";
 
 /** Các dạng đề nói được hỗ trợ: trả lời câu hỏi (VSTEP, HSK), nhìn tranh nói và nghe nhắc lại (HSK). */
@@ -71,7 +72,7 @@ export function playPrompt(seg: Segment, lang: "en" | "zh", done: () => void) {
     setTimeout(next, Math.max(4000, seg.say.length * (lang === "zh" ? 350 : 90)));
   };
   if (!seg.audio) return tts();
-  const a = new Audio(`/${seg.audio}`);
+  const a = new Audio(currentVoiceSrc(seg.audio));
   a.onended = next;
   a.onerror = tts;
   void a.play().catch(tts);

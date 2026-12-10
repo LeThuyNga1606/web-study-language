@@ -19,12 +19,16 @@ const LEVEL = {
 
 type Level = keyof typeof LEVEL;
 
+/** Số từ hiện mỗi lượt (cả khóa có hàng trăm từ). */
+const PAGE = 40;
+
 export function VocabBook({ vocab, lessons }: { vocab: BankVocab[]; lessons: { id: string; title: string }[] }) {
   const { courseId, lang } = useLesson();
   const data = useCourseData(courseId);
   const [q, setQ] = useState("");
   const [lesson, setLesson] = useState("");
   const [level, setLevel] = useState<Level | "">("");
+  const [limit, setLimit] = useState(PAGE);
 
   const levelOf = (v: BankVocab): Level => memoryLevel(data?.cards[`v:${v.id}`]);
 
@@ -61,7 +65,7 @@ export function VocabBook({ vocab, lessons }: { vocab: BankVocab[]; lessons: { i
       </div>
 
       <div className="flex flex-wrap items-center gap-2">
-        <label className="flex flex-1 items-center gap-1 rounded-full border border-border bg-card px-3 py-1.5">
+        <label className="flex basis-full items-center gap-1 sm:basis-0 sm:flex-1 rounded-full border border-border bg-card px-3 py-1.5">
           <Search size={16} className="text-muted" />
           <input
             value={q}
@@ -91,7 +95,7 @@ export function VocabBook({ vocab, lessons }: { vocab: BankVocab[]; lessons: { i
       </div>
 
       <ul className="grid gap-2 sm:grid-cols-2">
-        {shown.map((v) => {
+        {shown.slice(0, limit).map((v) => {
           const lv = levelOf(v);
           return (
             <li key={v.id} className="flex items-start gap-2 rounded-xl border border-border bg-card p-3 shadow-sm">
@@ -130,6 +134,11 @@ export function VocabBook({ vocab, lessons }: { vocab: BankVocab[]; lessons: { i
           );
         })}
       </ul>
+      {shown.length > limit && (
+        <button type="button" onClick={() => setLimit(limit + PAGE)} className="self-center rounded-full border-2 border-accent px-5 py-2 font-semibold text-accent">
+          Xem thêm {Math.min(PAGE, shown.length - limit)} từ (còn {shown.length - limit})
+        </button>
+      )}
       {shown.length === 0 && <p className="text-muted">Không có từ nào khớp.</p>}
     </div>
   );

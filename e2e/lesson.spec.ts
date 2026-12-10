@@ -149,6 +149,8 @@ for (const L of LESSONS) {
       await page.goto(`/${L.course}/learn/${L.lesson}${step}`);
       if (step === "/exercises") await page.getByRole("button", { name: /Chấm từng câu/ }).click();
       await expect(page.getByRole("navigation", { name: "Các bước của bài" })).toBeVisible();
+      // mở mọi mục thu gọn để soát cả nội dung bên trong
+      await page.locator("main details").evaluateAll((els) => els.forEach((d) => ((d as HTMLDetailsElement).open = true)));
       const text = await page.locator("main").innerText();
       expect(text, `trang ${step || "lý thuyết"}`).not.toContain("**");
       expect(text).not.toMatch(/(^|\s)_[^\s_][^_]*_(\s|[.,;:!?]|$)/m);

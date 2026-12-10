@@ -8,31 +8,30 @@
     "anchor": "luong-tu-muon",
     "summary": "Một số **danh từ** chỉ bộ phận cơ thể, vật đựng, không gian được mượn làm lượng từ: 一**脸**汗, 一**手**泥, 一**盒**牛奶, 一**屋子**人, 一**桌子**菜.",
     "source": "Đại cương HSK 3.0 cấp 4 — 量词: 借用名量词 (脸、手、盒、屋子、桌子).",
-    "intro": "Tiếng Việt nói \"**mặt đầy** mồ hôi\", \"**cả phòng** người\", \"**cả bàn** thức ăn\". Tiếng Trung diễn đạt gọn bằng cách đưa luôn danh từ 脸, 屋子, 桌子 vào **vị trí lượng từ**: 数词 + danh từ mượn + danh từ chính.",
+    "intro": "Lượng từ bình thường (个, 张, 本) chỉ dùng để đếm. **Lượng từ mượn** là danh từ chỉ cơ thể, vật đựng hay không gian được đặt vào **chỗ của lượng từ**, vừa đếm vừa vẽ ra hình ảnh: 一**脸**汗 là mồ hôi đầy mặt, 一**屋子**人 là người chật cả phòng. Tiếng Việt cũng nói “**cả phòng** người”, “**cả bàn** thức ăn”, nên bạn chỉ cần nhớ trật tự **số + danh từ mượn + danh từ chính**. Với nghĩa “đầy khắp” thì không đếm 两, 三 như bình thường.",
     "forms": [
       {
-        "label": "Vật đựng (đếm được bao nhiêu cũng được)",
-        "pattern": "Số + 盒 + N  (一盒牛奶, 两盒药, 三盒饼干)"
+        "label": "Vật đựng — đếm được bao nhiêu cũng được",
+        "pattern": "Số + 盒 / 桶 + N → 两盒药 · Phủ định: 没 + V + số + 盒 + N → 我没买那两盒药。 · Hỏi số lượng: 几 + 盒 + N → 你买了几盒牛奶？"
       },
       {
-        "label": "Phủ đầy trên cơ thể",
-        "pattern": "一 + 脸 / 手 + N  (一脸汗, 一手泥)"
+        "label": "Phủ khắp trên cơ thể",
+        "pattern": "一 + 脸 / 手 + N → 一脸汗 · Sau động từ: V + 了 + 一 + 脸 / 手 + N → 他弄了一手泥。 · Làm trạng ngữ: 一 + 脸 + N + 地 + V → 他一脸汗地跑进来。"
       },
       {
-        "label": "Đầy trong một không gian / trên một mặt phẳng",
-        "pattern": "一 + 屋子 / 桌子 + (的) + N  (一屋子人, 一桌子菜)"
+        "label": "Đầy trong không gian, trên mặt phẳng",
+        "pattern": "一 + 屋子 / 桌子 + N → 一屋子人 · Có thể thêm 的: 一 + 屋子 / 桌子 + 的 + N → 一桌子的书 · Câu tồn tại: Nơi chốn + V着 + 一屋子 + N → 客厅里坐着一屋子客人。"
       },
       {
         "label": "Nhấn mạnh quy mô",
-        "pattern": "一大 + 屋子 / 桌子 + N  (一大桌子菜)"
+        "pattern": "一大 + 屋子 / 桌子 + N → 一大桌子菜"
       }
     ],
     "usage": [
-      "**盒** (hộp) là vật đựng thật sự nên số từ thay đổi tự do: 一盒, 两盒, 几盒. Đã có 盒 thì **không thêm 个**.",
-      "**脸, 手** dùng theo nghĩa \"khắp cả mặt / cả tay\" nên số từ thường **chỉ là 一**: 一脸汗, 一手油.",
-      "**屋子, 桌子** theo nghĩa \"đầy cả phòng / cả bàn\" cũng chủ yếu đi với **一**. Có thể thêm 的: 一屋子的人, 一桌子的书.",
-      "Muốn nhấn mạnh nhiều, đặt **大** giữa 一 và lượng từ mượn: 一大桌子菜 (không đặt trước 一).",
-      "Trước cụm này thường có động từ + kết quả: 出了一脸汗, 弄了一手泥, 做了一桌子菜, 坐了一屋子人."
+      "① **Đếm theo vật đựng** (盒, 桶): số thay đổi tự do và không thêm 个. 我买了两盒牛奶。(Tôi mua hai hộp sữa.)",
+      "② **Tả khắp cơ thể** (脸, 手): thường chỉ đi với 一. 他累得出了一脸汗。(Anh ấy mệt đến vã mồ hôi đầy mặt.)",
+      "③ **Tả đầy một nơi** (屋子, 桌子): cũng chủ yếu đi với 一. 妈妈做了一桌子菜。(Mẹ nấu cả một bàn món.)",
+      "④ **Nhấn mạnh nhiều**: chèn 大 giữa 一 và lượng từ mượn. 家里来了一大屋子人。(Nhà có cả một phòng đầy khách.)"
     ],
     "examples": [
       {
@@ -54,24 +53,26 @@
       {
         "text": "客厅里坐着一屋子客人。",
         "pinyin": "Kètīng li zuòzhe yì wūzi kèrén.",
-        "translation": "Trong phòng khách khách ngồi chật cả phòng."
+        "translation": "Khách ngồi chật cả phòng khách."
       },
       {
         "text": "为了欢迎我们，阿姨做了一大桌子菜。",
         "pinyin": "Wèile huānyíng wǒmen, āyí zuòle yí dà zhuōzi cài.",
         "translation": "Để đón chúng tôi, cô đã nấu cả một bàn lớn đầy món."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "一张桌子 vs 一桌子菜",
-        "text": "**一张桌子**: 桌子 là danh từ, 张 là lượng từ → \"một cái bàn\". **一桌子菜**: 桌子 là lượng từ, 菜 là danh từ chính → \"cả bàn đầy món\"."
       },
       {
-        "title": "一屋子人 vs 屋子里有一个人",
-        "text": "**一屋子人** = người đầy cả phòng (nhiều). **屋子里有一个人** = trong phòng có một người."
+        "text": "他搬完家，一手灰。",
+        "pinyin": "Tā bānwán jiā, yì shǒu huī.",
+        "translation": "Anh ấy chuyển nhà xong, tay đầy bụi."
+      },
+      {
+        "text": "地上放着两桶水。",
+        "pinyin": "Dìshang fàngzhe liǎng tǒng shuǐ.",
+        "translation": "Trên sàn đặt hai xô nước.",
+        "note": "桶 là vật đựng nên đếm bình thường."
       }
     ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "他热得出了一个脸汗。",
@@ -156,6 +157,104 @@
         "theoryTags": [
           "ZH-GR-BORROWED-MW-L05"
         ]
+      },
+      {
+        "id": "l05-tq-21",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "周末家里来了很多亲戚，坐了一___人。",
+        "options": [
+          "屋子",
+          "盒",
+          "张",
+          "手"
+        ],
+        "answer": 0,
+        "explanation": "Người ngồi đầy cả phòng → **一屋子人**.",
+        "theoryTags": [
+          "ZH-GR-BORROWED-MW-L05"
+        ]
+      },
+      {
+        "id": "l05-tq-22",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Câu nào **đúng**?",
+        "options": [
+          "我看见他两脸汗。",
+          "他买了一药盒。",
+          "妈妈做了一大桌子菜。",
+          "客厅里坐着屋子一客人。"
+        ],
+        "answer": 2,
+        "explanation": "大 đứng giữa 一 và lượng từ mượn: **一大桌子菜**.",
+        "theoryTags": [
+          "ZH-GR-BORROWED-MW-L05"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "一张桌子 và 一桌子菜",
+        "columns": [
+          "Tiêu chí",
+          "一张桌子",
+          "一桌子菜"
+        ],
+        "rows": [
+          [
+            "桌子 là",
+            "Danh từ chính",
+            "Lượng từ mượn"
+          ],
+          [
+            "Nghĩa",
+            "Một cái bàn",
+            "Cả bàn đầy món"
+          ],
+          [
+            "Số từ",
+            "Đếm tự do:\n两张桌子",
+            "Chủ yếu là 一"
+          ]
+        ]
+      },
+      {
+        "title": "Ba kiểu lượng từ mượn",
+        "columns": [
+          "Tiêu chí",
+          "Vật đựng",
+          "Cơ thể",
+          "Không gian"
+        ],
+        "rows": [
+          [
+            "Từ",
+            "盒, 桶",
+            "脸, 手",
+            "屋子, 桌子"
+          ],
+          [
+            "Ý chính",
+            "Đếm số lượng",
+            "Dính khắp",
+            "Đầy cả nơi đó"
+          ],
+          [
+            "Số từ",
+            "Tự do",
+            "Thường là 一",
+            "Thường là 一"
+          ],
+          [
+            "Ví dụ",
+            "三盒饼干",
+            "一脸汗",
+            "一屋子人"
+          ]
+        ]
       }
     ]
   },
@@ -168,27 +267,27 @@
     "anchor": "jiang-you-jiao-rang",
     "summary": "**将** đưa vật chịu tác động lên trước động từ (= 把, văn viết). **由** nêu **ai phụ trách làm**. **叫 / 让** nêu người gây ra việc trong câu bị động (khẩu ngữ).",
     "source": "Đại cương HSK 3.0 cấp 4 — 介词 引出施事、受事: 将、由、叫、让.",
-    "intro": "Bạn đã biết **把**. Ở cấp 4 có thêm bốn giới từ giúp chỉ rõ **ai làm** (施事) và **làm lên cái gì** (受事). Chúng rất hay xuất hiện trong thông báo thuê nhà, hợp đồng, phân công việc nhà.",
+    "intro": "Bạn đã biết **把** và **被**. Đại cương cấp 4 thêm các giới từ giúp chỉ rõ **ai làm** và **cái gì chịu tác động**. **将** gần như 把 nhưng trang trọng, hay gặp trên thông báo. **由** trả lời câu hỏi “**ai phụ trách** việc này” và không mang ý bị thiệt. **叫 / 让** dẫn người gây ra trong câu bị động khẩu ngữ (xem kỹ ở điểm câu bị động).",
     "forms": [
       {
-        "label": "将 = 把 (trang trọng)",
-        "pattern": "(S) + 将 + vật chịu tác động + V + thành phần khác"
+        "label": "将 = 把 (văn viết, lời dặn)",
+        "pattern": "Khẳng định: (S) + 将 + vật + V + thành phần khác → 请将窗户关好。 · Phủ định: (S) + 不要 / 没 + 将 + vật + V + … → 请不要将垃圾放在门口。 · Hỏi: S + 是否 / 有没有 + 将 + vật + V + …？ → 你有没有将钥匙交给房东？"
       },
       {
         "label": "由: ai phụ trách",
-        "pattern": "Việc / vật + 由 + người + (来) + V"
+        "pattern": "Khẳng định: Việc + 由 + người + (来) + V → 房租由我来付。 · Phủ định: Việc + 不 + 由 + người + V → 这件事不由我决定。 · Hỏi: Việc + 由 + 谁 + (来) + V？ → 晚饭由谁来做？"
       },
       {
         "label": "叫 / 让: bị động khẩu ngữ",
-        "pattern": "Vật chịu tác động + 叫 / 让 + người gây ra + V + thành phần khác"
+        "pattern": "Vật + 叫 / 让 + người gây ra + V + thành phần khác → 杯子叫他打破了。"
       }
     ],
     "usage": [
-      "**将** dùng trong văn viết, thông báo, lời dặn lịch sự: 请将垃圾扔进桶里. Quy tắc giống câu 把: sau động từ phải có thành phần khác (了, 给…, 进…, 好…).",
-      "**由** nhấn mạnh **trách nhiệm / phân công**, không mang ý bị hại: 房租由房客付. Hay thêm **来** trước động từ: 由我来负责.",
-      "Sau 由 động từ **có thể đứng một mình** (这件事由你决定), khác với câu 把 và câu bị động.",
-      "**叫 / 让** + người gây ra: thường kể việc không mong muốn (杯子叫他打破了). Chi tiết ở điểm câu bị động.",
-      "将 còn là phó từ \"sẽ\" (房租下个月将上涨). Nhìn phía sau: **danh từ + động từ** → giới từ; **động từ ngay sau** → phó từ."
+      "① **将 trong thông báo, lời dặn lịch sự**: 请将垃圾扔进桶里。(Vui lòng bỏ rác vào thùng.) Như câu 把, sau động từ phải còn thành phần khác (进…, 好, 给…, 了).",
+      "② **由 phân công trách nhiệm**: 家具坏了由房东修理。(Đồ đạc hỏng thì chủ nhà sửa.) Thêm 来 trước động từ cho tự nhiên: 由我来负责。",
+      "③ **Sau 由, động từ có thể đứng một mình**: 这件事由你决定。(Việc này do bạn quyết định.)",
+      "④ **叫 / 让 kể việc không mong muốn**: 我的书让他弄脏了。(Sách của tôi bị anh ấy làm bẩn.)",
+      "⑤ **将 còn là phó từ “sẽ”**: 房租下个月将上涨。(Tiền nhà tháng sau sẽ tăng.) Sau 将 là động từ, có thể kèm trạng ngữ (将在明年开工), thì là phó từ; là danh từ chịu tác động rồi mới đến động từ thì là giới từ."
     ],
     "examples": [
       {
@@ -215,22 +314,20 @@
         "text": "我的镜子叫妹妹弄破了。",
         "pinyin": "Wǒ de jìngzi jiào mèimei nòngpò le.",
         "translation": "Cái gương của tôi bị em gái làm vỡ rồi."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "将 vs 把",
-        "text": "Nghĩa và cấu trúc giống nhau. **把** dùng hằng ngày; **将** trang trọng, hay thấy trên biển báo, thông báo và trong bài đọc."
       },
       {
-        "title": "由 vs 被 / 叫 / 让",
-        "text": "**由** = ai **được giao / có trách nhiệm** làm (trung tính, có thể là việc chưa xảy ra). **叫 / 让** = việc đã xảy ra, vật **bị** ai làm gì."
+        "text": "晚饭以后的碗由谁来洗？",
+        "pinyin": "Wǎnfàn yǐhòu de wǎn yóu shéi lái xǐ?",
+        "translation": "Bát sau bữa tối ai rửa?"
       },
       {
-        "title": "让 (bị) vs 让 (bảo, khiến)",
-        "text": "妈妈**让**我收拾房间 = mẹ **bảo** tôi dọn phòng. 房间**让**我弄乱了 = phòng **bị** tôi làm bừa. Xem chủ ngữ là người được sai khiến hay vật chịu tác động."
+        "text": "房租下个月将上涨。",
+        "pinyin": "Fángzū xià ge yuè jiāng shàngzhǎng.",
+        "translation": "Tiền nhà tháng sau sẽ tăng.",
+        "note": "将 ở đây là phó từ “sẽ”."
       }
     ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "请将门关。",
@@ -246,6 +343,11 @@
         "wrong": "由房东负责这件事修理。",
         "right": "这件事由房东负责。",
         "explain": "Trật tự: **việc + 由 + người + động từ**; không chèn tân ngữ lặp lại."
+      },
+      {
+        "wrong": "这件事被房东负责。",
+        "right": "这件事由房东负责。",
+        "explain": "Nói ai **phụ trách** thì dùng 由; 被 mang nghĩa bị tác động, người Việt hay dịch “được chủ nhà lo” thành 被."
       }
     ],
     "examTip": "**Đọc P1**: câu thông báo bắt đầu bằng 请___ + danh từ + động từ → **将**; câu phân công có 负责 → **由**. **Nghe**: nghe được 由 + người thì ghi ngay tên người đó, câu hỏi thường là 这件事由谁做.",
@@ -311,6 +413,113 @@
         "theoryTags": [
           "ZH-GR-JIANG-YOU-L05"
         ]
+      },
+      {
+        "id": "l05-tq-23",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "水管坏了，应该___谁来修理？",
+        "options": [
+          "将",
+          "把",
+          "对",
+          "由"
+        ],
+        "answer": 3,
+        "explanation": "Hỏi ai phụ trách sửa → **由谁来修理**.",
+        "theoryTags": [
+          "ZH-GR-JIANG-YOU-L05"
+        ]
+      },
+      {
+        "id": "l05-tq-24",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "「请将这张表填好。」 có thể đổi thành 「请把这张表填好。」 mà nghĩa không đổi.",
+        "answer": true,
+        "explanation": "Đúng. 将 ở đây là giới từ tương đương **把**, chỉ trang trọng hơn.",
+        "theoryTags": [
+          "ZH-GR-JIANG-YOU-L05"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "将, 由, 叫 / 让",
+        "columns": [
+          "Tiêu chí",
+          "将",
+          "由",
+          "叫 / 让"
+        ],
+        "rows": [
+          [
+            "Đứng trước",
+            "Vật chịu tác động",
+            "Người phụ trách",
+            "Người gây ra"
+          ],
+          [
+            "Ý chính",
+            "Xử lý vật đó\n(như 把)",
+            "Ai chịu trách nhiệm",
+            "Vật bị tác động"
+          ],
+          [
+            "Giọng",
+            "Trang trọng",
+            "Trung tính",
+            "Khẩu ngữ"
+          ],
+          [
+            "Ví dụ",
+            "请将门关上。",
+            "由我来付。",
+            "门让风关上了。"
+          ]
+        ]
+      },
+      {
+        "title": "让: bị động hay sai khiến",
+        "columns": [
+          "Tiêu chí",
+          "让 = bị",
+          "让 = bảo, cho"
+        ],
+        "rows": [
+          [
+            "Chủ ngữ",
+            "Vật chịu tác động",
+            "Người ra lệnh"
+          ],
+          [
+            "Ví dụ",
+            "房间让我弄乱了。\nPhòng bị tôi bày bừa.",
+            "妈妈让我收拾房间。\nMẹ bảo tôi dọn phòng."
+          ]
+        ]
+      },
+      {
+        "title": "将: giới từ hay phó từ",
+        "columns": [
+          "Tiêu chí",
+          "Giới từ (= 把)",
+          "Phó từ (= sẽ)"
+        ],
+        "rows": [
+          [
+            "Phía sau",
+            "Danh từ rồi động từ",
+            "Động từ (có thể kèm trạng ngữ)"
+          ],
+          [
+            "Ví dụ",
+            "请将地址写好。",
+            "房租将上涨。"
+          ]
+        ]
       }
     ]
   },
@@ -323,31 +532,26 @@
     "anchor": "bi-dong-jiao-rang",
     "summary": "Chủ ngữ là **vật / người chịu tác động**; sau 叫 / 让 **bắt buộc** có người (vật) gây ra; sau động từ phải có **了 hoặc bổ ngữ**.",
     "source": "Đại cương HSK 3.0 cấp 4 — 被动句2: 主语+叫/让+宾语+动词+其他成分.",
-    "intro": "Trong nói chuyện hằng ngày, người Trung Quốc rất hay dùng **叫** và **让** thay cho **被**: \"Chìa khóa **bị** em trai cầm mất rồi\". Điểm khác quan trọng: sau 叫 / 让 **không được bỏ** người gây ra.",
+    "intro": "Câu bị động đưa **vật hoặc người chịu tác động** lên làm chủ ngữ. Khi nói chuyện, người Trung Quốc hay dùng **叫** và **让** thay cho **被**, giống “chìa khóa **bị** em trai cầm mất rồi”. Điểm khác quan trọng là sau 叫 / 让 **phải có người (vật) gây ra**. Động từ cũng không được đứng trơ trọi mà cần **了 hoặc bổ ngữ** để cho biết kết quả.",
     "forms": [
       {
         "label": "Khẳng định",
-        "pattern": "S (chịu tác động) + 叫 / 让 + A (gây ra) + V + 了 / bổ ngữ"
-      },
-      {
-        "label": "Có thêm 给 (khẩu ngữ)",
-        "pattern": "S + 叫 / 让 + A + 给 + V + 了"
+        "pattern": "S + 叫 / 让 + A + V + 了 / bổ ngữ → 钥匙让弟弟拿走了。 · Có thêm 给: S + 叫 / 让 + A + 给 + V + 了 → 蛋糕叫他给吃了。 · Không biết ai làm: S + 叫 / 让 + 人 + V + … → 车叫人骑走了。"
       },
       {
         "label": "Phủ định",
-        "pattern": "S + 没 (有) + 叫 / 让 + A + V + bổ ngữ"
+        "pattern": "S + 没 + 叫 / 让 + A + V + bổ ngữ → 手机没让水弄坏。 · Dặn đừng để xảy ra: 别 + 叫 / 让 + A + V + … → 别让孩子弄坏了。"
       },
       {
-        "label": "Không biết ai làm",
-        "pattern": "S + 叫 / 让 + 人 + V + 了"
+        "label": "Câu hỏi",
+        "pattern": "S + 是不是 + 叫 / 让 + A + V + … → 我的伞是不是让你拿走了？ · S + 叫 / 让 + 谁 + V + …？ → 镜子叫谁打破了？"
       }
     ],
     "usage": [
-      "Chủ ngữ phải là **sự vật xác định**: 我的钥匙, 那个杯子, không nói 一个杯子叫他打破了.",
-      "Người gây ra **không được lược**. Nếu không biết là ai, dùng **人**: 我的自行车让人骑走了. Chỉ **被** mới đứng ngay trước động từ được.",
-      "Sau động từ cần **thành phần khác**: 了, bổ ngữ kết quả (打破, 弄脏), bổ ngữ xu hướng (拿走, 搬出去).",
-      "**没, 已经, 别, 可能** đứng **trước** 叫 / 让: 我的蛋糕没让他吃掉.",
-      "Thường dùng cho việc **không như ý** (mất, vỡ, bẩn, bị lấy đi)."
+      "① **Kể việc không như ý** (mất, vỡ, bẩn, bị lấy đi): 我的杯子叫他打破了。(Cốc của tôi bị anh ấy làm vỡ.)",
+      "② **Chủ ngữ phải xác định** (của ai, cái nào): 那个桶让人拿走了。(Cái xô đó bị người ta lấy đi rồi.) Không mở đầu bằng 一个杯子.",
+      "③ **Không biết ai làm thì dùng 人**: 门口的沙发让人搬走了。(Sofa trước cửa bị ai đó khiêng đi.)",
+      "④ **Phó từ và phủ định đứng trước 叫 / 让**: 蛋糕没让他吃掉。(Bánh chưa bị cậu ấy ăn mất.) Tương tự với 已经, 别, 可能."
     ],
     "examples": [
       {
@@ -377,18 +581,14 @@
         "pinyin": "Xìnghǎo wǒ de shǒujī méi ràng shuǐ nònghuài.",
         "translation": "May mà điện thoại của tôi không bị nước làm hỏng.",
         "note": "没 đứng trước 让, cuối câu không dùng 了."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "叫 / 让 vs 被",
-        "text": "**被** dùng cả nói lẫn viết và **được phép lược** người gây ra (杯子被打破了). **叫 / 让** thiên về khẩu ngữ và **phải có** người gây ra (杯子叫他打破了)."
       },
       {
-        "title": "Câu bị động vs câu 把",
-        "text": "弟弟**把**镜子打破了 (nói về việc em trai làm) ↔ 镜子**让**弟弟打破了 (nói về số phận cái gương). Hai chủ thể đổi chỗ cho nhau."
+        "text": "这面镜子是不是叫孩子打破了？",
+        "pinyin": "Zhè miàn jìngzi shì bu shì jiào háizi dǎpò le?",
+        "translation": "Cái gương này có phải bị đứa trẻ làm vỡ không?"
       }
     ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "我的钥匙叫拿走了。",
@@ -449,7 +649,8 @@
         "accepted": [
           "叫",
           "让",
-          "被"
+          "被",
+          "给"
         ],
         "explanation": "Điền **叫** hoặc **让** (被 cũng đúng ngữ pháp).",
         "theoryTags": [
@@ -476,6 +677,94 @@
         "theoryTags": [
           "ZH-GR-BEI-JIAO-RANG-L05"
         ]
+      },
+      {
+        "id": "l05-tq-25",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "我刚洗的衣服___雨淋湿了。",
+        "options": [
+          "把",
+          "让",
+          "由",
+          "将"
+        ],
+        "answer": 1,
+        "explanation": "Quần áo là vật chịu tác động, mưa là cái gây ra → **让雨淋湿了**.",
+        "theoryTags": [
+          "ZH-GR-BEI-JIAO-RANG-L05"
+        ]
+      },
+      {
+        "id": "l05-tq-26",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Câu phủ định nào **đúng**?",
+        "options": [
+          "我的钱包让人没拿走。",
+          "我的钱包让没人拿走。",
+          "我的钱包让人拿不走了没。",
+          "我的钱包没让人拿走。"
+        ],
+        "answer": 3,
+        "explanation": "**没** đứng trước 让, không đứng trước động từ chính.",
+        "theoryTags": [
+          "ZH-GR-BEI-JIAO-RANG-L05"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "叫 / 让 và 被",
+        "columns": [
+          "Tiêu chí",
+          "叫 / 让",
+          "被"
+        ],
+        "rows": [
+          [
+            "Văn phong",
+            "Khẩu ngữ",
+            "Cả nói và viết"
+          ],
+          [
+            "Người gây ra",
+            "Bắt buộc có",
+            "Được phép lược"
+          ],
+          [
+            "Không biết ai",
+            "杯子让人打破了。",
+            "杯子被打破了。"
+          ]
+        ]
+      },
+      {
+        "title": "Câu bị động và câu 把",
+        "columns": [
+          "Tiêu chí",
+          "Câu 把",
+          "Câu 叫 / 让"
+        ],
+        "rows": [
+          [
+            "Chủ ngữ",
+            "Người làm",
+            "Vật chịu tác động"
+          ],
+          [
+            "Trọng tâm",
+            "Ai đã làm gì",
+            "Vật đó ra sao"
+          ],
+          [
+            "Ví dụ",
+            "弟弟把镜子打破了。",
+            "镜子让弟弟打破了。"
+          ]
+        ]
       }
     ]
   },
@@ -488,31 +777,30 @@
     "anchor": "bo-ngu-de-bu-liao",
     "summary": "**V得了 / V不了** nói khả năng **thực hiện được hay không** (do sức, thời gian, điều kiện) hoặc **làm hết được hay không** số lượng đó.",
     "source": "Đại cương HSK 3.0 cấp 4 — 可能补语2: 动词+得/不+了.",
-    "intro": "了 ở đây đọc là **liǎo**, không phải \"le\". Nó đi sau động từ cùng 得 / 不 để nói \"**làm nổi / làm không nổi**\", \"**ăn hết / ăn không hết**\", \"**đi được / không đi được**\".",
+    "intro": "Bổ ngữ khả năng với 了 (đọc **liǎo**, không phải “le”) nói một việc **có thực hiện nổi hay không**. Nguyên nhân thường là sức lực, thời gian, tiền bạc hay hoàn cảnh. Khi đi với số lượng lớn, nó còn nghĩa là **làm hết hay không hết**. Tiếng Việt nói “khiêng **không nổi**”, “ăn **không hết**”, và tiếng Trung cũng đặt phần đó **sau động từ**.",
     "forms": [
       {
         "label": "Khẳng định",
-        "pattern": "V + 得了 + (O)"
+        "pattern": "V + 得了 + (O) → 这些菜我一个人吃得了。"
       },
       {
         "label": "Phủ định",
-        "pattern": "V + 不了 + (O)"
+        "pattern": "V + 不了 + (O) → 我明天去不了。 · Đã thành ra không được nữa: V + 不了 + 了 → 冰箱修不了了。"
       },
       {
         "label": "Câu hỏi",
-        "pattern": "V得了吗？  /  V得了V不了？"
+        "pattern": "V + 得了 + (O) + 吗？ → 你搬得了这张桌子吗？ · V + 得了 + V + 不了？ → 你明天来得了来不了？"
       },
       {
-        "label": "Có số lượng",
-        "pattern": "V得了 / V不了 + số lượng  (吃不了这么多)"
+        "label": "Vị trí tân ngữ và số lượng",
+        "pattern": "V + 得了 / 不了 + số lượng → 吃不了这么多。 · Đưa tân ngữ lên đầu: O + S + V + 不了 → 这张床我抬不了。"
       }
     ],
     "usage": [
-      "Nghĩa 1 — **có khả năng / điều kiện làm không**: 太重了，我搬不了; 明天我有事，去不了.",
-      "Nghĩa 2 — **làm hết được không** (hay đi với 这么多, 那么多): 菜太多，吃不了; 这点儿东西用不了一个小时.",
-      "Dạng **phủ định V不了 dùng nhiều nhất**. Khẳng định V得了 chủ yếu trong câu hỏi hoặc để phản bác.",
-      "Tân ngữ đứng **sau cả cụm** hoặc được đưa lên đầu câu: 我搬不了这张床 / 这张床我搬不了. **Không** dùng với 把 hay 被.",
-      "Một số cụm quen: **受不了** (chịu không nổi), **忘不了** (không quên được)."
+      "① **Không đủ sức hoặc điều kiện**: 太重了，我搬不了。(Nặng quá, tôi chuyển không nổi.) 明天有事，我去不了。(Mai bận, tôi không đi được.)",
+      "② **Làm không hết số lượng** (hay đi với 这么多, 那么多): 菜太多，吃不了。(Nhiều món quá, ăn không hết.)",
+      "③ **Dạng khẳng định V得了** hay gặp trong câu hỏi hoặc câu cãi lại: 你拿得了吗？——拿得了。(Bạn cầm nổi không? Nổi.)",
+      "④ **Cụm quen**: 受不了 (chịu không nổi), 忘不了 (không quên được). 房租这么贵，我受不了。(Tiền nhà đắt thế, tôi chịu không nổi.)"
     ],
     "examples": [
       {
@@ -539,22 +827,14 @@
         "text": "今晚我要加班，回不了家吃饭。",
         "pinyin": "Jīnwǎn wǒ yào jiābān, huí bu liǎo jiā chī fàn.",
         "translation": "Tối nay tôi phải làm thêm, không về nhà ăn cơm được."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "V不了 vs 不能 + V",
-        "text": "**V不了** nói không có khả năng / điều kiện. **不能 + V** còn dùng để **cấm**: 这儿不能抽烟 (không được hút thuốc) khác với 他病了，抽不了烟 (ốm nên không hút nổi)."
       },
       {
-        "title": "V不了 vs V不动 vs V不完",
-        "text": "**搬不动**: không đủ sức làm nó nhúc nhích. **做不完**: không làm xong. **V不了** rộng hơn, bao cả hai ý tùy ngữ cảnh."
-      },
-      {
-        "title": "V不了 vs 没V",
-        "text": "**修不了** = không thể sửa. **没修** = (đến giờ) chưa sửa."
+        "text": "这么大的院子，你一个人收拾得了吗？",
+        "pinyin": "Zhème dà de yuànzi, nǐ yí ge rén shōushi de liǎo ma?",
+        "translation": "Sân rộng thế, một mình bạn dọn nổi không?"
       }
     ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "这个沙发我不能搬得了。",
@@ -570,6 +850,11 @@
         "wrong": "这么多菜我们吃了不。",
         "right": "这么多菜我们吃不了。",
         "explain": "Trật tự cố định: **V + 不 + 了**."
+      },
+      {
+        "wrong": "这儿是医院，抽不了烟。",
+        "right": "这儿是医院，不能抽烟。",
+        "explain": "Cấm đoán, nội quy dùng **不能**. 抽不了烟 nghe thành “không hút nổi” (ốm, không có điều kiện)."
       }
     ],
     "examTip": "**Nghe**: 得了 và 不了 chỉ khác một âm tiết nhưng trái nghĩa, hãy chú ý 得 / 不. **Đọc P2**: 去不了, 参加不了 thường báo hiệu lời **từ chối**, câu hỏi hay hỏi lý do ở câu ngay trước hoặc sau.",
@@ -634,6 +919,92 @@
         "theoryTags": [
           "ZH-GR-DE-BU-LIAO-L05"
         ]
+      },
+      {
+        "id": "l05-tq-27",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "我感冒了，嗓子很疼，今天唱___歌了。",
+        "options": [
+          "得了",
+          "不了",
+          "没了",
+          "了不"
+        ],
+        "answer": 1,
+        "explanation": "Vì bị ốm nên hát không nổi → **唱不了歌**.",
+        "theoryTags": [
+          "ZH-GR-DE-BU-LIAO-L05"
+        ]
+      },
+      {
+        "id": "l05-tq-28",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Câu nào **đúng**?",
+        "options": [
+          "这张床我一个人抬不了。",
+          "我一个人把这张床抬不了。",
+          "这张床我一个人抬了不。",
+          "这张床我一个人不抬了得。"
+        ],
+        "answer": 0,
+        "explanation": "Đưa tân ngữ lên đầu rồi dùng **V不了**; không dùng với 把.",
+        "theoryTags": [
+          "ZH-GR-DE-BU-LIAO-L05"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "V不了, V不动, V不完",
+        "columns": [
+          "Dạng",
+          "Thiếu cái gì",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "V不动",
+            "Sức để làm nó nhúc nhích",
+            "搬不动"
+          ],
+          [
+            "V不完",
+            "Không làm cho xong được",
+            "做不完"
+          ],
+          [
+            "V不了",
+            "Khả năng nói chung,\ntùy ngữ cảnh",
+            "去不了, 吃不了"
+          ]
+        ]
+      },
+      {
+        "title": "V不了, 不能 + V, 没 + V",
+        "columns": [
+          "Tiêu chí",
+          "V不了",
+          "不能 + V",
+          "没 + V"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "Không làm nổi",
+            "Không được phép\nhoặc không thể",
+            "Chưa làm"
+          ],
+          [
+            "Ví dụ",
+            "冰箱修不了。",
+            "这儿不能抽烟。",
+            "冰箱没修。"
+          ]
+        ]
       }
     ]
   },
@@ -646,27 +1017,26 @@
     "anchor": "x-jiu-x-ba",
     "summary": "Diễn đạt sự **chấp nhận miễn cưỡng**: biết là chưa ưng nhưng không sao. Tính từ: 贵就贵**点儿**吧; động từ: 搬就搬吧.",
     "source": "Đại cương HSK 3.0 cấp 4 — 固定格式: X就X（点儿）吧.",
-    "intro": "Giống tiếng Việt \"**đắt thì đắt vậy**\", \"**chuyển thì chuyển**\". Người nói thừa nhận một nhược điểm hoặc một việc không muốn lắm, rồi thường nêu lý do vì sao vẫn chấp nhận.",
+    "intro": "Mẫu này nói sự **chấp nhận miễn cưỡng**: người nói biết có điểm chưa ưng nhưng cho là không sao. Nó giống tiếng Việt “**đắt thì đắt vậy**”, “**đợi thì đợi**”. Hai chỗ X phải **giống hệt nhau**, và cuối câu có **吧**. Thường đi kèm một lý do giải thích vì sao vẫn chấp nhận.",
     "forms": [
       {
         "label": "Với tính từ",
-        "pattern": "Adj + 就 + Adj + (一) 点儿 + 吧"
+        "pattern": "Adj + 就 + Adj + 点儿 + 吧 → 贵就贵点儿吧。 · Có chủ đề phía trước: S + Adj + 就 + Adj + 点儿 + 吧 → 房子小就小点儿吧。"
       },
       {
-        "label": "Với động từ / cụm động từ",
-        "pattern": "V(O) + 就 + V(O) + 吧"
+        "label": "Với động từ, cụm động từ",
+        "pattern": "V(O) + 就 + V(O) + 吧 → 走楼梯就走楼梯吧。 · Cái không muốn là phủ định: 不 + V + 就 + 不 + V + 吧 → 不去就不去吧。"
       },
       {
         "label": "Kèm lý do",
-        "pattern": "X就X（点儿）吧，+ (只要 / 反正) 理由"
+        "pattern": "X就X（点儿）吧，只要 + điều quan trọng → 远就远点儿吧，只要房子好。 · X就X吧，反正 + hoàn cảnh → 等就等吧，反正我没事。"
       }
     ],
     "usage": [
-      "Hai chữ **X phải giống hệt nhau**: 远就远点儿吧, không nói 远就不近吧.",
-      "Với **tính từ** thường thêm 点儿 (ý \"hơi… một chút cũng được\"); **không thêm 很** trước tính từ.",
-      "Với **động từ** không thêm 点儿: 等就等吧, 走路就走路吧.",
-      "Thường đứng trước hoặc sau một vế giải thích: 只要……就行, 反正…….",
-      "Giọng khẩu ngữ; dùng trong hội thoại, không dùng trong văn bản trang trọng."
+      "① **Chấp nhận một nhược điểm** (tính từ, thường có 点儿): 旧就旧点儿吧，便宜就行。(Cũ thì cũ một chút, rẻ là được.)",
+      "② **Chấp nhận phải làm một việc** (động từ, thường không thêm 点儿): 搬就搬吧。(Chuyển thì chuyển.)",
+      "③ **Đáp lại lời phàn nàn hoặc báo tin không hay**: A：电梯坏了。B：走路就走路吧。(Thang máy hỏng. Đi bộ thì đi bộ.)",
+      "④ **Chỉ dùng khi nói chuyện**, không đưa vào văn bản trang trọng. Trước tính từ không thêm 很."
     ],
     "examples": [
       {
@@ -688,18 +1058,20 @@
         "text": "等就等吧，反正今天没什么事。",
         "pinyin": "Děng jiù děng ba, fǎnzhèng jīntiān méi shénme shì.",
         "translation": "Đợi thì đợi, dù sao hôm nay cũng không bận gì."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "X就X（点儿）吧 vs 虽然X，但是……",
-        "text": "Cả hai đều thừa nhận nhược điểm. **X就X（点儿）吧** mang giọng \"thôi cũng được\"; **虽然…但是…** chỉ trình bày khách quan."
       },
       {
-        "title": "X就X吧 vs X是X",
-        "text": "**贵就贵点儿吧** = đắt thì cũng chịu. **贵是贵，可是质量好** = đắt thì đúng là đắt, nhưng chất lượng tốt (công nhận rồi chuyển ý)."
+        "text": "小就小点儿吧，一个人住够了。",
+        "pinyin": "Xiǎo jiù xiǎo diǎnr ba, yí ge rén zhù gòu le.",
+        "translation": "Nhỏ thì nhỏ chút, một người ở là đủ."
+      },
+      {
+        "text": "他不来就不来吧，我们自己去。",
+        "pinyin": "Tā bù lái jiù bù lái ba, wǒmen zìjǐ qù.",
+        "translation": "Anh ấy không đến thì thôi, chúng ta tự đi.",
+        "note": "Dạng phủ định: 不 + V + 就 + 不 + V + 吧."
       }
     ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "很远就很远点儿吧。",
@@ -712,9 +1084,14 @@
         "explain": "Động từ chỉ hành động dọn nhà không thêm 点儿."
       },
       {
-        "wrong": "小点儿就小吧。",
-        "right": "小就小点儿吧。",
-        "explain": "点儿 đứng ở **X thứ hai**."
+        "wrong": "房子小就大点儿吧。",
+        "right": "房子小就小点儿吧。",
+        "explain": "Hai chữ X phải **giống hệt nhau**; đổi chữ thứ hai là câu mất nghĩa."
+      },
+      {
+        "wrong": "远就远点儿吗。",
+        "right": "远就远点儿吧。",
+        "explain": "Cuối mẫu là **吧** (chấp nhận), không dùng 吗 như câu hỏi."
       }
     ],
     "examTip": "**Nghe**: câu đáp kiểu 远就远点儿吧 nghĩa là người nói **đồng ý chấp nhận**, không phải phàn nàn để từ chối; câu hỏi hay là 说话人是什么意思. **Viết P2 / Nói**: một câu này thể hiện rõ sự cân nhắc ưu, nhược điểm.",
@@ -765,6 +1142,92 @@
         "explanation": "Đây là cách nói **chấp nhận miễn cưỡng**.",
         "theoryTags": [
           "ZH-GR-X-JIU-X-BA-L05"
+        ]
+      },
+      {
+        "id": "l05-tq-29",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "A：今天只能走路回去了。B：___，正好锻炼一下身体。",
+        "options": [
+          "走路就走路吧",
+          "走路就坐车吧",
+          "很走路就走路吧",
+          "走路点儿就走路吧"
+        ],
+        "answer": 0,
+        "explanation": "Hai X giống nhau, X là cụm động từ nên không thêm 点儿.",
+        "theoryTags": [
+          "ZH-GR-X-JIU-X-BA-L05"
+        ]
+      },
+      {
+        "id": "l05-tq-30",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "「旧就旧点儿吧」 cho thấy người nói rất thích đồ cũ.",
+        "answer": false,
+        "explanation": "Sai. Đây là **chấp nhận miễn cưỡng**: cũ cũng được, không phải thích.",
+        "theoryTags": [
+          "ZH-GR-X-JIU-X-BA-L05"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Ba cách công nhận một nhược điểm",
+        "columns": [
+          "Tiêu chí",
+          "贵就贵点儿吧",
+          "虽然贵，但是…",
+          "贵是贵，可是…"
+        ],
+        "rows": [
+          [
+            "Ý",
+            "Thôi, chấp nhận",
+            "Trình bày hai mặt",
+            "Công nhận rồi\nchuyển ý"
+          ],
+          [
+            "Giọng",
+            "Khẩu ngữ",
+            "Nói và viết",
+            "Khẩu ngữ"
+          ],
+          [
+            "Vế sau",
+            "Lý do chấp nhận",
+            "Ý chính",
+            "Ý chính"
+          ]
+        ]
+      },
+      {
+        "title": "Tính từ và động từ",
+        "columns": [
+          "Tiêu chí",
+          "Tính từ",
+          "Động từ"
+        ],
+        "rows": [
+          [
+            "Mẫu",
+            "远就远点儿吧",
+            "等就等吧"
+          ],
+          [
+            "点儿",
+            "Thường có",
+            "Thường không"
+          ],
+          [
+            "很",
+            "Không thêm",
+            "Không thêm"
+          ]
         ]
       }
     ]
@@ -834,26 +1297,6 @@
       }
     ],
     "contrasts": [
-      {
-        "title": "修 vs 修理",
-        "text": "Nghĩa \"sửa chữa\" giống nhau. **修** ngắn, đi trực tiếp với bổ ngữ (修好, 修不了); **修理** trang trọng hơn, thường không thêm bổ ngữ kết quả."
-      },
-      {
-        "title": "收拾 vs 整理",
-        "text": "**收拾** = dọn dẹp nói chung (收拾房间, 收拾行李). **整理** = sắp xếp cho có trật tự (整理书, 整理材料)."
-      },
-      {
-        "title": "掉 vs 落 vs 扔",
-        "text": "**掉**: vật rơi (khẩu ngữ, thường ngoài ý muốn). **落**: rơi, hạ xuống, hay dùng cho lá, mưa, mặt trời. **扔**: người **chủ động** ném, vứt."
-      },
-      {
-        "title": "留 vs 剩",
-        "text": "**留**: có chủ ý giữ lại, để lại (留下电话). **剩**: còn thừa sau khi đã dùng (剩两个鸡蛋)."
-      },
-      {
-        "title": "重 / 轻, 粗 / 细, 厚 / 薄",
-        "text": "**重 / 轻** nói cân nặng; **粗 / 细** nói vật dài tròn (cây, dây); **厚 / 薄** nói độ dày vật phẳng (sách, quần áo)."
-      },
       {
         "title": "Bẫy Hán Việt",
         "text": "**收拾** (thu thập) = _dọn dẹp_, không phải thu thập tài liệu (收集). **整理** (chỉnh lý) = _sắp xếp gọn_, không chỉ là sửa văn bản. **客厅** (khách sảnh) = _phòng khách_ trong nhà. **烟** còn nghĩa là _thuốc lá_."
@@ -943,6 +1386,116 @@
           "ZH-VO-L05"
         ]
       }
+    ],
+    "tables": [
+      {
+        "title": "修 và 修理",
+        "columns": [
+          "Tiêu chí",
+          "修",
+          "修理"
+        ],
+        "rows": [
+          [
+            "Giọng",
+            "Thông dụng",
+            "Trang trọng hơn"
+          ],
+          [
+            "Bổ ngữ kết quả",
+            "修好, 修不了",
+            "修理好 (ít đi với bổ ngữ hơn 修)"
+          ]
+        ]
+      },
+      {
+        "title": "收拾 và 整理",
+        "columns": [
+          "Tiêu chí",
+          "收拾",
+          "整理"
+        ],
+        "rows": [
+          [
+            "Ý",
+            "Dọn dẹp nói chung",
+            "Sắp xếp cho có trật tự"
+          ],
+          [
+            "Ví dụ",
+            "收拾房间",
+            "整理书"
+          ]
+        ]
+      },
+      {
+        "title": "掉, 落, 扔",
+        "columns": [
+          "Tiêu chí",
+          "掉",
+          "落",
+          "扔"
+        ],
+        "rows": [
+          [
+            "Ý",
+            "Rơi, thường\nngoài ý muốn",
+            "Rơi, hạ xuống",
+            "Chủ động ném, vứt"
+          ],
+          [
+            "Hay đi với",
+            "钥匙, 钱",
+            "叶子, 太阳",
+            "垃圾"
+          ]
+        ]
+      },
+      {
+        "title": "留 và 剩",
+        "columns": [
+          "Tiêu chí",
+          "留",
+          "剩"
+        ],
+        "rows": [
+          [
+            "Ý",
+            "Có chủ ý giữ lại",
+            "Còn thừa sau khi dùng"
+          ],
+          [
+            "Ví dụ",
+            "留下电话",
+            "剩两个鸡蛋"
+          ]
+        ]
+      },
+      {
+        "title": "Tính từ đo vật",
+        "columns": [
+          "Cặp",
+          "Nói về",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "重 / 轻",
+            "Cân nặng",
+            "很重的桌子"
+          ],
+          [
+            "粗 / 细",
+            "Vật dài, tròn",
+            "很粗的树"
+          ],
+          [
+            "厚 / 薄",
+            "Độ dày vật phẳng",
+            "很厚的书"
+          ]
+        ]
+      }
     ]
   },
   {
@@ -1005,16 +1558,7 @@
         "note": "Từ cho sẵn: 敲."
       }
     ],
-    "contrasts": [
-      {
-        "title": "Viết P1 vs Viết P2",
-        "text": "**P1**: một câu bám sát tranh, chứa từ cho sẵn. **P2**: một đoạn ≥80 chữ theo đề, cần bố cục."
-      },
-      {
-        "title": "正在V vs V着",
-        "text": "**正在挂衣服** = hành động đang diễn ra. **墙上挂着衣服** = trạng thái đang được treo. Chọn theo tranh có người đang làm hay không."
-      }
-    ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "她正在擦着了窗户。",
@@ -1086,6 +1630,53 @@
         "explanation": "Câu tồn tại: **墙上 + 挂着 + 一面镜子**.",
         "theoryTags": [
           "ZH-SK-WRITE-P1-L05"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Viết P1 và Viết P2",
+        "columns": [
+          "Tiêu chí",
+          "Viết P1",
+          "Viết P2"
+        ],
+        "rows": [
+          [
+            "Câu số",
+            "65–69",
+            "70"
+          ],
+          [
+            "Đề cho",
+            "Tranh và một từ",
+            "Đề bài"
+          ],
+          [
+            "Viết",
+            "Một câu",
+            "Đoạn ≥80 chữ"
+          ]
+        ]
+      },
+      {
+        "title": "正在V và V着",
+        "columns": [
+          "Tiêu chí",
+          "正在 + V",
+          "V + 着"
+        ],
+        "rows": [
+          [
+            "Ý",
+            "Đang làm",
+            "Trạng thái còn đó"
+          ],
+          [
+            "Ví dụ",
+            "她正在挂衣服。",
+            "墙上挂着衣服。"
+          ]
         ]
       }
     ]

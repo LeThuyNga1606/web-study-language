@@ -274,24 +274,7 @@
     "summary": "Từ gây nhiễu thường **cùng từ loại** hoặc **gần nghĩa** với đáp án. Phân biệt bằng **tân ngữ đi kèm, vị trí và sắc thái**.",
     "source": "Đọc phần 1 (câu 33–42)",
     "intro": "Ngân hàng 6 từ luôn thừa 1 từ. Nhiều cặp từ dịch sang tiếng Việt giống hệt nhau (kinh nghiệm / trải nghiệm, thích hợp / phù hợp, tưởng / cho rằng) nhưng cách dùng khác. Đừng loại hoặc chọn chỉ vì nghĩa tiếng Việt.",
-    "forms": [
-      {
-        "label": "经验 / 经历",
-        "pattern": "经验 = kinh nghiệm rút ra (积累经验) · 经历 = việc đã trải qua (一次难忘的经历)"
-      },
-      {
-        "label": "适合 / 合适",
-        "pattern": "适合 + tân ngữ (适合老人) · 合适 không mang tân ngữ (很合适)"
-      },
-      {
-        "label": "以为 / 认为",
-        "pattern": "以为 = tưởng (thường tưởng sai) · 认为 = cho rằng (ý kiến)"
-      },
-      {
-        "label": "参观 / 参加",
-        "pattern": "参观 = tham quan nơi chốn · 参加 = tham gia hoạt động"
-      }
-    ],
+    "forms": [],
     "usage": [
       "**Kiểm tra tân ngữ**: từ này có mang được tân ngữ đứng sau không?",
       "**Kiểm tra đối tượng**: từ này đi với người, sự việc hay nơi chốn?",
@@ -319,12 +302,7 @@
         "note": "Có 一次 → 经历."
       }
     ],
-    "contrasts": [
-      {
-        "title": "往往 và 常常",
-        "text": "**往往** nói quy luật rút ra từ nhiều lần, thường kèm điều kiện (天气不好的时候，他往往不出门); không dùng cho yêu cầu hay kế hoạch tương lai. **常常** dùng rộng hơn (以后要常常联系)."
-      }
-    ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "这件衣服很适合。",
@@ -392,6 +370,43 @@
         "explanation": "Có **没想到** phía sau, chứng tỏ nghĩ sai → **以为**.",
         "theoryTags": [
           "ZH-SK-READ-DISTRACT-S2"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Cặp gần nghĩa hay làm nhiễu",
+        "columns": [
+          "Cặp",
+          "Từ thứ nhất",
+          "Từ thứ hai"
+        ],
+        "rows": [
+          [
+            "经验 / 经历",
+            "bài học rút ra\n积累经验",
+            "việc đã trải qua\n一次难忘的经历"
+          ],
+          [
+            "适合 / 合适",
+            "có tân ngữ\n适合老人",
+            "không tân ngữ\n很合适"
+          ],
+          [
+            "以为 / 认为",
+            "tưởng (thường sai)\n我以为他走了。",
+            "cho rằng (ý kiến)\n我认为很好。"
+          ],
+          [
+            "参观 / 参加",
+            "tham quan nơi chốn\n参观博物馆",
+            "tham gia hoạt động\n参加比赛"
+          ],
+          [
+            "往往 / 常常",
+            "theo quy luật, có điều kiện\n下雨时往往堵车。",
+            "dùng rộng\n请常常联系。"
+          ]
         ]
       }
     ]
@@ -555,7 +570,7 @@
     "usage": [
       "Đọc lướt **cả 2–3 câu hỏi** trước khi đọc đoạn.",
       "Đọc đến đâu, trả lời được câu nào thì **chọn luôn** câu đó.",
-      "Đánh chú ý vào từ chuyển ý: **然而, 不过, 但是, 其实, 后来** thường mở ra thông tin được hỏi.",
+      "Chú ý từ chuyển ý: **然而, 不过, 但是, 其实, 后来** thường mở ra thông tin được hỏi.",
       "Câu hỏi về **cả đoạn** (主要想说, 最后想告诉我们) để cuối cùng, và xem kỹ câu kết.",
       "Thứ tự câu hỏi thường gần với thứ tự thông tin, nhưng đừng coi đó là chắc chắn."
     ],
@@ -700,12 +715,7 @@
         "note": "这种方式 chỉ lại 网上购物."
       }
     ],
-    "contrasts": [
-      {
-        "title": "于是 và 因此",
-        "text": "**于是** nhấn việc xảy ra tiếp theo do tình huống trước (下雨了，于是我们回家了). **因此** nhấn quan hệ nguyên nhân – kết quả, hơi trang trọng, dùng được cho nhận xét chung."
-      }
-    ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "虽然天气很冷，所以他还是去游泳。",
@@ -773,6 +783,33 @@
         "explanation": "**不仅…，还…**: vế sau tăng tiến.",
         "theoryTags": [
           "ZH-SK-READ-SENTFILL-S2"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "于是 và 因此",
+        "columns": [
+          "Tiêu chí",
+          "于是",
+          "因此"
+        ],
+        "rows": [
+          [
+            "Nhấn",
+            "việc xảy ra tiếp theo",
+            "nguyên nhân – kết quả"
+          ],
+          [
+            "Văn phong",
+            "kể chuyện",
+            "hơi trang trọng, hợp nhận xét"
+          ],
+          [
+            "Ví dụ",
+            "下雨了，于是我们回家了。",
+            "他很认真，因此很少出错。"
+          ]
         ]
       }
     ]

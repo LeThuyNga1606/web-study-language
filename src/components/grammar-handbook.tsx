@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { BookOpen, Dumbbell, Search } from "lucide-react";
+import { BookOpen, ChevronDown, Dumbbell, Search } from "lucide-react";
 import type { BankQuestion, BankTheory } from "@/lib/content/load";
 import { mastery, masteryTone, questionsForTags } from "@/lib/bank";
 import type { GradableQuestion } from "@/lib/grading/objective";
@@ -85,17 +85,22 @@ export function GrammarHandbook({
             {k === "all" ? "Tất cả" : KIND_LABEL[k]}
           </button>
         ))}
-        <label className="ml-auto flex items-center gap-1 rounded-full border border-border bg-card px-3 py-1">
+        <label className="flex w-full items-center gap-1 sm:ml-auto sm:w-auto rounded-full border border-border bg-card px-3 py-1">
           <Search size={14} className="text-muted" />
-          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm…" aria-label="Tìm điểm lý thuyết" className="w-32 bg-transparent text-sm outline-none" />
+          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm…" aria-label="Tìm điểm lý thuyết" className="w-full bg-transparent text-sm outline-none sm:w-32" />
         </label>
       </div>
 
       {groups.length === 0 && <p className="text-muted">Không có mục nào.</p>}
 
-      {groups.map(([group, items]) => (
-        <section key={group} className="rounded-2xl border border-border bg-card p-5 shadow-sm">
-          <h2 className="text-lg font-bold">{group}</h2>
+      {groups.map(([group, items], g) => (
+        <details key={`${group}-${kind}-${!!q}`} open={g === 0 || !!q} className="group rounded-2xl border border-border bg-card p-5 shadow-sm">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-2 [&::-webkit-details-marker]:hidden">
+            <h2 className="text-lg font-bold">
+              {group} <span className="text-sm font-normal text-muted">({items.length})</span>
+            </h2>
+            <ChevronDown size={20} className="shrink-0 text-accent transition-transform group-open:rotate-180" />
+          </summary>
           <ul className="mt-3 flex flex-col gap-3">
             {items.map((t) => {
               const st = stats[t.id];
@@ -143,7 +148,7 @@ export function GrammarHandbook({
               );
             })}
           </ul>
-        </section>
+        </details>
       ))}
     </div>
   );

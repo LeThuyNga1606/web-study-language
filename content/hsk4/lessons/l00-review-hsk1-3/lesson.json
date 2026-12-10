@@ -8,6 +8,201 @@
     "Gỡ 48 từ HSK 1–3 người Việt hay nhầm (**以为 / 认为, 又 / 再, 就 / 才, 会 / 能 / 可以**, từ ly hợp, bẫy Hán Việt).",
     "Làm quen **Viết phần 1** (dùng từ cho sẵn đặt câu theo tranh) và viết / nói một đoạn ngắn về sinh hoạt của mình."
   ],
+  "mindmap": {
+    "center": "Ôn nền HSK 1–3",
+    "branches": [
+      {
+        "label": "了 / 过 / 着",
+        "nodes": [
+          {
+            "text": "V + 了: việc đã xong",
+            "children": [
+              "没 + V (bỏ 了)",
+              "我买了两本书"
+            ]
+          },
+          {
+            "text": "Câu + 了: tình hình đổi",
+            "children": [
+              "下雨了",
+              "我不去了"
+            ]
+          },
+          {
+            "text": "V + 过: đã từng",
+            "children": [
+              "没 + V + 过",
+              "去过两次"
+            ]
+          },
+          {
+            "text": "V + 着: đang giữ trạng thái",
+            "children": [
+              "门开着",
+              "V1 着 V2: 笑着说"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Bổ ngữ",
+        "nodes": [
+          {
+            "text": "Kết quả",
+            "children": [
+              "看完, 听懂, 找到",
+              "没 + V + kết quả"
+            ]
+          },
+          {
+            "text": "Xu hướng",
+            "children": [
+              "走进来",
+              "回家去"
+            ]
+          },
+          {
+            "text": "Trạng thái: V 得 + adj",
+            "children": [
+              "说得很好",
+              "V O V 得"
+            ]
+          },
+          {
+            "text": "Khả năng",
+            "children": [
+              "听得懂 / 听不懂"
+            ]
+          },
+          {
+            "text": "Thời lượng, số lần",
+            "children": [
+              "学了两年",
+              "去过三次"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "So sánh, trật tự",
+        "nodes": [
+          {
+            "text": "A 比 B + adj + mức chênh",
+            "children": [
+              "一点儿, 多了, 两岁",
+              "không dùng 很"
+            ]
+          },
+          {
+            "text": "A 没有 B + adj",
+            "children": [
+              "kém hơn"
+            ]
+          },
+          {
+            "text": "A 跟 B 一样",
+            "children": [
+              "bằng, giống"
+            ]
+          },
+          {
+            "text": "的 + danh từ",
+            "children": []
+          },
+          {
+            "text": "地 + động từ; V 得 + bổ ngữ",
+            "children": []
+          },
+          {
+            "text": "S + thời gian + nơi / đối tượng + V",
+            "children": [
+              "就: sớm; 才: muộn",
+              "又: đã lặp; 再: sẽ lặp"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Thời gian",
+            "children": [
+              "刚才",
+              "终于",
+              "突然",
+              "马上",
+              "一直"
+            ]
+          },
+          {
+            "text": "Biết, nghĩ",
+            "children": [
+              "以为",
+              "认为",
+              "认识",
+              "了解",
+              "可以"
+            ]
+          },
+          {
+            "text": "Từ ly hợp",
+            "children": [
+              "见面",
+              "帮忙",
+              "结婚",
+              "请假"
+            ]
+          },
+          {
+            "text": "Tâm trạng, thái độ",
+            "children": [
+              "关心",
+              "担心",
+              "放心",
+              "小心",
+              "着急"
+            ]
+          },
+          {
+            "text": "Tính chất",
+            "children": [
+              "方便",
+              "舒服",
+              "合适",
+              "清楚",
+              "容易"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Viết phần 1",
+        "nodes": [
+          {
+            "text": "Xác định từ loại của từ cho sẵn",
+            "children": []
+          },
+          {
+            "text": "Nhìn tranh: ai, làm gì, ở đâu",
+            "children": []
+          },
+          {
+            "text": "Chọn khung câu an toàn",
+            "children": [
+              "S + 很 + adj",
+              "S + 正在 + V + O",
+              "V + 一 + lượng từ + N"
+            ]
+          },
+          {
+            "text": "Soát trật tự, chữ, dấu câu",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Thử nói bằng tiếng Trung ba câu: (1) Hôm qua tôi đã xem **hai bộ phim**. (2) Tôi **chưa từng** đến Bắc Kinh. (3) Anh tôi **cao hơn tôi một chút**. Ghi lại câu trả lời của bạn, học xong lý thuyết hãy quay lại tự sửa: **了, 过** và **一点儿** đã đúng chỗ chưa?",
   "vocab": [
     {

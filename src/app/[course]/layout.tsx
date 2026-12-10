@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { COURSE_SLUGS, COURSES, isCourseSlug } from "@/lib/courses";
 import { getCourse } from "@/lib/content";
 import { CourseBottomNav, CourseSidebar } from "@/components/course-nav";
+import { BackToTop } from "@/components/back-to-top";
 import { StudyTimer } from "@/components/app-runtime";
 import CourseLoading from "@/components/course-loading";
 
@@ -38,6 +39,7 @@ async function CourseWorkspace({ children, params }: LayoutProps<"/[course]">) {
         <main className="mx-auto w-full max-w-4xl flex-1 px-4 pt-6 pb-24 md:px-8 md:pt-10 md:pb-12">{children}</main>
       </div>
       <CourseBottomNav course={course} />
+      <BackToTop />
       <StudyTimer courseId={COURSES[course].id} />
     </div>
   );

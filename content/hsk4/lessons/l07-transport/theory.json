@@ -8,35 +8,30 @@
     "anchor": "zi-you-tu",
     "summary": "**自** và **由** dẫn ra điểm xuất phát hoặc đường đi qua, mang sắc thái **văn viết** (thông báo, biển báo, tin tức). Khẩu ngữ thường dùng 从.",
     "source": "HSK 3.0 cấp 4 — đại cương ngữ pháp (汉考国际), 介词: 引出时间、处所 (自、由)",
-    "intro": "Bạn đã biết **从…到…**. Trên loa nhà ga, biển chỉ đường và bài đọc, người Trung Quốc hay thay 从 bằng **自** hoặc **由**. Nhận ra hai từ này giúp bạn đọc thông báo nhanh và không nhầm 自 với 自己.",
+    "intro": "**自** và **由** đều dẫn ra **điểm xuất phát** như 从, nhưng mang giọng văn viết. Bạn gặp chúng trên loa nhà ga, biển báo, thông báo và bài đọc. **自** thiên về “từ đâu, từ bao giờ”, còn **由** hay chỉ **đường đi qua** hoặc **hướng đi**. Nói chuyện hằng ngày thì dùng 从 là tự nhiên nhất, và đừng nhầm 自 với 自己.",
     "forms": [
       {
-        "label": "Điểm bắt đầu",
-        "pattern": "自 + nơi chốn / thời điểm + động từ"
+        "label": "自: điểm bắt đầu",
+        "pattern": "Trước động từ: 自 + nơi chốn + V → 本次列车自北京开往上海。 · Sau động từ: V (来, 寄, 开) + 自 + nơi chốn → 他来自越南。 · Phủ định: 不是 + V + 自 + nơi chốn → 这封信不是寄自北京。 · Hỏi: S + 来自 + 哪儿？ → 你来自哪儿？"
       },
       {
-        "label": "Sau động từ",
-        "pattern": "来 / 开 / 寄 + 自 + nơi chốn"
+        "label": "自: mốc thời gian",
+        "pattern": "自 + thời điểm + 起 → 自明天起，这里不能停车。 · 自 + thời điểm + 以来 → 自今年以来，他一直坐地铁上班。"
       },
       {
-        "label": "Mốc thời gian",
-        "pattern": "自 + thời điểm + 起 / 以来"
+        "label": "由: hướng đi",
+        "pattern": "由 + A + 向 / 往 / 到 + B → 车由南向北开。"
       },
       {
-        "label": "Hướng di chuyển",
-        "pattern": "由 + A + 向 / 往 / 到 + B"
-      },
-      {
-        "label": "Lối đi (biển báo)",
-        "pattern": "由 + 此 / nơi chốn + 进 / 出 / 入"
+        "label": "由: lối đi trên biển báo",
+        "pattern": "由 + 此 / nơi chốn + V (进, 出, 入) → 请由东门进入。 · Cấm: 请勿 + 由 + 此 + V → 请勿由此进入。"
       }
     ],
     "usage": [
-      "**自** = từ, kể từ. Hay gặp: 来自 (đến từ), 自……起 (kể từ… trở đi), 自……以来 (từ… đến nay).",
-      "**由** = từ, qua (một lối): 由南向北 (từ nam lên bắc), 由东门进 (vào bằng / qua cửa đông).",
-      "Cụm 自 / 由 + nơi chốn thường đứng **trước động từ**, giống 从. Riêng 自 có thể đứng sau một số động từ: **来自**、开自、寄自.",
-      "Cả hai trang trọng hơn 从. Khi nói chuyện hằng ngày, dùng **从** cho tự nhiên.",
-      "由 còn có cách dùng khác là chỉ **người phụ trách** (这件事由我决定); đó là điểm ngữ pháp khác, đừng nhầm với 由 chỉ nơi chốn."
+      "① **Nói xuất xứ** với 来自: 我来自越南。(Tôi đến từ Việt Nam.)",
+      "② **Thông báo tuyến chạy** với 自: 本次列车自上海开往北京。(Chuyến tàu này đi từ Thượng Hải đến Bắc Kinh.)",
+      "③ **Mốc bắt đầu có hiệu lực** với 自……起: 自下个月起，票价提高。(Từ tháng sau, giá vé tăng.)",
+      "④ **Hướng và lối đi** với 由: 请由前门上车。(Mời lên xe bằng cửa trước.)"
     ],
     "examples": [
       {
@@ -67,18 +62,14 @@
         "pinyin": "Zhè tiáo lù shang de chē zhǐ néng yóu xī xiàng dōng kāi.",
         "translation": "Xe trên đường này chỉ được chạy từ tây sang đông.",
         "note": "由……向……"
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "自 / 由 vs 从",
-        "text": "Nghĩa gần như nhau. **从** dùng được mọi lúc; **自 / 由** hợp với thông báo, biển báo, văn viết. Chỉ **自** đi được sau 来 (来自); không nói 来从."
       },
       {
-        "title": "自 vs 离",
-        "text": "**自** chỉ điểm xuất phát của một hành động; **离** (hoặc 距离) chỉ **khoảng cách** giữa hai điểm: 我家离车站很近, không dùng 自."
+        "text": "请乘客由后门下车。",
+        "pinyin": "Qǐng chéngkè yóu hòu mén xià chē.",
+        "translation": "Mời hành khách xuống xe ở cửa sau."
       }
     ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "我来从越南。",
@@ -94,6 +85,11 @@
         "wrong": "请进入由南门。",
         "right": "请由南门进入。",
         "explain": "Cụm giới từ chỉ lối đi đứng **trước** động từ."
+      },
+      {
+        "wrong": "自明天以后起，这里不能停车。",
+        "right": "自明天起，这里不能停车。",
+        "explain": "**起** đã mang nghĩa “trở đi”, nên không chèn thêm 以后: **自 + mốc + 起**."
       }
     ],
     "examTip": "**Đọc P1 / P3**: trong thông báo trang trọng, chỗ trống trước địa danh + 开往 thường là **自**; trước 南向北, 此 thường là **由**. **Nghe**: nghe 自……起 thì chú ý mốc thời gian quy định bắt đầu.",
@@ -137,6 +133,98 @@
         "theoryTags": [
           "ZH-GR-ZI-YOU-L07"
         ]
+      },
+      {
+        "id": "l07-tq21",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "本次列车___广州开往北京。",
+        "options": [
+          "离",
+          "自",
+          "向",
+          "对"
+        ],
+        "answer": 1,
+        "explanation": "Điểm xuất phát trong thông báo → **自**.",
+        "theoryTags": [
+          "ZH-GR-ZI-YOU-L07"
+        ]
+      },
+      {
+        "id": "l07-tq22",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Biển báo nào nghĩa là “mời đi vào qua cửa này”?",
+        "options": [
+          "请进入由此",
+          "请由进入此",
+          "请由此进入",
+          "此由请进入"
+        ],
+        "answer": 2,
+        "explanation": "Cụm **由此** đứng trước động từ: **请由此进入**.",
+        "theoryTags": [
+          "ZH-GR-ZI-YOU-L07"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "从, 自, 由",
+        "columns": [
+          "Tiêu chí",
+          "从",
+          "自",
+          "由"
+        ],
+        "rows": [
+          [
+            "Giọng",
+            "Mọi lúc",
+            "Văn viết",
+            "Văn viết"
+          ],
+          [
+            "Hay gặp",
+            "từ… đến…",
+            "来自, 自…起",
+            "由…向…, 由此"
+          ],
+          [
+            "Đứng sau 来",
+            "Không",
+            "Được: 来自",
+            "Không"
+          ]
+        ]
+      },
+      {
+        "title": "自 và 离",
+        "columns": [
+          "Tiêu chí",
+          "自",
+          "离"
+        ],
+        "rows": [
+          [
+            "Nói về",
+            "Điểm xuất phát",
+            "Khoảng cách"
+          ],
+          [
+            "Đi với",
+            "Hành động",
+            "远, 近, số đo"
+          ],
+          [
+            "Ví dụ",
+            "自北京出发",
+            "我家离车站很近。"
+          ]
+        ]
       }
     ]
   },
@@ -149,31 +237,30 @@
     "anchor": "dang-suizhe-deng",
     "summary": "**当……的时候** đặt bối cảnh thời gian; **随着 + cụm danh từ** chỉ sự thay đổi kéo theo thay đổi khác; **等(到)……** nêu thời điểm phải chờ tới rồi mới làm.",
     "source": "HSK 3.0 cấp 4 — đại cương ngữ pháp (汉考国际), 介词: 引出时间、处所 (当、随着、等)",
-    "intro": "Ba từ này đều đứng ở **vế đầu** để trả lời câu hỏi \"khi nào / trong hoàn cảnh nào\", nhưng không thay nhau được: **当** là \"khi\", **随着** là \"cùng với (đà thay đổi)\", **等** là \"đợi đến khi\".",
+    "intro": "Ba từ này đều mở đầu một câu để trả lời “**khi nào, trong hoàn cảnh nào**”, nhưng không thay nhau được. **当……的时候** chỉ đúng **lúc** một việc diễn ra. **随着** nghĩa “**cùng với đà**”, cái này thay đổi thì cái kia đổi theo. **等** là “**đợi đến khi**” một việc xảy ra rồi mới làm việc khác.",
     "forms": [
       {
-        "label": "当",
-        "pattern": "当 + chủ ngữ + động từ + 的时候 / 时，……"
+        "label": "当: khi",
+        "pattern": "当 + (S) + V + 的时候 / 时，… → 当红灯亮的时候，车要停下来。 · Phủ định trong vế 当: 当 + S + 不 / 没 + V + 的时候，… → 当你不认识路的时候，可以问交警。 · Hỏi ở vế sau: 当…时，S + 会 + 怎么 + V？ → 当遇到堵车时，你会怎么办？"
       },
       {
-        "label": "随着",
-        "pattern": "随着 + (A 的) + 发展 / 增加 / 变化，B + 越来越…… / 也……"
+        "label": "随着: cùng với đà",
+        "pattern": "随着 + (N 的) + 发展 / 增加 / 变化，S + 越来越… → 随着城市的发展，车越来越多。 · 随着 + cụm biến đổi，S + 也 + V → 随着天气变冷，出行的人也少了。"
       },
       {
-        "label": "等",
-        "pattern": "等 + sự việc + (以后)，(chủ ngữ) + 再 / 就 …"
+        "label": "等: đợi đến khi",
+        "pattern": "等 + việc，(S) + 再 + V → 等绿灯亮了再走。 · Phủ định: 等 + việc，S + 就 + 不 / 别 + V → 等天黑了就别开车了。 · 等 + việc，S + 就 + V → 等我到了就告诉你。"
       },
       {
-        "label": "等到",
-        "pattern": "等到 + sự việc / thời điểm，…… + 才 / 就 / 已经 …"
+        "label": "等到: đến lúc",
+        "pattern": "等到 + việc，S + 才 / 就 / 已经 + V → 等到我赶到车站，车已经开走了。"
       }
     ],
     "usage": [
-      "**当** phải đi với **的时候 / 时** và phía sau là một **sự việc** (có động từ), không đứng một mình trước từ chỉ giờ: nói 八点, không nói 当八点.",
-      "**随着** đi với **cụm danh từ chỉ sự thay đổi**: 随着经济的发展, 随着人口的增加, 随着年龄的增长 (cũng gặp cụm chỉ sự biến đổi như 随着天气变冷). Vế sau nói kết quả cũng thay đổi theo.",
-      "Chủ ngữ của vế chính đặt **sau dấu phẩy**: 随着天气变冷，**路上的行人**越来越少。",
-      "**等……再 / 就** thường nói việc chưa xảy ra: 等车停了再下车.",
-      "**等到** dùng được cả cho quá khứ: 等到我赶到车站，车已经开走了."
+      "① **Đặt bối cảnh một lúc** (当): 当你开车的时候，不要看手机。(Khi lái xe, đừng xem điện thoại.)",
+      "② **Hai thay đổi đi cùng nhau** (随着): 随着交通的发展，出行越来越方便。(Giao thông phát triển, đi lại ngày càng tiện.)",
+      "③ **Việc sau phải chờ việc trước** (等…再): 等车停了再上车。(Đợi xe dừng rồi hãy lên.)",
+      "④ **Kể chuyện đã qua** (等到): 等到我们出门，路上已经堵车了。(Đến lúc chúng tôi ra khỏi nhà thì đường đã tắc.)"
     ],
     "examples": [
       {
@@ -203,18 +290,14 @@
         "pinyin": "Děngdào wǒmen gǎndào jīchǎng, yǐjīng hěn wǎn le.",
         "translation": "Đến lúc chúng tôi ra tới sân bay thì đã muộn lắm rồi.",
         "note": "等到 nói chuyện đã xảy ra."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "当……的时候 vs 随着……",
-        "text": "**当** chỉ **một lúc** có việc xảy ra; **随着** chỉ **một quá trình** thay đổi dần. 当我下车的时候 (lúc xuống xe) ≠ 随着时间的变化 (theo thời gian)."
       },
       {
-        "title": "等 vs 当",
-        "text": "**等** hàm ý phải **chờ** rồi mới làm (等雨停了再走). **当** chỉ đơn giản nêu bối cảnh, không có ý chờ."
+        "text": "当公共汽车进站时，请不要往前挤。",
+        "pinyin": "Dāng gōnggòng qìchē jìn zhàn shí, qǐng búyào wǎng qián jǐ.",
+        "translation": "Khi xe buýt vào trạm, xin đừng chen lên."
       }
     ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "当昨天的时候，我坐地铁去公司。",
@@ -230,6 +313,11 @@
         "wrong": "当我到家，就给你打电话。",
         "right": "等我到了家，就给你打电话。",
         "explain": "Ý \"bao giờ về đến nhà thì gọi\" là chờ một việc sắp tới → dùng **等**; nếu dùng 当 còn phải có 的时候."
+      },
+      {
+        "wrong": "等车停稳了就才下车。",
+        "right": "等车停稳了再下车。",
+        "explain": "Việc làm **sau khi chờ** trong lời dặn dùng **再**; không chồng 就 với 才."
       }
     ],
     "examTip": "**Đọc P1**: chỗ trống đầu câu mà sau đó là \"……的发展 / 增加 / 变化\" → **随着**; sau đó là \"……的时候\" → **当**; vế sau có **再** → **等**. **Viết P2**: mở đoạn bằng 随着……的发展，…… rất tự nhiên.",
@@ -288,6 +376,104 @@
         "theoryTags": [
           "ZH-GR-DANG-SUIZHE-DENG-L07"
         ]
+      },
+      {
+        "id": "l07-tq23",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "___汽车越来越多，停车位不够用了。",
+        "options": [
+          "当",
+          "等",
+          "自",
+          "随着"
+        ],
+        "answer": 3,
+        "explanation": "Số xe thay đổi dần kéo theo hệ quả → **随着**.",
+        "theoryTags": [
+          "ZH-GR-DANG-SUIZHE-DENG-L07"
+        ]
+      },
+      {
+        "id": "l07-tq24",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "现在雨太大了，___雨小一点儿我们再走吧。",
+        "options": [
+          "随着",
+          "等",
+          "当",
+          "由"
+        ],
+        "answer": 1,
+        "explanation": "Chờ rồi mới đi, vế sau có 再 → **等**.",
+        "theoryTags": [
+          "ZH-GR-DANG-SUIZHE-DENG-L07"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "当, 随着, 等",
+        "columns": [
+          "Tiêu chí",
+          "当…的时候",
+          "随着…",
+          "等…"
+        ],
+        "rows": [
+          [
+            "Ý",
+            "Đúng lúc đó",
+            "Cùng đà thay đổi",
+            "Chờ rồi mới làm"
+          ],
+          [
+            "Theo sau",
+            "Một sự việc",
+            "Cụm chỉ biến đổi",
+            "Một sự việc"
+          ],
+          [
+            "Vế sau hay có",
+            "Việc xảy ra",
+            "越来越",
+            "再, 就"
+          ],
+          [
+            "Ví dụ",
+            "当我下车时",
+            "随着人口的增加",
+            "等雨停了"
+          ]
+        ]
+      },
+      {
+        "title": "等 và 等到",
+        "columns": [
+          "Tiêu chí",
+          "等",
+          "等到"
+        ],
+        "rows": [
+          [
+            "Thời gian",
+            "Thường chưa xảy ra",
+            "Cả đã xảy ra"
+          ],
+          [
+            "Vế sau",
+            "再, 就",
+            "才, 就, 已经"
+          ],
+          [
+            "Ví dụ",
+            "等车来了再说。",
+            "等到车来了，天都黑了。"
+          ]
+        ]
       }
     ]
   },
@@ -300,28 +486,26 @@
     "anchor": "dayue-zuoyou-qianhou",
     "summary": "**大约** đứng **trước** con số; **左右** đứng **sau** số lượng; **前后** đứng **sau** thời điểm hoặc ngày lễ.",
     "source": "HSK 3.0 cấp 4 — đại cương ngữ pháp (汉考国际), 特殊表达法: 用“大约、左右、前后”表示概数",
-    "intro": "Hỏi đường thì câu trả lời hay là \"đi khoảng 10 phút\", \"khoảng 2 cây số\". Tiếng Việt đặt \"khoảng\" ở trước; tiếng Trung có từ đứng trước (**大约**) và có từ đứng sau (**左右, 前后**), nên vị trí là chỗ dễ sai nhất.",
+    "intro": "Cả ba từ đều nghĩa “khoảng”, nhưng **đứng ở chỗ khác nhau**. **大约** đứng **trước** con số, giống “khoảng” trong tiếng Việt. **左右** đứng **sau** cả cụm số lượng. **前后** đứng **sau** một thời điểm hay ngày lễ, nghĩa là “quanh dịp đó”.",
     "forms": [
       {
-        "label": "大约",
-        "pattern": "大约 + số + lượng từ (+ danh từ)"
+        "label": "大约 (trước)",
+        "pattern": "大约 + số + lượng từ + (N) → 大约三公里 · S + 大约 + V + số → 他大约八点到。 · Hỏi: 大约 + 多长时间 / 多远 / 几点？ → 大约要多长时间？"
       },
       {
-        "label": "左右",
-        "pattern": "số + lượng từ + 左右"
+        "label": "左右 (sau số lượng)",
+        "pattern": "số + lượng từ + 左右 → 一个小时左右 · S + V + số lượng + 左右 → 车票要一百块左右。 · Phủ định: 不到 / 没有 + số lượng → 路上不到十分钟。"
       },
       {
-        "label": "前后",
-        "pattern": "thời điểm / ngày lễ + 前后"
+        "label": "前后 (sau mốc thời gian)",
+        "pattern": "thời điểm / ngày lễ + 前后 → 春节前后 · mốc + 前后，S + vị ngữ → 八点前后，路上很堵。"
       }
     ],
     "usage": [
-      "**大约** là phó từ, đứng trước con số hoặc trước động từ + số: 大约有三公里, 大约八点到.",
-      "**左右** đứng sau số lượng bất kỳ: 一个小时左右, 两公里左右, 三十岁左右, 八点左右.",
-      "**前后** đứng sau **một mốc thời gian**: 春节前后, 八点前后, 十月一号前后. Không dùng sau độ dài, khoảng cách, tiền bạc.",
-      "Ngày lễ, sự kiện **không** dùng 左右: nói 春节前后, không nói 春节左右.",
-      "Mỗi con số chỉ nên dùng **một** cách ước lượng: 大约三十分钟 hoặc 三十分钟左右. Dùng cả hai bị coi là thừa trong bài viết.",
-      "**前后** còn có nghĩa \"tính từ đầu đến cuối\": 这座桥前后修了三年."
+      "① **Ước lượng đường đi** (大约): 从这儿到加油站大约两公里。(Từ đây đến trạm xăng khoảng 2 km.)",
+      "② **Ước lượng thời lượng, tiền, tuổi** (左右): 坐动车要三个小时左右。(Đi tàu cao tốc mất khoảng ba tiếng.)",
+      "③ **Quanh một mốc** (前后): 国庆节前后，大巴票很难买。(Quanh dịp Quốc khánh, vé xe khách khó mua.)",
+      "④ **前后 còn nghĩa “từ đầu đến cuối”**: 这条公路前后修了三年。(Con đường này làm trước sau ba năm.)"
     ],
     "examples": [
       {
@@ -350,18 +534,14 @@
         "text": "那位交警看起来三十岁左右。",
         "pinyin": "Nà wèi jiāojǐng kàn qǐlái sānshí suì zuǒyòu.",
         "translation": "Anh cảnh sát giao thông đó trông khoảng 30 tuổi."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "左右 vs 前后",
-        "text": "Với **giờ cụ thể** cả hai đều được (八点左右 / 八点前后). Với **số lượng** (公里, 小时, 块, 岁) dùng **左右**. Với **ngày lễ, sự kiện** (春节, 国庆节) dùng **前后**."
       },
       {
-        "title": "大约 vs 左右",
-        "text": "Cùng nghĩa \"khoảng\", khác **vị trí**: 大约二十分钟 = 二十分钟左右. 大约 còn có nghĩa phỏng đoán \"có lẽ\": 他大约堵在路上了."
+        "text": "我大约下午三点到。",
+        "pinyin": "Wǒ dàyuē xiàwǔ sān diǎn dào.",
+        "translation": "Tôi đến vào khoảng ba giờ chiều."
       }
     ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "从我家到学校左右两公里。",
@@ -377,6 +557,11 @@
         "wrong": "我等车等了二十分钟前后。",
         "right": "我等车等了二十分钟左右。",
         "explain": "20 phút là **khoảng thời gian** (số lượng), không phải mốc thời gian → dùng **左右**."
+      },
+      {
+        "wrong": "从这儿到车站有大约左右三公里。",
+        "right": "从这儿到车站大约有三公里。",
+        "explain": "Hai từ không đứng liền nhau: **大约** trước con số, **左右** sau số lượng, và chỉ cần chọn một."
       }
     ],
     "examTip": "**Nghe P1** thường hỏi 几点, 多长时间, 多远. Nghe thấy 大约 / 左右 thì đáp án là con số gần đúng; cẩn thận câu có **phép tính** (八点出发，路上四十分钟左右 → đến khoảng 8 giờ 40).",
@@ -434,6 +619,79 @@
         "theoryTags": [
           "ZH-GR-APPROX-L07"
         ]
+      },
+      {
+        "id": "l07-tq25",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "从我家到公司开车要二十分钟___。",
+        "options": [
+          "前后",
+          "大约",
+          "左右",
+          "以前"
+        ],
+        "answer": 2,
+        "explanation": "Sau một **khoảng thời gian** dùng **左右**.",
+        "theoryTags": [
+          "ZH-GR-APPROX-L07"
+        ]
+      },
+      {
+        "id": "l07-tq26",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Câu nào đặt từ ước lượng **đúng**?",
+        "options": [
+          "那座桥大约有五百米长。",
+          "那座桥有五百米大约长。",
+          "那座桥前后有五百米长。",
+          "那座桥有左右五百米长。"
+        ],
+        "answer": 0,
+        "explanation": "**大约** đứng trước con số hoặc trước động từ + số.",
+        "theoryTags": [
+          "ZH-GR-APPROX-L07"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "大约, 左右, 前后",
+        "columns": [
+          "Tiêu chí",
+          "大约",
+          "左右",
+          "前后"
+        ],
+        "rows": [
+          [
+            "Vị trí",
+            "Trước số",
+            "Sau số lượng",
+            "Sau mốc giờ, lễ"
+          ],
+          [
+            "Số lượng\n(公里, 块)",
+            "Được",
+            "Được",
+            "Không"
+          ],
+          [
+            "Giờ cụ thể",
+            "大约八点",
+            "八点左右",
+            "八点前后"
+          ],
+          [
+            "Ngày lễ",
+            "Không dùng một mình",
+            "Không nên dùng",
+            "春节前后"
+          ]
+        ]
       }
     ]
   },
@@ -446,31 +704,26 @@
     "anchor": "laideji-laibuji",
     "summary": "**来得及** = còn đủ thời gian để làm; **来不及** = không đủ thời gian. Phía sau là **động từ / cụm động từ**, không phải danh từ chỉ xe cộ.",
     "source": "HSK 3.0 cấp 4 — đại cương ngữ pháp (汉考国际), 固定短语: 来得及/来不及",
-    "intro": "\"Kịp không?\" là câu rất hay dùng khi đi tàu xe. Tiếng Việt nói được \"không kịp chuyến xe\", nhưng **来不及** không nhận danh từ như vậy; muốn nói lỡ xe phải dùng **赶不上 / 没赶上**.",
+    "intro": "**来得及** và **来不及** nói về việc **thời gian còn đủ hay không** để làm một việc. Phía sau là **động từ** chỉ việc định làm: 来不及吃饭. Tiếng Việt nói được “không kịp chuyến xe”, nhưng tiếng Trung không đặt danh từ chỉ xe sau 来不及. Muốn nói lỡ xe, hãy dùng **没赶上** hoặc **赶不上**.",
     "forms": [
       {
         "label": "Khẳng định",
-        "pattern": "(还) 来得及 + (động từ)"
+        "pattern": "(还) 来得及 + (V) → 现在去还来得及。"
       },
       {
         "label": "Phủ định",
-        "pattern": "来不及 + (động từ) + (了)"
+        "pattern": "来不及 + (V) + (了) → 来不及吃早饭了。 · Quá khứ, chưa kịp: 还没来得及 + V → 我还没来得及问路。"
       },
       {
         "label": "Câu hỏi",
-        "pattern": "……来得及吗？ / 来得及来不及？"
-      },
-      {
-        "label": "Quá khứ",
-        "pattern": "没来得及 + động từ + (就……)"
+        "pattern": "…来得及吗？ → 坐公共汽车来得及吗？ · …来得及来不及？ → 现在出发来得及来不及？"
       }
     ],
     "usage": [
-      "Dùng để nói về **thời gian có đủ hay không**: 现在去还来得及. 时间来不及了.",
-      "Sau 来不及 là việc định làm: 来不及吃早饭, 来不及换衣服.",
-      "Phủ định là **来不及**, không nói 不来得及.",
-      "**没来得及 + V** = (lúc đó) chưa kịp làm: 我还没来得及问路，他就走了.",
-      "Không thêm danh từ chỉ phương tiện trực tiếp: dùng **赶不上车 / 没赶上车**."
+      "① **Trấn an** còn thời gian: 别着急，还来得及。(Đừng vội, còn kịp.)",
+      "② **Báo không đủ thời gian làm việc gì**: 快迟到了，我来不及换衣服了。(Sắp muộn rồi, tôi không kịp thay đồ.)",
+      "③ **Việc chưa kịp làm** (没来得及): 他还没来得及上车，车就开了。(Anh ấy chưa kịp lên xe thì xe đã chạy.)",
+      "④ **Hỏi trước khi quyết định**: 打车去机场来得及吗？(Bắt taxi ra sân bay có kịp không?)"
     ],
     "examples": [
       {
@@ -498,18 +751,14 @@
         "text": "时间来不及了，我们打车去吧。",
         "pinyin": "Shíjiān láibují le, wǒmen dǎchē qù ba.",
         "translation": "Không kịp giờ nữa rồi, mình bắt taxi đi."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "来不及 vs 赶不上",
-        "text": "**来不及** nói **không đủ thời gian làm việc gì** (来不及买票). **赶不上** nói **không đuổi kịp** xe, người, sự kiện (赶不上末班车)."
       },
       {
-        "title": "来不及 vs 迟到",
-        "text": "**来不及** là tình trạng **trước khi** muộn (không đủ giờ để làm); **迟到** là **đã đến muộn**."
+        "text": "出门太急，我没来得及带钥匙。",
+        "pinyin": "Chū mén tài jí, wǒ méi láidejí dài yàoshi.",
+        "translation": "Ra khỏi nhà vội quá, tôi không kịp mang chìa khóa."
       }
     ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "我来不及最后一班车了。",
@@ -525,6 +774,11 @@
         "wrong": "我起晚了，来不及早饭了。",
         "right": "我起晚了，来不及吃早饭了。",
         "explain": "Sau 来不及 cần **động từ** chỉ việc định làm (吃); tiếng Việt nói \"không kịp bữa sáng\" được, tiếng Trung thì không."
+      },
+      {
+        "wrong": "我还没来不及吃饭。",
+        "right": "我还没来得及吃饭。",
+        "explain": "“Chưa kịp” là **没来得及**; 没 và 来不及 không đi cùng nhau."
       }
     ],
     "examTip": "**Nghe P1**: câu hỏi hay là 他们现在去来得及吗？ hoặc 他为什么没吃早饭？ Chú ý giọng đáp 来得及，还有半个小时 / 来不及了. **Viết P1**: nếu đề cho 来不及, viết **快迟到了，我来不及……了。**",
@@ -567,6 +821,73 @@
         "theoryTags": [
           "ZH-GR-LAIDEJI-L07"
         ]
+      },
+      {
+        "id": "l07-tq27",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "还有一个小时飞机才起飞，你吃完饭再走也___。",
+        "options": [
+          "来不及",
+          "赶不上",
+          "来得及",
+          "没赶上"
+        ],
+        "answer": 2,
+        "explanation": "Còn nhiều thời gian → **来得及**.",
+        "theoryTags": [
+          "ZH-GR-LAIDEJI-L07"
+        ]
+      },
+      {
+        "id": "l07-tq28",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Câu nào **đúng**?",
+        "options": [
+          "我起晚了，没赶上公共汽车。",
+          "我起晚了，来不及公共汽车。",
+          "我起晚了，不来得及公共汽车。",
+          "我起晚了，来得不及公共汽车。"
+        ],
+        "answer": 0,
+        "explanation": "Lỡ xe dùng **没赶上 + xe**; 来不及 không nhận danh từ chỉ xe.",
+        "theoryTags": [
+          "ZH-GR-LAIDEJI-L07"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "来不及, 赶不上, 迟到",
+        "columns": [
+          "Tiêu chí",
+          "来不及",
+          "赶不上",
+          "迟到"
+        ],
+        "rows": [
+          [
+            "Ý",
+            "Không đủ giờ\nđể làm",
+            "Không bắt kịp",
+            "Đã đến muộn"
+          ],
+          [
+            "Theo sau",
+            "Động từ",
+            "Xe, người, giờ",
+            "Thường không có\ntân ngữ"
+          ],
+          [
+            "Ví dụ",
+            "来不及买票",
+            "赶不上末班车",
+            "我迟到了。"
+          ]
+        ]
       }
     ]
   },
@@ -579,27 +900,26 @@
     "anchor": "zhenghao-zhihao",
     "summary": "**正好** diễn tả sự trùng hợp hoặc vừa vặn; **只好** diễn tả không còn lựa chọn nào khác.",
     "source": "HSK 3.0 cấp 4 — đại cương ngữ pháp (汉考国际), 语气副词: 正好、只好",
-    "intro": "Hai từ trông giống nhau (đều có 好) nhưng sắc thái ngược: **正好** thường là chuyện **may, tiện**; **只好** là **bất đắc dĩ**.",
+    "intro": "**正好** và **只好** đều có chữ 好 nhưng sắc thái ngược nhau. **正好** là **vừa khéo, đúng lúc, vừa vặn**, thường là chuyện tiện lợi. **只好** là “**đành phải**”, vì hoàn cảnh không còn cách nào khác. 正好 vừa làm phó từ trước động từ, vừa làm vị ngữ, còn 只好 chỉ đứng trước động từ.",
     "forms": [
       {
-        "label": "正好 (phó từ)",
-        "pattern": "(chủ ngữ) + 正好 + động từ"
+        "label": "正好 làm phó từ",
+        "pattern": "S + 正好 + V → 我正好路过这儿。 · Phủ định đặt sau: S + 正好 + 没 / 不 + V → 我今天正好没开车。 · Hỏi: S + 是不是 + 正好 + V？ → 你是不是正好要出门？"
       },
       {
-        "label": "正好 (tính từ)",
-        "pattern": "thời gian / số lượng / kích cỡ + 正好"
+        "label": "正好 làm vị ngữ",
+        "pattern": "thời gian / số lượng / cỡ + 正好 → 时间正好。 · Phủ định: 不是 + 正好 → 时间不是正好，早了点儿。"
       },
       {
         "label": "只好",
-        "pattern": "(nguyên nhân)，chủ ngữ + 只好 + động từ"
+        "pattern": "(hoàn cảnh)，S + 只好 + V → 车坏了，我只好走路。 · Phủ định đặt sau: S + 只好 + 不 + V → 下大雨了，我们只好不去了。"
       }
     ],
     "usage": [
-      "**正好 + V**: tình cờ đúng lúc: 我正好路过，送你一下吧.",
-      "**正好** làm vị ngữ: 时间正好, 这个车位不大不小，正好. **Không thêm 很** trước 正好.",
-      "**只好** luôn cần một hoàn cảnh ở trước (hoặc hiểu ngầm) khiến người nói không còn cách khác.",
-      "只好 đứng **sau chủ ngữ**, trước động từ: 我们只好走路, không nói 只好我们走路.",
-      "只好 khác **只要** (chỉ cần) và **只有** (chỉ có… mới)."
+      "① **Tình cờ đúng lúc** (正好): 我正好要去超市，送你一下吧。(Tôi cũng đang định đi siêu thị, chở bạn luôn.)",
+      "② **Vừa vặn** (正好): 这个车位不大不小，正好。(Chỗ đỗ này không to không nhỏ, vừa khít.)",
+      "③ **Không còn lựa chọn** (只好): 没有地铁了，他只好打车。(Hết tàu điện ngầm, anh ấy đành bắt taxi.)",
+      "④ **Phân biệt với từ cùng có 只**: 只要 là “chỉ cần”, 只有 là “chỉ có… mới”."
     ],
     "examples": [
       {
@@ -626,18 +946,14 @@
         "text": "停车场没有车位了，他只好把车开走。",
         "pinyin": "Tíngchēchǎng méiyǒu chēwèi le, tā zhǐhǎo bǎ chē kāizǒu.",
         "translation": "Bãi xe hết chỗ, anh ấy đành lái xe đi."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "只好 vs 只能",
-        "text": "Gần nghĩa. **只能** nói **giới hạn khả năng / quy định** (这儿只能停十分钟); **只好** nhấn mạnh **buộc phải chọn** vì hoàn cảnh, thường không dùng cho quy định."
       },
       {
-        "title": "正好 vs 刚才",
-        "text": "**正好** là vừa khéo, đúng lúc; **刚才** là **lúc nãy** (mốc thời gian)."
+        "text": "路上堵车，我们只好换乘地铁。",
+        "pinyin": "Lùshang dǔchē, wǒmen zhǐhǎo huànchéng dìtiě.",
+        "translation": "Đường tắc, chúng tôi đành chuyển sang tàu điện ngầm."
       }
     ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "这个时间很正好。",
@@ -653,6 +969,11 @@
         "wrong": "要下雨了，你只好带一把伞。",
         "right": "要下雨了，你最好带一把伞。",
         "explain": "Đây là **lời khuyên** (\"tốt nhất nên\") → dùng **最好**. 只好 kể việc **bất đắc dĩ phải làm**, người Việt dễ lẫn hai từ cùng có 好."
+      },
+      {
+        "wrong": "我正好没办法，走路回家了。",
+        "right": "我没办法，只好走路回家了。",
+        "explain": "“Đành phải” là **只好**; 正好 nghĩa vừa khéo, dùng cho sự trùng hợp."
       }
     ],
     "examTip": "**Đọc P1**: phía trước là một **khó khăn** (没有车了, 下大雨了) và sau chủ ngữ có chỗ trống → **只好**; phía trước là sự **trùng hợp thuận lợi** → **正好**.",
@@ -695,6 +1016,103 @@
         "theoryTags": [
           "ZH-GR-ZHENGHAO-ZHIHAO-L07"
         ]
+      },
+      {
+        "id": "l07-tq29",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "没有大巴了，我们___住一个晚上再走。",
+        "options": [
+          "正好",
+          "只好",
+          "刚好",
+          "千万"
+        ],
+        "answer": 1,
+        "explanation": "Hết xe, không còn cách khác → **只好**.",
+        "theoryTags": [
+          "ZH-GR-ZHENGHAO-ZHIHAO-L07"
+        ]
+      },
+      {
+        "id": "l07-tq30",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Câu nào dùng **正好** đúng?",
+        "options": [
+          "这件衣服很正好。",
+          "正好我们迷路了很久。",
+          "你正好别忘了带票。",
+          "你来得正好，我们要出发了。"
+        ],
+        "answer": 3,
+        "explanation": "**正好** nghĩa “đúng lúc”, không nhận 很 và không dùng để dặn dò.",
+        "theoryTags": [
+          "ZH-GR-ZHENGHAO-ZHIHAO-L07"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "正好 và 只好",
+        "columns": [
+          "Tiêu chí",
+          "正好",
+          "只好"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "Vừa khéo",
+            "Đành phải"
+          ],
+          [
+            "Sắc thái",
+            "May, tiện",
+            "Bất đắc dĩ"
+          ],
+          [
+            "Làm vị ngữ",
+            "Được",
+            "Không"
+          ],
+          [
+            "Ví dụ",
+            "正好遇到他。",
+            "只好回家。"
+          ]
+        ]
+      },
+      {
+        "title": "只好, 只能, 最好",
+        "columns": [
+          "Tiêu chí",
+          "只好",
+          "只能",
+          "最好"
+        ],
+        "rows": [
+          [
+            "Ý",
+            "Buộc phải chọn",
+            "Bị giới hạn",
+            "Tốt nhất nên"
+          ],
+          [
+            "Dùng khi",
+            "Hết cách",
+            "Khả năng, quy định",
+            "Khuyên"
+          ],
+          [
+            "Ví dụ",
+            "只好走路。",
+            "只能停十分钟。",
+            "最好带伞。"
+          ]
+        ]
       }
     ]
   },
@@ -707,31 +1125,34 @@
     "anchor": "qianwan-chadianr",
     "summary": "**千万** dùng để dặn dò thiết tha (千万别…); **差点儿** nói một việc **suýt** xảy ra.",
     "source": "HSK 3.0 cấp 4 — đại cương ngữ pháp (汉考国际), 语气副词: 千万、差（一）点儿",
-    "intro": "Khi tiễn ai đi xa bạn dặn \"nhớ đừng quên hộ chiếu nhé\" → **千万**. Khi kể \"suýt nữa thì lỡ tàu\" → **差点儿**. Riêng 差点儿 + 没 là cái bẫy kinh điển của đề thi.",
+    "intro": "**千万** dùng để **dặn dò tha thiết**, giống “nhớ đừng…”, “nhất định phải…”. **差点儿** (= 差一点儿) nói một việc **suýt xảy ra**. Điểm khó là 差点儿 đi với 没: phải xem việc đó là **điều mong muốn hay điều xấu** thì mới biết nó đã xảy ra hay chưa.",
     "forms": [
       {
-        "label": "千万",
-        "pattern": "(chủ ngữ) + 千万 + 要 / 别 / 不要 / 不能 + động từ"
+        "label": "千万: dặn dò",
+        "pattern": "Khẳng định: S + 千万 + 要 + V → 你千万要小心。 · Phủ định: 千万 + 别 / 不要 / 不能 + V → 千万别忘了带护照。"
       },
       {
-        "label": "Việc không mong muốn",
-        "pattern": "差（一）点儿 (+ 没) + V → việc đó KHÔNG xảy ra"
+        "label": "差点儿 + việc xấu (KHÔNG xảy ra)",
+        "pattern": "差点儿 + V → 我差点儿迟到。 · 差点儿 + 没 + V (cùng nghĩa) → 我差点儿没摔倒。"
       },
       {
-        "label": "Việc mong muốn, rốt cuộc được",
-        "pattern": "差（一）点儿没 + V → ĐÃ làm được"
+        "label": "Việc mong muốn: cuối cùng ĐƯỢC",
+        "pattern": "差点儿 + 没 + V → 我差点儿没赶上车。"
       },
       {
-        "label": "Việc mong muốn, rốt cuộc hụt",
-        "pattern": "差（一）点儿就 + V (+ 了) → KHÔNG làm được"
+        "label": "Việc mong muốn: cuối cùng HỤT",
+        "pattern": "差点儿 + 就 + V + 了 → 我差点儿就赶上车了。"
+      },
+      {
+        "label": "Câu hỏi để kiểm tra kết quả",
+        "pattern": "S + 差点儿没 + V，那 + S + V + 了吗？ → 他差点儿没赶上车，那他上车了吗？"
       }
     ],
     "usage": [
-      "**千万** đi với lời nhắc, lời khuyên; thường có **要 / 别 / 不要 / 不能** theo sau.",
-      "Không dùng 千万 để kể sự thật đã qua (我昨天千万没迟到 là sai).",
-      "Việc **xấu**: 差点儿摔倒 = 差点儿没摔倒 = suýt ngã, thực tế **không ngã**.",
-      "Việc **mong muốn**: 差点儿没赶上 = **đã kịp** (suýt thì không); 差点儿就赶上了 = **không kịp** (chỉ thiếu chút nữa).",
-      "**差一点儿** và **差点儿** dùng như nhau trong các mẫu trên."
+      "① **Nhắc người sắp đi** (千万): 开车的时候千万别看手机。(Lái xe tuyệt đối đừng xem điện thoại.)",
+      "② **Thoát một việc xấu**: 他过马路时差点儿被车撞了。(Anh ấy sang đường suýt bị xe đâm.)",
+      "③ **Suýt hụt mà vẫn được**: 我差点儿没买到票。(Tôi suýt không mua được vé, nhưng đã mua được.)",
+      "④ **Chỉ thiếu chút là được**: 我差点儿就买到票了。(Chút nữa là tôi mua được vé, nhưng không mua được.)"
     ],
     "examples": [
       {
@@ -761,18 +1182,14 @@
         "pinyin": "Wǒ chà yìdiǎnr jiù gǎnshàng nà liàng chē le, zhēn kěxī.",
         "translation": "Chỉ chút nữa là tôi kịp chiếc xe đó, tiếc thật.",
         "note": "Thực tế không kịp."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "千万 vs 一定",
-        "text": "Cả hai có thể dịch \"nhất định\". **一定** dùng được cho quyết tâm, phỏng đoán (他一定到了); **千万** chỉ dùng để **dặn dò, cầu mong**."
       },
       {
-        "title": "差点儿 vs 几乎",
-        "text": "**差点儿** nói việc **suýt** xảy ra (một lần cụ thể); **几乎** là \"hầu như\" về mức độ: 几乎每天都堵车."
+        "text": "你千万不要在高速公路上停车。",
+        "pinyin": "Nǐ qiānwàn búyào zài gāosù gōnglù shang tíngchē.",
+        "translation": "Bạn tuyệt đối không được dừng xe trên đường cao tốc."
       }
     ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "他千万是堵车了。",
@@ -788,6 +1205,11 @@
         "wrong": "我跑得很快，差点儿就赶上了车，所以没迟到。",
         "right": "我跑得很快，差点儿没赶上车，不过没迟到。",
         "explain": "差点儿就赶上了 nghĩa là **không** kịp xe, mâu thuẫn với ý đã kịp. Đã kịp thì nói **差点儿没赶上**."
+      },
+      {
+        "wrong": "千万你别忘了带护照。",
+        "right": "你千万别忘了带护照。",
+        "explain": "千万 là phó từ, đứng **sau chủ ngữ** và trước 别 / 要."
       }
     ],
     "examTip": "**Nghe / Đọc**: gặp 差点儿 hãy tự hỏi **việc đó rốt cuộc có xảy ra không?** Đề hay hỏi: 他赶上飞机了吗？ Nghe 差点儿没赶上 → đáp án là **赶上了**.",
@@ -844,6 +1266,99 @@
         "explanation": "Với việc **không mong muốn**, có hay không có 没 đều nghĩa là việc đó đã không xảy ra.",
         "theoryTags": [
           "ZH-GR-QIANWAN-CHADIAN-L07"
+        ]
+      },
+      {
+        "id": "l07-tq31",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "出门的时候___别忘了带身份证。",
+        "options": [
+          "差点儿",
+          "只好",
+          "千万",
+          "正好"
+        ],
+        "answer": 2,
+        "explanation": "Lời dặn “đừng quên” → **千万别**.",
+        "theoryTags": [
+          "ZH-GR-QIANWAN-CHADIAN-L07"
+        ]
+      },
+      {
+        "id": "l07-tq32",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "“我差点儿就买到那张票了。” Câu này nghĩa là:",
+        "options": [
+          "Đã không mua được vé.",
+          "Đã mua được vé.",
+          "Không muốn mua vé.",
+          "Mua nhầm vé."
+        ],
+        "answer": 0,
+        "explanation": "Việc mong muốn đi với **差点儿就…了** → chỉ thiếu chút, rốt cuộc **không** được.",
+        "theoryTags": [
+          "ZH-GR-QIANWAN-CHADIAN-L07"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "差点儿: việc có xảy ra không?",
+        "columns": [
+          "Câu",
+          "Loại việc",
+          "Thực tế"
+        ],
+        "rows": [
+          [
+            "差点儿迟到",
+            "Xấu",
+            "Không muộn"
+          ],
+          [
+            "差点儿没迟到",
+            "Xấu",
+            "Không muộn"
+          ],
+          [
+            "差点儿没赶上",
+            "Mong muốn",
+            "Đã kịp"
+          ],
+          [
+            "差点儿就赶上了",
+            "Mong muốn",
+            "Không kịp"
+          ]
+        ]
+      },
+      {
+        "title": "千万 và 一定",
+        "columns": [
+          "Tiêu chí",
+          "千万",
+          "一定"
+        ],
+        "rows": [
+          [
+            "Dặn dò",
+            "Được",
+            "Được"
+          ],
+          [
+            "Phỏng đoán",
+            "Không",
+            "他一定到了。"
+          ],
+          [
+            "Quyết tâm của mình",
+            "Không",
+            "我一定去。"
+          ]
         ]
       }
     ]
@@ -911,24 +1426,7 @@
         "translation": "Xin tránh xa ô tô đang lăn bánh."
       }
     ],
-    "contrasts": [
-      {
-        "title": "停 / 停车 / 停止",
-        "text": "**停**: dừng, đỗ, tạnh; theo sau được bởi nơi chốn (停在门口). **停车**: đỗ xe, không thêm tân ngữ. **停止**: ngừng hẳn một **hoạt động** (停止工作, 停止服务), trang trọng."
-      },
-      {
-        "title": "道路 / 公路 / 街道",
-        "text": "**道路**: đường nói chung; **公路**: đường bộ nối các nơi (高速公路 = đường cao tốc); **街道**: đường phố trong đô thị, hai bên có nhà cửa."
-      },
-      {
-        "title": "入口 / 进口",
-        "text": "**入口** = lối vào (chữ thường thấy trên biển báo). \"Nhập khẩu hàng hóa\" là **进口**, không phải 入口. Ngược lại, **出口** vừa là lối ra vừa là xuất khẩu."
-      },
-      {
-        "title": "赶 / 赶上",
-        "text": "**赶** nhấn vào việc **đang vội** (赶火车 = vội ra cho kịp tàu); **赶上** là **kết quả đã kịp** (赶上了火车)."
-      }
-    ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "我每天乘坐电动车上班。",
@@ -941,9 +1439,9 @@
         "explain": "停车 đã có tân ngữ 车 bên trong, không thêm danh từ nữa."
       },
       {
-        "wrong": "早上这条路很堵车。",
-        "right": "早上这条路堵车很厉害。",
-        "explain": "堵车 là cụm động – tân (tắc + xe), không đi trực tiếp sau 很. Nói 堵车很厉害 hoặc 路上很堵."
+        "wrong": "前面出了事故，堵车了很多汽车。",
+        "right": "前面出了事故，很多汽车被堵在路上了。",
+        "explain": "堵车 đã gồm tân ngữ 车 (tắc + xe), nên không thêm danh từ phía sau."
       }
     ],
     "examTip": "**Đọc P1** hay kiểm tra kết hợp từ: **换乘**地铁, **乘坐**飞机, 往右**转**, 保持**距离**, **超过**一个小时. Ghi nhớ cả cụm thay vì từng chữ.",
@@ -1010,6 +1508,82 @@
           "ZH-VO-L07"
         ]
       }
+    ],
+    "tables": [
+      {
+        "title": "停, 停车, 停止",
+        "columns": [
+          "Tiêu chí",
+          "停",
+          "停车",
+          "停止"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "Dừng, đỗ, tạnh",
+            "Đỗ xe",
+            "Ngừng hẳn việc gì"
+          ],
+          [
+            "Tân ngữ, nơi chốn",
+            "停在门口",
+            "Không thêm\ntân ngữ",
+            "停止工作"
+          ],
+          [
+            "Giọng",
+            "Thông dụng",
+            "Thông dụng",
+            "Trang trọng"
+          ]
+        ]
+      },
+      {
+        "title": "道路, 公路, 街道",
+        "columns": [
+          "Từ",
+          "Chỉ gì",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "道路",
+            "Đường nói chung",
+            "道路安全"
+          ],
+          [
+            "公路",
+            "Đường bộ nối các nơi",
+            "高速公路"
+          ],
+          [
+            "街道",
+            "Phố trong đô thị",
+            "热闹的街道"
+          ]
+        ]
+      },
+      {
+        "title": "Cặp dễ nhầm",
+        "columns": [
+          "Cặp",
+          "Từ thứ nhất",
+          "Từ thứ hai"
+        ],
+        "rows": [
+          [
+            "入口 / 进口",
+            "lối vào",
+            "nhập khẩu"
+          ],
+          [
+            "赶 / 赶上",
+            "đang vội cho kịp",
+            "đã bắt kịp"
+          ]
+        ]
+      }
     ]
   },
   {
@@ -1067,12 +1641,7 @@
         "note": "Ngân hàng ở đối diện siêu thị, không phải trong siêu thị."
       }
     ],
-    "contrasts": [
-      {
-        "title": "Câu 1–7 vs câu 8–14",
-        "text": "Hội thoại 2 lượt: đáp án thường nằm trong **lượt đáp**. Hội thoại 4 lượt: có thể **đổi ý** giữa chừng, phải nghe đến lượt cuối."
-      }
-    ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "Nghe thấy phương tiện nào trước thì chọn phương tiện đó.",
@@ -1140,6 +1709,33 @@
         "explanation": "Quyết định cuối nằm sau **还是……吧**.",
         "theoryTags": [
           "ZH-SK-LISTEN-P1-L07"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Câu 1–7 và câu 8–14",
+        "columns": [
+          "Tiêu chí",
+          "Câu 1–7",
+          "Câu 8–14"
+        ],
+        "rows": [
+          [
+            "Lượt lời",
+            "2",
+            "4"
+          ],
+          [
+            "Chỗ hay có đáp án",
+            "Lượt đáp",
+            "Phải nghe\nđến lượt cuối"
+          ],
+          [
+            "Bẫy",
+            "Diễn đạt lại",
+            "Đổi ý giữa chừng"
+          ]
         ]
       }
     ]

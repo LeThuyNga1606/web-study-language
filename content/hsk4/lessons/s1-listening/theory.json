@@ -154,11 +154,11 @@
     "forms": [
       {
         "label": "Nói giá",
-        "pattern": "太贵了 → 价格高；打折 / 便宜了 → 价格低了"
+        "pattern": "太贵了 → 价格高 · 打折 / 便宜了 → 价格低了"
       },
       {
         "label": "Nói thời gian",
-        "pattern": "来不及了 → 时间不够；不着急 → 还有时间"
+        "pattern": "来不及了 → 时间不够 · 不着急 → 还有时间"
       },
       {
         "label": "Nói sức khỏe",
@@ -166,11 +166,11 @@
       },
       {
         "label": "Từ khóa → nơi chốn",
-        "pattern": "菜单、服务员、买单 → 饭店；护照、航班、起飞 → 机场"
+        "pattern": "菜单、服务员、买单 → 饭店 · 护照、航班、起飞 → 机场"
       },
       {
         "label": "Từ khóa → quan hệ, nghề",
-        "pattern": "作业、考试、下课 → 老师和学生；打针、吃药 → 医生和病人"
+        "pattern": "作业、考试、下课 → 老师和学生 · 打针、吃药 → 医生和病人"
       }
     ],
     "usage": [
@@ -299,19 +299,19 @@
       },
       {
         "label": "Đính chính",
-        "pattern": "其实…… / 不是 A，是 B / 不对，应该是……"
+        "pattern": "其实…… · 不是 A，是 B · 不对，应该是……"
       },
       {
         "label": "Câu hỏi ngược = khẳng định ngược lại",
-        "pattern": "难道你不知道吗？(= bạn phải biết) / 我不是告诉过你吗？(= tôi đã bảo rồi)"
+        "pattern": "难道你不知道吗？ → bạn phải biết · 我不是告诉过你吗？ → tôi đã bảo rồi"
       },
       {
         "label": "Phủ định của phủ định = khẳng định",
-        "pattern": "不能不去 (= phải đi) / 没有人不喜欢 (= ai cũng thích)"
+        "pattern": "不能不去 → phải đi · 没有人不喜欢 → ai cũng thích"
       },
       {
         "label": "Phủ định một phần",
-        "pattern": "不一定 (chưa chắc) / 不太 (không… lắm) / 并不 (hoàn toàn không phải như tưởng)"
+        "pattern": "不一定 → chưa chắc · 不太 → không… lắm · 并不 → không hề như người ta tưởng"
       }
     ],
     "usage": [
@@ -347,16 +347,7 @@
         "note": "不一定 không có nghĩa là 一定不."
       }
     ],
-    "contrasts": [
-      {
-        "title": "不一定 và 一定不",
-        "text": "**不一定** = chưa chắc (có thể có, có thể không). **一定不** = chắc chắn không."
-      },
-      {
-        "title": "本来 và 原来",
-        "text": "**本来** thường mở đầu kế hoạch, tình trạng ban đầu đã bị đổi. **原来** còn dùng khi **vỡ lẽ**: 原来是你！ (hóa ra là bạn)."
-      }
-    ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "Hiểu 难道你不知道吗？ là người nói đang hỏi để biết thông tin.",
@@ -437,6 +428,68 @@
           "ZH-ST-LISTEN-TRAPS-S1"
         ]
       }
+    ],
+    "tables": [
+      {
+        "title": "Đừng nghe nhầm mức độ phủ định",
+        "columns": [
+          "Cụm",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "不一定",
+            "chưa chắc",
+            "他不一定来。"
+          ],
+          [
+            "一定不",
+            "chắc chắn không",
+            "他一定不会来。"
+          ],
+          [
+            "不太",
+            "không… lắm",
+            "我不太喜欢。"
+          ],
+          [
+            "并不",
+            "không hề (đính chính)",
+            "这并不难。"
+          ],
+          [
+            "不能不",
+            "buộc phải",
+            "你不能不去。"
+          ]
+        ]
+      },
+      {
+        "title": "本来 và 原来",
+        "columns": [
+          "Tiêu chí",
+          "本来",
+          "原来"
+        ],
+        "rows": [
+          [
+            "Kế hoạch, tình trạng cũ",
+            "được",
+            "được"
+          ],
+          [
+            "Vỡ lẽ \"hóa ra\"",
+            "không",
+            "được"
+          ],
+          [
+            "Ví dụ",
+            "我本来想去。",
+            "原来是你！"
+          ]
+        ]
+      }
     ]
   },
   {
@@ -452,27 +505,27 @@
     "forms": [
       {
         "label": "Giờ",
-        "pattern": "八点一刻 = 8:15；八点半 = 8:30；八点三刻 = 8:45；差五分九点 = 8:55"
+        "pattern": "八点一刻 = 8:15 · 八点半 = 8:30 · 八点三刻 = 8:45 · 差五分九点 = 8:55"
       },
       {
         "label": "Khoảng thời gian",
-        "pattern": "半个小时 = 30 phút；一个半小时 = 90 phút；两刻钟 = 30 phút"
+        "pattern": "半个小时 = 30 phút · 一个半小时 = 90 phút · 两刻钟 = 30 phút"
       },
       {
         "label": "Giảm giá",
-        "pattern": "打八折 = trả 80%；打五折 = trả 50% (nửa giá)"
+        "pattern": "打八折 = trả 80% · 打五折 = trả 50% (nửa giá)"
       },
       {
         "label": "Số xấp xỉ",
-        "pattern": "二十左右 / 大约二十 / 二十来个 = khoảng 20；三四天 = ba bốn ngày"
+        "pattern": "二十左右 / 大约二十 / 二十来个 = khoảng 20 · 三四天 = ba bốn ngày"
       },
       {
         "label": "Giới hạn",
-        "pattern": "至少 (ít nhất)；超过 (vượt quá)；不到 (chưa tới)"
+        "pattern": "至少 = ít nhất · 超过 = vượt quá · 不到 = chưa tới"
       },
       {
         "label": "Phần trăm",
-        "pattern": "百分之三十 = 30%；一半 = một nửa"
+        "pattern": "百分之三十 = 30% · 一半 = một nửa"
       }
     ],
     "usage": [
@@ -502,16 +555,7 @@
         "note": "Hai số, hai điều kiện khác nhau."
       }
     ],
-    "contrasts": [
-      {
-        "title": "打八折 và 减八元",
-        "text": "**打八折** = trả 80% giá. **减八元 / 便宜八块** = bớt đúng 8 tệ."
-      },
-      {
-        "title": "以前 và 左右",
-        "text": "**八点以前** = trước 8 giờ (không muộn hơn). **八点左右** = khoảng 8 giờ (sớm hay muộn một chút đều được)."
-      }
-    ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "Hiểu 打八折 là giảm giá 80%.",
@@ -579,6 +623,53 @@
           "ZH-SK-LISTEN-NUMBERS-S1"
         ]
       }
+    ],
+    "tables": [
+      {
+        "title": "打八折 và 减八元 (giá gốc 100 tệ)",
+        "columns": [
+          "Cách nói",
+          "Nghĩa",
+          "Phải trả"
+        ],
+        "rows": [
+          [
+            "打八折",
+            "trả 80% giá",
+            "80 tệ"
+          ],
+          [
+            "减八元 / 便宜八块",
+            "bớt đúng 8 tệ",
+            "92 tệ"
+          ]
+        ]
+      },
+      {
+        "title": "以前 và 左右",
+        "columns": [
+          "Tiêu chí",
+          "八点以前",
+          "八点左右"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "trước 8 giờ",
+            "quanh 8 giờ"
+          ],
+          [
+            "Đến lúc 7:50",
+            "được",
+            "được"
+          ],
+          [
+            "Đến lúc 8:10",
+            "muộn",
+            "vẫn được"
+          ]
+        ]
+      }
     ]
   },
   {
@@ -644,16 +735,7 @@
         "note": "Hàm ý từ chối."
       }
     ],
-    "contrasts": [
-      {
-        "title": "可惜 và 抱歉",
-        "text": "**可惜** = tiếc cho một việc không được như mong muốn. **抱歉** = xin lỗi, thấy mình có lỗi với người khác."
-      },
-      {
-        "title": "恐怕 và 害怕",
-        "text": "**恐怕** = e rằng (phỏng đoán điều không hay). **害怕** = sợ hãi."
-      }
-    ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "Hiểu 恐怕他不会来了 là có người đang sợ anh ấy.",
@@ -722,6 +804,38 @@
           "ZH-SK-LISTEN-ATTITUDE-S1"
         ]
       }
+    ],
+    "tables": [
+      {
+        "title": "Từ dễ nghe nhầm",
+        "columns": [
+          "Từ",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "可惜",
+            "tiếc cho việc không như mong muốn",
+            "太可惜了！"
+          ],
+          [
+            "抱歉",
+            "thấy có lỗi với người khác",
+            "很抱歉，我迟到了。"
+          ],
+          [
+            "恐怕",
+            "e rằng (phỏng đoán điều không hay)",
+            "恐怕不行。"
+          ],
+          [
+            "害怕",
+            "sợ hãi",
+            "他很害怕。"
+          ]
+        ]
+      }
     ]
   },
   {
@@ -783,16 +897,7 @@
         "note": "Câu kết dùng cho câu hỏi ý chính."
       }
     ],
-    "contrasts": [
-      {
-        "title": "Chi tiết và ý chính",
-        "text": "Câu chi tiết hỏi **một thông tin** nằm ở một câu. Câu ý chính (这段话主要谈什么) đòi phương án **bao được cả đoạn**; phương án đúng một chi tiết vẫn là sai."
-      },
-      {
-        "title": "Câu 15–19 và câu 20–32",
-        "text": "15–19: nghe một đoạn, trả lời một câu. 20–32: một đoạn dùng cho nhiều câu, nên phải đọc trước cả nhóm."
-      }
-    ],
+    "contrasts": [],
     "commonErrors": [
       {
         "wrong": "Dừng lại suy nghĩ câu thứ nhất khi đoạn văn vẫn đang chạy.",
@@ -858,6 +963,53 @@
         "explanation": "Ý chính phải **bao được cả đoạn**; người nói thường nêu nó ở đầu, sau 其实 hoặc ở câu 所以.",
         "theoryTags": [
           "ZH-ST-LISTEN-LONG-S1"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Câu chi tiết và câu ý chính",
+        "columns": [
+          "Tiêu chí",
+          "Chi tiết",
+          "Ý chính"
+        ],
+        "rows": [
+          [
+            "Hỏi gì",
+            "một thông tin",
+            "cả đoạn nói gì"
+          ],
+          [
+            "Tìm ở đâu",
+            "một câu cụ thể",
+            "câu đầu, chỗ chuyển ý, câu kết"
+          ],
+          [
+            "Bẫy",
+            "đổi người, đổi thời gian",
+            "chỉ đúng một chi tiết"
+          ]
+        ]
+      },
+      {
+        "title": "Câu 15–19 và câu 20–32",
+        "columns": [
+          "Tiêu chí",
+          "15–19",
+          "20–32"
+        ],
+        "rows": [
+          [
+            "Số câu hỏi mỗi đoạn",
+            "một",
+            "hai trở lên"
+          ],
+          [
+            "Đọc trước",
+            "phương án của câu đó",
+            "phương án cả nhóm"
+          ]
         ]
       }
     ]

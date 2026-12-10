@@ -8,6 +8,181 @@
     "Đọc hiểu bài báo sức khỏe: nắm ý chính, nhận ra thông tin suy luận (inference) và tránh bẫy số liệu / phương án quá tuyệt đối.",
     "Viết thư thân mật khuyên nhủ bạn (VSTEP Writing Task 1): thể hiện sự đồng cảm, đưa 2–3 lời khuyên có lý do, đúng giọng văn và đủ ý."
   ],
+  "mindmap": {
+    "center": "Sức khỏe & lối sống",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Ăn uống, thể lực",
+            "children": [
+              "balanced diet",
+              "nutrition",
+              "junk food",
+              "stamina",
+              "work out"
+            ]
+          },
+          {
+            "text": "Bệnh, khám chữa",
+            "children": [
+              "symptom",
+              "diagnose",
+              "prescription",
+              "check-up",
+              "come down with"
+            ]
+          },
+          {
+            "text": "Tinh thần",
+            "children": [
+              "mental health",
+              "burnout",
+              "anxiety",
+              "insomnia",
+              "under pressure"
+            ]
+          },
+          {
+            "text": "Thói quen",
+            "children": [
+              "sedentary",
+              "give up",
+              "cut down on",
+              "addictive",
+              "lifestyle"
+            ]
+          },
+          {
+            "text": "Collocation",
+            "children": [
+              "suffer from insomnia",
+              "take medicine, do exercise",
+              "make a full recovery"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Suy đoán hiện tại, quá khứ",
+        "nodes": [
+          {
+            "text": "must + V: gần như chắc chắn"
+          },
+          {
+            "text": "may / might / could + V: có thể"
+          },
+          {
+            "text": "can’t / couldn’t + V: chắc chắn không",
+            "children": [
+              "không dùng mustn’t để đoán thế này"
+            ]
+          },
+          {
+            "text": "modal + be + V-ing",
+            "children": [
+              "đang diễn ra"
+            ]
+          },
+          {
+            "text": "must have + V3: hẳn là đã"
+          },
+          {
+            "text": "might / may / could have V3: có lẽ đã"
+          },
+          {
+            "text": "can’t / couldn’t have V3: không thể đã"
+          }
+        ]
+      },
+      {
+        "label": "Tiếc nuối và lời khuyên",
+        "nodes": [
+          {
+            "text": "should / ought to have V3",
+            "children": [
+              "đáng lẽ nên (nhưng đã không)"
+            ]
+          },
+          {
+            "text": "shouldn’t have V3: đã làm, không nên"
+          },
+          {
+            "text": "needn’t have V3: làm rồi mới biết thừa"
+          },
+          {
+            "text": "didn’t need to + V: không cần làm"
+          },
+          {
+            "text": "should / ought to / had better + V",
+            "children": [
+              "had better: mạnh, có hệ quả"
+            ]
+          },
+          {
+            "text": "If I were you, I would + V"
+          },
+          {
+            "text": "Gợi ý nhẹ",
+            "children": [
+              "Why don’t you + V?",
+              "How about + V-ing?",
+              "It might be a good idea to…"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Đọc hiểu",
+        "nodes": [
+          {
+            "text": "Ý chính: bao quát cả bài"
+          },
+          {
+            "text": "Suy luận: có căn cứ trong bài"
+          },
+          {
+            "text": "Bẫy",
+            "children": [
+              "từ tuyệt đối: only, always, never",
+              "số liệu bị hiểu sai",
+              "lặp từ nhưng khác ý"
+            ]
+          },
+          {
+            "text": "Từ trong ngữ cảnh: thay thử"
+          }
+        ]
+      },
+      {
+        "label": "Viết Task 1: thư khuyên bạn",
+        "nodes": [
+          {
+            "text": "Dear + tên, thăm hỏi, đồng cảm"
+          },
+          {
+            "text": "Đoán nguyên nhân: must / might"
+          },
+          {
+            "text": "2–3 lời khuyên, kèm lý do",
+            "children": [
+              "đổi mẫu: should, had better, If I were you"
+            ]
+          },
+          {
+            "text": "Nếu chưa đỡ: đi khám"
+          },
+          {
+            "text": "Động viên + Best wishes + tên"
+          },
+          {
+            "text": "Được viết tắt, ≥120 từ, đủ ý đề"
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Gần đây bạn có thói quen nào tốt cho sức khỏe (ngủ sớm, tập thể thao, ăn nhiều rau…) và thói quen nào bạn biết là chưa tốt nhưng khó bỏ? Hãy thử nói bằng tiếng Anh với mẫu: “I know I should … more often, but I …”.",
   "vocab": [
     {

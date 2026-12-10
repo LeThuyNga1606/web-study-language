@@ -8,6 +8,154 @@
     "Làm **Đọc phần 2** với đoạn có số liệu: đọc câu hỏi trước, so sánh con số, loại phương án nói quá.",
     "Viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về cách tiêu tiền, tiết kiệm."
   ],
+  "mindmap": {
+    "center": "Tiền bạc & chi tiêu",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Làm ăn, tiền",
+            "children": [
+              "经济",
+              "生意",
+              "竞争",
+              "赚",
+              "收入"
+            ]
+          },
+          {
+            "text": "Tăng, giảm",
+            "children": [
+              "增加",
+              "增长",
+              "减少",
+              "降低",
+              "下降"
+            ]
+          },
+          {
+            "text": "Số và lượng",
+            "children": [
+              "数字",
+              "数量",
+              "人数",
+              "大量",
+              "多数"
+            ]
+          },
+          {
+            "text": "Thời gian",
+            "children": [
+              "日期",
+              "月份",
+              "年底"
+            ]
+          },
+          {
+            "text": "Đánh giá",
+            "children": [
+              "标准",
+              "值",
+              "值得",
+              "缺少",
+              "允许"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ngữ pháp",
+        "nodes": [
+          {
+            "text": "既然……，就……",
+            "children": [
+              "sự thật đã rõ → khuyên, quyết định",
+              "就 đứng sau chủ ngữ vế sau",
+              "既然买了，就别后悔了"
+            ]
+          },
+          {
+            "text": "X也得X，不X也得X",
+            "children": [
+              "muốn hay không cũng phải X",
+              "得 đọc děi",
+              "tân ngữ đưa lên đầu câu"
+            ]
+          },
+          {
+            "text": "……就是了",
+            "children": [
+              "cứ … là được / là xong",
+              "đặt cuối câu",
+              "你放心就是了"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Cặp dễ nhầm",
+        "nodes": [
+          {
+            "text": "增加 / 增长",
+            "children": [
+              "số lượng tăng / tăng trưởng"
+            ]
+          },
+          {
+            "text": "降低 / 下降",
+            "children": [
+              "降低价格",
+              "价格下降了"
+            ]
+          },
+          {
+            "text": "缺 / 缺少",
+            "children": [
+              "缺钱",
+              "缺少经验"
+            ]
+          },
+          {
+            "text": "值 / 值得",
+            "children": [
+              "值一百块",
+              "值得看"
+            ]
+          },
+          {
+            "text": "Bẫy Hán Việt",
+            "children": [
+              "生意 = việc buôn bán",
+              "大量 = số lượng lớn"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Kỹ năng thi",
+        "nodes": [
+          {
+            "text": "Đọc phần 2 có số liệu",
+            "children": [
+              "đọc câu ★ trước",
+              "khoanh mốc, đối tượng, con số",
+              "xét chiều tăng giảm",
+              "loại phương án nói quá"
+            ]
+          },
+          {
+            "text": "Đọc số",
+            "children": [
+              "增加了 = phần thêm",
+              "增加到 = kết quả",
+              "打八折 = còn 80% giá"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Mỗi tháng bạn tiêu tiền vào những việc gì nhiều nhất? Có khoản nào **không muốn cũng phải trả** không? Nếu bạn của bạn than \"hết tiền rồi\", bạn khuyên gì? Thử trả lời bằng tiếng Việt trước, cuối bài bạn sẽ nói lại bằng tiếng Trung với **既然…就…** và **…就是了**.",
   "vocab": [
     {

@@ -7,6 +7,197 @@
     "Đọc hiểu giọng điệu, quan điểm của tác giả và đoán nghĩa của từ/cụm động từ theo ngữ cảnh trong bài đọc VSTEP.",
     "Viết bài luận tổng hợp (VSTEP Writing Task 2): nhận diện dạng đề, lập dàn 4 đoạn, trình bày hai quan điểm và nêu ý kiến riêng, tối thiểu 250 từ."
   ],
+  "mindmap": {
+    "center": "Thể thao & giải trí",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Thi đấu",
+            "children": [
+              "tournament",
+              "championship",
+              "opponent",
+              "compete",
+              "referee"
+            ]
+          },
+          {
+            "text": "Con người",
+            "children": [
+              "athlete",
+              "spectator",
+              "sponsor",
+              "amateur",
+              "professional"
+            ]
+          },
+          {
+            "text": "Thể chất",
+            "children": [
+              "fitness",
+              "stamina",
+              "injury",
+              "work out"
+            ]
+          },
+          {
+            "text": "Giải trí",
+            "children": [
+              "broadcast",
+              "streaming",
+              "blockbuster",
+              "hobby",
+              "leisure time"
+            ]
+          },
+          {
+            "text": "Cụm động từ",
+            "children": [
+              "take up",
+              "call off",
+              "sign up for",
+              "keep up with",
+              "drop out of"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Các loại cụm động từ",
+        "nodes": [
+          {
+            "text": "Nội động từ: không tân ngữ",
+            "children": [
+              "The match kicked off."
+            ]
+          },
+          {
+            "text": "Tách được",
+            "children": [
+              "turn it down: đại từ ở giữa",
+              "turn down the offer / turn the offer down"
+            ]
+          },
+          {
+            "text": "Không tách được",
+            "children": [
+              "look after them, get over it"
+            ]
+          },
+          {
+            "text": "Ba thành phần: không tách",
+            "children": [
+              "look forward to + N / V-ing",
+              "keep up with, come up with"
+            ]
+          },
+          {
+            "text": "Bị động giữ tiểu từ, giới từ",
+            "children": [
+              "was called off, are looked after"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Nghĩa và văn phong",
+        "nodes": [
+          {
+            "text": "Nhiều nghĩa: đoán theo ngữ cảnh",
+            "children": [
+              "work out, take up, take off",
+              "turn out, pay off, sell out"
+            ]
+          },
+          {
+            "text": "Tiểu từ gợi nghĩa",
+            "children": [
+              "up: tăng, hoàn tất, bắt đầu",
+              "out: ra, hết, làm rõ",
+              "off: rời đi, hủy, hoãn",
+              "down: giảm, hỏng"
+            ]
+          },
+          {
+            "text": "on: tiếp tục; back: trở lại",
+            "children": [
+              "carry on, keep on, bounce back"
+            ]
+          },
+          {
+            "text": "Văn trang trọng: dùng động từ đơn",
+            "children": [
+              "call off → cancel",
+              "put off → postpone",
+              "carry out → conduct"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Đọc hiểu",
+        "nodes": [
+          {
+            "text": "Giọng điệu, quan điểm tác giả",
+            "children": [
+              "admiring, critical, neutral, optimistic"
+            ]
+          },
+          {
+            "text": "Tín hiệu: từ biểu cảm"
+          },
+          {
+            "text": "Đoán nghĩa rồi thay thử"
+          },
+          {
+            "text": "Cụm nghĩa bóng: took off = tăng nhanh"
+          },
+          {
+            "text": "Tránh đáp án cực đoan"
+          }
+        ]
+      },
+      {
+        "label": "Viết Task 2",
+        "nodes": [
+          {
+            "text": "5 dạng đề",
+            "children": [
+              "đồng ý / không; hai quan điểm",
+              "ưu – nhược điểm",
+              "nguyên nhân – giải pháp",
+              "câu hỏi hai phần"
+            ]
+          },
+          {
+            "text": "Dàn 4 đoạn, ≥250 từ, đủ mọi phần"
+          },
+          {
+            "text": "Đoạn thân: chủ đề – giải thích – ví dụ"
+          },
+          {
+            "text": "Lập trường",
+            "children": [
+              "I firmly believe that …",
+              "nhất quán từ mở đến kết"
+            ]
+          },
+          {
+            "text": "Nhượng bộ",
+            "children": [
+              "While it is true that …, …",
+              "Although … (không thêm but)"
+            ]
+          },
+          {
+            "text": "Hedging: tend to, may, in many cases"
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Bạn thích chơi hay xem môn thể thao nào, và bạn có vừa bắt đầu (take up) hoạt động giải trí nào mới không? Hãy thử nói bằng tiếng Anh hai câu: một câu bắt đầu với “Last year I took up …” và một câu với “I'm really looking forward to …”.",
   "vocab": [
     {

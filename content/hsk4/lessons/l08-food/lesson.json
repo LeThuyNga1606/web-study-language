@@ -8,6 +8,163 @@
     "Luyện **Viết phần 1** (dùng từ cho sẵn đặt câu) và viết đoạn **≥ 80 chữ** về chủ đề ăn uống.",
     "Trả lời câu hỏi dạng **回答问题** về thói quen ăn uống, có quan điểm, lý do và ví dụ."
   ],
+  "mindmap": {
+    "center": "Ăn uống",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Bữa ăn, quán",
+            "children": [
+              "早餐",
+              "午餐",
+              "晚餐",
+              "快餐",
+              "餐厅"
+            ]
+          },
+          {
+            "text": "Mùi vị",
+            "children": [
+              "酸",
+              "苦",
+              "辣",
+              "咸",
+              "香"
+            ]
+          },
+          {
+            "text": "Đồ uống",
+            "children": [
+              "白酒",
+              "葡萄酒",
+              "果汁",
+              "汽水",
+              "酸奶"
+            ]
+          },
+          {
+            "text": "Đồ ăn",
+            "children": [
+              "汤",
+              "馒头",
+              "西红柿",
+              "零食",
+              "小吃"
+            ]
+          },
+          {
+            "text": "Ở quán, bàn ăn",
+            "children": [
+              "订",
+              "排队",
+              "干杯",
+              "节约",
+              "浪费"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ngữ pháp",
+        "nodes": [
+          {
+            "text": "Số + tính từ + lượng từ",
+            "children": [
+              "一大碗汤, 一小口酒",
+              "Không thêm 很, 的"
+            ]
+          },
+          {
+            "text": "有的是",
+            "children": [
+              "有的是时间 / 时间有的是",
+              "có thừa, khỏi lo"
+            ]
+          },
+          {
+            "text": "连…都/也…，…更…",
+            "children": [
+              "phần nhấn nằm giữa 连 và 都",
+              "更 đứng sau chủ ngữ"
+            ]
+          },
+          {
+            "text": "X是X",
+            "children": [
+              "规定是规定",
+              "朋友是朋友，钱是钱"
+            ]
+          },
+          {
+            "text": "X是X，就是 / 不过…",
+            "children": [
+              "好吃是好吃，就是太辣"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lỗi cần tránh",
+        "nodes": [
+          {
+            "text": "食物 là đồ ăn",
+            "children": [
+              "植物: cây cỏ"
+            ]
+          },
+          {
+            "text": "闻 là ngửi",
+            "children": [
+              "听: nghe"
+            ]
+          },
+          {
+            "text": "苦味 là danh từ",
+            "children": [
+              "很苦"
+            ]
+          },
+          {
+            "text": "干杯 không mang tân ngữ",
+            "children": []
+          },
+          {
+            "text": "好处 là danh từ",
+            "children": [
+              "对身体有好处"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Kỹ năng Viết P1",
+        "nodes": [
+          {
+            "text": "Xác định từ loại",
+            "children": []
+          },
+          {
+            "text": "Nhìn tranh: ai làm gì, ở đâu",
+            "children": []
+          },
+          {
+            "text": "Khung an toàn",
+            "children": [
+              "S + 在 + V + O",
+              "S + 很 + Adj",
+              "把-câu"
+            ]
+          },
+          {
+            "text": "Soát chữ, trật tự, dấu câu",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Lần gần nhất bạn đi ăn ngoài, món nào làm bạn nhớ nhất? Thử nghĩ cách nói bằng tiếng Trung: \"Món đó **ngon thì ngon thật, nhưng** hơi cay\" và \"**ngay cả** người thích ăn cay **cũng** chịu không nổi\".",
   "vocab": [
     {

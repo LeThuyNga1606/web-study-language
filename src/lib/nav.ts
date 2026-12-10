@@ -12,6 +12,7 @@ export type NavKey =
   | "mock"
   | "grammar"
   | "vocab"
+  | "pronunciation"
   | "mistakes"
   | "settings";
 
@@ -35,6 +36,7 @@ export const NAV_ITEMS: NavItem[] = [
   { key: "mock", segment: "mock", label: "Thi thử", features: "F16", phase: "GĐ 5", description: "Thi thử đủ 4 kỹ năng: đồng hồ, khóa phần, audio phát 1 lần, báo cáo quy đổi điểm; kiểm tra đầu vào." },
   { key: "grammar", segment: "grammar", label: "Sổ tay ngữ pháp", features: "F21", phase: "GĐ 2", description: "Tra cứu mọi điểm ngữ pháp theo nhóm, mức thành thạo, luyện riêng từng điểm." },
   { key: "vocab", segment: "vocab", label: "Từ vựng", features: "F18", phase: "GĐ 2", description: "Danh sách từ của khóa, trạng thái đã học, thêm vào flashcard 1 chạm." },
+  { key: "pronunciation", segment: "pronunciation", label: "Bảng phát âm", features: "F22", phase: "GĐ 7", description: "Bảng IPA (tiếng Anh) / Pinyin (tiếng Trung), bấm để nghe từng âm." },
   { key: "mistakes", segment: "mistakes", label: "Sổ lỗi sai", features: "F12", phase: "GĐ 2", description: "Mọi câu đã sai, lọc theo kỹ năng / điểm lý thuyết, luyện lại điểm yếu." },
   { key: "settings", segment: "settings", label: "Cài đặt", features: "F17, F19", phase: "GĐ 2 (cơ bản) · GĐ 6", description: "Ngày thi, số thẻ mới/ngày, đăng nhập & đồng bộ, sao lưu dữ liệu." },
 ];

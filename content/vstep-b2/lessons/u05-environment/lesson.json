@@ -7,6 +7,197 @@
     "Đọc hiểu ý chính, suy luận và từ tham chiếu (this, they, which…) trong bài đọc VSTEP về môi trường.",
     "Viết bài luận nguyên nhân – giải pháp (VSTEP Writing Task 2) đủ 4 đoạn, ít nhất 250 từ, có câu điều kiện để đề xuất giải pháp."
   ],
+  "mindmap": {
+    "center": "Môi trường",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Khí hậu",
+            "children": [
+              "climate change",
+              "global warming",
+              "greenhouse gas",
+              "carbon footprint",
+              "fossil fuels"
+            ]
+          },
+          {
+            "text": "Thiên nhiên",
+            "children": [
+              "biodiversity",
+              "endangered species",
+              "habitat",
+              "ecosystem",
+              "deforestation"
+            ]
+          },
+          {
+            "text": "Rác thải, ô nhiễm",
+            "children": [
+              "pollution",
+              "landfill",
+              "single-use plastic",
+              "recycle",
+              "contaminate"
+            ]
+          },
+          {
+            "text": "Giải pháp",
+            "children": [
+              "renewable energy",
+              "sustainable",
+              "take measures",
+              "raise awareness (of)",
+              "cut down on"
+            ]
+          },
+          {
+            "text": "Collocation",
+            "children": [
+              "tackle climate change, cut emissions",
+              "protect endangered species",
+              "pollute (v) – pollution (n)"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Điều kiện cơ bản",
+        "nodes": [
+          {
+            "text": "Loại 0: If + hiện tại, hiện tại",
+            "children": [
+              "sự thật, quy luật"
+            ]
+          },
+          {
+            "text": "Loại 1: If + hiện tại, will + V",
+            "children": [
+              "có thể xảy ra",
+              "dự đoán, giải pháp, cảnh báo",
+              "can / may / might / should / must"
+            ]
+          },
+          {
+            "text": "Loại 2: If + V2, would + V",
+            "children": [
+              "trái với hiện tại",
+              "If I were you, …"
+            ]
+          },
+          {
+            "text": "Loại 3: If + had V3, would have V3",
+            "children": [
+              "trái với quá khứ",
+              "tiếc nuối, phê bình"
+            ]
+          },
+          {
+            "text": "Vế if thường không dùng will / would"
+          }
+        ]
+      },
+      {
+        "label": "Hỗn hợp, đảo ngữ, từ nối",
+        "nodes": [
+          {
+            "text": "If + had V3, would + V",
+            "children": [
+              "quá khứ → hiện tại"
+            ]
+          },
+          {
+            "text": "If + V2 / were, would have V3",
+            "children": [
+              "hiện tại → quá khứ"
+            ]
+          },
+          {
+            "text": "Đảo ngữ trang trọng",
+            "children": [
+              "Should you need…",
+              "Were I the mayor, …",
+              "Had we not acted, …"
+            ]
+          },
+          {
+            "text": "unless = if … not",
+            "children": [
+              "sau unless: vế khẳng định"
+            ]
+          },
+          {
+            "text": "provided (that) / as long as",
+            "children": [
+              "chỉ khi, miễn là"
+            ]
+          },
+          {
+            "text": "in case: phòng khi (không phải if)"
+          },
+          {
+            "text": "otherwise: nếu không thì"
+          }
+        ]
+      },
+      {
+        "label": "Đọc hiểu",
+        "nodes": [
+          {
+            "text": "Ý chính",
+            "children": [
+              "câu đầu, câu cuối mỗi đoạn"
+            ]
+          },
+          {
+            "text": "Chi tiết: đáp án paraphrase"
+          },
+          {
+            "text": "Suy luận: ngụ ý, ít tuyệt đối"
+          },
+          {
+            "text": "Tham chiếu this / it / they",
+            "children": [
+              "thường là ý gần nhất phía trước"
+            ]
+          },
+          {
+            "text": "Đoán nghĩa theo ngữ cảnh"
+          }
+        ]
+      },
+      {
+        "label": "Viết Task 2: nguyên nhân – giải pháp",
+        "nodes": [
+          {
+            "text": "Mở bài: paraphrase + luận đề"
+          },
+          {
+            "text": "Thân 1: nguyên nhân",
+            "children": [
+              "One major cause is …",
+              "due to, as a result, lead to"
+            ]
+          },
+          {
+            "text": "Thân 2: giải pháp",
+            "children": [
+              "mỗi giải pháp đối ứng một nguyên nhân",
+              "dùng If / unless / provided that"
+            ]
+          },
+          {
+            "text": "Kết: tóm tắt, không ý mới"
+          },
+          {
+            "text": "Trang trọng, ≥250 từ"
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Ở nơi bạn sống có vấn đề môi trường nào đáng lo nhất (rác thải nhựa, khói bụi, ngập lụt…)? Hãy thử nói bằng tiếng Anh một câu bắt đầu với “If nothing is done, …” và một câu bắt đầu với “If I were the mayor, I would …”.",
   "vocab": [
     {

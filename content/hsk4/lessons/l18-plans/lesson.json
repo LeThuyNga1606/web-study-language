@@ -8,6 +8,162 @@
     "Viết đoạn **≥ 80 chữ** về một kế hoạch theo khung: mục tiêu → lý do → các bước → mong muốn.",
     "Trả lời miệng câu hỏi về thói quen lập kế hoạch, có quan điểm, lý do và ví dụ cụ thể."
   ],
+  "mindmap": {
+    "center": "Mục tiêu & kế hoạch",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Đích đến",
+            "children": [
+              "目标",
+              "目的",
+              "理想",
+              "梦想",
+              "将来"
+            ]
+          },
+          {
+            "text": "Lịch trình",
+            "children": [
+              "安排",
+              "时间表",
+              "提前",
+              "推迟",
+              "取消"
+            ]
+          },
+          {
+            "text": "Mốc thời gian",
+            "children": [
+              "之前",
+              "之后",
+              "之间",
+              "以内",
+              "暂时"
+            ]
+          },
+          {
+            "text": "Điều kiện thực hiện",
+            "children": [
+              "条件",
+              "基础",
+              "适应",
+              "符合",
+              "熟悉"
+            ]
+          },
+          {
+            "text": "Cân nhắc, cam kết",
+            "children": [
+              "考虑",
+              "建议",
+              "估计",
+              "保证"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ngữ pháp",
+        "nodes": [
+          {
+            "text": "……，好……",
+            "children": [
+              "việc làm → để tiện việc kia",
+              "chủ ngữ vế sau + 好",
+              "好让 + người + V"
+            ]
+          },
+          {
+            "text": "为了……而……",
+            "children": [
+              "chủ ngữ + 为了 + mục đích + 而 + V",
+              "不是为了A而…，而是为了B",
+              "không đi với 所以"
+            ]
+          },
+          {
+            "text": "再也不…了",
+            "children": [
+              "quyết tâm từ nay",
+              "我再也不迟到了"
+            ]
+          },
+          {
+            "text": "再也没…过",
+            "children": [
+              "từ một mốc đến nay",
+              "从那以后再也没去过"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Cặp dễ nhầm",
+        "nodes": [
+          {
+            "text": "目标 / 目的",
+            "children": [
+              "đích cần đạt / làm để làm gì"
+            ]
+          },
+          {
+            "text": "提前 / 推迟 / 取消",
+            "children": [
+              "sớm lên / lùi lại / hủy"
+            ]
+          },
+          {
+            "text": "以内 / 之间",
+            "children": [
+              "三天以内",
+              "八点到九点之间"
+            ]
+          },
+          {
+            "text": "Bẫy Hán Việt",
+            "children": [
+              "保证 = cam đoan",
+              "安排 = sắp xếp",
+              "平常 = ngày thường"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Viết phần 2 (≥ 80 chữ)",
+        "nodes": [
+          {
+            "text": "Khung bốn bước",
+            "children": [
+              "mục tiêu",
+              "lý do",
+              "các bước",
+              "mong muốn"
+            ]
+          },
+          {
+            "text": "Từ nối",
+            "children": [
+              "首先",
+              "然后",
+              "同时",
+              "最后"
+            ]
+          },
+          {
+            "text": "Kiểm tra lại",
+            "children": [
+              "thời gian đứng trước động từ",
+              "chữ 了, dấu câu"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Năm nay bạn đặt cho mình **mục tiêu** gì? Bạn làm việc đó **để** đạt điều gì? Có thói quen nào bạn quyết tâm **không bao giờ** lặp lại? Hãy trả lời bằng tiếng Việt trước, cuối bài nói lại bằng tiếng Trung với **为了……而……**, **好……** và **再也不……**.",
   "vocab": [
     {

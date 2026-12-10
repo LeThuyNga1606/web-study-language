@@ -2,33 +2,36 @@
 
 import { useEffect, useSyncExternalStore } from "react";
 
-const KEY = "wsl:pinyin";
-const EVENT = "wsl-pinyin";
+const EVENT = "wsl-phonetic";
 
 function subscribe(cb: () => void) {
   window.addEventListener(EVENT, cb);
   return () => window.removeEventListener(EVENT, cb);
 }
-function getSnapshot() {
-  try {
-    return localStorage.getItem(KEY) !== "off";
-  } catch {
-    return true;
-  }
-}
 
-/** Bật/tắt pinyin trên toàn trang (lưu lựa chọn trong trình duyệt). */
-export function PinyinToggle() {
-  const on = useSyncExternalStore(subscribe, getSnapshot, () => true);
+/** Bật/tắt một loại phiên âm trên toàn trang (lưu lựa chọn trong trình duyệt). */
+function PhoneticToggle({ kind, label, onDark }: { kind: "pinyin" | "ipa"; label: string; onDark?: boolean }) {
+  const key = `wsl:${kind}`;
+  const on = useSyncExternalStore(
+    subscribe,
+    () => {
+      try {
+        return localStorage.getItem(key) !== "off";
+      } catch {
+        return true;
+      }
+    },
+    () => true,
+  );
 
-  // Đồng bộ thuộc tính trên <html> để CSS ẩn/hiện .pinyin
+  // Đồng bộ thuộc tính trên <html> để CSS ẩn/hiện .pinyin / .ipa
   useEffect(() => {
-    document.documentElement.dataset.pinyin = on ? "on" : "off";
-  }, [on]);
+    document.documentElement.dataset[kind] = on ? "on" : "off";
+  }, [kind, on]);
 
   function toggle() {
     try {
-      localStorage.setItem(KEY, on ? "off" : "on");
+      localStorage.setItem(key, on ? "off" : "on");
     } catch {
       /* bỏ qua */
     }
@@ -41,10 +44,18 @@ export function PinyinToggle() {
       onClick={toggle}
       aria-pressed={on}
       className={`rounded-full border px-3 py-1 text-sm font-medium print:hidden ${
-        on ? "border-accent bg-accent text-accent-foreground" : "border-border bg-card text-muted"
+        on ? (onDark ? "border-white bg-white text-accent" : "border-accent bg-accent text-accent-foreground") : "border-border bg-card text-muted"
       }`}
     >
-      Pinyin: {on ? "bật" : "tắt"}
+      {label}: {on ? "bật" : "tắt"}
     </button>
   );
+}
+
+export function PinyinToggle({ onDark }: { onDark?: boolean }) {
+  return <PhoneticToggle kind="pinyin" label="Pinyin" onDark={onDark} />;
+}
+
+export function IpaToggle({ onDark }: { onDark?: boolean }) {
+  return <PhoneticToggle kind="ipa" label="IPA" onDark={onDark} />;
 }

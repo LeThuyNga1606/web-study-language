@@ -8,6 +8,139 @@
     "Đoán nghĩa từ mới bằng chữ đã biết, bộ thủ và manh mối ngữ cảnh.",
     "Hiểu và dùng được **30 từ nối, từ chỉ quan hệ logic** hay gặp trong bài đọc."
   ],
+  "mindmap": {
+    "center": "Chiến thuật Đọc",
+    "branches": [
+      {
+        "label": "Thời gian",
+        "nodes": [
+          {
+            "text": "32 câu, 30 phút",
+            "children": []
+          },
+          {
+            "text": "Mốc gợi ý 6 – 22 – 29",
+            "children": []
+          },
+          {
+            "text": "Câu khó: chọn tạm, đi tiếp",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Phần 1: chọn từ",
+        "nodes": [
+          {
+            "text": "Từ loại → kết hợp từ",
+            "children": [
+              "积累经验",
+              "保持联系",
+              "按时吃药"
+            ]
+          },
+          {
+            "text": "Từ gây nhiễu",
+            "children": [
+              "适合 + tân ngữ",
+              "以为: tưởng lầm",
+              "参观 nơi chốn"
+            ]
+          },
+          {
+            "text": "Thử lại từ còn thừa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Phần 2: câu ★",
+        "nodes": [
+          {
+            "text": "Đọc câu hỏi trước",
+            "children": [
+              "Ý chính",
+              "Chi tiết",
+              "Suy luận"
+            ]
+          },
+          {
+            "text": "Bẫy",
+            "children": [
+              "Trùng chữ",
+              "Từ tuyệt đối",
+              "差点儿, 不一定"
+            ]
+          },
+          {
+            "text": "Đoạn dài",
+            "children": [
+              "Mở → chuyển → kết",
+              "然而, 后来, 其实",
+              "Ý chính làm sau cùng"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Phần 3 và từ mới",
+        "nodes": [
+          {
+            "text": "Điền câu",
+            "children": [
+              "Liên từ đi cặp",
+              "Đại từ chỉ lại",
+              "于是, 因此, 否则",
+              "Đọc lại cả bài"
+            ]
+          },
+          {
+            "text": "Đoán nghĩa từ",
+            "children": [
+              "Tách chữ",
+              "Bộ thủ",
+              "Câu giải thích, đối lập"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Nhân quả",
+            "children": [
+              "由于",
+              "因此",
+              "于是",
+              "既然",
+              "结果"
+            ]
+          },
+          {
+            "text": "Chuyển ý, nhượng bộ",
+            "children": [
+              "然而",
+              "却",
+              "尽管",
+              "即使",
+              "否则"
+            ]
+          },
+          {
+            "text": "Bổ sung, trình tự",
+            "children": [
+              "并且",
+              "此外",
+              "甚至",
+              "首先",
+              "其次"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Đọc câu này trong 5 giây: 「他虽然很忙，却每天都给妈妈打电话。」 Anh ấy có gọi điện cho mẹ không? Từ nào cho bạn biết hai vế trái chiều nhau? Trong bài này bạn sẽ học cách dựa vào những từ như vậy để đọc nhanh mà vẫn đúng.",
   "vocab": [
     {

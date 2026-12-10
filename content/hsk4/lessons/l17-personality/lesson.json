@@ -8,6 +8,169 @@
     "Nghe ra **thái độ thật** của người nói khi họ khen, chê, hỏi ngược trong hội thoại.",
     "Viết đoạn **≥ 80 chữ** về tính cách của bản thân và trả lời miệng câu hỏi về kiểu người mình muốn kết bạn."
   ],
+  "mindmap": {
+    "center": "Tính cách & thái độ",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Khen",
+            "children": [
+              "诚实",
+              "勇敢",
+              "幽默",
+              "细心",
+              "耐心"
+            ]
+          },
+          {
+            "text": "Chê, hạn chế",
+            "children": [
+              "懒",
+              "笨",
+              "粗心",
+              "害羞",
+              "缺点"
+            ]
+          },
+          {
+            "text": "Thái độ",
+            "children": [
+              "态度",
+              "积极",
+              "冷静",
+              "自信",
+              "信心"
+            ]
+          },
+          {
+            "text": "Lịch sự, cư xử",
+            "children": [
+              "客气",
+              "礼貌",
+              "随便",
+              "表现"
+            ]
+          },
+          {
+            "text": "Đúng, sai",
+            "children": [
+              "正确",
+              "准确",
+              "错误",
+              "假"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ngữ pháp",
+        "nodes": [
+          {
+            "text": "Phản vấn: 谁 / 哪儿 / 怎么",
+            "children": [
+              "đảo nghĩa mặt chữ",
+              "谁不知道 = ai cũng biết",
+              "我哪儿懒啊 = tôi không lười",
+              "有什么好…的 = không đáng"
+            ]
+          },
+          {
+            "text": "说什么也得 + V",
+            "children": [
+              "thế nào cũng phải",
+              "得 đọc děi"
+            ]
+          },
+          {
+            "text": "怎么（着）也得 + số",
+            "children": [
+              "ít nhất cũng phải"
+            ]
+          },
+          {
+            "text": "不A也B",
+            "children": [
+              "dù không A vẫn B",
+              "不说也知道",
+              "不想…也得…",
+              "不…也行"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Cặp dễ nhầm",
+        "nodes": [
+          {
+            "text": "细心 / 仔细 / 详细",
+            "children": [
+              "người / cách làm / nội dung"
+            ]
+          },
+          {
+            "text": "自信 / 信心",
+            "children": [
+              "很自信",
+              "有信心"
+            ]
+          },
+          {
+            "text": "骄傲 / 得意",
+            "children": [
+              "骄傲: kiêu hoặc tự hào",
+              "得意: đắc ý"
+            ]
+          },
+          {
+            "text": "准 / 准确 / 正确",
+            "children": [
+              "khớp / chính xác / không sai"
+            ]
+          },
+          {
+            "text": "Bẫy Hán Việt",
+            "children": [
+              "随便: thoải mái",
+              "专门: riêng để"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Nghe thái độ",
+        "nodes": [
+          {
+            "text": "Đọc đáp án trước",
+            "children": [
+              "đoán chủ đề"
+            ]
+          },
+          {
+            "text": "Hành vi → tính từ",
+            "children": [
+              "总忘东西 → 粗心"
+            ]
+          },
+          {
+            "text": "Phản vấn → câu trần thuật",
+            "children": [
+              "đổi dấu khen / chê"
+            ]
+          },
+          {
+            "text": "Chốt ý sau",
+            "children": [
+              "可是",
+              "不过",
+              "其实"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Hãy nghĩ ra **hai ưu điểm** và **một khuyết điểm** của bạn, kèm một việc cụ thể chứng minh cho mỗi điều. Bạn của bạn có đồng ý không? Cuối bài, bạn sẽ nói lại bằng tiếng Trung và thử dùng một câu hỏi ngược kiểu **谁没有缺点呢？** (ai mà chẳng có khuyết điểm).",
   "vocab": [
     {

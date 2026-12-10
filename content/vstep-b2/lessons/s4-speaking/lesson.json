@@ -8,6 +8,179 @@
     "Dùng khoảng 30 từ và cụm khi nói (từ nối, câu đệm, cụm nêu ý kiến) để bài nói mạch lạc.",
     "Dùng thời gian chuẩn bị (1 phút ở S2) để chọn và ghi từ khóa; tự sửa lỗi gọn khi lỡ lời; hiểu các tiêu chí task, fluency, pronunciation, vocabulary, grammar mà ứng dụng dùng."
   ],
+  "mindmap": {
+    "center": "Chiến thuật Nói",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Câu giờ, diễn đạt lại",
+            "children": [
+              "let me think",
+              "to be honest",
+              "what I mean is",
+              "to put it another way",
+              "come to think of it"
+            ]
+          },
+          {
+            "text": "Nêu ý, lựa chọn",
+            "children": [
+              "in my opinion",
+              "as far as I'm concerned",
+              "I'd go for",
+              "the main reason",
+              "it depends on"
+            ]
+          },
+          {
+            "text": "Nối ý",
+            "children": [
+              "first of all",
+              "what's more",
+              "having said that",
+              "by contrast",
+              "to sum up"
+            ]
+          },
+          {
+            "text": "Cân nhắc",
+            "children": [
+              "weigh up",
+              "pros and cons",
+              "take into account",
+              "all things considered"
+            ]
+          },
+          {
+            "text": "Phát âm",
+            "children": [
+              "stress",
+              "intonation",
+              "fluency",
+              "rephrase"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Cấu trúc từng Part",
+        "nodes": [
+          {
+            "text": "S1: trả lời – lý do – ví dụ",
+            "children": [
+              "3–4 câu, 20–30 giây"
+            ]
+          },
+          {
+            "text": "S2: chọn 1, nêu 2 lý do",
+            "children": [
+              "loại 2 phương án còn lại",
+              "kết luận, trả lời phản biện"
+            ]
+          },
+          {
+            "text": "S3: mở bài, 3 ý + ý riêng, kết",
+            "children": [
+              "trả lời câu hỏi mở rộng"
+            ]
+          },
+          {
+            "text": "PEEL",
+            "children": [
+              "Point – Explain – Example – Link"
+            ]
+          },
+          {
+            "text": "ARE cho S1",
+            "children": [
+              "Answer – Reason – Example"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Kéo dài câu trả lời",
+        "nodes": [
+          {
+            "text": "Câu đệm: Well, … / Let me think…"
+          },
+          {
+            "text": "Why? For example?",
+            "children": [
+              "Who else? What about the opposite?"
+            ]
+          },
+          {
+            "text": "Quên từ: diễn đạt vòng"
+          },
+          {
+            "text": "Nhờ nhắc lại",
+            "children": [
+              "Sorry, could you repeat the question?"
+            ]
+          },
+          {
+            "text": "Không đệm bằng ừm, à"
+          }
+        ]
+      },
+      {
+        "label": "Phát âm",
+        "nodes": [
+          {
+            "text": "Âm cuối: works, worked"
+          },
+          {
+            "text": "-ed đọc /t/, /d/, /ɪd/"
+          },
+          {
+            "text": "Phân biệt /θ/ và /ð/"
+          },
+          {
+            "text": "Cụm phụ âm: không chèn nguyên âm"
+          },
+          {
+            "text": "Trọng âm từ và câu"
+          },
+          {
+            "text": "Ngữ điệu: xuống giọng cuối câu kể"
+          }
+        ]
+      },
+      {
+        "label": "Chuẩn bị và tự sửa",
+        "nodes": [
+          {
+            "text": "S2: 1 phút, chỉ ghi từ khóa"
+          },
+          {
+            "text": "Chọn phương án có nhiều ý để nói"
+          },
+          {
+            "text": "Kết luận khi còn khoảng 15 giây"
+          },
+          {
+            "text": "Sửa gọn một lần",
+            "children": [
+              "I go— I went"
+            ]
+          },
+          {
+            "text": "Không xin lỗi dài"
+          },
+          {
+            "text": "Tiêu chí ứng dụng",
+            "children": [
+              "task, fluency, pronunciation",
+              "vocabulary, grammar"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Hãy thử tự trả lời thành tiếng câu “What do you usually do at the weekend?” trong 20 giây, bấm giờ và ghi âm. Sau đó nghe lại và đếm: bạn nói được mấy câu? Có lý do và ví dụ chưa? Có “ừm, à” không? Cuối bài này bạn sẽ làm lại đúng câu hỏi này.",
   "vocab": [
     {

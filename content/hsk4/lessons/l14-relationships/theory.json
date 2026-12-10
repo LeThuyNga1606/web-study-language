@@ -7,31 +7,31 @@
     "title": "Phó từ ngữ khí: 竟然、确实、究竟、到底、难道",
     "anchor": "pho-tu-ngu-khi",
     "summary": "**竟然** (vậy mà), **确实** (quả thực), **究竟 / 到底** (rốt cuộc, trong câu hỏi), **难道** (chẳng lẽ). Chúng cho biết **thái độ** của người nói.",
-    "intro": "Phó từ ngữ khí chủ yếu không đổi sự việc mà thêm **thái độ**: ngạc nhiên, xác nhận, truy hỏi hay chất vấn. Đề Nghe và Đọc hay hỏi đúng thái độ này.",
+    "intro": "Phó từ ngữ khí không làm đổi sự việc mà cho biết **người nói nghĩ gì về nó**. **竟然** là ngạc nhiên (\"vậy mà\"), **确实** là công nhận (\"quả thực\"), **究竟 / 到底** là truy hỏi (\"rốt cuộc\"), **难道** là chất vấn (\"chẳng lẽ\"). Đề Nghe và Đọc thường hỏi đúng cái thái độ ấy. Chúng phần lớn đứng **sau chủ ngữ**, trừ khi chủ ngữ là từ để hỏi hoặc khi nhấn cả câu.",
     "forms": [
       {
-        "label": "Ngoài dự đoán",
-        "pattern": "S + 竟然 + V / adj"
+        "label": "竟然: vậy mà",
+        "pattern": "(+) S + 竟然 + V / Adj → 他竟然忘了。 · (−) S + 竟然 + 不 / 没 + V → 她竟然没来。"
       },
       {
-        "label": "Xác nhận",
-        "pattern": "S + 确实 + V / adj"
+        "label": "确实: quả thực",
+        "pattern": "(+) S + 确实 + V / Adj → 她确实很关心你。 · (−) S + 确实 + 不 / 没 + V → 我确实不知道。"
       },
       {
-        "label": "Truy hỏi",
-        "pattern": "S + 究竟 / 到底 + từ để hỏi / A不A / A还是B？"
+        "label": "到底 / 究竟: rốt cuộc",
+        "pattern": "(?) S + 到底 + V不V？ → 你到底去不去？ · (?) S + 究竟 + V + từ để hỏi？ → 你究竟喜欢什么？ · (?) 到底 + 谁 + …？ → 到底谁错了？"
       },
       {
-        "label": "Chất vấn",
-        "pattern": "难道 + (S) + … + 吗？ / S + 难道 + … + 吗？"
+        "label": "难道: chẳng lẽ",
+        "pattern": "(?) 难道 + S + V + 吗？ → 难道你怀疑我吗？ · (?) S + 难道 + V + 吗？ → 你难道忘了吗？"
       }
     ],
     "usage": [
-      "**竟然**: việc xảy ra trái với dự đoán, có thể tốt hoặc xấu: 他竟然拒绝了 / 他竟然考了第一.",
-      "**确实**: công nhận điều gì là đúng; có thể đứng đầu câu: 确实，这件事我也有错。",
-      "**究竟** và **到底** thường thay được cho nhau trong câu hỏi; 到底 khẩu ngữ hơn. Câu hỏi kết thúc bằng **吗** thì không dùng hai từ này.",
-      "Chủ ngữ là từ để hỏi thì 到底 / 究竟 đứng **trước** nó: 到底谁错了？",
-      "**到底** còn có nghĩa \"cuối cùng thì\" (他到底还是来了); **究竟** còn dùng như danh từ \"đầu đuôi sự việc\" (想看个究竟)."
+      "**① 竟然:** trái dự đoán, có thể tốt hoặc xấu. _这么难的问题，他竟然解释清楚了。_ (Câu khó vậy mà anh ấy giải thích được rõ.)",
+      "**② 确实:** xác nhận là đúng, có thể đứng đầu câu. _确实，我不应该开那个玩笑。_ (Đúng là tôi không nên đùa như thế.)",
+      "**③ 到底 / 究竟 trong câu hỏi** có từ để hỏi, A不A hoặc A还是B, không dùng với 吗. _你们到底是朋友还是同事？_ (Rốt cuộc hai người là bạn hay đồng nghiệp?)",
+      "**④ 难道……吗:** tỏ ý không tin, cho là không thể thế. _难道你一点儿也不后悔吗？_ (Chẳng lẽ bạn không hối hận chút nào sao?)",
+      "**⑤ Nghĩa khác:** **到底** còn là \"cuối cùng thì\". _他到底还是原谅了我。_ (Cuối cùng anh ấy vẫn tha thứ cho tôi.)"
     ],
     "examples": [
       {
@@ -58,16 +58,97 @@
         "text": "难道你连我也怀疑吗？",
         "pinyin": "Nándào nǐ lián wǒ yě huáiyí ma?",
         "translation": "Chẳng lẽ bạn nghi ngờ cả tôi sao?"
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "竟然 và 确实",
-        "text": "**竟然**: không ngờ (我以为他不会来，他竟然来了). **确实**: đúng như đã nói hoặc đã nghĩ (他确实来了，我看见了)."
       },
       {
-        "title": "到底 và 终于",
-        "text": "**终于** là \"cuối cùng đã\" sau thời gian chờ đợi, không dùng để truy hỏi. Câu hỏi \"rốt cuộc…?\" phải dùng **到底 / 究竟**."
+        "text": "我们才认识几天，她竟然记住了我的生日。",
+        "pinyin": "Wǒmen cái rènshi jǐ tiān, tā jìngrán jìzhù le wǒ de shēngrì.",
+        "translation": "Mới quen mấy ngày mà cô ấy đã nhớ sinh nhật tôi."
+      }
+    ],
+    "tables": [
+      {
+        "title": "Bốn thái độ",
+        "columns": [
+          "Từ",
+          "Thái độ",
+          "Loại câu"
+        ],
+        "rows": [
+          [
+            "竟然",
+            "ngạc nhiên",
+            "câu kể, cảm thán"
+          ],
+          [
+            "确实",
+            "công nhận",
+            "câu kể"
+          ],
+          [
+            "到底 / 究竟",
+            "sốt ruột truy hỏi",
+            "hỏi, không có 吗"
+          ],
+          [
+            "难道",
+            "chất vấn, không tin",
+            "hỏi, có 吗"
+          ]
+        ]
+      },
+      {
+        "title": "到底 · 究竟 · 终于",
+        "columns": [
+          "Tiêu chí",
+          "到底",
+          "究竟",
+          "终于"
+        ],
+        "rows": [
+          [
+            "Truy hỏi",
+            "được",
+            "được",
+            "không"
+          ],
+          [
+            "Giọng",
+            "khẩu ngữ",
+            "trang trọng hơn",
+            "trung tính"
+          ],
+          [
+            "“cuối cùng đã”",
+            "được:\n他到底来了。",
+            "ít dùng",
+            "được:\n他终于来了。"
+          ]
+        ]
+      },
+      {
+        "title": "竟然 và 确实",
+        "columns": [
+          "Tiêu chí",
+          "竟然",
+          "确实"
+        ],
+        "rows": [
+          [
+            "So với dự đoán",
+            "trái",
+            "khớp"
+          ],
+          [
+            "Ví dụ",
+            "他竟然来了。",
+            "他确实来了。"
+          ],
+          [
+            "Hiểu là",
+            "không ngờ anh ấy đến",
+            "đúng là anh ấy đã đến"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -82,9 +163,14 @@
         "explain": "竟然 là phó từ, đứng **sau chủ ngữ**. Người Việt hay đặt đầu câu theo \"vậy mà anh ấy…\"."
       },
       {
-        "wrong": "谁到底说的？",
-        "right": "到底是谁说的？",
-        "explain": "Chủ ngữ là từ để hỏi thì **到底** đứng trước nó."
+        "wrong": "你到底想喝茶还是咖啡吗？",
+        "right": "你到底想喝茶还是喝咖啡？",
+        "explain": "Câu hỏi **A还是B** không thêm 吗, và 到底 cũng không đi với 吗."
+      },
+      {
+        "wrong": "他到底终于来了。",
+        "right": "他终于来了。",
+        "explain": "**到底** nghĩa \"cuối cùng thì\" không dùng chồng với **终于**; chọn một trong hai."
       }
     ],
     "examTip": "**Nghe**: có **竟然** thì sự thật trái với dự đoán; **确实** thường là đồng ý với người nói trước.",
@@ -150,6 +236,36 @@
         "theoryTags": [
           "ZH-GR-TONE-ADV-L14"
         ]
+      },
+      {
+        "id": "l14-tq-21",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Điền cho đúng: 这个问题我们谈了很久了，你___同意不同意？",
+        "options": [
+          "竟然",
+          "确实",
+          "到底",
+          "难道"
+        ],
+        "answer": 2,
+        "explanation": "Truy hỏi bằng dạng **A不A** → **到底**.",
+        "theoryTags": [
+          "ZH-GR-TONE-ADV-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-22",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "「他说那个地方很美，我去了以后发现确实很美。」 确实 ở đây xác nhận lời đã nghe là đúng.",
+        "answer": true,
+        "explanation": "**确实** = quả đúng như vậy.",
+        "theoryTags": [
+          "ZH-GR-TONE-ADV-L14"
+        ]
       }
     ]
   },
@@ -161,26 +277,30 @@
     "title": "Câu phản vấn: 难道……吗？",
     "anchor": "phan-van-nandao",
     "summary": "**难道……吗？** không cần câu trả lời. Câu **không có phủ định** mang ý phủ định; câu **có 不 / 没** mang ý khẳng định.",
-    "intro": "Câu phản vấn giống \"Chẳng lẽ… sao?\" trong tiếng Việt: dùng hình thức hỏi để nói mạnh một ý. Muốn hiểu đúng, hãy **đảo ngược** câu.",
+    "intro": "**难道……吗？** là câu hỏi **phản vấn**: người nói không chờ câu trả lời mà dùng hình thức hỏi để khẳng định mạnh một ý ngược lại. Câu không có phủ định thì mang ý **phủ định**; câu có 不 / 没 thì mang ý **khẳng định**. Nó giống \"chẳng lẽ… sao?\" của tiếng Việt và thường mang giọng ngạc nhiên hoặc trách. Khi làm bài, hãy **đảo ngược** câu trước rồi mới so đáp án.",
     "forms": [
       {
         "label": "Ý phủ định",
-        "pattern": "难道 + S + V + 吗？ → S không V"
+        "pattern": "难道 + S + V + 吗？ → 难道你是小孩子吗？"
       },
       {
         "label": "Ý khẳng định",
-        "pattern": "难道 + S + 不 / 没 + V + 吗？ → S có / đã V"
+        "pattern": "难道 + S + 不 / 没 + V + 吗？ → 难道你没看见吗？"
       },
       {
-        "label": "Vị trí",
-        "pattern": "难道 đứng trước hoặc sau chủ ngữ"
+        "label": "难道 sau chủ ngữ",
+        "pattern": "S + 难道 + V + 吗？ → 你难道忘了吗？"
+      },
+      {
+        "label": "Với 能 / 会 / 应该",
+        "pattern": "难道 + S + 能 / 应该 + 不 + V + 吗？ → 难道我能不帮他吗？"
       }
     ],
     "usage": [
-      "难道你是小孩子吗？ = 你不是小孩子 (bạn đâu còn là trẻ con).",
-      "难道你没看见吗？ = 你应该看见了 (rõ ràng bạn phải thấy).",
-      "Khi viết, nhớ kết câu bằng **吗** và dấu hỏi.",
-      "Ngữ khí khá mạnh, dễ thành trách móc; với người lớn tuổi nên nói nhẹ hơn."
+      "**① Bác bỏ:** _难道我是那种人吗？_ (Chẳng lẽ tôi là loại người ấy sao? Ý là không phải.)",
+      "**② Khẳng định:** _难道他没向你道歉吗？_ (Chẳng lẽ anh ấy chưa xin lỗi bạn? Ý là chắc đã xin lỗi rồi.)",
+      "**③ Trách nhẹ hoặc gắt:** _你难道不能听我解释一下吗？_ (Bạn không thể nghe tôi giải thích một chút sao?)",
+      "**④ Giọng khá mạnh,** nói với người lớn tuổi nên tránh. Viết thì nhớ kết bằng **吗？** _难道这样做对吗？_ (Làm thế mà đúng à?)"
     ],
     "examples": [
       {
@@ -202,16 +322,72 @@
         "text": "难道道歉就这么难吗？",
         "pinyin": "Nándào dàoqiàn jiù zhème nán ma?",
         "translation": "Chẳng lẽ xin lỗi khó đến thế sao?"
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "难道……吗 và câu hỏi 吗 thường",
-        "text": "**你喜欢他吗？** hỏi để biết. **难道你喜欢他吗？** tỏ ra không tin, hoặc cho rằng không nên như vậy."
       },
       {
-        "title": "难道 và 到底",
-        "text": "**难道** đi với **吗**, người hỏi đã có ý kiến sẵn. **到底** đi với từ để hỏi / A不A, người hỏi muốn biết sự thật."
+        "text": "难道朋友之间不应该互相理解吗？",
+        "pinyin": "Nándào péngyou zhījiān bù yīnggāi hùxiāng lǐjiě ma?",
+        "translation": "Chẳng lẽ bạn bè không nên hiểu nhau sao?"
+      },
+      {
+        "text": "难道这点儿小事也值得生气吗？",
+        "pinyin": "Nándào zhè diǎnr xiǎoshì yě zhíde shēngqì ma?",
+        "translation": "Chẳng lẽ chuyện nhỏ thế này cũng đáng giận sao?"
+      }
+    ],
+    "tables": [
+      {
+        "title": "Đảo ý câu phản vấn",
+        "columns": [
+          "Câu phản vấn",
+          "Ý thật"
+        ],
+        "rows": [
+          [
+            "难道你是医生吗？",
+            "你不是医生。"
+          ],
+          [
+            "难道你不知道吗？",
+            "你应该知道。"
+          ],
+          [
+            "难道我能不去吗？",
+            "我必须去。"
+          ],
+          [
+            "难道他没告诉你吗？",
+            "他应该告诉你了。"
+          ]
+        ]
+      },
+      {
+        "title": "Hỏi thật và hỏi vặn",
+        "columns": [
+          "Tiêu chí",
+          "…吗？",
+          "难道…吗？",
+          "到底…？"
+        ],
+        "rows": [
+          [
+            "Muốn biết?",
+            "có",
+            "không",
+            "có, đang sốt ruột"
+          ],
+          [
+            "Đã có ý kiến?",
+            "không",
+            "có",
+            "chưa"
+          ],
+          [
+            "Ví dụ",
+            "你喜欢他吗？",
+            "难道你喜欢他吗？",
+            "你到底喜欢谁？"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -224,6 +400,16 @@
         "wrong": "难道他是不是你的朋友？",
         "right": "难道他不是你的朋友吗？",
         "explain": "难道 không đi với dạng A不A; kết câu bằng **吗**."
+      },
+      {
+        "wrong": "难道你不记得我了吧？",
+        "right": "难道你不记得我了吗？",
+        "explain": "Câu phản vấn với 难道 kết bằng **吗**; **吧** dùng khi đoán, không hợp giọng chất vấn."
+      },
+      {
+        "wrong": "你吗难道忘了我们的约会？",
+        "right": "你难道忘了我们的约会吗？",
+        "explain": "**难道** đứng trước phần bị chất vấn, **吗** ở cuối câu."
       }
     ],
     "examTip": "**Nghe / Đọc**: gặp 难道, đổi thành câu trần thuật có ý ngược lại rồi mới so với đáp án.",
@@ -265,6 +451,38 @@
         "theoryTags": [
           "ZH-GR-NANDAO-L14"
         ]
+      },
+      {
+        "id": "l14-tq-23",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Câu nào diễn đạt ý của 「难道我们不是朋友吗？」?",
+        "options": [
+          "我们不是朋友。",
+          "我不知道我们是不是朋友。",
+          "我们能做朋友吗？",
+          "我们是朋友。"
+        ],
+        "answer": 3,
+        "explanation": "Câu phản vấn có **不** mang ý **khẳng định**.",
+        "theoryTags": [
+          "ZH-GR-NANDAO-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-24",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "___道你一点儿也不感动吗？（填一个字）",
+        "accepted": [
+          "难"
+        ],
+        "explanation": "**难道……吗** = chẳng lẽ… sao.",
+        "theoryTags": [
+          "ZH-GR-NANDAO-L14"
+        ]
       }
     ]
   },
@@ -276,26 +494,30 @@
     "title": "Chuyển ý: 尽管……，但是 / 可是……",
     "anchor": "zhuanyi-jinguan",
     "summary": "**尽管** + sự thật，**但是 / 可是** (hoặc 还是 / 却) + kết quả trái dự đoán. Gần nghĩa 虽然, giọng nhấn hơn.",
-    "intro": "尽管 nêu một **sự thật đã có**, vế sau nói điều ngược với dự đoán. Người Việt dễ nhầm với \"cho dù\" (giả định) vì cả hai đều có thể dịch là \"dù\".",
+    "intro": "**尽管** nêu một **sự thật đã xảy ra hoặc đang có**, rồi vế sau đưa ra kết quả **trái với dự đoán**. Nó gần 虽然 nhưng nhấn giọng hơn. Tiếng Việt dịch cả \"dù\" (sự thật) lẫn \"cho dù\" (giả định) nên người học hay lẫn với 即使; hãy tự hỏi chuyện đó **đã có thật chưa**. Ngoài ra 尽管 + động từ còn nghĩa \"cứ việc\".",
     "forms": [
       {
         "label": "Cơ bản",
-        "pattern": "尽管 + sự thật，但是 / 可是 + S + …"
+        "pattern": "尽管 + sự thật，但是 / 可是 + S + V → 尽管下雨了，但是他还是来了。"
       },
       {
         "label": "Nhấn \"vẫn\"",
-        "pattern": "尽管……，(但是) S + 还是 + V"
+        "pattern": "尽管 + …，S + 还是 / 却 + V → 尽管很累，他却不休息。"
       },
       {
-        "label": "Nghĩa khác (phó từ)",
-        "pattern": "尽管 + V = cứ việc V"
+        "label": "Vế sau phủ định",
+        "pattern": "尽管 + …，S + 还是 + 不 / 没 + V → 尽管我解释了，她还是不相信。"
+      },
+      {
+        "label": "Nghĩa \"cứ việc\"",
+        "pattern": "S + 尽管 + V → 你尽管问。"
       }
     ],
     "usage": [
-      "Vế sau 尽管 là chuyện **đang có hoặc đã xảy ra**.",
-      "**但是 / 可是** đứng trước chủ ngữ vế sau; **还是 / 却** đứng sau chủ ngữ.",
-      "尽管 **không** đi với từ để hỏi mang nghĩa \"bất kể\" (đó là việc của 无论 / 不管): không nói 尽管多忙.",
-      "Khi là phó từ: 有什么烦恼尽管跟我说 (cứ nói với tôi)."
+      "**① Sự thật rồi chuyển ý:** _尽管我们常常吵架，可是感情很好。_ (Dù hay cãi nhau, chúng tôi vẫn thân.)",
+      "**② Vị trí:** **但是 / 可是** đứng trước chủ ngữ vế hai; **还是 / 却** đứng sau chủ ngữ. _尽管道歉了，她还是很伤心。_ (Dù đã xin lỗi, cô ấy vẫn đau lòng.)",
+      "**③ Vế đầu có thể dùng 很,** vì là sự thật cụ thể. _尽管工作很忙，他还是陪孩子玩儿。_ (Tuy bận, anh ấy vẫn chơi với con.)",
+      "**④ Cứ việc:** _有什么烦恼，尽管跟我说。_ (Có gì phiền muộn cứ nói với tôi.)"
     ],
     "examples": [
       {
@@ -317,16 +539,83 @@
         "text": "需要帮忙的话，你尽管说。",
         "pinyin": "Xūyào bāngmáng dehuà, nǐ jǐnguǎn shuō.",
         "translation": "Cần giúp thì bạn cứ nói."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "尽管 và 即使",
-        "text": "**尽管下雨了，他还是来了** (trời mưa thật). **即使下雨，他也会来** (chưa biết có mưa không)."
       },
       {
-        "title": "尽管 và 不管",
-        "text": "**不管** = bất kể, phải đi với từ để hỏi hoặc A不A: 不管多忙. **尽管** đi với một sự thật cụ thể: 尽管很忙."
+        "text": "尽管我们住得很远，但是常常联系。",
+        "pinyin": "Jǐnguǎn wǒmen zhù de hěn yuǎn, dànshì chángcháng liánxì.",
+        "translation": "Dù ở xa nhau, chúng tôi vẫn thường liên lạc."
+      },
+      {
+        "text": "尽管他很失望，却没有放弃。",
+        "pinyin": "Jǐnguǎn tā hěn shīwàng, què méiyǒu fàngqì.",
+        "translation": "Tuy rất thất vọng, anh ấy lại không bỏ cuộc."
+      }
+    ],
+    "tables": [
+      {
+        "title": "尽管 · 即使 · 不管",
+        "columns": [
+          "Tiêu chí",
+          "尽管",
+          "即使",
+          "不管"
+        ],
+        "rows": [
+          [
+            "Vế đầu",
+            "sự thật",
+            "giả định",
+            "mọi khả năng"
+          ],
+          [
+            "Đi với",
+            "但是, 还是",
+            "也",
+            "都, 也"
+          ],
+          [
+            "Ví dụ",
+            "尽管很忙",
+            "即使很忙",
+            "不管多忙"
+          ],
+          [
+            "Hiểu là",
+            "tuy đang bận",
+            "cho dù có bận",
+            "bận đến đâu"
+          ]
+        ]
+      },
+      {
+        "title": "Hai nghĩa của 尽管",
+        "columns": [
+          "Tiêu chí",
+          "Liên từ",
+          "Phó từ"
+        ],
+        "rows": [
+          [
+            "Vị trí",
+            "đầu vế đầu",
+            "trước động từ"
+          ],
+          [
+            "Nghĩa",
+            "mặc dù",
+            "cứ việc"
+          ],
+          [
+            "Có vế chuyển ý",
+            "có",
+            "không"
+          ],
+          [
+            "Ví dụ",
+            "尽管他不同意，\n我还是去了。",
+            "你尽管说。"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -339,6 +628,16 @@
         "wrong": "尽管我们吵过架，所以还是好朋友。",
         "right": "尽管我们吵过架，但是还是好朋友。",
         "explain": "尽管 nêu chuyển ý nên không đi với **所以**."
+      },
+      {
+        "wrong": "尽管下雨了，他但是还是来了。",
+        "right": "尽管下雨了，但是他还是来了。",
+        "explain": "**但是** đứng **trước chủ ngữ** vế hai; chỉ 还是, 却 mới đứng sau chủ ngữ."
+      },
+      {
+        "wrong": "你有问题问尽管。",
+        "right": "你有问题尽管问。",
+        "explain": "Nghĩa \"cứ việc\": **尽管 đứng trước động từ**. Người Việt hay đặt cuối theo \"hỏi đi\"."
       }
     ],
     "examTip": "**Đọc phần 3**: sau vế có 尽管, câu cần điền thường bắt đầu bằng 但是 / 可是 hoặc có 还是.",
@@ -380,6 +679,38 @@
         "theoryTags": [
           "ZH-GR-JINGUAN-L14"
         ]
+      },
+      {
+        "id": "l14-tq-25",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Điền cho đúng: ___我们是好朋友，可是在这件事上我不能支持你。",
+        "options": [
+          "尽管",
+          "不管",
+          "即使",
+          "难道"
+        ],
+        "answer": 0,
+        "explanation": "Chuyện \"là bạn thân\" là **sự thật**, vế sau có **可是** → **尽管**.",
+        "theoryTags": [
+          "ZH-GR-JINGUAN-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-26",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "尽管他拒绝了我两次，我___是想请他帮忙。（填一个字）",
+        "accepted": [
+          "还"
+        ],
+        "explanation": "**尽管……，S + 还是 + V**: vẫn cứ.",
+        "theoryTags": [
+          "ZH-GR-JINGUAN-L14"
+        ]
       }
     ]
   },
@@ -391,26 +722,30 @@
     "title": "Nhượng bộ: 即使……，也……",
     "anchor": "rangbu-jishi",
     "summary": "**即使** + giả định / tình huống cực đoan，S + **也** + kết quả không đổi = \"cho dù… cũng…\".",
-    "intro": "即使 đặt ra một tình huống (thường **chưa xảy ra**) để khẳng định kết quả vẫn không đổi.",
+    "intro": "**即使……，也……** là \"cho dù… cũng…\": đặt ra một tình huống, thường **chưa xảy ra** hoặc rất cực đoan, để khẳng định kết quả **không thay đổi**. Khác với 如果 là kết quả tùy theo điều kiện. Vế hai gần như luôn có **也**, và 也 đứng sau chủ ngữ. Cấu trúc dùng được cả khi nói và viết, rất hợp để thể hiện quan điểm trong bài thi.",
     "forms": [
       {
-        "label": "Một chủ ngữ",
-        "pattern": "S + 即使……，也……"
+        "label": "Cùng chủ ngữ",
+        "pattern": "S + 即使 + A，也 + B → 他即使很忙，也回家吃饭。"
       },
       {
         "label": "Hai chủ ngữ",
-        "pattern": "即使 + S1……，S2 + 也……"
+        "pattern": "即使 + S1 + A，S2 + 也 + B → 即使你反对，我也要去。"
       },
       {
-        "label": "Nhấn mức độ",
-        "pattern": "即使……再 + adj，也……"
+        "label": "Vế sau phủ định",
+        "pattern": "即使 + A，S + 也 + 不 / 没 + V → 即使他请我，我也不去。"
+      },
+      {
+        "label": "Đến mấy cũng",
+        "pattern": "即使 + (S) + 再 + Adj，也 + V → 即使再累，也要给妈妈打电话。"
       }
     ],
     "usage": [
-      "**也** là phó từ, đứng **sau chủ ngữ** vế hai.",
-      "Dùng được với giả định trái sự thật: 即使我是你，也会这么做.",
-      "Hay đi với **再**: 即使再忙 (bận đến mấy).",
-      "Dùng được cả khi nói và viết, hợp cho đoạn văn thi."
+      "**① Giả định chưa xảy ra:** _即使他不接受，我也要道歉。_ (Dù anh ấy không nhận, tôi vẫn xin lỗi.)",
+      "**② Giả định trái sự thật:** _即使我是你，也会拒绝。_ (Cho dù là bạn, tôi cũng sẽ từ chối.)",
+      "**③ Ghép với 再:** _即使工作再多，也要休息。_ (Việc nhiều đến mấy cũng phải nghỉ.)",
+      "**④ 也 đứng sau chủ ngữ vế hai.** _即使没有礼物，大家也很高兴。_ (Dù không có quà, mọi người vẫn vui.)"
     ],
     "examples": [
       {
@@ -432,16 +767,53 @@
         "text": "他即使很伤心，也不会在别人面前哭。",
         "pinyin": "Tā jíshǐ hěn shāngxīn, yě búhuì zài biérén miànqián kū.",
         "translation": "Anh ấy dù đau lòng cũng không khóc trước mặt người khác."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "即使 và 如果",
-        "text": "**如果下雨，我就不去** (kết quả thay đổi theo điều kiện). **即使下雨，我也去** (kết quả không đổi)."
       },
       {
-        "title": "即使 và 尽管",
-        "text": "即使: giả định, đi với **也**. 尽管: sự thật, đi với **但是 / 还是**."
+        "text": "即使没有人支持我，我也不放弃。",
+        "pinyin": "Jíshǐ méiyǒu rén zhīchí wǒ, wǒ yě bú fàngqì.",
+        "translation": "Dù không ai ủng hộ, tôi cũng không bỏ cuộc."
+      },
+      {
+        "text": "即使是好朋友，也应该互相尊重。",
+        "pinyin": "Jíshǐ shì hǎo péngyou, yě yīnggāi hùxiāng zūnzhòng.",
+        "translation": "Cho dù là bạn thân cũng nên tôn trọng nhau."
+      }
+    ],
+    "tables": [
+      {
+        "title": "如果 · 即使 · 尽管",
+        "columns": [
+          "Tiêu chí",
+          "如果",
+          "即使",
+          "尽管"
+        ],
+        "rows": [
+          [
+            "Vế đầu",
+            "giả định",
+            "giả định, cực đoan",
+            "sự thật"
+          ],
+          [
+            "Kết quả",
+            "theo điều kiện",
+            "không đổi",
+            "trái dự đoán"
+          ],
+          [
+            "Đi với",
+            "就",
+            "也",
+            "但是, 还是"
+          ],
+          [
+            "Ví dụ",
+            "如果下雨，\n我就不去。",
+            "即使下雨，\n我也去。",
+            "尽管下雨，\n我还是去了。"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -454,6 +826,16 @@
         "wrong": "即使你很忙，但是应该回个电话。",
         "right": "即使你很忙，也应该回个电话。",
         "explain": "即使 đi cặp với **也**, không đi với 但是."
+      },
+      {
+        "wrong": "即使多忙，他都回家。",
+        "right": "即使再忙，他也回家。",
+        "explain": "Sau **即使** dùng **再 + tính từ** và vế sau dùng **也**. 多忙…都 là khuôn của 不管 / 无论."
+      },
+      {
+        "wrong": "即使他向我道歉，我就不原谅他。",
+        "right": "即使他向我道歉，我也不原谅他。",
+        "explain": "Nhượng bộ đi với **也**, không dùng 就."
       }
     ],
     "examTip": "**Đọc phần 2**: câu 即使……也…… thường là quan điểm của tác giả; phần sau 也 mới là điều được khẳng định.",
@@ -495,6 +877,36 @@
         "theoryTags": [
           "ZH-GR-JISHI-L14"
         ]
+      },
+      {
+        "id": "l14-tq-27",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Điền cho đúng: ___你不同意，我也想试一试。",
+        "options": [
+          "所以",
+          "即使",
+          "因为",
+          "难道"
+        ],
+        "answer": 1,
+        "explanation": "Vế sau có **也**, kết quả không đổi theo điều kiện → **即使**.",
+        "theoryTags": [
+          "ZH-GR-JISHI-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-28",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「即使很远，我们也要去看他。」 cho biết dù xa thế nào quyết định đi vẫn không đổi.",
+        "answer": true,
+        "explanation": "**即使……也……**: kết quả ở vế sau không phụ thuộc điều kiện vế đầu.",
+        "theoryTags": [
+          "ZH-GR-JISHI-L14"
+        ]
       }
     ]
   },
@@ -506,26 +918,30 @@
     "title": "Nhượng bộ khẩu ngữ: 就是……，也……",
     "anchor": "rangbu-jiushi",
     "summary": "**就是……，也……** = \"dù có… cũng…\", nghĩa như 即使 nhưng khẩu ngữ, hay đi với trường hợp cực đoan.",
-    "intro": "Bạn đã gặp 就是 với nghĩa \"chính là\". Khi vế sau có **也**, nó có thể là liên từ nhượng bộ.",
+    "intro": "Bạn đã biết **就是** là \"chính là\"; khi vế sau có **也**, nó lại là liên từ nhượng bộ **\"dù có… cũng…\"**, nghĩa như 即使 nhưng khẩu ngữ hơn. Người nói thường đưa ra một trường hợp **quá mức** để nhấn quyết tâm hoặc nhận định. Dấu hiệu nhận ra là chữ 也 ở vế sau. Nếu không có 也 thì 就是 thường mang nghĩa khác, chẳng hạn \"chỉ có điều\".",
     "forms": [
       {
         "label": "Cơ bản",
-        "pattern": "就是 + giả định，S + 也 + V"
+        "pattern": "就是 + giả định，S + 也 + V → 就是下雨，我也去。"
       },
       {
-        "label": "Mức cực đoan",
-        "pattern": "就是 + 再 + adj，也……"
+        "label": "Vế sau phủ định",
+        "pattern": "就是 + A，S + 也 + 不 + V → 就是给我钱，我也不做。"
       },
       {
-        "label": "Với danh từ",
-        "pattern": "就是 + người / thời gian cực đoan，也……"
+        "label": "Đến mấy cũng",
+        "pattern": "就是 + 再 + Adj / 再 + V，也 + … → 就是再忙，也要吃饭。"
+      },
+      {
+        "label": "S đứng trước",
+        "pattern": "S + 就是 + A，也 + B → 他就是生病，也来上课。"
       }
     ],
     "usage": [
-      "Thường đưa ra trường hợp **quá mức** để nhấn quyết tâm: 就是不睡觉，也要做完.",
-      "Chủ yếu dùng khi nói; bài viết trang trọng nên dùng **即使**.",
-      "Có thể đi với người, vật: 就是亲兄弟，也会有误会 (ngay cả anh em ruột cũng…).",
-      "Nhận biết bằng **也** ở vế sau; không có 也 thì 就是 thường mang nghĩa khác."
+      "**① Quyết tâm:** _就是不睡觉，我也要做完。_ (Dù không ngủ tôi cũng phải làm xong.)",
+      "**② Với trường hợp cực đoan:** _就是亲兄弟，也会吵架。_ (Anh em ruột cũng có lúc cãi nhau.)",
+      "**③ Với thời điểm:** _就是半夜给我打电话，我也接。_ (Gọi lúc nửa đêm tôi cũng nghe.)",
+      "**④ Chủ yếu khi nói;** viết trang trọng nên dùng 即使. _就是你不说，大家也看得出来。_ (Bạn không nói mọi người cũng nhìn ra.)"
     ],
     "examples": [
       {
@@ -547,16 +963,68 @@
         "text": "这个工作就是给我再多的钱，我也不做。",
         "pinyin": "Zhège gōngzuò jiùshì gěi wǒ zài duō de qián, wǒ yě bú zuò.",
         "translation": "Việc này dù trả tôi nhiều tiền đến mấy, tôi cũng không làm."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "就是……也 và ……，就是……",
-        "text": "**就是……也** = dù… cũng. **这儿很好，就是有点儿远** = chỉ có điều hơi xa (đầu vế sau, chuyển ý nhẹ)."
       },
       {
+        "text": "就是大家都反对，他也要这么做。",
+        "pinyin": "Jiùshì dàjiā dōu fǎnduì, tā yě yào zhème zuò.",
+        "translation": "Dù mọi người đều phản đối, anh ấy vẫn muốn làm thế."
+      },
+      {
+        "text": "他就是很生气，也不会骂人。",
+        "pinyin": "Tā jiùshì hěn shēngqì, yě bú huì mà rén.",
+        "translation": "Anh ấy dù rất giận cũng không mắng người."
+      }
+    ],
+    "tables": [
+      {
         "title": "就是 và 即使",
-        "text": "Nghĩa gần như nhau; **就是** khẩu ngữ hơn, **即使** dùng được cả trong văn viết."
+        "columns": [
+          "Tiêu chí",
+          "就是……也",
+          "即使……也"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "dù… cũng",
+            "dù… cũng"
+          ],
+          [
+            "Giọng",
+            "khẩu ngữ",
+            "nói và viết"
+          ],
+          [
+            "Ví dụ",
+            "就是下雨也去。",
+            "即使下雨也去。"
+          ]
+        ]
+      },
+      {
+        "title": "Ba kiểu 就是",
+        "columns": [
+          "Câu",
+          "Nghĩa",
+          "Dấu hiệu"
+        ],
+        "rows": [
+          [
+            "就是再忙，也要去。",
+            "dù bận đến mấy",
+            "có 也"
+          ],
+          [
+            "这儿很好，就是远。",
+            "chỉ có điều xa",
+            "đầu vế sau"
+          ],
+          [
+            "他就是我的朋友。",
+            "chính là bạn tôi",
+            "trước danh từ"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -569,6 +1037,16 @@
         "wrong": "就是再忙，也他给我打电话。",
         "right": "就是再忙，他也给我打电话。",
         "explain": "Chủ ngữ đứng **trước 也**."
+      },
+      {
+        "wrong": "就是下雨，但是我也要去。",
+        "right": "就是下雨，我也要去。",
+        "explain": "**就是** nhượng bộ đi với **也**, không thêm 但是."
+      },
+      {
+        "wrong": "就是再贵，我买也。",
+        "right": "就是再贵，我也买。",
+        "explain": "**也** đứng **trước động từ**. Người Việt hay nói \"tôi mua luôn / cũng được\" nên đặt 也 cuối câu."
       }
     ],
     "examTip": "**Nghe**: 就是……也 báo hiệu thái độ **kiên quyết**; đáp án thường mang ý \"dù thế nào cũng làm / không làm\".",
@@ -610,6 +1088,36 @@
         "theoryTags": [
           "ZH-GR-JIUSHI-L14"
         ]
+      },
+      {
+        "id": "l14-tq-29",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Điền cho đúng: 就是工作再忙，他___会给父母打个电话。",
+        "options": [
+          "就",
+          "才",
+          "也",
+          "还是不"
+        ],
+        "answer": 2,
+        "explanation": "Khuôn **就是……，也……**.",
+        "theoryTags": [
+          "ZH-GR-JIUSHI-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-30",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu 「就是你送我，我也不要。」, người nói sẽ nhận nếu được tặng.",
+        "answer": false,
+        "explanation": "Ý là **dù được tặng cũng không lấy**.",
+        "theoryTags": [
+          "ZH-GR-JIUSHI-L14"
+        ]
       }
     ]
   },
@@ -621,26 +1129,30 @@
     "title": "让 / 叫你X你就X",
     "anchor": "rang-ni-x-ni-jiu-x",
     "summary": "**让 / 叫你X，你就X** = \"bảo X thì cứ X đi\": giục làm theo, đừng ngại, đừng cãi.",
-    "intro": "Khuôn khẩu ngữ lặp lại cùng một động từ. Người nói muốn người nghe **làm theo**, đừng khách sáo, do dự hay hỏi nhiều.",
+    "intro": "**让 / 叫你X你就X** lặp cùng một động từ, nghĩa là \"**đã bảo thì cứ làm đi**\". Người nói muốn người nghe làm theo, đừng khách sáo, do dự hay hỏi nhiều. Giọng có thể thân mật (mời mọc) hoặc gắt (ra lệnh) tùy cách nói. Vì vậy chỉ nên dùng với người thân quen hoặc bề dưới.",
     "forms": [
       {
         "label": "Khẳng định",
-        "pattern": "让 / 叫你 + V，你就 + V"
+        "pattern": "让 / 叫你 + V，你就 + V → 让你坐你就坐。"
       },
       {
         "label": "Phủ định",
-        "pattern": "让 / 叫你别 + V，你就别 + V"
+        "pattern": "让 / 叫你别 + V，你就别 + V → 让你别问你就别问。"
       },
       {
         "label": "Người thứ ba",
-        "pattern": "让 / 叫他 + V，他就 + V"
+        "pattern": "让 / 叫他 + V，他就 + V + 吧 → 让他去他就去吧。"
+      },
+      {
+        "label": "Có tân ngữ",
+        "pattern": "让 / 叫你 + V + O，你就 + V (+ O) → 叫你吃药你就吃药。"
       }
     ],
     "usage": [
-      "Hai chỗ X **giống nhau**; 就 đứng sau chủ ngữ thứ hai.",
-      "**叫** khẩu ngữ hơn 让; trong khuôn này nghĩa như nhau.",
-      "Dùng với người thân quen, bề dưới; nói với cấp trên sẽ thành ra lệnh.",
-      "Thường kèm lời giải thích: 别客气, 别问那么多."
+      "**① Giục nhận, đừng ngại:** _让你拿着你就拿着，别客气。_ (Bảo cầm thì cứ cầm, đừng khách sáo.)",
+      "**② Giục nghỉ, giục làm:** _叫你休息你就休息。_ (Bảo nghỉ thì cứ nghỉ đi.)",
+      "**③ Ngăn hỏi, ngăn làm:** _叫你别说你就别说。_ (Bảo đừng nói thì đừng nói.)",
+      "**④ Hai động từ giống nhau,** 就 đứng sau chủ ngữ thứ hai. _让你试你就试试。_ (Bảo thử thì cứ thử đi.)"
     ],
     "examples": [
       {
@@ -662,12 +1174,48 @@
         "text": "妈妈让你吃你就吃吧。",
         "pinyin": "Māma ràng nǐ chī nǐ jiù chī ba.",
         "translation": "Mẹ bảo ăn thì con cứ ăn đi."
+      },
+      {
+        "text": "叫你别担心你就别担心。",
+        "pinyin": "Jiào nǐ bié dānxīn nǐ jiù bié dānxīn.",
+        "translation": "Đã bảo đừng lo thì đừng lo."
+      },
+      {
+        "text": "让你先走你就先走吧，这儿有我呢。",
+        "pinyin": "Ràng nǐ xiān zǒu nǐ jiù xiān zǒu ba, zhèr yǒu wǒ ne.",
+        "translation": "Bảo đi trước thì cứ đi đi, ở đây có tôi rồi."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "Khuôn cố định và câu kiêm ngữ thường",
-        "text": "**妈妈让我去** chỉ kể việc mẹ bảo đi. **让你去你就去** là lời giục / ra lệnh: đừng lằng nhằng."
+        "title": "Câu kể và lời giục",
+        "columns": [
+          "Tiêu chí",
+          "妈妈让我去。",
+          "让你去你就去。"
+        ],
+        "rows": [
+          [
+            "Chức năng",
+            "kể một việc",
+            "giục, ra lệnh"
+          ],
+          [
+            "Động từ",
+            "xuất hiện một lần",
+            "lặp hai lần"
+          ],
+          [
+            "Giọng",
+            "trung tính",
+            "nhất quyết"
+          ],
+          [
+            "Hiểu là",
+            "mẹ bảo tôi đi",
+            "đã bảo thì đi đi"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -680,6 +1228,16 @@
         "wrong": "让你别说你就别。",
         "right": "让你别说你就别说。",
         "explain": "Vế sau phải lặp **đủ động từ**, không bỏ lửng ở 别."
+      },
+      {
+        "wrong": "让你吃你吃就。",
+        "right": "让你吃你就吃。",
+        "explain": "**就** đứng **trước** động từ lặp lại, không đứng cuối."
+      },
+      {
+        "wrong": "叫你别去你就去别。",
+        "right": "叫你别去你就别去。",
+        "explain": "Phủ định giữ trật tự **别 + V** ở cả hai vế."
       }
     ],
     "examTip": "**Nghe**: gặp khuôn này, người nói đang **muốn đối phương làm theo**, còn đối phương thường đang ngại hoặc do dự.",
@@ -718,6 +1276,38 @@
         "theoryTags": [
           "ZH-GR-RANG-NI-JIU-L14"
         ]
+      },
+      {
+        "id": "l14-tq-31",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Điền cho đúng: 叫你拿着你___拿着，跟我客气什么？",
+        "options": [
+          "却",
+          "才",
+          "也",
+          "就"
+        ],
+        "answer": 3,
+        "explanation": "Khuôn **叫你 V，你就 V**.",
+        "theoryTags": [
+          "ZH-GR-RANG-NI-JIU-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-32",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "让你坐你就___，别站着。（填一个字）",
+        "accepted": [
+          "坐"
+        ],
+        "explanation": "Hai chỗ trong khuôn dùng **cùng một động từ**.",
+        "theoryTags": [
+          "ZH-GR-RANG-NI-JIU-L14"
+        ]
       }
     ]
   },
@@ -729,26 +1319,30 @@
     "title": "你X你的吧",
     "anchor": "ni-x-nide-ba",
     "summary": "**你 V 你的吧** = \"bạn cứ V việc của bạn đi\": không cần bận tâm đến tôi hay chuyện khác.",
-    "intro": "Khuôn khẩu ngữ bảo người nghe tiếp tục việc của họ, thường vì người nói **không muốn làm phiền** hoặc **sẽ tự lo** phần còn lại.",
+    "intro": "**你 V 你的吧** nghĩa là \"**bạn cứ làm việc của bạn đi**\". Người nói bảo đối phương đừng bận tâm đến mình, thường vì không muốn làm phiền hoặc sẽ tự lo phần còn lại. Chữ **的** sau chữ 你 thứ hai chỉ \"phần việc của bạn\". Nói nhẹ nhàng thì là quan tâm, nói gắt thì thành \"kệ tôi\".",
     "forms": [
       {
-        "label": "Động từ / tính từ",
-        "pattern": "你 + V + 你的吧 (你忙你的吧)"
+        "label": "Động từ đơn",
+        "pattern": "你 + V + 你的 + 吧 → 你忙你的吧。"
       },
       {
-        "label": "Động từ có tân ngữ",
-        "pattern": "你 + V + 你的 + O + 吧 (你看你的书吧)"
+        "label": "Có tân ngữ",
+        "pattern": "你 + V + 你的 + O + 吧 → 你看你的书吧。"
       },
       {
-        "label": "Mở rộng",
-        "pattern": "他说他的，我做我的"
+        "label": "Động từ ly hợp",
+        "pattern": "你 + V + 你的 + O (tách từ) + 吧 → 你睡你的觉吧。"
+      },
+      {
+        "label": "Người thứ ba",
+        "pattern": "S + V + S 的 + O → 他说他的，我做我的。"
       }
     ],
     "usage": [
-      "Hai chữ **你** giữ nguyên; **的** đứng ngay sau chữ 你 thứ hai.",
-      "Động từ ly hợp tách ra: 睡觉 → **你睡你的觉吧**.",
-      "Thường kèm lý do: 不用管我, 这儿有我呢.",
-      "Giọng điệu quyết định sắc thái: nhẹ nhàng là quan tâm, gắt là \"kệ tôi\"."
+      "**① Từ chối khéo sự giúp đỡ:** _你忙你的吧，我自己可以。_ (Bạn cứ bận việc của bạn, tôi tự làm được.)",
+      "**② Bảo người ta tiếp tục:** _你玩儿你的吧，饭好了我叫你。_ (Con cứ chơi đi, cơm xong mẹ gọi.)",
+      "**③ Tách động từ ly hợp:** 上课 → _你上你的课吧。_ (Bạn cứ đi học đi.)",
+      "**④ Mở rộng sang người khác:** _别人笑别人的，你做你的。_ (Người ta cười kệ người ta, bạn cứ làm việc của mình.)"
     ],
     "examples": [
       {
@@ -770,12 +1364,68 @@
         "text": "别人笑话他，他还是走他的路。",
         "pinyin": "Biérén xiàohua tā, tā háishi zǒu tā de lù.",
         "translation": "Người ta chê cười, anh ấy vẫn đi con đường của mình."
+      },
+      {
+        "text": "你上你的网吧，我不打扰你了。",
+        "pinyin": "Nǐ shàng nǐ de wǎng ba, wǒ bù dǎrǎo nǐ le.",
+        "translation": "Bạn cứ lên mạng đi, tôi không làm phiền nữa."
+      },
+      {
+        "text": "你们聊你们的，我先去准备一下。",
+        "pinyin": "Nǐmen liáo nǐmen de, wǒ xiān qù zhǔnbèi yíxià.",
+        "translation": "Các bạn cứ trò chuyện đi, tôi đi chuẩn bị chút đã."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "你忙你的吧 và 你很忙吧",
-        "text": "**你忙你的吧**: bảo người ta cứ làm việc của họ. **你很忙吧？**: đoán và hỏi \"chắc bạn bận lắm\"."
+        "title": "Tách tân ngữ trong khuôn",
+        "columns": [
+          "Cụm gốc",
+          "Trong khuôn",
+          "Nghĩa"
+        ],
+        "rows": [
+          [
+            "忙",
+            "你忙你的吧",
+            "bạn cứ bận việc đi"
+          ],
+          [
+            "看书",
+            "你看你的书吧",
+            "bạn cứ đọc sách đi"
+          ],
+          [
+            "睡觉",
+            "你睡你的觉吧",
+            "bạn cứ ngủ đi"
+          ],
+          [
+            "上课",
+            "你上你的课吧",
+            "bạn cứ đi học đi"
+          ]
+        ]
+      },
+      {
+        "title": "Câu dễ lẫn",
+        "columns": [
+          "Tiêu chí",
+          "你忙你的吧",
+          "你很忙吧？"
+        ],
+        "rows": [
+          [
+            "Loại câu",
+            "đề nghị",
+            "câu hỏi đoán"
+          ],
+          [
+            "Ý",
+            "cứ làm việc của bạn",
+            "chắc bạn bận lắm?"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -788,6 +1438,16 @@
         "wrong": "你看书你的吧。",
         "right": "你看你的书吧。",
         "explain": "Tân ngữ đứng **sau 你的**, không đứng trước."
+      },
+      {
+        "wrong": "你睡觉你的吧。",
+        "right": "你睡你的觉吧。",
+        "explain": "睡觉 là động từ ly hợp: **tách 睡 và 觉**, đặt 你的 ở giữa."
+      },
+      {
+        "wrong": "你忙你吧。",
+        "right": "你忙你的吧。",
+        "explain": "Không được bỏ **的** sau chữ 你 thứ hai."
       }
     ],
     "examTip": "**Nghe**: sau lời đề nghị giúp đỡ mà đáp **你忙你的吧** thì đó là từ chối khéo.",
@@ -834,6 +1494,36 @@
           "2": "Chủ ngữ 你 phải đứng trước động từ."
         },
         "explanation": "**你 + V + 你的 + O + 吧**.",
+        "theoryTags": [
+          "ZH-GR-NI-X-NIDE-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-33",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Câu nào đúng?",
+        "options": [
+          "你上你的课吧。",
+          "你上课你的吧。",
+          "你的上你课吧。",
+          "上你你的课吧。"
+        ],
+        "answer": 0,
+        "explanation": "上课 tách thành **上 + 你的 + 课**.",
+        "theoryTags": [
+          "ZH-GR-NI-X-NIDE-L14"
+        ]
+      },
+      {
+        "id": "l14-tq-34",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "「你忙你的吧，不用管我。」 là cách bảo người kia đừng bận tâm đến mình.",
+        "answer": true,
+        "explanation": "**你V你的吧** = bạn cứ làm việc của bạn đi.",
         "theoryTags": [
           "ZH-GR-NI-X-NIDE-L14"
         ]

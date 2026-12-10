@@ -7,6 +7,204 @@
     "Đọc tìm thông tin chi tiết: scan từ khóa, nhận ra paraphrase và tránh bẫy lặp từ trong bài Đọc VSTEP.",
     "Viết thư trang trọng hỏi thông tin khóa học (VSTEP Writing Task 1) đủ ý, đúng giọng văn, dùng câu hỏi gián tiếp lịch sự."
   ],
+  "mindmap": {
+    "center": "Giáo dục",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Đăng ký, học phí",
+            "children": [
+              "enrol",
+              "tuition fees",
+              "scholarship",
+              "private tuition"
+            ]
+          },
+          {
+            "text": "Bằng cấp",
+            "children": [
+              "degree",
+              "qualification",
+              "graduate",
+              "undergraduate"
+            ]
+          },
+          {
+            "text": "Bài vở, thi cử",
+            "children": [
+              "assignment",
+              "deadline",
+              "revise",
+              "mark",
+              "entrance exam"
+            ]
+          },
+          {
+            "text": "Hình thức, cách học",
+            "children": [
+              "distance learning",
+              "vocational training",
+              "lifelong learning",
+              "rote learning",
+              "critical thinking"
+            ]
+          },
+          {
+            "text": "Collocation",
+            "children": [
+              "pay tuition fees, win a scholarship",
+              "meet / miss a deadline",
+              "pass / fail an exam",
+              "do homework, drop out of school"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Hoàn thành vs quá khứ",
+        "nodes": [
+          {
+            "text": "Quá khứ đơn: V-ed / V2",
+            "children": [
+              "mốc đã kết thúc: in 2020, ago",
+              "When did you enrol?"
+            ]
+          },
+          {
+            "text": "Hiện tại hoàn thành: have/has + V3",
+            "children": [
+              "kinh nghiệm, kết quả còn đến nay",
+              "for / since, so far, this term",
+              "just, already, yet, ever, never"
+            ]
+          },
+          {
+            "text": "HTHT tiếp diễn: have/has been + V-ing",
+            "children": [
+              "quá trình, độ dài: how long?",
+              "việc vừa dừng còn dấu vết"
+            ]
+          },
+          {
+            "text": "have + V3: số lượng, kết quả",
+            "children": [
+              "I have written three essays.",
+              "know, own: không dùng tiếp diễn"
+            ]
+          },
+          {
+            "text": "Quá khứ hoàn thành: had + V3",
+            "children": [
+              "việc xảy ra trước một mốc quá khứ",
+              "By the time I arrived, it had begun."
+            ]
+          },
+          {
+            "text": "had been + V-ing",
+            "children": [
+              "quá trình kéo dài đến mốc quá khứ"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Diễn đạt tương lai",
+        "nodes": [
+          {
+            "text": "will + V",
+            "children": [
+              "quyết định ngay, hứa, đề nghị",
+              "dự đoán theo ý kiến"
+            ]
+          },
+          {
+            "text": "be going to + V",
+            "children": [
+              "dự định có sẵn",
+              "dự đoán có dấu hiệu"
+            ]
+          },
+          {
+            "text": "Hiện tại tiếp diễn: lịch hẹn"
+          },
+          {
+            "text": "Hiện tại đơn: thời khóa biểu"
+          },
+          {
+            "text": "will be + V-ing",
+            "children": [
+              "đang diễn ra tại một lúc tương lai"
+            ]
+          },
+          {
+            "text": "will have + V3",
+            "children": [
+              "xong trước mốc: By June…"
+            ]
+          },
+          {
+            "text": "Sau when / as soon as: không dùng will",
+            "children": [
+              "when I get the results"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Đọc tìm chi tiết",
+        "nodes": [
+          {
+            "text": "Gạch từ khóa rồi scan",
+            "children": [
+              "đọc kỹ 2–3 câu quanh từ khóa"
+            ]
+          },
+          {
+            "text": "Chọn đáp án paraphrase đúng ý"
+          },
+          {
+            "text": "Bẫy",
+            "children": [
+              "lặp từ nhưng sai ý",
+              "bài không nói tới",
+              "khác mức độ: some, most, all",
+              "NOT / EXCEPT"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Thư hỏi thông tin",
+        "nodes": [
+          {
+            "text": "Mở: I am writing to enquire about…"
+          },
+          {
+            "text": "Mỗi yêu cầu của đề = 1 đoạn"
+          },
+          {
+            "text": "Câu hỏi gián tiếp",
+            "children": [
+              "Could you let me know whether…?",
+              "trật tự khẳng định, không do/does"
+            ]
+          },
+          {
+            "text": "Cặp chào",
+            "children": [
+              "Dear Sir or Madam → Yours faithfully",
+              "Dear Mr + họ → Yours sincerely"
+            ]
+          },
+          {
+            "text": "Không viết tắt, ≥120 từ"
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Bạn đã học tiếng Anh được bao lâu rồi, và trong thời gian đó bạn đã thử những cách học nào (học ở trường, học thêm, học online, tự học)? Hãy thử trả lời bằng tiếng Anh bắt đầu với “I have been learning English for…”.",
   "vocab": [
     {

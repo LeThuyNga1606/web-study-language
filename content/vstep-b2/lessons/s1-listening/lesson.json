@@ -7,6 +7,191 @@
     "Áp dụng kỹ năng riêng cho Part 1, 2, 3 và xử lý bình tĩnh khi lỡ câu.",
     "Nghe đúng số, giờ, ngày và các hiện tượng nối âm / dạng yếu (can vs can’t)."
   ],
+  "mindmap": {
+    "center": "Chiến thuật Nghe",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Lịch, sự kiện",
+            "children": [
+              "announcement",
+              "postpone",
+              "reschedule",
+              "venue",
+              "in advance"
+            ]
+          },
+          {
+            "text": "Nối ý, đối lập",
+            "children": [
+              "whereas",
+              "on the other hand",
+              "apart from",
+              "as a result",
+              "in other words"
+            ]
+          },
+          {
+            "text": "Theo dõi, ghi chép",
+            "children": [
+              "take notes",
+              "keep track of",
+              "main point",
+              "according to"
+            ]
+          },
+          {
+            "text": "Thái độ, ý kiến",
+            "children": [
+              "convince",
+              "suggest",
+              "prefer",
+              "to be honest"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Đọc trước, ghi chú",
+        "nodes": [
+          {
+            "text": "Gạch từ hỏi + 1–2 từ khóa",
+            "children": [
+              "Why → lý do; When → giờ, ngày"
+            ]
+          },
+          {
+            "text": "Đoán dạng đáp án từ 4 phương án"
+          },
+          {
+            "text": "Câu hỏi đi theo thứ tự bài nghe"
+          },
+          {
+            "text": "Ghi nhãn + giá trị",
+            "children": [
+              "Plat 4 / 10:15 / delay 20’"
+            ]
+          },
+          {
+            "text": "Ký hiệu",
+            "children": [
+              "→, ↑ ↓, ≠, X, b/c, w/"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Bẫy cần tránh",
+        "nodes": [
+          {
+            "text": "Từ lặp đúng nhưng sai ý"
+          },
+          {
+            "text": "Đính chính",
+            "children": [
+              "actually, instead, sorry, I mean"
+            ]
+          },
+          {
+            "text": "Phủ định, giới hạn",
+            "children": [
+              "not, never, hardly",
+              "only, except, at least"
+            ]
+          },
+          {
+            "text": "Mức độ: most of khác all of"
+          },
+          {
+            "text": "Nhầm người nói: ghi M / W"
+          },
+          {
+            "text": "Paraphrase",
+            "children": [
+              "postpone = put off",
+              "free of charge = no cost"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Theo từng Part",
+        "nodes": [
+          {
+            "text": "L1: thông báo ngắn",
+            "children": [
+              "bắt một chi tiết then chốt"
+            ]
+          },
+          {
+            "text": "L2: hội thoại",
+            "children": [
+              "ý và thái độ từng người"
+            ]
+          },
+          {
+            "text": "L3: bài nói dài",
+            "children": [
+              "theo từ nối chuyển ý",
+              "chọn ý tổng quát, không chọn ví dụ"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Số, âm, phát âm",
+        "nodes": [
+          {
+            "text": "-teen nhấn cuối, -ty nhấn đầu"
+          },
+          {
+            "text": "Giờ",
+            "children": [
+              "quarter past six = 6:15",
+              "quarter to seven = 6:45"
+            ]
+          },
+          {
+            "text": "Ngày dùng số thứ tự; đọc năm, tiền"
+          },
+          {
+            "text": "Nối âm, nuốt âm",
+            "children": [
+              "check out, turn it off, first class"
+            ]
+          },
+          {
+            "text": "Âm yếu: can khác can’t"
+          },
+          {
+            "text": "Rút gọn",
+            "children": [
+              "gonna, wanna, gotta"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Khi lỡ câu",
+        "nodes": [
+          {
+            "text": "Đoán, đánh dấu ?, sang câu sau"
+          },
+          {
+            "text": "Loại phương án sai trước"
+          },
+          {
+            "text": "Không bỏ trống"
+          },
+          {
+            "text": "Khoảng nghỉ: đọc trước câu kế"
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Hãy nhớ lại lần gần nhất bạn nghe một thông báo (ở sân bay, nhà ga hoặc trường học) bằng tiếng Việt: bạn chỉ chú ý đến thông tin nào? Giờ hãy tưởng tượng thông báo đó bằng tiếng Anh chỉ phát một lần: bạn sẽ chuẩn bị gì trước khi nghe? Hãy nói bằng tiếng Anh 2 câu bắt đầu bằng “Before listening, I would …”.",
   "vocab": [
     {

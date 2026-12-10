@@ -8,6 +8,161 @@
     "Nhận ra **câu phức rút gọn không dùng từ nối** và hiểu đúng quan hệ giữa hai vế khi nghe, đọc.",
     "Viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về sở thích, có lý do và một câu chuyện cụ thể."
   ],
+  "mindmap": {
+    "center": "Sở thích, thể thao",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Người, đội",
+            "children": [
+              "球队",
+              "队员",
+              "队长",
+              "教练",
+              "球迷"
+            ]
+          },
+          {
+            "text": "Môn, âm nhạc",
+            "children": [
+              "排球",
+              "乒乓球",
+              "功夫",
+              "钢琴",
+              "歌手"
+            ]
+          },
+          {
+            "text": "Thi đấu",
+            "children": [
+              "赢",
+              "输",
+              "打败",
+              "参赛",
+              "放弃"
+            ]
+          },
+          {
+            "text": "Thành tích",
+            "children": [
+              "赢得",
+              "获得",
+              "取得",
+              "达到",
+              "奖金"
+            ]
+          },
+          {
+            "text": "Cảm xúc, nhận xét",
+            "children": [
+              "紧张",
+              "激动",
+              "兴奋",
+              "轻松",
+              "精彩"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ngữ pháp thái độ",
+        "nodes": [
+          {
+            "text": "才 / 就",
+            "children": [
+              "X + 才是 + N + 呢",
+              "我才不…呢 (chối)",
+              "我就不… (nhất quyết)"
+            ]
+          },
+          {
+            "text": "并 / 还",
+            "children": [
+              "并 + 不 / 没: không hề",
+              "还真…: bất ngờ",
+              "这还用问吗？"
+            ]
+          },
+          {
+            "text": "还X呢",
+            "children": [
+              "Chê: không xứng là X",
+              "还球迷呢！"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ngữ pháp câu",
+        "nodes": [
+          {
+            "text": "怎么…都 / 也 + 不 / 没",
+            "children": [
+              "怎么学也学不会",
+              "怎么找也没找到"
+            ]
+          },
+          {
+            "text": "V 一X是一X",
+            "children": [
+              "能赢一场是一场",
+              "走一步是一步"
+            ]
+          },
+          {
+            "text": "紧缩复句: không từ nối",
+            "children": [
+              "你不去我去",
+              "天太热不想动"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Nghe phần 1",
+        "nodes": [
+          {
+            "text": "Đoán thái độ",
+            "children": [
+              "Đọc đáp án trước",
+              "才没 / 并不 = không",
+              "怎么也没 = cố mà không được"
+            ]
+          },
+          {
+            "text": "Bẫy đáp án",
+            "children": [
+              "Từ nghe được bị phủ định",
+              "这还用问吗 = đương nhiên"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lỗi cần tránh",
+        "nodes": [
+          {
+            "text": "Dùng từ",
+            "children": [
+              "赢了第一名 ≠ giành hạng nhất",
+              "弹钢琴, không dùng 打",
+              "紧张 ≠ khẩn trương lên",
+              "输给 + đối thủ thắng"
+            ]
+          },
+          {
+            "text": "Cấu trúc",
+            "children": [
+              "“不才” thay vì 才不",
+              "并 trước câu khẳng định"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Bạn có sở thích nào mà **tập mãi vẫn chưa giỏi** nhưng vẫn không muốn bỏ? Nó đem lại cho bạn điều gì? Hãy nghĩ bằng tiếng Việt trước, cuối bài bạn sẽ kể lại bằng tiếng Trung với **怎么…也…** và **并没有放弃**.",
   "vocab": [
     {

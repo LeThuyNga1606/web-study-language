@@ -7,6 +7,157 @@
     "Dùng đúng **dấu câu tiếng Trung** và tránh các lỗi trật tự từ, 了, 的 / 地 / 得 thường gặp ở người Việt.",
     "Chia **25 phút** hợp lý và tự soát bài, đặc biệt là chữ đồng âm khi gõ pinyin."
   ],
+  "mindmap": {
+    "center": "Chiến thuật Viết",
+    "branches": [
+      {
+        "label": "Câu 65–69: đặt câu",
+        "nodes": [
+          {
+            "text": "Động từ",
+            "children": [
+              "S + 正在 + V + O"
+            ]
+          },
+          {
+            "text": "Tính từ",
+            "children": [
+              "S + 很 + adj, không 是"
+            ]
+          },
+          {
+            "text": "Danh từ, lượng từ",
+            "children": [
+              "số + lượng từ + N",
+              "Nơi chốn + V着 + N"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ba khung 把, 被, 比",
+        "nodes": [
+          {
+            "text": "把",
+            "children": [
+              "A + 把 + O + V + khác"
+            ]
+          },
+          {
+            "text": "被",
+            "children": [
+              "O + 被 + người + V + khác"
+            ]
+          },
+          {
+            "text": "比",
+            "children": [
+              "A 比 B + adj + 得多",
+              "A 没有 B + adj"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Câu 70: ≥80 chữ",
+        "nodes": [
+          {
+            "text": "Dàn ý",
+            "children": [
+              "Mở → 2–3 ý",
+              "Chi tiết → cảm nghĩ"
+            ]
+          },
+          {
+            "text": "Từ nối",
+            "children": [
+              "首先……然后……",
+              "虽然……但是……",
+              "不但……而且……",
+              "只要……就……",
+              "总之"
+            ]
+          },
+          {
+            "text": "Dấu câu",
+            "children": [
+              "、 liệt kê",
+              "， ngắt vế",
+              "。 hết câu"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lỗi và soát bài",
+        "nodes": [
+          {
+            "text": "Trật tự",
+            "children": [
+              "Trạng ngữ trước V",
+              "Định ngữ + 的 + N"
+            ]
+          },
+          {
+            "text": "的 / 地 / 得, 了 / 没",
+            "children": [
+              "没 thì bỏ 了"
+            ]
+          },
+          {
+            "text": "Chữ đồng âm khi gõ",
+            "children": [
+              "在 / 再",
+              "做 / 坐",
+              "带 / 戴"
+            ]
+          },
+          {
+            "text": "Thứ tự soát",
+            "children": [
+              "Đề → số chữ → chữ",
+              "Ngữ pháp → dấu câu"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Trình tự, tổng kết",
+            "children": [
+              "首先",
+              "其次",
+              "然后",
+              "最后",
+              "总之"
+            ]
+          },
+          {
+            "text": "Kể trải nghiệm",
+            "children": [
+              "记得",
+              "难忘",
+              "经历",
+              "印象",
+              "终于"
+            ]
+          },
+          {
+            "text": "Thói quen, lợi ích",
+            "children": [
+              "坚持",
+              "养成",
+              "提高",
+              "好处",
+              "值得"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Hãy nhìn quanh nơi bạn đang ngồi, chọn một đồ vật và nói một câu tiếng Trung về nó bằng **S + 很 + Adj** hoặc **S + 正在 + V + O**. Sau đó thử đổi thành câu **把**. Câu nào bạn thấy chắc chắn hơn?",
   "vocab": [
     {

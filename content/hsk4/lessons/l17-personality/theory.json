@@ -7,35 +7,111 @@
     "title": "Câu phản vấn dùng đại từ nghi vấn: 谁、什么、哪儿、怎么",
     "anchor": "phan-van-dai-tu-nghi-van",
     "summary": "Hình thức là câu hỏi nhưng **không cần trả lời**; nghĩa thật **ngược** với hình thức: không có 不 / 没 → ý phủ định, có 不 / 没 → ý khẳng định mạnh.",
-    "intro": "Tiếng Việt cũng nói \"Ai mà biết được?\" (= không ai biết), \"Sao lại không đi?\" (= phải đi chứ). Tiếng Trung làm y như vậy với các đại từ nghi vấn **谁、什么、哪儿 / 哪里、哪、怎么**. Câu phản vấn mang cảm xúc: phản bác, trách, khen, an ủi.",
+    "intro": "**Câu phản vấn (反问句)** có hình thức câu hỏi nhưng người nói **không cần ai trả lời**: họ đang khẳng định hoặc phủ định mạnh. Tiếng Việt cũng nói “Ai mà biết được?” (= không ai biết), “Sao lại không đi?” (= phải đi chứ). Tiếng Trung làm tương tự với các đại từ nghi vấn **谁、什么、哪儿 / 哪里、哪、怎么**. Nguyên tắc: **đảo nghĩa mặt chữ**, hỏi khẳng định thì hiểu là phủ định, hỏi phủ định thì hiểu là khẳng định. Câu mang cảm xúc nên hay dùng để phản bác, trách, khen hoặc an ủi.",
     "forms": [
       {
-        "label": "Ai (= không ai / ai cũng)",
-        "pattern": "谁 + V + 呢？ / 谁不 / 谁没 + V + 呢？"
+        "label": "谁: ai (= không ai / ai cũng)",
+        "pattern": "谁 + V + 呢？(= không ai V) → _**谁**知道他在想什么**呢**？_ · 谁不 / 谁没 + V + 呢？(= ai cũng V) → _**谁不**喜欢诚实的人**呢**？_"
       },
       {
-        "label": "Đâu (= không hề)",
-        "pattern": "(S) + 哪儿 / 哪里 + V / Adj + 啊？"
+        "label": "哪儿 / 哪里: đâu có (= không hề)",
+        "pattern": "Chủ ngữ + 哪儿 / 哪里 + V / Adj + 啊？ → _我**哪儿**懒**啊**？_"
       },
       {
-        "label": "Sao (= không thể / dĩ nhiên)",
-        "pattern": "(S) + 怎么 + 能 / 会 + (不) + V + 呢？"
+        "label": "怎么: sao có thể (= không thể / dĩ nhiên)",
+        "pattern": "Chủ ngữ + 怎么 + 能 / 会 + V + 呢？(= không thể) → _你**怎么能**骗人**呢**？_ · Chủ ngữ + 怎么 + 能 / 会 + 不 + V + 呢？(= dĩ nhiên phải) → _好朋友的生日，我**怎么能不**去**呢**？_"
       },
       {
-        "label": "Có gì mà (= không đáng)",
-        "pattern": "(这) + 有什么 + (好) + V / Adj + 的？"
+        "label": "有什么: có gì mà (= không đáng)",
+        "pattern": "(这) + 有什么 + 好 + V / Adj + 的？ → _这**有什么好**害羞**的**？_"
       },
       {
-        "label": "Làm gì có",
-        "pattern": "哪有 + N / 这么……的 + N？"
+        "label": "哪有: làm gì có",
+        "pattern": "哪有 + danh từ？ → _世界上**哪有**不犯错误的人？_"
       }
     ],
     "usage": [
-      "**Quy tắc đảo nghĩa**: 谁知道？= 没有人知道。谁不知道？= 大家都知道。",
-      "**哪儿 / 哪里** ở đây không hỏi nơi chốn: 我哪儿知道？= 我不知道。",
-      "**怎么能 / 怎么会** dùng để trách hoặc tỏ ý không tin: 你怎么能说假话呢？(không được nói dối).",
-      "**有什么(好)…的** dùng để gạt đi hoặc an ủi: 这有什么好害羞的？(không có gì phải ngại).",
-      "Cuối câu thường có **呢** hoặc **啊**; chấm câu bằng **？** hoặc **！**. Ngữ cảnh và giọng điệu cho biết đây không phải câu hỏi thật."
+      "① **Phản bác**: _A：你真笨！ B：我哪儿笨了？_ (A: Cậu ngốc thật! B: Tớ ngốc chỗ nào!)",
+      "② **Trách**: _你怎么能说假话呢？_ (Sao bạn lại nói dối được?)",
+      "③ **Khen, nhấn mạnh**: _他这么优秀，谁不喜欢呢？_ (Anh ấy giỏi thế, ai mà không thích?)",
+      "④ **Gạt đi, an ủi**: _说错了有什么好害羞的？_ (Nói sai thì có gì mà ngại?)",
+      "⑤ **Dấu hiệu**: cuối câu thường có **呢** hoặc **啊**, chấm bằng ？ hoặc ！. Chỉ ngữ cảnh và giọng điệu mới cho biết đây không phải câu hỏi thật."
+    ],
+    "tables": [
+      {
+        "title": "Đảo nghĩa",
+        "columns": [
+          "Câu phản vấn",
+          "Nghĩa thật"
+        ],
+        "rows": [
+          [
+            "谁知道？",
+            "没有人知道。"
+          ],
+          [
+            "谁不知道？",
+            "大家都知道。"
+          ],
+          [
+            "我哪儿懒啊？",
+            "我不懒。"
+          ],
+          [
+            "怎么能不去呢？",
+            "应该去。"
+          ],
+          [
+            "有什么难的？",
+            "不难。"
+          ]
+        ]
+      },
+      {
+        "title": "Hỏi thật và phản vấn",
+        "columns": [
+          "Tiêu chí",
+          "Hỏi thật",
+          "Phản vấn"
+        ],
+        "rows": [
+          [
+            "Mục đích",
+            "muốn biết",
+            "bày tỏ ý kiến, cảm xúc"
+          ],
+          [
+            "哪儿",
+            "你哪儿不舒服？",
+            "我哪儿不舒服？我好好的！"
+          ],
+          [
+            "怎么",
+            "你怎么没来？",
+            "我怎么能不来呢？"
+          ]
+        ]
+      },
+      {
+        "title": "难道 và đại từ nghi vấn",
+        "columns": [
+          "Tiêu chí",
+          "难道……吗？",
+          "谁 / 哪儿 / 怎么"
+        ],
+        "rows": [
+          [
+            "Cuối câu",
+            "thường có 吗",
+            "呢 / 啊, không thêm 吗"
+          ],
+          [
+            "Ví dụ",
+            "难道你不知道吗？",
+            "谁不知道呢？"
+          ]
+        ]
+      }
     ],
     "examples": [
       {
@@ -69,20 +145,6 @@
         "translation": "Trên đời làm gì có người không có khuyết điểm?"
       }
     ],
-    "contrasts": [
-      {
-        "title": "Câu hỏi thật và câu phản vấn",
-        "text": "_你哪儿不舒服？_ là hỏi thật (khó chịu ở đâu). _我哪儿不舒服？我好好的！_ là phản vấn (tôi có khó chịu đâu). Phải nhìn **câu trước và câu sau**."
-      },
-      {
-        "title": "怎么 hỏi nguyên nhân và 怎么 phản vấn",
-        "text": "_你怎么没来？_ muốn biết lý do. _这么重要的会，我怎么能不来呢？_ nghĩa là chắc chắn tôi phải đến, không chờ ai trả lời."
-      },
-      {
-        "title": "Phản vấn với 难道 và với đại từ nghi vấn",
-        "text": "**难道……吗？** nhấn mạnh sự nghi ngờ và kết thúc bằng 吗. Câu với **谁 / 哪儿 / 怎么** đã có từ để hỏi nên **không thêm 吗**."
-      }
-    ],
     "commonErrors": [
       {
         "wrong": "谁不喜欢幽默的人吗？",
@@ -98,6 +160,11 @@
         "wrong": "他对朋友很诚实，谁相信他呢？（muốn nói: ai cũng tin anh ấy）",
         "right": "他对朋友很诚实，谁不相信他呢？",
         "explain": "Muốn nói **ai cũng tin** thì hình thức phản vấn phải là phủ định **谁不**. 谁相信他呢 nghĩa là chẳng ai tin."
+      },
+      {
+        "wrong": "我哪儿知道吗？",
+        "right": "我哪儿知道啊？",
+        "explain": "Đã có từ để hỏi **哪儿** thì không thêm 吗; dùng 啊 hoặc 呢."
       }
     ],
     "examTip": "**Nghe / Đọc**: gặp 谁…呢, 哪儿…啊, 怎么能…, 有什么…的, hãy **viết lại trong đầu thành câu trần thuật** rồi mới so với các đáp án. Đáp án nhiễu thường giữ nguyên nghĩa mặt chữ.",
@@ -143,6 +210,52 @@
         "theoryTags": [
           "ZH-GR-RHETORICAL-QW-L17"
         ]
+      },
+      {
+        "id": "l17-tq-12",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "A：你是不是生气了？\nB：我哪儿生气了？\nB的意思是：",
+        "options": [
+          "我在一个地方生气了",
+          "我没生气",
+          "我想知道为什么生气",
+          "我很生气"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "哪儿 ở đây không hỏi nơi chốn.",
+          "2": "B đang phủ nhận chứ không hỏi lý do.",
+          "3": "Ngược nghĩa: phản vấn khẳng định mang ý phủ định."
+        },
+        "explanation": "**哪儿 + V** trong phản vấn = không hề: tôi đâu có giận.",
+        "theoryTags": [
+          "ZH-GR-RHETORICAL-QW-L17"
+        ]
+      },
+      {
+        "id": "l17-tq-13",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "要表达“好朋友需要帮助，我一定要帮”，哪句话对？",
+        "options": [
+          "好朋友需要帮助，我怎么能帮呢？",
+          "好朋友需要帮助，谁帮他呢？",
+          "好朋友需要帮助，有什么好帮的？",
+          "好朋友需要帮助，我怎么能不帮呢？"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "怎么能帮 nghĩa là không thể giúp.",
+          "1": "谁帮他呢 nghĩa là chẳng ai giúp.",
+          "2": "有什么好帮的 nghĩa là không đáng giúp."
+        },
+        "explanation": "Phản vấn **phủ định** (怎么能不帮) cho nghĩa khẳng định mạnh: nhất định giúp.",
+        "theoryTags": [
+          "ZH-GR-RHETORICAL-QW-L17"
+        ]
       }
     ]
   },
@@ -154,31 +267,66 @@
     "title": "说什么 / 怎么（着）也得 X — thế nào cũng phải",
     "anchor": "shuo-shenme-ye-dei",
     "summary": "**说什么 / 怎么（着）也得 + V** diễn tả quyết tâm hoặc sự bắt buộc: bất kể tình hình thế nào cũng phải làm; **怎么（着）也得 + số lượng** là \"ít nhất cũng phải\".",
-    "intro": "Khi tiếng Việt nói \"thế nào cũng phải đi\", \"nói gì thì nói cũng phải xin lỗi\", tiếng Trung dùng **说什么也得…** hoặc **怎么（着）也得…**. Ở đây 得 đọc là **děi** (phải).",
+    "intro": "**说什么也得** và **怎么（着）也得** dùng để nói “**thế nào cũng phải**, nói gì thì nói cũng phải”. Người nói tỏ ra quyết tâm, hoặc khuyên rất mạnh rằng việc này không thể bỏ qua. Chữ **得** ở đây đọc **děi** (phải). Riêng **怎么（着）也得** đứng trước một số lượng còn dùng để ước lượng mức **tối thiểu**: “ít nhất cũng phải”.",
     "forms": [
       {
         "label": "Quyết tâm / bắt buộc",
-        "pattern": "(S) + 说什么 + 也得 + V"
+        "pattern": "Chủ ngữ + 说什么 + 也得 + V → _我**说什么也得**学会开车。_ · 说什么 + chủ ngữ + 也得 + V → _**说什么**你**也得**去看看他。_"
       },
       {
-        "label": "Tương đương, khẩu ngữ",
-        "pattern": "(S) + 怎么（着）+ 也得 + V"
+        "label": "Khẩu ngữ",
+        "pattern": "Chủ ngữ + 怎么（着） + 也得 + V → _今天我**怎么着也得**把作业写完。_"
       },
       {
         "label": "Ước lượng tối thiểu",
-        "pattern": "怎么（着）也得 + số lượng / thời gian"
+        "pattern": "怎么（着） + 也得 + số lượng / thời gian → _坐车去**怎么也得**一个小时。_"
       },
       {
-        "label": "Dạng phủ định (kiên quyết không)",
-        "pattern": "(S) + 说什么 + 也不 + V"
+        "label": "Phủ định: nhất quyết không",
+        "pattern": "Chủ ngữ + 说什么 + 也不 + V → _他**说什么也不**道歉。_"
+      },
+      {
+        "label": "Hỏi",
+        "pattern": "…，是不是 + 怎么也得 + V？ → _朋友结婚，**是不是怎么也得**去一下？_"
       }
     ],
     "usage": [
-      "Chủ ngữ đứng **trước** 说什么 / 怎么, hoặc chen giữa: 说什么**我**也得去。",
-      "**说什么也得** thiên về quyết tâm của người nói hoặc lời khuyên mạnh: 说什么你也得去看看他。",
-      "**怎么着也得** rất khẩu ngữ; còn dùng để ước lượng: 修好这台电脑，怎么着也得两天。",
-      "**也得** là một khối, đặt ngay trước động từ; không đổi thành 得也.",
-      "Muốn nói **nhất quyết không** làm thì dùng **说什么也不 + V**, không thêm 得."
+      "① **Quyết tâm của mình**: _这次考试我说什么也得通过。_ (Kỳ thi này thế nào tôi cũng phải đậu.)",
+      "② **Khuyên mạnh người khác**: _他帮了你那么多，你怎么也得谢谢他吧。_ (Anh ấy giúp bạn nhiều thế, thế nào cũng phải cảm ơn chứ.)",
+      "③ **Ước lượng ít nhất**: _学好一门语言，怎么也得两三年。_ (Học giỏi một ngôn ngữ ít nhất cũng phải hai ba năm.)",
+      "④ **Vị trí**: **也得** là một khối đặt ngay trước động từ; chủ ngữ đứng trước 说什么 / 怎么 hoặc chen trước 也 (_说什么**我**也得去。_ Thế nào tôi cũng phải đi)."
+    ],
+    "tables": [
+      {
+        "title": "Bốn cách nói “phải” dễ lẫn",
+        "columns": [
+          "Cách nói",
+          "Sắc thái",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "说什么也得",
+            "ý chí, quyết phải làm",
+            "我说什么也得回家。"
+          ],
+          [
+            "不得不",
+            "hoàn cảnh ép, đành",
+            "下雨了，我们不得不回家。"
+          ],
+          [
+            "X也得X，不X也得X",
+            "không có quyền chọn",
+            "你回也得回，不回也得回。"
+          ],
+          [
+            "说什么也不",
+            "nhất quyết không",
+            "我说什么也不回家。"
+          ]
+        ]
+      }
     ],
     "examples": [
       {
@@ -205,16 +353,11 @@
         "text": "他很骄傲，说什么也不承认自己的错误。",
         "pinyin": "Tā hěn jiāo’ào, shuō shénme yě bù chéngrèn zìjǐ de cuòwù.",
         "translation": "Anh ta rất kiêu, nhất quyết không chịu nhận lỗi của mình."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "说什么也得 và 不得不",
-        "text": "**说什么也得** thể hiện **ý chí**: quyết phải làm. **不得不** là **bị hoàn cảnh ép**, không muốn mà đành: _下大雨了，我们不得不回家。_"
       },
       {
-        "title": "得 děi và 得 de / dé",
-        "text": "Trong khuôn này đọc **děi** (phải). Đọc **de** là trợ từ bổ ngữ (说得好), đọc **dé** là \"được\" (得到)."
+        "text": "这么好的机会，我说什么也得试一试。",
+        "pinyin": "Zhème hǎo de jīhuì, wǒ shuō shénme yě děi shì yi shì.",
+        "translation": "Cơ hội tốt thế này, thế nào tôi cũng phải thử."
       }
     ],
     "commonErrors": [
@@ -232,6 +375,11 @@
         "wrong": "他说什么也得不同意。",
         "right": "他说什么也不同意。",
         "explain": "Muốn nói \"nhất quyết không\" thì dùng **说什么也不 + V**, bỏ 得."
+      },
+      {
+        "wrong": "说什么我也应该得去。",
+        "right": "说什么我也得去。",
+        "explain": "**得 (děi)** đã mang nghĩa “phải”, không chồng thêm 应该; khuôn là **也得 + động từ**."
       }
     ],
     "examTip": "**Nghe**: 说什么也得 / 怎么也得 báo hiệu **quyết định cuối cùng** của người nói, thường chính là đáp án cho câu hỏi \"男的 / 女的打算做什么\". **Viết**: dùng ở câu kết để nêu quyết tâm.",
@@ -274,6 +422,41 @@
         "theoryTags": [
           "ZH-GR-ZENME-YE-DEI-L17"
         ]
+      },
+      {
+        "id": "l17-tq-14",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "「他说什么也不收我的钱。」意思是：",
+        "options": [
+          "他一定要收我的钱",
+          "他问我说什么",
+          "他坚决不要我的钱",
+          "他不知道说什么"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "Có 不 nên nghĩa là nhất quyết không nhận.",
+          "1": "说什么 trong khuôn này không phải câu hỏi.",
+          "3": "Câu không nói chuyện thiếu lời để nói."
+        },
+        "explanation": "**说什么也不 + V** = nói gì cũng không chịu làm.",
+        "theoryTags": [
+          "ZH-GR-ZENME-YE-DEI-L17"
+        ]
+      },
+      {
+        "id": "l17-tq-15",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 1,
+        "statement": "Trong câu 「我怎么着也得去看看。」, chữ 得 đọc là děi.",
+        "answer": true,
+        "explanation": "**得** đứng trước động từ với nghĩa “phải” nên đọc **děi**.",
+        "theoryTags": [
+          "ZH-GR-ZENME-YE-DEI-L17"
+        ]
       }
     ]
   },
@@ -285,31 +468,78 @@
     "title": "Câu rút gọn 不……也…… — không… cũng…",
     "anchor": "bu-ye-rut-gon",
     "summary": "**不 A 也 B** gộp một câu nhượng bộ thành một cụm ngắn: **cho dù không A thì (vẫn) B**. Ví dụ: 不说也知道, 不想去也得去.",
-    "intro": "Đây là **câu phức rút gọn (紧缩句)**: hai vế viết liền, không có dấu phẩy giữa hai vế ngắn, chủ ngữ thường chỉ nói một lần. Dạng đầy đủ gần nghĩa với **即使不……，也……**.",
+    "intro": "**不 A 也 B** gộp một câu nhượng bộ thành một câu ngắn: “dù **không** A thì **cũng** B”. Đây là **câu rút gọn (紧缩句)**: hai vế viết liền, thường không có dấu phẩy và nếu hai vế chung chủ ngữ thì chủ ngữ chỉ nói một lần. Nghĩa gần với 即使不……，也……. Tiếng Việt có cách nói y hệt: “không nói cũng biết”, “không muốn đi cũng phải đi”.",
     "forms": [
       {
-        "label": "Không cần làm cũng biết",
-        "pattern": "不 + V1 + 也 + 知道 / 明白 / 猜得到"
+        "label": "Quá rõ nên không cần làm",
+        "pattern": "不 + V1 + 也 + 知道 / 明白 / 猜得到 → _你**不**说我**也**知道。_"
       },
       {
         "label": "Không muốn cũng phải",
-        "pattern": "不想 / 不愿意 + V + 也得 + V"
+        "pattern": "不想 / 不愿意 + V + 也得 + V → _明天**不想**起床**也得**起床。_"
       },
       {
         "label": "Không làm cũng được",
-        "pattern": "不 + V + 也行 / 也可以 / 也没关系"
+        "pattern": "不 + V + 也行 / 也可以 / 也没关系 → _你**不**来**也**没关系。_"
       },
       {
-        "label": "Nhượng bộ chung",
-        "pattern": "(S) + 不 A + 也 B"
+        "label": "Hỏi",
+        "pattern": "不 + V + 也 + 行 / 可以 + 吗？ → _我**不**参加**也**行吗？_"
       }
     ],
     "usage": [
-      "**不 + V + 也 + 知道 / 猜得到**: sự việc quá rõ, 他的脸这么红，不问也知道他害羞了。",
-      "**不想 A 也得 A**: buộc phải làm dù không muốn; gần nghĩa với **不得不**.",
-      "**不 A 也行 / 也好**: cho phép hoặc nhượng bộ, giọng nhẹ nhàng.",
-      "**也** luôn đứng **sau chủ ngữ** và trước động từ / tính từ của vế sau.",
-      "Biến điệu: **不** đọc **bú** trước thanh 4 (不看 bú kàn), đọc **bù** trước thanh khác (不说 bù shuō)."
+      "① **Sự việc quá rõ**: _他脸这么红，不问也知道他害羞了。_ (Mặt đỏ thế, không hỏi cũng biết là ngại.)",
+      "② **Buộc phải làm** (gần nghĩa 不得不): _这个会很重要，不想参加也得参加。_ (Họp quan trọng, không muốn cũng phải dự.)",
+      "③ **Cho phép, nhượng bộ**, giọng nhẹ: _周末很忙的话，你不来也行。_ (Cuối tuần bận thì bạn không đến cũng được.)",
+      "④ **Vị trí**: 也 đứng trước động từ / tính từ của vế sau; hai vế khác chủ ngữ thì chủ ngữ sau đứng trước 也 (_你不说**我也**知道。_ Bạn không nói tôi cũng biết).",
+      "⑤ **Biến điệu**: **不** đọc **bú** trước thanh 4 (不看 bú kàn), đọc **bù** trước thanh khác (不说 bù shuō)."
+    ],
+    "tables": [
+      {
+        "title": "不…也… và 不…就…",
+        "columns": [
+          "Tiêu chí",
+          "不A也B",
+          "不A就B"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "dù không A vẫn B",
+            "nếu không A thì B"
+          ],
+          [
+            "Quan hệ",
+            "nhượng bộ",
+            "điều kiện"
+          ],
+          [
+            "Ví dụ",
+            "不吃也行。",
+            "不快走就晚了。"
+          ]
+        ]
+      },
+      {
+        "title": "不想…也得… và 不得不",
+        "columns": [
+          "Tiêu chí",
+          "不想去也得去",
+          "不得不去"
+        ],
+        "rows": [
+          [
+            "Nhấn mạnh",
+            "rõ là không muốn",
+            "bị hoàn cảnh ép"
+          ],
+          [
+            "Phong cách",
+            "khẩu ngữ",
+            "gọn, hợp văn viết"
+          ]
+        ]
+      }
     ],
     "examples": [
       {
@@ -336,16 +566,11 @@
         "text": "他脾气那么大，那件事不告诉他也好。",
         "pinyin": "Tā píqi nàme dà, nà jiàn shì bú gàosu tā yě hǎo.",
         "translation": "Anh ấy nóng tính thế, chuyện đó không nói cho anh ấy biết cũng hay."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "不……也…… và 不……就……",
-        "text": "**不 A 也 B**: không A mà B **vẫn** xảy ra (不吃也行). **不 A 就 B**: nếu không A **thì** dẫn đến B (不快走就晚了). Đổi 也 thành 就 là đổi hẳn quan hệ logic."
       },
       {
-        "title": "不想去也得去 và 不得不去",
-        "text": "Cả hai đều là buộc phải đi. **不想去也得去** nói rõ sự **không muốn**; **不得不去** gọn hơn và hợp văn viết."
+        "text": "你不喜欢吃也得吃一点儿，对身体好。",
+        "pinyin": "Nǐ bù xǐhuan chī yě děi chī yìdiǎnr, duì shēntǐ hǎo.",
+        "translation": "Không thích ăn cũng phải ăn một chút, tốt cho sức khoẻ."
       }
     ],
     "commonErrors": [
@@ -363,6 +588,11 @@
         "wrong": "你不想参加也得不参加。",
         "right": "你不想参加也得参加。",
         "explain": "Ý \"không muốn cũng phải làm\": sau **也得** là động từ **khẳng định**."
+      },
+      {
+        "wrong": "不看也知道就是他。（muốn nói: nếu không xem thì sẽ không biết）",
+        "right": "不看就不知道。",
+        "explain": "**不…也…** nghĩa là “vẫn”; muốn nói “không… thì…” phải dùng **不…就…**."
       }
     ],
     "examTip": "**Đọc / Nghe**: 不…也… nhấn mạnh **vế sau**. Gặp 不想…也得… nghĩa là việc đó **vẫn sẽ làm**; gặp 不…也行 nghĩa là việc đó **không bắt buộc**.",
@@ -407,6 +637,52 @@
         "theoryTags": [
           "ZH-GR-BU-YE-L17"
         ]
+      },
+      {
+        "id": "l17-tq-16",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "「这件事你不说，大家也会知道。」意思是：",
+        "options": [
+          "只有你说了，大家才知道",
+          "大家不想知道这件事",
+          "大家让你别说",
+          "即使你不说，大家还是会知道"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "也 cho biết kết quả vẫn xảy ra dù bạn không nói.",
+          "1": "Câu không nói mọi người có muốn biết hay không.",
+          "2": "Không có lời yêu cầu nào."
+        },
+        "explanation": "**不 A 也 B** = dù không A thì vẫn B.",
+        "theoryTags": [
+          "ZH-GR-BU-YE-L17"
+        ]
+      },
+      {
+        "id": "l17-tq-17",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "A：对不起，我今天可能去不了。\nB：没关系，___。",
+        "options": [
+          "你不来也行",
+          "你不来就行",
+          "你也不来行",
+          "你不也来行"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "就行 mang ý “chỉ cần bạn không đến là được”, nghe như muốn người ta đừng đến.",
+          "2": "也 phải đứng sau phần 不来, trước 行.",
+          "3": "Sai trật tự từ."
+        },
+        "explanation": "Lời nhượng bộ nhẹ nhàng: **不 + V + 也行**.",
+        "theoryTags": [
+          "ZH-GR-BU-YE-L17"
+        ]
       }
     ]
   },
@@ -434,11 +710,136 @@
       }
     ],
     "usage": [
-      "**细心** tả con người chu đáo, tinh ý; **仔细** tả cách làm việc (仔细看、仔细检查); **详细** tả nội dung đầy đủ (详细介绍、详细的地址).",
-      "**自信** chủ yếu là tính từ (很自信); **信心** là danh từ đi với **有 / 没有 / 失去** (对…有信心).",
-      "**正确** = đúng, không sai (看法正确); **准确** = khớp chính xác (时间准确、发音准确); **准** là cách nói ngắn, khẩu ngữ (手表很准).",
-      "**礼貌** là lễ phép, phép tắc; **客气** là khách sáo, lịch sự giữ kẽ, thường gặp trong 别客气.",
-      "**性** đứng sau từ khác để tạo danh từ chỉ tính chất; không đứng một mình để nói \"tính cách\" (phải nói 性格)."
+      "① **性** đứng sau từ khác để tạo danh từ chỉ tính chất (重要性, 安全性); không đứng một mình để nói “tính cách”, phải nói 性格.",
+      "② **有信心** đi với 对: _他对未来很有信心。_ (Anh ấy rất tin tưởng vào tương lai.)",
+      "③ **别客气** là câu đáp khi người khác cảm ơn hoặc khi mời tự nhiên: _都是朋友，别客气。_ (Bạn bè cả, đừng khách sáo.)"
+    ],
+    "tables": [
+      {
+        "title": "细心 · 仔细 · 详细",
+        "columns": [
+          "Từ",
+          "Tả cái gì",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "细心",
+            "con người chu đáo, tinh ý",
+            "她很细心。"
+          ],
+          [
+            "仔细",
+            "cách làm kỹ càng",
+            "仔细检查"
+          ],
+          [
+            "详细",
+            "nội dung đầy đủ, cụ thể",
+            "详细介绍"
+          ]
+        ]
+      },
+      {
+        "title": "自信 và 信心",
+        "columns": [
+          "Tiêu chí",
+          "自信",
+          "信心"
+        ],
+        "rows": [
+          [
+            "Từ loại",
+            "chủ yếu tính từ",
+            "danh từ"
+          ],
+          [
+            "Đi với",
+            "很自信",
+            "有 / 没有 / 失去信心"
+          ],
+          [
+            "Ví dụ",
+            "她很自信。",
+            "对他有信心"
+          ]
+        ]
+      },
+      {
+        "title": "准 · 准确 · 正确",
+        "columns": [
+          "Từ",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "正确",
+            "đúng, không sai",
+            "看法正确"
+          ],
+          [
+            "准确",
+            "khớp, chính xác",
+            "发音准确"
+          ],
+          [
+            "准",
+            "như 准确, khẩu ngữ",
+            "手表很准。"
+          ]
+        ]
+      },
+      {
+        "title": "骄傲 và 得意",
+        "columns": [
+          "Cách nói",
+          "Nghĩa",
+          "Sắc thái"
+        ],
+        "rows": [
+          [
+            "他很骄傲。",
+            "anh ấy kiêu",
+            "thường là chê"
+          ],
+          [
+            "为你骄傲",
+            "tự hào về bạn",
+            "khen"
+          ],
+          [
+            "很得意",
+            "đắc ý, khoái chí",
+            "tự mãn vì mình hơn người"
+          ],
+          [
+            "很满意",
+            "hài lòng về người, việc",
+            "trung tính, tích cực"
+          ]
+        ]
+      },
+      {
+        "title": "礼貌 và 客气",
+        "columns": [
+          "Tiêu chí",
+          "礼貌",
+          "客气"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "lễ phép, phép tắc",
+            "khách sáo, giữ kẽ"
+          ],
+          [
+            "Cụm hay gặp",
+            "有礼貌",
+            "别客气\n太客气了"
+          ]
+        ]
+      }
     ],
     "examples": [
       {
@@ -468,14 +869,6 @@
       }
     ],
     "contrasts": [
-      {
-        "title": "骄傲: kiêu căng hay tự hào",
-        "text": "_他很骄傲。_ thường là chê (kiêu). _我为你骄傲。_ là khen (tự hào). Nhìn cấu trúc **为…(感到)骄傲** để nhận ra nghĩa tốt."
-      },
-      {
-        "title": "得意 và 满意",
-        "text": "**得意** là đắc ý, khoái chí vì mình hơn người. **满意** là hài lòng với người hoặc việc: _我对你的表现很满意。_"
-      },
       {
         "title": "Bẫy Hán Việt",
         "text": "**随便** có thể rất bình thường (随便看看 = xem thoải mái), không nhất thiết là \"tùy tiện\" xấu. **专门** là \"riêng để, cất công\" (专门来看你), không chỉ là \"chuyên môn\". **表现** là cách thể hiện, cư xử (表现很好), không chỉ là \"biểu hiện bệnh\"."

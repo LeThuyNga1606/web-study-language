@@ -35,7 +35,14 @@ VOICE_SETS = {
         "d": {"N": "en-US-AriaNeural", "M": "en-US-GuyNeural", "W": "en-US-JennyNeural"},
         "e": {"N": "en-US-AriaNeural", "M": "en-US-ChristopherNeural", "W": "en-US-MichelleNeural"},
     },
-    "hsk4": {"": {"N": "zh-CN-YunxiNeural", "M": "zh-CN-YunjianNeural", "W": "zh-CN-XiaoxiaoNeural"}},
+    # tiếng Trung đại lục chỉ có 2 giọng nữ chuẩn (Xiaoxiao, Xiaoyi) nên các bộ có giọng trùng nhau
+    "hsk4": {
+        "": {"N": "zh-CN-YunxiNeural", "M": "zh-CN-YunjianNeural", "W": "zh-CN-XiaoxiaoNeural"},
+        "b": {"N": "zh-CN-YunyangNeural", "M": "zh-CN-YunxiNeural", "W": "zh-CN-XiaoyiNeural"},
+        "c": {"N": "zh-CN-XiaoxiaoNeural", "M": "zh-CN-YunyangNeural", "W": "zh-CN-XiaoyiNeural"},
+        "d": {"N": "zh-CN-XiaoyiNeural", "M": "zh-CN-YunjianNeural", "W": "zh-CN-XiaoxiaoNeural"},
+        "e": {"N": "zh-CN-YunyangNeural", "M": "zh-CN-YunxiaNeural", "W": "zh-CN-XiaoxiaoNeural"},
+    },
 }
 RATE = {"vstep-b2": "-12%", "hsk4": "-8%"}
 PAUSE_BETWEEN_TURNS = 0.7  # giây

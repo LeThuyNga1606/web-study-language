@@ -8,6 +8,171 @@
     "Làm đúng câu suy luận, thái độ tác giả, NOT/EXCEPT và NOT TRUE bằng cách loại trừ; nhận diện 6 loại bẫy phổ biến.",
     "Dùng khoảng 30 từ/cụm học thuật hay gặp trong bài đọc và tóm tắt/thuật lại ý chính của một đoạn bằng lời của mình."
   ],
+  "mindmap": {
+    "center": "Chiến thuật Đọc",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Mức độ",
+            "children": [
+              "widespread",
+              "considerable",
+              "significant",
+              "crucial",
+              "scarce"
+            ]
+          },
+          {
+            "text": "Thái độ, lập luận",
+            "children": [
+              "acknowledge",
+              "dismiss",
+              "contend",
+              "imply",
+              "reluctant"
+            ]
+          },
+          {
+            "text": "Tác động",
+            "children": [
+              "undermine",
+              "prompt",
+              "fuel",
+              "trigger",
+              "raise concerns"
+            ]
+          },
+          {
+            "text": "Lợi và hại",
+            "children": [
+              "beneficial",
+              "drawback",
+              "outweigh",
+              "shortage"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Thời gian: 40 câu / 60 phút",
+        "nodes": [
+          {
+            "text": "Mốc cộng dồn: 10 – 23 – 39 – 59"
+          },
+          {
+            "text": "Quá ngưỡng: chọn tạm, đánh dấu, đi tiếp",
+            "children": [
+              "bài 1–2: ~90 giây",
+              "bài 3–4: ~2 phút"
+            ]
+          },
+          {
+            "text": "Câu ý chính làm sau cùng"
+          },
+          {
+            "text": "Phút cuối: điền hết, không bỏ trống"
+          }
+        ]
+      },
+      {
+        "label": "Cách đọc",
+        "nodes": [
+          {
+            "text": "Skim 1–3 phút",
+            "children": [
+              "tiêu đề, câu đầu đoạn, câu kết"
+            ]
+          },
+          {
+            "text": "Scan từ khóa và từ đồng nghĩa",
+            "children": [
+              "số, năm, tên riêng"
+            ]
+          },
+          {
+            "text": "Ý chính: chủ đề + điều tác giả nói",
+            "children": [
+              "loại: quá hẹp, quá rộng, lạc đề"
+            ]
+          },
+          {
+            "text": "Ý phụ: for example, such as"
+          }
+        ]
+      },
+      {
+        "label": "Từ vựng, tham chiếu, từ nối",
+        "nodes": [
+          {
+            "text": "Đoán nghĩa theo manh mối",
+            "children": [
+              "đối lập, định nghĩa",
+              "ví dụ, nhắc lại"
+            ]
+          },
+          {
+            "text": "Thay thử, kiểm tra từ loại"
+          },
+          {
+            "text": "Đại từ khớp số và nghĩa"
+          },
+          {
+            "text": "this + danh từ: gói ý câu trước"
+          },
+          {
+            "text": "Từ nối",
+            "children": [
+              "however: đối lập",
+              "as a result: kết quả",
+              "moreover: bổ sung"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Suy luận và thái độ",
+        "nodes": [
+          {
+            "text": "Phải có căn cứ, chỉ suy một bước"
+          },
+          {
+            "text": "Rào đón: may, tend to, seem"
+          },
+          {
+            "text": "Phân biệt tác giả và người được trích"
+          }
+        ]
+      },
+      {
+        "label": "NOT/EXCEPT và bẫy",
+        "nodes": [
+          {
+            "text": "Chấm ✓ / ✗ / ? từng phương án"
+          },
+          {
+            "text": "NOT: chọn phương án không có ✓"
+          },
+          {
+            "text": "Trùng chữ nhưng sai ý"
+          },
+          {
+            "text": "Từ cực đoan: always, never, all"
+          },
+          {
+            "text": "Đúng ngoài đời, bài không nói"
+          },
+          {
+            "text": "Sai đoạn, đúng một nửa"
+          },
+          {
+            "text": "Đảo nguyên nhân – kết quả"
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Hãy mở một bài báo tiếng Anh ngắn (hoặc đoạn đọc bạn đã làm). Trong 60 giây, chỉ đọc tiêu đề và câu đầu của mỗi đoạn, rồi nói bằng tiếng Việt hoặc tiếng Anh: bài này nói về điều gì, mỗi đoạn làm nhiệm vụ gì? Sau đó đọc kỹ cả bài và kiểm tra xem dự đoán của bạn đúng bao nhiêu phần.",
   "vocab": [
     {

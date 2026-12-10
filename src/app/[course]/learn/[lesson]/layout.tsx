@@ -8,7 +8,7 @@ import { getAvailableLessons, getCourse, getLesson, getTheoryIndex } from "@/lib
 import { LessonProvider } from "@/components/lesson-context";
 import { prerequisites } from "@/lib/lesson-lock";
 import { LessonGate, LessonStepper } from "@/components/lesson-progress";
-import { PinyinToggle } from "@/components/pinyin-toggle";
+import { IpaToggle, PinyinToggle } from "@/components/pinyin-toggle";
 
 export async function generateStaticParams({ params }: { params: { course: string } }) {
   if (!isCourseSlug(params.course)) return [];
@@ -61,7 +61,7 @@ async function LessonLayoutContent({ children, params }: LayoutProps<"/[course]/
               </p>
             )}
           </div>
-          {lang === "zh" && <PinyinToggle />}
+          {lang === "zh" ? <PinyinToggle onDark /> : <IpaToggle onDark />}
         </div>
         <LessonStepper course={course} courseId={COURSES[course].id} lessonId={ref.id} />
       </div>

@@ -8,6 +8,196 @@
     "Đọc hiểu ý chính, chi tiết, suy luận và từ tham chiếu trong bài đọc VSTEP về du lịch và khác biệt văn hóa.",
     "Viết thư phàn nàn trang trọng (VSTEP Writing Task 1) ít nhất 120 từ: nêu vấn đề, tường thuật điều nhân viên đã nói/hứa, và đưa ra yêu cầu giải quyết."
   ],
+  "mindmap": {
+    "center": "Du lịch & Văn hóa",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Chuyến đi",
+            "children": [
+              "destination",
+              "itinerary",
+              "accommodation",
+              "package holiday",
+              "reservation"
+            ]
+          },
+          {
+            "text": "Di chuyển, sự cố",
+            "children": [
+              "fare",
+              "luggage",
+              "delay",
+              "overbook",
+              "check-in"
+            ]
+          },
+          {
+            "text": "Văn hóa, di sản",
+            "children": [
+              "heritage",
+              "custom",
+              "tradition",
+              "culture shock",
+              "local cuisine"
+            ]
+          },
+          {
+            "text": "Phàn nàn, giải quyết",
+            "children": [
+              "refund",
+              "compensation",
+              "reimburse",
+              "inconvenience",
+              "disappointing"
+            ]
+          },
+          {
+            "text": "Không đếm được",
+            "children": [
+              "luggage",
+              "accommodation"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Tường thuật câu kể",
+        "nodes": [
+          {
+            "text": "said (that) / told + người (that)"
+          },
+          {
+            "text": "Lùi thì",
+            "children": [
+              "am/is → was, do → did",
+              "have done / did → had done",
+              "will → would, can → could"
+            ]
+          },
+          {
+            "text": "Đổi đại từ, trạng từ",
+            "children": [
+              "tomorrow → the next day",
+              "ago → before, here → there"
+            ]
+          },
+          {
+            "text": "Có thể không lùi thì",
+            "children": [
+              "động từ dẫn ở hiện tại",
+              "sự việc vẫn đúng"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Tường thuật hỏi, lệnh, động từ",
+        "nodes": [
+          {
+            "text": "Yes/No: asked if / whether + S + V"
+          },
+          {
+            "text": "Wh-: asked + wh- + S + V",
+            "children": [
+              "bỏ do/does/did và dấu hỏi"
+            ]
+          },
+          {
+            "text": "told / asked + người + (not) to V"
+          },
+          {
+            "text": "promise / offer / refuse + to V"
+          },
+          {
+            "text": "advise / warn / remind + người + to V"
+          },
+          {
+            "text": "admit / deny / suggest + V-ing",
+            "children": [
+              "không nói suggest sb to V"
+            ]
+          },
+          {
+            "text": "apologise for, accuse sb of, insist on",
+            "children": [
+              "+ V-ing"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Đọc: lời dẫn, thái độ",
+        "nodes": [
+          {
+            "text": "Dò đúng ai nói gì"
+          },
+          {
+            "text": "Thái độ qua động từ",
+            "children": [
+              "claim, admit, insist"
+            ]
+          },
+          {
+            "text": "Lời trích khác ý kiến tác giả"
+          },
+          {
+            "text": "Từ trong ngữ cảnh: thay thử"
+          },
+          {
+            "text": "Cẩn thận all, never, always, only"
+          }
+        ]
+      },
+      {
+        "label": "Viết và Nói",
+        "nodes": [
+          {
+            "text": "Thư phàn nàn: mục đích",
+            "children": [
+              "I am writing to complain about…"
+            ]
+          },
+          {
+            "text": "Vấn đề theo thứ tự",
+            "children": [
+              "The receptionist told me that…"
+            ]
+          },
+          {
+            "text": "Yêu cầu + thời hạn",
+            "children": [
+              "I would be grateful if you could…"
+            ]
+          },
+          {
+            "text": "Cặp chào",
+            "children": [
+              "Sir or Madam → Yours faithfully",
+              "Mr + họ → Yours sincerely"
+            ]
+          },
+          {
+            "text": "Trang trọng, không viết tắt, ≥120 từ"
+          },
+          {
+            "text": "Nói Part 1: trả lời – lý do – ví dụ",
+            "children": [
+              "20–30 giây mỗi câu"
+            ]
+          },
+          {
+            "text": "Kể lại lời khuyên, sự cố",
+            "children": [
+              "My friend advised me to…"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Hãy nhớ một chuyến đi mà có chuyện không như mong đợi (khách sạn ồn, chuyến bay trễ, hướng dẫn viên nói một đằng làm một nẻo…). Thử kể lại bằng tiếng Anh một câu bắt đầu với “The receptionist told me that …” và một câu bắt đầu với “The tour guide promised to …”.",
   "vocab": [
     {

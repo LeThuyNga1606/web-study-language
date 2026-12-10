@@ -1,7 +1,8 @@
-import { AlertTriangle, Lightbulb, Sparkles, Target } from "lucide-react";
+import { AlertTriangle, ChevronDown, Lightbulb, Sparkles, Target } from "lucide-react";
 import type { Example, TheoryPoint, VocabItem } from "@/schemas/course";
 import { isGradable } from "@/lib/grading/objective";
 import { RichText } from "./rich-text";
+import { Annotated, IpaLine } from "./phonetic";
 import { SpeakButton } from "./speak-button";
 import { VocabText } from "./lesson-context";
 import { QuickCheck } from "./questions/question-card";
@@ -29,6 +30,7 @@ export function ExampleLine({ ex, lang }: { ex: Example; lang: Lang }) {
         </p>
         <SpeakButton text={ex.text} lang={lang} />
       </div>
+      <IpaLine text={ex.text} lang={lang} />
       <p className="mt-0.5 text-sm text-muted">
         <RichText text={ex.translation} />
       </p>
@@ -100,15 +102,26 @@ export function VocabList({ vocab, lang }: { vocab: VocabItem[]; lang: Lang }) {
 export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang: Lang; vocab?: VocabItem[]; index: number }) {
   const quiz = t.quiz.filter(isGradable);
   return (
-    <article id={t.anchor} className="rounded-2xl border border-border bg-card p-5 shadow-sm md:p-7">
-      <p className="text-xs font-semibold uppercase tracking-wide text-accent">
-        {index}. {KIND_LABEL[t.kind]}
-        {t.group ? ` · ${t.group}` : ""}
-      </p>
-      <h2 className="mt-1 text-xl font-bold md:text-2xl">{t.title}</h2>
+    <article id={t.anchor} className="rounded-2xl border border-border bg-card shadow-sm">
+      {/* thu gọn được để trang không quá dài; mở sẵn điểm đầu tiên */}
+      <details data-theory open={index === 1} className="group">
+        <summary className="flex cursor-pointer list-none items-start gap-3 p-5 md:px-7 [&::-webkit-details-marker]:hidden">
+          <div className="min-w-0 flex-1">
+            <p className="text-xs font-semibold uppercase tracking-wide text-accent">
+              {index}. {KIND_LABEL[t.kind]}
+              {t.group ? ` · ${t.group}` : ""}
+            </p>
+            <h2 className="mt-1 text-xl font-bold md:text-2xl">{t.title}</h2>
+            <p className="mt-1.5 text-sm text-muted group-open:hidden">
+              <RichText text={t.summary} />
+            </p>
+          </div>
+          <ChevronDown size={22} className="mt-1 shrink-0 text-accent transition-transform group-open:rotate-180" />
+        </summary>
+        <div className="px-5 pb-5 md:px-7 md:pb-7">
       {t.intro && (
         <p className="mt-3">
-          <RichText text={t.intro} />
+          <Annotated text={t.intro} lang={lang} />
         </p>
       )}
 
@@ -121,7 +134,7 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
                 {/* nhiều mẫu câu viết chung bằng " · " → mỗi mẫu một dòng */}
                 {f.pattern.split(/\s+·\s+/).map((line, k) => (
                   <span key={k} lang={lang} className={`grammar-pattern block font-medium ${k === 0 ? "mt-1" : "mt-2 border-t border-border pt-2"}`}>
-                    <RichText text={line} />
+                    <Annotated text={line} lang={lang} />
                   </span>
                 ))}
               </li>
@@ -135,7 +148,7 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
           <ul className="list-disc space-y-2 pl-5 marker:text-accent">
             {t.usage.map((u, i) => (
               <li key={i}>
-                <RichText text={u} />
+                <Annotated text={u} lang={lang} />
               </li>
             ))}
           </ul>
@@ -164,7 +177,7 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
             {t.tables.map((table, i) => (
               <figure key={i}>
                 <figcaption className="mb-1.5 font-semibold">
-                  <RichText text={table.title} />
+                  <Annotated text={table.title} lang={lang} />
                 </figcaption>
                 <div className="overflow-x-auto rounded-xl border border-border">
                   <table className="w-full border-collapse text-left text-[13px] break-words sm:text-sm">
@@ -172,7 +185,7 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
                       <tr>
                         {table.columns.map((c, k) => (
                           <th key={k} scope="col" className="border-l border-border px-2 py-2 align-top sm:px-2.5 font-bold first:border-l-0">
-                            <RichText text={c} />
+                            <Annotated text={c} lang={lang} />
                           </th>
                         ))}
                       </tr>
@@ -183,11 +196,11 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
                           {row.map((cell, k) =>
                             k === 0 ? (
                               <th key={k} scope="row" className="w-1/5 px-2 py-2 sm:px-2.5 align-top font-semibold text-accent">
-                                <RichText text={breakable(cell)} />
+                                <Annotated text={breakable(cell)} lang={lang} />
                               </th>
                             ) : (
                               <td key={k} className="border-l border-border px-2 py-2 align-top sm:px-2.5">
-                                <RichText text={breakable(cell)} />
+                                <Annotated text={breakable(cell)} lang={lang} />
                               </td>
                             ),
                           )}
@@ -208,10 +221,10 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
             {t.contrasts.map((c, i) => (
               <div key={i} className="rounded-xl bg-accent-soft/50 p-4">
                 <p className="font-semibold">
-                  <RichText text={c.title} />
+                  <Annotated text={c.title} lang={lang} />
                 </p>
                 <p className="mt-1.5 text-sm">
-                  <RichText text={c.text} />
+                  <Annotated text={c.text} lang={lang} />
                 </p>
               </div>
             ))}
@@ -227,17 +240,18 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
                 <p lang={lang} className={`flex gap-2 ${lang === "zh" ? "zh" : ""}`}>
                   <span className="shrink-0 font-bold text-danger">✗</span>
                   <span className="text-danger">
-                    <RichText text={e.wrong} />
+                    <Annotated text={e.wrong} lang={lang} />
                   </span>
                 </p>
                 <p lang={lang} className={`flex gap-2 ${lang === "zh" ? "zh" : ""}`}>
                   <span className="shrink-0 font-bold text-success">✓</span>
                   <span className="font-medium text-success">
-                    <RichText text={e.right} />
+                    <Annotated text={e.right} lang={lang} />
+                    <IpaLine text={e.right} lang={lang} />
                   </span>
                 </p>
                 <p className="text-sm text-muted">
-                  <RichText text={e.explain} />
+                  <Annotated text={e.explain} lang={lang} />
                 </p>
               </li>
             ))}
@@ -248,7 +262,7 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
       {t.examTip && (
         <Block icon={<Target size={14} />} title="Trong đề thi" tone="success">
           <p>
-            <RichText text={t.examTip} />
+            <Annotated text={t.examTip} lang={lang} />
           </p>
         </Block>
       )}
@@ -258,7 +272,8 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
           <ul className="flex flex-col gap-2">
             {t.scoringPhrases.map((s, i) => (
               <li key={i} lang={lang} className={`rounded-lg bg-accent-soft/50 px-4 py-2 ${lang === "zh" ? "zh" : "italic"}`}>
-                <RichText text={s} />
+                <Annotated text={s} lang={lang} />
+                <IpaLine text={s} lang={lang} />
               </li>
             ))}
           </ul>
@@ -274,6 +289,8 @@ export function TheoryArticle({ t, lang, vocab, index }: { t: TheoryPoint; lang:
           </div>
         </Block>
       )}
+        </div>
+      </details>
     </article>
   );
 }

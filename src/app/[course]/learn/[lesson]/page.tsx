@@ -8,6 +8,8 @@ import { getCourse, getLesson } from "@/lib/content";
 import { TheoryArticle, VocabList } from "@/components/theory-view";
 import { CompleteStepButton } from "@/components/lesson-progress";
 import { RichText } from "@/components/rich-text";
+import { TheoryControls } from "@/components/theory-controls";
+import { LessonMindmap } from "@/components/mindmap";
 
 export const metadata: Metadata = { title: "Lý thuyết" };
 
@@ -60,6 +62,11 @@ async function TheoryPageContent({ params }: PageProps<"/[course]/learn/[lesson]
             {i + 1}. {t.title}
           </a>
         ))}
+        {lesson.mindmap && (
+          <a href="#so-do-tu-duy" className="rounded-full bg-accent px-3 py-1 text-sm font-semibold text-accent-foreground">
+            🧠 Sơ đồ tư duy
+          </a>
+        )}
       </nav>
 
       {!hasVocabPoint && lesson.vocab.length > 0 && (
@@ -69,9 +76,13 @@ async function TheoryPageContent({ params }: PageProps<"/[course]/learn/[lesson]
         </section>
       )}
 
+      <TheoryControls />
+
       {theory.map((t, i) => (
         <TheoryArticle key={t.id} t={t} lang={lang} vocab={lesson.vocab} index={i + 1} />
       ))}
+
+      {lesson.mindmap && <LessonMindmap map={lesson.mindmap} vocab={lesson.vocab} lang={lang} />}
 
       <div className="flex justify-center py-4">
         <CompleteStepButton

@@ -8,38 +8,133 @@
     "anchor": "shen-zhi",
     "summary": "Câu phức **tăng tiến**: 甚至 dẫn ra trường hợp **cao nhất, bất ngờ nhất** để nhấn mạnh ý đứng trước. Hay đi với **连……都/也**.",
     "source": "Đại cương HSK 3.0 cấp 4 — câu phức tăng tiến (……，甚至……).",
-    "intro": "Tiếng Việt nói \"trời nóng quá, **thậm chí** ban đêm cũng không ngủ được\". Tiếng Trung dùng **甚至** y như vậy. Điều cần nhớ: phần đứng sau 甚至 phải **mạnh hơn, khó tin hơn** phần trước, nếu không câu sẽ vô lý.",
+    "intro": "**甚至** dùng để đẩy ý lên **mức cao nhất**: nêu một chuyện bình thường trước, rồi đưa ra trường hợp **cực đoan, bất ngờ nhất** để người nghe thấy mức độ nghiêm trọng. Nó giống \"thậm chí\" của tiếng Việt, nên cái khó không nằm ở nghĩa mà ở **thứ tự ý** và **vị trí**. Phần đứng sau 甚至 phải mạnh hơn phần trước, nếu không câu sẽ vô lý. Muốn nhấn vào đúng một người hay vật thì ghép thêm **连……都 / 也**.",
     "forms": [
-      { "label": "Nối hai vế", "pattern": "Vế 1，甚至 + (也/都) + Vế 2" },
-      { "label": "Nhấn mạnh một đối tượng", "pattern": "……，甚至连 + N + 都/也 + V" },
-      { "label": "Chuỗi tăng tiến", "pattern": "不但/不仅 + A，甚至 + (还) + B" },
-      { "label": "Liệt kê đến mức cao nhất", "pattern": "A、B，甚至 C + 都……" }
+      {
+        "label": "Nối hai vế",
+        "pattern": "(cùng chủ ngữ) S + Vế 1，甚至 + Vế 2 → 他很忙，甚至没时间吃饭。 · (chủ ngữ mới) Vế 1，甚至 + S2 + V → 雨太大了，甚至公共汽车都停了。"
+      },
+      {
+        "label": "Ngay cả… cũng",
+        "pattern": "(+) 甚至连 + N + 都 / 也 + V → 他甚至连周末也工作。 · (−) 甚至连 + N + 都 / 也 + 不 / 没 + V → 她甚至连伞都没带。"
+      },
+      {
+        "label": "Chuỗi tăng tiến",
+        "pattern": "不但 / 不仅 + A，甚至 + (还) + B → 污染不但影响空气，甚至影响气候。"
+      },
+      {
+        "label": "Liệt kê đến mức cao nhất",
+        "pattern": "A、B，甚至 + C + 都…… → 老人、孩子，甚至小狗都出来晒太阳。"
+      }
     ],
     "usage": [
-      "甚至 đứng ở **đầu vế sau**, hoặc trước động từ khi hai vế cùng chủ ngữ: 他很忙，甚至没时间吃饭。",
-      "Nếu vế sau có chủ ngữ mới, 甚至 thường đứng **trước chủ ngữ** đó (天气太冷了，甚至河水都不流了。), nhưng cũng có thể đứng sau chủ ngữ, trước động từ (气温甚至会低于零下三十度。).",
-      "Thường phối hợp **甚至连……都/也……** (ngay cả… cũng). Đã có 连 thì **phải có 都 hoặc 也**.",
-      "Ý phải đi từ **nhẹ đến mạnh**: nóng → rất nóng → nóng đến mức không ra khỏi nhà.",
-      "Trong liệt kê, 甚至 đứng trước phần tử cuối cùng, nổi bật nhất: 几天、几个星期，甚至几个月。"
+      "**① Cùng chủ ngữ:** 甚至 đứng **đầu vế sau**, trước động từ. _他很关心环保，甚至不用一次性筷子。_ (Anh ấy rất quan tâm môi trường, thậm chí không dùng đũa một lần.)",
+      "**② Vế sau có chủ ngữ mới:** 甚至 thường đứng **trước chủ ngữ** đó, nhưng cũng có thể đứng sau, trước động từ. _天气太冷了，甚至河水都不流了。_ (Trời lạnh quá, thậm chí sông cũng ngừng chảy.)",
+      "**③ Ghép với 连:** **甚至连……都 / 也……** = ngay cả… cũng. Đã có 连 thì **phải có 都 hoặc 也**. _他甚至连早饭都没吃。_ (Đến bữa sáng anh ấy cũng chưa ăn.)",
+      "**④ Trong liệt kê:** 甚至 đứng trước phần tử cuối cùng, nổi bật nhất. _这场雨可能下几天，甚至几个星期。_ (Mưa có thể kéo dài vài ngày, thậm chí vài tuần.)"
     ],
     "examples": [
-      { "text": "今天风很大，甚至把树都吹倒了。", "pinyin": "Jīntiān fēng hěn dà, shènzhì bǎ shù dōu chuīdǎo le.", "translation": "Hôm nay gió rất to, thậm chí thổi đổ cả cây." },
-      { "text": "那里冬天特别冷，气温甚至会低于零下三十度。", "pinyin": "Nàlǐ dōngtiān tèbié lěng, qìwēn shènzhì huì dīyú líng xià sānshí dù.", "translation": "Mùa đông ở đó cực lạnh, nhiệt độ thậm chí xuống dưới âm 30 độ.", "note": "Vế sau có chủ ngữ mới 气温; ở đây 甚至 đứng sau chủ ngữ, trước động từ." },
-      { "text": "他很关心环保，甚至连一张纸都不愿意浪费。", "pinyin": "Tā hěn guānxīn huánbǎo, shènzhì lián yì zhāng zhǐ dōu bú yuànyì làngfèi.", "translation": "Anh ấy rất quan tâm môi trường, thậm chí một tờ giấy cũng không muốn lãng phí." },
-      { "text": "污染不但影响人的健康，甚至会改变气候。", "pinyin": "Wūrǎn búdàn yǐngxiǎng rén de jiànkāng, shènzhì huì gǎibiàn qìhòu.", "translation": "Ô nhiễm không những ảnh hưởng sức khỏe con người mà thậm chí còn làm biến đổi khí hậu." },
-      { "text": "这场雨可能下几天，甚至一个星期。", "pinyin": "Zhè chǎng yǔ kěnéng xià jǐ tiān, shènzhì yí ge xīngqī.", "translation": "Trận mưa này có thể kéo dài vài ngày, thậm chí cả tuần." }
+      {
+        "text": "今天风很大，甚至把树都吹倒了。",
+        "pinyin": "Jīntiān fēng hěn dà, shènzhì bǎ shù dōu chuīdǎo le.",
+        "translation": "Hôm nay gió rất to, thậm chí thổi đổ cả cây."
+      },
+      {
+        "text": "那里冬天特别冷，气温甚至会低于零下三十度。",
+        "pinyin": "Nàlǐ dōngtiān tèbié lěng, qìwēn shènzhì huì dīyú líng xià sānshí dù.",
+        "translation": "Mùa đông ở đó cực lạnh, nhiệt độ thậm chí xuống dưới âm 30 độ.",
+        "note": "Vế sau có chủ ngữ mới 气温; ở đây 甚至 đứng sau chủ ngữ, trước động từ."
+      },
+      {
+        "text": "他很关心环保，甚至连一张纸都不愿意浪费。",
+        "pinyin": "Tā hěn guānxīn huánbǎo, shènzhì lián yì zhāng zhǐ dōu bú yuànyì làngfèi.",
+        "translation": "Anh ấy rất quan tâm môi trường, thậm chí một tờ giấy cũng không muốn lãng phí."
+      },
+      {
+        "text": "污染不但影响人的健康，甚至会改变气候。",
+        "pinyin": "Wūrǎn búdàn yǐngxiǎng rén de jiànkāng, shènzhì huì gǎibiàn qìhòu.",
+        "translation": "Ô nhiễm không những ảnh hưởng sức khỏe con người mà thậm chí còn làm biến đổi khí hậu."
+      },
+      {
+        "text": "这场雨可能下几天，甚至一个星期。",
+        "pinyin": "Zhè chǎng yǔ kěnéng xià jǐ tiān, shènzhì yí ge xīngqī.",
+        "translation": "Trận mưa này có thể kéo dài vài ngày, thậm chí cả tuần."
+      },
+      {
+        "text": "气温降得很快，甚至一天降了十度。",
+        "pinyin": "Qìwēn jiàng de hěn kuài, shènzhì yì tiān jiàngle shí dù.",
+        "translation": "Nhiệt độ giảm rất nhanh, thậm chí một ngày giảm mười độ."
+      },
+      {
+        "text": "他从来没看过海，甚至连照片也没看过。",
+        "pinyin": "Tā cónglái méi kànguo hǎi, shènzhì lián zhàopiàn yě méi kànguo.",
+        "translation": "Anh ấy chưa từng thấy biển, thậm chí ảnh cũng chưa xem."
+      }
     ],
-    "contrasts": [
-      { "title": "甚至 vs 而且", "text": "**而且** chỉ bổ sung thêm một ý cao hơn. **甚至** nhấn mạnh đó là mức **cực đoan, ngoài dự đoán**. 他会说汉语，而且说得很好 (thêm ý); 他会说汉语，甚至会用汉语写小说 (đến mức đáng ngạc nhiên)." },
-      { "title": "甚至 vs 连……都", "text": "**连……都** đã có nghĩa \"ngay cả… cũng\" và nhấn vào một thành phần. **甚至** nhấn quan hệ tăng tiến với câu trước. Hai cái thường ghép: 甚至连……都……." }
+    "tables": [
+      {
+        "title": "甚至 · 而且 · 连……都",
+        "columns": [
+          "Tiêu chí",
+          "而且",
+          "甚至",
+          "连……都"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "hơn nữa",
+            "thậm chí",
+            "ngay cả… cũng"
+          ],
+          [
+            "Nhấn vào",
+            "thêm một ý",
+            "mức cực đoan, ngoài dự đoán",
+            "một thành phần trong câu"
+          ],
+          [
+            "Cần ý trước",
+            "có",
+            "có",
+            "không bắt buộc"
+          ],
+          [
+            "Ví dụ",
+            "他会说汉语，\n而且说得很好。",
+            "他会说汉语，\n甚至会写小说。",
+            "他连汉语小说\n都能看懂。"
+          ]
+        ]
+      }
     ],
     "commonErrors": [
-      { "wrong": "天太热了，甚至连狗不想动。", "right": "天太热了，甚至连狗都不想动。", "explain": "Đã dùng **连** thì phải có **都 / 也** trước vị ngữ. Người Việt hay bỏ vì tiếng Việt \"thậm chí chó chẳng muốn động\" vẫn nghe được." },
-      { "wrong": "今天冷极了，甚至有一点儿凉。", "right": "今天有一点儿凉，晚上甚至冷极了。", "explain": "Ý sau 甚至 phải **mạnh hơn** ý trước; \"hơi mát\" không thể đứng sau \"lạnh cực kỳ\"." },
-      { "wrong": "他甚至连水也喝不下，不但很累。", "right": "他不但很累，甚至连水也喝不下。", "explain": "甚至 thuộc **vế sau**, không đặt lên trước 不但." }
+      {
+        "wrong": "天太热了，甚至连狗不想动。",
+        "right": "天太热了，甚至连狗都不想动。",
+        "explain": "Đã dùng **连** thì phải có **都 / 也** trước vị ngữ. Người Việt hay bỏ vì tiếng Việt \"thậm chí chó chẳng muốn động\" vẫn nghe được."
+      },
+      {
+        "wrong": "今天冷极了，甚至有一点儿凉。",
+        "right": "今天有一点儿凉，晚上甚至冷极了。",
+        "explain": "Ý sau 甚至 phải **mạnh hơn** ý trước; \"hơi mát\" không thể đứng sau \"lạnh cực kỳ\"."
+      },
+      {
+        "wrong": "他甚至连水也喝不下，不但很累。",
+        "right": "他不但很累，甚至连水也喝不下。",
+        "explain": "甚至 thuộc **vế sau**, không đặt lên trước 不但."
+      },
+      {
+        "wrong": "他很喜欢爬山，甚至下雨天去也。",
+        "right": "他很喜欢爬山，甚至下雨天也去。",
+        "explain": "**也** phải đứng **trước động từ**, không đứng cuối câu. Người Việt dễ đặt theo câu \"ngày mưa đi cũng được\"."
+      }
     ],
     "examTip": "**Đọc P1**: chỗ trống đứng sau dấu phẩy, phía sau là một ví dụ quá mức (thường có 连……都) → chọn **甚至**. **Đọc P3**: câu bắt đầu bằng **甚至** phải đứng sau câu nói mức nhẹ hơn. **Viết P2**: dùng một lần để tạo điểm nhấn.",
-    "scoringPhrases": ["……，甚至连……都……", "不但……，甚至……"],
+    "scoringPhrases": [
+      "……，甚至连……都……",
+      "不但……，甚至……"
+    ],
     "quiz": [
       {
         "id": "l10-tq-01",
@@ -47,11 +142,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "最近太忙了，我___连周末也要工作。",
-        "options": ["虽然", "或者", "甚至", "如果"],
+        "options": [
+          "虽然",
+          "或者",
+          "甚至",
+          "如果"
+        ],
         "answer": 2,
-        "optionNotes": { "0": "虽然 cần vế chuyển ý (但是) phía sau.", "1": "或者 biểu thị lựa chọn, không đi với 连……也.", "3": "如果 nêu giả thiết, câu này đang kể sự thật." },
+        "optionNotes": {
+          "0": "虽然 cần vế chuyển ý (但是) phía sau.",
+          "1": "或者 biểu thị lựa chọn, không đi với 连……也.",
+          "3": "如果 nêu giả thiết, câu này đang kể sự thật."
+        },
         "explanation": "连周末也要工作 là mức cao nhất của sự bận rộn → **甚至**.",
-        "theoryTags": ["ZH-GR-SHENZHI-L10"]
+        "theoryTags": [
+          "ZH-GR-SHENZHI-L10"
+        ]
       },
       {
         "id": "l10-tq-02",
@@ -61,7 +167,9 @@
         "statement": "Câu 「他喜欢大自然，甚至连一片叶子都不愿意拿走。」 đúng ngữ pháp.",
         "answer": true,
         "explanation": "甚至连 + danh từ + 都 + phủ định: cấu trúc đầy đủ, ý tăng tiến hợp lý.",
-        "theoryTags": ["ZH-GR-SHENZHI-L10"]
+        "theoryTags": [
+          "ZH-GR-SHENZHI-L10"
+        ]
       },
       {
         "id": "l10-tq-03",
@@ -69,11 +177,50 @@
         "skill": "grammar",
         "difficulty": 3,
         "prompt": "Câu nào có thứ tự ý **đúng**?",
-        "options": ["雪很大，路上甚至一辆车也没有。", "路上一辆车也没有，甚至车比较少。", "他甚至会做菜，还是一位有名的厨师。"],
+        "options": [
+          "雪很大，路上甚至一辆车也没有。",
+          "路上一辆车也没有，甚至车比较少。",
+          "他甚至会做菜，还是一位有名的厨师。"
+        ],
         "answer": 0,
-        "optionNotes": { "1": "\"Không có xe nào\" mạnh hơn \"ít xe\", thứ tự bị ngược.", "2": "Là đầu bếp nổi tiếng mà nói \"thậm chí biết nấu ăn\" là ngược mức độ." },
+        "optionNotes": {
+          "1": "\"Không có xe nào\" mạnh hơn \"ít xe\", thứ tự bị ngược.",
+          "2": "Là đầu bếp nổi tiếng mà nói \"thậm chí biết nấu ăn\" là ngược mức độ."
+        },
         "explanation": "Sau 甚至 là hệ quả cực đoan nhất: tuyết to đến mức không một chiếc xe.",
-        "theoryTags": ["ZH-GR-SHENZHI-L10"]
+        "theoryTags": [
+          "ZH-GR-SHENZHI-L10"
+        ]
+      },
+      {
+        "id": "l10-tq-17",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Điền cho đúng: 最近空气污染很严重，甚至白天___看不见太阳。",
+        "options": [
+          "就",
+          "才",
+          "都",
+          "并"
+        ],
+        "answer": 2,
+        "explanation": "甚至 + thời điểm + **都** + phủ định: ngay cả ban ngày cũng không thấy mặt trời.",
+        "theoryTags": [
+          "ZH-GR-SHENZHI-L10"
+        ]
+      },
+      {
+        "id": "l10-tq-18",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「他不但会做中国菜，甚至还会做很难的北京菜。」 đúng ngữ pháp.",
+        "answer": true,
+        "explanation": "**不但……，甚至还……** là chuỗi tăng tiến hợp lệ: ý sau (món khó) mạnh hơn ý trước.",
+        "theoryTags": [
+          "ZH-GR-SHENZHI-L10"
+        ]
       }
     ]
   },
@@ -86,38 +233,138 @@
     "anchor": "yi-liang-bi-yi-liang",
     "summary": "**一天比一天、一年比一年** diễn tả mức độ thay đổi dần theo thời gian; **一个比一个** nghĩa là cái nào cũng hơn cái trước.",
     "source": "Đại cương HSK 3.0 cấp 4 — cấu trúc cố định 一+量+比+一+量.",
-    "intro": "Bạn đã biết 比 và 越来越. Khung **一 X 比一 X** giúp nói \"mỗi ngày một ấm hơn\", \"người sau cao hơn người trước\", rất tự nhiên khi tả thời tiết và thay đổi môi trường.",
+    "intro": "Khung **一 X 比一 X** lặp cùng một lượng từ ở hai bên 比, nghĩa là \"**cái sau hơn cái trước**\". Với **天, 年, 次** nó tả sự thay đổi dần theo thời gian (\"mỗi ngày một ấm\"); với **个, 件, 座** nó so sánh lần lượt giữa các thành viên trong một nhóm. Khác câu 比 thông thường, khung này không cần nêu hai đối tượng cụ thể. Vì bản thân đã là so sánh nên phía sau **không thêm 很, 非常**.",
     "forms": [
-      { "label": "Theo thời gian", "pattern": "Chủ ngữ + 一天/一年 + 比 + 一天/一年 + Tính từ (+ 了)" },
-      { "label": "Theo lần", "pattern": "Chủ ngữ + 一次比一次 + Tính từ" },
-      { "label": "So giữa nhiều người, vật", "pattern": "Nhóm + 一个比一个 + Tính từ" },
-      { "label": "Bổ ngữ", "pattern": "Chủ ngữ + V + 得 + 一次比一次 + Tính từ" }
+      {
+        "label": "Thay đổi theo thời gian",
+        "pattern": "(+) S + 一天比一天 + Adj (+ 了) → 天气一天比一天热了。 · (+) S + 一年比一年 + Adj → 树一年比一年高。 · (?) S + 是不是 + 一年比一年 + Adj？ → 夏天是不是一年比一年热？"
+      },
+      {
+        "label": "Theo từng lần",
+        "pattern": "S + 一次比一次 + Adj → 问题一次比一次难。 · S + V + 得 + 一次比一次 + Adj → 他考得一次比一次好。"
+      },
+      {
+        "label": "So giữa nhiều người, vật",
+        "pattern": "Nhóm + 一个比一个 + Adj → 这几个孩子一个比一个高。 · Nhóm + 一件比一件 + Adj → 这些衣服一件比一件贵。"
+      },
+      {
+        "label": "Ý phủ định",
+        "pattern": "S + 一天比一天 + 不 + 动词 / 形容词 (+ 了) → 老人的身体一天比一天不好了。"
+      }
     ],
     "usage": [
-      "Hai lượng từ phải **giống nhau**: 一天比一天, 一年比一年, 一座比一座.",
-      "**天 / 年 / 次** → thay đổi dần theo thời gian hoặc theo lần; **个 / 位 / 座 / 件** → so sánh giữa các thành viên trong một nhóm.",
-      "Sau khung là **tính từ** hoặc cụm động từ chỉ mức độ (喜欢, 少). **Không** thêm 很, 非常 vì khung đã mang nghĩa so sánh.",
-      "Khung đứng **sau chủ ngữ**, trước tính từ: 天气一天比一天暖和。",
-      "Có thể thêm **了** cuối câu để nhấn mạnh sự thay đổi."
+      "**① Hai bên giống hệt nhau:** **一** + lượng từ lặp lại ở cả hai bên 比. _气温一天比一天低。_ (Nhiệt độ mỗi ngày một thấp.)",
+      "**② Sau chủ ngữ, trước vị ngữ:** _这里的环境一年比一年好。_ (Môi trường ở đây mỗi năm một tốt hơn.)",
+      "**③ Vị ngữ là tính từ hoặc động từ chỉ mức độ** (喜欢, 担心…), không thêm 很. _我一天比一天喜欢这个城市。_ (Tôi càng ngày càng thích thành phố này.)",
+      "**④ Thêm 了** ở cuối câu để nhấn rằng tình hình đã đổi. _春天到了，花一天比一天多了。_ (Xuân đến, hoa mỗi ngày một nhiều.)"
     ],
     "examples": [
-      { "text": "春天到了，天气一天比一天暖和。", "pinyin": "Chūntiān dào le, tiānqì yì tiān bǐ yì tiān nuǎnhuo.", "translation": "Xuân đến, trời mỗi ngày một ấm." },
-      { "text": "这个城市的空气一年比一年好了。", "pinyin": "Zhège chéngshì de kōngqì yì nián bǐ yì nián hǎo le.", "translation": "Không khí thành phố này mỗi năm một tốt hơn." },
-      { "text": "公园里的花一朵比一朵漂亮。", "pinyin": "Gōngyuán li de huā yì duǒ bǐ yì duǒ piàoliang.", "translation": "Hoa trong công viên bông nào cũng đẹp hơn bông trước." },
-      { "text": "他的汉语说得一次比一次好。", "pinyin": "Tā de Hànyǔ shuō de yí cì bǐ yí cì hǎo.", "translation": "Tiếng Trung của anh ấy mỗi lần nói một hay hơn." },
-      { "text": "这几个孩子一个比一个高。", "pinyin": "Zhè jǐ ge háizi yí ge bǐ yí ge gāo.", "translation": "Mấy đứa trẻ này đứa sau cao hơn đứa trước." }
+      {
+        "text": "春天到了，天气一天比一天暖和。",
+        "pinyin": "Chūntiān dào le, tiānqì yì tiān bǐ yì tiān nuǎnhuo.",
+        "translation": "Xuân đến, trời mỗi ngày một ấm."
+      },
+      {
+        "text": "这个城市的空气一年比一年好了。",
+        "pinyin": "Zhège chéngshì de kōngqì yì nián bǐ yì nián hǎo le.",
+        "translation": "Không khí thành phố này mỗi năm một tốt hơn."
+      },
+      {
+        "text": "公园里的花一朵比一朵漂亮。",
+        "pinyin": "Gōngyuán li de huā yì duǒ bǐ yì duǒ piàoliang.",
+        "translation": "Hoa trong công viên bông nào cũng đẹp hơn bông trước."
+      },
+      {
+        "text": "他的汉语说得一次比一次好。",
+        "pinyin": "Tā de Hànyǔ shuō de yí cì bǐ yí cì hǎo.",
+        "translation": "Tiếng Trung của anh ấy mỗi lần nói một hay hơn."
+      },
+      {
+        "text": "这几个孩子一个比一个高。",
+        "pinyin": "Zhè jǐ ge háizi yí ge bǐ yí ge gāo.",
+        "translation": "Mấy đứa trẻ này đứa sau cao hơn đứa trước."
+      },
+      {
+        "text": "冬天来了，气温一天比一天低。",
+        "pinyin": "Dōngtiān lái le, qìwēn yì tiān bǐ yì tiān dī.",
+        "translation": "Đông đến, nhiệt độ mỗi ngày một thấp."
+      },
+      {
+        "text": "大家的环保意识一年比一年强了。",
+        "pinyin": "Dàjiā de huánbǎo yìshí yì nián bǐ yì nián qiáng le.",
+        "translation": "Ý thức bảo vệ môi trường của mọi người mỗi năm một mạnh."
+      }
     ],
-    "contrasts": [
-      { "title": "一天比一天 vs 越来越", "text": "Cả hai đều nói thay đổi tăng dần. **越来越** dùng chung chung; **一天比一天 / 一年比一年** nói rõ nhịp thay đổi theo ngày, năm. Không dùng cả hai cùng lúc." },
-      { "title": "一天比一天 vs 一天一天", "text": "**一天一天(地)** chỉ \"ngày này qua ngày khác\", đi với động từ: 树一天一天地长高. **一天比一天** có so sánh, đi với tính từ: 树一天比一天高." }
+    "tables": [
+      {
+        "title": "一天比一天 · 越来越 · 一天一天",
+        "columns": [
+          "Tiêu chí",
+          "一天比一天",
+          "越来越",
+          "一天一天(地)"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "mỗi ngày một hơn",
+            "ngày càng",
+            "ngày qua ngày"
+          ],
+          [
+            "Đi với",
+            "tính từ, V chỉ mức độ",
+            "tính từ, V chỉ mức độ",
+            "động từ"
+          ],
+          [
+            "Có so sánh?",
+            "có",
+            "có",
+            "không"
+          ],
+          [
+            "Nhịp thay đổi",
+            "nói rõ (ngày, năm…)",
+            "không nói rõ",
+            "từng ngày"
+          ],
+          [
+            "Ví dụ",
+            "树一天比一天高。",
+            "树越来越高。",
+            "树一天一天地长高。"
+          ]
+        ]
+      }
     ],
     "commonErrors": [
-      { "wrong": "天气一天比一天很热。", "right": "天气一天比一天热。", "explain": "Trong câu so sánh **không** dùng 很 trước tính từ." },
-      { "wrong": "一天比一天天气冷了。", "right": "天气一天比一天冷了。", "explain": "Chủ ngữ đứng trước khung. Người Việt hay đặt theo trật tự \"mỗi ngày trời một lạnh\"." },
-      { "wrong": "污染一年比一年越来越严重。", "right": "污染一年比一年严重。", "explain": "Không chồng **越来越** lên khung 一年比一年, nghĩa bị lặp." }
+      {
+        "wrong": "天气一天比一天很热。",
+        "right": "天气一天比一天热。",
+        "explain": "Trong câu so sánh **không** dùng 很 trước tính từ."
+      },
+      {
+        "wrong": "一天比一天天气冷了。",
+        "right": "天气一天比一天冷了。",
+        "explain": "Chủ ngữ đứng trước khung. Người Việt hay đặt theo trật tự \"mỗi ngày trời một lạnh\"."
+      },
+      {
+        "wrong": "污染一年比一年越来越严重。",
+        "right": "污染一年比一年严重。",
+        "explain": "Không chồng **越来越** lên khung 一年比一年, nghĩa bị lặp."
+      },
+      {
+        "wrong": "天气一天比一天暖和越来越。",
+        "right": "天气一天比一天暖和。",
+        "explain": "**越来越** không đặt sau tính từ, và cũng không dùng chung với 一天比一天."
+      }
     ],
     "examTip": "**Viết P1**: nếu tranh cho thấy một xu hướng và từ cho sẵn là tính từ, câu 「……一天比一天……了」 ngắn và an toàn. **Nghe**: nghe được 一年比一年 thì chú ý tính từ phía sau vì đó là xu hướng được hỏi.",
-    "scoringPhrases": ["……一天比一天……了", "……一年比一年……"],
+    "scoringPhrases": [
+      "……一天比一天……了",
+      "……一年比一年……"
+    ],
     "quiz": [
       {
         "id": "l10-tq-04",
@@ -125,11 +372,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "Câu nào **đúng**?",
-        "options": ["气温一天比一天很低。", "气温一天比一年低。", "一天气温比一天低。", "气温一天比一天低。"],
+        "options": [
+          "气温一天比一天很低。",
+          "气温一天比一年低。",
+          "一天气温比一天低。",
+          "气温一天比一天低。"
+        ],
         "answer": 3,
-        "optionNotes": { "0": "Không dùng 很 sau khung so sánh.", "1": "Hai lượng từ phải giống nhau.", "2": "Chủ ngữ không được chen vào giữa khung." },
+        "optionNotes": {
+          "0": "Không dùng 很 sau khung so sánh.",
+          "1": "Hai lượng từ phải giống nhau.",
+          "2": "Chủ ngữ không được chen vào giữa khung."
+        },
         "explanation": "Chủ ngữ + 一天比一天 + tính từ.",
-        "theoryTags": ["ZH-GR-YI-BI-YI-L10"]
+        "theoryTags": [
+          "ZH-GR-YI-BI-YI-L10"
+        ]
       },
       {
         "id": "l10-tq-05",
@@ -137,9 +395,43 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "这几年，夏天一年比___热。",
-        "accepted": ["一年"],
+        "accepted": [
+          "一年"
+        ],
         "explanation": "Hai phần trong khung dùng cùng một đơn vị: **一年比一年**.",
-        "theoryTags": ["ZH-GR-YI-BI-YI-L10"]
+        "theoryTags": [
+          "ZH-GR-YI-BI-YI-L10"
+        ]
+      },
+      {
+        "id": "l10-tq-19",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Điền cho đúng: 这个村子的生活一年___一年好。",
+        "options": [
+          "像",
+          "跟",
+          "和",
+          "比"
+        ],
+        "answer": 3,
+        "explanation": "Khung cố định **一年比一年** + tính từ.",
+        "theoryTags": [
+          "ZH-GR-YI-BI-YI-L10"
+        ]
+      },
+      {
+        "id": "l10-tq-20",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「这几座山一座比一座高。」 so sánh lần lượt giữa các ngọn núi, không nói về thay đổi theo thời gian.",
+        "answer": true,
+        "explanation": "**座** là lượng từ của núi, nên khung này so giữa các ngọn: ngọn sau cao hơn ngọn trước.",
+        "theoryTags": [
+          "ZH-GR-YI-BI-YI-L10"
+        ]
       }
     ]
   },
@@ -152,35 +444,147 @@
     "anchor": "yi-a-yi-b",
     "summary": "**一A一B** có ba nghĩa chính: bao quát **toàn bộ** (一草一木), hành động **luân phiên** (一问一答), hai mặt **đối nhau** (一大一小).",
     "source": "Đại cương HSK 3.0 cấp 4 — cụm bốn chữ 一A一B.",
-    "intro": "Tiếng Việt có \"một ngọn cỏ, một gốc cây\", \"một hỏi một đáp\". Tiếng Trung nén lại thành bốn chữ **一A一B**. Hiểu được quan hệ giữa A và B là đoán được nghĩa.",
+    "intro": "**一A一B** nén hai ý song song thành bốn chữ, trong đó **quan hệ giữa A và B quyết định nghĩa**. A, B gần nghĩa thì bao quát toàn bộ (\"từng ngọn cỏ gốc cây\"); A, B ứng đáp thì là luân phiên (\"một hỏi một đáp\"); A, B trái nghĩa thì chỉ hai phía đối nhau (\"một lớn một nhỏ\"). Đây phần lớn là các cụm đã quen dùng, nên học theo cụm thay vì tự ghép.",
     "forms": [
-      { "label": "A, B là danh từ gần nghĩa", "pattern": "一草一木 · 一言一行 → mọi, từng" },
-      { "label": "A, B là động từ ứng đáp", "pattern": "一问一答 → luân phiên" },
-      { "label": "A, B là từ trái nghĩa", "pattern": "一大一小 · 一左一右 · 一早一晚 → hai mặt đối nhau" }
+      {
+        "label": "Toàn bộ, từng chút",
+        "pattern": "一 + N1 + 一 + N2 + 都…… → 这里的一草一木都很美。 · 一言一行 làm chủ ngữ → 父母的一言一行都很重要。"
+      },
+      {
+        "label": "Luân phiên, ứng đáp",
+        "pattern": "S + 一问一答 → 他们一问一答，说得很高兴。"
+      },
+      {
+        "label": "Hai mặt đối nhau",
+        "pattern": "一大一小 + lượng từ + N → 一大一小两只熊。 · 一左一右 + V → 两棵树一左一右站在门前。 · 一早一晚 + Adj → 这里一早一晚很凉。"
+      }
     ],
     "usage": [
-      "A và B phải **cùng từ loại** và có quan hệ: gần nghĩa, trái nghĩa hoặc hỏi và đáp.",
-      "**一草一木、一言一行** nghĩa là \"từng… từng…\", thường đi với **都**: 一草一木都很美。",
-      "**一大一小** miêu tả hai người, vật: thường nói 一大一小两只熊.",
-      "**一早一晚** = buổi sáng sớm và buổi tối, hay dùng khi nói chênh lệch nhiệt độ.",
-      "Biến điệu: 一 đọc **yí** trước thanh 4, đọc **yì** trước thanh 1, 2, 3: yí wèn yì dá."
+      "**① A, B gần nghĩa → \"mọi, từng\":** thường đi với **都**. _老人熟悉村里的一草一木。_ (Cụ già thuộc từng ngọn cỏ gốc cây trong làng.)",
+      "**② A, B là động từ ứng đáp → luân phiên:** _老师和学生一问一答。_ (Thầy hỏi, trò đáp.)",
+      "**③ A, B trái nghĩa → hai phía, hai loại:** _树下坐着一老一小两个人。_ (Dưới gốc cây có một già một trẻ.)",
+      "**④ Biến điệu của 一** (cần cho phần Nói): đọc **yí** trước thanh 4, đọc **yì** trước thanh 1, 2, 3. _一问一答_ đọc là yí wèn yì dá (một hỏi một đáp)."
     ],
     "examples": [
-      { "text": "这里的一草一木都需要保护。", "pinyin": "Zhèlǐ de yì cǎo yí mù dōu xūyào bǎohù.", "translation": "Từng ngọn cỏ gốc cây ở đây đều cần được bảo vệ." },
-      { "text": "秋天一早一晚比较凉。", "pinyin": "Qiūtiān yì zǎo yì wǎn bǐjiào liáng.", "translation": "Mùa thu sáng sớm và tối khá mát." },
-      { "text": "树下坐着一大一小两只熊。", "pinyin": "Shù xià zuòzhe yí dà yì xiǎo liǎng zhī xióng.", "translation": "Dưới gốc cây có hai con gấu, một lớn một nhỏ." },
-      { "text": "老师和学生一问一答，上课很有意思。", "pinyin": "Lǎoshī hé xuéshēng yí wèn yì dá, shàng kè hěn yǒu yìsi.", "translation": "Thầy trò kẻ hỏi người đáp, giờ học rất thú vị." },
-      { "text": "父母的一言一行都会影响孩子。", "pinyin": "Fùmǔ de yì yán yì xíng dōu huì yǐngxiǎng háizi.", "translation": "Từng lời nói việc làm của cha mẹ đều ảnh hưởng đến con." }
+      {
+        "text": "这里的一草一木都需要保护。",
+        "pinyin": "Zhèlǐ de yì cǎo yí mù dōu xūyào bǎohù.",
+        "translation": "Từng ngọn cỏ gốc cây ở đây đều cần được bảo vệ."
+      },
+      {
+        "text": "秋天一早一晚比较凉。",
+        "pinyin": "Qiūtiān yì zǎo yì wǎn bǐjiào liáng.",
+        "translation": "Mùa thu sáng sớm và tối khá mát."
+      },
+      {
+        "text": "树下坐着一大一小两只熊。",
+        "pinyin": "Shù xià zuòzhe yí dà yì xiǎo liǎng zhī xióng.",
+        "translation": "Dưới gốc cây có hai con gấu, một lớn một nhỏ."
+      },
+      {
+        "text": "老师和学生一问一答，上课很有意思。",
+        "pinyin": "Lǎoshī hé xuéshēng yí wèn yì dá, shàng kè hěn yǒu yìsi.",
+        "translation": "Thầy trò kẻ hỏi người đáp, giờ học rất thú vị."
+      },
+      {
+        "text": "父母的一言一行都会影响孩子。",
+        "pinyin": "Fùmǔ de yì yán yì xíng dōu huì yǐngxiǎng háizi.",
+        "translation": "Từng lời nói việc làm của cha mẹ đều ảnh hưởng đến con."
+      },
+      {
+        "text": "两个孩子一前一后走进了树林。",
+        "pinyin": "Liǎng ge háizi yì qián yí hòu zǒu jìn le shùlín.",
+        "translation": "Hai đứa trẻ một trước một sau đi vào rừng cây."
+      }
     ],
-    "contrasts": [
-      { "title": "一A一B vs 一边……一边……", "text": "**一问一答** là cụm cố định chỉ hai hành động đối ứng, thường của hai bên. **一边……一边……** là một người làm hai việc cùng lúc: 一边走一边看." }
+    "tables": [
+      {
+        "title": "Ba nghĩa của 一A一B",
+        "columns": [
+          "Tiêu chí",
+          "Toàn bộ",
+          "Luân phiên",
+          "Đối nhau"
+        ],
+        "rows": [
+          [
+            "A và B",
+            "gần nghĩa",
+            "hỏi và đáp",
+            "trái nghĩa"
+          ],
+          [
+            "Hiểu là",
+            "mọi, từng",
+            "lần lượt qua lại",
+            "một bên… một bên…"
+          ],
+          [
+            "Ví dụ",
+            "一草一木\n一言一行",
+            "一问一答",
+            "一大一小\n一左一右"
+          ]
+        ]
+      },
+      {
+        "title": "一A一B (ứng đáp) khác 一边……一边……",
+        "columns": [
+          "Tiêu chí",
+          "一问一答",
+          "一边……一边……"
+        ],
+        "rows": [
+          [
+            "Ai làm",
+            "thường là hai bên",
+            "thường là cùng một chủ thể"
+          ],
+          [
+            "Nghĩa",
+            "luân phiên nhau",
+            "hai việc cùng lúc"
+          ],
+          [
+            "Ghép",
+            "cụm cố định",
+            "ghép tự do"
+          ],
+          [
+            "Ví dụ",
+            "他们一问一答。",
+            "他一边走一边看。"
+          ]
+        ]
+      }
     ],
     "commonErrors": [
-      { "wrong": "他一走一听音乐。", "right": "他一边走一边听音乐。", "explain": "一A一B không tạo tự do cho hai việc xảy ra đồng thời; phải dùng **一边……一边……**." },
-      { "wrong": "这里的一木一草都很美。", "right": "这里的一草一木都很美。", "explain": "Đây là cụm **cố định**, không đảo A và B. Người Việt dễ đảo vì quen nói \"cây cỏ\"." }
+      {
+        "wrong": "他一走一听音乐。",
+        "right": "他一边走一边听音乐。",
+        "explain": "一A一B không tạo tự do cho hai việc xảy ra đồng thời; phải dùng **一边……一边……**."
+      },
+      {
+        "wrong": "这里的一木一草都很美。",
+        "right": "这里的一草一木都很美。",
+        "explain": "Đây là cụm **cố định**, không đảo A và B. Người Việt dễ đảo vì quen nói \"cây cỏ\"."
+      },
+      {
+        "wrong": "树下有一大和一小两只狗。",
+        "right": "树下有一大一小两只狗。",
+        "explain": "Bốn chữ đi liền, **không chen 和** vào giữa. Người Việt hay dịch \"một lớn **và** một nhỏ\"."
+      },
+      {
+        "wrong": "老师和学生一问一回答。",
+        "right": "老师和学生一问一答。",
+        "explain": "Cụm cố định dùng chữ đơn **问 / 答**; thay bằng từ hai chữ sẽ phá khung bốn chữ."
+      }
     ],
     "examTip": "**Đọc P2**: gặp cụm bốn chữ lạ, tách A và B ra đoán: trái nghĩa → hai phía; gần nghĩa → \"mọi, từng\". **Viết P2**: dùng một cụm đúng chỗ giúp bài gọn và tự nhiên.",
-    "scoringPhrases": ["一草一木都……", "一大一小两……"],
+    "scoringPhrases": [
+      "一草一木都……",
+      "一大一小两……"
+    ],
     "quiz": [
       {
         "id": "l10-tq-06",
@@ -188,11 +592,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "「这个村子的一草一木，我都很熟悉。」 一草一木 ở đây nghĩa là:",
-        "options": ["chỉ có một cây và một bụi cỏ", "mọi thứ, từng chút một", "cỏ nhiều hơn cây", "trồng cỏ rồi trồng cây"],
+        "options": [
+          "chỉ có một cây và một bụi cỏ",
+          "mọi thứ, từng chút một",
+          "cỏ nhiều hơn cây",
+          "trồng cỏ rồi trồng cây"
+        ],
         "answer": 1,
-        "optionNotes": { "0": "Không hiểu theo nghĩa đếm số lượng.", "2": "Khung này không so sánh.", "3": "Không có động tác trồng." },
+        "optionNotes": {
+          "0": "Không hiểu theo nghĩa đếm số lượng.",
+          "2": "Khung này không so sánh.",
+          "3": "Không có động tác trồng."
+        },
         "explanation": "A, B gần nghĩa (cỏ, cây) → bao quát **mọi thứ** ở làng.",
-        "theoryTags": ["ZH-GR-YI-A-YI-B-L10"]
+        "theoryTags": [
+          "ZH-GR-YI-A-YI-B-L10"
+        ]
       },
       {
         "id": "l10-tq-07",
@@ -200,9 +615,50 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "山路很小，两边一___一右都是高大的树。",
-        "accepted": ["左"],
+        "accepted": [
+          "左"
+        ],
         "explanation": "**一左一右** = bên trái, bên phải (cặp trái nghĩa).",
-        "theoryTags": ["ZH-GR-YI-A-YI-B-L10"]
+        "theoryTags": [
+          "ZH-GR-YI-A-YI-B-L10"
+        ]
+      },
+      {
+        "id": "l10-tq-21",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Điền cho đúng: 山里___温度差别很大，记得多带一件衣服。",
+        "options": [
+          "一早一晚",
+          "一问一答",
+          "一草一木",
+          "一走一看"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "一问一答 nói chuyện hỏi đáp.",
+          "2": "一草一木 là từng ngọn cỏ gốc cây.",
+          "3": "Hai việc cùng lúc phải dùng 一边……一边……."
+        },
+        "explanation": "Nói chênh lệch nhiệt độ giữa sáng sớm và tối → **一早一晚**.",
+        "theoryTags": [
+          "ZH-GR-YI-A-YI-B-L10"
+        ]
+      },
+      {
+        "id": "l10-tq-22",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "他们两个人，一___一答，聊得很高兴。（填一个字）",
+        "accepted": [
+          "问"
+        ],
+        "explanation": "**一问一答** = một hỏi một đáp.",
+        "theoryTags": [
+          "ZH-GR-YI-A-YI-B-L10"
+        ]
       }
     ]
   },
@@ -215,34 +671,143 @@
     "anchor": "wu-a-wu-b",
     "summary": "**无A无B** phủ định cả hai mặt, thường nhấn mạnh \"hoàn toàn không có\": 无忧无虑, 无缘无故, 无边无际.",
     "source": "Đại cương HSK 3.0 cấp 4 — cụm bốn chữ 无A无B.",
-    "intro": "**无** (vô) nghĩa là \"không có\", giống \"vô lo vô nghĩ\" trong tiếng Việt. A và B thường gần nghĩa, ghép lại để nhấn mạnh.",
+    "intro": "**无** là \"không có\" trong văn viết (chữ \"vô\" trong \"vô lo vô nghĩ\"). Khung **无A无B** lặp 无 trước hai chữ gần nghĩa để nhấn mạnh là **hoàn toàn không có**. Nhiều cụm đã thành nghĩa cố định: 无缘无故 là \"vô cớ\", 无边无际 là \"mênh mông\". Khác với 没有……也没有…… ghép tự do, bạn không nên tự chế cụm 无A无B mới.",
     "forms": [
-      { "label": "Làm vị ngữ, bổ ngữ", "pattern": "Chủ ngữ + V + 得 + 无A无B" },
-      { "label": "Làm định ngữ", "pattern": "无A无B + 的 + N" },
-      { "label": "Làm trạng ngữ", "pattern": "无A无B + 地 + V" }
+      {
+        "label": "Làm vị ngữ, bổ ngữ",
+        "pattern": "S + V + 得 + 无A无B → 孩子们过得无忧无虑。"
+      },
+      {
+        "label": "Làm định ngữ",
+        "pattern": "无A无B + 的 + N → 无边无际的大海。"
+      },
+      {
+        "label": "Làm trạng ngữ",
+        "pattern": "无A无B + 地 + V → 他无缘无故地生气了。"
+      }
     ],
     "usage": [
-      "**无忧无虑**: vô tư lự, không phải lo gì. Hay nói về tuổi thơ, cuộc sống ở nông thôn.",
-      "**无缘无故**: vô cớ, tự dưng (无缘无故地生气).",
-      "**无边无际**: mênh mông không bờ bến, tả biển, rừng.",
-      "Các cụm này là **cố định**, không tự thay chữ hoặc đảo A, B.",
-      "Đã mang nghĩa phủ định, **không** thêm 不 hay 没有 phía trước để diễn đạt cùng ý. Cũng không thêm 很."
+      "**① 无忧无虑** (không phải lo nghĩ gì): hay tả tuổi thơ, cuộc sống ở nông thôn. _我很想念那段无忧无虑的生活。_ (Tôi rất nhớ quãng sống vô tư ấy.)",
+      "**② 无缘无故** (vô cớ, tự dưng): thường làm trạng ngữ. _天气很好，花为什么无缘无故地死了？_ (Trời đẹp, sao hoa lại tự dưng chết?)",
+      "**③ 无边无际** (mênh mông, không thấy bờ): tả biển, rừng, bầu trời. _我们前面是无边无际的森林。_ (Trước mặt là rừng mênh mông.)",
+      "**④ Đã mang nghĩa phủ định** nên không thêm 不 / 没 phía trước để nói cùng một ý, và thường cũng không cần 很. _他小时候无忧无虑。_ (Hồi nhỏ anh ấy chẳng phải lo gì.)"
     ],
     "examples": [
-      { "text": "小时候，我在农村过得无忧无虑。", "pinyin": "Xiǎo shíhou, wǒ zài nóngcūn guò de wú yōu wú lǜ.", "translation": "Hồi nhỏ, tôi sống vô tư lự ở nông thôn." },
-      { "text": "他今天无缘无故地生气了。", "pinyin": "Tā jīntiān wú yuán wú gù de shēngqì le.", "translation": "Hôm nay anh ấy tự dưng nổi giận." },
-      { "text": "我们面前是无边无际的海洋。", "pinyin": "Wǒmen miànqián shì wú biān wú jì de hǎiyáng.", "translation": "Trước mặt chúng tôi là đại dương mênh mông." },
-      { "text": "老人一个人住，无儿无女。", "pinyin": "Lǎorén yí ge rén zhù, wú ér wú nǚ.", "translation": "Cụ già sống một mình, không con trai cũng không con gái." }
+      {
+        "text": "小时候，我在农村过得无忧无虑。",
+        "pinyin": "Xiǎo shíhou, wǒ zài nóngcūn guò de wú yōu wú lǜ.",
+        "translation": "Hồi nhỏ, tôi sống vô tư lự ở nông thôn."
+      },
+      {
+        "text": "他今天无缘无故地生气了。",
+        "pinyin": "Tā jīntiān wú yuán wú gù de shēngqì le.",
+        "translation": "Hôm nay anh ấy tự dưng nổi giận."
+      },
+      {
+        "text": "我们面前是无边无际的海洋。",
+        "pinyin": "Wǒmen miànqián shì wú biān wú jì de hǎiyáng.",
+        "translation": "Trước mặt chúng tôi là đại dương mênh mông."
+      },
+      {
+        "text": "老人一个人住，无儿无女。",
+        "pinyin": "Lǎorén yí ge rén zhù, wú ér wú nǚ.",
+        "translation": "Cụ già sống một mình, không con trai cũng không con gái."
+      },
+      {
+        "text": "狗不会无缘无故地叫。",
+        "pinyin": "Gǒu bú huì wú yuán wú gù de jiào.",
+        "translation": "Chó không vô cớ mà sủa."
+      },
+      {
+        "text": "无边无际的森林里住着很多动物。",
+        "pinyin": "Wú biān wú jì de sēnlín li zhùzhe hěn duō dòngwù.",
+        "translation": "Trong khu rừng mênh mông có rất nhiều động vật sinh sống."
+      }
     ],
-    "contrasts": [
-      { "title": "无A无B vs 没有A也没有B", "text": "**没有……也没有……** là cách nói thường, ghép tự do (没有风也没有雨). **无A无B** là cụm cố định, gọn, mang sắc thái văn viết và thường có nghĩa bóng (无缘无故 = vô cớ)." }
+    "tables": [
+      {
+        "title": "无A无B · 没有……也没有……",
+        "columns": [
+          "Tiêu chí",
+          "无A无B",
+          "没有A也没有B"
+        ],
+        "rows": [
+          [
+            "Giọng",
+            "văn viết, cô đọng",
+            "khẩu ngữ, trung tính"
+          ],
+          [
+            "Ghép từ",
+            "cụm cố định",
+            "ghép tự do"
+          ],
+          [
+            "Nghĩa bóng",
+            "thường có",
+            "không, hiểu theo mặt chữ"
+          ],
+          [
+            "Ví dụ",
+            "无缘无故",
+            "没有风也没有雨"
+          ]
+        ]
+      },
+      {
+        "title": "Ba cụm cần thuộc",
+        "columns": [
+          "Cụm",
+          "Nghĩa",
+          "Hay đi với"
+        ],
+        "rows": [
+          [
+            "无忧无虑",
+            "vô tư, không lo",
+            "过得……\n……的生活"
+          ],
+          [
+            "无缘无故",
+            "vô cớ",
+            "……地生气\n……地哭"
+          ],
+          [
+            "无边无际",
+            "mênh mông",
+            "……的大海\n……的森林"
+          ]
+        ]
+      }
     ],
     "commonErrors": [
-      { "wrong": "他过得很无忧无虑的生活。", "right": "他过着无忧无虑的生活。", "explain": "Cụm 无忧无虑 đã nhấn mạnh, không thêm **很**; khi làm định ngữ cho 生活 dùng 过着……的生活." },
-      { "wrong": "他生气得很无缘无故。", "right": "他无缘无故地生气了。", "explain": "无缘无故 thường làm **trạng ngữ** đứng trước động từ (thêm 地), không làm bổ ngữ sau 得 và không thêm 很." }
+      {
+        "wrong": "他过得很无忧无虑的生活。",
+        "right": "他过着无忧无虑的生活。",
+        "explain": "Nói về cuộc sống dùng **过着……的生活**; **过得** theo sau là bổ ngữ, không đi tiếp với 的生活. Cụm 无忧无虑 đã đủ mạnh nên thường không cần thêm 很."
+      },
+      {
+        "wrong": "他生气得很无缘无故。",
+        "right": "他无缘无故地生气了。",
+        "explain": "无缘无故 thường làm **trạng ngữ** đứng trước động từ (thêm 地), không làm bổ ngữ sau 得 và không thêm 很."
+      },
+      {
+        "wrong": "无边无际大海很美。",
+        "right": "无边无际的大海很美。",
+        "explain": "Cụm bốn chữ làm **định ngữ** cần có **的** trước danh từ."
+      },
+      {
+        "wrong": "他的童年很无忧虑无。",
+        "right": "他的童年无忧无虑。",
+        "explain": "Phải đúng thứ tự **无 A 无 B**: 无 đứng trước từng chữ 忧, 虑."
+      }
     ],
     "examTip": "**Đọc P2**: câu hỏi về tâm trạng, cuộc sống; 无忧无虑 gợi ý đáp án \"vui vẻ, không áp lực\". Đừng vì thấy chữ 无 mà chọn đáp án mang nghĩa tiêu cực.",
-    "scoringPhrases": ["过得无忧无虑", "无缘无故地……"],
+    "scoringPhrases": [
+      "过得无忧无虑",
+      "无缘无故地……"
+    ],
     "quiz": [
       {
         "id": "l10-tq-08",
@@ -250,11 +815,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "孩子们在公园里玩儿得___，笑声很大。",
-        "options": ["无缘无故", "无儿无女", "无忧无虑", "无边无际"],
+        "options": [
+          "无缘无故",
+          "无儿无女",
+          "无忧无虑",
+          "无边无际"
+        ],
         "answer": 2,
-        "optionNotes": { "0": "无缘无故 = vô cớ, không tả niềm vui.", "1": "无儿无女 = không có con, hoàn toàn không hợp.", "3": "无边无际 tả không gian rộng lớn." },
+        "optionNotes": {
+          "0": "无缘无故 = vô cớ, không tả niềm vui.",
+          "1": "无儿无女 = không có con, hoàn toàn không hợp.",
+          "3": "无边无际 tả không gian rộng lớn."
+        },
         "explanation": "Trẻ con chơi vui, cười to → **无忧无虑**.",
-        "theoryTags": ["ZH-GR-WU-A-WU-B-L10"]
+        "theoryTags": [
+          "ZH-GR-WU-A-WU-B-L10"
+        ]
       },
       {
         "id": "l10-tq-09",
@@ -264,7 +840,39 @@
         "statement": "无缘无故 nghĩa là \"không có duyên với nhau\".",
         "answer": false,
         "explanation": "**无缘无故** = **vô cớ**, không có lý do. Chữ 缘 ở đây là nguyên do, đừng hiểu theo \"duyên\" trong tiếng Việt.",
-        "theoryTags": ["ZH-GR-WU-A-WU-B-L10"]
+        "theoryTags": [
+          "ZH-GR-WU-A-WU-B-L10"
+        ]
+      },
+      {
+        "id": "l10-tq-23",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Điền cho đúng: 站在山上，可以看见___的树林。",
+        "options": [
+          "无缘无故",
+          "无边无际",
+          "无忧无虑",
+          "无儿无女"
+        ],
+        "answer": 1,
+        "explanation": "Tả rừng cây trải rộng nhìn không thấy bờ → **无边无际**.",
+        "theoryTags": [
+          "ZH-GR-WU-A-WU-B-L10"
+        ]
+      },
+      {
+        "id": "l10-tq-24",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Trong câu 「他无缘无故地哭了。」, người nói cho rằng không thấy lý do gì khiến anh ấy khóc.",
+        "answer": true,
+        "explanation": "**无缘无故** = vô cớ, không rõ vì sao.",
+        "theoryTags": [
+          "ZH-GR-WU-A-WU-B-L10"
+        ]
       }
     ]
   },
@@ -277,36 +885,124 @@
     "anchor": "you-a-you-b",
     "summary": "**有A有B** nói có **cả hai**: phong cảnh phong phú (有山有水), nhiều loại người (有老有少), hành động kèm nhau (有说有笑).",
     "source": "Đại cương HSK 3.0 cấp 4 — cụm bốn chữ 有A有B.",
-    "intro": "Giống \"có núi có sông\", \"có già có trẻ\". Khung này giúp tả cảnh và tả không khí vui vẻ chỉ bằng bốn chữ.",
+    "intro": "**有A有B** là mặt khẳng định của 无A无B: lặp 有 để nói **có cả hai**. Với danh từ, nó gợi sự phong phú (\"có núi có sông\"); với cặp tính từ trái nghĩa, nó nói **trong một nhóm có cả loại này lẫn loại kia**; với động từ, nó tả hai hành động đi cùng nhau. Chỉ bốn chữ nhưng tả được cả cảnh và không khí, nên rất tiện cho phần nhìn tranh.",
     "forms": [
-      { "label": "A, B là danh từ", "pattern": "Nơi chốn + 有山有水 / 有花有草" },
-      { "label": "A, B là từ trái nghĩa", "pattern": "Nhóm + 有大有小 / 有老有少" },
-      { "label": "A, B là động từ", "pattern": "Chủ ngữ + 有说有笑 (+ 地 + V)" }
+      {
+        "label": "A, B là danh từ",
+        "pattern": "(+) Nơi chốn + 有A有B → 我家后面有山有水。 · (?) Nơi chốn + 是不是 + 有A有B？ → 你的家乡是不是有山有水？"
+      },
+      {
+        "label": "A, B trái nghĩa",
+        "pattern": "Nhóm + 有大有小 / 有高有低 → 树上的叶子有大有小。 · Nhóm người + 有老有少 → 参加活动的人有老有少。"
+      },
+      {
+        "label": "A, B là động từ",
+        "pattern": "S + 有说有笑 → 他们有说有笑。 · S + 有说有笑 + 地 + V → 大家有说有笑地走进树林。"
+      }
     ],
     "usage": [
-      "Với **danh từ**: nhấn mạnh phong phú, đầy đủ: 有山有水, 有花有草.",
-      "Với **tính từ trái nghĩa**: trong nhóm có cả hai loại: 叶子有大有小.",
-      "Với **động từ**: hai hành động đi cùng nhau: 有说有笑 (vừa nói vừa cười vui vẻ).",
-      "Không thêm **很多** hay lượng từ vào giữa khung: nói 有花有草, không nói 有很多花有很多草 khi muốn dùng cụm.",
-      "A và B thường là **một chữ**, cùng từ loại."
+      "**① Tả cảnh phong phú:** _这个公园有花有草。_ (Công viên này có hoa có cỏ.)",
+      "**② Nhóm có hai loại:** _这些树有高有低。_ (Mấy cây này cây cao cây thấp.)",
+      "**③ Tả không khí vui vẻ:** _孩子们有说有笑地回家了。_ (Bọn trẻ cười cười nói nói đi về nhà.)",
+      "**④ Giữ đủ bốn chữ**, mỗi 有 đi với một chữ cùng loại; không chen lượng từ hay 很多. _我们村有山有水。_ (Làng tôi có núi có sông.)"
     ],
     "examples": [
-      { "text": "我的家乡有山有水，风景很美。", "pinyin": "Wǒ de jiāxiāng yǒu shān yǒu shuǐ, fēngjǐng hěn měi.", "translation": "Quê tôi có núi có sông, phong cảnh rất đẹp." },
-      { "text": "这个公园有花有草，空气很好。", "pinyin": "Zhège gōngyuán yǒu huā yǒu cǎo, kōngqì hěn hǎo.", "translation": "Công viên này có hoa có cỏ, không khí rất tốt." },
-      { "text": "树上的叶子有大有小。", "pinyin": "Shù shang de yèzi yǒu dà yǒu xiǎo.", "translation": "Lá trên cây có lá to lá nhỏ." },
-      { "text": "他们一边种树，一边有说有笑。", "pinyin": "Tāmen yìbiān zhòng shù, yìbiān yǒu shuō yǒu xiào.", "translation": "Họ vừa trồng cây vừa cười nói vui vẻ." },
-      { "text": "来参加活动的人有老有少。", "pinyin": "Lái cānjiā huódòng de rén yǒu lǎo yǒu shào.", "translation": "Người đến tham gia hoạt động có già có trẻ.", "note": "少 ở đây đọc shào (trẻ), không đọc shǎo." }
+      {
+        "text": "我的家乡有山有水，风景很美。",
+        "pinyin": "Wǒ de jiāxiāng yǒu shān yǒu shuǐ, fēngjǐng hěn měi.",
+        "translation": "Quê tôi có núi có sông, phong cảnh rất đẹp."
+      },
+      {
+        "text": "这个公园有花有草，空气很好。",
+        "pinyin": "Zhège gōngyuán yǒu huā yǒu cǎo, kōngqì hěn hǎo.",
+        "translation": "Công viên này có hoa có cỏ, không khí rất tốt."
+      },
+      {
+        "text": "树上的叶子有大有小。",
+        "pinyin": "Shù shang de yèzi yǒu dà yǒu xiǎo.",
+        "translation": "Lá trên cây có lá to lá nhỏ."
+      },
+      {
+        "text": "他们一边种树，一边有说有笑。",
+        "pinyin": "Tāmen yìbiān zhòng shù, yìbiān yǒu shuō yǒu xiào.",
+        "translation": "Họ vừa trồng cây vừa cười nói vui vẻ."
+      },
+      {
+        "text": "来参加活动的人有老有少。",
+        "pinyin": "Lái cānjiā huódòng de rén yǒu lǎo yǒu shào.",
+        "translation": "Người đến tham gia hoạt động có già có trẻ.",
+        "note": "少 ở đây đọc shào (trẻ), không đọc shǎo."
+      },
+      {
+        "text": "农村有花有树，空气很新鲜。",
+        "pinyin": "Nóngcūn yǒu huā yǒu shù, kōngqì hěn xīnxiān.",
+        "translation": "Nông thôn có hoa có cây, không khí rất trong lành."
+      }
     ],
-    "contrasts": [
-      { "title": "有A有B vs 又A又B", "text": "**又高又大**: một đối tượng mang **cả hai** tính chất. **有高有低 / 有大有小**: trong **một nhóm**, cái thì thế này, cái thì thế kia." },
-      { "title": "有A有B vs 无A无B", "text": "**有A有B** khẳng định có cả hai; **无A无B** phủ định cả hai. Không phải cụm nào cũng đảo qua lại được." }
+    "tables": [
+      {
+        "title": "有A有B · 又A又B · 无A无B",
+        "columns": [
+          "Tiêu chí",
+          "有A有B",
+          "又A又B",
+          "无A无B"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "có cả A và B",
+            "vừa A vừa B",
+            "không A không B"
+          ],
+          [
+            "Nói về",
+            "một nơi, một nhóm",
+            "một đối tượng",
+            "một người, một cảnh"
+          ],
+          [
+            "Ví dụ",
+            "苹果有大有小。",
+            "这个苹果又大又红。",
+            "他无儿无女。"
+          ],
+          [
+            "Hiểu là",
+            "quả to, quả nhỏ",
+            "quả vừa to vừa đỏ",
+            "không con cái"
+          ]
+        ]
+      }
     ],
     "commonErrors": [
-      { "wrong": "这些苹果又大又小。", "right": "这些苹果有大有小。", "explain": "Một quả không thể vừa to vừa nhỏ; ý \"quả to quả nhỏ\" phải dùng **有大有小**." },
-      { "wrong": "他们有说笑地走进树林。", "right": "他们有说有笑地走进树林。", "explain": "Khung phải đủ bốn chữ, **有** lặp trước cả A và B." }
+      {
+        "wrong": "这些苹果又大又小。",
+        "right": "这些苹果有大有小。",
+        "explain": "Một quả không thể vừa to vừa nhỏ; ý \"quả to quả nhỏ\" phải dùng **有大有小**."
+      },
+      {
+        "wrong": "他们有说笑地走进树林。",
+        "right": "他们有说有笑地走进树林。",
+        "explain": "Khung phải đủ bốn chữ, **有** lặp trước cả A và B."
+      },
+      {
+        "wrong": "我家乡很有山很有水。",
+        "right": "我家乡有山有水。",
+        "explain": "Không đặt **很** trước 有山, 有水. Cụm **有山有水** đứng ngay sau nơi chốn là đủ."
+      },
+      {
+        "wrong": "树上的苹果有大和小。",
+        "right": "树上的苹果有大有小。",
+        "explain": "Phải lặp **有** trước chữ thứ hai, không thay bằng 和 như tiếng Việt \"có to **và** nhỏ\"."
+      }
     ],
     "examTip": "**Viết P1 / Nói 看图说话**: tranh cảnh vật → 有山有水, 有花有草; tranh nhiều người vui vẻ → 有说有笑. Đây là cách mở đầu mô tả tranh rất nhanh.",
-    "scoringPhrases": ["这里有山有水，……", "大家有说有笑地……"],
+    "scoringPhrases": [
+      "这里有山有水，……",
+      "大家有说有笑地……"
+    ],
     "quiz": [
       {
         "id": "l10-tq-10",
@@ -314,11 +1010,22 @@
         "skill": "grammar",
         "difficulty": 2,
         "prompt": "朋友们坐在草地上，___，非常开心。",
-        "options": ["有说有笑", "有山有水", "有大有小", "无声无息"],
+        "options": [
+          "有说有笑",
+          "有山有水",
+          "有大有小",
+          "无声无息"
+        ],
         "answer": 0,
-        "optionNotes": { "1": "有山有水 tả phong cảnh, không tả bạn bè đang làm gì.", "2": "有大有小 nói kích cỡ.", "3": "无声无息 = im lặng không tiếng động, trái với 开心 ở đây." },
+        "optionNotes": {
+          "1": "有山有水 tả phong cảnh, không tả bạn bè đang làm gì.",
+          "2": "有大有小 nói kích cỡ.",
+          "3": "无声无息 = im lặng không tiếng động, trái với 开心 ở đây."
+        },
         "explanation": "Bạn bè vui vẻ → **有说有笑**.",
-        "theoryTags": ["ZH-GR-YOU-A-YOU-B-L10"]
+        "theoryTags": [
+          "ZH-GR-YOU-A-YOU-B-L10"
+        ]
       },
       {
         "id": "l10-tq-11",
@@ -328,7 +1035,41 @@
         "statement": "Câu 「森林里的树有高有低。」 có nghĩa là mỗi cây vừa cao vừa thấp.",
         "answer": false,
         "explanation": "**有高有低** = trong rừng **có cây cao, có cây thấp**.",
-        "theoryTags": ["ZH-GR-YOU-A-YOU-B-L10"]
+        "theoryTags": [
+          "ZH-GR-YOU-A-YOU-B-L10"
+        ]
+      },
+      {
+        "id": "l10-tq-25",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Câu nào nói đúng ý \"quả trên cây có quả to, quả nhỏ\"?",
+        "options": [
+          "树上的水果又大又小。",
+          "树上的水果无大无小。",
+          "树上的水果有大有小。",
+          "树上的水果一大一小地有。"
+        ],
+        "answer": 2,
+        "explanation": "**有大有小** nói trong số quả có cả loại to lẫn loại nhỏ.",
+        "theoryTags": [
+          "ZH-GR-YOU-A-YOU-B-L10"
+        ]
+      },
+      {
+        "id": "l10-tq-26",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "公园里___花有草，很多人来这儿休息。（填一个字）",
+        "accepted": [
+          "有"
+        ],
+        "explanation": "**有花有草**: lặp 有 trước cả hai danh từ.",
+        "theoryTags": [
+          "ZH-GR-YOU-A-YOU-B-L10"
+        ]
       }
     ]
   },
@@ -342,12 +1083,30 @@
     "summary": "48 từ về **nhiệt độ, thiên nhiên, địa điểm và bảo vệ môi trường**. Chú ý 气候/天气, 降/降温, 低/低于, 树林/森林 và âm **zhòng** của 种.",
     "intro": "Danh sách đầy đủ nằm ở phần **Từ mới**. Ở đây gom từ theo nhóm và chỉ ra những chỗ dễ nhầm.",
     "forms": [
-      { "label": "Nhiệt độ & thời tiết", "pattern": "气候 · 气温 · 温度 · 摄氏度 · 零下 · 高温 · 低温 · 降温 · 暖和 · 寒冷 · 阳光 · 云 · 吹 · 星星" },
-      { "label": "So sánh, biến đổi", "pattern": "低 · 低于 · 高于 · 降 · 强 · 改变 · 到来" },
-      { "label": "Thiên nhiên", "pattern": "大自然 · 自然 · 地球 · 海洋 · 江 · 流 · 森林 · 树林 · 植物 · 叶子 · 鲜花 · 土 · 种 · 老虎 · 熊" },
-      { "label": "Nơi chốn", "pattern": "农村 · 村 · 郊区 · 市区 · 区" },
-      { "label": "Môi trường", "pattern": "环保 · 保护 · 污染 · 垃圾 · 空气" },
-      { "label": "Liên kết, khái quát", "pattern": "甚至 · 一切" }
+      {
+        "label": "Nhiệt độ & thời tiết",
+        "pattern": "气候 · 气温 · 温度 · 摄氏度 · 零下 · 高温 · 低温 · 降温 · 暖和 · 寒冷 · 阳光 · 云 · 吹 · 星星"
+      },
+      {
+        "label": "So sánh, biến đổi",
+        "pattern": "低 · 低于 · 高于 · 降 · 强 · 改变 · 到来"
+      },
+      {
+        "label": "Thiên nhiên",
+        "pattern": "大自然 · 自然 · 地球 · 海洋 · 江 · 流 · 森林 · 树林 · 植物 · 叶子 · 鲜花 · 土 · 种 · 老虎 · 熊"
+      },
+      {
+        "label": "Nơi chốn",
+        "pattern": "农村 · 村 · 郊区 · 市区 · 区"
+      },
+      {
+        "label": "Môi trường",
+        "pattern": "环保 · 保护 · 污染 · 垃圾 · 空气"
+      },
+      {
+        "label": "Liên kết, khái quát",
+        "pattern": "甚至 · 一切"
+      }
     ],
     "usage": [
       "**Cụm nên học cả cụm**: 保护环境, 污染空气, 扔垃圾, 种树, 气温下降, 风很强, 阳光很好, 呼吸新鲜空气.",
@@ -358,21 +1117,61 @@
       "**种** đọc **zhòng** = trồng; đọc zhǒng = loại (一种植物: yì zhǒng zhíwù)."
     ],
     "examples": [
-      { "text": "昨天夜里气温降到了零下五摄氏度。", "pinyin": "Zuótiān yèli qìwēn jiàngdàole líng xià wǔ shèshìdù.", "translation": "Đêm qua nhiệt độ xuống âm 5 độ C." },
-      { "text": "这个区的垃圾每天早上有人收走。", "pinyin": "Zhège qū de lājī měi tiān zǎoshang yǒu rén shōuzǒu.", "translation": "Rác khu này sáng nào cũng có người thu đi." },
-      { "text": "我们在郊区种了很多植物。", "pinyin": "Wǒmen zài jiāoqū zhòngle hěn duō zhíwù.", "translation": "Chúng tôi trồng rất nhiều cây ở ngoại ô." },
-      { "text": "海洋污染对地球的影响很大。", "pinyin": "Hǎiyáng wūrǎn duì dìqiú de yǐngxiǎng hěn dà.", "translation": "Ô nhiễm biển ảnh hưởng rất lớn đến Trái Đất." }
+      {
+        "text": "昨天夜里气温降到了零下五摄氏度。",
+        "pinyin": "Zuótiān yèli qìwēn jiàngdàole líng xià wǔ shèshìdù.",
+        "translation": "Đêm qua nhiệt độ xuống âm 5 độ C."
+      },
+      {
+        "text": "这个区的垃圾每天早上有人收走。",
+        "pinyin": "Zhège qū de lājī měi tiān zǎoshang yǒu rén shōuzǒu.",
+        "translation": "Rác khu này sáng nào cũng có người thu đi."
+      },
+      {
+        "text": "我们在郊区种了很多植物。",
+        "pinyin": "Wǒmen zài jiāoqū zhòngle hěn duō zhíwù.",
+        "translation": "Chúng tôi trồng rất nhiều cây ở ngoại ô."
+      },
+      {
+        "text": "海洋污染对地球的影响很大。",
+        "pinyin": "Hǎiyáng wūrǎn duì dìqiú de yǐngxiǎng hěn dà.",
+        "translation": "Ô nhiễm biển ảnh hưởng rất lớn đến Trái Đất."
+      }
     ],
     "contrasts": [
-      { "title": "天气 vs 气候", "text": "**天气** là thời tiết trong một hay vài ngày (今天天气很好). **气候** là đặc điểm lâu dài của một vùng (南方气候很热). Không nói 今天气候很好." },
-      { "title": "树林 vs 森林", "text": "**树林** là khu cây cối nhỏ, đi bộ qua được. **森林** là rừng lớn, rậm, nơi có nhiều động vật hoang dã." },
-      { "title": "寒冷 vs 冷; 暖和 vs 热", "text": "**寒冷** trang trọng, chỉ rét đậm, không dùng cho đồ uống. **暖和** là ấm dễ chịu, **热** là nóng." },
-      { "title": "Hán Việt cần chú ý", "text": "**自然** ngoài nghĩa \"tự nhiên\" còn là \"đương nhiên\" (多练习，自然就会了). **土** là đất, khi là tính từ lại nghĩa \"quê mùa\". **环保** = _hoàn bảo_, nghĩa là bảo vệ môi trường (viết tắt của 环境保护)." }
+      {
+        "title": "天气 vs 气候",
+        "text": "**天气** là thời tiết trong một hay vài ngày (今天天气很好). **气候** là đặc điểm lâu dài của một vùng (南方气候很热). Không nói 今天气候很好."
+      },
+      {
+        "title": "树林 vs 森林",
+        "text": "**树林** là khu cây cối nhỏ, đi bộ qua được. **森林** là rừng lớn, rậm, nơi có nhiều động vật hoang dã."
+      },
+      {
+        "title": "寒冷 vs 冷; 暖和 vs 热",
+        "text": "**寒冷** trang trọng, chỉ rét đậm, không dùng cho đồ uống. **暖和** là ấm dễ chịu, **热** là nóng."
+      },
+      {
+        "title": "Hán Việt cần chú ý",
+        "text": "**自然** ngoài nghĩa \"tự nhiên\" còn là \"đương nhiên\" (多练习，自然就会了). **土** là đất, khi là tính từ lại nghĩa \"quê mùa\". **环保** = _hoàn bảo_, nghĩa là bảo vệ môi trường (viết tắt của 环境保护)."
+      }
     ],
     "commonErrors": [
-      { "wrong": "今天气候很暖和。", "right": "今天天气很暖和。", "explain": "Nói về một ngày cụ thể dùng **天气**, không dùng 气候." },
-      { "wrong": "我们应该环保环境。", "right": "我们应该保护环境。", "explain": "**环保** đã bao gồm \"môi trường\" và không mang tân ngữ; động từ cần dùng là **保护**." },
-      { "wrong": "这里的气温是十度零下。", "right": "这里的气温是零下十度。", "explain": "Người Việt nói \"10 độ âm\", tiếng Trung đặt **零下** trước số." }
+      {
+        "wrong": "今天气候很暖和。",
+        "right": "今天天气很暖和。",
+        "explain": "Nói về một ngày cụ thể dùng **天气**, không dùng 气候."
+      },
+      {
+        "wrong": "我们应该环保环境。",
+        "right": "我们应该保护环境。",
+        "explain": "**环保** đã bao gồm \"môi trường\" và không mang tân ngữ; động từ cần dùng là **保护**."
+      },
+      {
+        "wrong": "这里的气温是十度零下。",
+        "right": "这里的气温是零下十度。",
+        "explain": "Người Việt nói \"10 độ âm\", tiếng Trung đặt **零下** trước số."
+      }
     ],
     "examTip": "Chủ đề môi trường hay dùng cặp **污染 / 保护**, **增加 / 减少**. Khi Nghe, ghi nhanh con số nhiệt độ và chữ **零下** vì câu hỏi thường hỏi đúng chỗ đó.",
     "quiz": [
@@ -382,11 +1181,22 @@
         "skill": "vocabulary",
         "difficulty": 2,
         "prompt": "昆明一年四季都很舒服，很多人喜欢那里的___。",
-        "options": ["温度计", "气候", "云", "空调"],
+        "options": [
+          "温度计",
+          "气候",
+          "云",
+          "空调"
+        ],
         "answer": 1,
-        "optionNotes": { "0": "温度计 là nhiệt kế.", "2": "云 là mây, không hợp với \"quanh năm dễ chịu\".", "3": "空调 là máy điều hòa." },
+        "optionNotes": {
+          "0": "温度计 là nhiệt kế.",
+          "2": "云 là mây, không hợp với \"quanh năm dễ chịu\".",
+          "3": "空调 là máy điều hòa."
+        },
         "explanation": "Đặc điểm lâu dài quanh năm của một vùng → **气候**.",
-        "theoryTags": ["ZH-VO-L10"]
+        "theoryTags": [
+          "ZH-VO-L10"
+        ]
       },
       {
         "id": "l10-tq-13",
@@ -394,11 +1204,22 @@
         "skill": "vocabulary",
         "difficulty": 2,
         "prompt": "Chữ 种 trong 「我们去种树」 đọc là:",
-        "options": ["zhǒng", "chóng", "zhōng", "zhòng"],
+        "options": [
+          "zhǒng",
+          "chóng",
+          "zhōng",
+          "zhòng"
+        ],
         "answer": 3,
-        "optionNotes": { "0": "zhǒng là \"loại, giống\" (一种).", "1": "种 chỉ đọc chóng khi làm họ người (hiếm gặp), không phải nghĩa trồng.", "2": "Không có cách đọc này cho 种 trong nghĩa trồng." },
+        "optionNotes": {
+          "0": "zhǒng là \"loại, giống\" (一种).",
+          "1": "种 chỉ đọc chóng khi làm họ người (hiếm gặp), không phải nghĩa trồng.",
+          "2": "Không có cách đọc này cho 种 trong nghĩa trồng."
+        },
         "explanation": "Động từ \"trồng\" đọc **zhòng**.",
-        "theoryTags": ["ZH-VO-L10"]
+        "theoryTags": [
+          "ZH-VO-L10"
+        ]
       },
       {
         "id": "l10-tq-14",
@@ -408,7 +1229,9 @@
         "statement": "「气温低于零度」 nghĩa là nhiệt độ thấp hơn 0 độ.",
         "answer": true,
         "explanation": "**低于** = thấp hơn, tương đương 比……低.",
-        "theoryTags": ["ZH-VO-L10"]
+        "theoryTags": [
+          "ZH-VO-L10"
+        ]
       }
     ]
   },
@@ -422,10 +1245,22 @@
     "summary": "Đọc P2 (câu 43–57): đọc **câu hỏi ★ trước**, xác định hỏi ý chính hay chi tiết, rồi tìm câu tương ứng; cẩn thận phương án chỉ lặp lại chữ trong bài.",
     "intro": "Đọc Phần 2 có 15 câu: câu 43–50 là đoạn ngắn một câu hỏi, câu 51–57 là đoạn dài hơn với 2–3 câu hỏi, đều chọn A–D. Đáp án đúng thường **diễn đạt lại** ý trong bài bằng từ khác.",
     "forms": [
-      { "label": "Bước 1", "pattern": "Đọc câu hỏi sau ★ và lướt 4 phương án" },
-      { "label": "Bước 2", "pattern": "Phân loại: ý chính (主要谈什么) / chi tiết (为什么, 哪个) / suy luận (可以知道)" },
-      { "label": "Bước 3", "pattern": "Tìm từ khóa trong đoạn, đọc kỹ cả câu chứa nó và câu liền sau" },
-      { "label": "Bước 4", "pattern": "Loại phương án trái ý, không nhắc đến hoặc nói quá (都, 一定, 只)" }
+      {
+        "label": "Bước 1",
+        "pattern": "Đọc câu hỏi sau ★ và lướt 4 phương án"
+      },
+      {
+        "label": "Bước 2",
+        "pattern": "Phân loại: ý chính (主要谈什么) / chi tiết (为什么, 哪个) / suy luận (可以知道)"
+      },
+      {
+        "label": "Bước 3",
+        "pattern": "Tìm từ khóa trong đoạn, đọc kỹ cả câu chứa nó và câu liền sau"
+      },
+      {
+        "label": "Bước 4",
+        "pattern": "Loại phương án trái ý, không nhắc đến hoặc nói quá (都, 一定, 只)"
+      }
     ],
     "usage": [
       "Từ **chuyển ý** (但是, 可是, 其实, 不过) thường báo hiệu ý quan trọng ngay sau nó.",
@@ -435,15 +1270,36 @@
       "Chỉ dựa vào **thông tin trong bài**, không dùng hiểu biết riêng."
     ],
     "examples": [
-      { "text": "很多人以为下雪天最冷，其实雪停了以后往往更冷。", "pinyin": "Hěn duō rén yǐwéi xià xuě tiān zuì lěng, qíshí xuě tíngle yǐhòu wǎngwǎng gèng lěng.", "translation": "Nhiều người tưởng ngày tuyết rơi lạnh nhất, thật ra sau khi tuyết tạnh thường còn lạnh hơn.", "note": "Ý được hỏi thường nằm sau 其实." },
-      { "text": "虽然郊区离市区远，但是空气好，所以不少老人愿意住在那里。", "pinyin": "Suīrán jiāoqū lí shìqū yuǎn, dànshì kōngqì hǎo, suǒyǐ bù shǎo lǎorén yuànyì zhù zài nàlǐ.", "translation": "Tuy ngoại ô xa nội thành nhưng không khí tốt nên nhiều người già muốn ở đó.", "note": "Lý do người già chọn ngoại ô là không khí tốt, không phải vì xa." }
+      {
+        "text": "很多人以为下雪天最冷，其实雪停了以后往往更冷。",
+        "pinyin": "Hěn duō rén yǐwéi xià xuě tiān zuì lěng, qíshí xuě tíngle yǐhòu wǎngwǎng gèng lěng.",
+        "translation": "Nhiều người tưởng ngày tuyết rơi lạnh nhất, thật ra sau khi tuyết tạnh thường còn lạnh hơn.",
+        "note": "Ý được hỏi thường nằm sau 其实."
+      },
+      {
+        "text": "虽然郊区离市区远，但是空气好，所以不少老人愿意住在那里。",
+        "pinyin": "Suīrán jiāoqū lí shìqū yuǎn, dànshì kōngqì hǎo, suǒyǐ bù shǎo lǎorén yuànyì zhù zài nàlǐ.",
+        "translation": "Tuy ngoại ô xa nội thành nhưng không khí tốt nên nhiều người già muốn ở đó.",
+        "note": "Lý do người già chọn ngoại ô là không khí tốt, không phải vì xa."
+      }
     ],
     "contrasts": [
-      { "title": "Câu hỏi chi tiết vs câu hỏi ý chính", "text": "Chi tiết: chỉ cần một câu trong đoạn. Ý chính: phương án đúng phải **bao được cả đoạn**; phương án chỉ đúng cho một câu là bẫy." }
+      {
+        "title": "Câu hỏi chi tiết vs câu hỏi ý chính",
+        "text": "Chi tiết: chỉ cần một câu trong đoạn. Ý chính: phương án đúng phải **bao được cả đoạn**; phương án chỉ đúng cho một câu là bẫy."
+      }
     ],
     "commonErrors": [
-      { "wrong": "Thấy phương án có chữ giống hệt trong bài là chọn ngay.", "right": "Đối chiếu cả câu: ai, làm gì, khẳng định hay phủ định.", "explain": "Phương án nhiễu thường lấy đúng chữ trong bài nhưng đổi quan hệ hoặc đổi chủ thể." },
-      { "wrong": "Đọc từng chữ cả đoạn, dừng lại ở mọi chữ lạ.", "right": "Đọc câu hỏi trước, đoán chữ lạ theo ngữ cảnh và đọc tiếp.", "explain": "Dừng quá lâu sẽ thiếu thời gian cho Đọc P3 và phần Viết." }
+      {
+        "wrong": "Thấy phương án có chữ giống hệt trong bài là chọn ngay.",
+        "right": "Đối chiếu cả câu: ai, làm gì, khẳng định hay phủ định.",
+        "explain": "Phương án nhiễu thường lấy đúng chữ trong bài nhưng đổi quan hệ hoặc đổi chủ thể."
+      },
+      {
+        "wrong": "Đọc từng chữ cả đoạn, dừng lại ở mọi chữ lạ.",
+        "right": "Đọc câu hỏi trước, đoán chữ lạ theo ngữ cảnh và đọc tiếp.",
+        "explain": "Dừng quá lâu sẽ thiếu thời gian cho Đọc P3 và phần Viết."
+      }
     ],
     "examTip": "Đoạn ngắn nên làm trong khoảng 1 phút một câu. Câu nào kẹt, chọn tạm, đánh dấu rồi quay lại; không bỏ trống.",
     "quiz": [
@@ -453,11 +1309,22 @@
         "skill": "reading",
         "difficulty": 2,
         "prompt": "「很多人觉得森林只能提供木头，其实它还能让空气更新鲜。」 Câu này muốn nhấn mạnh:",
-        "options": ["森林只能提供木头", "木头越来越少", "森林对空气有好处", "很多人住在森林里"],
+        "options": [
+          "森林只能提供木头",
+          "木头越来越少",
+          "森林对空气有好处",
+          "很多人住在森林里"
+        ],
         "answer": 2,
-        "optionNotes": { "0": "Đây là quan niệm bị tác giả phản bác (很多人觉得).", "1": "Không được nhắc đến.", "3": "Không được nhắc đến." },
+        "optionNotes": {
+          "0": "Đây là quan niệm bị tác giả phản bác (很多人觉得).",
+          "1": "Không được nhắc đến.",
+          "3": "Không được nhắc đến."
+        },
         "explanation": "Ý chính nằm sau **其实**: rừng giúp không khí trong lành.",
-        "theoryTags": ["ZH-SK-READ-P2-L10"]
+        "theoryTags": [
+          "ZH-SK-READ-P2-L10"
+        ]
       },
       {
         "id": "l10-tq-16",
@@ -467,7 +1334,9 @@
         "statement": "Ở Đọc P2, phương án lặp lại nhiều chữ trong bài chắc chắn là đáp án đúng.",
         "answer": false,
         "explanation": "Đáp án đúng thường **diễn đạt lại**; phương án lặp chữ hay là bẫy.",
-        "theoryTags": ["ZH-SK-READ-P2-L10"]
+        "theoryTags": [
+          "ZH-SK-READ-P2-L10"
+        ]
       }
     ]
   }

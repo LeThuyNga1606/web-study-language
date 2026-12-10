@@ -24,7 +24,7 @@ Danh sách từ (`syllabus/vocab-level4.json`) trích từ đại cương để 
 | Nghe 2 | 15–32 | 15–19: đoạn độc thoại, 1 câu; 20–32: đoạn dài hơn, 2 câu hoặc hơn |
 | Đọc 1 | 33–42 | 33–37: câu đơn; 38–42: đối thoại A/B. Mỗi nhóm 6 từ A–F, **1 từ gây nhiễu** |
 | Đọc 2 | 43–57 | 43–50: đoạn ngắn 1 câu hỏi (★); 51–57: đoạn dài hơn, 2–3 câu hỏi |
-| Đọc 3 | 58–64 | Chọn câu điền vào bài văn (58–60: 3 chỗ; 61–64: 4 chỗ) |
+| Đọc 3 | 58–64 | Chọn câu điền vào bài văn (58–60: 3 chỗ; 61–64: 4 chỗ). Số câu cho sẵn đúng bằng số chỗ trống, mỗi câu dùng một lần (đối chiếu đề mẫu và đáp án cấp 4) |
 | Viết 1 | 65–69 | **看图，用词造句**: nhìn tranh, dùng từ cho sẵn đặt câu |
 | Viết 2 | 70 | Viết đoạn ≥80 chữ theo đề |
 

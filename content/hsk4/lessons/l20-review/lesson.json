@@ -7,6 +7,266 @@
     "Làm bài trộn theo dạng đề (**Đọc phần 1, 2, 3**, đặt câu với từ cho sẵn), kèm luyện thêm sắp xếp câu.",
     "Viết đoạn **≥ 80 chữ** và trả lời miệng một câu hỏi, phối hợp nhiều cấu trúc đã học."
   ],
+  "mindmap": {
+    "center": "Ôn tập tổng hợp HSK 4",
+    "branches": [
+      {
+        "label": "Phó từ và giới từ",
+        "nodes": [
+          {
+            "text": "Vị trí: S + phó từ + giới từ + V",
+            "children": [
+              "他并没跟我商量"
+            ]
+          },
+          {
+            "text": "Phó từ nghĩa gần",
+            "children": [
+              "就 sớm, 才 muộn",
+              "往往 theo quy luật",
+              "到底 không đi với 吗"
+            ]
+          },
+          {
+            "text": "Đối tượng",
+            "children": [
+              "对 / 对于 + việc",
+              "向 / 给 / 为 + người"
+            ]
+          },
+          {
+            "text": "Căn cứ, nguyên nhân",
+            "children": [
+              "按照 + quy định",
+              "由于 + nguyên nhân",
+              "随着 + sự thay đổi"
+            ]
+          },
+          {
+            "text": "Tư cách, phụ trách",
+            "children": [
+              "作为 + thân phận",
+              "由 + người + V"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Câu đặc biệt và bổ ngữ",
+        "nodes": [
+          {
+            "text": "把 / 被",
+            "children": [
+              "S + 把 + O + V + khác",
+              "O + 被 + người + V + khác"
+            ]
+          },
+          {
+            "text": "Kiêm ngữ",
+            "children": [
+              "使 / 让 + người + V",
+              "选 + người + 当……"
+            ]
+          },
+          {
+            "text": "So sánh",
+            "children": [
+              "A 比 B + adj",
+              "A 没有 B (那么) + adj",
+              "A 不如 B"
+            ]
+          },
+          {
+            "text": "Bổ ngữ",
+            "children": [
+              "V + 得 + adj",
+              "V得了 / V不了",
+              "adj + 死了"
+            ]
+          },
+          {
+            "text": "Khung thái độ",
+            "children": [
+              "X就X吧",
+              "X是X，就是……",
+              "说什么也得 V"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Câu phức theo cặp",
+        "nodes": [
+          {
+            "text": "Thêm ý",
+            "children": [
+              "既……又……",
+              "不仅……还……",
+              "首先……然后……"
+            ]
+          },
+          {
+            "text": "Chọn, đính chính",
+            "children": [
+              "不是……就是……",
+              "不是……而是……"
+            ]
+          },
+          {
+            "text": "Nhân quả, điều kiện",
+            "children": [
+              "由于……因此……",
+              "既然……就……",
+              "要是……就……",
+              "不管……都……",
+              "……否则……"
+            ]
+          },
+          {
+            "text": "Chuyển ý, nhượng bộ",
+            "children": [
+              "尽管……但是……",
+              "S + 却 + V",
+              "即使……也……"
+            ]
+          },
+          {
+            "text": "Mục đích",
+            "children": [
+              "……，好……",
+              "为了……而……"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Số và lượng từ",
+        "nodes": [
+          {
+            "text": "Lượng từ",
+            "children": [
+              "一棵树, 一台电脑",
+              "场, 顿, 趟, 遍"
+            ]
+          },
+          {
+            "text": "Xấp xỉ",
+            "children": [
+              "大约 + số",
+              "số + 左右",
+              "mốc + 前后"
+            ]
+          },
+          {
+            "text": "Phân số, phần trăm",
+            "children": [
+              "mẫu + 分之 + tử",
+              "百分之 + số"
+            ]
+          },
+          {
+            "text": "Tăng giảm",
+            "children": [
+              "增加了: phần thêm",
+              "增加到: kết quả",
+              "Giảm không dùng 倍"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lỗi cần tránh",
+        "nodes": [
+          {
+            "text": "Trật tự",
+            "children": [
+              "Trạng ngữ trước V",
+              "Định ngữ trước N"
+            ]
+          },
+          {
+            "text": "的 / 地 / 得",
+            "children": [
+              "的 + N",
+              "地 + V",
+              "V + 得"
+            ]
+          },
+          {
+            "text": "Tính từ làm vị ngữ",
+            "children": [
+              "S + 很 + adj, không 是"
+            ]
+          },
+          {
+            "text": "没 và 吗",
+            "children": [
+              "没 thì bỏ 了",
+              "A不A không thêm 吗"
+            ]
+          },
+          {
+            "text": "Ly hợp, Hán Việt",
+            "children": [
+              "向他道歉",
+              "跟他见面",
+              "表扬 là khen"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Từ dễ nhầm",
+        "nodes": [
+          {
+            "text": "Thời gian, tình thế",
+            "children": [
+              "按时",
+              "及时",
+              "本来",
+              "原来"
+            ]
+          },
+          {
+            "text": "Thái độ",
+            "children": [
+              "尊重",
+              "重视",
+              "抱歉",
+              "道歉"
+            ]
+          },
+          {
+            "text": "Đánh giá",
+            "children": [
+              "严格",
+              "严重",
+              "效果",
+              "作用"
+            ]
+          },
+          {
+            "text": "Thay đổi",
+            "children": [
+              "减少",
+              "降低",
+              "增加",
+              "增长"
+            ]
+          },
+          {
+            "text": "Động từ",
+            "children": [
+              "适合",
+              "符合",
+              "提供",
+              "提出"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Chưa mở lại bài cũ, hãy tự viết ra: **3 câu chữ 把**, **3 cặp từ nối** (ví dụ 不仅…还…) và **3 cặp từ bạn hay nhầm**. Chỗ nào bí chính là chỗ cần xem kỹ trong bài này; học xong viết lại lần nữa để so sánh.",
   "vocab": [
     {

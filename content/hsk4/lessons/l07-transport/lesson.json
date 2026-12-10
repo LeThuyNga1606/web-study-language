@@ -8,6 +8,175 @@
     "Luyện **Nghe Phần 1**: bắt thông tin giờ giấc, phương tiện, hướng đi trong hội thoại ngắn.",
     "Viết đoạn **≥ 80 chữ** kể một chuyến đi và trả lời câu hỏi nói (回答问题) về giao thông."
   ],
+  "mindmap": {
+    "center": "Giao thông",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Đường sá",
+            "children": [
+              "道路",
+              "公路",
+              "街道",
+              "桥",
+              "十字路口"
+            ]
+          },
+          {
+            "text": "Phương tiện, nơi chốn",
+            "children": [
+              "大巴",
+              "动车",
+              "电动车",
+              "停车场",
+              "加油站"
+            ]
+          },
+          {
+            "text": "Hành động",
+            "children": [
+              "乘坐",
+              "换乘",
+              "转",
+              "路过",
+              "停车"
+            ]
+          },
+          {
+            "text": "Tình trạng",
+            "children": [
+              "堵车",
+              "准时",
+              "迟",
+              "超过",
+              "距离"
+            ]
+          },
+          {
+            "text": "Phương hướng",
+            "children": [
+              "北部",
+              "南部",
+              "对面",
+              "前方",
+              "出口"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ngữ pháp: thời gian, nơi chốn",
+        "nodes": [
+          {
+            "text": "自 / 由: từ (văn viết)",
+            "children": [
+              "自北京开往上海",
+              "由南向北, 由此进入"
+            ]
+          },
+          {
+            "text": "当 / 随着 / 等",
+            "children": [
+              "当…的时候",
+              "随着…的发展",
+              "等…再…"
+            ]
+          },
+          {
+            "text": "Ước lượng",
+            "children": [
+              "大约 + số",
+              "số lượng + 左右",
+              "mốc, ngày lễ + 前后"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ngữ pháp: kịp và phó từ",
+        "nodes": [
+          {
+            "text": "来得及 / 来不及",
+            "children": [
+              "+ động từ",
+              "没来得及 + V"
+            ]
+          },
+          {
+            "text": "正好 / 只好",
+            "children": [
+              "正好: vừa khéo",
+              "只好: đành phải"
+            ]
+          },
+          {
+            "text": "千万 / 差点儿",
+            "children": [
+              "千万别…",
+              "差点儿没赶上: đã kịp",
+              "差点儿就赶上了: không kịp"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lỗi cần tránh",
+        "nodes": [
+          {
+            "text": "左右 đứng sau số",
+            "children": [
+              "两公里左右"
+            ]
+          },
+          {
+            "text": "Lỡ xe",
+            "children": [
+              "没赶上车, không nói “来不及车”"
+            ]
+          },
+          {
+            "text": "停车 không thêm tân ngữ",
+            "children": []
+          },
+          {
+            "text": "Xe điện thì 骑, không 乘坐",
+            "children": []
+          },
+          {
+            "text": "入口 là lối vào",
+            "children": [
+              "进口: nhập khẩu"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Kỹ năng Nghe P1",
+        "nodes": [
+          {
+            "text": "Đọc trước 4 phương án",
+            "children": []
+          },
+          {
+            "text": "Ghi số, gắn nhãn giờ",
+            "children": []
+          },
+          {
+            "text": "Chú ý đổi ý",
+            "children": [
+              "不过, 但是, 还是…吧, 只好"
+            ]
+          },
+          {
+            "text": "Chọn rồi sang câu sau ngay",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Một người bạn Trung Quốc hỏi bạn đường từ nhà bạn đến trung tâm thành phố. Bạn sẽ chỉ thế nào: đi xe gì, **rẽ** ở đâu, mất **khoảng** bao lâu? Và nếu sắp muộn giờ, bạn nói \"**không kịp** rồi\" bằng tiếng Trung ra sao?",
   "vocab": [
     {

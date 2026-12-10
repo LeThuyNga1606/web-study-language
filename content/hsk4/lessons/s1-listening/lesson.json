@@ -8,6 +8,159 @@
     "Theo được **đoạn dài nhiều câu hỏi** và biết cách xử lý khi nghe lỡ.",
     "Nhận ngay **30 từ / cụm** hay gặp trong phần nghe."
   ],
+  "mindmap": {
+    "center": "Chiến thuật Nghe",
+    "branches": [
+      {
+        "label": "Trước khi nghe",
+        "nodes": [
+          {
+            "text": "Đoán từ 4 phương án",
+            "children": [
+              "Nơi chốn, quan hệ",
+              "Hành động, cảm xúc",
+              "Giờ, số, tiền"
+            ]
+          },
+          {
+            "text": "Đoạn dài (câu 20–32)",
+            "children": [
+              "Đọc trước cả nhóm",
+              "Ý chính: đầu, kết",
+              "所以 / 因此 báo kết luận"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Từ khóa và bẫy",
+        "nodes": [
+          {
+            "text": "Cách nói thay thế",
+            "children": [
+              "太贵了 → 价格高",
+              "菜单、服务员 → 饭店"
+            ]
+          },
+          {
+            "text": "Đổi kế hoạch",
+            "children": [
+              "本来……后来……",
+              "不过 / 其实"
+            ]
+          },
+          {
+            "text": "Câu hỏi ngược",
+            "children": [
+              "难道……吗？",
+              "不是……吗？"
+            ]
+          },
+          {
+            "text": "Phủ định",
+            "children": [
+              "不一定: chưa chắc",
+              "不能不: phải"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Số và thái độ",
+        "nodes": [
+          {
+            "text": "Giờ",
+            "children": [
+              "一刻 = 15 phút",
+              "提前 trừ, 推迟 cộng"
+            ]
+          },
+          {
+            "text": "Tiền",
+            "children": [
+              "打八折 = trả 80%"
+            ]
+          },
+          {
+            "text": "Thái độ",
+            "children": [
+              "竟然",
+              "可惜",
+              "恐怕"
+            ]
+          },
+          {
+            "text": "Từ chối gián tiếp",
+            "children": [
+              "Nêu việc bận",
+              "还是算了吧"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Khi nghe lỡ",
+        "nodes": [
+          {
+            "text": "Chọn tạm rồi chuyển ngay",
+            "children": []
+          },
+          {
+            "text": "Không để một câu kéo nhiều câu",
+            "children": []
+          },
+          {
+            "text": "Không bỏ trống",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Chuyển ý, đoán",
+            "children": [
+              "其实",
+              "本来",
+              "不过",
+              "看来",
+              "恐怕"
+            ]
+          },
+          {
+            "text": "Thời gian, lịch",
+            "children": [
+              "来得及",
+              "来不及",
+              "提前",
+              "推迟",
+              "取消"
+            ]
+          },
+          {
+            "text": "Tiền, số lượng",
+            "children": [
+              "打折",
+              "免费",
+              "左右",
+              "至少",
+              "超过"
+            ]
+          },
+          {
+            "text": "Thông báo, đối tượng",
+            "children": [
+              "通知",
+              "广播",
+              "乘客",
+              "顾客"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Hãy nhìn bốn phương án này trước khi đọc tiếp: **医院 / 银行 / 机场 / 饭店**. Chưa nghe gì, bạn đã đoán được câu hỏi là gì chưa? Với mỗi nơi, hãy nghĩ nhanh 2 từ tiếng Trung mà nếu nghe thấy bạn sẽ chọn nơi đó. Mẹo khi luyện bài này: đọc phần **听力原文** một lượt không dừng (hoặc nhờ người khác đọc), rồi mới xem phương án đúng sai.",
   "vocab": [
     {

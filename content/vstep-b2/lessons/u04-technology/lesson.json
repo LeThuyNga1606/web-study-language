@@ -8,6 +8,209 @@
     "Đọc hiểu ý chính, thái độ tác giả và dạng câu hỏi NOT/EXCEPT trong bài Đọc VSTEP.",
     "Viết bài luận ưu – nhược điểm (VSTEP Writing Task 2): 4 đoạn, cân bằng hai vế, có quan điểm kết luận, dùng mệnh đề quan hệ để nâng điểm Ngữ pháp."
   ],
+  "mindmap": {
+    "center": "Công nghệ",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Thiết bị, phần mềm",
+            "children": [
+              "device",
+              "gadget",
+              "software",
+              "install",
+              "upgrade"
+            ]
+          },
+          {
+            "text": "Đổi mới",
+            "children": [
+              "artificial intelligence",
+              "automation",
+              "breakthrough",
+              "cutting-edge",
+              "obsolete"
+            ]
+          },
+          {
+            "text": "Rủi ro",
+            "children": [
+              "privacy",
+              "data breach",
+              "cyberbullying",
+              "hack",
+              "addiction"
+            ]
+          },
+          {
+            "text": "Phụ thuộc, thói quen",
+            "children": [
+              "rely on",
+              "glued to",
+              "keep up with"
+            ]
+          },
+          {
+            "text": "Giới từ",
+            "children": [
+              "addicted to",
+              "access to the internet",
+              "rely on / depend on"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "MĐ quan hệ xác định",
+        "nodes": [
+          {
+            "text": "Không phẩy: người / vật nào"
+          },
+          {
+            "text": "who, which, that",
+            "children": [
+              "người: who / that",
+              "vật: which / that"
+            ]
+          },
+          {
+            "text": "whose + danh từ: sở hữu"
+          },
+          {
+            "text": "where, when, why: nơi, lúc, lý do"
+          },
+          {
+            "text": "Tân ngữ thì bỏ được",
+            "children": [
+              "the app (that) I use",
+              "chủ ngữ thì phải giữ"
+            ]
+          },
+          {
+            "text": "that: sau everything, the first, only"
+          }
+        ]
+      },
+      {
+        "label": "MĐ không xác định, rút gọn",
+        "nodes": [
+          {
+            "text": "Có dấu phẩy: thông tin phụ",
+            "children": [
+              "không dùng that, không bỏ đại từ"
+            ]
+          },
+          {
+            "text": ", which chỉ cả mệnh đề trước"
+          },
+          {
+            "text": "most of whom / none of which"
+          },
+          {
+            "text": "Chủ động → V-ing",
+            "children": [
+              "people living in cities"
+            ]
+          },
+          {
+            "text": "Bị động → V3",
+            "children": [
+              "apps designed for kids"
+            ]
+          },
+          {
+            "text": "the first / only + N + to V"
+          },
+          {
+            "text": "Đồng vị, giới từ, tính từ",
+            "children": [
+              "Hanoi, the capital, …",
+              "the laptop on the desk"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Đọc hiểu",
+        "nodes": [
+          {
+            "text": "Ý chính bao quát cả bài",
+            "children": [
+              "đọc câu đầu, câu cuối mỗi đoạn"
+            ]
+          },
+          {
+            "text": "Thái độ tác giả",
+            "children": [
+              "however, unfortunately, surprisingly"
+            ]
+          },
+          {
+            "text": "NOT / EXCEPT",
+            "children": [
+              "loại 3 ý có trong bài"
+            ]
+          },
+          {
+            "text": "Suy luận cần căn cứ",
+            "children": [
+              "cẩn thận always, never, all"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Viết Task 2: ưu – nhược",
+        "nodes": [
+          {
+            "text": "4 đoạn: mở – ưu – nhược – kết",
+            "children": [
+              "≥250 từ, trang trọng"
+            ]
+          },
+          {
+            "text": "Hai vế cân bằng, mỗi vế 2 ý"
+          },
+          {
+            "text": "Mỗi ý: Ý – Giải thích – Ví dụ"
+          },
+          {
+            "text": "Mẫu câu",
+            "children": [
+              "One major advantage of … is that …",
+              "A further drawback is that …",
+              "In conclusion, although…"
+            ]
+          },
+          {
+            "text": "Hedging",
+            "children": [
+              "may, can, tend to"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lỗi cần tránh",
+        "nodes": [
+          {
+            "text": "Không lặp đại từ",
+            "children": [
+              "the app which I use (bỏ it)"
+            ]
+          },
+          {
+            "text": "everything that, không dùng what"
+          },
+          {
+            "text": "some software, không dùng a software"
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Bạn dùng công nghệ nào nhiều nhất trong ngày (điện thoại, máy tính, ứng dụng học, mạng xã hội…)? Hãy thử nói bằng tiếng Anh một câu bắt đầu với “The app that I use most is…” và một câu bắt đầu với “My phone, which…”.",
   "vocab": [
     {

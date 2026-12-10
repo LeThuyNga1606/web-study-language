@@ -8,6 +8,187 @@
     "Nắm 61 từ về **trường học và thi cử**, tránh bẫy Hán Việt (博士, 教师, 分数).",
     "Viết đoạn văn **≥ 80 chữ** (Viết P2) và trả lời câu hỏi nói (回答问题) về việc học."
   ],
+  "mindmap": {
+    "center": "Trường học, thi cử",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Thi cử",
+            "children": [
+              "报名",
+              "高考",
+              "笔试",
+              "分数",
+              "合格"
+            ]
+          },
+          {
+            "text": "Bậc học",
+            "children": [
+              "本科",
+              "研究生",
+              "硕士",
+              "博士",
+              "毕业"
+            ]
+          },
+          {
+            "text": "Người, đơn vị",
+            "children": [
+              "教师",
+              "教授",
+              "院长",
+              "学院"
+            ]
+          },
+          {
+            "text": "Học tập",
+            "children": [
+              "课程",
+              "课堂",
+              "功课",
+              "预习",
+              "自习"
+            ]
+          },
+          {
+            "text": "Đời sống ở trường",
+            "children": [
+              "食堂",
+              "操场",
+              "学费",
+              "奖学金",
+              "寒假"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ngữ pháp",
+        "nodes": [
+          {
+            "text": "敢 + V: dám",
+            "children": [
+              "不敢, 没敢",
+              "敢不敢 (không thêm 吗)"
+            ]
+          },
+          {
+            "text": "各 / 各位 / 各种",
+            "children": [
+              "各位老师 (không 们)",
+              "各种各样"
+            ]
+          },
+          {
+            "text": "任何 + N + 都 / 也",
+            "children": []
+          },
+          {
+            "text": "此 = 这 (văn viết)",
+            "children": [
+              "此次, 此时"
+            ]
+          },
+          {
+            "text": "首先…其次…: liệt kê ý",
+            "children": [
+              "首先…然后…: trình tự"
+            ]
+          },
+          {
+            "text": "表扬 / 批评 + người + việc",
+            "children": [
+              "表扬他帮助同学"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Phó từ tần suất",
+        "nodes": [
+          {
+            "text": "重新: làm lại từ đầu",
+            "children": [
+              "重新写一遍"
+            ]
+          },
+          {
+            "text": "再次: thêm lần nữa",
+            "children": []
+          },
+          {
+            "text": "往往: quy luật, cần điều kiện",
+            "children": [
+              "không dùng cho tương lai"
+            ]
+          },
+          {
+            "text": "偶尔: thỉnh thoảng",
+            "children": []
+          },
+          {
+            "text": "老（是）: cứ… mãi",
+            "children": [
+              "hay có ý chê"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Viết phần 2 (≥ 80 chữ)",
+        "nodes": [
+          {
+            "text": "Mở: nêu chủ đề",
+            "children": [
+              "对我来说…"
+            ]
+          },
+          {
+            "text": "Thân: 2–3 ý",
+            "children": [
+              "首先, 其次, 然后"
+            ]
+          },
+          {
+            "text": "Kết: cảm nghĩ",
+            "children": [
+              "我觉得…"
+            ]
+          },
+          {
+            "text": "Soát lại",
+            "children": [
+              "lượng từ",
+              "vị trí phó từ",
+              "了, dấu câu"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lỗi cần tránh",
+        "nodes": [
+          {
+            "text": "博士: tiến sĩ, không phải bác sĩ",
+            "children": []
+          },
+          {
+            "text": "教师: giáo viên; 教授: giáo sư",
+            "children": []
+          },
+          {
+            "text": "毕业 không mang tân ngữ",
+            "children": [
+              "大学毕业"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Hãy nhớ lại một kỳ thi quan trọng của bạn: **trước hết** bạn làm gì để chuẩn bị, **sau đó** làm gì? Có lần nào thầy cô **khen** hoặc **phê bình** bạn không? Thử nghĩ xem câu \"Mình **không dám** nói tiếng Trung\" nói thế nào.",
   "vocab": [
     {

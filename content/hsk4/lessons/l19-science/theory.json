@@ -7,32 +7,96 @@
     "title": "A不如B（+ tính từ）— A không bằng B",
     "anchor": "so-sanh-buru",
     "summary": "**A不如B** nghĩa là A kém B. Có thể thêm **（这么 / 那么）+ tính từ** để nói kém ở mặt nào: 走路不如骑车快.",
-    "intro": "Tiếng Việt nói \"A không **nhanh** bằng B\", tính từ nằm **giữa**. Tiếng Trung đặt **B ngay sau 不如**, còn tính từ xuống **cuối câu**. Nắm đúng trật tự này là làm được câu sắp xếp từ dạng so sánh.",
+    "intro": "**A不如B** nghĩa là “A **không bằng** B”, tức là B hơn. Tiếng Việt nói “đi bộ không **nhanh** bằng đi xe”, tính từ nằm giữa; tiếng Trung đặt **B ngay sau 不如**, còn tính từ xuống **cuối câu**. Có thể bỏ tính từ nếu chỉ muốn nói kém nói chung. Khi đứng trước một việc làm ở vế đề nghị, **不如** lại có nghĩa “chi bằng, hay là”.",
     "forms": [
       {
         "label": "Không bằng (nói chung)",
-        "pattern": "A + 不如 + B"
+        "pattern": "A + 不如 + B → _我的汉语**不如**他。_"
       },
       {
         "label": "Không bằng ở một mặt",
-        "pattern": "A + 不如 + B + (这么 / 那么) + tính từ"
+        "pattern": "A + 不如 + B + (这么 / 那么) + tính từ → _这儿**不如**北京**那么**热闹。_"
       },
       {
-        "label": "So cách làm một việc",
-        "pattern": "A + V + 得 + 不如 + B (+ tính từ)"
+        "label": "Động từ có 得",
+        "pattern": "A + V + 得 + 不如 + B + (tính từ) → _我跑得**不如**他快。_"
+      },
+      {
+        "label": "Phủ định ý “không bằng”",
+        "pattern": "A + 不比 + B + 差 (không thua) → _新的**不比**旧的**差**。_"
+      },
+      {
+        "label": "Hỏi",
+        "pattern": "A + 是不是 + 不如 + B + (tính từ)？ → _坐车**是不是不如**走路快？_ · A + 不如 + B + (tính từ) + 吗？ → _今天**不如**昨天冷**吗**？_"
       },
       {
         "label": "Chi bằng (đề nghị)",
-        "pattern": "（……，）不如 + cụm động từ"
+        "pattern": "(…，) 不如 + cụm động từ + (吧) → _太晚了，**不如**明天再去**吧**。_"
       }
     ],
     "usage": [
-      "**A不如B** đã hàm ý B tốt hơn: 我的汉语不如他 = tiếng Trung của tôi không bằng anh ấy.",
-      "Tính từ đi sau thường mang nghĩa **tích cực hoặc được mong muốn**: 好, 高, 快, 方便, 舒服, 有效. Ít khi nói 他不如我矮.",
-      "**这么 / 那么** có thể thêm trước tính từ: 这里不如北京那么热闹.",
-      "Từ chỉ thời gian, mức độ chênh lệch đứng **trước 不如**: 现在不如以前, 远远不如 (kém xa).",
-      "Khi mở đầu vế đề nghị, **不如** nghĩa là \"chi bằng, hay là\": 今天太累了，不如明天再去吧.",
-      "Câu quen thuộc: **百闻不如一见** (trăm nghe không bằng một thấy)."
+      "① **So sánh kém**: _这台旧电脑不如那台好用。_ (Máy cũ này không dễ dùng bằng máy kia.) Tính từ thường mang nghĩa tốt hoặc được mong muốn: 好, 高, 快, 方便, 舒服.",
+      "② **Kém ở mức nào**: từ chỉ mức đứng **trước 不如**. _他远远不如他哥哥。_ (Cậu ấy kém xa anh trai.)",
+      "③ **So với trước đây**: _我的身体现在不如以前了。_ (Sức khoẻ tôi giờ không bằng trước.)",
+      "④ **Đề nghị “chi bằng”**: _外面这么热，不如在家休息吧。_ (Ngoài trời nóng thế, hay là ở nhà nghỉ đi.)",
+      "⑤ **Câu quen thuộc**: _百闻不如一见。_ (Trăm nghe không bằng một thấy.)"
+    ],
+    "tables": [
+      {
+        "title": "不如 · 没有 · 不比 · 比",
+        "columns": [
+          "Cách nói",
+          "A và B",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "A不如B高",
+            "A thấp hơn B",
+            "我不如他高。"
+          ],
+          [
+            "A没有B(那么)高",
+            "A thấp hơn B",
+            "我没有他那么高。"
+          ],
+          [
+            "A不比B高",
+            "không cao hơn; có thể bằng",
+            "我不比他高。"
+          ],
+          [
+            "B比A高",
+            "B cao hơn A",
+            "他比我高。"
+          ]
+        ]
+      },
+      {
+        "title": "不如: so sánh hay đề nghị?",
+        "columns": [
+          "Tiêu chí",
+          "So sánh",
+          "Đề nghị"
+        ],
+        "rows": [
+          [
+            "Cấu trúc",
+            "A不如B",
+            "不如 + việc làm"
+          ],
+          [
+            "Nghĩa",
+            "không bằng",
+            "chi bằng, hay là"
+          ],
+          [
+            "Ví dụ",
+            "走路不如骑车。",
+            "不如骑车去吧。"
+          ]
+        ]
+      }
     ],
     "examples": [
       {
@@ -60,20 +124,11 @@
         "pinyin": "Wàimiàn xià yǔ le, bùrú zài jiā kàn diànyǐng ba.",
         "translation": "Ngoài trời mưa rồi, chi bằng ở nhà xem phim.",
         "note": "不如 = chi bằng"
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "不如 và 没有",
-        "text": "**A没有B（那么）+ tính từ** gần như đồng nghĩa: 今天没有昨天那么冷. Khác ở chỗ **不如** có thể dùng không cần tính từ (我不如他), còn **没有** trong câu so sánh thường phải có phần nói rõ so về mặt nào."
       },
       {
-        "title": "不如 và 不比",
-        "text": "**A不比B + tính từ** là phủ nhận \"A hơn B\", A có thể **bằng** B: 他不比我高. **A不如B高** thì chắc chắn A thấp hơn."
-      },
-      {
-        "title": "不如 (so sánh) và 不如 (đề nghị)",
-        "text": "So sánh: hai đối tượng **A** và **B** đều được nêu. Đề nghị: **不如** đứng trước việc nên làm, cuối câu hay có **吧**."
+        "text": "在网上买东西，有时候不如去商店方便。",
+        "pinyin": "Zài wǎngshàng mǎi dōngxi, yǒu shíhou bùrú qù shāngdiàn fāngbiàn.",
+        "translation": "Mua hàng trên mạng đôi khi không tiện bằng ra cửa hàng."
       }
     ],
     "commonErrors": [
@@ -161,6 +216,52 @@
         "theoryTags": [
           "ZH-GR-BURU-L19"
         ]
+      },
+      {
+        "id": "l19-tq-15",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "A：我们走着去吧。\nB：太远了，___坐地铁去吧。",
+        "options": [
+          "不比",
+          "没有",
+          "不如",
+          "相比"
+        ],
+        "answer": 2,
+        "optionNotes": {
+          "0": "不比 dùng so sánh hai đối tượng, không đưa lời đề nghị.",
+          "1": "没有 không mở đầu một đề nghị.",
+          "3": "相比 phải đi sau 跟 / 和 / 与."
+        },
+        "explanation": "Gạt một cách, đề nghị cách khác → **不如……吧** (chi bằng).",
+        "theoryTags": [
+          "ZH-GR-BURU-L19"
+        ]
+      },
+      {
+        "id": "l19-tq-16",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "「他不比我高。」下面哪个理解是对的？",
+        "options": [
+          "他一定比我矮",
+          "他可能跟我一样高",
+          "他比我高得多",
+          "我不如他高"
+        ],
+        "answer": 1,
+        "optionNotes": {
+          "0": "不比 không khẳng định anh ấy thấp hơn.",
+          "2": "Có 不 nên không phải cao hơn nhiều.",
+          "3": "不如 sẽ nói tôi thấp hơn anh ấy, trái với câu gốc."
+        },
+        "explanation": "**不比** chỉ phủ nhận “hơn”: có thể thấp hơn hoặc bằng nhau.",
+        "theoryTags": [
+          "ZH-GR-BURU-L19"
+        ]
       }
     ]
   },
@@ -172,32 +273,90 @@
     "title": "跟……相比 — so với…",
     "anchor": "so-sanh-gen-xiangbi",
     "summary": "**跟 / 和 / 与 B 相比，A……**: nêu mốc so sánh trước, vế sau nhận xét về A bằng 更, 多了, 一些 hoặc số liệu.",
-    "intro": "Giống \"so với B thì A…\" của tiếng Việt, nhưng tiếng Trung cần **đủ hai mảnh**: giới từ **跟 / 和 / 与** đứng trước B và **相比** đứng sau B. Khuôn này rất tiện khi nói về số liệu, thay đổi theo thời gian.",
+    "intro": "**跟 / 和 / 与 B 相比，A……** tương đương “**so với** B thì A…”. Dạng chuẩn nên dùng khi thi có **hai mảnh**: giới từ đứng trước B và **相比** đứng sau B (văn viết còn gặp 相比（于）B，A……, nhưng không trộn thành “相比跟 B”). Khác câu 比 gói gọn trong một câu, ở đây mốc so sánh được nêu trước rồi vế sau nhận xét khá tự do. Vì vậy nó rất tiện khi nói về số liệu và thay đổi theo thời gian.",
     "forms": [
       {
         "label": "Cơ bản",
-        "pattern": "跟 / 和 / 与 + B + 相比，A + (更 / 比较) + tính từ"
+        "pattern": "跟 / 和 / 与 + B + 相比，A + (更 / 比较) + tính từ → _**跟**走路**相比**，骑车**更**快。_"
       },
       {
         "label": "Có mức chênh",
-        "pattern": "跟 + B + 相比，A + tính từ + 多了 / 一些 / 一点儿"
+        "pattern": "跟 + B + 相比，A + tính từ + 多了 / 一些 / 一点儿 → _**跟**昨天**相比**，今天暖和**多了**。_"
       },
       {
         "label": "Số liệu",
-        "pattern": "与 + mốc cũ + 相比，…… 增加了 / 减少了 + số"
+        "pattern": "与 + mốc cũ + 相比，… + 增加了 / 减少了 + số → _**与**去年**相比**，学生**增加了**二十个。_"
+      },
+      {
+        "label": "Phủ định",
+        "pattern": "跟 + B + 相比，A + 并不 / 没有 + …… → _**跟**以前**相比**，价格**并没有**太大变化。_"
+      },
+      {
+        "label": "Hỏi",
+        "pattern": "跟 + B + 相比，A 有什么 + 不同 / 区别？ → _**跟**旧手机**相比**，新手机**有什么区别**？_"
       },
       {
         "label": "Nối với câu trước",
-        "pattern": "（câu nêu B。）相比之下，A……"
+        "pattern": "Câu nêu B。相比之下，A…… → _他很高。**相比之下**，我矮多了。_"
       }
     ],
     "usage": [
-      "**与** trang trọng hơn **跟 / 和**, hay gặp trong bài đọc, báo cáo.",
-      "Chủ ngữ A có thể đứng **trước** cả khung: 现在的手机跟以前的相比，作用大多了.",
-      "Vế nhận xét **không cần 比** nữa: dùng 更, 比较, tính từ + 多了, 要……一些.",
-      "So hai thứ cùng loại: **giá** với giá, **thời điểm** với thời điểm. Có thể nói gọn: 跟他相比，我的汉语差得远.",
-      "**相比之下** (so ra thì) đứng đầu câu sau khi B đã được nhắc ở trước.",
-      "Khẩu ngữ cũng nói **和……比起来** với nghĩa tương tự."
+      "① **Chủ ngữ A đứng trước khung** cũng được: _现在的手机跟以前的相比，作用大多了。_ (Điện thoại bây giờ so với trước thì nhiều công dụng hơn hẳn.)",
+      "② **So đúng loại**: giá với giá, thời điểm với thời điểm; có thể nói gọn. _跟他相比，我的汉语差得远。_ (So với anh ấy, tiếng Trung của tôi còn kém xa.)",
+      "③ **Vế sau không cần 比 nữa**: dùng 更, 比较, tính từ + 多了 / 一些.",
+      "④ **Khẩu ngữ** cũng nói 和……比起来: _和坐车比起来，我更喜欢走路。_ (So với đi xe, tôi thích đi bộ hơn.)"
+    ],
+    "tables": [
+      {
+        "title": "跟…相比 và 比",
+        "columns": [
+          "Tiêu chí",
+          "跟B相比，A…",
+          "A比B…"
+        ],
+        "rows": [
+          [
+            "Cấu trúc",
+            "khung + một vế nhận xét",
+            "một câu gọn"
+          ],
+          [
+            "Vế nhận xét",
+            "tự do: 更喜欢, 增加了…",
+            "tính từ + mức chênh"
+          ],
+          [
+            "Ví dụ",
+            "跟他相比，我更高。",
+            "我比他高。"
+          ]
+        ]
+      },
+      {
+        "title": "相比 · 一样 / 相同 · 区别",
+        "columns": [
+          "Cách nói",
+          "Ý",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "跟…相比",
+            "đem ra so",
+            "跟以前相比，方便多了。"
+          ],
+          [
+            "跟…一样 / 相同",
+            "giống nhau",
+            "我的看法跟他一样。"
+          ],
+          [
+            "有…区别",
+            "sự khác nhau",
+            "两个有什么区别？"
+          ]
+        ]
+      }
     ],
     "examples": [
       {
@@ -224,27 +383,18 @@
         "text": "坐火车要十个小时。相比之下，坐飞机快得多。",
         "pinyin": "Zuò huǒchē yào shí ge xiǎoshí. Xiāngbǐ zhīxià, zuò fēijī kuài de duō.",
         "translation": "Đi tàu mất mười tiếng. So ra thì đi máy bay nhanh hơn nhiều."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "跟……相比 và 比",
-        "text": "**A比B + tính từ** gói gọn trong một câu. **跟B相比，A……** tách thành khung và nhận xét, nên vế sau tự do hơn (更喜欢…, 增加了…, 有很大区别)."
       },
       {
-        "title": "跟……相比 và 跟……一样 / 相同",
-        "text": "**跟……相比** mở đầu một nhận xét so sánh, thường chỉ ra điểm **khác**; **跟……一样 / 相同** nói **giống nhau**."
-      },
-      {
-        "title": "相比 và 区别",
-        "text": "**相比** là việc đem so; **区别** là sự khác nhau tìm ra: 跟旧的相比，新的有什么区别？"
+        "text": "跟坐公共汽车相比，坐地铁要快一些。",
+        "pinyin": "Gēn zuò gōnggòng qìchē xiāngbǐ, zuò dìtiě yào kuài yìxiē.",
+        "translation": "So với đi xe buýt thì đi tàu điện ngầm nhanh hơn một chút."
       }
     ],
     "commonErrors": [
       {
         "wrong": "相比跟以前，现在方便多了。",
         "right": "跟以前相比，现在方便多了。",
-        "explain": "Trật tự cố định: **跟 + B + 相比**. Đừng đưa 相比 lên đầu theo thói quen nói \"so với\" của tiếng Việt."
+        "explain": "Đã dùng **跟** thì trật tự là **跟 + B + 相比**; đừng đặt 相比 trước 跟 theo thói quen nói \"so với\" của tiếng Việt."
       },
       {
         "wrong": "跟他相比，我比他很高。",
@@ -259,7 +409,7 @@
       {
         "wrong": "他的房间相比我的房间大。",
         "right": "跟我的房间相比，他的房间更大。",
-        "explain": "相比 không đứng giữa A và B như 比; phải có 跟 / 和 / 与."
+        "explain": "Không đặt 相比 giữa A và B như 比; đưa mốc so sánh lên trước theo khuôn **跟 B 相比，A……**."
       }
     ],
     "examTip": "**Đọc phần 3**: câu bắt đầu bằng **相比之下** phải đứng **sau** câu đã giới thiệu đối tượng còn lại. Dùng dấu hiệu này để chọn câu cho chỗ trống.",
@@ -325,6 +475,43 @@
         "theoryTags": [
           "ZH-GR-XIANGBI-L19"
         ]
+      },
+      {
+        "id": "l19-tq-17",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "下面哪一句是对的？",
+        "options": [
+          "相比跟去年，今年的天气更热。",
+          "今年的天气相比去年更很热。",
+          "跟去年相比，今年的天气比去年很热。",
+          "跟去年相比，今年的天气更热。"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "Giới từ 跟 phải đứng trước mốc so sánh, 相比 đứng sau.",
+          "1": "更 và 很 không đi cùng nhau trước tính từ.",
+          "2": "Không lặp 比去年 và không dùng 很."
+        },
+        "explanation": "**跟 + B + 相比，A + 更 + tính từ**.",
+        "theoryTags": [
+          "ZH-GR-XIANGBI-L19"
+        ]
+      },
+      {
+        "id": "l19-tq-18",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "跟十年以前___比，这个城市的变化太大了。（填一个字）",
+        "accepted": [
+          "相"
+        ],
+        "explanation": "Khuôn **跟……相比**: mốc so sánh nằm giữa 跟 và 相比.",
+        "theoryTags": [
+          "ZH-GR-XIANGBI-L19"
+        ]
       }
     ]
   },
@@ -336,41 +523,95 @@
     "title": "Số thập phân, phân số, phần trăm, bội số (小数、分数、百分数、倍数)",
     "anchor": "so-thap-phan-phan-so-boi-so",
     "summary": "Thập phân đọc bằng **点**; phân số **mẫu + 分之 + tử**; phần trăm **百分之 + số**; bội số dùng **倍**, chú ý **增加了** khác **增加到**.",
-    "intro": "Đoạn văn về khoa học, đời sống thường có số liệu. Người Việt hay nhầm vì tiếng Trung đọc **mẫu số trước, tử số sau**, ngược với \"hai phần ba\".",
+    "intro": "Đoạn văn về khoa học và đời sống thường có số liệu, nên cần đọc đúng **số thập phân, phân số, phần trăm và bội số**. Thập phân dùng **点**; phân số đọc **mẫu số trước rồi 分之 rồi tử số**, ngược với “hai phần ba” của tiếng Việt; phần trăm là **百分之 + số**. Riêng bội số **倍** phải phân biệt phần **tăng thêm** (增加了) với **kết quả** đạt được (增加到).",
     "forms": [
       {
         "label": "Thập phân (小数)",
-        "pattern": "phần nguyên + 点 + từng chữ số：3.14 → 三点一四"
+        "pattern": "phần nguyên + 点 + từng chữ số → _3.14 读作 三**点**一四_"
       },
       {
         "label": "Phân số (分数)",
-        "pattern": "mẫu số + 分之 + tử số：2/3 → 三分之二"
+        "pattern": "mẫu số + 分之 + tử số → _2/3 读作 三**分之**二_"
       },
       {
         "label": "Phần trăm (百分数)",
-        "pattern": "百分之 + số：45% → 百分之四十五"
+        "pattern": "百分之 + số → _45% 读作 **百分之**四十五_"
       },
       {
         "label": "Bội số (倍数)",
-        "pattern": "A + 是 + B + 的 + n 倍"
+        "pattern": "A + 是 + B + 的 + số + 倍 → _今年的人数是去年的两**倍**。_"
       },
       {
         "label": "Tăng",
-        "pattern": "增加了 + n 倍（phần thêm）· 增加到 + kết quả"
+        "pattern": "增加了 + số + 倍 (phần thêm) → _**增加了**两倍_ · 增加到 + kết quả → _**增加到**原来的三倍_"
       },
       {
         "label": "Giảm",
-        "pattern": "减少了 + phân số / phần trăm / 一半 · 减少到 + kết quả"
+        "pattern": "减少了 + phân số / phần trăm / 一半 → _**减少了**百分之二十_ · 减少到 + kết quả → _**减少到**一百个_"
+      },
+      {
+        "label": "Phủ định và hỏi",
+        "pattern": "不到 + số (chưa đến) → _**不到**百分之十_ · 百分之多少 / 几分之几？ → _同意的人占**百分之多少**？_"
       }
     ],
     "usage": [
-      "Sau **点** đọc **từng chữ số**: 12.35 → 十二点三五; 0.5 → 零点五.",
-      "**百分之百** = 100%. Phân số, phần trăm đứng trước danh từ thì thêm **的**: 百分之八十的人.",
-      "Nói một phần của tổng thể: **……，其中三分之一是学生**.",
-      "**是……的两倍** = bằng 2 lần; **是原来的三倍** = bằng 3 lần ban đầu.",
-      "**增加了两倍**: phần **tăng thêm** bằng 2 lần ban đầu, kết quả là **3 lần**. **增加到原来的两倍**: kết quả là **2 lần**.",
-      "**倍 dùng cho tăng**; giảm thì nói bằng phân số, phần trăm hoặc 一半: 减少了一半, 减少了百分之二十.",
-      "Đơn vị đo: **克** (g), **千克 / 公斤** (kg), **两** (50 g), **秒** (giây)."
+      "① **Sau 点 đọc từng chữ số**: _12.35 读作 十二点三五，0.5 读作 零点五。_ (mười hai phẩy ba năm; không phẩy năm)",
+      "② **Phân số, phần trăm trước danh từ** thì thêm 的: _百分之八十的人_ (80% số người); **百分之百** = 100%.",
+      "③ **Một phần của tổng thể**: _班里有三十个人，其中三分之一是男生。_ (Lớp có 30 người, trong đó 1/3 là nam.)",
+      "④ **Bội số dùng cho tăng**; giảm thì nên nói bằng phân số, phần trăm hoặc 一半.",
+      "⑤ **Đơn vị đo**: 克 (g), 千克 / 公斤 (kg), 两 (50 g), 秒 (giây)."
+    ],
+    "tables": [
+      {
+        "title": "Từ 20 lên 60 nói thế nào?",
+        "columns": [
+          "Cách nói",
+          "Con số là",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "增加了",
+            "phần thêm",
+            "增加了四十\n增加了两倍"
+          ],
+          [
+            "增加到",
+            "kết quả",
+            "增加到六十\n增加到原来的三倍"
+          ],
+          [
+            "是…的",
+            "kết quả so với gốc",
+            "是原来的三倍"
+          ]
+        ]
+      },
+      {
+        "title": "两 và 二 trong số",
+        "columns": [
+          "Trường hợp",
+          "Dùng",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "trước 倍",
+            "thường là 两",
+            "两倍"
+          ],
+          [
+            "thập phân, phân số",
+            "二",
+            "二点五、三分之二"
+          ],
+          [
+            "đơn vị 两 (lạng)",
+            "1 两 = 50 克",
+            "一斤 = 十两 = 500 克"
+          ]
+        ]
+      }
     ],
     "examples": [
       {
@@ -402,20 +643,6 @@
         "text": "用了新技术以后，用水量减少了一半。",
         "pinyin": "Yòngle xīn jìshù yǐhòu, yòngshuǐliàng jiǎnshǎole yíbàn.",
         "translation": "Sau khi dùng công nghệ mới, lượng nước dùng giảm một nửa."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "增加了 và 增加到",
-        "text": "Từ 20 lên 60: **增加了四十** hoặc **增加了两倍** (phần thêm); **增加到六十** hoặc **增加到原来的三倍** (kết quả)."
-      },
-      {
-        "title": "两 và 二",
-        "text": "Trước 倍 thường nói **两倍**. Trong số thập phân, phân số thì đọc **二**: 二点五, 三分之二."
-      },
-      {
-        "title": "两 (lạng) của Trung Quốc",
-        "text": "**一两 = 50 克**, **一斤 = 十两 = 500 克**, **一千克 = 两斤**. \"Lạng\" tiếng Việt là 100 g nên đừng quy đổi theo thói quen."
       }
     ],
     "commonErrors": [
@@ -514,6 +741,52 @@
         "theoryTags": [
           "ZH-GR-NUMBERS-L19"
         ]
+      },
+      {
+        "id": "l19-tq-19",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "一个班有四十个学生，其中四分之一喜欢科学课。喜欢科学课的有几个？",
+        "options": [
+          "十个",
+          "四个",
+          "十四个",
+          "三十个"
+        ],
+        "answer": 0,
+        "optionNotes": {
+          "1": "4 là mẫu số, không phải số học sinh.",
+          "2": "Đọc nhầm 四分之一 thành một con số cộng ghép.",
+          "3": "30 là số còn lại."
+        },
+        "explanation": "**四分之一** = 1/4; 40 × 1/4 = 10.",
+        "theoryTags": [
+          "ZH-GR-NUMBERS-L19"
+        ]
+      },
+      {
+        "id": "l19-tq-20",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "一件东西原来两百块，价钱减少了百分之十。现在多少钱？",
+        "options": [
+          "十块",
+          "一百九十块",
+          "二十块",
+          "一百八十块"
+        ],
+        "answer": 3,
+        "optionNotes": {
+          "0": "10 không phải số tiền còn lại.",
+          "1": "Giảm 10% không phải giảm 10 tệ.",
+          "2": "20 tệ là số được giảm."
+        },
+        "explanation": "**减少了百分之十** = bớt 10% của 200 (20 tệ), còn 180 tệ.",
+        "theoryTags": [
+          "ZH-GR-NUMBERS-L19"
+        ]
       }
     ]
   },
@@ -529,23 +802,23 @@
     "forms": [
       {
         "label": "Khoa học, nghiên cứu",
-        "pattern": "科学 · 科技 · 技术 · 研究 · 调查 · 过程 · 材料 · 塑料 · 效果 · 作用"
+        "pattern": "科学、科技、技术、研究、调查、过程、材料、塑料、效果、作用"
       },
       {
         "label": "Dùng đồ vật",
-        "pattern": "使用 · 用来 · 用于 · 说明书 · 便于 · 有效 · 速度 · 快速"
+        "pattern": "使用、用来、用于、说明书、便于、有效、速度、快速"
       },
       {
         "label": "Đo lường",
-        "pattern": "克 · 千克 · 两 · 秒 · 倍 · 量 · 深"
+        "pattern": "克、千克、两、秒、倍、量、深"
       },
       {
         "label": "So sánh, phân loại",
-        "pattern": "相比 · 不如 · 区别 · 相同 · 同样 · 分为 · 其中 · 另 · 所有"
+        "pattern": "相比、不如、区别、相同、同样、分为、其中、另、所有"
       },
       {
         "label": "Trình bày tình hình",
-        "pattern": "例如 · 例子 · 举例 · 情况 · 普遍 · 普通 · 少见 · 原来"
+        "pattern": "例如、例子、举例、情况、普遍、普通、少见、原来"
       }
     ],
     "usage": [
@@ -555,6 +828,119 @@
       "**例如** đứng trước phần liệt kê; **举例** là hành động nêu ví dụ (举例说明); **例子** là danh từ (举个例子).",
       "**交** + thứ phải nộp: 交作业, 交钱, 交电费; **交朋友** là kết bạn.",
       "**待** (dāi) là ở lại một nơi: 在家待了一天."
+    ],
+    "tables": [
+      {
+        "title": "科学 · 科技 · 技术",
+        "columns": [
+          "Từ",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "科学",
+            "khoa học; hợp khoa học",
+            "科学研究"
+          ],
+          [
+            "科技",
+            "khoa học và công nghệ",
+            "科技发展"
+          ],
+          [
+            "技术",
+            "kỹ thuật, tay nghề",
+            "开车技术很好"
+          ]
+        ]
+      },
+      {
+        "title": "普通 và 普遍",
+        "columns": [
+          "Tiêu chí",
+          "普通",
+          "普遍"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "bình thường, không đặc biệt",
+            "phổ biến, rộng khắp"
+          ],
+          [
+            "Ví dụ",
+            "普通人",
+            "很普遍的问题"
+          ]
+        ]
+      },
+      {
+        "title": "相同 và 同样",
+        "columns": [
+          "Tiêu chí",
+          "相同",
+          "同样"
+        ],
+        "rows": [
+          [
+            "Vị trí hay gặp",
+            "làm vị ngữ",
+            "trước danh từ, đầu vế"
+          ],
+          [
+            "Ví dụ",
+            "看法相同",
+            "同样的问题"
+          ]
+        ]
+      },
+      {
+        "title": "用来 và 用于",
+        "columns": [
+          "Tiêu chí",
+          "用来",
+          "用于"
+        ],
+        "rows": [
+          [
+            "Theo sau",
+            "việc làm",
+            "lĩnh vực, mục đích"
+          ],
+          [
+            "Phong cách",
+            "thông dụng",
+            "văn viết"
+          ],
+          [
+            "Ví dụ",
+            "用来做饭",
+            "用于医学研究"
+          ]
+        ]
+      },
+      {
+        "title": "Ba cách dùng 原来",
+        "columns": [
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "ban đầu",
+            "原来的样子"
+          ],
+          [
+            "trước đây vốn",
+            "我原来住在北京。"
+          ],
+          [
+            "hóa ra",
+            "原来是你！"
+          ]
+        ]
+      }
     ],
     "examples": [
       {
@@ -578,31 +964,9 @@
         "translation": "Trong quá trình nghiên cứu, họ gặp nhiều khó khăn."
       },
       {
-        "text": "我原来不会用这台机器，看了说明书才会了。",
-        "pinyin": "Wǒ yuánlái bú huì yòng zhè tái jīqì, kànle shuōmíngshū cái huì le.",
-        "translation": "Ban đầu tôi không biết dùng máy này, đọc hướng dẫn mới biết."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "科学 / 科技 / 技术",
-        "text": "**科学**: khoa học, tri thức (còn là tính từ \"khoa học, hợp lý\"). **科技**: khoa học và công nghệ nói gộp. **技术**: kỹ thuật, tay nghề (开车技术很好)."
-      },
-      {
-        "title": "普通 / 普遍",
-        "text": "**普通** = bình thường, không đặc biệt (普通人). **普遍** = rộng khắp, nhiều nơi, nhiều người có (很普遍的问题)."
-      },
-      {
-        "title": "相同 / 同样",
-        "text": "**相同** hay làm vị ngữ: 看法相同. **同样** hay đứng trước danh từ (同样的问题), làm trạng ngữ hoặc mở đầu vế bổ sung (同样，……)."
-      },
-      {
-        "title": "用来 / 用于",
-        "text": "**用来 + việc làm** (用来做饭), thông dụng trong khẩu ngữ. **用于 + lĩnh vực, mục đích** (用于医学研究), văn viết."
-      },
-      {
-        "title": "原来",
-        "text": "Ba cách dùng: **ban đầu** (原来的样子), **trước đây vốn** (我原来住在北京), **hóa ra** (原来是你！)."
+        "text": "我原来不会用这台机器，看了说明书以后才会用。",
+        "pinyin": "Wǒ yuánlái bú huì yòng zhè tái jīqì, kànle shuōmíngshū yǐhòu cái huì yòng.",
+        "translation": "Ban đầu tôi không biết dùng máy này, đọc hướng dẫn xong mới biết dùng."
       }
     ],
     "commonErrors": [
@@ -727,6 +1091,28 @@
       "Đáp án đúng hay **diễn đạt lại**: 百分之五十 → 一半; A不如B快 → B比A快.",
       "Không dùng hiểu biết riêng; chỉ chọn điều đoạn văn cho biết."
     ],
+    "tables": [
+      {
+        "title": "Đoạn ngắn và đoạn dài",
+        "columns": [
+          "Tiêu chí",
+          "Câu 43–50",
+          "Câu 51–57"
+        ],
+        "rows": [
+          [
+            "Số câu hỏi",
+            "1 câu mỗi đoạn",
+            "2–3 câu mỗi đoạn"
+          ],
+          [
+            "Cách làm",
+            "đọc câu ★ rồi đọc cả đoạn",
+            "đọc hết câu hỏi, vừa đọc đoạn vừa tìm"
+          ]
+        ]
+      }
+    ],
     "examples": [
       {
         "text": "百分之五十的人，就是一半的人。",
@@ -745,12 +1131,6 @@
         "pinyin": "Shíjiān cóng shí fēnzhōng jiǎnshǎo dào wǔ fēnzhōng, shǎole yíbàn.",
         "translation": "Thời gian từ 10 phút giảm còn 5 phút, bớt một nửa.",
         "note": "减少到 cho biết kết quả."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "Đoạn ngắn và đoạn dài",
-        "text": "Đoạn ngắn (43–50) chỉ có một câu hỏi, nên đọc cả đoạn. Đoạn dài (51–57) có 2–3 câu hỏi, đọc hết các câu hỏi trước rồi vừa đọc đoạn vừa tìm."
       }
     ],
     "commonErrors": [

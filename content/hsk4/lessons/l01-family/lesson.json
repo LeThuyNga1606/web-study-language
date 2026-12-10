@@ -8,6 +8,174 @@
     "Làm **Đọc phần 1** theo 3 bước: xác định từ loại, tìm kết hợp từ, loại trừ (mỗi nhóm có 1 từ gây nhiễu).",
     "Viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về gia đình, bạn bè có lý do và ví dụ cụ thể."
   ],
+  "mindmap": {
+    "center": "Gia đình và bạn bè",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Người thân",
+            "children": [
+              "父母",
+              "孙子",
+              "亲戚",
+              "家长",
+              "老家"
+            ]
+          },
+          {
+            "text": "Lứa tuổi, giới tính",
+            "children": [
+              "儿童",
+              "青年",
+              "童年",
+              "男性",
+              "姑娘"
+            ]
+          },
+          {
+            "text": "Tình cảm, cuộc đời",
+            "children": [
+              "爱情",
+              "友谊",
+              "爱心",
+              "幸福",
+              "回忆"
+            ]
+          },
+          {
+            "text": "Hoạt động",
+            "children": [
+              "打招呼",
+              "陪",
+              "抱",
+              "聚会",
+              "约会"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Thán từ và phó từ",
+        "nodes": [
+          {
+            "text": "啊: đổi thanh thì đổi thái độ",
+            "children": [
+              "ā khen, á hỏi lại",
+              "ǎ nghi ngờ, à vỡ lẽ"
+            ]
+          },
+          {
+            "text": "嗯: tiếng đáp, đứng đầu câu",
+            "children": [
+              "ǹg đồng ý",
+              "ńg hỏi lại"
+            ]
+          },
+          {
+            "text": "Mức độ (không chồng 很)",
+            "children": [
+              "十分 + adj",
+              "更加 + adj hai âm tiết",
+              "稍微 + adj + 一点儿",
+              "尤其是…",
+              "多么…啊"
+            ]
+          },
+          {
+            "text": "故意: cố tình",
+            "children": [
+              "不是故意…的"
+            ]
+          },
+          {
+            "text": "互相 / 相互 + V",
+            "children": [
+              "chủ ngữ từ hai bên"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Mẫu câu",
+        "nodes": [
+          {
+            "text": "S 既 A 又 / 也 B",
+            "children": [
+              "hai ý ngang hàng",
+              "既不…也不…"
+            ]
+          },
+          {
+            "text": "S 不仅 / 不光 A，还 B",
+            "children": [
+              "cùng chủ ngữ: S đứng trước"
+            ]
+          },
+          {
+            "text": "不仅 S1 A，S2 也 B",
+            "children": [
+              "khác chủ ngữ"
+            ]
+          },
+          {
+            "text": "使 / 让 + người + V / adj",
+            "children": [
+              "bảo, cho phép: chỉ 让",
+              "不让 + người + V"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Đọc phần 1",
+        "nodes": [
+          {
+            "text": "Xác định từ loại",
+            "children": []
+          },
+          {
+            "text": "Tìm kết hợp từ, liên từ đi cặp",
+            "children": []
+          },
+          {
+            "text": "Loại trừ",
+            "children": [
+              "6 từ cho 5 chỗ"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lỗi cần tránh",
+        "nodes": [
+          {
+            "text": "Hán Việt đổi nghĩa",
+            "children": [
+              "家长: phụ huynh",
+              "童年: tuổi thơ",
+              "男性: nam giới"
+            ]
+          },
+          {
+            "text": "俩 không thêm 个",
+            "children": []
+          },
+          {
+            "text": "跟 + người + 打招呼",
+            "children": []
+          },
+          {
+            "text": "Không viết 帮助互相",
+            "children": [
+              "互相帮助"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Hãy nghĩ đến người trong gia đình (hoặc người bạn) mà bạn quý nhất. Người đó **vừa** thế nào **vừa** thế nào? Có việc gì họ làm **khiến** bạn cảm động? Thử trả lời bằng tiếng Việt trước, cuối bài bạn sẽ nói lại bằng tiếng Trung với **既…又…** và **让我…**.",
   "vocab": [
     {

@@ -616,6 +616,7 @@ export async function loadOfflinePack(slug: CourseSlug): Promise<OfflinePack> {
     `${base}/mock/placement`,
     `${base}/grammar`,
     `${base}/vocab`,
+    `${base}/pronunciation`,
     `${base}/mistakes`,
     `${base}/settings`,
     `${base}/menu`,

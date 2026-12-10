@@ -7,6 +7,160 @@
     "Nắm 55 từ về du lịch: giấy tờ, sân bay, chỗ ở, cảnh đẹp, gửi và nhận đồ.",
     "Nghe hiểu thông báo, lời kể về chuyến đi (**Nghe**) và viết, nói đoạn ngắn kể về một lần du lịch."
   ],
+  "mindmap": {
+    "center": "Du lịch",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Giấy tờ",
+            "children": [
+              "身份证",
+              "签证",
+              "国籍",
+              "使馆",
+              "证件"
+            ]
+          },
+          {
+            "text": "Sân bay, đi lại",
+            "children": [
+              "航班",
+              "安检",
+              "登机",
+              "降落",
+              "转机"
+            ]
+          },
+          {
+            "text": "Chỗ ở, đồ đạc",
+            "children": [
+              "旅馆",
+              "入住",
+              "背包",
+              "寄",
+              "快递"
+            ]
+          },
+          {
+            "text": "Đi chơi",
+            "children": [
+              "旅行",
+              "度假",
+              "参观",
+              "导游",
+              "拍"
+            ]
+          },
+          {
+            "text": "Cảnh, nơi chốn",
+            "children": [
+              "景点",
+              "景区",
+              "风景",
+              "首都",
+              "全球"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ngữ pháp",
+        "nodes": [
+          {
+            "text": "Số tròn chục + 来 + lượng từ",
+            "children": [
+              "十来天, 二十来个人",
+              "khác 十几个"
+            ]
+          },
+          {
+            "text": "说不定",
+            "children": [
+              "biết đâu, có khi",
+              "…也说不定"
+            ]
+          },
+          {
+            "text": "…，于是…",
+            "children": [
+              "thế là (việc đã làm)",
+              "lời khuyên thì dùng 所以"
+            ]
+          },
+          {
+            "text": "不是 A，而是 B",
+            "children": [
+              "bỏ A, chọn B",
+              "不是…就是…: một trong hai"
+            ]
+          },
+          {
+            "text": "（没）有什么（好）X的",
+            "children": [
+              "没什么好担心的",
+              "有什么好怕的？"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lỗi cần tránh",
+        "nodes": [
+          {
+            "text": "顺便 là tiện thể",
+            "children": [
+              "方便: thuận tiện"
+            ]
+          },
+          {
+            "text": "旅行 không mang tân ngữ",
+            "children": [
+              "去上海旅行"
+            ]
+          },
+          {
+            "text": "天 không cần 个",
+            "children": [
+              "十来天"
+            ]
+          },
+          {
+            "text": "Cuối mẫu 没什么好…的",
+            "children": [
+              "的, không phải 得"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Kỹ năng Nghe",
+        "nodes": [
+          {
+            "text": "Đọc trước 4 phương án",
+            "children": []
+          },
+          {
+            "text": "Bắt từ đặc trưng",
+            "children": [
+              "登机, 入住, 签证"
+            ]
+          },
+          {
+            "text": "Chú ý đổi ý",
+            "children": [
+              "不过, 而是, 于是, 说不定"
+            ]
+          },
+          {
+            "text": "Chọn rồi đọc trước câu sau",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Bạn nhớ nhất chuyến đi nào? Hãy thử trả lời bằng tiếng Trung: bạn đi **khoảng bao nhiêu ngày**, ở đó có **gì đáng xem**, và có chuyện gì bất ngờ khiến bạn phải **đổi kế hoạch**?",
   "vocab": [
     {

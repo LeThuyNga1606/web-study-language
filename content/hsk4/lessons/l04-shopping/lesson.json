@@ -8,6 +8,168 @@
     "Nắm 58 từ về mua sắm, giá cả, thanh toán, quần áo và đồ dùng; không nhầm **打折** (打八折 = còn 80%).",
     "Luyện **Nghe phần 1** (hội thoại ngắn về giá tiền, số lượng), viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về mua sắm."
   ],
+  "mindmap": {
+    "center": "Mua sắm, giá cả",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Giá cả",
+            "children": [
+              "价格",
+              "打折",
+              "降价",
+              "免费",
+              "收费"
+            ]
+          },
+          {
+            "text": "Thanh toán",
+            "children": [
+              "付",
+              "支付",
+              "结账",
+              "扫码",
+              "现金"
+            ]
+          },
+          {
+            "text": "Mua bán",
+            "children": [
+              "网购",
+              "顾客",
+              "商品",
+              "广告",
+              "质量"
+            ]
+          },
+          {
+            "text": "Quần áo",
+            "children": [
+              "毛衣",
+              "外套",
+              "皮鞋",
+              "袜子",
+              "帽子"
+            ]
+          },
+          {
+            "text": "Mặc, đội, cởi: 穿 / 戴 / 脱",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Lượng từ và phạm vi",
+        "nodes": [
+          {
+            "text": "打 / 袋 / 棵",
+            "children": [
+              "一打: 12",
+              "一袋纸巾",
+              "一棵树"
+            ]
+          },
+          {
+            "text": "台: máy móc; 幅: tranh",
+            "children": [
+              "一台电视",
+              "一幅画儿"
+            ]
+          },
+          {
+            "text": "共: tổng cộng; 全: đều, hết",
+            "children": []
+          },
+          {
+            "text": "光 / 仅 / 仅仅: chỉ",
+            "children": [
+              "花光了: hết sạch"
+            ]
+          },
+          {
+            "text": "至少: ít nhất",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Câu 把",
+        "nodes": [
+          {
+            "text": "把 + O + V + 了 + số lần / thời lượng",
+            "children": [
+              "看了两遍",
+              "检查了半天"
+            ]
+          },
+          {
+            "text": "把 + O + trạng ngữ + V",
+            "children": [
+              "别到处扔",
+              "往包里一放",
+              "帽子一戴就走"
+            ]
+          },
+          {
+            "text": "别 / 没 đứng trước 把",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Thái độ và lựa chọn",
+        "nodes": [
+          {
+            "text": "够 + adj + 的: … ghê",
+            "children": [
+              "够贵的",
+              "不够 + adj: chưa đủ"
+            ]
+          },
+          {
+            "text": "不怎么 + V / adj",
+            "children": [
+              "không lắm, ít khi",
+              "没怎么 (đã qua)"
+            ]
+          },
+          {
+            "text": "不是 A，就是 B: không A thì B",
+            "children": [
+              "khác 不是…而是…"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Nghe phần 1",
+        "nodes": [
+          {
+            "text": "Đọc trước 4 phương án",
+            "children": []
+          },
+          {
+            "text": "Ghi con số, đơn vị",
+            "children": [
+              "打八折 = trả 80%"
+            ]
+          },
+          {
+            "text": "Chú ý ý bị sửa lại",
+            "children": [
+              "可是, 不过"
+            ]
+          },
+          {
+            "text": "买 mua, 卖 bán: khác thanh điệu",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Lần gần nhất bạn mua đồ là mua gì, ở đâu: **cửa hàng** hay **trên mạng**? Bạn trả bằng tiền mặt hay quét mã? Hãy thử nói bằng tiếng Trung: \"Áo này **đắt ghê**!\", \"Tôi **không hay** đi dạo phố\" và \"Cuối tuần cô ấy **không đi dạo phố thì cũng** mua hàng online\".",
   "vocab": [
     {

@@ -8,6 +8,182 @@
     "Luyện **Viết P1** (看图，用词造句): nhìn tranh và dùng từ cho sẵn đặt một câu đúng, đủ ý.",
     "Viết đoạn văn **≥ 80 chữ** về một lần thuê nhà hoặc căn phòng của mình, và trả lời miệng câu hỏi về việc ở ký túc xá hay thuê nhà."
   ],
+  "mindmap": {
+    "center": "Nhà ở và việc nhà",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Nhà và vị trí",
+            "children": [
+              "厨房",
+              "客厅",
+              "厕所",
+              "院子",
+              "窗户"
+            ]
+          },
+          {
+            "text": "Thuê nhà",
+            "children": [
+              "租",
+              "出租",
+              "房东",
+              "房租",
+              "地址"
+            ]
+          },
+          {
+            "text": "Đồ dùng, sự cố",
+            "children": [
+              "家具",
+              "钥匙",
+              "镜子",
+              "桶",
+              "着火"
+            ]
+          },
+          {
+            "text": "Việc nhà",
+            "children": [
+              "收拾",
+              "整理",
+              "擦",
+              "修理",
+              "扔"
+            ]
+          },
+          {
+            "text": "Động tác",
+            "children": [
+              "挂",
+              "推",
+              "拉",
+              "抬",
+              "敲"
+            ]
+          },
+          {
+            "text": "Tính chất",
+            "children": [
+              "亮",
+              "轻",
+              "重",
+              "厚",
+              "空"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ngữ pháp",
+        "nodes": [
+          {
+            "text": "Lượng từ mượn",
+            "children": [
+              "一脸汗, 一手泥",
+              "一屋子人, 一桌子菜",
+              "两盒药 (đếm bình thường)"
+            ]
+          },
+          {
+            "text": "将 / 由 / 叫 / 让",
+            "children": [
+              "将 + vật + V = 把",
+              "việc + 由 + người + V",
+              "叫 / 让 + người gây ra"
+            ]
+          },
+          {
+            "text": "Bị động 叫 / 让",
+            "children": [
+              "vật + 叫/让 + người + V + 了",
+              "没, 别 đứng trước 叫 / 让"
+            ]
+          },
+          {
+            "text": "Bổ ngữ khả năng",
+            "children": [
+              "V得了 / V不了",
+              "吃不了这么多",
+              "Không dùng với 把"
+            ]
+          },
+          {
+            "text": "X就X（点儿）吧",
+            "children": [
+              "贵就贵点儿吧",
+              "搬就搬吧"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lỗi cần tránh",
+        "nodes": [
+          {
+            "text": "Thừa 个 trước lượng từ mượn",
+            "children": [
+              "“一个脸汗” → 一脸汗"
+            ]
+          },
+          {
+            "text": "Bị động thiếu người gây ra",
+            "children": [
+              "“叫拿走了” → 叫人拿走了"
+            ]
+          },
+          {
+            "text": "Câu 将 để động từ trơ trọi",
+            "children": [
+              "“请将门关” → 请将门关上"
+            ]
+          },
+          {
+            "text": "Sai trật tự bổ ngữ",
+            "children": [
+              "“吃了不” → 吃不了"
+            ]
+          },
+          {
+            "text": "Cặp dễ nhầm",
+            "children": [
+              "掉 / 扔：rơi / chủ động vứt",
+              "修 / 修理：修理 trang trọng hơn",
+              "空：rỗng / rảnh, đổi thanh điệu",
+              "收拾 = dọn dẹp, không phải thu thập"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Kỹ năng Viết P1",
+        "nodes": [
+          {
+            "text": "Xác định từ loại của từ cho sẵn",
+            "children": []
+          },
+          {
+            "text": "Nhìn tranh: ai, ở đâu, làm gì",
+            "children": []
+          },
+          {
+            "text": "Khung câu an toàn",
+            "children": [
+              "S + 正在 + V + O",
+              "S + 把 + O + V + …",
+              "S + 很 + Adj"
+            ]
+          },
+          {
+            "text": "Soát: đúng từ, lượng từ, dấu câu",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Bạn muốn thuê một căn phòng. Phòng thứ nhất rẻ nhưng xa trường, phòng thứ hai gần trường nhưng đắt. Bạn chọn phòng nào? Nếu muốn nói \"**đắt thì đắt vậy**\", \"đồ này **một mình tôi chuyển không nổi**\" hay \"chìa khóa **bị em trai lấy đi rồi**\" thì tiếng Trung nói thế nào?",
   "vocab": [
     {

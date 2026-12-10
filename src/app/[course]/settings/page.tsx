@@ -27,7 +27,7 @@ async function SettingsPageContent({ params }: PageProps<"/[course]/settings">) 
       <div className="flex flex-col gap-4">
         <CourseSettingsPanel courseId={COURSES[course].id} />
         <VoicePanel courseId={COURSES[course].id} />
-        <OfflinePanel pack={pack} />
+        <OfflinePanel courseId={COURSES[course].id} pack={pack} />
         <AccountPanel />
         <BackupPanel />
         <ResetPanel courseId={COURSES[course].id} courseName={info.name} />

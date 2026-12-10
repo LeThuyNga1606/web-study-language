@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { CloudDownload, CloudOff, Download, LogOut, RefreshCw, Trash2, Upload, Volume2 } from "lucide-react";
-import { DEFAULT_VOICE, VOICE_COURSE_ID, VOICE_OPTIONS, voiceSrc } from "@/lib/audio/voices";
+import { DEFAULT_VOICE, VOICE_COURSES, voiceSrc } from "@/lib/audio/voices";
 import { COURSES } from "@/lib/courses";
 import { clearPack, downloadPack, offlineSupported, packStatus, type Pack, type PackProgress, type PackStatus } from "@/lib/offline/pack";
 import { updateSettings, useSettings } from "@/lib/store/actions";
@@ -79,9 +79,6 @@ export function CourseSettingsPanel({ courseId }: { courseId: string }) {
   );
 }
 
-/** Đoạn hội thoại dùng để nghe thử từng giọng. */
-const VOICE_SAMPLE = "/audio/vstep/vstep-l2-01.mp3";
-
 export function VoicePanel({ courseId }: { courseId: string }) {
   const s = useSettings(courseId);
   const player = useRef<HTMLAudioElement | null>(null);
@@ -90,14 +87,17 @@ export function VoicePanel({ courseId }: { courseId: string }) {
 
   useEffect(() => () => player.current?.pause(), []);
 
-  if (courseId !== VOICE_COURSE_ID || !s) return null;
+  const course = VOICE_COURSES[courseId];
+  if (!course || !s) return null;
   const current = s.voice ?? DEFAULT_VOICE;
+
+  const sample = course.sample;
 
   function preview(id: string) {
     player.current?.pause();
     setMsg(null);
     if (playing === id) return setPlaying(null);
-    const a = new Audio(voiceSrc(VOICE_SAMPLE, id));
+    const a = new Audio(voiceSrc(sample, id));
     player.current = a;
     a.onended = () => setPlaying(null);
     setPlaying(id);
@@ -112,7 +112,7 @@ export function VoicePanel({ courseId }: { courseId: string }) {
     <Panel title="Giọng đọc bài Nghe">
       <fieldset className="flex flex-col gap-2">
         <legend className="sr-only">Chọn giọng đọc</legend>
-        {VOICE_OPTIONS.map((v) => (
+        {course.options.map((v) => (
           <div key={v.id} className={`flex items-center gap-2 rounded-xl border-2 px-3 py-2 ${current === v.id ? "border-accent bg-accent-soft/50" : "border-border"}`}>
             <label className="flex flex-1 cursor-pointer items-center gap-3">
               <input type="radio" name="voice" checked={current === v.id} onChange={() => updateSettings(courseId, { voice: v.id })} className="accent-[var(--accent)]" />
@@ -223,9 +223,9 @@ export function AccountPanel() {
   );
 }
 
-export function OfflinePanel({ pack: basePack }: { pack: Pack }) {
+export function OfflinePanel({ courseId, pack: basePack }: { courseId: string; pack: Pack }) {
   // chỉ tải bộ audio của giọng đang chọn
-  const voice = useSettings(VOICE_COURSE_ID)?.voice;
+  const voice = useSettings(courseId)?.voice;
   const pack = useMemo(() => ({ ...basePack, audio: basePack.audio.map((u) => voiceSrc(u, voice)) }), [basePack, voice]);
   const [status, setStatus] = useState<PackStatus | null>(null);
   const [progress, setProgress] = useState<PackProgress | null>(null);

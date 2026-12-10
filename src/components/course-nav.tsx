@@ -9,6 +9,7 @@ import {
   CircleAlert,
   House,
   Languages,
+  AudioLines,
   LayoutDashboard,
   Menu,
   Mic,
@@ -30,6 +31,7 @@ const ICONS: Record<NavKey, LucideIcon> = {
   mock: Timer,
   grammar: BookMarked,
   vocab: Languages,
+  pronunciation: AudioLines,
   mistakes: CircleAlert,
   settings: Settings,
 };

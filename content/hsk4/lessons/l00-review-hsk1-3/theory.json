@@ -7,61 +7,41 @@
     "title": "了 / 过 / 着: hoàn thành, từng trải, đang giữ trạng thái",
     "anchor": "le-guo-zhe",
     "summary": "**了**: hành động hoàn thành hoặc tình hình thay đổi. **过**: đã từng. **着**: trạng thái đang duy trì. Không chữ nào là dấu hiệu \"thì quá khứ\".",
-    "intro": "Người Việt hay đổi mọi chữ \"đã\" thành 了. Thực ra ba trợ từ đứng sau động từ này nhìn vào ba điều khác nhau: **了** – việc đã xong / tình hình đã khác; **过** – kinh nghiệm; **着** – trạng thái đang kéo dài.",
+    "intro": "Người Việt hay đổi mọi chữ \"đã\", \"đang\" thành 了, 在 hoặc 着. Thực ra ba trợ từ đứng sau động từ này không chỉ **thời gian** (quá khứ, hiện tại) mà chỉ **cách nhìn sự việc**: **了** là việc đã xảy ra, đã xong hoặc tình hình đã khác; **过** là kinh nghiệm \"đã từng\"; **着** là trạng thái đang giữ nguyên. Vì vậy 了 vẫn dùng được cho tương lai (下了课就走), còn việc thường làm trong quá khứ lại không cần 了. Muốn chọn đúng, hãy hỏi: mình đang **báo một sự việc**, **kể trải nghiệm** hay **tả một trạng thái**?",
     "forms": [
       {
-        "label": "Hoàn thành",
-        "pattern": "S + V + 了 + số lượng / định ngữ + O"
+        "label": "了 sau động từ — hành động đã xong",
+        "pattern": "(+) S + V + 了 + số lượng / định ngữ + O → 我买了两本书。 · (−) S + 没(有) + V + O (bỏ 了) → 我没买书。 · (?) S + V + O + 了吗 / 了没有 → 你买书了吗？"
       },
       {
-        "label": "Thay đổi",
-        "pattern": "Câu + 了"
+        "label": "了 cuối câu — tình hình đã thay đổi",
+        "pattern": "(+) Câu + 了 → 下雨了。 · Không còn như trước: 不 + V / tính từ + 了 → 我不去了。 · Chưa thay đổi: 还没(有) + V + 呢 → 还没下雨呢。"
       },
       {
-        "label": "Đến giờ vẫn tiếp diễn",
-        "pattern": "S + V + 了 + thời lượng + (O) + 了"
+        "label": "Hai 了 và \"xong A rồi B\"",
+        "pattern": "Đến giờ vẫn tiếp diễn: S + V + 了 + thời lượng + (O) + 了 → 我学了三年汉语了。 · Xong A rồi B: V1 + 了 + O1 + 就 + V2 → 我吃了饭就走。"
       },
       {
-        "label": "Xong A rồi B",
-        "pattern": "V1 + 了 + O1 + 就 + V2"
+        "label": "过 — đã từng",
+        "pattern": "(+) S + V + 过 + O → 我去过北京。 · (−) S + (从来)没(有) + V + 过 + O → 我没去过北京。 · (?) S + V + 过 + O + 吗 / 没有 → 你去过北京没有？"
       },
       {
-        "label": "Phủ định, hỏi",
-        "pattern": "没(有) + V ；V + 了 + 没有？"
+        "label": "着 — trạng thái đang giữ",
+        "pattern": "(+) S / nơi chốn + V + 着 + (O) → 墙上挂着一张画儿。 · (−) 没(有) + V + 着 → 门没开着。 · (?) V + 着 + 吗 / 没有 → 灯开着吗？"
       },
       {
-        "label": "Từng trải",
-        "pattern": "S + V + 过 + O"
-      },
-      {
-        "label": "Chưa từng",
-        "pattern": "S + (从来)没(有) + V + 过 + O"
-      },
-      {
-        "label": "Trạng thái (着)",
-        "pattern": "Nơi chốn / S + V + 着 + (O)"
-      },
-      {
-        "label": "Làm kèm",
-        "pattern": "V1 + 着 + (O1) + V2"
-      },
-      {
-        "label": "Phủ định của 着",
-        "pattern": "没(有) + V + 着"
+        "label": "V1 + 着 + V2 — làm kèm theo cách nào",
+        "pattern": "S + V1 + 着 + (O1) + V2 → 他听着音乐跑步。 · Phủ định cách làm: 没 + V1 + 着 + V2 → 他没打着伞走。"
       }
     ],
     "usage": [
-      "**了 sau động từ**: tân ngữ thường có số lượng hoặc định ngữ (买了**两本**书). Tân ngữ trơn thì thêm vế sau hoặc 了 cuối câu (我吃了饭就去 / 我吃饭了).",
-      "**了 cuối câu**: trạng thái mới (下雨了, 我不去了 = đổi ý không đi nữa).",
-      "**Không dùng 了** với thói quen (经常, 每天, 以前常常), với động từ trạng thái (是, 喜欢, 觉得, 希望) khi kể bình thường.",
-      "Phủ định hành động đã xảy ra dùng **没**, và **bỏ 了**: 我没去。 \"Chưa\" dùng **还没(有)…呢**.",
-      "Muốn nhấn **thời gian, nơi chốn, cách thức** của việc đã xảy ra thì dùng **是…的**, không dùng 了: 你是怎么来的？",
-      "**过** thường đi với 以前, 从来, 次, 遍: 我去过两次.",
-      "Phủ định giữ nguyên **过**: 我**没**吃**过**. Không dùng 不.",
-      "**着** diễn tả kết quả còn giữ (门开着, 墙上挂着画) hoặc tư thế (坐着, 站着).",
-      "**V1着 V2**: làm V2 trong tư thế / cách thức V1: 笑着说, 听着音乐跑步.",
-      "Hành động **đang diễn ra** dùng **在 / 正在 + V**, có thể thêm 着…呢: 他正在打着电话呢.",
-      "Động từ có bổ ngữ (看完, 走进) **không** thêm 着."
+      "① **V + 了** báo hành động đã hoàn thành. Tân ngữ thường có số lượng hoặc định ngữ: 我看了**一个**电影。 (Tôi đã xem một bộ phim.) Tân ngữ trơn thì thêm vế sau hoặc 了 cuối câu: 我吃了饭就去。 / 我吃饭了。",
+      "② **Câu + 了** báo một trạng thái mới: 天黑了。 (Trời tối rồi.) 我不去了。 (Tôi không đi nữa, tức là đổi ý.)",
+      "③ **Không dùng 了** cho thói quen (经常, 每天, 以前常常) và thường không dùng khi kể trạng thái (是, 喜欢, 觉得, 希望): 以前我常常去那儿。 (Trước đây tôi hay đến đó.)",
+      "④ **过** kể kinh nghiệm, hay đi với 以前, 从来, 次: 我吃过两次饺子。 (Tôi đã từng ăn sủi cảo hai lần.) Phủ định giữ 过: 我从来没喝过酒。 (Tôi chưa uống rượu bao giờ.)",
+      "⑤ **着** tả kết quả còn giữ lại hoặc tư thế: 门开着。 (Cửa đang mở.) 他在那儿坐着。 (Anh ấy đang ngồi đó.)",
+      "⑥ Hành động **đang làm** dùng **在 / 正在 + V**, có thể thêm 呢: 他正在打电话呢。 (Anh ấy đang gọi điện.) Động từ đã có bổ ngữ (看完, 走进) không thêm 着.",
+      "⑦ Việc đã xảy ra, muốn hỏi hay nhấn **thời gian, nơi chốn, cách thức** thì dùng **是…的**: 你是怎么来的？ (Bạn đến bằng gì?)"
     ],
     "examples": [
       {
@@ -117,26 +97,103 @@
         "translation": "Trên bàn đang để một quyển từ điển."
       }
     ],
-    "contrasts": [
+    "contrasts": [],
+    "tables": [
       {
-        "title": "看了三天 / 看了三天了",
-        "text": "**我看了三天**: đã xem ba ngày (nay thường không xem nữa). **我看了三天了**: đã xem được ba ngày và còn tiếp."
+        "title": "了, 过, 着 khác nhau thế nào",
+        "columns": [
+          "Tiêu chí",
+          "了",
+          "过",
+          "着"
+        ],
+        "rows": [
+          [
+            "Nói về",
+            "việc đã xong, tình hình đổi",
+            "kinh nghiệm đã từng",
+            "trạng thái đang giữ"
+          ],
+          [
+            "Ví dụ",
+            "我看了那本书。",
+            "我看过那本书。",
+            "他拿着那本书。"
+          ],
+          [
+            "Nghĩa",
+            "tôi đã đọc cuốn đó",
+            "tôi từng đọc cuốn đó",
+            "anh ấy đang cầm cuốn đó"
+          ],
+          [
+            "Phủ định",
+            "没看\n(bỏ 了)",
+            "没看过\n(giữ 过)",
+            "没拿着"
+          ],
+          [
+            "Dấu hiệu",
+            "昨天, 已经, 就",
+            "以前, 从来, 次",
+            "一直, 呢"
+          ]
+        ]
       },
       {
-        "title": "没 / 不",
-        "text": "**没去**: đã không đi / chưa đi (sự việc). **不去**: không muốn đi, sẽ không đi (ý định, thói quen)."
+        "title": "没 hay 不",
+        "columns": [
+          "Tiêu chí",
+          "没(有)",
+          "不"
+        ],
+        "rows": [
+          [
+            "Phủ định",
+            "sự việc chưa / đã không xảy ra",
+            "ý muốn, thói quen, tính chất"
+          ],
+          [
+            "Ví dụ",
+            "他昨天没来。",
+            "他明天不来。"
+          ],
+          [
+            "Với 过, 着",
+            "没去过\n没开着",
+            "không dùng"
+          ]
+        ]
       },
       {
-        "title": "了 / 是…的",
-        "text": "**他来了**: báo tin anh ấy đã đến. **他是昨天来的**: đã biết anh ấy đến, muốn nói rõ đến **khi nào**."
-      },
-      {
-        "title": "去过 / 去了",
-        "text": "**他去过上海**: từng đến, giờ không còn ở đó. **他去了上海**: đã đi Thượng Hải, có thể vẫn đang ở đó."
-      },
-      {
-        "title": "穿着 / 在穿",
-        "text": "**她穿着红衣服**: đang mặc trên người (trạng thái). **她在穿衣服**: đang thực hiện động tác mặc."
+        "title": "Các cặp hay nhầm",
+        "columns": [
+          "Cặp",
+          "Câu thứ nhất",
+          "Câu thứ hai"
+        ],
+        "rows": [
+          [
+            "Một 了 / hai 了",
+            "我看了三天。\nđã xem ba ngày, nay thường đã dừng",
+            "我看了三天了。\nxem được ba ngày, còn tiếp"
+          ],
+          [
+            "过 / 了",
+            "他去过上海。\ntừng đến, giờ không ở đó",
+            "他去了上海。\nđã đi, có thể còn ở đó"
+          ],
+          [
+            "了 / 是…的",
+            "他来了。\nbáo tin đã đến",
+            "他是昨天来的。\nnói rõ đến khi nào"
+          ],
+          [
+            "着 / 在",
+            "她穿着红衣服。\ntrạng thái: đang mặc trên người",
+            "她在穿衣服。\nđộng tác: đang mặc vào"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -214,7 +271,8 @@
         "prompt": "我以前从来没看___这么漂亮的地方。",
         "accepted": [
           "过",
-          "见过"
+          "见过",
+          "到过"
         ],
         "explanation": "**从来没 + V + 过**: chưa từng có kinh nghiệm đó.",
         "theoryTags": [
@@ -243,6 +301,42 @@
         "theoryTags": [
           "ZH-GR-LE-GUO-ZHE-L00"
         ]
+      },
+      {
+        "id": "l00-tq-17",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "他是什么时候走___？我怎么不知道？",
+        "options": [
+          "了",
+          "过",
+          "的",
+          "着"
+        ],
+        "answer": 2,
+        "explanation": "Hỏi **thời điểm** của việc đã xảy ra dùng khuôn **是…的**.",
+        "theoryTags": [
+          "ZH-GR-LE-GUO-ZHE-L00"
+        ]
+      },
+      {
+        "id": "l00-tq-18",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "下面哪个句子是正确的？",
+        "options": [
+          "我昨天没看了电视。",
+          "我没看过这个电影。",
+          "以前我每天都去了公园。",
+          "他不去过中国。"
+        ],
+        "answer": 1,
+        "explanation": "**没 + V + 过** là phủ định kinh nghiệm. Câu có 没 không thêm 了, thói quen không dùng 了, và kinh nghiệm không phủ định bằng 不.",
+        "theoryTags": [
+          "ZH-GR-LE-GUO-ZHE-L00"
+        ]
       }
     ]
   },
@@ -254,40 +348,35 @@
     "title": "Bổ ngữ cơ bản: kết quả, xu hướng, trạng thái, số lượng",
     "anchor": "bo-ngu-co-ban",
     "summary": "Tiếng Trung đặt kết quả, hướng, mức độ và thời lượng **sau động từ**: 看完, 走进来, 说得好, 等了一个小时.",
-    "intro": "Bổ ngữ là phần bổ sung đứng sau động từ. Đây là nền của HSK 3 và là chỗ hay sai nhất khi viết câu.",
+    "intro": "Tiếng Việt nói \"nghe **hiểu**\", \"đi **vào**\", \"hát **hay**\", \"đợi **một tiếng**\". Tiếng Trung cũng đặt phần bổ sung này **sau động từ** và gọi là **bổ ngữ**. Chỉ nói động từ trơn (看, 找) mới là có làm, chưa biết kết quả; thêm bổ ngữ (看完, 找到) mới biết làm đến đâu. Điều khó nhất là **vị trí của tân ngữ**: mỗi loại bổ ngữ xếp một kiểu.",
     "forms": [
       {
-        "label": "Kết quả",
-        "pattern": "V + 完 / 到 / 见 / 懂 / 好 / 错 / 干净"
+        "label": "Bổ ngữ kết quả (完, 到, 见, 懂, 好, 错…)",
+        "pattern": "(+) S + V + kết quả + 了 + O → 我看完了这本书。 · (−) S + 没(有) + V + kết quả + O → 我没听懂他的话。 · (?) S + V + kết quả + O + 了吗 / 没有 → 你找到手机了吗？"
       },
       {
-        "label": "Xu hướng",
-        "pattern": "V + (上 / 下 / 进 / 出 / 回 / 过 / 起) + 来 / 去"
+        "label": "Bổ ngữ xu hướng (上, 下, 进, 出, 回… + 来 / 去)",
+        "pattern": "(+) S + V + hướng + 来 / 去 → 他走进来了。 · Có nơi chốn: V + hướng + nơi chốn + 来 / 去 → 他走进教室来了。 · (−) S + 没 + V + hướng + 来 / 去 → 他没跑回来。"
       },
       {
-        "label": "Trạng thái",
-        "pattern": "V + 得 + phó từ + tính từ"
+        "label": "Bổ ngữ trạng thái (得)",
+        "pattern": "(+) S + V + 得 + phó từ + tính từ → 她唱得很好。 · (−) S + V + 得 + 不 + tính từ → 她唱得不好。 · (?) S + V + 得 + tính từ + 不 + tính từ → 她唱得好不好？ · Có tân ngữ: S + V + O + V + 得 + tính từ → 她唱歌唱得很好。"
       },
       {
-        "label": "Có tân ngữ",
-        "pattern": "V + O + V + 得 + tính từ"
+        "label": "Bổ ngữ khả năng",
+        "pattern": "(+) V + 得 + kết quả / hướng → 我听得懂。 · (−) V + 不 + kết quả / hướng → 我听不懂。 · (?) V + 得 + kết quả + V + 不 + kết quả → 你听得懂听不懂？"
       },
       {
-        "label": "Khả năng",
-        "pattern": "V + 得 / 不 + kết quả, xu hướng"
-      },
-      {
-        "label": "Thời lượng, số lần",
-        "pattern": "V + 了 / 过 + thời lượng, số lần + (的) + O"
+        "label": "Bổ ngữ thời lượng, số lần",
+        "pattern": "S + V + 了 / 过 + thời lượng, số lần + (的) + O → 我学了两年汉语。 · Tân ngữ chỉ người: V + 过 + người + số lần → 我找过他两次。 · Lặp động từ: S + V + O + V + 了 + thời lượng → 我学汉语学了两年。"
       }
     ],
     "usage": [
-      "Bổ ngữ **kết quả** dính liền động từ; 了 đứng sau bổ ngữ (看**完了**). Phủ định bằng **没**: 没听懂.",
-      "Tân ngữ **chỉ nơi chốn** đứng **trước 来 / 去**: 回**家**去, 走进**教室**来 (không nói 回去家).",
-      "Bổ ngữ **trạng thái** có tân ngữ thì lặp động từ: 他**打**篮球**打**得很好, hoặc nói 他篮球打得很好.",
-      "Phủ định bổ ngữ trạng thái đặt **不** sau 得: 说得**不**好.",
-      "Bổ ngữ **khả năng**: 听得懂 (nghe hiểu được), 听不懂 (nghe không hiểu). Dạng 得了 / 不了 học kỹ ở bài nhà ở.",
-      "Thời lượng, số lần: 学了**两年**汉语, 去过**三次**; tân ngữ là đại từ chỉ người đứng trước: 找过**他**两次."
+      "① **Kết quả** dính liền động từ, 了 đứng sau bổ ngữ: 我做完了作业。 (Tôi làm xong bài rồi.) Phủ định bằng **没**: 我还没做完。 (Tôi chưa làm xong.)",
+      "② **Xu hướng**: tân ngữ **nơi chốn** đứng trước 来 / 去: 他回家去了。 (Anh ấy về nhà rồi.)",
+      "③ **Trạng thái** đánh giá một hành động; phủ định đặt **不 sau 得**: 他跑得不快。 (Anh ấy chạy không nhanh.)",
+      "④ **Khả năng** nói làm được hay không do điều kiện, năng lực: 字太小，我看不清楚。 (Chữ nhỏ quá, tôi nhìn không rõ.) Dạng 得了 / 不了 học kỹ ở bài nhà ở.",
+      "⑤ **Thời lượng, số lần** đứng sau động từ: 我们等了半个小时。 (Chúng tôi đợi nửa tiếng.) 这本书我看过两遍。 (Cuốn này tôi đọc hai lượt rồi.)"
     ],
     "examples": [
       {
@@ -314,20 +403,74 @@
         "text": "我等了你半个小时。",
         "pinyin": "Wǒ děngle nǐ bàn ge xiǎoshí.",
         "translation": "Tôi đợi bạn nửa tiếng."
+      },
+      {
+        "text": "我没找到你说的那本词典。",
+        "pinyin": "Wǒ méi zhǎodào nǐ shuō de nà běn cídiǎn.",
+        "translation": "Tôi không tìm thấy quyển từ điển bạn nói."
       }
     ],
-    "contrasts": [
+    "contrasts": [],
+    "tables": [
       {
-        "title": "找 / 找到",
-        "text": "**找** là đi tìm (hành động), **找到** là tìm thấy. Tương tự: 看 / 看见, 听 / 听见, 睡 / 睡着 (ngủ được)."
+        "title": "Bốn nhóm bổ ngữ",
+        "columns": [
+          "Bổ ngữ",
+          "Trả lời câu hỏi",
+          "Phủ định",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Kết quả",
+            "làm xong, trúng chưa",
+            "没 + V + kết quả",
+            "没看见"
+          ],
+          [
+            "Xu hướng",
+            "chuyển động về đâu",
+            "没 + V + hướng",
+            "没走进来"
+          ],
+          [
+            "Trạng thái",
+            "làm thế nào",
+            "V + 得 + 不…",
+            "写得不好"
+          ],
+          [
+            "Thời lượng, số lần",
+            "bao lâu, mấy lần",
+            "thời lượng + 没 + V",
+            "三天没睡觉"
+          ]
+        ]
       },
       {
-        "title": "没听懂 / 听不懂",
-        "text": "**没听懂**: lần vừa rồi không hiểu. **听不懂**: không đủ khả năng để hiểu."
-      },
-      {
-        "title": "得 trạng thái / 得 khả năng",
-        "text": "**他写得很清楚**: bổ ngữ trạng thái (đã viết, và viết rõ). **你看得清楚吗？**: bổ ngữ khả năng (có nhìn rõ được không); phủ định là **看不清楚**."
+        "title": "Cặp hay nhầm",
+        "columns": [
+          "Tiêu chí",
+          "Câu thứ nhất",
+          "Câu thứ hai"
+        ],
+        "rows": [
+          [
+            "Động từ trơn / có kết quả",
+            "我找手机了。\nđã đi tìm",
+            "我找到手机了。\nđã tìm thấy"
+          ],
+          [
+            "没听懂 / 听不懂",
+            "我没听懂。\nlần vừa rồi không hiểu",
+            "我听不懂。\nkhông đủ khả năng hiểu"
+          ],
+          [
+            "得 trạng thái / 得 khả năng",
+            "他写得很清楚。\nđã viết, và viết rõ",
+            "你看得清楚吗？\ncó nhìn rõ được không"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -350,6 +493,11 @@
         "wrong": "我学汉语两年了学。",
         "right": "我学汉语学了两年了。",
         "explain": "Thời lượng đứng sau động từ; có tân ngữ thì lặp động từ trước thời lượng."
+      },
+      {
+        "wrong": "他唱歌得很好。",
+        "right": "他唱歌唱得很好。",
+        "explain": "得 không đứng sau tân ngữ; có tân ngữ thì lặp động từ rồi mới thêm 得."
       }
     ],
     "examTip": "**Viết phần 1**: tranh người đã làm xong việc gì thì dùng bổ ngữ kết quả (洗干净了, 找到了); tả ai làm giỏi / nhanh thì dùng **得**. Một câu ngắn có bổ ngữ đúng an toàn hơn câu dài mà sai.",
@@ -399,6 +547,38 @@
         "theoryTags": [
           "ZH-GR-COMPLEMENT-L00"
         ]
+      },
+      {
+        "id": "l00-tq-19",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "黑板上的字太小了，我坐在后边看___清楚。",
+        "accepted": [
+          "不"
+        ],
+        "explanation": "Bổ ngữ khả năng phủ định: **V + 不 + kết quả** (看不清楚).",
+        "theoryTags": [
+          "ZH-GR-COMPLEMENT-L00"
+        ]
+      },
+      {
+        "id": "l00-tq-20",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "下面哪个句子是正确的？",
+        "options": [
+          "他跑回去家了。",
+          "他跑家回去了。",
+          "他跑回家去了。",
+          "他回跑家去了。"
+        ],
+        "answer": 2,
+        "explanation": "Tân ngữ **nơi chốn** đứng sau động từ + hướng và **trước 去**: 跑回家去.",
+        "theoryTags": [
+          "ZH-GR-COMPLEMENT-L00"
+        ]
       }
     ]
   },
@@ -410,39 +590,39 @@
     "title": "So sánh với 比, 没有, 跟…一样",
     "anchor": "so-sanh-bi",
     "summary": "**A 比 B + tính từ**; mức chênh lệch đặt **sau** tính từ. Không dùng 很, 非常, 太 trong câu 比.",
-    "intro": "Tiếng Việt nói \"tôi cao **hơn** anh **rất nhiều**\"; tiếng Trung đặt **比 + đối tượng** trước tính từ, còn mức độ đặt sau.",
+    "intro": "Tiếng Việt nói \"tôi cao **hơn** anh **nhiều lắm**\": tính từ đứng trước, đối tượng so sánh đứng sau. Tiếng Trung đưa **比 + đối tượng lên trước tính từ**, còn mức chênh lệch đứng **sau** tính từ. Vì câu 比 đã mang nghĩa so sánh nên không thêm 很, 非常 hay 太. Muốn nói \"không bằng\" thì dùng 没有, muốn nói \"bằng, giống\" thì dùng 跟…一样.",
     "forms": [
       {
         "label": "Hơn",
-        "pattern": "A 比 B + Adj"
+        "pattern": "(+) A + 比 + B + tính từ → 他比我高。 · (−) A + 不比 + B + tính từ (phản bác) → 他不比我高。 · (?) A + 比 + B + tính từ + 吗 → 他比你高吗？"
       },
       {
         "label": "Hơn bao nhiêu",
-        "pattern": "A 比 B + Adj + 一点儿 / 一些 / 多了 / 得多 / số lượng"
+        "pattern": "Chút ít: A + 比 + B + tính từ + 一点儿 / 一些 → 今天比昨天热一点儿。 · Nhiều: A + 比 + B + tính từ + 多了 / 得多 → 今天比昨天热多了。 · Con số: A + 比 + B + tính từ + số lượng → 哥哥比我大两岁。"
       },
       {
-        "label": "Còn hơn",
-        "pattern": "A 比 B + 更 / 还 + Adj"
+        "label": "Còn hơn nữa",
+        "pattern": "A + 比 + B + 更 / 还 + tính từ → 西瓜比苹果更便宜。"
       },
       {
-        "label": "Làm gì hơn",
-        "pattern": "A 比 B + 早 / 晚 / 多 / 少 + V + số lượng"
+        "label": "Làm gì sớm, muộn, nhiều, ít hơn",
+        "pattern": "A + 比 + B + 早 / 晚 / 多 / 少 + V + số lượng → 她比我早来十分钟。 · Với bổ ngữ trạng thái: A + 比 + B + V + 得 + tính từ → 他比我跑得快。"
       },
       {
         "label": "Không bằng",
-        "pattern": "A 没有 B + (这么 / 那么) + Adj"
+        "pattern": "(−) A + 没有 + B + (这么 / 那么) + tính từ → 我没有他那么高。 · (?) A + 有 + B + (这么 / 那么) + tính từ + 吗 → 你有他那么高吗？"
       },
       {
-        "label": "Bằng",
-        "pattern": "A 跟 B 一样 + (Adj)"
+        "label": "Bằng, giống",
+        "pattern": "(+) A + 跟 + B + 一样 + (tính từ) → 我的书包跟你的一样大。 · (−) A + 跟 + B + 不一样 → 这个跟那个不一样。 · (?) A + 跟 + B + 一样 + (tính từ) + 吗 → 这个跟那个一样贵吗？"
       }
     ],
     "usage": [
-      "Trước tính từ chỉ được thêm **更 / 还**, không thêm 很 / 非常 / 最.",
-      "Chênh lệch ít: **一点儿**; chênh nhiều: **多了 / 得多**; cụ thể: **大两岁, 贵十块**.",
-      "Phủ định thường dùng nhất là **A 没有 B + Adj** (A không bằng B). **不比** nghĩa là \"không hơn đâu\", dùng để phản bác.",
-      "**越来越 + Adj** dùng khi một đối tượng tự thay đổi theo thời gian, không đi với 比.",
-      "Với động từ có bổ ngữ: 他比我跑得快 hoặc 他跑得比我快."
+      "① Trước tính từ chỉ thêm **更 / 还**: 他比我更忙。 (Anh ấy còn bận hơn tôi.)",
+      "② Mức chênh đặt **sau** tính từ: 这件比那件贵五十块。 (Cái này đắt hơn cái kia 50 đồng.)",
+      "③ Phủ định thông thường dùng **没有**: 昨天没有今天冷。 (Hôm qua không lạnh bằng hôm nay.)",
+      "④ **越来越 + tính từ** nói một đối tượng tự đổi theo thời gian, không dùng cùng 比: 天气越来越热。 (Trời ngày càng nóng.)",
+      "⑤ **比较 + tính từ** nghĩa là \"khá, tương đối\", không so với ai cụ thể: 今天比较热。 (Hôm nay khá nóng.)"
     ],
     "examples": [
       {
@@ -469,16 +649,91 @@
         "text": "她比我早来了十分钟。",
         "pinyin": "Tā bǐ wǒ zǎo láile shí fēnzhōng.",
         "translation": "Cô ấy đến sớm hơn tôi mười phút."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "比较 / 比",
-        "text": "**比** so hai đối tượng cụ thể. **比较** + Adj nghĩa là \"khá, tương đối\": 今天比较热."
       },
       {
-        "title": "没有 / 不比",
-        "text": "**我没有他高**: tôi thấp hơn anh ấy. **我不比他高**: tôi đâu có cao hơn (có thể bằng hoặc thấp hơn)."
+        "text": "这本书没有那本那么难。",
+        "pinyin": "Zhè běn shū méiyǒu nà běn nàme nán.",
+        "translation": "Quyển này không khó bằng quyển kia."
+      }
+    ],
+    "contrasts": [],
+    "tables": [
+      {
+        "title": "Hơn, không bằng, bằng",
+        "columns": [
+          "Ý muốn nói",
+          "Cấu trúc",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "A hơn B",
+            "A 比 B + adj",
+            "他比我高。"
+          ],
+          [
+            "A kém B",
+            "A 没有 B + adj",
+            "我没有他高。"
+          ],
+          [
+            "A bằng B",
+            "A 跟 B 一样 + adj",
+            "我跟他一样高。"
+          ],
+          [
+            "Phản bác \"A hơn B\"",
+            "A 不比 B + adj",
+            "他不比我高。"
+          ]
+        ]
+      },
+      {
+        "title": "Từ nào đứng được trước / sau tính từ",
+        "columns": [
+          "Từ",
+          "Vị trí",
+          "Dùng trong câu 比"
+        ],
+        "rows": [
+          [
+            "更, 还",
+            "trước tính từ",
+            "được"
+          ],
+          [
+            "很, 非常, 太, 最",
+            "trước tính từ",
+            "không được"
+          ],
+          [
+            "一点儿, 多了, 得多",
+            "sau tính từ",
+            "được"
+          ],
+          [
+            "Số lượng (两岁)",
+            "sau tính từ",
+            "được"
+          ]
+        ]
+      },
+      {
+        "title": "没有 và 不比",
+        "columns": [
+          "Câu",
+          "Nghĩa"
+        ],
+        "rows": [
+          [
+            "我没有他高。",
+            "tôi thấp hơn anh ấy"
+          ],
+          [
+            "我不比他高。",
+            "tôi đâu có cao hơn (bằng hoặc thấp hơn)"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -550,6 +805,38 @@
         "theoryTags": [
           "ZH-GR-BI-L00"
         ]
+      },
+      {
+        "id": "l00-tq-21",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "妹妹今年十岁，我今年十五岁，我比妹妹___五岁。",
+        "accepted": [
+          "大"
+        ],
+        "explanation": "**A 比 B + tính từ + số lượng**: tính từ 大 đứng trước con số chênh lệch.",
+        "theoryTags": [
+          "ZH-GR-BI-L00"
+        ]
+      },
+      {
+        "id": "l00-tq-22",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "下面哪个句子是正确的？",
+        "options": [
+          "今天比昨天很冷。",
+          "今天冷比昨天。",
+          "今天比昨天一点儿冷。",
+          "今天比昨天冷多了。"
+        ],
+        "answer": 3,
+        "explanation": "Trật tự đúng: **A 比 B + tính từ + 多了**. Không thêm 很, và 一点儿 phải đứng sau tính từ.",
+        "theoryTags": [
+          "ZH-GR-BI-L00"
+        ]
       }
     ]
   },
@@ -561,30 +848,26 @@
     "title": "的 / 地 / 得: ba chữ cùng đọc de",
     "anchor": "de-di-de",
     "summary": "**的** + danh từ, **地** + động từ, **得** đứng sau động từ / tính từ và dẫn bổ ngữ.",
-    "intro": "Ba trợ từ đều đọc thanh nhẹ **de** nên nghe giống hệt nhau. Chọn chữ đúng bằng cách nhìn **phần đứng sau**.",
+    "intro": "Ba chữ 的, 地, 得 khi làm trợ từ đều đọc thanh nhẹ **de**, nghe không phân biệt được nhưng viết thì khác hẳn. Chúng đều là \"chất keo\" nối hai phần câu: **的** nối phần mô tả với **danh từ**, **地** nối cách thức với **động từ**, **得** nối động từ hoặc tính từ với **phần bổ sung phía sau**. Mẹo chọn: nhìn xem **phần chính** là gì và nó đứng trước hay sau. Tiếng Việt nói \"quyển sách tôi mua\", còn tiếng Trung đảo lại: 我买的书.",
     "forms": [
       {
-        "label": "Định ngữ",
-        "pattern": "Người / tính chất + 的 + danh từ"
+        "label": "的 — trước danh từ",
+        "pattern": "Người / tính chất / cụm động từ + 的 + danh từ → 我买的书 · Bỏ được danh từ (cái, người…): tính từ / động từ + 的 → 红的是我的。"
       },
       {
-        "label": "Trạng ngữ",
-        "pattern": "Cách thức + 地 + động từ"
+        "label": "地 — trước động từ",
+        "pattern": "Cách thức + 地 + động từ → 他认真地听。 · Phủ định đặt trước cả cụm: 没 / 不 + trạng ngữ + 地 + V → 他没认真地听。"
       },
       {
-        "label": "Bổ ngữ",
-        "pattern": "Động từ / tính từ + 得 + mức độ, kết quả"
-      },
-      {
-        "label": "Cụm 的",
-        "pattern": "Tính từ / động từ + 的 (= cái, người…)"
+        "label": "得 — sau động từ / tính từ",
+        "pattern": "(+) V + 得 + mức độ, kết quả → 他跑得很快。 · (−) V + 得 + 不 + tính từ → 他跑得不快。 · (?) V + 得 + tính từ + 不 + tính từ → 他跑得快不快？"
       }
     ],
     "usage": [
-      "**的**: 我的书, 漂亮的衣服, 昨天买的手机. Quan hệ thân thuộc có thể bỏ: 我妈妈.",
-      "**地**: thường sau tính từ lặp hoặc tính từ hai âm tiết có phó từ: 慢慢地走, 很认真地听. Tính từ một âm tiết đứng thẳng trước động từ: 快走, 多喝水.",
-      "**得**: 跑得快, 高兴得跳了起来, 热得睡不着.",
-      "Tiếng Trung để **định ngữ trước danh từ**: \"quyển sách tôi mua\" → 我买的书."
+      "① **的**: 漂亮的衣服 (quần áo đẹp), 昨天买的手机 (điện thoại mua hôm qua). Quan hệ thân thuộc thường bỏ 的: 我妈妈。 (Mẹ tôi.)",
+      "② **地** thường đi sau tính từ lặp hoặc tính từ hai âm tiết: 慢慢地走 (đi chầm chậm), 很高兴地说 (nói rất vui vẻ). Tính từ một âm tiết thường đứng thẳng trước động từ: 多喝水。 (Uống nhiều nước.)",
+      "③ **得** dẫn đánh giá hoặc kết quả: 她高兴得跳了起来。 (Cô ấy vui đến nhảy cẫng lên.) 热得睡不着 (nóng đến không ngủ được).",
+      "④ Định ngữ dài vẫn đứng **trước** danh từ: 坐在门口的那个人是我哥哥。 (Người ngồi ở cửa kia là anh tôi.)"
     ],
     "examples": [
       {
@@ -611,16 +894,74 @@
         "text": "请你认真地检查一遍。",
         "pinyin": "Qǐng nǐ rènzhēn de jiǎnchá yí biàn.",
         "translation": "Bạn vui lòng kiểm tra cẩn thận một lượt."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "高兴地说 / 说得很高兴",
-        "text": "**高兴地说**: vui vẻ mà nói (cách thức, đứng trước). **说得很高兴**: nói đến mức vui vẻ (kết quả, trạng thái, đứng sau)."
       },
       {
-        "title": "得 (de) / 得 (dé) / 得 (děi)",
-        "text": "Trợ từ đọc **de**; 得到, 得分 đọc **dé**; \"phải\" đọc **děi**: 我得走了."
+        "text": "他跑得满头都是汗。",
+        "pinyin": "Tā pǎo de mǎn tóu dōu shì hàn.",
+        "translation": "Anh ấy chạy đến mồ hôi đầy đầu."
+      }
+    ],
+    "contrasts": [],
+    "tables": [
+      {
+        "title": "Chọn 的, 地 hay 得",
+        "columns": [
+          "Tiêu chí",
+          "的",
+          "地",
+          "得"
+        ],
+        "rows": [
+          [
+            "Phần chính",
+            "danh từ\n(đứng sau)",
+            "động từ\n(đứng sau)",
+            "động từ, tính từ\n(đứng trước)"
+          ],
+          [
+            "Khung",
+            "___ + 的 + N",
+            "___ + 地 + V",
+            "V + 得 + ___"
+          ],
+          [
+            "Trả lời",
+            "cái nào, của ai",
+            "làm bằng cách nào",
+            "làm ra sao"
+          ],
+          [
+            "Ví dụ",
+            "高兴的孩子",
+            "高兴地唱歌",
+            "唱得很高兴"
+          ]
+        ]
+      },
+      {
+        "title": "Chữ 得 có ba cách đọc",
+        "columns": [
+          "Cách đọc",
+          "Nghĩa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "de",
+            "trợ từ dẫn bổ ngữ",
+            "说得很好"
+          ],
+          [
+            "dé",
+            "được, đạt",
+            "得到, 得分"
+          ],
+          [
+            "děi",
+            "phải",
+            "我得走了。"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -683,6 +1024,42 @@
         "theoryTags": [
           "ZH-GR-DE-L00"
         ]
+      },
+      {
+        "id": "l00-tq-23",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "他昨天累___连饭都不想吃。",
+        "options": [
+          "的",
+          "得",
+          "地",
+          "着"
+        ],
+        "answer": 1,
+        "explanation": "Sau tính từ 累 là phần nói mức độ, kết quả (mệt đến không muốn ăn) → dùng **得**.",
+        "theoryTags": [
+          "ZH-GR-DE-L00"
+        ]
+      },
+      {
+        "id": "l00-tq-24",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "那个戴眼镜___男孩子是我弟弟。",
+        "options": [
+          "地",
+          "得",
+          "的",
+          "了"
+        ],
+        "answer": 2,
+        "explanation": "Phần đứng sau là danh từ 男孩子, cụm 戴眼镜 làm định ngữ → dùng **的**.",
+        "theoryTags": [
+          "ZH-GR-DE-L00"
+        ]
       }
     ]
   },
@@ -694,36 +1071,31 @@
     "title": "Trật tự trạng ngữ: đưa mọi thông tin lên trước động từ",
     "anchor": "trat-tu-trang-ngu",
     "summary": "Thời gian, phó từ, nơi chốn, đối tượng đều đứng **trước động từ**; chỉ kết quả, thời lượng, số lần mới đứng sau.",
-    "intro": "Tiếng Việt nói \"tôi ăn cơm **ở nhà** **với mẹ** **tối qua**\". Tiếng Trung đảo gần như toàn bộ lên trước động từ.",
+    "intro": "Tiếng Việt nói \"tôi nấu cơm **ở nhà** **với mẹ** **tối qua**\", thông tin phụ nằm cuối câu. Tiếng Trung làm ngược lại: **thời gian, nơi chốn, đối tượng, phó từ đều đứng trước động từ**. Sau động từ chỉ còn bổ ngữ (kết quả, thời lượng, số lần) và tân ngữ. Nắm được \"khung xương\" này là xếp được hầu hết câu trần thuật trong đề.",
     "forms": [
       {
         "label": "Khung chuẩn",
-        "pattern": "(Thời gian) + S + thời gian + phó từ + năng nguyện + 在… / 跟… + V + bổ ngữ + O"
+        "pattern": "S + thời gian + phó từ + năng nguyện + 在 / 跟 + … + V + bổ ngữ + O → 我明天也想在家看一天书。 · Thời gian đứng đầu câu: thời gian + S + … → 明天我想在家看书。"
       },
       {
-        "label": "Thời gian",
-        "pattern": "S + 明天下午三点 + V（lớn trước, nhỏ sau）"
+        "label": "Thời gian (lớn trước, nhỏ sau)",
+        "pattern": "S + năm / tháng / ngày / buổi / giờ + V → 我们明天下午三点见面。"
       },
       {
-        "label": "Nơi chốn",
-        "pattern": "S + 在 + nơi + V"
+        "label": "Nơi chốn và đối tượng",
+        "pattern": "S + 在 + nơi + V → 他在银行工作。 · S + 跟 / 给 / 对 + người + V → 我给他打电话。"
       },
       {
-        "label": "Đối tượng",
-        "pattern": "S + 跟 / 给 / 对 + người + V"
-      },
-      {
-        "label": "Phó từ",
-        "pattern": "也 / 都 / 就 / 才 / 又 / 再 + (cụm giới từ) + V"
+        "label": "Phủ định, hỏi",
+        "pattern": "(−) S + 不 / 没 + 在 / 跟 / 给 … + V → 我不跟他去。 · (?) S + 在 / 跟 / 给 … + V + 吗 → 你在家吃饭吗？ · (?) S + 在哪儿 / 跟谁 / 什么时候 + V → 你跟谁一起去？"
       }
     ],
     "usage": [
-      "**Thời điểm** đứng đầu câu hoặc ngay sau chủ ngữ, không để cuối câu. **Thời lượng** thì đứng sau động từ.",
-      "Thời gian, địa chỉ đi từ **lớn đến nhỏ**: 2025年5月3号下午.",
-      "**也, 都** đứng trước động từ và sau chủ ngữ: 我们都很好, 我也喜欢.",
-      "**不 / 没** thường đứng trước cụm 跟 / 在 / 给: 我不跟他去.",
-      "**就** báo sớm, nhanh; **才** báo muộn, chậm, khó (câu có 才 không thêm 了 cuối câu).",
-      "**又** = lại (đã xảy ra); **再** = lại, nữa (chưa xảy ra); \"muốn lại\" nói 还想 / 想再."
+      "① **Thời điểm** đứng đầu câu hoặc ngay sau chủ ngữ: 我八点上课。 (Tôi vào học lúc tám giờ.) **Thời lượng** đứng sau động từ: 我睡了八个小时。 (Tôi ngủ tám tiếng.)",
+      "② **也, 都** đứng sau chủ ngữ, trước động từ: 我们都很好。 (Chúng tôi đều khỏe.)",
+      "③ **不 / 没** thường đứng trước cả cụm giới từ: 他没给我打电话。 (Anh ấy không gọi cho tôi.)",
+      "④ **就** báo sớm, nhanh, dễ: 他六点就起床了。 (Mới sáu giờ anh ấy đã dậy.) **才** báo muộn, chậm, khó: 他十点才起床。 (Mãi mười giờ anh ấy mới dậy.)",
+      "⑤ **又** là việc lặp lại đã xảy ra: 他又迟到了。 (Anh ấy lại đến muộn.) **再** là lặp lại chưa xảy ra: 请再说一遍。 (Xin nói lại lần nữa.)"
     ],
     "examples": [
       {
@@ -750,16 +1122,85 @@
         "text": "我们也都想再去一次。",
         "pinyin": "Wǒmen yě dōu xiǎng zài qù yí cì.",
         "translation": "Chúng tôi cũng đều muốn đi lại lần nữa."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "睡了八个小时 / 八点睡",
-        "text": "**八点睡**: thời điểm, đứng trước động từ. **睡了八个小时**: thời lượng, đứng sau."
       },
       {
-        "title": "又 / 再",
-        "text": "**他昨天又来了** (đã đến lại). **请你明天再来** (hãy đến lại)."
+        "text": "他每天早上七点在公园跑半个小时步。",
+        "pinyin": "Tā měi tiān zǎoshang qī diǎn zài gōngyuán pǎo bàn ge xiǎoshí bù.",
+        "translation": "Sáng nào bảy giờ anh ấy cũng chạy bộ nửa tiếng ở công viên.",
+        "note": "Thời điểm và nơi chốn đứng trước, thời lượng đứng sau động từ."
+      }
+    ],
+    "contrasts": [],
+    "tables": [
+      {
+        "title": "Cái gì đứng trước, cái gì đứng sau động từ",
+        "columns": [
+          "Thông tin",
+          "Vị trí",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Thời điểm",
+            "trước V",
+            "我八点睡。"
+          ],
+          [
+            "Nơi diễn ra",
+            "trước V",
+            "在家吃饭"
+          ],
+          [
+            "Đối tượng (跟, 给, 对)",
+            "trước V",
+            "给妈妈打电话"
+          ],
+          [
+            "Phó từ (也, 都, 就)",
+            "trước V",
+            "也喜欢"
+          ],
+          [
+            "Thời lượng, số lần",
+            "sau V",
+            "睡了八个小时\n去过两次"
+          ],
+          [
+            "Kết quả, trạng thái",
+            "sau V",
+            "听懂, 说得好"
+          ]
+        ]
+      },
+      {
+        "title": "就 / 才 và 又 / 再",
+        "columns": [
+          "Từ",
+          "Ý",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "就",
+            "sớm, nhanh",
+            "七点就到了。"
+          ],
+          [
+            "才",
+            "muộn, chậm\n(không thêm 了)",
+            "九点才到。"
+          ],
+          [
+            "又",
+            "lại (đã xảy ra)",
+            "他又来了。"
+          ],
+          [
+            "再",
+            "lại (chưa xảy ra)",
+            "明天再来。"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -831,6 +1272,38 @@
         "theoryTags": [
           "ZH-GR-ADVERBIAL-ORDER-L00"
         ]
+      },
+      {
+        "id": "l00-tq-25",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "电影七点开始，他七点半___来，前面的都没看到。",
+        "accepted": [
+          "才"
+        ],
+        "explanation": "Đến **muộn** hơn mong đợi → dùng **才**, câu không thêm 了.",
+        "theoryTags": [
+          "ZH-GR-ADVERBIAL-ORDER-L00"
+        ]
+      },
+      {
+        "id": "l00-tq-26",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 3,
+        "prompt": "Sắp xếp đúng các thành phần: ① 在图书馆 ② 昨天下午 ③ 我 ④ 看了两个小时书",
+        "options": [
+          "③②①④",
+          "③④①②",
+          "③①④②",
+          "④③②①"
+        ],
+        "answer": 0,
+        "explanation": "Trật tự: **chủ ngữ + thời điểm + nơi chốn + động từ + thời lượng + tân ngữ**.",
+        "theoryTags": [
+          "ZH-GR-ADVERBIAL-ORDER-L00"
+        ]
       }
     ]
   },
@@ -899,22 +1372,77 @@
         "translation": "Đến nơi thì gọi cho tôi để tôi yên tâm."
       }
     ],
-    "contrasts": [
+    "contrasts": [],
+    "tables": [
       {
-        "title": "知道 / 认识 / 了解",
-        "text": "**知道**: biết có thông tin. **认识**: quen mặt người, nhận được chữ, đường. **了解**: hiểu sâu, tìm hiểu."
+        "title": "知道, 认识, 了解",
+        "columns": [
+          "Từ",
+          "Biết kiểu gì",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "知道",
+            "có thông tin",
+            "我知道他的名字。"
+          ],
+          [
+            "认识",
+            "quen người, nhận ra chữ, đường",
+            "我认识他。"
+          ],
+          [
+            "了解",
+            "hiểu kỹ, tìm hiểu",
+            "我很了解他。"
+          ]
+        ]
       },
       {
-        "title": "经常 / 总是 / 一直",
-        "text": "**经常**: nhiều lần. **总是**: lần nào cũng. **一直**: liên tục không ngắt."
+        "title": "经常, 总是, 一直",
+        "columns": [
+          "Từ",
+          "Ý",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "经常",
+            "nhiều lần",
+            "他经常迟到。"
+          ],
+          [
+            "总是",
+            "lần nào cũng thế",
+            "他总是迟到。"
+          ],
+          [
+            "一直",
+            "liên tục không ngắt",
+            "雨一直下。"
+          ]
+        ]
       },
       {
-        "title": "差不多 / 几乎",
-        "text": "**差不多** dùng được làm vị ngữ (两个差不多). **几乎** là phó từ, đứng trước động từ / tính từ và còn có nghĩa \"suýt\"."
-      },
-      {
-        "title": "小心 / 注意",
-        "text": "**小心**: cẩn thận kẻo gặp nguy. **注意**: chú ý, để tâm (注意身体, 注意听)."
+        "title": "Hai cặp gần nghĩa khác",
+        "columns": [
+          "Cặp",
+          "Từ thứ nhất",
+          "Từ thứ hai"
+        ],
+        "rows": [
+          [
+            "差不多 / 几乎",
+            "差不多: làm được vị ngữ\n两个差不多。",
+            "几乎: phó từ, còn nghĩa \"suýt\"\n我几乎忘了。"
+          ],
+          [
+            "小心 / 注意",
+            "小心: coi chừng nguy hiểm\n小心车！",
+            "注意: để tâm\n注意身体。"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -1076,10 +1604,32 @@
         "note": "Từ cho sẵn: 终于."
       }
     ],
-    "contrasts": [
+    "contrasts": [],
+    "tables": [
       {
         "title": "Viết phần 1 và phần 2",
-        "text": "Phần 1 viết **một câu** theo tranh. Phần 2 viết **đoạn từ 80 chữ** theo đề, cần bố cục và liên kết."
+        "columns": [
+          "Tiêu chí",
+          "Phần 1",
+          "Phần 2"
+        ],
+        "rows": [
+          [
+            "Độ dài",
+            "một câu",
+            "đoạn từ 80 chữ"
+          ],
+          [
+            "Đầu vào",
+            "tranh + một từ",
+            "đề bài"
+          ],
+          [
+            "Cần nhất",
+            "câu đúng, hợp tranh",
+            "bố cục, liên kết"
+          ]
+        ]
       }
     ],
     "commonErrors": [

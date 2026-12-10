@@ -8,6 +8,202 @@
     "Đọc hiểu suy luận và thái độ của tác giả: nhận ra từ đánh giá, từ nối đối lập, tránh bẫy lặp từ.",
     "Viết thư xin việc trang trọng (VSTEP Writing Task 1) đủ ý, đúng giọng văn, có bị động tự nhiên."
   ],
+  "mindmap": {
+    "center": "Công việc",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Tuyển dụng",
+            "children": [
+              "vacancy",
+              "applicant",
+              "candidate",
+              "recruit",
+              "interview"
+            ]
+          },
+          {
+            "text": "Lương, thăng tiến",
+            "children": [
+              "salary",
+              "wage",
+              "promotion",
+              "career prospects",
+              "transferable skills"
+            ]
+          },
+          {
+            "text": "Nghỉ việc",
+            "children": [
+              "resign",
+              "redundant",
+              "lay off"
+            ]
+          },
+          {
+            "text": "Môi trường làm việc",
+            "children": [
+              "workload",
+              "overtime",
+              "work-life balance",
+              "job satisfaction",
+              "team player"
+            ]
+          },
+          {
+            "text": "Collocation",
+            "children": [
+              "apply for a position",
+              "attend an interview",
+              "meet a target, work overtime",
+              "work không đếm được"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Bị động cơ bản và nâng cao",
+        "nodes": [
+          {
+            "text": "be + V3, chia be theo thì",
+            "children": [
+              "was done / is being done",
+              "has been done / will be done",
+              "chỉ ngoại động từ có bị động"
+            ]
+          },
+          {
+            "text": "Khi nào dùng",
+            "children": [
+              "không rõ hoặc không cần biết ai làm",
+              "văn trang trọng, nhấn kết quả"
+            ]
+          },
+          {
+            "text": "Sau modal",
+            "children": [
+              "must be done",
+              "should have been done"
+            ]
+          },
+          {
+            "text": "Nguyên mẫu và V-ing",
+            "children": [
+              "to be done / to have been done",
+              "being done / having been done"
+            ]
+          },
+          {
+            "text": "make / see / hear / let",
+            "children": [
+              "be made to V, be seen to V",
+              "let → be allowed to"
+            ]
+          },
+          {
+            "text": "need + to be V3 = need + V-ing"
+          }
+        ]
+      },
+      {
+        "label": "Tường thuật và nhờ vả",
+        "nodes": [
+          {
+            "text": "It is said that + S + V"
+          },
+          {
+            "text": "S + is said to V",
+            "children": [
+              "đang diễn ra: to be V-ing",
+              "xảy ra trước: to have V3"
+            ]
+          },
+          {
+            "text": "be supposed to + V",
+            "children": [
+              "quy định, kế hoạch, kỳ vọng"
+            ]
+          },
+          {
+            "text": "have / get + vật + V3",
+            "children": [
+              "I had my CV checked.",
+              "cả việc không may: had it stolen"
+            ]
+          },
+          {
+            "text": "have sb V / get sb to V"
+          },
+          {
+            "text": "It was suggested that she (should) apply"
+          }
+        ]
+      },
+      {
+        "label": "Đọc suy luận, thái độ",
+        "nodes": [
+          {
+            "text": "Dựa vào căn cứ trong bài"
+          },
+          {
+            "text": "Từ chỉ thái độ",
+            "children": [
+              "surprisingly, unfortunately",
+              "admittedly, however"
+            ]
+          },
+          {
+            "text": "Loại phương án",
+            "children": [
+              "cực đoan, đảo ngược",
+              "ngoài bài, chỉ đúng một phần"
+            ]
+          },
+          {
+            "text": "purpose: tìm chức năng của chi tiết"
+          }
+        ]
+      },
+      {
+        "label": "Viết Task 1: thư xin việc",
+        "nodes": [
+          {
+            "text": "Mở đầu",
+            "children": [
+              "I am writing to apply for the position of…"
+            ]
+          },
+          {
+            "text": "Thân: học vấn, kinh nghiệm",
+            "children": [
+              "nêu bằng chứng, không chỉ tính từ"
+            ]
+          },
+          {
+            "text": "Lý do phù hợp, giờ phỏng vấn"
+          },
+          {
+            "text": "Kết",
+            "children": [
+              "I look forward to hearing from you."
+            ]
+          },
+          {
+            "text": "Cặp chào",
+            "children": [
+              "Sir or Madam → Yours faithfully",
+              "Mr / Ms + họ → Yours sincerely"
+            ]
+          },
+          {
+            "text": "Không viết tắt, ≥120 từ"
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Bạn đang làm công việc gì (hoặc muốn làm công việc gì sau khi học xong), và điều gì quan trọng nhất đối với bạn trong một công việc (lương, thời gian linh hoạt, cơ hội thăng tiến…)? Hãy thử trả lời bằng tiếng Anh, ví dụ: “I am working as… and I was promoted…”.",
   "vocab": [
     {

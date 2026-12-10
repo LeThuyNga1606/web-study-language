@@ -7,35 +7,31 @@
     "title": "Trợ từ 等、者、之、就是",
     "anchor": "tro-tu-deng-zhe-zhi",
     "summary": "**等** đóng phần liệt kê; **者** biến động từ / tính từ thành “người…”; **之** là “của” kiểu văn viết; **…就是(了)** = cứ… là được.",
-    "intro": "Bốn chữ ngắn này xuất hiện dày trong bài đọc, thông báo và tin tức. Ba chữ **等, 者, 之** mang giọng văn viết; **就是了** lại rất khẩu ngữ, hay gặp trong phần Nghe.",
+    "intro": "Bốn yếu tố ngắn này gặp rất nhiều trong bài đọc, thông báo và hội thoại. **等** khép lại một phần liệt kê, **者** biến một hành động thành \"người làm việc đó\", **之** là \"của\" trong các khuôn văn viết, còn **就是了** là đuôi câu khẩu ngữ \"cứ… là được\". Ba cái đầu mang giọng trang trọng, cái cuối rất đời thường. Người Việt hay sai ở **trật tự**, nhất là 之一 và 分之, vì ngược với tiếng Việt.",
     "forms": [
       {
-        "label": "Liệt kê",
-        "pattern": "A、B(、C) + 等 + (số lượng) + danh từ chung"
+        "label": "等 / 等等: vân vân",
+        "pattern": "A、B + 等 + (số lượng) + danh từ chung → 手机、电脑等东西。 · A、B + 等 / 等等 → 我喜欢看新闻、听歌等等。"
       },
       {
-        "label": "Liệt kê cuối câu",
-        "pattern": "A、B + 等 / 等等"
+        "label": "者: người làm",
+        "pattern": "V / Adj + 者 → 参加者。 · N + V + 者 → 音乐爱好者。"
       },
       {
-        "label": "Người làm",
-        "pattern": "động từ / tính từ (+ tân ngữ) + 者"
+        "label": "之: của (văn viết)",
+        "pattern": "N số nhiều + 之一 → 原因之一。 · A 和 B + 之间 → 朋友之间。 · mẫu số + 分之 + tử số → 三分之一。"
       },
       {
-        "label": "Văn viết",
-        "pattern": "N + 之一 / 之间 / 之后 / 之前；số + 分之 + số"
-      },
-      {
-        "label": "Cứ… là được",
-        "pattern": "…… + V + 就是(了)"
+        "label": "就是了: cứ… là được",
+        "pattern": "(+) …，V + 就是了 → 你问他就是了。 · (−) …，别 + V + 就是了 → 你别看就是了。"
       }
     ],
     "usage": [
-      "**等** đứng sau các mục liệt kê, ngăn nhau bằng dấu **、**. Sau 等 có thể nêu loại chung: 手机、电脑**等**东西. **等等** thường đứng cuối phần liệt kê hoặc cuối câu; muốn nêu loại chung phía sau thì dùng **等**.",
-      "**者** không đứng một mình: 读者 (người đọc), 记者 (nhà báo), 使用者 (người dùng), 爱好者 (người yêu thích), 参加者 (người tham gia).",
-      "**之** gần nghĩa **的** nhưng chỉ dùng trong khuôn cố định: 原因之一 (một trong các nguyên nhân), 朋友之间 (giữa bạn bè), 三分之一 (một phần ba), 百分之八十 (80%).",
-      "**就是(了)** ở cuối câu làm giọng nhẹ nhàng “không có gì to tát, cứ làm vậy”: 你问他就是了.",
-      "Phân biệt với phó từ **就是**: 他就是不回复 (anh ta **nhất định không** trả lời); 这就是我的网页 (đây **chính là** trang của tôi)."
+      "**① 等 sau các mục ngăn bằng dấu 、,** có thể kèm danh từ chung phía sau. _他会汉语、英语等外语。_ (Anh ấy biết các ngoại ngữ như tiếng Trung, tiếng Anh.)",
+      "**② 等等 đứng cuối** phần liệt kê, không kèm danh từ phía sau. _网上可以看书、听歌等等。_ (Trên mạng có thể đọc sách, nghe nhạc v.v.)",
+      "**③ 者 không đứng một mình:** _这个网站的使用者很多。_ (Người dùng trang này rất đông.)",
+      "**④ 之 trong khuôn cố định:** _上网是我的爱好之一。_ (Lên mạng là một trong những sở thích của tôi.)",
+      "**⑤ 就是了 làm nhẹ giọng:** chuyện đơn giản, cứ thế mà làm. _不明白就问老师就是了。_ (Không hiểu thì cứ hỏi thầy là được.)"
     ],
     "examples": [
       {
@@ -64,23 +60,96 @@
         "translation": "Hai phần ba lớp đã tham gia hoạt động trực tuyến."
       },
       {
-        "text": "密码忘了没关系，重新做一个就是了。",
-        "pinyin": "Mìmǎ wàngle méi guānxi, chóngxīn zuò yí ge jiùshì le.",
+        "text": "密码忘了没关系，重新设一个就是了。",
+        "pinyin": "Mìmǎ wàngle méi guānxi, chóngxīn shè yí ge jiùshì le.",
         "translation": "Quên mật khẩu không sao, làm lại cái khác là được."
+      },
+      {
+        "text": "参加者请在星期五之前发送资料。",
+        "pinyin": "Cānjiāzhě qǐng zài Xīngqīwǔ zhīqián fāsòng zīliào.",
+        "translation": "Người tham gia vui lòng gửi tài liệu trước thứ Sáu."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "等 (trợ từ) và 等 (động từ)",
-        "text": "Trợ từ đứng **sau phần liệt kê**: 唱歌、跳舞等. Động từ nghĩa là “đợi”: 我在门口等你."
+        "title": "等 và 等等",
+        "columns": [
+          "Tiêu chí",
+          "等",
+          "等等"
+        ],
+        "rows": [
+          [
+            "Vị trí",
+            "sau mục cuối",
+            "cuối phần liệt kê"
+          ],
+          [
+            "Danh từ chung phía sau",
+            "được",
+            "không"
+          ],
+          [
+            "Ví dụ",
+            "北京、上海等城市",
+            "看书、听歌等等。"
+          ]
+        ]
       },
       {
         "title": "之 và 的",
-        "text": "**的** dùng tự do (我的电脑). **之** chỉ trong khuôn văn viết: 之一, 之间, 之后; không nói _我之电脑_."
+        "columns": [
+          "Tiêu chí",
+          "之",
+          "的"
+        ],
+        "rows": [
+          [
+            "Giọng",
+            "văn viết",
+            "mọi nơi"
+          ],
+          [
+            "Cách dùng",
+            "khuôn cố định",
+            "ghép tự do"
+          ],
+          [
+            "Ví dụ",
+            "之一, 之间\n之后, 分之",
+            "我的电脑\n他的网页"
+          ]
+        ]
       },
       {
-        "title": "者 và 的人",
-        "text": "**参加者** = **参加的人**. 者 gọn và trang trọng, hợp với thông báo."
+        "title": "就是了 và phó từ 就是",
+        "columns": [
+          "Tiêu chí",
+          "…就是了",
+          "就是 giữa câu"
+        ],
+        "rows": [
+          [
+            "Vị trí",
+            "cuối câu",
+            "trước vị ngữ"
+          ],
+          [
+            "Nghĩa",
+            "cứ… là được",
+            "nhất định (không) / chính là"
+          ],
+          [
+            "Ví dụ",
+            "发给他就是了。",
+            "他就是不回复。"
+          ],
+          [
+            "Hiểu là",
+            "cứ gửi cho anh ấy là xong",
+            "anh ấy nhất định không trả lời"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -103,6 +172,11 @@
         "wrong": "你有问题就问我就是吗。",
         "right": "你有问题问我就是了。",
         "explain": "Khuôn “cứ… là được” kết bằng **就是了**, không phải câu hỏi 吗."
+      },
+      {
+        "wrong": "北京、上海等等城市上网很方便。",
+        "right": "北京、上海等城市上网很方便。",
+        "explain": "Phía sau còn danh từ chung (城市) thì dùng **等**, không dùng 等等."
       }
     ],
     "examTip": "**Đọc phần 2**: gặp **之一** thì đừng chọn đáp án nói đó là “duy nhất” hay “quan trọng nhất”. Gặp **等** thì danh sách trong bài chưa phải tất cả.",
@@ -168,6 +242,36 @@
         "theoryTags": [
           "ZH-GR-PARTICLES-L12"
         ]
+      },
+      {
+        "id": "l12-tq-20",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Điền cho đúng: 网上有很多学习汉语的资料，比如课文、视频、录音___。",
+        "options": [
+          "等等",
+          "之一",
+          "就是",
+          "之间"
+        ],
+        "answer": 0,
+        "explanation": "Cuối một phần liệt kê, không có danh từ phía sau → **等等**.",
+        "theoryTags": [
+          "ZH-GR-PARTICLES-L12"
+        ]
+      },
+      {
+        "id": "l12-tq-21",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "「百分之九十的学生」 nghĩa là chín mươi phần trăm học sinh.",
+        "answer": true,
+        "explanation": "**百分之** + số = số phần trăm; mẫu số 百 đọc trước.",
+        "theoryTags": [
+          "ZH-GR-PARTICLES-L12"
+        ]
       }
     ]
   },
@@ -179,35 +283,31 @@
     "title": "Nối ý bổ sung: 此外、另外、加上、不仅、不光",
     "anchor": "lien-tu-bo-sung",
     "summary": "**此外 / 另外** = ngoài ra; **(再)加上** = lại thêm (hay nêu thêm nguyên nhân); **不仅 / 不光…，还…** = không chỉ… mà còn.",
-    "intro": "Bài viết và bài nói hay hơn nhiều khi bạn không chỉ lặp **还有**. Mỗi từ nối dưới đây có vị trí và giọng điệu riêng.",
+    "intro": "Đây là nhóm từ nối để **thêm ý**, giúp bài viết và bài nói không lặp mãi 还有. **此外** và **另外** là \"ngoài ra\", đứng trước ý bổ sung; **(再)加上** là \"lại thêm\", hay chồng thêm một lý do rồi dẫn tới kết quả; **不仅 / 不光** là \"không chỉ\", đứng ở vế đầu để báo trước còn ý nữa. Khác nhau chủ yếu ở **vị trí** và **giọng**. Riêng 另外 còn có nghĩa \"khác\" khi đứng trước danh từ.",
     "forms": [
       {
-        "label": "Văn viết",
-        "pattern": "câu 1。此外，+ chủ ngữ + 还 / 也 + …"
+        "label": "此外",
+        "pattern": "Câu 1。此外，S + 还 / 也 + V → 手机可以打电话。此外，还可以拍照。"
       },
       {
-        "label": "Nói và viết",
-        "pattern": "câu 1，另外，+ …(还 / 也)…"
+        "label": "另外",
+        "pattern": "Câu 1，另外，(S + 还) + V → 请写名字，另外，写上电话。 · 另外 + số + lượng từ + N → 另外两个网站。"
       },
       {
-        "label": "Thêm nguyên nhân",
-        "pattern": "nguyên nhân 1，(再)加上 + nguyên nhân 2，所以 + kết quả"
+        "label": "(再)加上",
+        "pattern": "Lý do 1，(再)加上 + lý do 2，(所以) + kết quả → 下雨了，加上车多，所以我迟到了。"
       },
       {
-        "label": "Tăng tiến",
-        "pattern": "不仅 / 不光 + A，(而且 / 并且) + 还 / 也 + B"
-      },
-      {
-        "label": "“Khác” + danh từ",
-        "pattern": "另外 + số + lượng từ + N"
+        "label": "不仅 / 不光",
+        "pattern": "不仅 / 不光 + A，(而且) + 还 / 也 + B → 他不仅会拍视频，还会写文章。 · (hai chủ ngữ) 不仅 / 不光 + S1…，S2 + 也… → 不光我喜欢，我妈妈也喜欢。"
       }
     ],
     "usage": [
-      "**此外** = “ngoài điều vừa nói”. Thường mở đầu phân câu mới, có dấu phẩy theo sau, hay kết hợp 还 / 也. Có thể nói **除此之外**.",
-      "**另外** làm liên từ giống 此外 nhưng thoải mái hơn; còn làm đại từ (另外一个网址) và phó từ (我另外发给你).",
-      "**加上 / 再加上** thường chồng thêm một lý do vào lý do trước rồi dẫn tới kết quả.",
-      "**不仅** (văn viết) và **不光** (khẩu ngữ) đứng ở **vế đầu**; 此外 / 另外 đứng ở **vế sau**.",
-      "Không đặt 此外 trước ý đầu tiên: phải có một ý đã nêu thì mới có “ngoài ra”."
+      "**① 此外 sau một ý đã nêu,** có dấu phẩy theo sau; cũng nói 除此之外. _上网可以看新闻，此外还能买东西。_ (Lên mạng xem được tin, ngoài ra còn mua được đồ.)",
+      "**② 另外 làm từ nối:** như 此外 nhưng thoải mái hơn. _你发个短信给他，另外，再打个电话。_ (Bạn nhắn tin cho anh ấy, ngoài ra gọi thêm một cuộc.)",
+      "**③ 另外 + số lượng:** nghĩa \"khác\". _这个密码不对，你试试另外一个。_ (Mật khẩu này sai, bạn thử cái khác.)",
+      "**④ (再)加上 để dồn lý do:** _信号不好，再加上声音小，我什么也没听清。_ (Sóng kém, lại thêm tiếng nhỏ, tôi chẳng nghe rõ gì.)",
+      "**⑤ 不仅 (văn viết) / 不光 (khẩu ngữ) ở vế đầu:** _网上购物不仅快，还很方便。_ (Mua trên mạng không chỉ nhanh mà còn tiện.)"
     ],
     "examples": [
       {
@@ -239,20 +339,93 @@
         "text": "这个网页打不开，我给你另外一个网址。",
         "pinyin": "Zhège wǎngyè dǎ bu kāi, wǒ gěi nǐ lìngwài yí ge wǎngzhǐ.",
         "translation": "Trang này không mở được, mình đưa bạn một địa chỉ khác."
-      }
-    ],
-    "contrasts": [
-      {
-        "title": "此外 và 另外",
-        "text": "Làm liên từ thì thường thay được cho nhau. Chỉ **另外** đứng trước số lượng với nghĩa “khác”: 另外两个人."
       },
       {
-        "title": "加上 và 此外",
-        "text": "**加上** thường dồn nguyên nhân → kết quả. **此外** chỉ liệt kê thêm thông tin."
+        "text": "这个手机很贵，另外，颜色我也不喜欢。",
+        "pinyin": "Zhège shǒujī hěn guì, lìngwài, yánsè wǒ yě bù xǐhuan.",
+        "translation": "Chiếc điện thoại này đắt, ngoài ra màu tôi cũng không thích."
+      }
+    ],
+    "tables": [
+      {
+        "title": "此外 · 另外 · 加上",
+        "columns": [
+          "Tiêu chí",
+          "此外",
+          "另外",
+          "加上"
+        ],
+        "rows": [
+          [
+            "Giọng",
+            "văn viết",
+            "nói và viết",
+            "nói và viết"
+          ],
+          [
+            "Ý chính",
+            "liệt kê thêm",
+            "liệt kê thêm",
+            "chồng thêm lý do"
+          ],
+          [
+            "Trước số lượng",
+            "không",
+            "được (“khác”)",
+            "không"
+          ],
+          [
+            "Ví dụ",
+            "此外，还有…",
+            "另外一个办法",
+            "…，加上下雨，…"
+          ]
+        ]
+      },
+      {
+        "title": "Vế đầu hay vế sau",
+        "columns": [
+          "Tiêu chí",
+          "不仅 / 不光",
+          "此外 / 另外"
+        ],
+        "rows": [
+          [
+            "Đứng ở",
+            "vế đầu",
+            "vế sau"
+          ],
+          [
+            "Chức năng",
+            "báo trước còn ý nữa",
+            "bổ sung ý mới"
+          ],
+          [
+            "Ví dụ",
+            "不仅便宜，还好用。",
+            "很便宜。此外，\n还很好用。"
+          ]
+        ]
       },
       {
         "title": "另外 và 别的",
-        "text": "**别的** + N không cần số lượng (别的网站); **另外** thường kèm số lượng (另外一个网站)."
+        "columns": [
+          "Tiêu chí",
+          "另外",
+          "别的"
+        ],
+        "rows": [
+          [
+            "Số lượng theo sau",
+            "thường có",
+            "không cần"
+          ],
+          [
+            "Ví dụ",
+            "另外一个网站",
+            "别的网站"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -275,6 +448,11 @@
         "wrong": "除了此外，我还要查看邮件。",
         "right": "此外，我还要查看邮件。",
         "explain": "**此外** đã mang nghĩa “ngoài cái này”, không thêm 除了 phía trước."
+      },
+      {
+        "wrong": "网上有很多资料，另外还视频也很多。",
+        "right": "网上有很多资料，另外，视频也很多。",
+        "explain": "Chủ ngữ mới (视频) đi với **也** đặt sau nó; **还** không đứng trước danh từ."
       }
     ],
     "examTip": "**Đọc phần 3**: câu mở đầu bằng **此外 / 另外** phải đứng sau một câu đã nêu ý cùng loại. **Nghe**: sau **另外** thường là yêu cầu thứ hai, dễ bị hỏi.",
@@ -340,6 +518,38 @@
         "theoryTags": [
           "ZH-GR-SUPPLEMENT-L12"
         ]
+      },
+      {
+        "id": "l12-tq-22",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Điền cho đúng: 他___喜欢看网上的视频，还常常自己做视频发给朋友。",
+        "options": [
+          "此外",
+          "不仅",
+          "另外",
+          "加上"
+        ],
+        "answer": 1,
+        "explanation": "Vế sau có **还**, vế đầu cần từ báo trước → **不仅**.",
+        "theoryTags": [
+          "ZH-GR-SUPPLEMENT-L12"
+        ]
+      },
+      {
+        "id": "l12-tq-23",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "除了这个网页以外，还有___外两个网页可以查到。（填一个字）",
+        "accepted": [
+          "另"
+        ],
+        "explanation": "**另外 + số lượng** = hai trang khác.",
+        "theoryTags": [
+          "ZH-GR-SUPPLEMENT-L12"
+        ]
       }
     ]
   },
@@ -351,27 +561,30 @@
     "title": "……，并且…… — hơn nữa, đồng thời",
     "anchor": "bingqie",
     "summary": "**并且** nối hai động từ hoặc hai phân câu, vế sau tiến thêm hoặc bổ sung. Không dùng để nối hai danh từ.",
-    "intro": "**并且** gần nghĩa **而且** nhưng hay dùng khi nói về **hành động** nối tiếp hoặc đi cùng nhau: đã thảo luận **và còn** thông qua, đã đọc **và** đã trả lời.",
+    "intro": "**并且** nối vế sau vào vế trước theo hướng **tăng thêm**: đã làm việc này **và còn** làm việc kia. Nó gần 而且 nhưng nghiêng về nối **hành động** và có giọng trang trọng hơn. Tiếng Việt dùng một chữ \"và\" cho mọi trường hợp, còn tiếng Trung không cho 并且 nối hai danh từ. Chỉ cần nhìn hai bên là danh từ hay vị ngữ là chọn được.",
     "forms": [
       {
         "label": "Hai động từ",
-        "pattern": "chủ ngữ + V1 + 并且 + V2"
+        "pattern": "(+) S + V1 + 并且 + V2 → 大家同意并且支持这个办法。"
       },
       {
         "label": "Hai phân câu",
-        "pattern": "chủ ngữ + V1 + O1，并且 + (还 / 也) + V2 + O2"
+        "pattern": "S + V1 + O1，并且 + (还 / 也) + V2 + O2 → 他回复了邮件，并且发来了资料。"
       },
       {
         "label": "Tăng tiến",
-        "pattern": "不但 / 不仅 + A，并且 + B"
+        "pattern": "不但 / 不仅 + A，并且 + B → 他不但会上网，并且会做网页。"
+      },
+      {
+        "label": "Ý phủ định",
+        "pattern": "S + 没 + V1，并且 + 也不 / 也没 + V2 → 他没回复，并且也不接电话。"
       }
     ],
     "usage": [
-      "Hai vế thường **cùng chủ ngữ**; vế sau không cần lặp lại chủ ngữ.",
-      "Vế sau có thể thêm **还 / 也** để nhấn phần tăng thêm.",
-      "Đi cặp với **不但 / 不仅** ở vế trước, tương tự 而且.",
-      "Giọng hơi trang trọng; nói chuyện thân mật thường dùng 而且 hoặc 还.",
-      "Không nối danh từ (dùng **和 / 跟**), không dùng khi hai ý trái nhau (dùng **但是**)."
+      "**① Cùng chủ ngữ,** vế sau không lặp lại. _他查看了通知，并且告诉了同学。_ (Anh ấy xem thông báo và đã báo cho bạn học.)",
+      "**② Thêm 还 / 也** để nhấn phần tăng thêm. _这个网站提供资料，并且还有视频。_ (Trang này có tài liệu, hơn nữa còn có video.)",
+      "**③ Đi cặp với 不但 / 不仅:** _网上学习不仅省钱，并且省时间。_ (Học trên mạng không những tiết kiệm tiền mà còn đỡ tốn thời gian.)",
+      "**④ Giọng hơi trang trọng;** khi trò chuyện thân mật thường dùng 而且. _他认真听完，并且记了下来。_ (Anh ấy nghe kỹ rồi còn ghi lại.)"
     ],
     "examples": [
       {
@@ -398,20 +611,73 @@
         "text": "请你看完通知，并且告诉其他同学。",
         "pinyin": "Qǐng nǐ kàn wán tōngzhī, bìngqiě gàosu qítā tóngxué.",
         "translation": "Bạn đọc xong thông báo rồi báo cho các bạn khác nhé."
+      },
+      {
+        "text": "请你查看邮件，并且在今天回复。",
+        "pinyin": "Qǐng nǐ chákàn yóujiàn, bìngqiě zài jīntiān huífù.",
+        "translation": "Bạn hãy kiểm tra thư và trả lời trong hôm nay."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "并且 và 而且",
-        "text": "Phần lớn câu tăng tiến dùng được cả hai. **而且** thông dụng hơn, hay nối tính từ; **并且** hợp với **động từ / hành động**."
+        "title": "并且 · 而且 · 和",
+        "columns": [
+          "Tiêu chí",
+          "并且",
+          "而且",
+          "和"
+        ],
+        "rows": [
+          [
+            "Nối",
+            "động từ, phân câu",
+            "tính từ, phân câu",
+            "danh từ"
+          ],
+          [
+            "Nghĩa",
+            "và còn, đồng thời",
+            "hơn nữa",
+            "và"
+          ],
+          [
+            "Giọng",
+            "hơi trang trọng",
+            "thông dụng",
+            "thông dụng"
+          ],
+          [
+            "Ví dụ",
+            "讨论并且决定",
+            "便宜而且好看",
+            "手机和电脑"
+          ]
+        ]
       },
       {
-        "title": "并且 và 和",
-        "text": "**和** nối danh từ (手机和电脑). **并且** nối hành động hoặc phân câu."
-      },
-      {
-        "title": "并且 và 或者",
-        "text": "**并且** = cả hai đều có; **或者** = chọn một trong hai."
+        "title": "并且 · 或者 · 但是",
+        "columns": [
+          "Từ",
+          "Quan hệ",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "并且",
+            "cả hai đều có",
+            "可以看并且可以听。"
+          ],
+          [
+            "或者",
+            "chọn một",
+            "你看书或者上网。"
+          ],
+          [
+            "但是",
+            "trái ngược",
+            "看了但是没回复。"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -429,6 +695,11 @@
         "wrong": "他不仅会写文章，并且他还会还做视频。",
         "right": "他不仅会写文章，并且还会做视频。",
         "explain": "Cùng chủ ngữ thì không cần lặp, và 还 chỉ dùng **một lần**."
+      },
+      {
+        "wrong": "这个网站很方便并且和免费。",
+        "right": "这个网站很方便，并且免费。",
+        "explain": "Đã có **并且** thì không thêm 和: chỉ chọn một từ nối."
       }
     ],
     "examTip": "**Đọc phần 1**: chỗ trống nằm giữa **hai cụm động từ** cùng chiều → 并且. **Sắp xếp câu**: 并且 luôn đứng đầu vế sau.",
@@ -474,6 +745,36 @@
         "theoryTags": [
           "ZH-GR-BINGQIE-L12"
         ]
+      },
+      {
+        "id": "l12-tq-24",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Điền cho đúng: 经理同意了我们的办法，___给了我们很多帮助。",
+        "options": [
+          "或者",
+          "但是",
+          "并且",
+          "和"
+        ],
+        "answer": 2,
+        "explanation": "Hai hành động cùng chiều, cùng chủ ngữ → **并且**.",
+        "theoryTags": [
+          "ZH-GR-BINGQIE-L12"
+        ]
+      },
+      {
+        "id": "l12-tq-25",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「我有一台电脑并且一部手机。」 đúng ngữ pháp.",
+        "answer": false,
+        "explanation": "Hai cụm danh từ phải nối bằng **和**; **并且** chỉ nối động từ hoặc phân câu.",
+        "theoryTags": [
+          "ZH-GR-BINGQIE-L12"
+        ]
       }
     ]
   },
@@ -485,31 +786,34 @@
     "title": "不管 / 无论……，都 / 也…… — bất kể… cũng…",
     "anchor": "wulun-buguan",
     "summary": "Dù **điều kiện thay đổi thế nào**, kết quả vẫn không đổi. Sau 不管 / 无论 phải là **từ để hỏi, A还是B hoặc A不A**; vế sau có **都 / 也**.",
-    "intro": "Giống “dù… thế nào cũng…” của tiếng Việt. **不管** khẩu ngữ, **无论** văn viết, **不论** ở giữa nhưng nghiêng về văn viết. Cấu trúc giống hệt nhau.",
+    "intro": "**不管, 不论, 无论** nghĩa là \"bất kể\": điều kiện thay đổi thế nào thì kết quả ở vế sau **vẫn thế**. Vì là \"bất kể\", phần đứng sau chúng phải **còn để ngỏ**: một từ để hỏi, hai lựa chọn, hoặc dạng A不A. Vế sau thường có **都** hoặc **也**. Ba từ giống nhau về cấu trúc, chỉ khác độ trang trọng.",
     "forms": [
       {
         "label": "Từ để hỏi",
-        "pattern": "不管 / 无论 + 什么 / 谁 / 哪儿 / 怎么…，chủ ngữ + 都 / 也 + V"
+        "pattern": "不管 / 无论 + 谁 / 什么 / 哪儿…，S + 都 + V → 无论你在哪儿，我们都能联系。"
       },
       {
         "label": "Mức độ",
-        "pattern": "不管 / 无论 + (chủ ngữ) + 多 / 多么 + tính từ，都 / 也…"
+        "pattern": "不管 / 无论 + (S) + 多 / 多么 + Adj，S + 都 / 也 + V → 不管多忙，他都看新闻。"
       },
       {
-        "label": "Lựa chọn",
-        "pattern": "不管 / 无论 + (是) A 还是 B，都…"
+        "label": "Hai lựa chọn",
+        "pattern": "不管 / 无论 + (是) A 还是 B，都 + … → 不论线上还是线下，服务都很好。"
       },
       {
-        "label": "Khẳng định – phủ định",
-        "pattern": "不管 / 无论 + (chủ ngữ) + A不A，都…"
+        "label": "A不A",
+        "pattern": "不管 / 无论 + (S) + A不A，S + 都 + V → 不管你同意不同意，他都要发。"
+      },
+      {
+        "label": "Vế sau phủ định",
+        "pattern": "无论 + …，S + 都 / 也 + 不 / 没 + V → 无论怎么叫，他也不回答。"
       }
     ],
     "usage": [
-      "Phần sau 不管 / 无论 phải **để ngỏ nhiều khả năng**, không phải một sự việc đã chắc chắn.",
-      "**都 / 也** đứng **sau chủ ngữ** vế sau, trước động từ hoặc năng nguyện: 我都会看.",
-      "**也** hay đi với câu phủ định: 无论怎么叫，他也不回答.",
-      "**无论** thường đi với từ văn viết như 如何, 是否: 无论如何 (dù thế nào đi nữa).",
-      "Với tính từ phải thêm **多 / 多么**: 不管多忙 (không nói 不管很忙)."
+      "**① Sau 不管 phải còn nhiều khả năng:** _不管谁发的消息，都要先看清楚。_ (Tin ai gửi cũng phải đọc kỹ.)",
+      "**② Tính từ phải đi với 多 / 多么:** _无论多难，我都要学会。_ (Khó đến đâu tôi cũng phải học cho được.)",
+      "**③ 都 / 也 đứng sau chủ ngữ vế sau:** _不管有没有信号，他都带着手机。_ (Có sóng hay không anh ấy cũng mang điện thoại.)",
+      "**④ 无论 hợp văn viết:** _无论如何，今天一定要回复他。_ (Dù thế nào hôm nay cũng phải trả lời anh ấy.)"
     ],
     "examples": [
       {
@@ -536,20 +840,72 @@
         "text": "无论谁发来的消息，也要先看清楚再转发。",
         "pinyin": "Wúlùn shéi fā lái de xiāoxi, yě yào xiān kàn qīngchu zài zhuǎnfā.",
         "translation": "Tin do ai gửi đến cũng phải đọc kỹ rồi mới chia sẻ."
+      },
+      {
+        "text": "无论看什么网页，都要注意个人信息安全。",
+        "pinyin": "Wúlùn kàn shénme wǎngyè, dōu yào zhùyì gèrén xìnxī ānquán.",
+        "translation": "Dù xem trang web nào cũng phải chú ý an toàn thông tin cá nhân."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "不管 / 无论 và 虽然 / 尽管",
-        "text": "**无论天气多冷** (dù lạnh đến đâu, chưa xác định). **虽然天气很冷** (trời **đang** rất lạnh), đi với 但是."
+        "title": "不管 · 不论 · 无论",
+        "columns": [
+          "Tiêu chí",
+          "不管",
+          "不论",
+          "无论"
+        ],
+        "rows": [
+          [
+            "Giọng",
+            "khẩu ngữ",
+            "nghiêng văn viết",
+            "trang trọng"
+          ],
+          [
+            "Cấu trúc",
+            "như nhau",
+            "như nhau",
+            "như nhau"
+          ],
+          [
+            "Cụm riêng",
+            "不管他\n(mặc kệ anh ấy)",
+            "—",
+            "无论如何"
+          ]
+        ]
       },
       {
-        "title": "不管 và 无论",
-        "text": "**不管** khẩu ngữ; **无论** trang trọng. 不管 còn là “không quan tâm, mặc kệ”: 他不管这件事."
-      },
-      {
-        "title": "都 và 也",
-        "text": "**都** thông dụng nhất; **也** hay dùng trong câu phủ định, giọng nhượng bộ."
+        "title": "无论 và 虽然 / 尽管",
+        "columns": [
+          "Tiêu chí",
+          "无论 / 不管",
+          "虽然 / 尽管"
+        ],
+        "rows": [
+          [
+            "Vế đầu",
+            "chưa xác định",
+            "sự thật đã rõ"
+          ],
+          [
+            "Đi với",
+            "都, 也",
+            "但是, 可是"
+          ],
+          [
+            "Ví dụ",
+            "无论天气多冷",
+            "虽然天气很冷"
+          ],
+          [
+            "Hiểu là",
+            "dù lạnh đến đâu",
+            "tuy trời đang lạnh"
+          ]
+        ]
       }
     ],
     "commonErrors": [
@@ -640,6 +996,36 @@
         "theoryTags": [
           "ZH-GR-WULUN-BUGUAN-L12"
         ]
+      },
+      {
+        "id": "l12-tq-26",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "Điền cho đúng: 不管你什么时候给他发短信，他___很快回复。",
+        "options": [
+          "才",
+          "却",
+          "并",
+          "都"
+        ],
+        "answer": 3,
+        "explanation": "**不管** + 什么时候…，S + **都** + V.",
+        "theoryTags": [
+          "ZH-GR-WULUN-BUGUAN-L12"
+        ]
+      },
+      {
+        "id": "l12-tq-27",
+        "type": "true_false",
+        "skill": "grammar",
+        "difficulty": 2,
+        "statement": "Câu 「无论下不下雨，比赛都举行。」 đúng ngữ pháp.",
+        "answer": true,
+        "explanation": "Sau 无论 là dạng **A不A**, vế sau có **都**.",
+        "theoryTags": [
+          "ZH-GR-WULUN-BUGUAN-L12"
+        ]
       }
     ]
   },
@@ -651,35 +1037,35 @@
     "title": "Phủ định kép (双重否定): 不得不、不能不、没有……不……",
     "anchor": "phu-dinh-kep",
     "summary": "Hai lần phủ định tạo thành **khẳng định**, thường mạnh hơn câu khẳng định thường: **没有人不知道** = ai cũng biết.",
-    "intro": "Tiếng Việt cũng có “không ai không biết”, “không thể không đi”. Khi đọc đề, hãy đổi phủ định kép về khẳng định trước rồi mới so với đáp án.",
+    "intro": "**Phủ định kép** dùng hai yếu tố phủ định trong một câu để tạo ra **khẳng định**, thường mạnh hơn câu khẳng định thường: \"không ai không biết\" tức là ai cũng biết. Tiếng Việt cũng nói như vậy, nhưng khi đọc nhanh người học dễ bỏ sót một chữ 不 và hiểu ngược. Mẹo là **gạch cả hai chữ phủ định** rồi đọc lại. Riêng 不是不…… không nhấn mạnh mà để nói giảm, chờ lý do ở vế sau.",
     "forms": [
       {
-        "label": "Ai / cái gì cũng",
-        "pattern": "没有 + 人 / N + 不 + V"
+        "label": "Ai cũng, cái gì cũng",
+        "pattern": "没有 + N + 不 + V → 没有人不知道。"
       },
       {
         "label": "Đành phải",
-        "pattern": "不得不 + V"
+        "pattern": "S + 不得不 + V → 我不得不回家。"
       },
       {
         "label": "Không thể không",
-        "pattern": "不能不 + V"
+        "pattern": "S + 不能不 + V → 我们不能不注意。"
       },
       {
-        "label": "Chắc chắn là có",
-        "pattern": "不会不 + V / 不可能不 + V"
+        "label": "Chắc chắn",
+        "pattern": "S + 不会不 + V → 他不会不知道。 · S + 不可能不 + V → 他不可能不来。"
       },
       {
-        "label": "Giọng dè dặt",
-        "pattern": "不是不 + V，(而)是……"
+        "label": "Nói giảm",
+        "pattern": "不是不 + V，是…… → 我不是不想去，是没时间。"
       }
     ],
     "usage": [
-      "**没有……不……** bao quát toàn bộ: 没有一个同学不用手机 = bạn nào cũng dùng điện thoại.",
-      "**不得不** = bị hoàn cảnh ép, không muốn nhưng phải làm.",
-      "**不能不** = về lý, về tình phải làm: 这个问题不能不注意.",
-      "**不会不 / 不可能不** = phỏng đoán chắc chắn: 他不会不知道 (anh ấy thế nào cũng biết).",
-      "**不是不……** không nhấn mạnh mà **nói giảm**: 我不是不想回复，是没有时间. Có thể gặp **无人不知** (ai cũng biết) trong văn viết."
+      "**① 没有……不……** bao quát toàn bộ. _班里没有一个同学不用手机。_ (Cả lớp bạn nào cũng dùng điện thoại.)",
+      "**② 不得不:** bị hoàn cảnh ép, không muốn mà vẫn phải. _信号太差，我不得不到外边打电话。_ (Sóng kém quá, tôi đành ra ngoài gọi.)",
+      "**③ 不能不:** về lý, về tình phải làm. _网上的信息很多，我们不能不小心。_ (Thông tin trên mạng nhiều, ta không thể không cẩn thận.)",
+      "**④ 不会不 / 不可能不:** đoán chắc. _通知发给大家了，他不可能不知道。_ (Thông báo gửi cả rồi, không đời nào anh ấy không biết.)",
+      "**⑤ 不是不……:** nói giảm rồi nêu lý do thật. _我不是不喜欢上网，是太忙了。_ (Không phải tôi không thích lên mạng, chỉ là bận quá.)"
     ],
     "examples": [
       {
@@ -706,27 +1092,91 @@
         "text": "我不是不想跟你联系，是手机坏了。",
         "pinyin": "Wǒ búshì bù xiǎng gēn nǐ liánxì, shì shǒujī huài le.",
         "translation": "Không phải mình không muốn liên lạc, mà do máy hỏng."
+      },
+      {
+        "text": "比赛的消息，同学们没有不知道的。",
+        "pinyin": "Bǐsài de xiāoxi, tóngxuémen méiyǒu bù zhīdào de.",
+        "translation": "Tin về cuộc thi thì không bạn nào là không biết."
       }
     ],
-    "contrasts": [
+    "tables": [
       {
-        "title": "不得不 và 不能不",
-        "text": "**不得不** nhấn hoàn cảnh bắt buộc (đành phải). **不能不** nhấn sự cần thiết (không thể không, nên)."
+        "title": "Đổi về câu khẳng định",
+        "columns": [
+          "Phủ định kép",
+          "Nghĩa khẳng định"
+        ],
+        "rows": [
+          [
+            "没有人不喜欢",
+            "大家都喜欢"
+          ],
+          [
+            "不得不去",
+            "只能去 (đành phải đi)"
+          ],
+          [
+            "不能不注意",
+            "应该注意"
+          ],
+          [
+            "不会不知道",
+            "一定知道"
+          ]
+        ]
       },
       {
-        "title": "不得不 và 不得",
-        "text": "**不得** = không được phép (thông báo): 不得拍照. Thêm một chữ 不 thành nghĩa hoàn toàn khác."
+        "title": "不得不 · 不能不 · 不得",
+        "columns": [
+          "Tiêu chí",
+          "不得不",
+          "不能不",
+          "不得"
+        ],
+        "rows": [
+          [
+            "Nghĩa",
+            "đành phải",
+            "không thể không",
+            "không được phép"
+          ],
+          [
+            "Khẳng định hay cấm",
+            "khẳng định",
+            "khẳng định",
+            "cấm"
+          ],
+          [
+            "Ví dụ",
+            "我不得不走了。",
+            "这事不能不管。",
+            "这里不得拍照。"
+          ]
+        ]
       },
       {
-        "title": "没有人不…… và 没有人……",
-        "text": "没有人**不**喜欢 = ai cũng thích; 没有人喜欢 = không ai thích. Bỏ sót một chữ 不 là ngược nghĩa."
+        "title": "Thiếu một chữ 不 là ngược nghĩa",
+        "columns": [
+          "Câu",
+          "Nghĩa"
+        ],
+        "rows": [
+          [
+            "没有人不喜欢她。",
+            "ai cũng thích cô ấy"
+          ],
+          [
+            "没有人喜欢她。",
+            "không ai thích cô ấy"
+          ]
+        ]
       }
     ],
     "commonErrors": [
       {
-        "wrong": "没有人不知道这个消息。（hiểu là “không ai biết”）",
-        "right": "没有人不知道这个消息。= 大家都知道这个消息。",
-        "explain": "Hai lần phủ định là khẳng định; đây là lỗi **đọc hiểu** phổ biến nhất."
+        "wrong": "没有人知道这个消息。（muốn nói \"không ai là không biết\"）",
+        "right": "没有人不知道这个消息。",
+        "explain": "Thiếu chữ **不** thứ hai thì câu thành \"không ai biết\", ngược hẳn ý định nói."
       },
       {
         "wrong": "我不得不能去上班。",
@@ -804,6 +1254,38 @@
         "statement": "「他不会不来。」 nghĩa là người nói tin rằng anh ấy sẽ đến.",
         "answer": true,
         "explanation": "**不会不** = chắc chắn sẽ.",
+        "theoryTags": [
+          "ZH-GR-DOUBLE-NEGATION-L12"
+        ]
+      },
+      {
+        "id": "l12-tq-28",
+        "type": "single_choice",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "「这个网站的事情，他不可能不知道。」是什么意思？",
+        "options": [
+          "他一定知道。",
+          "他不可能知道。",
+          "他也许不知道。",
+          "他不想知道。"
+        ],
+        "answer": 0,
+        "explanation": "**不可能不知道** = chắc chắn biết.",
+        "theoryTags": [
+          "ZH-GR-DOUBLE-NEGATION-L12"
+        ]
+      },
+      {
+        "id": "l12-tq-29",
+        "type": "fill_blank",
+        "skill": "grammar",
+        "difficulty": 2,
+        "prompt": "手机没电了，我不得___用同事的电话。（填一个字）",
+        "accepted": [
+          "不"
+        ],
+        "explanation": "**不得不 + V** = đành phải.",
         "theoryTags": [
           "ZH-GR-DOUBLE-NEGATION-L12"
         ]

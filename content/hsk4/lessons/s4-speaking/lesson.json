@@ -8,6 +8,167 @@
     "Sửa các lỗi **thanh điệu** người Việt hay mắc và dùng câu đệm tiếng Trung khi cần nghĩ.",
     "Dùng được **30 từ và cụm** phục vụ bài nói."
   ],
+  "mindmap": {
+    "center": "Chiến thuật Nói",
+    "branches": [
+      {
+        "label": "Phần 1: nghe nhắc lại",
+        "nodes": [
+          {
+            "text": "Khung nhớ",
+            "children": [
+              "Ai → khi nào → làm gì",
+              "Kết quả ra sao"
+            ]
+          },
+          {
+            "text": "Nhớ theo cụm và từ nối",
+            "children": [
+              "本来……可是……",
+              "虽然……但是……"
+            ]
+          },
+          {
+            "text": "Quên từ: dùng từ cùng nghĩa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Phần 2: kể tranh",
+        "nodes": [
+          {
+            "text": "Mở → biến cố → kết",
+            "children": [
+              "有一天……",
+              "就在这时候……",
+              "最后 / 终于……"
+            ]
+          },
+          {
+            "text": "Cảm nghĩ",
+            "children": [
+              "这个故事告诉我们……"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Phần 3: trả lời",
+        "nodes": [
+          {
+            "text": "Dàn ý",
+            "children": [
+              "我认为……",
+              "首先……其次……",
+              "比如说……",
+              "总之……"
+            ]
+          },
+          {
+            "text": "Mở rộng ý",
+            "children": [
+              "为什么 → 比如 → 结果",
+              "以前……现在……",
+              "如果没有……就……"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Phát âm",
+        "nodes": [
+          {
+            "text": "Thanh 1 cao ngang, thanh 4 rơi",
+            "children": []
+          },
+          {
+            "text": "Biến điệu",
+            "children": [
+              "3 + 3 → 2 + 3",
+              "一 và 不 đổi thanh"
+            ]
+          },
+          {
+            "text": "Âm khó",
+            "children": [
+              "zh ch sh / z c s",
+              "ü, -n / -ng"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Câu đệm và thời gian",
+        "nodes": [
+          {
+            "text": "Khi bí",
+            "children": [
+              "这个嘛……",
+              "怎么说呢……",
+              "不对，应该是……"
+            ]
+          },
+          {
+            "text": "Chuẩn bị",
+            "children": [
+              "Chỉ ghi từ khóa",
+              "Kể tranh 3 phút",
+              "Mỗi câu hỏi 3,5 phút"
+            ]
+          },
+          {
+            "text": "Nói 2 phút",
+            "children": [
+              "Còn 15–20 giây thì kết"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Nêu ý kiến",
+            "children": [
+              "我认为",
+              "在我看来",
+              "对我来说",
+              "总之"
+            ]
+          },
+          {
+            "text": "Lý do, ví dụ",
+            "children": [
+              "因为",
+              "原因",
+              "比如说",
+              "一方面"
+            ]
+          },
+          {
+            "text": "Kể chuyện",
+            "children": [
+              "有一天",
+              "这时候",
+              "突然",
+              "后来",
+              "终于"
+            ]
+          },
+          {
+            "text": "Câu đệm",
+            "children": [
+              "怎么说呢",
+              "让我想一想",
+              "也就是说",
+              "我的意思是"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Bấm giờ 1 phút, ghi âm và trả lời bằng tiếng Trung: **你喜欢一个人学习还是跟别人一起学习？为什么？** Nghe lại và tự hỏi: bạn có nêu rõ lựa chọn không, có lý do và ví dụ không, im lặng bao lâu, có “ờ, à” tiếng Việt không? Học xong bài hãy ghi âm lại đúng câu này (lần này 2 phút) để so sánh.",
   "vocab": [
     {

@@ -8,6 +8,162 @@
     "Làm **Đọc phần 2** với đoạn có số liệu: xác định con số chỉ cái gì, là phần tăng thêm hay kết quả.",
     "Viết đoạn **≥ 80 chữ** và trả lời miệng câu hỏi về vai trò của công nghệ trong cuộc sống, có so sánh và ví dụ."
   ],
+  "mindmap": {
+    "center": "Khoa học & đo lường",
+    "branches": [
+      {
+        "label": "Từ vựng theo nhóm",
+        "nodes": [
+          {
+            "text": "Khoa học, nghiên cứu",
+            "children": [
+              "科学",
+              "技术",
+              "研究",
+              "调查",
+              "材料"
+            ]
+          },
+          {
+            "text": "Dùng đồ vật",
+            "children": [
+              "使用",
+              "用来",
+              "用于",
+              "说明书",
+              "效果"
+            ]
+          },
+          {
+            "text": "Đo lường",
+            "children": [
+              "克",
+              "千克",
+              "两",
+              "秒",
+              "倍"
+            ]
+          },
+          {
+            "text": "So sánh, phân loại",
+            "children": [
+              "区别",
+              "相同",
+              "同样",
+              "分为",
+              "其中"
+            ]
+          },
+          {
+            "text": "Nêu tình hình",
+            "children": [
+              "例如",
+              "举例",
+              "情况",
+              "普遍",
+              "普通"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ngữ pháp",
+        "nodes": [
+          {
+            "text": "A不如B (+ tính từ)",
+            "children": [
+              "A kém B",
+              "不如 + B rồi mới đến tính từ",
+              "不如 + việc làm = chi bằng"
+            ]
+          },
+          {
+            "text": "跟 / 和 / 与…相比",
+            "children": [
+              "跟 B 相比，A 更…",
+              "与去年相比，增加了…",
+              "相比之下"
+            ]
+          },
+          {
+            "text": "Thập phân, phân số, %",
+            "children": [
+              "点 + từng chữ số",
+              "mẫu + 分之 + tử",
+              "百分之 + số"
+            ]
+          },
+          {
+            "text": "倍",
+            "children": [
+              "增加了两倍 = thành 3 lần",
+              "增加到两倍 = 2 lần",
+              "giảm không dùng 倍"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Cặp dễ nhầm",
+        "nodes": [
+          {
+            "text": "普通 / 普遍",
+            "children": [
+              "bình thường / phổ biến"
+            ]
+          },
+          {
+            "text": "用来 / 用于",
+            "children": [
+              "用来 + việc làm",
+              "用于 + lĩnh vực"
+            ]
+          },
+          {
+            "text": "原来",
+            "children": [
+              "ban đầu",
+              "trước đây vốn",
+              "hóa ra"
+            ]
+          },
+          {
+            "text": "Bẫy Hán Việt",
+            "children": [
+              "困难 = khó khăn",
+              "两 = 50 g"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Đọc phần 2 có số liệu",
+        "nodes": [
+          {
+            "text": "Đọc câu ★ trước",
+            "children": [
+              "gạch từ khóa"
+            ]
+          },
+          {
+            "text": "Khoanh trong đoạn",
+            "children": [
+              "con số + đơn vị + đối tượng",
+              "不如, 相比, 倍, 分之"
+            ]
+          },
+          {
+            "text": "Loại phương án",
+            "children": [
+              "đổi đối tượng",
+              "đổi chiều tăng giảm",
+              "nói quá: 都, 只, 一定"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "warmUp": "Hãy nghĩ đến một món đồ công nghệ bạn dùng hằng ngày. **So với** mười năm trước, cuộc sống thay đổi thế nào? Cách làm cũ **không bằng** cách làm mới ở điểm nào? Bạn dành **bao nhiêu phần** thời gian rảnh cho nó? Trả lời bằng tiếng Việt trước, cuối bài bạn sẽ nói lại bằng tiếng Trung với **跟……相比** và **不如**.",
   "vocab": [
     {
